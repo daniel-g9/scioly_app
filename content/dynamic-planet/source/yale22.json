@@ -1,0 +1,2349 @@
+{
+ "id": "yale22",
+ "title": "Yale Invitational 2022",
+ "tournament": "Yale University Invitational",
+ "year": 2022,
+ "division": "C",
+ "timeLimit": 50,
+ "officialKey": true,
+ "notes": "Scilympiad answer key. A few questions (subduction diagram, crust, rock cycle) are plate-tectonics topics outside the freshwater focus. Three key answers were corrected (Q19 carbonic acid, Q40b meandering, Q63 box 4). Q44 is debatable - see its explanation.",
+ "skipped": [],
+ "sections": [
+  {
+   "title": "Lake types and drainage patterns",
+   "questions": [
+    {
+     "id": "q1a",
+     "num": "1a",
+     "type": "mc",
+     "prompt": "Image 1: what type of lake is shown?",
+     "points": 1,
+     "topic": "h",
+     "answerSource": "key",
+     "choices": [
+      "oxbow lake",
+      "glacial lake",
+      "solution lake",
+      "volcanic lake",
+      "tectonic lake",
+      "landslide lake"
+     ],
+     "answer": 3,
+     "explanation": "A crater lake filling the summit crater of a volcano (Kelimutu, Indonesia - colored by volcanic gases/minerals) is a volcanic lake.",
+     "figures": [
+      {
+       "page": 1,
+       "imgs": [
+        "p1i1"
+       ]
+      }
+     ],
+     "context": "For the following six images, please provide the name for the lake type. Word bank: oxbow lake, glacial lake, solution lake, volcanic lake, tectonic lake, landslide lake"
+    },
+    {
+     "id": "q1b",
+     "num": "1b",
+     "type": "mc",
+     "prompt": "Image 2: what type of lake is shown?",
+     "points": 1,
+     "topic": "h",
+     "answerSource": "key",
+     "choices": [
+      "oxbow lake",
+      "glacial lake",
+      "solution lake",
+      "volcanic lake",
+      "tectonic lake",
+      "landslide lake"
+     ],
+     "answer": 1,
+     "explanation": "A meltwater lake in front of a glacier, dammed by ice and moraine in a glacially carved basin, is a glacial lake.",
+     "figures": [
+      {
+       "page": 1,
+       "imgs": [
+        "p1i2"
+       ]
+      }
+     ],
+     "context": "For the following six images, please provide the name for the lake type. Word bank: oxbow lake, glacial lake, solution lake, volcanic lake, tectonic lake, landslide lake"
+    },
+    {
+     "id": "q1c",
+     "num": "1c",
+     "type": "mc",
+     "prompt": "Image 3: what type of lake is shown?",
+     "points": 1,
+     "topic": "h",
+     "answerSource": "key",
+     "choices": [
+      "oxbow lake",
+      "glacial lake",
+      "solution lake",
+      "volcanic lake",
+      "tectonic lake",
+      "landslide lake"
+     ],
+     "answer": 0,
+     "explanation": "The crescent-shaped lake beside the meandering river is a cut-off meander loop - an oxbow lake.",
+     "figures": [
+      {
+       "page": 2,
+       "imgs": [
+        "p2i1"
+       ]
+      }
+     ],
+     "context": "For the following six images, please provide the name for the lake type. Word bank: oxbow lake, glacial lake, solution lake, volcanic lake, tectonic lake, landslide lake"
+    },
+    {
+     "id": "q2a",
+     "num": "2a",
+     "type": "mc",
+     "prompt": "Image 4: what type of lake is shown?",
+     "points": 1,
+     "topic": "h",
+     "answerSource": "key",
+     "choices": [
+      "oxbow lake",
+      "glacial lake",
+      "solution lake",
+      "volcanic lake",
+      "tectonic lake",
+      "landslide lake"
+     ],
+     "answer": 4,
+     "explanation": "This is a large rift-valley lake (East African Rift) - a tectonic lake formed in a fault-bounded basin.",
+     "figures": [
+      {
+       "page": 2,
+       "imgs": [
+        "p2i2"
+       ]
+      }
+     ],
+     "context": "For the following six images, please provide the name for the lake type. Word bank: oxbow lake, glacial lake, solution lake, volcanic lake, tectonic lake, landslide lake"
+    },
+    {
+     "id": "q2b",
+     "num": "2b",
+     "type": "mc",
+     "prompt": "Image 5: what type of lake is shown?",
+     "points": 1,
+     "topic": "h",
+     "answerSource": "key",
+     "choices": [
+      "oxbow lake",
+      "glacial lake",
+      "solution lake",
+      "volcanic lake",
+      "tectonic lake",
+      "landslide lake"
+     ],
+     "answer": 5,
+     "explanation": "A long, narrow lake in a steep mountain valley that has been blocked by a landslide (e.g. Attabad Lake, Pakistan) is a landslide lake.",
+     "figures": [
+      {
+       "page": 3,
+       "imgs": [
+        "p3i1"
+       ]
+      }
+     ],
+     "context": "For the following six images, please provide the name for the lake type. Word bank: oxbow lake, glacial lake, solution lake, volcanic lake, tectonic lake, landslide lake"
+    },
+    {
+     "id": "q2c",
+     "num": "2c",
+     "type": "mc",
+     "prompt": "Image 6: what type of lake is shown?",
+     "points": 1,
+     "topic": "h",
+     "answerSource": "key",
+     "choices": [
+      "oxbow lake",
+      "glacial lake",
+      "solution lake",
+      "volcanic lake",
+      "tectonic lake",
+      "landslide lake"
+     ],
+     "answer": 2,
+     "explanation": "A lake in a low-relief landscape occupying a depression formed by dissolution of soluble bedrock (karst) is a solution lake.",
+     "figures": [
+      {
+       "page": 3,
+       "imgs": [
+        "p3i2"
+       ]
+      }
+     ],
+     "context": "For the following six images, please provide the name for the lake type. Word bank: oxbow lake, glacial lake, solution lake, volcanic lake, tectonic lake, landslide lake"
+    },
+    {
+     "id": "q3",
+     "num": "3",
+     "type": "mc",
+     "prompt": "The rock type must be non-porous and impervious",
+     "points": 1,
+     "topic": "c",
+     "answerSource": "key",
+     "choices": [
+      "Trellised",
+      "Centripetal",
+      "Parallel",
+      "Herringbone",
+      "Dendritic",
+      "Rectangular",
+      "Angular",
+      "Radial",
+      "Barbed",
+      "Pinnate"
+     ],
+     "answer": 4,
+     "explanation": "Dendritic (tree-like) drainage forms on uniform, homogeneous rock with no structural control, where runoff rather than infiltration dominates.",
+     "context": "Match the following drainage patterns with the corresponding catchment area description. Word bank: Trellised, Centripetal, Parallel, Herringbone, Dendritic, Rectangular, Angular, Radial, Barbed, Pinnate"
+    },
+    {
+     "id": "q4",
+     "num": "4",
+     "type": "mc",
+     "prompt": "This drainage pattern is characteristic of folded mountains, like the Appalachian Mountains",
+     "points": 1,
+     "topic": "c",
+     "answerSource": "key",
+     "choices": [
+      "Trellised",
+      "Centripetal",
+      "Parallel",
+      "Herringbone",
+      "Dendritic",
+      "Rectangular",
+      "Angular",
+      "Radial",
+      "Barbed",
+      "Pinnate"
+     ],
+     "answer": 0,
+     "explanation": "Trellis drainage develops on parallel ridges and valleys of folded alternating resistant and weak rock, as in the Valley and Ridge Appalachians.",
+     "context": "Match the following drainage patterns with the corresponding catchment area description. Word bank: Trellised, Centripetal, Parallel, Herringbone, Dendritic, Rectangular, Angular, Radial, Barbed, Pinnate"
+    },
+    {
+     "id": "q5",
+     "num": "5",
+     "type": "mc",
+     "prompt": "This pattern originates from a hill with flow in all directions; Amarkantak is a notable example",
+     "points": 1,
+     "topic": "c",
+     "answerSource": "key",
+     "choices": [
+      "Trellised",
+      "Centripetal",
+      "Parallel",
+      "Herringbone",
+      "Dendritic",
+      "Rectangular",
+      "Angular",
+      "Radial",
+      "Barbed",
+      "Pinnate"
+     ],
+     "answer": 7,
+     "explanation": "Radial drainage flows outward in all directions from a central high point (Amarkantak plateau is the source of the Narmada, Son and Mahanadi).",
+     "context": "Match the following drainage patterns with the corresponding catchment area description. Word bank: Trellised, Centripetal, Parallel, Herringbone, Dendritic, Rectangular, Angular, Radial, Barbed, Pinnate"
+    },
+    {
+     "id": "q6",
+     "num": "6",
+     "type": "mc",
+     "prompt": "Drainage follows a regional slope and is more frequent in newly emerged coastal plains",
+     "points": 1,
+     "topic": "c",
+     "answerSource": "key",
+     "choices": [
+      "Trellised",
+      "Centripetal",
+      "Parallel",
+      "Herringbone",
+      "Dendritic",
+      "Rectangular",
+      "Angular",
+      "Radial",
+      "Barbed",
+      "Pinnate"
+     ],
+     "answer": 2,
+     "explanation": "Parallel drainage forms on uniform, regionally sloping surfaces such as newly exposed coastal plains.",
+     "context": "Match the following drainage patterns with the corresponding catchment area description. Word bank: Trellised, Centripetal, Parallel, Herringbone, Dendritic, Rectangular, Angular, Radial, Barbed, Pinnate"
+    },
+    {
+     "id": "q7",
+     "num": "7",
+     "type": "mc",
+     "prompt": "This drainage pattern forms when streams converge at a point, typically a basin",
+     "points": 1,
+     "topic": "c",
+     "answerSource": "key",
+     "choices": [
+      "Trellised",
+      "Centripetal",
+      "Parallel",
+      "Herringbone",
+      "Dendritic",
+      "Rectangular",
+      "Angular",
+      "Radial",
+      "Barbed",
+      "Pinnate"
+     ],
+     "answer": 1,
+     "explanation": "Centripetal drainage is the opposite of radial: streams flow inward to a central depression or basin.",
+     "context": "Match the following drainage patterns with the corresponding catchment area description. Word bank: Trellised, Centripetal, Parallel, Herringbone, Dendritic, Rectangular, Angular, Radial, Barbed, Pinnate"
+    },
+    {
+     "id": "q8",
+     "num": "8",
+     "type": "mc",
+     "prompt": "This pattern is formed when rocks are eroded along joints or fractures, resulting in clefts or rills used in draining",
+     "points": 1,
+     "topic": "c",
+     "answerSource": "key",
+     "choices": [
+      "Trellised",
+      "Centripetal",
+      "Parallel",
+      "Herringbone",
+      "Dendritic",
+      "Rectangular",
+      "Angular",
+      "Radial",
+      "Barbed",
+      "Pinnate"
+     ],
+     "answer": 5,
+     "explanation": "Rectangular drainage follows a grid of joints/fractures, giving right-angle bends.",
+     "context": "Match the following drainage patterns with the corresponding catchment area description. Word bank: Trellised, Centripetal, Parallel, Herringbone, Dendritic, Rectangular, Angular, Radial, Barbed, Pinnate"
+    },
+    {
+     "id": "q9",
+     "num": "9",
+     "type": "mc",
+     "prompt": "This pattern usually develops in mountain-containing regions with steep slopes and valleys, where tributaries and master streams converge",
+     "points": 1,
+     "topic": "c",
+     "answerSource": "key",
+     "choices": [
+      "Trellised",
+      "Centripetal",
+      "Parallel",
+      "Herringbone",
+      "Dendritic",
+      "Rectangular",
+      "Angular",
+      "Radial",
+      "Barbed",
+      "Pinnate"
+     ],
+     "answer": 3,
+     "explanation": "Herringbone drainage: short, steep tributaries join the master stream in narrow mountain valleys, resembling the bones of a fish.",
+     "context": "Match the following drainage patterns with the corresponding catchment area description. Word bank: Trellised, Centripetal, Parallel, Herringbone, Dendritic, Rectangular, Angular, Radial, Barbed, Pinnate"
+    },
+    {
+     "id": "q10",
+     "num": "10",
+     "type": "mc",
+     "prompt": "This drainage resembles the pattern of a leaf",
+     "points": 1,
+     "topic": "c",
+     "answerSource": "key",
+     "choices": [
+      "Trellised",
+      "Centripetal",
+      "Parallel",
+      "Herringbone",
+      "Dendritic",
+      "Rectangular",
+      "Angular",
+      "Radial",
+      "Barbed",
+      "Pinnate"
+     ],
+     "answer": 9,
+     "explanation": "Pinnate drainage has closely spaced parallel tributaries joining the main stream at acute angles, like the veins of a feather or leaf.",
+     "context": "Match the following drainage patterns with the corresponding catchment area description. Word bank: Trellised, Centripetal, Parallel, Herringbone, Dendritic, Rectangular, Angular, Radial, Barbed, Pinnate"
+    },
+    {
+     "id": "q11",
+     "num": "11",
+     "type": "mc",
+     "prompt": "This drainage pattern originated when tributaries flowed in an opposite direction to the master stream",
+     "points": 1,
+     "topic": "c",
+     "answerSource": "key",
+     "choices": [
+      "Trellised",
+      "Centripetal",
+      "Parallel",
+      "Herringbone",
+      "Dendritic",
+      "Rectangular",
+      "Angular",
+      "Radial",
+      "Barbed",
+      "Pinnate"
+     ],
+     "answer": 8,
+     "explanation": "In barbed drainage, tributaries join the main stream pointing upstream (e.g. after stream capture/reversal), like barbs on a hook.",
+     "context": "Match the following drainage patterns with the corresponding catchment area description. Word bank: Trellised, Centripetal, Parallel, Herringbone, Dendritic, Rectangular, Angular, Radial, Barbed, Pinnate"
+    },
+    {
+     "id": "q12",
+     "num": "12",
+     "type": "mc",
+     "prompt": "This drainage pattern is known as the \"circular pattern\"",
+     "points": 1,
+     "topic": "c",
+     "answerSource": "key",
+     "choices": [
+      "Trellised",
+      "Centripetal",
+      "Parallel",
+      "Herringbone",
+      "Dendritic",
+      "Rectangular",
+      "Angular",
+      "Radial",
+      "Barbed",
+      "Pinnate"
+     ],
+     "answer": 6,
+     "explanation": "The circular pattern (around eroded domes) is properly called ANNULAR drainage; the test's word bank spelled it \"Angular\", which the key accepted.",
+     "context": "Match the following drainage patterns with the corresponding catchment area description. Word bank: Trellised, Centripetal, Parallel, Herringbone, Dendritic, Rectangular, Angular, Radial, Barbed, Pinnate"
+    }
+   ]
+  },
+  {
+   "title": "Multiple choice",
+   "questions": [
+    {
+     "id": "q13",
+     "num": "13",
+     "type": "mc",
+     "prompt": "What is the largest freshwater lake by volume?",
+     "points": 1,
+     "topic": "h",
+     "answerSource": "key",
+     "choices": [
+      "Lake Superior",
+      "Lake Baikal",
+      "Lake Tanganyika",
+      "Lake Victoria"
+     ],
+     "answer": 1,
+     "explanation": "Lake Baikal (Siberia), a deep rift lake (~1,640 m), holds about 23,600 km³ - roughly 20% of the world's unfrozen surface fresh water. Lake Superior is largest by area among freshwater lakes."
+    },
+    {
+     "id": "q14",
+     "num": "14",
+     "type": "mc",
+     "prompt": "Which type of fan displays sheetflooding?",
+     "points": 1,
+     "topic": "e",
+     "answerSource": "key",
+     "choices": [
+      "Eluvial",
+      "Colluvial",
+      "Fluvial",
+      "Alluvial"
+     ],
+     "answer": 3,
+     "explanation": "Sheetfloods - unconfined sheets of water and sediment spreading over the surface - are a characteristic process on alluvial fans in arid regions."
+    },
+    {
+     "id": "q15",
+     "num": "15",
+     "type": "mc",
+     "prompt": "Which term applies to the effect of wells on adjacent stream flow?",
+     "points": 1,
+     "topic": "g",
+     "answerSource": "key",
+     "choices": [
+      "Well interference",
+      "Induced recharge",
+      "Gradient flow",
+      "Geohydrologic interference"
+     ],
+     "answer": 1,
+     "explanation": "A pumping well near a stream can reverse the gradient so stream water infiltrates toward the well - induced recharge (which depletes streamflow). Well interference refers to overlapping cones of depression between wells."
+    },
+    {
+     "id": "q16",
+     "num": "16",
+     "type": "mc",
+     "prompt": "Which form of wetland has sedges as its dominant vegetation?",
+     "points": 1,
+     "topic": "h",
+     "answerSource": "key",
+     "choices": [
+      "Marshes",
+      "Bogs",
+      "Fens",
+      "Swamps"
+     ],
+     "answer": 2,
+     "explanation": "Fens are groundwater-fed peatlands dominated by sedges and grasses; bogs are dominated by sphagnum moss, marshes by emergent grasses/reeds, swamps by trees or shrubs."
+    },
+    {
+     "id": "q17",
+     "num": "17",
+     "type": "mc",
+     "prompt": "What is responsible for the less acidic pH of fens?",
+     "points": 1,
+     "topic": "h",
+     "answerSource": "key",
+     "choices": [
+      "Frequent flowthrough of water",
+      "Accumulation of freshwater in the form of rain",
+      "Release of hydroxyl anions from alkali sediment",
+      "Presence of microorganisms capable of secreting natural buffer"
+     ],
+     "answer": 0,
+     "explanation": "Fens receive mineral-rich groundwater/surface flow (minerotrophic) that continually supplies buffering ions, so they are less acidic than rain-fed bogs."
+    },
+    {
+     "id": "q18",
+     "num": "18",
+     "type": "mc",
+     "prompt": "Oxbow lakes can be found in valleys with which type of central river?",
+     "points": 1,
+     "topic": "e",
+     "answerSource": "key",
+     "choices": [
+      "Young",
+      "Adolescent",
+      "Mature",
+      "Old"
+     ],
+     "answer": 3,
+     "explanation": "In the Davis cycle, old-age rivers have low gradients, wide floodplains and freely meandering channels whose cut-off loops form oxbow lakes."
+    },
+    {
+     "id": "q19",
+     "num": "19",
+     "type": "mc",
+     "prompt": "Which acid is primarily responsible for karst formation?",
+     "points": 1,
+     "topic": "g",
+     "answerSource": "corrected",
+     "choices": [
+      "Hydrochloric acid (HCl)",
+      "Sulfuric acid (H₂SO₄)",
+      "Nitric acid (HNO₃)",
+      "Carbonic acid (H₂CO₃)"
+     ],
+     "answer": 3,
+     "explanation": "Carbonic acid, formed when CO₂ from air and soil dissolves in water, dissolves limestone to form karst. The official key marked nitric acid (C), which is incorrect.",
+     "confidence": "high"
+    },
+    {
+     "id": "q20",
+     "num": "20",
+     "type": "mc",
+     "prompt": "Which of the following is not an example of an ecological benefit of tidal marshes?",
+     "points": 1,
+     "topic": "h",
+     "answerSource": "key",
+     "choices": [
+      "Sheltering migratory birds",
+      "Sustaining a vast array of plant life",
+      "Ensuring proper nutrient regulation in outflowing water",
+      "Serve as a sanctuary for juvenile fish, clams, and crabs"
+     ],
+     "answer": 1,
+     "explanation": "Tidal salt marshes are dominated by a few salt-tolerant grasses (e.g. Spartina), so they have low plant diversity, but they shelter birds, filter nutrients and serve as nurseries for fish and shellfish."
+    },
+    {
+     "id": "q21",
+     "num": "21",
+     "type": "mc",
+     "prompt": "Pocosins are examples of:",
+     "points": 1,
+     "topic": "h",
+     "answerSource": "key",
+     "choices": [
+      "Rheotropic environments",
+      "Minerotrophic environments",
+      "Ombrotrophic environments",
+      "Phreatotrophic environments"
+     ],
+     "answer": 2,
+     "explanation": "Pocosins are raised, shrub-covered peat bogs of the US southeastern coastal plain that are fed only by precipitation - ombrotrophic ('rain-fed')."
+    },
+    {
+     "id": "q22",
+     "num": "22",
+     "type": "mc",
+     "prompt": "A mountain is formed with alternating bands of weak and resistant bedrock. If a stream was found on this mountain, what drainage pattern would it most likely have?",
+     "points": 1,
+     "topic": "c",
+     "answerSource": "key",
+     "choices": [
+      "Conical",
+      "Radial",
+      "Dendritic",
+      "Trellis"
+     ],
+     "answer": 3,
+     "explanation": "Alternating bands of weak and resistant rock produce parallel ridges and valleys; streams follow the weak bands and join at right angles - trellis drainage."
+    }
+   ]
+  },
+  {
+   "title": "Karst diagram",
+   "questions": [
+    {
+     "id": "q23",
+     "num": "23",
+     "type": "mc",
+     "prompt": "What process is displayed in the diagram above?",
+     "points": 1,
+     "topic": "g",
+     "answerSource": "key",
+     "choices": [
+      "Cave formation",
+      "Groundwater entrapment",
+      "Caprock formation",
+      "Karst formation"
+     ],
+     "answer": 3,
+     "explanation": "The block diagram shows sinkholes, sinking streams, cave passages, karst windows and springs - the whole suite of karst landscape development.",
+     "figures": [
+      {
+       "page": 6,
+       "imgs": [
+        "p6i1"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "q24a",
+     "num": "24a",
+     "type": "short",
+     "prompt": "What is label 1 on the karst diagram?",
+     "points": 1,
+     "topic": "g",
+     "answerSource": "key",
+     "accept": [
+      "base-level spring",
+      "spring"
+     ],
+     "explanation": "Label 1 is where the base-level cave passage discharges into the valley stream - a base-level spring.",
+     "figures": [
+      {
+       "page": 6,
+       "imgs": [
+        "p6i1"
+       ]
+      }
+     ],
+     "context": "Label the karst diagram. Some words may not be used. Word bank: Protective caprock, water table, stalagmites, Karst window, vertical shaft, sinking stream, cave entrance, base-level spring, dry hole, Karst valley, base-level stream, stalactites, producing well"
+    },
+    {
+     "id": "q24b",
+     "num": "24b",
+     "type": "short",
+     "prompt": "What is label 2 on the karst diagram?",
+     "points": 1,
+     "topic": "g",
+     "answerSource": "key",
+     "accept": [
+      "base-level stream"
+     ],
+     "explanation": "Label 2 is the surface stream in the valley bottom that sets local base level for the cave system.",
+     "figures": [
+      {
+       "page": 6,
+       "imgs": [
+        "p6i1"
+       ]
+      }
+     ],
+     "context": "Label the karst diagram. Some words may not be used. Word bank: Protective caprock, water table, stalagmites, Karst window, vertical shaft, sinking stream, cave entrance, base-level spring, dry hole, Karst valley, base-level stream, stalactites, producing well"
+    },
+    {
+     "id": "q24c",
+     "num": "24c",
+     "type": "short",
+     "prompt": "What is label 3 on the karst diagram?",
+     "points": 1,
+     "topic": "g",
+     "answerSource": "key",
+     "accept": [
+      "vertical shaft",
+      "shaft"
+     ],
+     "explanation": "Label 3 points to the vertical conduit carrying water straight down from the surface to lower cave levels - a vertical shaft.",
+     "figures": [
+      {
+       "page": 6,
+       "imgs": [
+        "p6i1"
+       ]
+      }
+     ],
+     "context": "Label the karst diagram. Some words may not be used. Word bank: Protective caprock, water table, stalagmites, Karst window, vertical shaft, sinking stream, cave entrance, base-level spring, dry hole, Karst valley, base-level stream, stalactites, producing well"
+    },
+    {
+     "id": "q25a",
+     "num": "25a",
+     "type": "short",
+     "prompt": "What is label 4 on the karst diagram?",
+     "points": 1,
+     "topic": "g",
+     "answerSource": "key",
+     "accept": [
+      "protective caprock",
+      "caprock"
+     ],
+     "explanation": "Label 4 is the resistant (sandstone) layer capping the ridge, which protects the limestone beneath from dissolution.",
+     "figures": [
+      {
+       "page": 6,
+       "imgs": [
+        "p6i1"
+       ]
+      }
+     ],
+     "context": "Label the karst diagram. Some words may not be used. Word bank: Protective caprock, water table, stalagmites, Karst window, vertical shaft, sinking stream, cave entrance, base-level spring, dry hole, Karst valley, base-level stream, stalactites, producing well"
+    },
+    {
+     "id": "q25b",
+     "num": "25b",
+     "type": "short",
+     "prompt": "What is label 5 on the karst diagram?",
+     "points": 1,
+     "topic": "g",
+     "answerSource": "key",
+     "accept": [
+      "karst valley"
+     ],
+     "explanation": "Label 5 marks a karst valley - a large elongated depression formed by dissolution and collapse in the limestone.",
+     "figures": [
+      {
+       "page": 6,
+       "imgs": [
+        "p6i1"
+       ]
+      }
+     ],
+     "context": "Label the karst diagram. Some words may not be used. Word bank: Protective caprock, water table, stalagmites, Karst window, vertical shaft, sinking stream, cave entrance, base-level spring, dry hole, Karst valley, base-level stream, stalactites, producing well"
+    },
+    {
+     "id": "q25c",
+     "num": "25c",
+     "type": "short",
+     "prompt": "What is label 6 on the karst diagram?",
+     "points": 1,
+     "topic": "g",
+     "answerSource": "key",
+     "accept": [
+      "karst window"
+     ],
+     "explanation": "Label 6 is a large sinkhole whose floor exposes the underground cave stream - a karst window.",
+     "figures": [
+      {
+       "page": 6,
+       "imgs": [
+        "p6i1"
+       ]
+      }
+     ],
+     "context": "Label the karst diagram. Some words may not be used. Word bank: Protective caprock, water table, stalagmites, Karst window, vertical shaft, sinking stream, cave entrance, base-level spring, dry hole, Karst valley, base-level stream, stalactites, producing well"
+    },
+    {
+     "id": "q26a",
+     "num": "26a",
+     "type": "short",
+     "prompt": "What is label 7 on the karst diagram?",
+     "points": 1,
+     "topic": "g",
+     "answerSource": "key",
+     "accept": [
+      "cave entrance"
+     ],
+     "explanation": "Label 7 points to an opening from the surface into a cave passage - a cave entrance.",
+     "figures": [
+      {
+       "page": 6,
+       "imgs": [
+        "p6i1"
+       ]
+      }
+     ],
+     "context": "Label the karst diagram. Some words may not be used. Word bank: Protective caprock, water table, stalagmites, Karst window, vertical shaft, sinking stream, cave entrance, base-level spring, dry hole, Karst valley, base-level stream, stalactites, producing well"
+    },
+    {
+     "id": "q26b",
+     "num": "26b",
+     "type": "short",
+     "prompt": "What is label 8 on the karst diagram?",
+     "points": 1,
+     "topic": "g",
+     "answerSource": "key",
+     "accept": [
+      "sinking stream",
+      "losing stream",
+      "disappearing stream"
+     ],
+     "explanation": "Label 8 is a surface stream that disappears underground into the karst - a sinking stream.",
+     "figures": [
+      {
+       "page": 6,
+       "imgs": [
+        "p6i1"
+       ]
+      }
+     ],
+     "context": "Label the karst diagram. Some words may not be used. Word bank: Protective caprock, water table, stalagmites, Karst window, vertical shaft, sinking stream, cave entrance, base-level spring, dry hole, Karst valley, base-level stream, stalactites, producing well"
+    },
+    {
+     "id": "q26c",
+     "num": "26c",
+     "type": "short",
+     "prompt": "What is label 9 on the karst diagram?",
+     "points": 1,
+     "topic": "g",
+     "answerSource": "key",
+     "accept": [
+      "water table"
+     ],
+     "explanation": "Label 9 points to the dashed line marking the top of the saturated zone - the water table.",
+     "figures": [
+      {
+       "page": 6,
+       "imgs": [
+        "p6i1"
+       ]
+      }
+     ],
+     "context": "Label the karst diagram. Some words may not be used. Word bank: Protective caprock, water table, stalagmites, Karst window, vertical shaft, sinking stream, cave entrance, base-level spring, dry hole, Karst valley, base-level stream, stalactites, producing well"
+    },
+    {
+     "id": "q27a",
+     "num": "27a",
+     "type": "short",
+     "prompt": "What is label 10 on the karst diagram?",
+     "points": 1,
+     "topic": "g",
+     "answerSource": "key",
+     "accept": [
+      "producing well"
+     ],
+     "explanation": "Label 10 is a well that intersects a water-filled solution conduit, so it produces water.",
+     "figures": [
+      {
+       "page": 6,
+       "imgs": [
+        "p6i1"
+       ]
+      }
+     ],
+     "context": "Label the karst diagram. Some words may not be used. Word bank: Protective caprock, water table, stalagmites, Karst window, vertical shaft, sinking stream, cave entrance, base-level spring, dry hole, Karst valley, base-level stream, stalactites, producing well"
+    },
+    {
+     "id": "q27b",
+     "num": "27b",
+     "type": "short",
+     "prompt": "What is label 11 on the karst diagram?",
+     "points": 1,
+     "topic": "g",
+     "answerSource": "key",
+     "accept": [
+      "dry hole"
+     ],
+     "explanation": "Label 11 is a well that misses the water-bearing conduits in the tight limestone - a dry hole. In karst, well yield depends on hitting conduits.",
+     "figures": [
+      {
+       "page": 6,
+       "imgs": [
+        "p6i1"
+       ]
+      }
+     ],
+     "context": "Label the karst diagram. Some words may not be used. Word bank: Protective caprock, water table, stalagmites, Karst window, vertical shaft, sinking stream, cave entrance, base-level spring, dry hole, Karst valley, base-level stream, stalactites, producing well"
+    }
+   ]
+  },
+  {
+   "title": "Plate tectonics and the rock cycle",
+   "questions": [
+    {
+     "id": "q28",
+     "num": "28",
+     "type": "mc",
+     "prompt": "What process is displayed in the diagram above?",
+     "points": 1,
+     "topic": "i",
+     "answerSource": "key",
+     "choices": [
+      "Subduction",
+      "Orogenic belts",
+      "Obduction",
+      "Divergence"
+     ],
+     "answer": 0,
+     "explanation": "An oceanic plate descends beneath a continental plate at a trench, generating magma for a volcanic arc - an ocean-continent subduction zone.",
+     "figures": [
+      {
+       "page": 8,
+       "imgs": [
+        "p8i1"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "q29a",
+     "num": "29a",
+     "type": "mc",
+     "prompt": "What is label 1 on the subduction diagram?",
+     "points": 1,
+     "topic": "i",
+     "answerSource": "key",
+     "choices": [
+      "Accretionary wedge",
+      "Asthenosphere",
+      "Lithosphere",
+      "Forearc",
+      "Moho",
+      "Backarc",
+      "Trench",
+      "Oceanic crust",
+      "Continental crust",
+      "Volcanic arc",
+      "Mantle"
+     ],
+     "answer": 7,
+     "explanation": "Label 1 is the thin top layer of the subducting plate under the ocean - oceanic crust.",
+     "figures": [
+      {
+       "page": 8,
+       "imgs": [
+        "p8i1"
+       ]
+      }
+     ],
+     "context": "Label the subduction diagram. Some words may not be used. Word bank: Accretionary wedge, asthenosphere, lithosphere, forearc, moho, backarc, trench, oceanic crust, continental crust, volcanic arc, mantle"
+    },
+    {
+     "id": "q29b",
+     "num": "29b",
+     "type": "mc",
+     "prompt": "What is label 2 on the subduction diagram?",
+     "points": 1,
+     "topic": "i",
+     "answerSource": "key",
+     "choices": [
+      "Accretionary wedge",
+      "Asthenosphere",
+      "Lithosphere",
+      "Forearc",
+      "Moho",
+      "Backarc",
+      "Trench",
+      "Oceanic crust",
+      "Continental crust",
+      "Volcanic arc",
+      "Mantle"
+     ],
+     "answer": 2,
+     "explanation": "Label 2 (both plates) is the rigid outer layer - crust plus uppermost mantle - the lithosphere.",
+     "figures": [
+      {
+       "page": 8,
+       "imgs": [
+        "p8i1"
+       ]
+      }
+     ],
+     "context": "Label the subduction diagram. Some words may not be used. Word bank: Accretionary wedge, asthenosphere, lithosphere, forearc, moho, backarc, trench, oceanic crust, continental crust, volcanic arc, mantle"
+    },
+    {
+     "id": "q29c",
+     "num": "29c",
+     "type": "mc",
+     "prompt": "What is label 3 on the subduction diagram?",
+     "points": 1,
+     "topic": "i",
+     "answerSource": "key",
+     "choices": [
+      "Accretionary wedge",
+      "Asthenosphere",
+      "Lithosphere",
+      "Forearc",
+      "Moho",
+      "Backarc",
+      "Trench",
+      "Oceanic crust",
+      "Continental crust",
+      "Volcanic arc",
+      "Mantle"
+     ],
+     "answer": 1,
+     "explanation": "Label 3 is the weak, partially plastic mantle layer the plates ride on - the asthenosphere.",
+     "figures": [
+      {
+       "page": 8,
+       "imgs": [
+        "p8i1"
+       ]
+      }
+     ],
+     "context": "Label the subduction diagram. Some words may not be used. Word bank: Accretionary wedge, asthenosphere, lithosphere, forearc, moho, backarc, trench, oceanic crust, continental crust, volcanic arc, mantle"
+    },
+    {
+     "id": "q30a",
+     "num": "30a",
+     "type": "mc",
+     "prompt": "What is label 4 on the subduction diagram?",
+     "points": 1,
+     "topic": "i",
+     "answerSource": "key",
+     "choices": [
+      "Accretionary wedge",
+      "Asthenosphere",
+      "Lithosphere",
+      "Forearc",
+      "Moho",
+      "Backarc",
+      "Trench",
+      "Oceanic crust",
+      "Continental crust",
+      "Volcanic arc",
+      "Mantle"
+     ],
+     "answer": 6,
+     "explanation": "Label 4 marks the deep ocean trench where the oceanic plate bends down into the subduction zone.",
+     "figures": [
+      {
+       "page": 8,
+       "imgs": [
+        "p8i1"
+       ]
+      }
+     ],
+     "context": "Label the subduction diagram. Some words may not be used. Word bank: Accretionary wedge, asthenosphere, lithosphere, forearc, moho, backarc, trench, oceanic crust, continental crust, volcanic arc, mantle"
+    },
+    {
+     "id": "q30b",
+     "num": "30b",
+     "type": "mc",
+     "prompt": "What is label 5 on the subduction diagram?",
+     "points": 1,
+     "topic": "i",
+     "answerSource": "key",
+     "choices": [
+      "Accretionary wedge",
+      "Asthenosphere",
+      "Lithosphere",
+      "Forearc",
+      "Moho",
+      "Backarc",
+      "Trench",
+      "Oceanic crust",
+      "Continental crust",
+      "Volcanic arc",
+      "Mantle"
+     ],
+     "answer": 3,
+     "explanation": "Label 5 is the region between the trench and the volcanic arc - the forearc.",
+     "figures": [
+      {
+       "page": 8,
+       "imgs": [
+        "p8i1"
+       ]
+      }
+     ],
+     "context": "Label the subduction diagram. Some words may not be used. Word bank: Accretionary wedge, asthenosphere, lithosphere, forearc, moho, backarc, trench, oceanic crust, continental crust, volcanic arc, mantle"
+    },
+    {
+     "id": "q30c",
+     "num": "30c",
+     "type": "mc",
+     "prompt": "What is label 6 on the subduction diagram?",
+     "points": 1,
+     "topic": "i",
+     "answerSource": "key",
+     "choices": [
+      "Accretionary wedge",
+      "Asthenosphere",
+      "Lithosphere",
+      "Forearc",
+      "Moho",
+      "Backarc",
+      "Trench",
+      "Oceanic crust",
+      "Continental crust",
+      "Volcanic arc",
+      "Mantle"
+     ],
+     "answer": 0,
+     "explanation": "Label 6 is the wedge of sediment scraped off the down-going plate and piled against the overriding plate - the accretionary wedge.",
+     "figures": [
+      {
+       "page": 8,
+       "imgs": [
+        "p8i1"
+       ]
+      }
+     ],
+     "context": "Label the subduction diagram. Some words may not be used. Word bank: Accretionary wedge, asthenosphere, lithosphere, forearc, moho, backarc, trench, oceanic crust, continental crust, volcanic arc, mantle"
+    },
+    {
+     "id": "q31a",
+     "num": "31a",
+     "type": "mc",
+     "prompt": "What is label 7 on the subduction diagram?",
+     "points": 1,
+     "topic": "i",
+     "answerSource": "key",
+     "choices": [
+      "Accretionary wedge",
+      "Asthenosphere",
+      "Lithosphere",
+      "Forearc",
+      "Moho",
+      "Backarc",
+      "Trench",
+      "Oceanic crust",
+      "Continental crust",
+      "Volcanic arc",
+      "Mantle"
+     ],
+     "answer": 9,
+     "explanation": "Label 7 is the chain of volcanoes fed by magma from the subducting slab - the volcanic arc.",
+     "figures": [
+      {
+       "page": 8,
+       "imgs": [
+        "p8i1"
+       ]
+      }
+     ],
+     "context": "Label the subduction diagram. Some words may not be used. Word bank: Accretionary wedge, asthenosphere, lithosphere, forearc, moho, backarc, trench, oceanic crust, continental crust, volcanic arc, mantle"
+    },
+    {
+     "id": "q31b",
+     "num": "31b",
+     "type": "mc",
+     "prompt": "What is label 8 on the subduction diagram?",
+     "points": 1,
+     "topic": "i",
+     "answerSource": "key",
+     "choices": [
+      "Accretionary wedge",
+      "Asthenosphere",
+      "Lithosphere",
+      "Forearc",
+      "Moho",
+      "Backarc",
+      "Trench",
+      "Oceanic crust",
+      "Continental crust",
+      "Volcanic arc",
+      "Mantle"
+     ],
+     "answer": 5,
+     "explanation": "Label 8 is the region behind (landward of) the volcanic arc - the backarc.",
+     "figures": [
+      {
+       "page": 8,
+       "imgs": [
+        "p8i1"
+       ]
+      }
+     ],
+     "context": "Label the subduction diagram. Some words may not be used. Word bank: Accretionary wedge, asthenosphere, lithosphere, forearc, moho, backarc, trench, oceanic crust, continental crust, volcanic arc, mantle"
+    },
+    {
+     "id": "q31c",
+     "num": "31c",
+     "type": "mc",
+     "prompt": "What is label 9 on the subduction diagram?",
+     "points": 1,
+     "topic": "i",
+     "answerSource": "key",
+     "choices": [
+      "Accretionary wedge",
+      "Asthenosphere",
+      "Lithosphere",
+      "Forearc",
+      "Moho",
+      "Backarc",
+      "Trench",
+      "Oceanic crust",
+      "Continental crust",
+      "Volcanic arc",
+      "Mantle"
+     ],
+     "answer": 8,
+     "explanation": "Label 9 is the thick crust of the overriding plate - continental crust.",
+     "figures": [
+      {
+       "page": 8,
+       "imgs": [
+        "p8i1"
+       ]
+      }
+     ],
+     "context": "Label the subduction diagram. Some words may not be used. Word bank: Accretionary wedge, asthenosphere, lithosphere, forearc, moho, backarc, trench, oceanic crust, continental crust, volcanic arc, mantle"
+    },
+    {
+     "id": "q32",
+     "num": "32",
+     "type": "mc",
+     "prompt": "What is label 10 on the subduction diagram?",
+     "points": 1,
+     "topic": "i",
+     "answerSource": "key",
+     "choices": [
+      "Accretionary wedge",
+      "Asthenosphere",
+      "Lithosphere",
+      "Forearc",
+      "Moho",
+      "Backarc",
+      "Trench",
+      "Oceanic crust",
+      "Continental crust",
+      "Volcanic arc",
+      "Mantle"
+     ],
+     "answer": 4,
+     "explanation": "Label 10 marks the base of the continental crust, the crust-mantle boundary - the Moho (Mohorovičić discontinuity).",
+     "figures": [
+      {
+       "page": 8,
+       "imgs": [
+        "p8i1"
+       ]
+      }
+     ],
+     "context": "Label the subduction diagram. Some words may not be used. Word bank: Accretionary wedge, asthenosphere, lithosphere, forearc, moho, backarc, trench, oceanic crust, continental crust, volcanic arc, mantle"
+    },
+    {
+     "id": "q33",
+     "num": "33",
+     "type": "mc",
+     "prompt": "Which reservoir has the greatest residence time?",
+     "points": 1,
+     "topic": "a",
+     "answerSource": "key",
+     "choices": [
+      "Atmosphere",
+      "Lithosphere",
+      "Moho",
+      "Biosphere"
+     ],
+     "answer": 1,
+     "explanation": "Materials (water, carbon) stored in rocks of the lithosphere remain for millions of years, far longer than in the atmosphere (~9 days for water) or biosphere."
+    },
+    {
+     "id": "q34",
+     "num": "34",
+     "type": "mc",
+     "prompt": "What type of rock stands at the intersection of the two circuits of the Rock Cycle?",
+     "points": 1,
+     "topic": "i",
+     "answerSource": "key",
+     "choices": [
+      "Metamorphic",
+      "Sedimentary",
+      "Igneous",
+      "Primitive"
+     ],
+     "answer": 2,
+     "explanation": "Per the test key, igneous rock - formed from magma, the starting point from which both the surface (weathering-sedimentary) and deep (metamorphic) loops of the rock cycle begin."
+    }
+   ]
+  },
+  {
+   "title": "Focusing on Freshwater",
+   "questions": [
+    {
+     "id": "q35",
+     "num": "35",
+     "type": "mc",
+     "prompt": "Which of the following is not a function of a piezometric surface?",
+     "points": 1,
+     "topic": "g",
+     "answerSource": "key",
+     "choices": [
+      "Indicating direction of groundwater flow",
+      "Determine hydraulic gradients",
+      "Indicate the head of an aquifer",
+      "Reveal the maximum datum plane"
+     ],
+     "answer": 3,
+     "explanation": "A piezometric (potentiometric) surface maps hydraulic head, from which flow direction and gradients are found; it has nothing to do with a 'maximum datum plane'."
+    },
+    {
+     "id": "q36",
+     "num": "36",
+     "type": "mc",
+     "prompt": "What type of aquifer is represented by the diagram above?",
+     "points": 1,
+     "topic": "g",
+     "answerSource": "key",
+     "choices": [
+      "Confined",
+      "Unconfined",
+      "Perched",
+      "Leaky"
+     ],
+     "answer": 0,
+     "explanation": "Per the key: the diagram shows aquifers separated by confining layers, with deep flow paths taking centuries to millennia. (Note the uppermost layer, bounded by the water table, is itself unconfined.)",
+     "figures": [
+      {
+       "page": 10,
+       "imgs": [
+        "p10i1"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "q37",
+     "num": "37",
+     "type": "numeric",
+     "prompt": "What percentage of Earth's freshwater is available for animal and human use?",
+     "points": 1,
+     "topic": "a",
+     "answerSource": "key",
+     "value": 0.008,
+     "tol": 0.002,
+     "explanation": "Per the key ~0.008%: only a tiny fraction (commonly quoted ~0.007-0.01% of Earth's water) is in readily accessible lakes, rivers and shallow groundwater; most fresh water is locked in ice or deep groundwater.",
+     "unit": "%"
+    },
+    {
+     "id": "q38",
+     "num": "38",
+     "type": "numeric",
+     "prompt": "Freshwater is defined as having a concentration of less than how many ppt of dissolved salts? Ocean water contains ~35,000 ppm of dissolved salts.",
+     "points": 1,
+     "topic": "a",
+     "answerSource": "key",
+     "value": 1,
+     "tol": 1,
+     "explanation": "Freshwater has < 1 ppt (1,000 mg/L) dissolved salts (key accepts 1-2 ppt); seawater is ~35 ppt (35,000 ppm). Note the units: answer in ppt, not ppm.",
+     "unit": "ppt"
+    },
+    {
+     "id": "q39",
+     "num": "39",
+     "type": "free",
+     "prompt": "(1) Please list the three most abundant sources of freshwater on Earth.\n(2) Provide the relative percentages of Earth's total water supply that each source of freshwater supplies.",
+     "points": 6,
+     "topic": "a",
+     "answerSource": "key",
+     "rubric": [
+      {
+       "text": "Source 1: glaciers / ice caps / permanent snow",
+       "pts": 1
+      },
+      {
+       "text": "~1.7% of Earth's total water (key: 1.717%; USGS 1.74%)",
+       "pts": 1
+      },
+      {
+       "text": "Source 2: (fresh) groundwater",
+       "pts": 1
+      },
+      {
+       "text": "~0.75% of Earth's total water (key: 0.750%; USGS fresh groundwater 0.76%)",
+       "pts": 1
+      },
+      {
+       "text": "Source 3: ground ice / permafrost (frozen ground)",
+       "pts": 1
+      },
+      {
+       "text": "~0.02% of Earth's total water (key: 0.025%; USGS 0.022%)",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "1) Glaciers, ice caps and permanent snow - about 1.7% of all water on Earth. 2) Fresh groundwater - about 0.75%. 3) Ground ice and permafrost - about 0.02-0.025%. (Fresh lakes, ~0.007%, come next.)",
+     "explanation": "About 69% of fresh water is in ice and about 30% is groundwater; surface water is a tiny remainder."
+    }
+   ]
+  },
+  {
+   "title": "Studying Streams",
+   "questions": [
+    {
+     "id": "q40a",
+     "num": "40a",
+     "type": "numeric",
+     "prompt": "What is the sinuosity index of the stream? Please round your answer to the nearest thousandths.",
+     "points": 3,
+     "topic": "d",
+     "answerSource": "key",
+     "value": 3.16,
+     "tol": 0.005,
+     "explanation": "Sinuosity = channel length / straight-line distance = 768 / 243 = 3.160.",
+     "context": "Jeff takes a leisurely ride down a river on his brand new raft and records a total distance of 768 meters as he floats down. From Jeff's starting point, a bird flies in a straight line for 243 meters and ends up at the same place as Jeff."
+    },
+    {
+     "id": "q40b",
+     "num": "40b",
+     "type": "short",
+     "prompt": "How would you describe the stream (based on its sinuosity)?",
+     "points": 3,
+     "topic": "d",
+     "answerSource": "corrected",
+     "accept": [
+      "meandering",
+      "meandering stream",
+      "highly sinuous",
+      "tortuous"
+     ],
+     "explanation": "A sinuosity of 3.16 is far above the 1.5 threshold for meandering channels, so the stream is (strongly) meandering. The official key said 'braided (also accept anastomosing)', which is incorrect: braided channels have LOW sinuosity, and sinuosity alone identifies meandering.",
+     "confidence": "high",
+     "context": "Jeff takes a leisurely ride down a river on his brand new raft and records a total distance of 768 meters as he floats down. From Jeff's starting point, a bird flies in a straight line for 243 meters and ends up at the same place as Jeff."
+    },
+    {
+     "id": "q41",
+     "num": "41",
+     "type": "multi",
+     "prompt": "Manning's roughness coefficient is dependent on the following (select all that apply):",
+     "points": 6,
+     "topic": "f",
+     "answerSource": "key",
+     "choices": [
+      "Surface roughness",
+      "Depth",
+      "Vegetation",
+      "Stream capacity",
+      "Dissolved ions",
+      "Cross-section irregularities"
+     ],
+     "answers": [
+      0,
+      2,
+      5
+     ],
+     "explanation": "Manning's n reflects flow resistance from bed/bank roughness (grain size), vegetation and channel irregularities/obstructions. (Advanced texts note n can vary somewhat with stage, but the key does not count depth.)"
+    },
+    {
+     "id": "q42",
+     "num": "42",
+     "type": "short",
+     "prompt": "Jeff travels to the Nile river to test his brand new raft. According to the sinuosity index, how would you describe the river?",
+     "points": 3,
+     "topic": "d",
+     "answerSource": "key",
+     "accept": [
+      "meandering",
+      "meandering river"
+     ],
+     "explanation": "Per the key, the Nile is described as meandering (sinuosity > 1.5 in many reaches, e.g. the Blue Nile and the delta branches)."
+    }
+   ]
+  },
+  {
+   "title": "Groundwater & Aquifers",
+   "questions": [
+    {
+     "id": "q43",
+     "num": "43",
+     "type": "mc",
+     "prompt": "Which of the following is not a volatile organic compound (VOC)?",
+     "points": 1,
+     "topic": "j",
+     "answerSource": "key",
+     "choices": [
+      "Chloroform",
+      "Perchloroethylene (PCE)",
+      "Pentachlorophenol",
+      "Acetone"
+     ],
+     "answer": 2,
+     "explanation": "Pentachlorophenol (a wood preservative) has a very low vapor pressure and is classed as a semi-volatile organic compound; chloroform, PCE and acetone are VOCs."
+    },
+    {
+     "id": "q44",
+     "num": "44",
+     "type": "mc",
+     "prompt": "Which of the following remediation techniques does not address VOC accumulation?",
+     "points": 1,
+     "topic": "j",
+     "answerSource": "key",
+     "choices": [
+      "Permeable reactive barriers (PRB)",
+      "Air sparging",
+      "Air stripping",
+      "Chemical oxidation and reduction"
+     ],
+     "answer": 3,
+     "explanation": "Per the key: air sparging and air stripping volatilize VOCs out of water and PRBs (e.g. zero-valent iron) degrade chlorinated VOCs. Caution: in practice in-situ chemical oxidation is also used on VOCs, so this question is debatable."
+    },
+    {
+     "id": "q45",
+     "num": "45",
+     "type": "mc",
+     "prompt": "The largest aquifer in the United States is the Ogallala Aquifer, in what aquifer system is it part of?",
+     "points": 1,
+     "topic": "g",
+     "answerSource": "key",
+     "choices": [
+      "The High Plains",
+      "Central Valley",
+      "Columbian Plateau",
+      "Great Basin Carbonate"
+     ],
+     "answer": 0,
+     "explanation": "The Ogallala Formation makes up most of the High Plains aquifer system, underlying parts of eight states from South Dakota to Texas."
+    },
+    {
+     "id": "q46",
+     "num": "46",
+     "type": "mc",
+     "prompt": "What is the primary factor for determining the depth of a cone of depression?",
+     "points": 1,
+     "topic": "g",
+     "answerSource": "key",
+     "choices": [
+      "Proximity to bodies of water",
+      "Pumping rate",
+      "Well depth",
+      "Soil porosity"
+     ],
+     "answer": 1,
+     "explanation": "Drawdown (the depth of the cone of depression) is directly proportional to the pumping rate for a given aquifer (Thiem/Theis equations)."
+    },
+    {
+     "id": "q47a",
+     "num": "47a",
+     "type": "mc",
+     "prompt": "What is label 1 on the diagram?",
+     "points": 1,
+     "topic": "g",
+     "answerSource": "key",
+     "choices": [
+      "Unsaturated zone",
+      "Ground water",
+      "Saturated zone",
+      "Surface water",
+      "Water level",
+      "Water table",
+      "Peat zone",
+      "Intermediate zone",
+      "Capillary fringe",
+      "Soil zone",
+      "Underground water",
+      "Semi-permeable zone"
+     ],
+     "answer": 3,
+     "explanation": "Label 1 is the water in rivers and lakes at the land surface - surface water.",
+     "figures": [
+      {
+       "page": 13,
+       "imgs": [
+        "p13i1"
+       ]
+      }
+     ],
+     "context": "Label the diagram of subsurface water. Some words may not be used. Word bank: Unsaturated zone, ground water, saturated zone, surface water, water level, water table, peat zone, intermediate zone, capillary fringe, soil zone, underground water, semi-permeable zone"
+    },
+    {
+     "id": "q47b",
+     "num": "47b",
+     "type": "mc",
+     "prompt": "What is label 2 on the diagram?",
+     "points": 1,
+     "topic": "g",
+     "answerSource": "key",
+     "choices": [
+      "Unsaturated zone",
+      "Ground water",
+      "Saturated zone",
+      "Surface water",
+      "Water level",
+      "Water table",
+      "Peat zone",
+      "Intermediate zone",
+      "Capillary fringe",
+      "Soil zone",
+      "Underground water",
+      "Semi-permeable zone"
+     ],
+     "answer": 10,
+     "explanation": "Label 2 spans all water below the land surface (both unsaturated and saturated zones) - underground (subsurface) water.",
+     "figures": [
+      {
+       "page": 13,
+       "imgs": [
+        "p13i1"
+       ]
+      }
+     ],
+     "context": "Label the diagram of subsurface water. Some words may not be used. Word bank: Unsaturated zone, ground water, saturated zone, surface water, water level, water table, peat zone, intermediate zone, capillary fringe, soil zone, underground water, semi-permeable zone"
+    },
+    {
+     "id": "q47c",
+     "num": "47c",
+     "type": "mc",
+     "prompt": "What is label 3 on the diagram?",
+     "points": 1,
+     "topic": "g",
+     "answerSource": "key",
+     "choices": [
+      "Unsaturated zone",
+      "Ground water",
+      "Saturated zone",
+      "Surface water",
+      "Water level",
+      "Water table",
+      "Peat zone",
+      "Intermediate zone",
+      "Capillary fringe",
+      "Soil zone",
+      "Underground water",
+      "Semi-permeable zone"
+     ],
+     "answer": 0,
+     "explanation": "Label 3 is the upper part of the subsurface, where pores hold both air and water - the unsaturated zone.",
+     "figures": [
+      {
+       "page": 13,
+       "imgs": [
+        "p13i1"
+       ]
+      }
+     ],
+     "context": "Label the diagram of subsurface water. Some words may not be used. Word bank: Unsaturated zone, ground water, saturated zone, surface water, water level, water table, peat zone, intermediate zone, capillary fringe, soil zone, underground water, semi-permeable zone"
+    },
+    {
+     "id": "q48a",
+     "num": "48a",
+     "type": "mc",
+     "prompt": "What is label 4 on the diagram?",
+     "points": 1,
+     "topic": "g",
+     "answerSource": "key",
+     "choices": [
+      "Unsaturated zone",
+      "Ground water",
+      "Saturated zone",
+      "Surface water",
+      "Water level",
+      "Water table",
+      "Peat zone",
+      "Intermediate zone",
+      "Capillary fringe",
+      "Soil zone",
+      "Underground water",
+      "Semi-permeable zone"
+     ],
+     "answer": 2,
+     "explanation": "Label 4 is the zone below the water table where all pores are filled with water - the saturated zone.",
+     "figures": [
+      {
+       "page": 13,
+       "imgs": [
+        "p13i1"
+       ]
+      }
+     ],
+     "context": "Label the diagram of subsurface water. Some words may not be used. Word bank: Unsaturated zone, ground water, saturated zone, surface water, water level, water table, peat zone, intermediate zone, capillary fringe, soil zone, underground water, semi-permeable zone"
+    },
+    {
+     "id": "q48b",
+     "num": "48b",
+     "type": "mc",
+     "prompt": "What is label 5 on the diagram?",
+     "points": 1,
+     "topic": "g",
+     "answerSource": "key",
+     "choices": [
+      "Unsaturated zone",
+      "Ground water",
+      "Saturated zone",
+      "Surface water",
+      "Water level",
+      "Water table",
+      "Peat zone",
+      "Intermediate zone",
+      "Capillary fringe",
+      "Soil zone",
+      "Underground water",
+      "Semi-permeable zone"
+     ],
+     "answer": 7,
+     "explanation": "Label 5 is the part of the unsaturated zone between the root (soil) zone and the capillary fringe - the intermediate zone.",
+     "figures": [
+      {
+       "page": 13,
+       "imgs": [
+        "p13i1"
+       ]
+      }
+     ],
+     "context": "Label the diagram of subsurface water. Some words may not be used. Word bank: Unsaturated zone, ground water, saturated zone, surface water, water level, water table, peat zone, intermediate zone, capillary fringe, soil zone, underground water, semi-permeable zone"
+    },
+    {
+     "id": "q48c",
+     "num": "48c",
+     "type": "mc",
+     "prompt": "What is label 6 on the diagram?",
+     "points": 1,
+     "topic": "g",
+     "answerSource": "key",
+     "choices": [
+      "Unsaturated zone",
+      "Ground water",
+      "Saturated zone",
+      "Surface water",
+      "Water level",
+      "Water table",
+      "Peat zone",
+      "Intermediate zone",
+      "Capillary fringe",
+      "Soil zone",
+      "Underground water",
+      "Semi-permeable zone"
+     ],
+     "answer": 9,
+     "explanation": "Label 6 is the near-surface layer penetrated by plant roots - the soil (soil-water) zone.",
+     "figures": [
+      {
+       "page": 13,
+       "imgs": [
+        "p13i1"
+       ]
+      }
+     ],
+     "context": "Label the diagram of subsurface water. Some words may not be used. Word bank: Unsaturated zone, ground water, saturated zone, surface water, water level, water table, peat zone, intermediate zone, capillary fringe, soil zone, underground water, semi-permeable zone"
+    },
+    {
+     "id": "q49a",
+     "num": "49a",
+     "type": "mc",
+     "prompt": "What is label 7 on the diagram?",
+     "points": 1,
+     "topic": "g",
+     "answerSource": "key",
+     "choices": [
+      "Unsaturated zone",
+      "Ground water",
+      "Saturated zone",
+      "Surface water",
+      "Water level",
+      "Water table",
+      "Peat zone",
+      "Intermediate zone",
+      "Capillary fringe",
+      "Soil zone",
+      "Underground water",
+      "Semi-permeable zone"
+     ],
+     "answer": 4,
+     "explanation": "Label 7 shows the level at which water stands in the well - the water level, which in an unconfined aquifer equals the water table.",
+     "figures": [
+      {
+       "page": 13,
+       "imgs": [
+        "p13i1"
+       ]
+      }
+     ],
+     "context": "Label the diagram of subsurface water. Some words may not be used. Word bank: Unsaturated zone, ground water, saturated zone, surface water, water level, water table, peat zone, intermediate zone, capillary fringe, soil zone, underground water, semi-permeable zone"
+    },
+    {
+     "id": "q49b",
+     "num": "49b",
+     "type": "mc",
+     "prompt": "What is label 8 on the diagram?",
+     "points": 1,
+     "topic": "g",
+     "answerSource": "key",
+     "choices": [
+      "Unsaturated zone",
+      "Ground water",
+      "Saturated zone",
+      "Surface water",
+      "Water level",
+      "Water table",
+      "Peat zone",
+      "Intermediate zone",
+      "Capillary fringe",
+      "Soil zone",
+      "Underground water",
+      "Semi-permeable zone"
+     ],
+     "answer": 1,
+     "explanation": "Label 8 is the water in the saturated zone - ground water.",
+     "figures": [
+      {
+       "page": 13,
+       "imgs": [
+        "p13i1"
+       ]
+      }
+     ],
+     "context": "Label the diagram of subsurface water. Some words may not be used. Word bank: Unsaturated zone, ground water, saturated zone, surface water, water level, water table, peat zone, intermediate zone, capillary fringe, soil zone, underground water, semi-permeable zone"
+    },
+    {
+     "id": "q49c",
+     "num": "49c",
+     "type": "mc",
+     "prompt": "What is label 9 on the diagram?",
+     "points": 1,
+     "topic": "g",
+     "answerSource": "key",
+     "choices": [
+      "Unsaturated zone",
+      "Ground water",
+      "Saturated zone",
+      "Surface water",
+      "Water level",
+      "Water table",
+      "Peat zone",
+      "Intermediate zone",
+      "Capillary fringe",
+      "Soil zone",
+      "Underground water",
+      "Semi-permeable zone"
+     ],
+     "answer": 5,
+     "explanation": "Label 9 is the top of the saturated zone - the water table.",
+     "figures": [
+      {
+       "page": 13,
+       "imgs": [
+        "p13i1"
+       ]
+      }
+     ],
+     "context": "Label the diagram of subsurface water. Some words may not be used. Word bank: Unsaturated zone, ground water, saturated zone, surface water, water level, water table, peat zone, intermediate zone, capillary fringe, soil zone, underground water, semi-permeable zone"
+    },
+    {
+     "id": "q50",
+     "num": "50",
+     "type": "mc",
+     "prompt": "What is label 10 on the diagram?",
+     "points": 1,
+     "topic": "g",
+     "answerSource": "key",
+     "choices": [
+      "Unsaturated zone",
+      "Ground water",
+      "Saturated zone",
+      "Surface water",
+      "Water level",
+      "Water table",
+      "Peat zone",
+      "Intermediate zone",
+      "Capillary fringe",
+      "Soil zone",
+      "Underground water",
+      "Semi-permeable zone"
+     ],
+     "answer": 8,
+     "explanation": "Label 10 is the thin zone just above the water table where water is drawn up by capillarity - the capillary fringe.",
+     "figures": [
+      {
+       "page": 13,
+       "imgs": [
+        "p13i1"
+       ]
+      }
+     ],
+     "context": "Label the diagram of subsurface water. Some words may not be used. Word bank: Unsaturated zone, ground water, saturated zone, surface water, water level, water table, peat zone, intermediate zone, capillary fringe, soil zone, underground water, semi-permeable zone"
+    },
+    {
+     "id": "q51",
+     "num": "51",
+     "type": "free",
+     "prompt": "(1) Please distinguish between permeability and hydraulic conductivity.\n(2) Provide the formula for conversion from hydraulic conductivity and permeability.",
+     "points": 2,
+     "topic": "g",
+     "answerSource": "key",
+     "rubric": [
+      {
+       "text": "Permeability (intrinsic, k) is a property of the porous medium only (pore size/connectivity); hydraulic conductivity K also depends on the fluid (viscosity, density, temperature)",
+       "pts": 1
+      },
+      {
+       "text": "K = k·ρ·g / μ (equivalently k = K·μ / (ρ·g))",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "(1) Intrinsic permeability k is a property of the rock or sediment alone - the size, shape and connectedness of its pores. Hydraulic conductivity K describes how easily a particular fluid moves through it, so it also depends on the fluid's density and viscosity (and thus temperature). (2) K = kρg/μ, so k = Kμ/(ρg): multiply K by the fluid viscosity and divide by the fluid density and gravitational acceleration.",
+     "explanation": "k has units of area (m² or darcys) while K has units of velocity (m/s)."
+    },
+    {
+     "id": "q52",
+     "num": "52",
+     "type": "free",
+     "prompt": "Please describe three different approaches taken to estimate the hydraulic conductivity.",
+     "points": 3,
+     "topic": "g",
+     "answerSource": "key",
+     "rubric": [
+      {
+       "text": "Approach 1 described, e.g. laboratory permeameter (constant-/falling-head) tests on core samples",
+       "pts": 1
+      },
+      {
+       "text": "Approach 2 described, e.g. field pumping (aquifer) tests - pump a well at a known rate and record drawdown in observation wells; or slug/borehole tests in situ",
+       "pts": 1
+      },
+      {
+       "text": "Approach 3 described, e.g. empirical grain-size correlations (Hazen, Beyer) or visual classification of soil type compared with published values",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Laboratory tests: constant-head or falling-head permeameter tests on core samples. Pumping tests: controlled pumping of a well at a known rate while recording drawdown in observation wells, analyzed with Theis/Thiem. Borehole (slug) tests: in-situ tests in drilled boreholes. Particle-size correlations: empirical formulas (Hazen, Beyer) relating grain-size distribution to K. Visual tests: identifying soil type and grading and using published values.",
+     "explanation": "Any three distinct methods earn credit."
+    },
+    {
+     "id": "q53",
+     "num": "53",
+     "type": "free",
+     "prompt": "Please describe the Primary (Natural), Secondary, and Tertiary types of groundwater salinity.",
+     "points": 6,
+     "topic": "j",
+     "answerSource": "key",
+     "rubric": [
+      {
+       "text": "Primary (natural): salt from natural sources - dissolution of soluble minerals in rock/contact with saline bedrock, or long-term accumulation of salts from rainfall/sea spray",
+       "pts": 2
+      },
+      {
+       "text": "Secondary (dryland): clearing of native vegetation raises water tables, bringing stored salt up to the surface and root zone",
+       "pts": 2
+      },
+      {
+       "text": "Tertiary (irrigation): repeated irrigation - water evaporates and leaves salts that accumulate over time and leach into groundwater",
+       "pts": 2
+      }
+     ],
+     "modelAnswer": "Primary (natural) salinity results from natural processes - groundwater in contact with bedrock containing highly soluble minerals, or salts deposited by rainfall accumulating over long periods. Secondary (dryland) salinity occurs when clearing of deep-rooted vegetation causes water tables to rise, bringing salt to the surface and root zone. Tertiary (irrigation) salinity occurs when repeated irrigation adds water that evaporates, leaving salt that accumulates over time and leaches into the ground.",
+     "explanation": "Key grading: 2 points for each type, all or nothing."
+    },
+    {
+     "id": "q54",
+     "num": "54",
+     "type": "free",
+     "prompt": "Please describe the process by which surface water becomes groundwater.",
+     "points": 3,
+     "topic": "a",
+     "answerSource": "key",
+     "rubric": [
+      {
+       "text": "Precipitation brings water to the land surface",
+       "pts": 1
+      },
+      {
+       "text": "Infiltration - water soaks into the soil surface",
+       "pts": 1
+      },
+      {
+       "text": "Percolation - water moves downward through the unsaturated zone to reach the water table (recharge)",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Precipitation falls from the atmosphere to the ground; infiltration lets water enter the soil surface; percolation then carries it downward through the unsaturated zone until it reaches the water table and recharges the groundwater.",
+     "explanation": "Key: look for the words precipitation, infiltration and percolation, 1 pt each."
+    },
+    {
+     "id": "q55",
+     "num": "55",
+     "type": "free",
+     "prompt": "(1) Please describe the significance of a confining layer.\n(2) Provide two geological materials that can make up a confining layer.",
+     "points": 3,
+     "topic": "g",
+     "answerSource": "key",
+     "rubric": [
+      {
+       "text": "A confining layer has very low permeability and restricts water flow into/out of the adjacent aquifer, so the aquifer beneath is confined/pressurized (and protected from surface contamination)",
+       "pts": 1
+      },
+      {
+       "text": "First low-permeability material, e.g. clay",
+       "pts": 1
+      },
+      {
+       "text": "Second low-permeability material, e.g. shale, mudstone, siltstone, or unfractured crystalline rock",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "(1) A confining layer (aquitard/aquiclude) is a low-permeability layer adjacent to an aquifer that does not allow significant water flow; it confines the aquifer, keeping its water under pressure (artesian conditions) and isolating it from the surface. (2) Clay, shale, mudstone, siltstone, or unfractured igneous/metamorphic rock.",
+     "explanation": "Fine-grained or unfractured materials have tiny or unconnected pores, so they transmit very little water."
+    },
+    {
+     "id": "q56",
+     "num": "56",
+     "type": "free",
+     "prompt": "What is the significance of the Beyer formula?",
+     "points": 1,
+     "topic": "g",
+     "answerSource": "key",
+     "rubric": [
+      {
+       "text": "It estimates hydraulic conductivity (K) from a sediment's grain-size distribution (d10 and uniformity coefficient)",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "The Beyer formula is an empirical equation that estimates the hydraulic conductivity of granular sediments from their grain-size distribution (effective grain size d10 and uniformity coefficient d60/d10).",
+     "explanation": "Like the Hazen formula, it is a particle-size correlation method for estimating K."
+    },
+    {
+     "id": "q57a",
+     "num": "57a",
+     "type": "mc",
+     "prompt": "Which sand layer will have the greatest void fraction?",
+     "points": 1,
+     "topic": "g",
+     "answerSource": "key",
+     "choices": [
+      "Ooid sand (Joulter Cays, The Bahamas)",
+      "Coral sand (Aruba)"
+     ],
+     "answer": 0,
+     "explanation": "The ooid sand is well sorted with uniform, well-rounded grains, leaving large open pores; the coral sand is poorly sorted and angular, so small grains fill the gaps and lower porosity.",
+     "figures": [
+      {
+       "page": 15,
+       "imgs": [
+        "p15i1"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "q57b",
+     "num": "57b",
+     "type": "free",
+     "prompt": "How do you calculate the porosity for a rock sample?",
+     "points": 1,
+     "topic": "g",
+     "answerSource": "key",
+     "rubric": [
+      {
+       "text": "Porosity = volume of voids (pore volume) / total volume of the sample (often × 100%)",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Porosity n = V(voids) / V(total), usually expressed as a percentage.",
+     "explanation": "Porosity is the fraction of the total volume that is open space."
+    },
+    {
+     "id": "q58",
+     "num": "58",
+     "type": "free",
+     "prompt": "(1) How does porosity vary from permeability?\n(2) Can a substance be both porous and non-permeable? Explain your answer.",
+     "points": 3,
+     "topic": "g",
+     "answerSource": "key",
+     "rubric": [
+      {
+       "text": "Porosity = the proportion of void (pore) space in a material; permeability = its ability to transmit fluids",
+       "pts": 1
+      },
+      {
+       "text": "Yes",
+       "pts": 1
+      },
+      {
+       "text": "Explanation: if pores are not interconnected (or are extremely small, e.g. clay), water cannot flow through even though porosity is high",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "(1) Porosity is the measure of the void space in a substance (pore volume / total volume), whereas permeability is a measure of its ability to transmit fluids, which depends on how large and well connected the pores are. (2) Yes - if the pores are not connected (e.g. pumice, vesicular basalt) or are extremely small (clay has high porosity but very low permeability), the material can be porous but non-permeable.",
+     "explanation": "Key grading: 1 pt for the comparison, 1 for 'yes', 1 for a proper explanation."
+    }
+   ]
+  },
+  {
+   "title": "General Questions",
+   "questions": [
+    {
+     "id": "q59a",
+     "num": "59a",
+     "type": "free",
+     "prompt": "Compare the oceanic crust with the continental crust.",
+     "points": 1,
+     "topic": "i",
+     "answerSource": "key",
+     "rubric": [
+      {
+       "text": "Oceanic crust is thinner (~5-10 km) and denser; continental crust is thicker (~30-70 km), less dense and makes up most of the crust's volume",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Oceanic crust is much thinner (about 5-10 km) and denser (mafic, ~3.0 g/cm³) than continental crust, which is thicker (about 30-70 km), less dense (felsic, ~2.7 g/cm³), older, and makes up roughly 70% of the crust's volume.",
+     "explanation": "Density difference is why oceanic crust subducts beneath continental crust."
+    },
+    {
+     "id": "q59b",
+     "num": "59b",
+     "type": "mc",
+     "prompt": "In which crust would one find granite?",
+     "points": 1,
+     "topic": "i",
+     "answerSource": "key",
+     "choices": [
+      "Oceanic crust",
+      "Continental crust"
+     ],
+     "answer": 1,
+     "explanation": "Granite is a felsic rock characteristic of the continental crust."
+    },
+    {
+     "id": "q59c",
+     "num": "59c",
+     "type": "mc",
+     "prompt": "In which crust would one find basalt?",
+     "points": 1,
+     "topic": "i",
+     "answerSource": "key",
+     "choices": [
+      "Oceanic crust",
+      "Continental crust"
+     ],
+     "answer": 0,
+     "explanation": "Basalt (and gabbro) is the mafic rock that makes up oceanic crust."
+    },
+    {
+     "id": "q60a",
+     "num": "60a",
+     "type": "short",
+     "prompt": "What is the first (top, most surface-level) layer?",
+     "points": 1,
+     "topic": "h",
+     "answerSource": "key",
+     "accept": [
+      "epilimnion"
+     ],
+     "explanation": "The epilimnion is the warm, well-mixed surface layer.",
+     "context": "Please list the three main layers in lake thermal stratification, in order from most surface-level to most deep."
+    },
+    {
+     "id": "q60b",
+     "num": "60b",
+     "type": "short",
+     "prompt": "What is the second (middle) layer?",
+     "points": 1,
+     "topic": "h",
+     "answerSource": "key",
+     "accept": [
+      "metalimnion",
+      "thermocline"
+     ],
+     "explanation": "The metalimnion is the middle layer of rapid temperature change, containing the thermocline.",
+     "context": "Please list the three main layers in lake thermal stratification, in order from most surface-level to most deep."
+    },
+    {
+     "id": "q60c",
+     "num": "60c",
+     "type": "short",
+     "prompt": "What is the third (deepest) layer?",
+     "points": 1,
+     "topic": "h",
+     "answerSource": "key",
+     "accept": [
+      "hypolimnion"
+     ],
+     "explanation": "The hypolimnion is the cold, dense bottom layer, isolated from the atmosphere during stratification.",
+     "context": "Please list the three main layers in lake thermal stratification, in order from most surface-level to most deep."
+    },
+    {
+     "id": "q61",
+     "num": "61",
+     "type": "free",
+     "prompt": "Please provide the three major ways oxygen can enter a lake.",
+     "points": 3,
+     "topic": "h",
+     "answerSource": "key",
+     "rubric": [
+      {
+       "text": "Diffusion from the atmosphere at the surface (enhanced by wind/wave mixing)",
+       "pts": 1
+      },
+      {
+       "text": "Photosynthesis by aquatic plants and algae",
+       "pts": 1
+      },
+      {
+       "text": "Inflow of oxygenated water from rivers and streams",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Atmospheric diffusion across the lake surface (aided by wind mixing), photosynthesis by aquatic plants and algae, and inflowing rivers and streams bringing oxygenated water.",
+     "explanation": "These are the three sources the key lists."
+    },
+    {
+     "id": "q62",
+     "num": "62",
+     "type": "free",
+     "prompt": "Please define a moraine.",
+     "points": 1,
+     "topic": "e",
+     "answerSource": "key",
+     "rubric": [
+      {
+       "text": "Unsorted material (till - soil and rock) deposited/left behind by a glacier",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "A moraine is an accumulation of unsorted glacial debris (till - soil, sand and rock) that was carried and then deposited by a glacier, e.g. at its end (terminal) or sides (lateral).",
+     "explanation": "Moraines are made of till and often dam glacial lakes."
+    }
+   ]
+  },
+  {
+   "title": "Tie-Breaker",
+   "questions": [
+    {
+     "id": "q63a",
+     "num": "63a",
+     "type": "short",
+     "prompt": "What belongs in box 1?",
+     "points": 1,
+     "topic": "g",
+     "answerSource": "key",
+     "accept": [
+      "unfractured"
+     ],
+     "explanation": "Box 1 is at the low-K (left) end of IGNEOUS AND METAMORPHIC ROCKS, opposite 'Fractured' - unfractured.",
+     "figures": [
+      {
+       "page": 17,
+       "imgs": [
+        "p17i1"
+       ]
+      }
+     ],
+     "context": "Tie-Breaker: Please complete the diagram displaying the hydraulic conductivity of rocks (no word bank). Each box labels a sub-category of the rock type above it."
+    },
+    {
+     "id": "q63b",
+     "num": "63b",
+     "type": "short",
+     "prompt": "What belongs in box 2?",
+     "points": 1,
+     "topic": "g",
+     "answerSource": "key",
+     "accept": [
+      "unfractured"
+     ],
+     "explanation": "Box 2 is at the low-K end of SHALE, opposite 'Fractured' - unfractured.",
+     "figures": [
+      {
+       "page": 17,
+       "imgs": [
+        "p17i1"
+       ]
+      }
+     ],
+     "context": "Tie-Breaker: Please complete the diagram displaying the hydraulic conductivity of rocks (no word bank). Each box labels a sub-category of the rock type above it."
+    },
+    {
+     "id": "q63c",
+     "num": "63c",
+     "type": "short",
+     "prompt": "What belongs in box 3?",
+     "points": 1,
+     "topic": "g",
+     "answerSource": "key",
+     "accept": [
+      "lava flow",
+      "lava flows"
+     ],
+     "explanation": "Box 3 is at the high-K (right) end of BASALT, beyond 'Fractured' - lava flow (with rubbly flow tops and lava tubes).",
+     "figures": [
+      {
+       "page": 17,
+       "imgs": [
+        "p17i1"
+       ]
+      }
+     ],
+     "context": "Tie-Breaker: Please complete the diagram displaying the hydraulic conductivity of rocks (no word bank). Each box labels a sub-category of the rock type above it."
+    },
+    {
+     "id": "q63d",
+     "num": "63d",
+     "type": "short",
+     "prompt": "What belongs in box 4?",
+     "points": 1,
+     "topic": "g",
+     "answerSource": "corrected",
+     "accept": [
+      "semiconsolidated",
+      "semi-consolidated"
+     ],
+     "explanation": "Box 4 is at the high-K (right) end of SANDSTONE, to the right of 'Fractured'. In Heath's USGS chart (WSP 2220) this is 'Semiconsolidated' sandstone. The official key said 'Unfractured', which would plot at the LOW-K end, not to the right of fractured.",
+     "confidence": "medium",
+     "figures": [
+      {
+       "page": 17,
+       "imgs": [
+        "p17i1"
+       ]
+      }
+     ],
+     "context": "Tie-Breaker: Please complete the diagram displaying the hydraulic conductivity of rocks (no word bank). Each box labels a sub-category of the rock type above it."
+    },
+    {
+     "id": "q63e",
+     "num": "63e",
+     "type": "short",
+     "prompt": "What belongs in box 5?",
+     "points": 1,
+     "topic": "g",
+     "answerSource": "key",
+     "accept": [
+      "cavernous"
+     ],
+     "explanation": "Box 5 is at the high-K end of CARBONATE ROCKS, beyond 'Fractured' - cavernous limestone.",
+     "figures": [
+      {
+       "page": 17,
+       "imgs": [
+        "p17i1"
+       ]
+      }
+     ],
+     "context": "Tie-Breaker: Please complete the diagram displaying the hydraulic conductivity of rocks (no word bank). Each box labels a sub-category of the rock type above it."
+    },
+    {
+     "id": "q63f",
+     "num": "63f",
+     "type": "short",
+     "prompt": "What belongs in box 6?",
+     "points": 1,
+     "topic": "g",
+     "answerSource": "key",
+     "accept": [
+      "gravel"
+     ],
+     "explanation": "Box 6 is the material with the highest K, coarser than coarse clean sand - gravel.",
+     "figures": [
+      {
+       "page": 17,
+       "imgs": [
+        "p17i1"
+       ]
+      }
+     ],
+     "context": "Tie-Breaker: Please complete the diagram displaying the hydraulic conductivity of rocks (no word bank). Each box labels a sub-category of the rock type above it."
+    }
+   ]
+  }
+ ]
+}

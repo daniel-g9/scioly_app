@@ -1,0 +1,797 @@
+{
+  "id": "cornell22",
+  "title": "Cornell Invitational 2022",
+  "tournament": "Cornell Invitational",
+  "year": 2022,
+  "division": "C",
+  "timeLimit": 50,
+  "officialKey": false,
+  "notes": "No answer key was available, so every answer was worked out independently. The separate image sheet (Images A-F: stream map, Salmon Creek photos and map, water-table map, island cross-section) is not in the file. Questions that cannot be answered without those images were skipped. A few that can be answered from general principles were kept, and their prompts say the image is unavailable.",
+  "skipped": [
+    {"num": "1.22", "reason": "Needs Image A (four streams emptying into a sea), which is missing from the file"},
+    {"num": "2.6", "reason": "Needs Image C (points 1 and 2 on Salmon Creek), which is missing"},
+    {"num": "2.7", "reason": "Needs Image C, which is missing"},
+    {"num": "2.8", "reason": "Which point is which feature depends on Image C, which is missing"},
+    {"num": "2.9", "reason": "Needs Image D (map of wetlands A and B), which is missing"},
+    {"num": "2.10", "reason": "Classifying wetlands A and B needs Image D, which is missing"},
+    {"num": "2.11", "reason": "Needs Image D contour lines, which are missing"},
+    {"num": "2.12", "reason": "Answer is a wetland letter on Image D, which is missing"},
+    {"num": "2.13", "reason": "Hydrograph points 1 and 2 are on Image D, which is missing"},
+    {"num": "6.3b", "reason": "Comparing heights h_S and h_T needs the Image E contour map, which is missing"},
+    {"num": "6.4", "reason": "Curves 1-3 are drawn only on Image F, which is missing"},
+    {"num": "6.6", "reason": "Answer choices refer to the 'purple region' of Image F, which is missing"}
+  ],
+  "sections": [
+    {
+      "title": "Section 1 - Multiple Choice",
+      "questions": [
+        {
+          "id": "s1q1", "num": "1.1", "type": "mc",
+          "prompt": "An artificial channel with original flow velocity v is redesigned such that the width is increased by 20%. Assuming that discharge is constant, what is most nearly the new flow velocity?",
+          "choices": ["1.20v", "1.13v", "v", "0.83v", "0.80v"],
+          "answer": 3, "points": 1, "topic": "f", "answerSource": "claude", "confidence": "high",
+          "explanation": "Q = w·d·v is constant. With depth unchanged, v_new = v / 1.2 = 0.833v."
+        },
+        {
+          "id": "s1q2", "num": "1.2", "type": "mc",
+          "prompt": "As a stream slows down, what is the first and second type of load to be deposited, in order?\nX. Suspended load\nY. Dissolved load\nZ. Bed load",
+          "choices": ["X then Y", "X then Z", "Y then X", "Y then Z", "Z then X", "Z then Y"],
+          "answer": 4, "points": 1, "topic": "d", "answerSource": "claude", "confidence": "high",
+          "explanation": "The coarsest bed load drops out first as velocity falls, then the suspended load settles. Dissolved load is not deposited by slowing flow; it stays in solution until chemical precipitation."
+        },
+        {
+          "id": "s1q3", "num": "1.3", "type": "mc",
+          "prompt": "At a certain point in a stream, the Strahler stream order is 2. How many tributaries upstream have fed into this point?",
+          "choices": ["Exactly 2", "At least 2", "At most 2", "At least 3", "At most 3", "Not enough information"],
+          "answer": 1, "points": 1, "topic": "c", "answerSource": "claude", "confidence": "medium",
+          "explanation": "A 2nd-order segment begins where two 1st-order streams join. Additional 1st-order tributaries can join later without raising the order, so there are at least 2 but possibly more."
+        },
+        {
+          "id": "s1q4", "num": "1.4", "type": "mc",
+          "prompt": "A narrow stream with fast moving waters likely has",
+          "choices": ["high capacity and competence", "low capacity and competence", "high capacity but low competence", "high competence but low capacity"],
+          "answer": 3, "points": 1, "topic": "d", "answerSource": "claude", "confidence": "medium",
+          "explanation": "Competence (largest grain moved) depends on velocity, so fast water gives high competence. Capacity (total load) depends mainly on discharge, which is small for a narrow stream."
+        },
+        {
+          "id": "s1q5", "num": "1.5", "type": "mc",
+          "prompt": "Given that C is Chezy's coefficient and n is Manning's roughness coefficient, C is proportional to",
+          "choices": ["n", "n²", "√n", "−n", "1/n"],
+          "answer": 4, "points": 1, "topic": "f", "answerSource": "claude", "confidence": "high",
+          "explanation": "Equating the Chezy and Manning equations gives C = R^(1/6)/n (SI), so C is inversely proportional to n. (The fourth choice is garbled in the source file and may not read exactly '−n'.)"
+        },
+        {
+          "id": "s1q6", "num": "1.6", "type": "mc",
+          "prompt": "In which of these environments would you be most likely to find smooth, rounded pebbles?",
+          "choices": ["Near the headwaters of a stream", "In the middle of a large, calm lake", "At the riverbank of a stream near the sea", "Both (a) and (b)", "Both (a) and (c)", "Both (b) and (c)"],
+          "answer": 2, "points": 1, "topic": "d", "answerSource": "claude", "confidence": "high",
+          "explanation": "Pebbles are rounded by abrasion during long-distance transport, so they are found far downstream. Headwater clasts are angular, and the middle of a calm lake receives only fine mud, not pebbles."
+        },
+        {
+          "id": "s1q7", "num": "1.7", "type": "mc",
+          "prompt": "Fog forming over a warm lake on a cold day is due to",
+          "choices": ["Evaporation", "Condensation", "Precipitation", "Sublimation", "Deposition"],
+          "answer": 1, "points": 1, "topic": "a", "answerSource": "claude", "confidence": "low",
+          "explanation": "This is steam (evaporation) fog. Warm lake water evaporates into the cold air, which is quickly saturated, and the vapor condenses into visible droplets. The fog itself is condensation, though evaporation supplies the moisture. The key may have intended 'evaporation', since this fog type is also called evaporation fog."
+        },
+        {
+          "id": "s1q8", "num": "1.8", "type": "mc",
+          "prompt": "A scientist is modeling the flow of a slow-moving straight stream, assuming the flow is laminar throughout. Where, if any, does this assumption more accurately model real-world conditions?",
+          "choices": ["Near the center of the stream", "Near the bottom and sides of the stream", "Both (a) and (b) (assumption is equally valid)", "Neither; slow-moving streams usually have turbulent flow throughout"],
+          "answer": 1, "points": 1, "topic": "f", "answerSource": "claude", "confidence": "medium",
+          "explanation": "Natural streams are mostly turbulent, but a thin laminar (viscous) sublayer exists next to the bed and banks where velocity approaches zero and viscous forces dominate."
+        },
+        {
+          "id": "s1q9", "num": "1.9", "type": "mc",
+          "prompt": "Considering the global water budget, if P is precipitation, E is evapotranspiration, and R is runoff, which of these is true for land regions overall?",
+          "choices": ["P > E > R", "P > R > E", "E > P > R", "E > R > P", "R > E > P", "R > P > E"],
+          "answer": 0, "points": 1, "topic": "a", "answerSource": "claude", "confidence": "high",
+          "explanation": "Over land, precipitation (about 110-120 thousand km³/yr) exceeds evapotranspiration (about 70 thousand km³/yr), and the remainder (about 40 thousand km³/yr) runs off to the oceans, so P > E > R."
+        },
+        {
+          "id": "s1q10", "num": "1.10", "type": "mc",
+          "context": "Sample | Porosity | Permeability (cm²)\nA | 0.05 | 10⁻¹¹\nB | 0.25 | 10⁻¹¹\nC | 0.05 | 10⁻⁶\nD | 0.25 | 10⁻⁶",
+          "prompt": "Which sample was most likely collected from a karstic region?",
+          "choices": ["A", "B", "C", "D"],
+          "answer": 2, "points": 1, "topic": "g", "answerSource": "claude", "confidence": "medium",
+          "explanation": "Karst limestone typically has low matrix porosity but very high permeability, because flow is concentrated in a few large solution conduits and fractures."
+        },
+        {
+          "id": "s1q11", "num": "1.11", "type": "mc",
+          "context": "Sample | Porosity | Permeability (cm²)\nA | 0.05 | 10⁻¹¹\nB | 0.25 | 10⁻¹¹\nC | 0.05 | 10⁻⁶\nD | 0.25 | 10⁻⁶",
+          "prompt": "An aquifer that has the same composition as which of the above samples would be the most productive?",
+          "choices": ["A", "B", "C", "D"],
+          "answer": 3, "points": 1, "topic": "g", "answerSource": "claude", "confidence": "high",
+          "explanation": "The most productive aquifer both stores a lot of water (high porosity) and transmits it easily (high permeability). Sample D has both."
+        },
+        {
+          "id": "s1q12", "num": "1.12", "type": "mc",
+          "prompt": "[TB4] Suppose you see the following symbol on a USGS topographic map exactly as shown (assume top of the map is north). Which of these can be reasonably inferred from the above?\nI. This stream flows from west to east\nII. At the eastern end of the symbol, the water table is more steeply sloped than the land surface\nIII. This stream flows intermittently",
+          "choices": ["I, only", "III, only", "I and II, only", "I and III, only", "II and III, only", "I, II, and III"],
+          "answer": 2, "points": 1, "topic": "k", "answerSource": "claude", "confidence": "low",
+          "figures": [{"media": "image6.jpg"}],
+          "explanation": "The solid blue line is the USGS symbol for a perennial stream (intermittent streams are dash-dot), so III is false. Every choice without III includes I, so the intended reading is a stream flowing west to east that splits into distributaries at its east end and dies out there. A stream ends that way where the water table drops away below the land surface faster than the land slopes, so it becomes losing, which makes II true. This is an interpretation of an ambiguous tiebreaker."
+        },
+        {
+          "id": "s1q13", "num": "1.13", "type": "mc",
+          "prompt": "A sample of sediment transported over a long distance has a nearly uniform grain size. Which of these best describes the sediment?",
+          "choices": ["Angular and well sorted", "Angular and poorly sorted", "Rounded and well sorted", "Rounded and poorly sorted"],
+          "answer": 2, "points": 1, "topic": "d", "answerSource": "claude", "confidence": "high",
+          "explanation": "Long transport rounds grains by abrasion, and a uniform grain size is the definition of well sorted."
+        },
+        {
+          "id": "s1q14", "num": "1.14", "type": "mc",
+          "prompt": "Which of these is/are true about acid mine drainage (AMD)?\nI. AMD often decreases the pH of the waters it contaminates\nII. AMD contains heavy metals\nIII. AMD contains organic pollutants and phosphates",
+          "choices": ["I, only", "II, only", "III, only", "I and II, only", "I and III, only", "II and III, only"],
+          "answer": 3, "points": 1, "topic": "j", "answerSource": "claude", "confidence": "high",
+          "explanation": "Oxidation of sulfide minerals (pyrite) makes sulfuric acid, which lowers pH and leaches heavy metals (Fe, Mn, Al, Cu, Zn, Pb...). Organic pollutants and phosphates are typical of sewage or agriculture, not AMD."
+        },
+        {
+          "id": "s1q15", "num": "1.15", "type": "mc",
+          "prompt": "Which of these, if any, is/are favorable to delta growth?",
+          "choices": ["Construction of a flood-control dam upstream", "A shift from a tide-dominated to river-dominated environment", "Both (a) and (b)", "None of the above"],
+          "answer": 1, "points": 1, "topic": "e", "answerSource": "claude", "confidence": "medium",
+          "explanation": "Dams trap sediment, starving deltas and causing them to shrink. When river processes dominate over tides, sediment is deposited faster than marine processes remove it, so the delta progrades."
+        },
+        {
+          "id": "s1q16", "num": "1.16", "type": "mc",
+          "prompt": "[TB8] Which of these, if any, is/are true about pingos?\n(a) A warming Arctic would favor more hydraulic pingos than hydrostatic pingos\n(b) Lakes can form as a result of pingo rupture",
+          "choices": ["A warming Arctic would favor more hydraulic pingos than hydrostatic pingos", "Lakes can form as a result of pingo rupture", "Both (a) and (b)", "None of the above"],
+          "answer": 2, "points": 1, "topic": "g", "answerSource": "claude", "confidence": "medium",
+          "explanation": "Hydraulic (open-system) pingos form in discontinuous permafrost, where groundwater can flow through unfrozen zones. Warming converts continuous permafrost to discontinuous, favoring them over hydrostatic (closed-system) pingos. When a pingo's ice core is exposed and melts, the collapsed crater fills with water to form a pond or lake (pingo scar)."
+        },
+        {
+          "id": "s1q17", "num": "1.17", "type": "mc",
+          "prompt": "Which of these most accurately describes braided stream channels?",
+          "choices": ["They have low turbidity and deposit fine sediments", "They have low turbidity and deposit coarse sediments", "They have high turbidity and deposit fine sediments", "They have high turbidity and deposit coarse sediments"],
+          "answer": 3, "points": 1, "topic": "d", "answerSource": "claude", "confidence": "high",
+          "explanation": "Braided streams carry heavy sediment loads (high turbidity), and their channels split around bars of coarse sand and gravel bed load."
+        },
+        {
+          "id": "s1q18", "num": "1.18", "type": "mc",
+          "prompt": "Lake Baikal, the Dead Sea, and Lake Vostok are all",
+          "choices": ["saltwater lakes", "endorheic basins", "lakes formed by glaciation", "lakes formed by rifting", "lakes formed inside volcanic cones"],
+          "answer": 3, "points": 1, "topic": "h", "answerSource": "claude", "confidence": "high",
+          "explanation": "All three occupy tectonic rift or graben basins. Baikal is a continental rift, the Dead Sea is a pull-apart rift basin, and Vostok lies in a rift-related depression under the Antarctic ice. Baikal is fresh and has an outlet (Angara River), which rules out the other choices."
+        },
+        {
+          "id": "s1q19", "num": "1.19", "type": "mc",
+          "prompt": "Caldera lakes are most likely associated with which of these drainage patterns?",
+          "choices": ["Rectangular", "Dendritic", "Trellis", "Radial"],
+          "answer": 3, "points": 1, "topic": "c", "answerSource": "claude", "confidence": "high",
+          "explanation": "Calderas sit at the summit of volcanoes, and streams run outward down the cone's flanks in a radial pattern."
+        },
+        {
+          "id": "s1q20", "num": "1.20", "type": "mc",
+          "prompt": "Which of these methods would give the most accurate way to determine the thickness of the zone of aeration at your location? Assume uniform bedrock.",
+          "choices": ["Use a map to determine the elevation difference between your location and the nearest stream", "Use a soil moisture sensor to determine the depth at which soil moisture is first detectable", "Use a tape measure that extends into a well until it makes contact with the water table", "Either (a) or (c) should give the same approximate result", "Either (b) or (c) should give the same approximate result"],
+          "answer": 2, "points": 1, "topic": "k", "answerSource": "claude", "confidence": "high",
+          "explanation": "The zone of aeration extends from the surface down to the water table, so measuring the depth to water in a well gives its thickness directly. Soil moisture is present throughout the unsaturated zone, and the water table is not flat at stream level."
+        },
+        {
+          "id": "s1q21", "num": "1.21", "type": "mc",
+          "prompt": "[TB2] A 100-year flood occurred in a town in 2015. Which of these, if any, can be reasonably inferred?\nI. More likely than not, the next 100-year flood will occur during the year 2115\nII. More likely than not, a 10-year flood occurred or will occur in the 2015-2025 period",
+          "choices": ["I, only", "II, only", "I and II", "None of the above"],
+          "answer": 1, "points": 1, "topic": "f", "answerSource": "claude", "confidence": "high",
+          "explanation": "A 100-year flood has a 1% chance each year, independent of past floods, so I is false. The chance of at least one 10-year flood in 10 years is 1 − 0.9¹⁰ ≈ 65%, which is more likely than not (and the 2015 flood itself exceeded the 10-year level), so II is true."
+        },
+        {
+          "id": "s1q23", "num": "1.23", "type": "mc",
+          "prompt": "Assuming a typical dimictic lake, during which season(s) is the epilimnion temperature most likely equal to the hypolimnion temperature?",
+          "choices": ["Spring only", "Summer only", "Autumn only", "Winter only", "Spring and autumn", "Summer and winter"],
+          "answer": 4, "points": 1, "topic": "h", "answerSource": "claude", "confidence": "high",
+          "explanation": "Dimictic lakes are isothermal (about 4°C) and mix completely during spring and autumn turnover. They are stratified in summer (direct) and under winter ice (inverse)."
+        },
+        {
+          "id": "s1q24", "num": "1.24", "type": "mc",
+          "prompt": "Which of these shows a possible progression of karst features with time?",
+          "choices": ["Sinkhole → solution valley → cave", "Sinkhole → cave → solution valley", "Cave → sinkhole → solution valley", "Cave → solution valley → sinkhole"],
+          "answer": 2, "points": 1, "topic": "g", "answerSource": "claude", "confidence": "high",
+          "explanation": "Groundwater dissolves caves first. Cave roofs collapse to form collapse sinkholes, and adjacent sinkholes merge into larger solution valleys (uvalas)."
+        },
+        {
+          "id": "s1q25", "num": "1.25", "type": "mc",
+          "prompt": "You find that the water level in a well is different from the water table. This is likely due to the water level being ___ than the water table due to a ___-grained confining unit.",
+          "choices": ["shallower; fine", "shallower; coarse", "deeper; fine", "deeper; coarse"],
+          "answer": 0, "points": 1, "topic": "g", "answerSource": "claude", "confidence": "medium",
+          "explanation": "A well tapping a confined (artesian) aquifer shows the potentiometric surface, which is typically higher (shallower) than the local water table because the aquifer is under pressure. Confining units are fine-grained, low-permeability layers such as clay or shale."
+        }
+      ]
+    },
+    {
+      "title": "Section 2 - Ithaca is Gorges",
+      "context": "Questions 1-5 originally referred to Image B, a photo of Salmon Creek Falls in Ithaca, NY. The image is not available. The questions kept here can be answered from general principles.",
+      "questions": [
+        {
+          "id": "s2q1", "num": "2.1", "type": "mc",
+          "prompt": "Do graded or ungraded streams typically have several waterfalls along the stream?",
+          "choices": ["Graded", "Ungraded"],
+          "answer": 1, "points": 0.5, "topic": "e", "answerSource": "claude", "confidence": "high",
+          "explanation": "A graded stream has a smooth, concave-up longitudinal profile in equilibrium. Waterfalls and rapids are knickpoints that mark an ungraded profile."
+        },
+        {
+          "id": "s2q2", "num": "2.2", "type": "mc",
+          "prompt": "True or false: The waterfall shown in the image empties into a plunge pool, whose surface is below the local base level.",
+          "choices": ["True", "False"],
+          "answer": 1, "points": 0.5, "topic": "e", "answerSource": "claude", "confidence": "medium",
+          "explanation": "The plunge pool's bed may be scoured deep, but its water surface drains downstream, so it cannot sit below the local base level. The pool and the resistant ledge of the falls act as local base levels for the reach upstream."
+        },
+        {
+          "id": "s2q3", "num": "2.3", "type": "free",
+          "prompt": "There are two rock units evident in the image (not available: a waterfall with a resistant upper unit over a weaker lower unit). Briefly describe (in 1-2 sentences) how the top unit is physically different from the bottom unit. Will the waterfall advance or retreat over time, and how does this change occur?",
+          "points": 2, "topic": "e", "answerSource": "claude", "confidence": "medium",
+          "rubric": [
+            {"text": "Top unit is harder/more resistant (e.g., thicker-bedded sandstone/siltstone) while the bottom unit is softer, thin-bedded and more easily eroded (e.g., shale)", "pts": 1},
+            {"text": "The waterfall retreats (migrates upstream) because the weak lower unit is undercut by splash/plunge-pool erosion until the unsupported resistant caprock collapses", "pts": 1}
+          ],
+          "modelAnswer": "The top unit is a harder, more resistant, thicker-bedded rock (a sandstone or siltstone caprock). The bottom unit is softer, thinly bedded shale that erodes easily. The waterfall retreats upstream over time: falling water and the plunge pool erode and undercut the weak lower layer until the overhanging resistant caprock collapses, and the process repeats."
+        },
+        {
+          "id": "s2q4", "num": "2.4", "type": "free",
+          "prompt": "On average, during which season would the streamflow on Salmon Creek (Ithaca, NY) be the highest? What is the main cause of high streamflow during this season?",
+          "points": 2, "topic": "f", "answerSource": "claude", "confidence": "high",
+          "rubric": [
+            {"text": "Spring (roughly March-April)", "pts": 1},
+            {"text": "Snowmelt (often with spring rain on still-frozen or saturated ground and low evapotranspiration)", "pts": 1}
+          ],
+          "modelAnswer": "Spring. Melting of the winter snowpack, often combined with spring rain on saturated or still-frozen ground and low evapotranspiration before leaf-out, produces the highest flows in central New York streams."
+        },
+        {
+          "id": "s2q5a", "num": "2.5a", "type": "mc",
+          "prompt": "Salmon Creek drains into Cayuga Lake. If the lake level of Cayuga Lake were to lower, indicate whether the following would increase, decrease, or remain constant: Ultimate base level",
+          "choices": ["Increase", "Decrease", "Remain constant"],
+          "answer": 2, "points": 0.5, "topic": "e", "answerSource": "claude", "confidence": "high",
+          "explanation": "Ultimate base level is sea level, which a lake does not control. Cayuga Lake is only a local base level for Salmon Creek."
+        },
+        {
+          "id": "s2q5b", "num": "2.5b", "type": "mc",
+          "prompt": "If the lake level of Cayuga Lake were to lower, indicate whether the following would increase, decrease, or remain constant: Rate of stream downcutting",
+          "choices": ["Increase", "Decrease", "Remain constant"],
+          "answer": 0, "points": 0.5, "topic": "e", "answerSource": "claude", "confidence": "high",
+          "explanation": "Lowering the local base level steepens the stream's gradient near its mouth, so the stream downcuts faster to re-grade its profile."
+        }
+      ]
+    },
+    {
+      "title": "Section 3 - Flood!",
+      "context": "On January 18, 1996 and several days after, widespread severe flooding occurred in the Northeastern US. Unusually warm air and widespread rainfall contributed to the flooding. Before the flooding, many areas had snow depths over 2 feet.",
+      "questions": [
+        {
+          "id": "s3q1a", "num": "3.1a", "type": "mc",
+          "prompt": "All else equal, if temperatures were warmer and there were no snow on the ground, indicate if the following would increase, decrease, or remain the same: Ground permeability",
+          "choices": ["Increase", "Decrease", "Remain the same"],
+          "answer": 0, "points": 0.5, "topic": "f", "answerSource": "claude", "confidence": "medium",
+          "explanation": "In the actual event, the ground under the snow was frozen or saturated. Warmer, unfrozen ground lets water infiltrate more readily."
+        },
+        {
+          "id": "s3q1b", "num": "3.1b", "type": "mc",
+          "prompt": "All else equal, if temperatures were warmer and there were no snow on the ground, indicate if the following would increase, decrease, or remain the same: Rate of runoff",
+          "choices": ["Increase", "Decrease", "Remain the same"],
+          "answer": 1, "points": 0.5, "topic": "f", "answerSource": "claude", "confidence": "high",
+          "explanation": "Without snowmelt adding water and with more infiltration into unfrozen ground, less water runs off."
+        },
+        {
+          "id": "s3q2", "num": "3.2", "type": "mc",
+          "prompt": "Rain fell over a 6 to 12 hour period in many locations. If the same amount of rain were to fall over a 24-hour period, all else equal, the flooding would be:",
+          "choices": ["more severe", "less severe", "about the same severity"],
+          "answer": 1, "points": 1, "topic": "f", "answerSource": "claude", "confidence": "high",
+          "explanation": "Lower rainfall intensity allows more infiltration and spreads runoff over a longer time, giving a lower, later flood peak."
+        },
+        {
+          "id": "s3q3", "num": "3.3", "type": "free",
+          "prompt": "The relative humidity (the extent to which the air was saturated with water vapor) was quite high across the Northeast. Explain how high relative humidity contributes to faster snow melt. (Hint: there is another phase change involved besides melting.)",
+          "points": 2, "topic": "b", "answerSource": "claude", "confidence": "high",
+          "rubric": [
+            {"text": "Water vapor in the humid air condenses (or deposits) onto the cold snow surface", "pts": 1},
+            {"text": "Condensation releases latent heat into the snowpack, supplying energy that melts the snow (and humid air also prevents evaporative/sublimation cooling of the snow)", "pts": 1}
+          ],
+          "modelAnswer": "When warm, humid air passes over the cold snowpack, water vapor condenses (or deposits) onto the snow surface. Condensation releases latent heat (about 2,500 J/g, roughly 7.5 times the heat needed to melt the same mass of ice), which goes into melting the snow. Humid air also prevents the snow from losing energy through evaporation or sublimation, so melting is much faster than in dry air at the same temperature."
+        },
+        {
+          "id": "s3q4", "num": "3.4", "type": "numeric",
+          "prompt": "Refer to the hydrograph for Delta Reservoir near Rome (USGS). Estimate the average rate of increase of discharge (inflow) from January 19 to January 20. Give your answer in cubic feet per second per day.",
+          "value": 4450, "tol": 450, "unit": "ft³/s per day",
+          "points": 1, "topic": "k", "answerSource": "claude", "confidence": "medium",
+          "figures": [{"media": "image19.jpg"}],
+          "explanation": "Inflow rises from about 650 ft³/s on Jan 19 to about 5,100 ft³/s at the Jan 20 peak. The rate is (5,100 − 650) / 1 day ≈ 4,450 ft³/s per day (about 185 ft³/s per hour)."
+        },
+        {
+          "id": "s3q5", "num": "3.5", "type": "free",
+          "prompt": "[TB5] Refer to the Delta Reservoir hydrograph. The water elevation continued to increase after the flood, even as inflow sharply decreased. In a sentence, briefly explain why this was the case.",
+          "points": 1, "topic": "j", "answerSource": "claude", "confidence": "high",
+          "figures": [{"media": "image19.jpg"}],
+          "rubric": [
+            {"text": "Inflow was still greater than outflow (the dam held outflow low), so water kept accumulating in storage and the level rose until inflow dropped to equal outflow", "pts": 1}
+          ],
+          "modelAnswer": "Even though inflow was falling, it was still larger than the regulated outflow released by the dam, so water kept being added to storage (the hatched 'water stored' area) and the reservoir level kept rising until inflow fell to match outflow."
+        },
+        {
+          "id": "s3q6a", "num": "3.6a", "type": "free",
+          "prompt": "If the trees around Delta Reservoir were cleared, predict what would happen to the turbidity of the lake. Briefly explain.",
+          "points": 1, "topic": "j", "answerSource": "claude", "confidence": "high",
+          "rubric": [
+            {"text": "Turbidity increases because, without tree roots and canopy/litter, more soil erodes and is washed into the reservoir as suspended sediment", "pts": 1}
+          ],
+          "modelAnswer": "Turbidity would increase. Removing trees exposes soil to raindrop impact and removes the roots that hold it, so erosion increases and runoff carries more suspended sediment into the reservoir."
+        },
+        {
+          "id": "s3q6b", "num": "3.6b", "type": "mc",
+          "prompt": "If the trees around Delta Reservoir were cleared, predict what would happen to the average dissolved oxygen (DO) levels in the lake.",
+          "choices": ["Increase", "Decrease", "Stay the same"],
+          "answer": 1, "points": 0.5, "topic": "j", "answerSource": "claude", "confidence": "medium",
+          "explanation": "Loss of shade warms the water, and warm water holds less oxygen. Extra sediment, nutrients and organic matter also increase oxygen-consuming decomposition."
+        },
+        {
+          "id": "s3q6c", "num": "3.6c", "type": "mc",
+          "prompt": "If the trees around Delta Reservoir were cleared, predict what would happen to the peak discharge of the flood.",
+          "choices": ["Increase", "Decrease", "Stay the same"],
+          "answer": 0, "points": 0.5, "topic": "j", "answerSource": "claude", "confidence": "high",
+          "explanation": "Less interception and infiltration means more, faster surface runoff, so the flood peak is higher (and arrives sooner)."
+        },
+        {
+          "id": "s3q7a", "num": "3.7a", "type": "mc",
+          "context": "Discharge of the Susquehanna River at Marietta, PA (thousands of ft³/s):\nJanuary 20, 1996:  1am 146 | 7am 392 | 1pm 464 | 7pm 565\nJanuary 21, 1996:  1am 587 | 7am 586 | 1pm 562 | 7pm 523\nThe rating curve (discharge vs. stage) for this gauge is shown in the figure.",
+          "prompt": "During which six-hour time interval on which day did the river surpass a stage of 50 feet?",
+          "choices": ["Jan 20, 1am-7am", "Jan 20, 7am-1pm", "Jan 20, 1pm-7pm", "Jan 20, 7pm - Jan 21, 1am", "Jan 21, 1am-7am"],
+          "answer": 0, "points": 0.5, "topic": "k", "answerSource": "claude", "confidence": "high",
+          "figures": [{"media": "image17.jpg"}],
+          "explanation": "On the rating curve, a 50 ft stage corresponds to about 330,000 ft³/s. Discharge rose from 146,000 (1am) to 392,000 (7am) on January 20, so it passed 50 ft between 1am and 7am that day."
+        },
+        {
+          "id": "s3q7b", "num": "3.7b", "type": "numeric",
+          "context": "Discharge of the Susquehanna River at Marietta, PA (thousands of ft³/s):\nJanuary 20, 1996:  1am 146 | 7am 392 | 1pm 464 | 7pm 565\nJanuary 21, 1996:  1am 587 | 7am 586 | 1pm 562 | 7pm 523\nThe rating curve (discharge vs. stage) for this gauge is shown in the figure.",
+          "prompt": "Estimate the maximum flood stage (in feet) during the two-day period.",
+          "value": 56.5, "tol": 1.5, "unit": "ft",
+          "points": 0.5, "topic": "k", "answerSource": "claude", "confidence": "medium",
+          "figures": [{"media": "image17.jpg"}],
+          "explanation": "The maximum discharge is 587,000 ft³/s (Jan 21, 1am). Reading across to the rating curve, 600,000 ft³/s is at about 56.8 ft, so 587,000 ft³/s is about 56.5 ft."
+        },
+        {
+          "id": "s3q8", "num": "3.8", "type": "mc",
+          "prompt": "Refer to the Marietta rating curve (discharge on the y-axis vs. stage on the x-axis). Widening the Susquehanna River would result in a curve that has",
+          "choices": ["a steeper curve than the one shown", "a flatter curve than the one shown", "about the same curve as the one shown"],
+          "answer": 0, "points": 1, "topic": "k", "answerSource": "claude", "confidence": "medium",
+          "figures": [{"media": "image17.jpg"}],
+          "explanation": "In a wider channel, each extra foot of stage adds more cross-sectional area and therefore more discharge. Discharge rises faster per foot of stage, so the curve of discharge vs. stage becomes steeper."
+        },
+        {
+          "id": "s3q9", "num": "3.9", "type": "mc",
+          "prompt": "At the Harrisburg, PA stream gauge (upstream of Marietta, PA), the 100-year flood stage is only 29 feet. Assuming the river stage is measured relative to the bottom of the channel bed, and that river velocity and discharge are constant:",
+          "choices": ["the river width is constant, so the river is probably deeper in Harrisburg", "the river width is constant, so the river is probably deeper in Marietta", "the cross-sectional area is constant, so the river is probably wider in Harrisburg", "the cross-sectional area is constant, so the river is probably wider in Marietta"],
+          "answer": 2, "points": 1, "topic": "f", "answerSource": "claude", "confidence": "high",
+          "explanation": "With Q = A·v and both Q and v constant, the cross-sectional area A must be the same at both gauges. Harrisburg's flood depth (29 ft) is much shallower than Marietta's (50+ ft), so Harrisburg must be wider."
+        },
+        {
+          "id": "s3q10a", "num": "3.10a", "type": "mc",
+          "prompt": "Ice jams were also a hazard in the January 1996 floods. Typically, when an ice jam occurs, are areas upstream or downstream more likely to be flooded first?",
+          "choices": ["Upstream", "Downstream"],
+          "answer": 0, "points": 0.5, "topic": "f", "answerSource": "claude", "confidence": "high",
+          "explanation": "An ice jam acts like a dam, so water backs up and floods areas upstream of the jam first. Downstream flooding follows if the jam releases suddenly."
+        },
+        {
+          "id": "s3q10b", "num": "3.10b", "type": "mc",
+          "prompt": "Do ice jams more easily occur in straight or meandering streams?",
+          "choices": ["Straight", "Meandering"],
+          "answer": 1, "points": 0.5, "topic": "f", "answerSource": "claude", "confidence": "high",
+          "explanation": "Ice floes catch and pile up at sharp bends, constrictions and shallow bars, which are common in meandering channels."
+        },
+        {
+          "id": "s3q11a", "num": "3.11a", "type": "short",
+          "prompt": "On a flood frequency curve, the annual maximum ___ is plotted against ___. (first blank)",
+          "accept": ["discharge", "peak discharge", "streamflow", "peak flow", "flow"],
+          "points": 0.5, "topic": "f", "answerSource": "claude", "confidence": "high",
+          "explanation": "A flood frequency curve plots each year's maximum (peak) discharge against its recurrence interval (or exceedance probability)."
+        },
+        {
+          "id": "s3q11b", "num": "3.11b", "type": "short",
+          "prompt": "On a flood frequency curve, the annual maximum ___ is plotted against ___. (second blank)",
+          "accept": ["recurrence interval", "return period", "exceedance probability", "annual exceedance probability", "probability of exceedance"],
+          "points": 0.5, "topic": "f", "answerSource": "claude", "confidence": "high",
+          "explanation": "The x-axis is the recurrence interval T = (n + 1)/m (or its inverse, the exceedance probability)."
+        }
+      ]
+    },
+    {
+      "title": "Section 4 - Lake water budgets and residence times",
+      "questions": [
+        {
+          "id": "s4q1", "num": "4.1", "type": "numeric",
+          "prompt": "Lake Superior, a large freshwater lake, has a volume of 12,100 km³. Earth's freshwater lakes hold an estimated volume of 91,000 km³. Assuming that the average residence time for water in Lake Superior is 190 years, calculate an estimate for the average freshwater flux into Lake Superior in m³/yr.",
+          "value": 6.37e10, "tol": 0.15e10, "unit": "m³/yr",
+          "points": 2, "topic": "h", "answerSource": "claude", "confidence": "high",
+          "explanation": "Flux = V / residence time = 12,100 km³ / 190 yr = 63.7 km³/yr. Since 1 km³ = 10⁹ m³, that is 6.37 x 10¹⁰ m³/yr. The global lake volume (91,000 km³) is a distractor."
+        },
+        {
+          "id": "s4q2a", "num": "4.2a", "type": "mc",
+          "context": "A student writes down six formulas for residence time Tᵣ, where V = lake volume, E = evaporation rate, and Q₀ = outflow rate.\nEquation 1: Tᵣ = V / (E + Q₀)\nEquation 2: Tᵣ = (E + Q₀) / V\nEquation 3: Tᵣ = V / E\nEquation 4: Tᵣ = E / V\nEquation 5: Tᵣ = V / Q₀\nEquation 6: Tᵣ = E / Q₀",
+          "prompt": "Out of these formulas, which one is the most accurate to calculate the residence time for water?",
+          "choices": ["Equation 1", "Equation 2", "Equation 3", "Equation 4", "Equation 5", "Equation 6"],
+          "answer": 0, "points": 1, "topic": "h", "answerSource": "claude", "confidence": "high",
+          "explanation": "Residence time = volume / total outflow rate. Water leaves a lake by both evaporation and outflow, so Tᵣ = V / (E + Q₀)."
+        },
+        {
+          "id": "s4q2b", "num": "4.2b", "type": "mc",
+          "context": "A student writes down six formulas for residence time Tᵣ, where V = lake volume, E = evaporation rate, and Q₀ = outflow rate.\nEquation 1: Tᵣ = V / (E + Q₀)\nEquation 2: Tᵣ = (E + Q₀) / V\nEquation 3: Tᵣ = V / E\nEquation 4: Tᵣ = E / V\nEquation 5: Tᵣ = V / Q₀\nEquation 6: Tᵣ = E / Q₀",
+          "prompt": "Out of these formulas, which one is the most accurate to calculate the residence time for sodium ions?",
+          "choices": ["Equation 1", "Equation 2", "Equation 3", "Equation 4", "Equation 5", "Equation 6"],
+          "answer": 4, "points": 1, "topic": "h", "answerSource": "claude", "confidence": "high",
+          "explanation": "Dissolved sodium does not evaporate. It leaves only with the outflowing water, so its residence time is V / Q₀."
+        },
+        {
+          "id": "s4q3", "num": "4.3", "type": "mc",
+          "prompt": "Generally, which residence time is longer: water residence time or sodium ion residence time?",
+          "choices": ["Water residence time", "Sodium ion residence time"],
+          "answer": 1, "points": 0.5, "topic": "h", "answerSource": "claude", "confidence": "high",
+          "explanation": "V / Q₀ is greater than V / (E + Q₀) because sodium has fewer exit pathways (no evaporation), so solutes stay longer and concentrate in the lake."
+        },
+        {
+          "id": "s4q4", "num": "4.4", "type": "mc",
+          "prompt": "If two nearby lakes have equal outflow rates and equal initial pollutant concentrations, but have unequal sizes, will the smaller lake or the larger lake be less polluted after a certain time?",
+          "choices": ["The smaller lake", "The larger lake"],
+          "answer": 0, "points": 0.5, "topic": "j", "answerSource": "claude", "confidence": "high",
+          "explanation": "With the same outflow, the smaller lake has a shorter residence time (V/Q), so it is flushed of pollutants faster."
+        },
+        {
+          "id": "s4q5", "num": "4.5", "type": "numeric",
+          "prompt": "During a certain month, precipitation is 2.8 in, evapotranspiration is 1.5 in, net groundwater inflow is 0.5 in, and runoff (outflow) is 0.8 in for a lake. Calculate the equivalent change in storage (in inches) for the lake, including its sign.",
+          "value": 1.0, "tol": 0.05, "unit": "in",
+          "points": 2, "topic": "h", "answerSource": "claude", "confidence": "high",
+          "explanation": "ΔS = P − ET + GW_net − R = 2.8 − 1.5 + 0.5 − 0.8 = +1.0 in (storage increases)."
+        }
+      ]
+    },
+    {
+      "title": "Section 5 - Lake hydrology",
+      "questions": [
+        {
+          "id": "s5q1a", "num": "5.1a", "type": "mc",
+          "context": "Hypsographic curves: the first plot shows depth (y-axis) vs. cross-sectional area (x-axis), and the second shows depth vs. percent area. The solid line is Lawrence Lake (oligotrophic) and the dashed line is Wintergreen Lake (eutrophic).",
+          "prompt": "True or false: Lawrence Lake is deeper than Wintergreen Lake.",
+          "choices": ["True", "False"],
+          "answer": 0, "points": 0.5, "topic": "h", "answerSource": "claude", "confidence": "high",
+          "figures": [{"media": "image20.jpg"}],
+          "explanation": "The solid (Lawrence) curve reaches about 12.5 m depth, while the dashed (Wintergreen) curve ends at about 6.5 m."
+        },
+        {
+          "id": "s5q1b", "num": "5.1b", "type": "mc",
+          "context": "Hypsographic curves: the first plot shows depth (y-axis) vs. cross-sectional area (x-axis), and the second shows depth vs. percent area. The solid line is Lawrence Lake (oligotrophic) and the dashed line is Wintergreen Lake (eutrophic).",
+          "prompt": "True or false: Lawrence Lake is wider than Wintergreen Lake at all depths.",
+          "choices": ["True", "False"],
+          "answer": 1, "points": 0.5, "topic": "h", "answerSource": "claude", "confidence": "high",
+          "figures": [{"media": "image20.jpg"}],
+          "explanation": "At the surface, Wintergreen's area (about 150 x 10³ m²) is far larger than Lawrence's (about 50 x 10³ m²). Lawrence is larger only below about 5 m."
+        },
+        {
+          "id": "s5q1c", "num": "5.1c", "type": "mc",
+          "context": "Hypsographic curves: the solid line is Lawrence Lake (oligotrophic) and the dashed line is Wintergreen Lake (eutrophic).",
+          "prompt": "True or false: Lawrence Lake likely has a much higher phosphate concentration than Wintergreen Lake.",
+          "choices": ["True", "False"],
+          "answer": 1, "points": 0.5, "topic": "h", "answerSource": "claude", "confidence": "high",
+          "figures": [{"media": "image20.jpg"}],
+          "explanation": "Lawrence Lake is oligotrophic (nutrient-poor), while eutrophic Wintergreen Lake has much higher phosphorus."
+        },
+        {
+          "id": "s5q2", "num": "5.2", "type": "mc",
+          "prompt": "Choose the correct statement. After a long time, under typical lake succession processes, ___ will become more like present-day ___.",
+          "choices": ["Lawrence Lake; Wintergreen Lake", "Wintergreen Lake; Lawrence Lake"],
+          "answer": 0, "points": 0.5, "topic": "h", "answerSource": "claude", "confidence": "high",
+          "explanation": "In natural succession, lakes fill with sediment and accumulate nutrients over time, so the deep oligotrophic lake (Lawrence) becomes shallower and more eutrophic, like Wintergreen."
+        },
+        {
+          "id": "s5q3", "num": "5.3", "type": "free",
+          "prompt": "What material will be added to or removed from Lawrence Lake as it transitions to become more like Wintergreen Lake? Indicate whether the material will be added or removed.",
+          "points": 1, "topic": "h", "answerSource": "claude", "confidence": "medium",
+          "rubric": [
+            {"text": "Sediment (and organic matter/nutrients such as phosphorus) will be ADDED, filling in and shallowing the basin", "pts": 1}
+          ],
+          "modelAnswer": "Sediment is added. Inorganic sediment and organic matter (dead plankton and plants) accumulate on the lake bottom along with nutrients such as phosphorus and nitrogen, gradually filling and shallowing the basin and making the lake more eutrophic."
+        },
+        {
+          "id": "s5q4a", "num": "5.4a", "type": "free",
+          "prompt": "A waterproof thermometer at the bottom of an ice-covered lake measures 4°C initially. A prolonged rain and wind event at temperatures slightly above freezing melts all the ice on top of the lake, during which the thermometer records a drop to 3°C. Why does the lake bottom cool when no ice cover is present?",
+          "points": 1, "topic": "h", "answerSource": "claude", "confidence": "high",
+          "rubric": [
+            {"text": "Without ice, wind can mix the water column; the cold (near 0°C) surface water is mixed down to the bottom (the weak inverse stratification breaks down), lowering bottom temperature below 4°C", "pts": 1}
+          ],
+          "modelAnswer": "Ice shields the lake from wind, so under ice the lake is inversely stratified, with 0°C water on top and the densest 4°C water at the bottom. Once the ice is gone, wind and the cold rain stir the lake. The density differences between 0°C and 4°C water are very small, so wind-driven mixing easily carries the cold surface water to the bottom, cooling it toward 3°C."
+        },
+        {
+          "id": "s5q4b", "num": "5.4b", "type": "mc",
+          "prompt": "(Ice-free lake from 5.4a) What effect does increasing wind speed have on the wave height of the lake?",
+          "choices": ["Increases", "Decreases", "No effect"],
+          "answer": 0, "points": 0.5, "topic": "h", "answerSource": "claude", "confidence": "high",
+          "explanation": "Wave height grows with wind speed (as well as with fetch and duration)."
+        },
+        {
+          "id": "s5q4c", "num": "5.4c", "type": "mc",
+          "prompt": "(Ice-free lake from 5.4a) What effect does increasing wind speed have on the rate of cooling of the lake bottom?",
+          "choices": ["Increases", "Decreases", "No effect"],
+          "answer": 0, "points": 0.5, "topic": "h", "answerSource": "claude", "confidence": "high",
+          "explanation": "Stronger wind mixes the cold surface water down faster and deeper (and increases heat loss at the surface), so the bottom cools faster."
+        },
+        {
+          "id": "s5q5", "num": "5.5", "type": "mc",
+          "prompt": "A lake is mostly covered by ice. The ice thaws for about 3 months in the summer but covers the lake for most of the year. Classify the lake.",
+          "choices": ["Dimictic", "Polymictic", "Amictic", "Cold monomictic", "Warm monomictic"],
+          "answer": 3, "points": 1, "topic": "h", "answerSource": "claude", "confidence": "high",
+          "explanation": "Cold monomictic lakes are ice-covered most of the year, and during the brief ice-free summer their water never warms much above 4°C, so they mix once per year. Amictic lakes never lose their ice."
+        },
+        {
+          "id": "s5q6", "num": "5.6", "type": "free",
+          "prompt": "Cayuga Lake (length 38 mi, average width 1.75 mi) is one of the Finger Lakes of New York. In terms of its formation, how is Cayuga Lake similar to kettle lakes? How does the size of Cayuga Lake compare with typical kettle lakes?",
+          "points": 1, "topic": "h", "answerSource": "claude", "confidence": "high",
+          "rubric": [
+            {"text": "Similarity: both are glacial lakes formed by continental (Pleistocene) glaciation (Finger Lakes by glacial scouring of valleys and moraine damming; kettles by melting of buried ice blocks)", "pts": 0.5},
+            {"text": "Size: Cayuga Lake is much larger (longer and deeper) than typical kettle lakes, which are usually small ponds less than about a kilometer or two across", "pts": 0.5}
+          ],
+          "modelAnswer": "Both formed through Pleistocene continental glaciation. The Finger Lakes fill pre-existing river valleys that were deepened by glacial ice and dammed by moraines, while kettles fill depressions left by melting blocks of stagnant ice. Cayuga Lake is far larger (38 mi long and over 100 m deep) than typical kettle lakes, which are usually small, roughly round ponds."
+        },
+        {
+          "id": "s5q7", "num": "5.7", "type": "mc",
+          "context": "Anvil Lake, WI (USGS). The first two graphs show dissolved oxygen (DO, mg/L, top axis) and water temperature (WT, °C, bottom axis) vs. depth. The next two show pH (top axis) and specific conductance (SC, bottom axis) vs. depth. The first and third graphs are from October 2013; the second and fourth are from May 2014. (In the unlabeled May graphs, the solid line is DO or pH and the dotted line is WT or SC.)",
+          "prompt": "Based on the figures, if a graph were made of surface DO levels versus temperature, would the slope of the graph be positive, negative, zero, or nearly vertical?",
+          "choices": ["Positive", "Negative", "Zero", "Nearly vertical"],
+          "answer": 1, "points": 1, "topic": "h", "answerSource": "claude", "confidence": "high",
+          "figures": [{"media": "image25.jpg"}, {"media": "image23.jpg"}],
+          "explanation": "In October the water is warmer (about 18°C) with lower DO (about 8.3 mg/L). In May it is colder (about 8.5°C) with higher DO (about 10.5 mg/L). Colder water holds more oxygen, so DO falls as temperature rises: a negative slope."
+        },
+        {
+          "id": "s5q8", "num": "5.8", "type": "free",
+          "context": "Anvil Lake, WI (USGS). The first two graphs show dissolved oxygen (DO, mg/L, top axis) and water temperature (WT, °C, bottom axis) vs. depth. The next two show pH (top axis) and specific conductance (SC, bottom axis) vs. depth. The first and third graphs are from October 2013; the second and fourth are from May 2014. (In the unlabeled May graphs, the solid line is DO or pH and the dotted line is WT or SC.)",
+          "prompt": "Assume that the pH of the lake is strongly dependent on the carbonic acid concentration, and that the lake has negligible plant or bacterial life. Using this, identify and briefly explain the relationship between pH and temperature.",
+          "points": 2, "topic": "h", "answerSource": "claude", "confidence": "high",
+          "figures": [{"media": "image25.jpg"}, {"media": "image23.jpg"}, {"media": "image18.jpg"}, {"media": "image21.jpg"}],
+          "rubric": [
+            {"text": "Positive (direct) relationship: higher temperature goes with higher pH (October: about 18°C, pH about 7.0; May: about 8.5°C, pH about 6.7)", "pts": 1},
+            {"text": "Explanation: gas solubility decreases with temperature, so warm water holds less dissolved CO2, forming less carbonic acid and raising pH; cold water dissolves more CO2, so it is more acidic", "pts": 1}
+          ],
+          "modelAnswer": "pH increases with temperature (a positive relationship). The warmer October water (about 18°C) has pH about 7.0, while the colder May water (about 8.5°C) has pH about 6.7. CO₂, like other gases, is more soluble in cold water. Colder water therefore dissolves more CO₂, forming more carbonic acid (H₂CO₃) and lowering pH, while warm water holds less CO₂ and is less acidic."
+        },
+        {
+          "id": "s5q9", "num": "5.9", "type": "free",
+          "context": "Anvil Lake, WI (USGS). DO/WT and pH/SC profiles for October 2013 and May 2014. October: about 18°C, DO about 8.3 mg/L, pH about 7.0. May: about 8.5°C, DO about 10.5 mg/L, pH about 6.7.",
+          "prompt": "[TB7] Now assume that the pH of the lake is strongly dependent on the balance between respiration and photosynthesis from plants and bacteria. Why does it make sense that the pH of the lake is lower in May? If this assumption is true, is most of the oxygen supplied to the lake due to photosynthetic sources or atmospheric diffusion?",
+          "points": 1.5, "topic": "h", "answerSource": "claude", "confidence": "medium",
+          "figures": [{"media": "image25.jpg"}, {"media": "image23.jpg"}, {"media": "image18.jpg"}, {"media": "image21.jpg"}],
+          "rubric": [
+            {"text": "In early spring (May) photosynthesis is still low (cold, little biomass after winter) while respiration/decomposition of organic matter (accumulated over winter) releases CO2, so CO2 builds up and pH is lower; by late summer/fall photosynthesis has removed CO2, raising pH", "pts": 1},
+            {"text": "Oxygen mostly from atmospheric diffusion: DO is HIGHER in May when photosynthesis is lower (lower pH), so DO is not tracking photosynthesis; cold, well-mixed water absorbs O2 from the air", "pts": 0.5}
+          ],
+          "modelAnswer": "In May the lake has just come out of winter and spring turnover. Photosynthesis is still limited by cold temperatures and small algal populations, while respiration and decomposition of organic matter from the winter release CO₂. Net CO₂ production forms carbonic acid and lowers pH. After a summer of photosynthesis drawing down CO₂, pH is higher in October. DO is higher in May even though photosynthesis is lower then, so oxygen is not mainly coming from photosynthesis. Most of it must come from atmospheric diffusion into the cold, well-mixed water."
+        },
+        {
+          "id": "s5q10", "num": "5.10", "type": "mc",
+          "prompt": "Based on the Anvil Lake profiles, was Anvil Lake well mixed or poorly mixed during the dates on which these graphs were taken?",
+          "choices": ["Well mixed", "Poorly mixed"],
+          "answer": 0, "points": 0.5, "topic": "h", "answerSource": "claude", "confidence": "high",
+          "figures": [{"media": "image25.jpg"}, {"media": "image23.jpg"}],
+          "explanation": "Temperature, DO, pH and conductance are nearly constant from top to bottom on both dates, with no thermocline. The lake was isothermal and well mixed (fall and spring turnover)."
+        },
+        {
+          "id": "s5q11a", "num": "5.11a", "type": "mc",
+          "prompt": "A scientist wants to use a conductivity meter to determine how polluted a lake is. Persistent organic pollutants (POPs) generally have low solubilities in water. Is a conductivity meter more efficiently able to detect POPs or inorganic pollutants?",
+          "choices": ["POPs", "Inorganic pollutants"],
+          "answer": 1, "points": 0.5, "topic": "k", "answerSource": "claude", "confidence": "high",
+          "explanation": "Conductivity measures dissolved ions. Inorganic pollutants (salts, metals, nitrate) dissociate into ions, while poorly soluble, non-ionic POPs barely change conductivity."
+        },
+        {
+          "id": "s5q11b", "num": "5.11b", "type": "mc",
+          "prompt": "True or false: POPs can be transported via bed load and suspended load.",
+          "choices": ["True", "False"],
+          "answer": 0, "points": 0.5, "topic": "j", "answerSource": "claude", "confidence": "high",
+          "explanation": "Hydrophobic POPs adsorb strongly onto sediment particles and organic matter, so they travel with suspended and bed sediment."
+        },
+        {
+          "id": "s5q12", "num": "5.12", "type": "mc",
+          "prompt": "Ephemeral lakes are characterized by",
+          "choices": ["Low alkalinity and a generally constant shoreline", "High alkalinity and a highly variable shoreline", "Low salinity and a generally constant shoreline", "High salinity and a highly variable shoreline", "None of the above"],
+          "answer": 3, "points": 1, "topic": "h", "answerSource": "claude", "confidence": "medium",
+          "explanation": "Ephemeral (playa) lakes in arid basins repeatedly fill and evaporate, so their shorelines change greatly and evaporation concentrates salts, making them saline."
+        },
+        {
+          "id": "s5q13a", "num": "5.13a", "type": "mc",
+          "prompt": "As you travel in a boat from a high-elevation lake down a river, you pass by some agricultural fields on both sides of the river. You then arrive at a low-elevation lake. Compared to the high-elevation lake, would you expect an increase, decrease, or no change in nitrate concentration?",
+          "choices": ["Increase", "Decrease", "No change"],
+          "answer": 0, "points": 0.5, "topic": "j", "answerSource": "claude", "confidence": "high",
+          "explanation": "Fertilizer runoff from the fields adds nitrate to the river and the downstream lake."
+        },
+        {
+          "id": "s5q13b", "num": "5.13b", "type": "mc",
+          "prompt": "Compared to the high-elevation lake, would you expect an increase, decrease, or no change in Secchi depth (proportional to the ability of light to pass through water) in the low-elevation lake?",
+          "choices": ["Increase", "Decrease", "No change"],
+          "answer": 1, "points": 0.5, "topic": "j", "answerSource": "claude", "confidence": "high",
+          "explanation": "More nutrients (eutrophication, algae) and eroded sediment from agriculture make the water murkier, so Secchi depth decreases."
+        },
+        {
+          "id": "s5q14", "num": "5.14", "type": "mc",
+          "prompt": "Suppose you want to go to a lake to see some waves. Assuming the wind speed is the same at each location and blowing from west to east, where would you be most likely to see large waves?",
+          "choices": ["At the west end of a lake with a steeply sloping shore", "At the east end of a lake with a steeply sloping shore", "At the west end of a lake with a gently sloping shore", "At the east end of a lake with a gently sloping shore"],
+          "answer": 1, "points": 1, "topic": "h", "answerSource": "claude", "confidence": "medium",
+          "explanation": "The downwind (east) end has the longest fetch, so waves have grown the most. A steep shore means deep water close to shore, so waves arrive without losing energy to bottom friction and break abruptly with large heights. A gentle slope dissipates wave energy over a wide shallow zone."
+        }
+      ]
+    },
+    {
+      "title": "Section 6 - Groundwater is Great",
+      "questions": [
+        {
+          "id": "s6q1", "num": "6.1", "type": "mc",
+          "prompt": "A region with ___ surface stream concentration and ___ groundwater discharge is the best candidate for karst topography.",
+          "choices": ["high; high", "high; low", "low; high", "low; low"],
+          "answer": 2, "points": 1, "topic": "g", "answerSource": "claude", "confidence": "high",
+          "explanation": "In karst, surface water sinks underground (few surface streams, low drainage density) and travels through conduits to large springs, so groundwater discharge is high."
+        },
+        {
+          "id": "s6q2", "num": "6.2", "type": "free",
+          "prompt": "In order to find the hydraulic conductivity K of a rock unit, a student decides to label the x-axis of a graph as the hydraulic gradient. What should the y-axis label be, and how can the graph be used to find K? (Assume that the cross-sectional area is NOT constant.)",
+          "points": 2, "topic": "g", "answerSource": "claude", "confidence": "high",
+          "rubric": [
+            {"text": "y-axis: specific discharge (Darcy flux / Darcy velocity) q = Q/A, i.e., discharge per unit cross-sectional area (not Q alone, since A varies)", "pts": 1},
+            {"text": "K is the slope of the best-fit line through the data (q = K·i, Darcy's law)", "pts": 1}
+          ],
+          "modelAnswer": "Plot specific discharge (Darcy flux) q = Q/A, the discharge divided by cross-sectional area, on the y-axis. Dividing by A is needed because the area changes between measurements. Darcy's law gives q = K·(dh/dl), so the data fall on a straight line through the origin, and the slope of the best-fit line is the hydraulic conductivity K."
+        },
+        {
+          "id": "s6q3a", "num": "6.3a", "type": "mc",
+          "context": "[TB1] Refer to Image E (a height-contour map in ft, not available) and the table below. Assume the ground material is uniform.\nPoint | Elevation (ft) | Height above water table (ft)\nP | 530 | 30\nQ | 500 | 0\nR | 550 | 50\nS | 600 | h_S\nT | 600 | h_T",
+          "prompt": "True or false: Points P, Q, and R are located on the same water table contour.",
+          "choices": ["True", "False"],
+          "answer": 0, "points": 0.5, "topic": "g", "answerSource": "claude", "confidence": "high",
+          "explanation": "Water-table elevation = land elevation − height above the water table. That gives 530 − 30 = 500, 500 − 0 = 500 and 550 − 50 = 500 ft, so all three lie on the 500 ft water-table contour."
+        },
+        {
+          "id": "s6q3c", "num": "6.3c", "type": "mc",
+          "context": "[TB1] Refer to Image E (a height-contour map in ft, not available) and the table below. Assume the ground material is uniform.\nPoint | Elevation (ft) | Height above water table (ft)\nP | 530 | 30\nQ | 500 | 0\nR | 550 | 50\nS | 600 | h_S\nT | 600 | h_T",
+          "prompt": "True or false: If a well at point S pumped a lot of water, the water table contours would probably be concentric (forming circles) around point S.",
+          "choices": ["True", "False"],
+          "answer": 0, "points": 0.5, "topic": "g", "answerSource": "claude", "confidence": "medium",
+          "explanation": "Heavy pumping creates a cone of depression centered on the well. In uniform material, water-table contours near the well form closed, roughly circular rings around it."
+        },
+        {
+          "id": "s6q3d", "num": "6.3d", "type": "mc",
+          "context": "[TB1] Refer to Image E (a height-contour map in ft, not available) and the table below. Assume the ground material is uniform.\nPoint | Elevation (ft) | Height above water table (ft)\nP | 530 | 30\nQ | 500 | 0\nR | 550 | 50\nS | 600 | h_S\nT | 600 | h_T",
+          "prompt": "True or false: If a drought occurred, the water table contour lines would migrate downstream and would more closely resemble the height contours.",
+          "choices": ["True", "False"],
+          "answer": 1, "points": 0.5, "topic": "g", "answerSource": "claude", "confidence": "medium",
+          "explanation": "The water table is a subdued replica of topography. During drought, reduced recharge lowers and flattens it, so it resembles the land-surface contours less, not more."
+        },
+        {
+          "id": "s6q5", "num": "6.5", "type": "mc",
+          "prompt": "(Image F, not available: cross-section of an island with a freshwater lens over saltwater and a well W.) Suppose large amounts of water are pumped up through well W. How will this affect the risk of saltwater intrusion?",
+          "choices": ["The risk will increase", "The risk will decrease", "The risk will not change"],
+          "answer": 0, "points": 1, "topic": "g", "answerSource": "claude", "confidence": "high",
+          "explanation": "Pumping lowers the freshwater head. By the Ghyben-Herzberg relation, each 1 m drop in the water table raises the freshwater-saltwater interface about 40 m, so saltwater moves inland and upward toward the well (upconing)."
+        },
+        {
+          "id": "s6q7", "num": "6.7", "type": "mc",
+          "prompt": "On the following graph of permeability k versus porosity n, a low-density rock unit with many small, but poorly interconnected pores is best represented by which point?",
+          "choices": ["1", "2", "3", "4"],
+          "answer": 3, "points": 1, "topic": "g", "answerSource": "claude", "confidence": "high",
+          "figures": [{"media": "image13.png"}],
+          "explanation": "Many pores (low density) means high porosity, and poorly connected small pores mean low permeability. That is high n with low k, which is point 4 (bottom right), like pumice or clay."
+        },
+        {
+          "id": "s6q8", "num": "6.8", "type": "mc",
+          "prompt": "Capillarity is highest in a sample of:",
+          "choices": ["Gravel", "Sand", "Silt", "Clay"],
+          "answer": 3, "points": 1, "topic": "g", "answerSource": "claude", "confidence": "high",
+          "explanation": "Capillary rise is inversely proportional to pore size, so clay, with the smallest pores, has the greatest capillarity."
+        },
+        {
+          "id": "s6q9", "num": "6.9", "type": "mc",
+          "prompt": "The infiltration rate can be increased by ___ capillarity and ___ the extent of permafrost.",
+          "choices": ["Increasing; increasing", "Increasing; decreasing", "Decreasing; increasing", "Decreasing; decreasing"],
+          "answer": 1, "points": 1, "topic": "a", "answerSource": "claude", "confidence": "high",
+          "explanation": "Capillary suction pulls water into dry soil, raising infiltration. Frozen ground (permafrost) is nearly impermeable, so less permafrost means more infiltration."
+        },
+        {
+          "id": "s6q10a", "num": "6.10a", "type": "short",
+          "prompt": "What is the name given to an aquifer that exists locally above a shallow aquiclude or confining unit, if an unsaturated zone exists below the aquiclude?",
+          "accept": ["perched aquifer", "perched water table", "perched groundwater"],
+          "points": 0.5, "topic": "g", "answerSource": "claude", "confidence": "high",
+          "explanation": "A perched aquifer is a local saturated zone sitting on a lens of low-permeability material above the main water table, with unsaturated material beneath it."
+        },
+        {
+          "id": "s6q10b", "num": "6.10b", "type": "short",
+          "prompt": "What feature results at the intersection of such an aquifer or aquiclude, when both are exposed at the surface?",
+          "accept": ["spring", "contact spring", "perched spring", "seep", "hillside spring"],
+          "points": 0.5, "topic": "g", "answerSource": "claude", "confidence": "high",
+          "explanation": "Water moving laterally along the top of the aquiclude emerges where that contact crops out on a slope, forming a (contact) spring."
+        }
+      ]
+    },
+    {
+      "title": "Section 7 - Freshwater Finale",
+      "questions": [
+        {
+          "id": "s7q1", "num": "7.1", "type": "free",
+          "prompt": "Consider two stream segments, A and B, with the same elevation difference and the same straight-line distance between endpoints, but A has a higher sinuosity. Explain how segment A has a lower average gradient than segment B.",
+          "points": 2, "topic": "e", "answerSource": "claude", "confidence": "high",
+          "rubric": [
+            {"text": "Gradient = elevation drop / distance measured along the channel", "pts": 1},
+            {"text": "Higher sinuosity means a longer channel path (channel length = sinuosity x straight-line distance) for the same elevation drop, so the gradient (drop/length) is smaller", "pts": 1}
+          ],
+          "modelAnswer": "Stream gradient is the elevation drop divided by the distance traveled along the channel. Sinuosity is channel length divided by straight-line distance, so the more sinuous segment A has a longer channel between the same endpoints. Spreading the same elevation drop over a longer channel gives a smaller drop per unit length, so A has the lower gradient."
+        },
+        {
+          "id": "s7q2a", "num": "7.2a", "type": "mc",
+          "prompt": "Which graph best shows how river sinuosity (y-axis) changes with very long periods of time (x-axis)?",
+          "choices": ["A", "B", "C", "D", "E", "F"],
+          "answer": 2, "points": 1, "topic": "e", "answerSource": "claude", "confidence": "high",
+          "figures": [{"media": "image9.png"}],
+          "explanation": "Meander bends slowly grow and migrate, so sinuosity increases gradually. When a neck or chute cutoff occurs, the river suddenly shortens and sinuosity drops abruptly, then the cycle repeats. That is the rising sawtooth in graph C."
+        },
+        {
+          "id": "s7q2b", "num": "7.2b", "type": "free",
+          "prompt": "For the chosen graph, mention a specific type of lake that forms, and indicate where on the graph this corresponds to.",
+          "points": 1, "topic": "e", "answerSource": "claude", "confidence": "high",
+          "figures": [{"media": "image9.png"}],
+          "rubric": [
+            {"text": "Oxbow lake, formed at the sudden vertical drops in sinuosity (when a meander neck is cut off)", "pts": 1}
+          ],
+          "modelAnswer": "An oxbow lake. It forms at each sudden drop in graph C: when a meander neck is cut off, the river abandons the loop (sinuosity falls abruptly) and the isolated loop becomes an oxbow lake."
+        },
+        {
+          "id": "s7q3", "num": "7.3", "type": "numeric",
+          "prompt": "[TB3] Calculate the discharge of a rectangular stream channel 20 meters wide by 10 meters deep, with a Chezy's coefficient of 60 m^(1/2)/s, and a water surface slope of 0.05 m/m (horizontal distance/vertical distance ratio). Show your calculations. Include the proper units.",
+          "value": 6000, "tol": 150, "unit": "m³/s",
+          "points": 4, "topic": "f", "answerSource": "claude", "confidence": "medium",
+          "explanation": "A = 20 x 10 = 200 m², P = 20 + 2(10) = 40 m, R = A/P = 5 m. v = C√(RS) = 60√(5 x 0.05) = 60 x 0.5 = 30 m/s, so Q = A·v = 200 x 30 = 6,000 m³/s. This uses S = 0.05 as the slope; the parenthetical in the original seems to have the ratio reversed. Read literally as horizontal/vertical, the slope would be 20, giving 120,000 m³/s, which is physically implausible."
+        },
+        {
+          "id": "s7q4a", "num": "7.4a", "type": "short",
+          "prompt": "Identify the drainage pattern shown in figure a.",
+          "accept": ["dendritic"],
+          "points": 0.5, "topic": "c", "answerSource": "claude", "confidence": "high",
+          "figures": [{"media": "image14.png"}],
+          "explanation": "Tree-like branching with tributaries joining at acute angles in random directions is dendritic, typical of uniform rock with no structural control."
+        },
+        {
+          "id": "s7q4b", "num": "7.4b", "type": "short",
+          "prompt": "Identify the drainage pattern shown in figure b.",
+          "accept": ["parallel", "subparallel", "pinnate"],
+          "points": 0.5, "topic": "c", "answerSource": "claude", "confidence": "medium",
+          "figures": [{"media": "image16.jpg"}],
+          "explanation": "The tributaries run nearly parallel to one another and join the main stem at similar acute angles. This is a parallel pattern, typical of uniformly sloping surfaces. Some classifications call this narrow, feather-like form pinnate or subparallel."
+        },
+        {
+          "id": "s7q4c", "num": "7.4c", "type": "short",
+          "prompt": "Identify the drainage pattern shown in figure c.",
+          "accept": ["trellis", "trellised"],
+          "points": 0.5, "topic": "c", "answerSource": "claude", "confidence": "medium",
+          "figures": [{"media": "image24.jpg"}],
+          "explanation": "Main channels meet at roughly right angles, and each is lined with many short tributaries entering at right angles. This structurally controlled (fold or tilted-strata) arrangement is a trellis pattern."
+        },
+        {
+          "id": "s7q4d", "num": "7.4d", "type": "short",
+          "prompt": "Identify the drainage pattern shown in figure d.",
+          "accept": ["annular"],
+          "points": 0.5, "topic": "c", "answerSource": "claude", "confidence": "medium",
+          "figures": [{"media": "image15.jpg"}],
+          "explanation": "Streams curve in concentric arcs with short tributaries, following rings of weak rock around an eroded dome or basin. This is an annular pattern."
+        },
+        {
+          "id": "s7q5", "num": "7.5", "type": "mc",
+          "prompt": "Irrigation canals divert water from the main channel. What is the effect of irrigation canals alone on downstream salinity?",
+          "choices": ["They increase downstream salinity", "They decrease downstream salinity", "They have no impact on downstream salinity"],
+          "answer": 2, "points": 1, "topic": "j", "answerSource": "claude", "confidence": "medium",
+          "explanation": "Diverting water removes water and its dissolved salt in the same proportion, so the remaining river water keeps the same concentration. Downstream salinity rises from saline irrigation return flows and evaporation, not from the diversion itself."
+        },
+        {
+          "id": "s7q6a", "num": "7.6a", "type": "mc",
+          "prompt": "True or false: Floods can contribute to both erosion and deposition of levees.",
+          "choices": ["True", "False"],
+          "answer": 0, "points": 0.5, "topic": "e", "answerSource": "claude", "confidence": "high",
+          "explanation": "Overbank floods build natural levees by depositing coarse sediment next to the channel, and strong flood flows can also erode, scour or breach levees."
+        },
+        {
+          "id": "s7q6b", "num": "7.6b", "type": "mc",
+          "prompt": "True or false: Levees can fail without being directly overtopped.",
+          "choices": ["True", "False"],
+          "answer": 0, "points": 0.5, "topic": "j", "answerSource": "claude", "confidence": "high",
+          "explanation": "Levees can fail by underseepage and piping (sand boils), through-seepage, slope instability, or erosion of the levee face, all without water flowing over the top (e.g., several New Orleans failures in 2005)."
+        }
+      ]
+    }
+  ]
+}

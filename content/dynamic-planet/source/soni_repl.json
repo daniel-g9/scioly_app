@@ -1,0 +1,376 @@
+{
+  "id": "soni_repl",
+  "title": "SONI 2023 (Replacement Test)",
+  "tournament": "Science Olympiad National Invitational (SONI) - Replacement exam",
+  "year": null,
+  "division": "C",
+  "timeLimit": 50,
+  "officialKey": true,
+  "notes": "Answers come from the official key: bold choices, check marks and 'Solution' boxes. Two key answers were corrected (Q1 and Q24). The explanations say why.",
+  "skipped": [],
+  "sections": [
+    {
+      "title": "Streamflow and stream gauges",
+      "questions": [
+        {"id": "q1", "num": "1", "type": "mc", "points": 1, "topic": "f",
+         "prompt": "The figure shows a USGS stream gauge record (Rillito Creek at Dodge Boulevard, Tucson, AZ, 2005-2015). Is the streamflow at this gauge",
+         "choices": ["Perennial", "Intermittent", "Tidal", "Varzea", "It is impossible to say"],
+         "answer": 1, "answerSource": "corrected", "confidence": "medium",
+         "explanation": "The key marks 'Perennial', but the record sits at zero discharge most of the time, with short spikes after storms. Rillito Creek in Tucson is a well-known non-perennial (ephemeral or intermittent) desert stream, so 'Intermittent' is the best choice offered.",
+         "figures": [{"page": 2, "imgs": ["p2i1"]}]},
+        {"id": "q2", "num": "2", "type": "mc", "points": 2, "topic": "f",
+         "prompt": "The figure shows the same USGS stream gauge record. The recurrence interval for a flow of 5000 (cubic feet per second, as plotted) in years is",
+         "choices": ["1.0", "1.6", "2", "6.0"],
+         "answer": 1, "answerSource": "key",
+         "explanation": "In about 10 years of record, the 5000 level is reached or exceeded in roughly 6 years (2005, 2006, 2007, 2010, 2011, 2014). The recurrence interval ≈ years of record / number of exceedances ≈ 10/6 ≈ 1.6-1.8 years, and 1.6 is the closest choice.",
+         "figures": [{"page": 3, "imgs": ["p3i1"]}]},
+        {"id": "q3", "num": "3", "type": "free", "points": 3, "topic": "g",
+         "prompt": "Explain how a stream flowing in a channel down a hillside can see its flow increase, even if there are no tributaries joining it and there is no precipitation.",
+         "rubric": [
+           {"text": "The added flow comes from groundwater (baseflow) - the stream becomes a gaining stream", "pts": 2},
+           {"text": "Because the channel intersects an aquifer or its bed drops below the water table, so groundwater seeps into the channel", "pts": 1}
+         ],
+         "modelAnswer": "The stream gains water from groundwater. As it flows downhill, its channel can cut into an aquifer, or its bed can drop below the water table. The hydraulic head in the surrounding ground is then higher than the stream surface, so groundwater seeps or springs into the channel as baseflow. It becomes a gaining (effluent) stream, and its discharge increases without tributaries or rain.",
+         "answerSource": "key",
+         "explanation": "Groundwater discharges into a stream wherever the water table stands above the streambed."},
+        {"id": "q4", "num": "4", "type": "numeric", "points": 3, "topic": "a",
+         "prompt": "A watershed with an area 200 km² receives 2 cm of rain. What is the average flow in m³/s at the mouth of the watershed if it takes 1 day for the water to drain away?",
+         "value": 46.3, "tol": 0.7, "unit": "m³/s", "answerSource": "key",
+         "explanation": "Volume = 200 × 10⁶ m² × 0.02 m = 4 × 10⁶ m³, and 4 × 10⁶ ÷ 86,400 s = 46.3 m³/s. The key prints 46.9 but accepts anything from 46 to 47."}
+      ]
+    },
+    {
+      "title": "Topographic map - Lehigh Valley, PA",
+      "context": "Consider the topographic map from the Lehigh Valley in PA (Mauch Chunk, Nesquehoning Creek, Jim Thorpe).",
+      "questions": [
+        {"id": "q5a", "num": "5A", "type": "short", "points": 1, "topic": "c", "prompt": "What kind of drainage pattern does this show?",
+         "accept": ["trellis"], "answerSource": "key",
+         "explanation": "Long streams run along valleys between parallel folded ridges of the Valley and Ridge province, and short tributaries join at right angles. That is a trellis pattern.",
+         "figures": [{"page": 4, "imgs": ["p4i1"]}]},
+        {"id": "q5b", "num": "5B", "type": "numeric", "points": 3, "topic": "k",
+         "prompt": "Mauch Lake is about 2 miles in length. What is the gradient of Nesquehoning Creek between the Lake and where it feeds into the Lehigh River near Jim Thorpe, PA in the northeast (contour interval is 20 feet)? Give the gradient as a dimensionless ratio (rise/run).",
+         "value": 0.006, "tol": 0.001, "unit": "", "answerSource": "key",
+         "explanation": "The key counts about 120 ft of drop over about 4 miles (≈ 21,000 ft): 120/21,000 ≈ 0.006, or about 30 ft/mi. Answers from 0.005 to 0.007 are accepted.",
+         "figures": [{"page": 4, "imgs": ["p4i1"]}]},
+        {"id": "q5c", "num": "5C", "type": "mc", "points": 1, "topic": "c",
+         "prompt": "Are the rivers that run north-south to the north of Nesquehoning Creek in the Mauch Chunk tributaries or distributaries?",
+         "choices": ["Tributaries", "Distributaries"], "answer": 0, "answerSource": "key",
+         "explanation": "These streams flow into Nesquehoning Creek and add to its flow, so they are tributaries. Distributaries split off from a main channel, as on a delta.",
+         "figures": [{"page": 4, "imgs": ["p4i1"]}]}
+      ]
+    },
+    {
+      "title": "Channels and knickpoints",
+      "questions": [
+        {"id": "q6", "num": "6", "type": "mc", "points": 2, "topic": "d",
+         "context": "A streamtable experiment (Limaye, JGR 2020) tested what controls the width of a braided river channel belt. Left plots: slope 0.01; right plots: slope 0.02. Upper row: discharge 0.25 L/s; lower row: discharge 0.12 L/s. Colors show the bed edge at various times; red lines show the final channel-belt extent.",
+         "prompt": "Which of the following sentences describes the results from these four experiments?",
+         "choices": ["Both the average width and size of meanders of the channel bed increase with slope.", "Both the average width and size of meanders of the channel bed increase with discharge.", "The average width of the channel increases with discharge, but the size of meanders decreases with discharge.", "Discharge does not affect the average width of the channel bed, but slope has a big effect on the average width of the channel bed.", "No patterns can be discerned from this small set of experiments."],
+         "answer": 2, "answerSource": "key",
+         "explanation": "The higher-discharge runs (top row) produce a clearly wider channel belt. The low-discharge runs (bottom row) show narrower belts with larger, more regular meander-like wiggles relative to their width.",
+         "figures": [{"page": 4, "imgs": ["p4i2"]}]},
+        {"id": "q7", "num": "7", "type": "mc", "points": 2, "topic": "d",
+         "prompt": "The figure shows the Wind River in Wyoming. Estimate the sinuosity of this river.",
+         "choices": ["1", "1.6", "2.2", "2.8", "4", "It is impossible to say from this figure"],
+         "answer": 2, "answerSource": "key",
+         "explanation": "Sinuosity is channel length divided by straight-line (valley) length. The tight loop in the photo makes the channel roughly twice as long as the straight path, about 2.2, which is a strongly meandering river.",
+         "figures": [{"page": 5, "imgs": ["p5i1"]}]},
+        {"id": "q8a", "num": "8A", "type": "numeric", "points": 1, "topic": "e",
+         "context": "The figure shows a cross-section (longitudinal profile) of a short section of streambed in central Iowa monitored over five years. Colored regions show strata at the start; lines show bed surveys at different times (May 2006, Sep 2007, Apr 2008, Nov 2008, Mar 2009, Oct 2010).",
+         "prompt": "Roughly where (give horizontal coordinate, in m) is the knickpoint found in April 2008?",
+         "value": 10, "tol": 2, "unit": "m", "answerSource": "key",
+         "explanation": "The April 2008 survey line drops steeply (the knickpoint) at about 10 m along the stream centerline.",
+         "figures": [{"page": 5, "imgs": ["p5i2"]}]},
+        {"id": "q8b", "num": "8B", "type": "free", "points": 2, "topic": "e",
+         "context": "The figure shows a cross-section (longitudinal profile) of a short section of streambed in central Iowa monitored over five years. Colored regions show strata at the start; lines show bed surveys at different times.",
+         "prompt": "How does the knickpoint change over time and why?",
+         "rubric": [
+           {"text": "The knickpoint migrates upstream over time", "pts": 1},
+           {"text": "Because of erosion at the steep step (headcut erosion/plunge-pool scour undermining the face)", "pts": 1}
+         ],
+         "modelAnswer": "The knickpoint migrates upstream over time: each successive survey shows the steep step farther along. Flow accelerating over the step erodes and undercuts the face (headcut erosion), so the step retreats upstream.",
+         "answerSource": "key",
+         "explanation": "Knickpoints retreat upstream because erosion is concentrated at the steep face.",
+         "figures": [{"page": 5, "imgs": ["p5i2"]}]},
+        {"id": "q8c", "num": "8C", "type": "free", "points": 2, "topic": "f",
+         "context": "The figure shows a cross-section (longitudinal profile) of a short section of streambed in central Iowa monitored over five years. Colored regions show strata at the start; lines show bed surveys at different times.",
+         "prompt": "Between what two periods would you expect to have found the strongest flow and why?",
+         "rubric": [
+           {"text": "Between March 2009 and October 2010", "pts": 1},
+           {"text": "Because that interval shows the largest knickpoint retreat and erosion of the heaviest (coarsest) sediment, requiring the strongest flow", "pts": 1}
+         ],
+         "modelAnswer": "Between March 2009 and October 2010. That interval shows the largest retreat of the knickpoint and deep erosion into the coarser sand and sandy-loam layers. Moving that much material, including the heaviest sediment, requires the strongest streamflow.",
+         "answerSource": "key",
+         "explanation": "The amount of erosion, and the size of sediment eroded, record how strong the flow was.",
+         "figures": [{"page": 5, "imgs": ["p5i2"]}]},
+        {"id": "q9", "num": "9", "type": "free", "points": 3, "topic": "e",
+         "prompt": "Explain how faulting can result in stream capture.",
+         "rubric": [
+           {"text": "Fault movement uplifts (or tilts/drops) a block across the stream's course downstream of its headwaters", "pts": 1},
+           {"text": "This blocks or reverses the gradient of the original course (or steepens an adjacent stream so it erodes headward faster)", "pts": 1},
+           {"text": "The upper part of the stream is diverted into a neighboring drainage (captured)", "pts": 1}
+         ],
+         "modelAnswer": "Faulting can uplift (or tilt) a block of land downstream of a stream's headwaters. The uplift dams the stream or reverses its gradient, so the upper part of the stream can no longer follow its old course. Its water is diverted into a neighboring, lower drainage. Faulting can also drop one block, steepening a neighboring stream so it erodes headward into the first stream's basin and captures it.",
+         "answerSource": "key",
+         "explanation": "The key's answer is uplift downstream of the head of the watershed, which diverts the upper stream into another drainage."},
+        {"id": "q10", "num": "10", "type": "free", "points": 2, "topic": "g",
+         "prompt": "You have a 500 ml beaker full of sediment. Describe how you would estimate the porosity of the sediment.",
+         "rubric": [
+           {"text": "Slowly add a measured volume of water (e.g. from a second beaker holding 500 ml) until water just reaches the top of the sediment", "pts": 1},
+           {"text": "Porosity = volume of water added / total volume of sediment (500 ml)", "pts": 1}
+         ],
+         "modelAnswer": "Fill a second container with a known volume of water, such as 500 ml. Slowly pour water into the sediment until the water level just reaches the top of the sediment. The volume of water used equals the pore volume, so porosity = water added ÷ 500 ml. For example, 150 ml ÷ 500 ml = 0.30, or 30%.",
+         "answerSource": "key",
+         "explanation": "Porosity is pore volume divided by total volume, and the water poured in fills the pores."}
+      ]
+    },
+    {
+      "title": "Groundwater",
+      "questions": [
+        {"id": "q11a", "num": "11a", "type": "mc", "points": 1, "topic": "g",
+         "context": "The figure shows a cross-section across Brooklyn and Queens, NY (Upper glacial, Jameco, Magothy and Lloyd aquifers, clay confining units, areas of salty groundwater).",
+         "prompt": "Suppose we drill a well to a depth of 1000 m on the Nassau County/Queens County line. Will such a well cause residents of Nassau County who get their water from the Magothy aquifer to experience problems from saltwater intrusion?",
+         "choices": ["Yes", "No"], "answer": 1, "answerSource": "key",
+         "explanation": "A well that deep draws from the Lloyd aquifer, which is separated from the Magothy by a clay confining layer.",
+         "figures": [{"page": 6, "imgs": ["p6i1"]}]},
+        {"id": "q11b", "num": "11b", "type": "free", "points": 2, "topic": "g",
+         "context": "The figure shows a cross-section across Brooklyn and Queens, NY (Upper glacial, Jameco, Magothy and Lloyd aquifers, clay confining units, areas of salty groundwater).",
+         "prompt": "Explain why or why not (well drilled to 1000 m on the Nassau/Queens line).",
+         "rubric": [
+           {"text": "At ~1000 m the well taps the deeper Lloyd aquifer, not the Magothy", "pts": 1},
+           {"text": "The clay confining layer between the Magothy and Lloyd aquifers keeps the pumping's hydraulic gradient (and any saltwater pulled in) from crossing into the Magothy", "pts": 1}
+         ],
+         "modelAnswer": "No. At about 1000 m depth on the county line, the well would be screened in the Lloyd aquifer, below the Magothy. The thick clay confining unit between the Magothy and Lloyd aquifers hydraulically separates them. Lowering the head in the Lloyd would not create a gradient that pulls saltwater into the Magothy, so Nassau residents using the Magothy would not be affected.",
+         "answerSource": "key",
+         "explanation": "Confining layers isolate aquifers, so pumping one does not change heads in the other.",
+         "figures": [{"page": 6, "imgs": ["p6i1"]}]},
+        {"id": "q12", "num": "12", "type": "free", "points": 2, "topic": "a",
+         "prompt": "A pressure driven pump can only raise water by 10 m, but the Shepherd's tree (Boscia albitrunca), a native of the Kalahari desert, can tap groundwater down to a depth of 70 m. How is this possible?",
+         "rubric": [
+           {"text": "Water is pulled up (under tension) rather than pushed by pressure - capillarity / cohesion-tension in very narrow conduits", "pts": 1},
+           {"text": "Fine roots and small fissures/xylem allow capillary forces (and transpiration) to create very large gradients in hydraulic (water) potential", "pts": 1}
+         ],
+         "modelAnswer": "A suction pump is limited to about 10 m because it relies on atmospheric pressure pushing water up. The tree instead pulls water up. In very narrow conduits (fine roots, small soil fissures and xylem vessels), capillarity and the cohesion of water molecules let transpiration from the leaves generate very large negative water potentials (tension). That allows water to be lifted from roughly 70 m deep.",
+         "answerSource": "key",
+         "explanation": "The key gives capillarity: narrow conduits allow very large hydraulic-potential gradients. Plant physiologists describe this as the cohesion-tension mechanism."}
+      ]
+    },
+    {
+      "title": "Lakes",
+      "questions": [
+        {"id": "q13", "num": "13", "type": "free", "points": 3, "topic": "h",
+         "context": "The plot shows temperature (top), chlorophyll (middle) and dissolved oxygen (bottom) vs. time (2011-2013) at several depths in Muskegon Lake, an estuary of Lake Michigan. Below 2 mg/L oxygen, animals that breathe oxygen generally die.",
+         "prompt": "Explain why the periods of hypoxia found in this estuary occur at the times at which they do.",
+         "rubric": [
+           {"text": "Hypoxia occurs in summer (late summer), at the deeper levels", "pts": 1},
+           {"text": "Summer thermal stratification isolates bottom water from the atmosphere (no mixing/reoxygenation)", "pts": 1},
+           {"text": "Algal blooms (high chlorophyll) at the surface die, sink and decompose, consuming oxygen in deep water", "pts": 1}
+         ],
+         "modelAnswer": "Hypoxia appears in summer at the deeper levels. In summer the lake is thermally stratified, so warm surface water sits over cooler bottom water and the bottom layer is cut off from the atmosphere. At the same time, high chlorophyll shows strong algal blooms near the surface. When the algae die, the organic matter sinks into the deeper layer, where decomposition by bacteria consumes the oxygen. Oxygen recovers in fall and winter when the lake mixes.",
+         "answerSource": "key",
+         "explanation": "Stratification blocks resupply of oxygen while decomposition of bloom material uses it up.",
+         "figures": [{"page": 7, "imgs": ["p7i1"]}]},
+        {"id": "q14", "num": "14", "type": "free", "points": 4, "topic": "h",
+         "prompt": "Describe the processes involved in forming a kettle lake.",
+         "rubric": [
+           {"text": "A retreating glacier leaves behind stranded/detached blocks of ice", "pts": 1},
+           {"text": "The ice blocks are partly or fully buried by outwash/till (kame-and-kettle topography)", "pts": 1},
+           {"text": "The ice block melts, leaving a depression (kettle)", "pts": 1},
+           {"text": "The depression fills with water (from the rising water table/groundwater and precipitation) to form the lake", "pts": 1}
+         ],
+         "modelAnswer": "As a glacier retreats, blocks of ice break off and are left stranded. Meltwater outwash and till bury them partly or completely, forming kame-and-kettle topography. When the buried ice eventually melts, the overlying sediment collapses into a depression called a kettle. If the kettle's floor lies below the water table, or it collects precipitation, it fills with water to become a kettle lake.",
+         "answerSource": "key",
+         "explanation": "Kettles are collapse depressions left by melting buried ice blocks."}
+      ]
+    },
+    {
+      "title": "Karst and tectonic lakes",
+      "questions": [
+        {"id": "q15a", "num": "15A", "type": "short", "points": 1, "topic": "g",
+         "prompt": "The feature shown is often found in karst terrain. What is it?",
+         "accept": ["sinkhole", "doline", "cenote", "sink"], "answerSource": "key",
+         "explanation": "The photo shows a steep-walled circular depression in limestone, partly filled with water, which is a sinkhole.",
+         "figures": [{"page": 8, "imgs": ["p8i1"]}]},
+        {"id": "q15b", "num": "15B", "type": "free", "points": 3, "topic": "g",
+         "prompt": "How does it (the sinkhole) form, and how does the rock type determine where it is found?",
+         "rubric": [
+           {"text": "Forms by dissolution of the bedrock by acidic (carbonic-acid) water", "pts": 1},
+           {"text": "...creating voids/cavities so the surface subsides or collapses into them", "pts": 1},
+           {"text": "Most common in soluble carbonate rocks (limestone, dolomite) or evaporites (gypsum, salt)", "pts": 1}
+         ],
+         "modelAnswer": "Rainwater absorbs CO₂ and becomes weak carbonic acid, which dissolves soluble bedrock along joints and fractures. This either lowers the surface into a bowl (a dissolution sinkhole) or opens underground cavities that the overlying rock or soil collapses or subsides into. Because it depends on dissolution, it is most common in easily dissolved carbonate rocks such as limestone and dolomite, and also in evaporites such as gypsum.",
+         "answerSource": "key",
+         "explanation": "Sinkholes require soluble rock, so they mark karst areas.",
+         "figures": [{"page": 8, "imgs": ["p8i1"]}]},
+        {"id": "q16a", "num": "16A", "type": "free", "points": 1, "topic": "h",
+         "context": "The plot shows bathymetric contours of Lake Tanganyika (left) and Lake Malawi (right) in the center of Africa. These lakes are examples of grabens.",
+         "prompt": "How do we know this?",
+         "rubric": [{"text": "Long, narrow lakes with very steep sides (closely spaced contours) and a relatively flat bottom", "pts": 1}],
+         "modelAnswer": "They are long and narrow with very steep sides, shown by closely spaced depth contours along the margins, and relatively flat floors. That is the shape of a down-dropped fault block bounded by normal faults.",
+         "answerSource": "key",
+         "explanation": "Steep, straight fault-bounded walls and a flat floor are the signature of a graben.",
+         "figures": [{"page": 9, "imgs": ["p9i1"]}]},
+        {"id": "q16b", "num": "16B", "type": "free", "points": 2, "topic": "h",
+         "context": "The plot shows bathymetric contours of Lake Tanganyika (left) and Lake Malawi (right) in the center of Africa. These lakes are examples of grabens.",
+         "prompt": "What does this mean about how they were formed?",
+         "rubric": [
+           {"text": "Formed by crustal extension - they are part of an opening rift (East African Rift)", "pts": 1},
+           {"text": "A block dropped down between normal faults, creating a deep basin that filled with water", "pts": 1}
+         ],
+         "modelAnswer": "They formed tectonically as part of an opening continental rift, the East African Rift. As the crust is pulled apart, a block drops down between parallel normal faults, making a deep, elongated basin that fills with water.",
+         "answerSource": "key",
+         "explanation": "Grabens are produced by extension, so these lakes record rifting.",
+         "figures": [{"page": 9, "imgs": ["p9i1"]}]}
+      ]
+    },
+    {
+      "title": "Water balance",
+      "questions": [
+        {"id": "q17a", "num": "17A", "type": "free", "points": 3, "topic": "a",
+         "prompt": "Write an equation describing the natural water balance for soil moisture, with terms that add water as positive terms and terms that remove water as negative terms.",
+         "rubric": [
+           {"text": "Change in soil moisture on the left (ΔS or dSM/dt)", "pts": 1},
+           {"text": "Precipitation (infiltration) as the positive term", "pts": 1},
+           {"text": "Evaporation + transpiration (evapotranspiration) and runoff (and drainage/percolation) as negative terms", "pts": 1}
+         ],
+         "modelAnswer": "ΔSoil moisture = Precipitation − (Evaporation + Transpiration) − Runoff, that is, ΔS = P − ET − R. Deep drainage (percolation to groundwater) can be included as another negative term.",
+         "answerSource": "key",
+         "explanation": "Storage change equals inputs minus outputs."},
+        {"id": "q17b", "num": "17B", "type": "free", "points": 2, "topic": "j",
+         "prompt": "Describe two ways in which this equation would be modified by human land use (additional terms or changes in the magnitude of individual terms).",
+         "rubric": [
+           {"text": "One valid modification (e.g. add an irrigation input term)", "pts": 1},
+           {"text": "A second valid modification (e.g. impermeable surfaces increase runoff; agriculture/crops change (increase) transpiration; drainage tiles increase drainage)", "pts": 1}
+         ],
+         "modelAnswer": "(1) Irrigation adds a new positive input term. (2) Impermeable surfaces (pavement, roofs) increase the runoff term and reduce infiltration. Other valid changes: agriculture can increase transpiration, deforestation decreases it, and tile drainage adds a drainage loss term.",
+         "answerSource": "key",
+         "explanation": "Human land use either adds water (irrigation) or changes how it is partitioned among runoff, ET and storage."},
+        {"id": "q18", "num": "18", "type": "free", "points": 4, "topic": "a",
+         "prompt": "Define the potential evapotranspiration (1 pt) and describe at least three parameters that it depends on (1 point each).",
+         "rubric": [
+           {"text": "PET = the maximum amount of water that could be evaporated and transpired given the atmospheric conditions if water supply were unlimited", "pts": 1},
+           {"text": "Parameter 1 (e.g. air temperature)", "pts": 1},
+           {"text": "Parameter 2 (e.g. solar radiation/insolation)", "pts": 1},
+           {"text": "Parameter 3 (e.g. wind speed, relative humidity)", "pts": 1}
+         ],
+         "modelAnswer": "Potential evapotranspiration is the maximum amount of water vapor that could be evaporated and transpired from a surface under the given atmospheric conditions if water were not limited. It depends on air temperature (warmer means more), solar radiation or insolation (the energy for vaporization), wind speed (removes moist air), and relative humidity (drier air means a larger vapor-pressure deficit and more ET).",
+         "answerSource": "key",
+         "explanation": "PET is set by the atmosphere's demand for water, not by how much water is available."},
+        {"id": "q19", "num": "19", "type": "numeric", "points": 3, "topic": "h",
+         "prompt": "A lake 250 km long and 100 km wide receives 1 m of rainfall each year and sees evaporation of 0.6 m/yr. If the average inflow to this lake is 1000 m³/s, what is the average outflow?",
+         "value": 1317, "tol": 15, "unit": "m³/s", "answerSource": "key",
+         "explanation": "Net gain = (1 − 0.6) m/yr × (2.5 × 10⁵ m × 1 × 10⁵ m) = 1 × 10¹⁰ m³/yr. Dividing by 3.17 × 10⁷ s/yr gives 317 m³/s. At steady state, outflow = 1000 + 317 ≈ 1317 m³/s."}
+      ]
+    },
+    {
+      "title": "Dams and sediment transport",
+      "questions": [
+        {"id": "q20", "num": "20", "type": "multi", "points": 2, "topic": "j",
+         "prompt": "Which of the following are reasons for removing dams from rivers? (mark all that are correct)",
+         "choices": ["Reducing flooding.", "Allowing fish migration.", "Reducing the effects of upstream land impacts on stream water quality.", "Filling of the reservoir behind the dam with sediment.", "All of the above.", "None of the above"],
+         "answers": [1, 3], "answerSource": "key",
+         "explanation": "Dams are removed to reopen fish passage and because reservoirs fill with sediment, which ends their usefulness and raises safety concerns. Removing a dam does not reduce flooding, and it does not reduce upstream land-use impacts."},
+        {"id": "q21a", "num": "21a", "type": "numeric", "points": 0.5, "topic": "d",
+         "prompt": "In the plot (Relationship of Transported Particle Size to Water Velocity), cobbles have a particle diameter between ___ cm and ___ cm. Give the lower limit (cm).",
+         "value": 6.4, "tol": 0.05, "unit": "cm", "answerSource": "key",
+         "explanation": "On the chart, cobbles lie between the 6.4 cm and 25.6 cm dashed lines.",
+         "figures": [{"page": 10, "imgs": ["p10i1"]}]},
+        {"id": "q21b", "num": "21b", "type": "numeric", "points": 0.5, "topic": "d",
+         "prompt": "In the plot, cobbles have a particle diameter between ___ cm and ___ cm. Give the upper limit (cm).",
+         "value": 25.6, "tol": 0.1, "unit": "cm", "answerSource": "key",
+         "explanation": "Above 25.6 cm, particles are boulders.",
+         "figures": [{"page": 10, "imgs": ["p10i1"]}]},
+        {"id": "q22", "num": "22", "type": "multi", "points": 1, "topic": "d",
+         "prompt": "During a flood, a stream flowing at a speed of 200 cm/s has the ability to transport (mark all correct answers)",
+         "choices": ["clay", "silt", "sand", "pebbles", "cobbles", "boulders"],
+         "answers": [0, 1, 2, 3, 4], "answerSource": "key",
+         "explanation": "On the chart, 200 cm/s corresponds to a maximum diameter of about 7-8 cm, just into the cobble range. Everything smaller can also be carried, but boulders (over 25.6 cm) cannot.",
+         "figures": [{"page": 10, "imgs": ["p10i2"]}]},
+        {"id": "q23", "num": "23", "type": "mc", "points": 3, "topic": "d",
+         "prompt": "Consider the following 3 rivers:\nRiver A: Maximum discharge 100 m³/s, width at mouth 10 m, depth at mouth 10 m\nRiver B: Maximum discharge 1000 m³/s, width at mouth 300 m, depth at mouth 10 m\nRiver C: Maximum discharge 100,000 m³/s, width 20,000 m, depth at mouth 20 m\nWhich river has the highest sediment competence?",
+         "choices": ["A", "B", "C", "B and C", "It is impossible to say."],
+         "answer": 0, "answerSource": "key",
+         "explanation": "Competence depends on velocity, and v = Q/(w·d). A: 100/(10·10) = 1.0 m/s. B: 1000/(300·10) = 0.33 m/s. C: 100,000/(20,000·20) = 0.25 m/s. River A is fastest, so it can move the largest particles."},
+        {"id": "q24", "num": "24", "type": "mc", "points": 1, "topic": "i",
+         "prompt": "The picture shows a",
+         "choices": ["Poorly sorted sedimentary deposit with the most likely original flow direction from right to left.", "Well-sorted sedimentary deposit with the most likely original flow direction from right to left.", "Poorly sorted sedimentary deposit with the most likely original flow direction from left to right.", "Well sorted sedimentary deposit with the most likely original flow direction from left to right."],
+         "answer": 2, "answerSource": "corrected", "confidence": "medium",
+         "explanation": "The key marks D ('well sorted', left to right), but the deposit mixes large slabs, pebbles and fine reddish matrix, so it is poorly sorted. The flat clasts are imbricated, stacked and tilted like shingles dipping upstream, which supports the key's left-to-right flow direction.",
+         "figures": [{"page": 11, "imgs": ["p11i1"]}]},
+        {"id": "q25", "num": "25", "type": "free", "points": 2, "topic": "i",
+         "prompt": "The Curiosity rover on Mars was sent to explore the feature shown in the false color image. Given the goal of discovering evidence of past life on Mars, why does it make sense to go to this location?",
+         "rubric": [
+           {"text": "Identifies the feature as a fossil (ancient) river delta - flowing water once entered a standing body of water (lake) here", "pts": 1},
+           {"text": "Deltas deposit fine sediment that can preserve organic matter / biosignatures, and liquid water is needed for life", "pts": 1}
+         ],
+         "modelAnswer": "The fan of branching channels is a fossil river delta, built where an ancient river flowed into a crater lake. Liquid water is essential for life as we know it. On Earth, deltas rapidly bury fine-grained sediment that preserves organic matter and microbial biosignatures, so a delta is one of the best places to search for evidence of past life. (This image appears to be Jezero crater's delta, which is actually being explored by the Perseverance rover, not Curiosity.)",
+         "answerSource": "key",
+         "explanation": "Deltas record long-lived liquid water and are good at preserving organic material.",
+         "figures": [{"page": 12, "imgs": ["p12i1"]}]}
+      ]
+    },
+    {
+      "title": "Pollution and stream order",
+      "questions": [
+        {"id": "q26", "num": "26", "type": "mc", "points": 1, "topic": "j",
+         "prompt": "True or false: A sewage outflow is an example of nonpoint pollution.",
+         "choices": ["True", "False"], "answer": 1, "answerSource": "key",
+         "explanation": "A sewage outfall discharges from a single identifiable pipe, which makes it a point source."},
+        {"id": "q27", "num": "27", "type": "mc", "points": 1, "topic": "j",
+         "prompt": "True or false: Inflow of groundwater contaminated with agricultural chemicals to an estuary is an example of nonpoint pollution.",
+         "choices": ["True", "False"], "answer": 0, "answerSource": "key",
+         "explanation": "Agricultural chemicals reach groundwater from diffuse sources across many fields, so this is nonpoint pollution."},
+        {"id": "q28a", "num": "28A", "type": "numeric", "points": 1, "topic": "c",
+         "context": "The map shows the Patapsco watershed in Maryland, with streams labeled A, B and C.",
+         "prompt": "List the stream order for the stream denoted by A.",
+         "value": 1, "tol": 0, "unit": "", "answerSource": "key",
+         "explanation": "At the map's scale, stream A is an unbranched headwater branch, so it is first order.",
+         "figures": [{"page": 12, "imgs": ["p12i2"]}]},
+        {"id": "q28b", "num": "28B", "type": "numeric", "points": 1, "topic": "c",
+         "context": "The map shows the Patapsco watershed in Maryland, with streams labeled A, B and C.",
+         "prompt": "List the stream order for the stream denoted by B.",
+         "value": 1, "tol": 0, "unit": "", "answerSource": "key",
+         "explanation": "Stream B is also an unbranched headwater branch on this map, so it is first order.",
+         "figures": [{"page": 12, "imgs": ["p12i2"]}]},
+        {"id": "q28c", "num": "28C", "type": "numeric", "points": 1, "topic": "c",
+         "context": "The map shows the Patapsco watershed in Maryland, with streams labeled A, B and C.",
+         "prompt": "List the stream order for the stream denoted by C.",
+         "value": 2, "tol": 0, "unit": "", "answerSource": "key",
+         "explanation": "C lies below the junction of the two first-order branches A and B. Two equal orders joining raise the order by one, so C is second order (Strahler).",
+         "figures": [{"page": 12, "imgs": ["p12i2"]}]}
+      ]
+    },
+    {
+      "title": "Definitions (2 pts each)",
+      "questions": [
+        {"id": "q29a", "num": "29A", "type": "free", "points": 2, "topic": "a",
+         "prompt": "Define: Permafrost",
+         "rubric": [
+           {"text": "Ground (soil/rock/sediment) that remains frozen (at or below 0°C)", "pts": 1},
+           {"text": "...permanently, i.e. for at least two consecutive years", "pts": 1}
+         ],
+         "modelAnswer": "Permafrost is ground (soil, sediment or rock) that stays at or below 0°C, frozen, for at least two consecutive years. It is often overlain by a seasonally thawing active layer.",
+         "answerSource": "key",
+         "explanation": "The definition is based on temperature and duration: perennially frozen ground."},
+        {"id": "q29b", "num": "29B", "type": "free", "points": 2, "topic": "e",
+         "prompt": "Define: Oxbow lake",
+         "rubric": [
+           {"text": "A (crescent/U-shaped) lake formed from a meander loop of a river", "pts": 1},
+           {"text": "...that is cut off from the main channel when the river cuts through the meander neck", "pts": 1}
+         ],
+         "modelAnswer": "An oxbow lake is a crescent-shaped lake that forms when a meandering river cuts across the narrow neck of a meander loop, for example during a flood. Deposition then seals off the abandoned loop from the new channel.",
+         "answerSource": "key",
+         "explanation": "Oxbows are abandoned meander loops."},
+        {"id": "q29c", "num": "29C", "type": "free", "points": 2, "topic": "a",
+         "prompt": "Define: Pingo",
+         "rubric": [
+           {"text": "A (dome-shaped) hill/mound with a core of ice", "pts": 1},
+           {"text": "Found in permafrost (periglacial) environments", "pts": 1}
+         ],
+         "modelAnswer": "A pingo is a dome-shaped hill with a core of ice. It forms in permafrost regions when groundwater freezes and expands, pushing up the overlying ground.",
+         "answerSource": "key",
+         "explanation": "Pingos are ice-cored mounds unique to permafrost terrain."}
+      ]
+    }
+  ]
+}

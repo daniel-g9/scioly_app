@@ -1,0 +1,1598 @@
+{
+ "id": "dptestkey",
+ "title": "High Desert Invitational 2023",
+ "tournament": "High Desert Invitational (HDI)",
+ "year": 2023,
+ "division": "C",
+ "timeLimit": 50,
+ "officialKey": true,
+ "notes": "Scilympiad answer key (file 'DYNAMIC PLANET TEST KEY'). The 10-point honesty-policy item (#1) was dropped. Five key answers were corrected (Q3, Q9, Q12, Q22, Q27). Q55a/Q55c need a Lincoln Creek map that is not in the file.",
+ "skipped": [
+  {
+   "num": "55a",
+   "reason": "Gradient of Lincoln Creek must be read from a map that is missing from the file (2 pts)"
+  },
+  {
+   "num": "55c",
+   "reason": "Strahler order of Lincoln Creek requires the missing map (2 pts)"
+  }
+ ],
+ "sections": [
+  {
+   "title": "Multiple choice",
+   "questions": [
+    {
+     "id": "q2",
+     "num": "2",
+     "type": "multi",
+     "prompt": "Which of the following is the sinuosity of a river? (Mark ALL correct answers)",
+     "points": 4,
+     "topic": "d",
+     "answerSource": "key",
+     "choices": [
+      "actual path length/shortest path length",
+      "sin(length of channel/width of channel)",
+      "the number of meanders in a given length of the river",
+      "channel length/valley length"
+     ],
+     "answers": [
+      0,
+      3
+     ],
+     "explanation": "Sinuosity is the ratio of the channel (actual path) length to the straight-line or valley length between the same two points."
+    },
+    {
+     "id": "q3",
+     "num": "3",
+     "type": "multi",
+     "prompt": "Which of the following is true of porosity? (Mark ALL correct answers)",
+     "points": 4,
+     "topic": "g",
+     "answerSource": "corrected",
+     "choices": [
+      "It depends on grain size of sediments",
+      "Poorly sorted sediments tend to have a higher porosity",
+      "It determines how much water a rock or sediment can contain",
+      "The measurement of porosity ranges from 0-1"
+     ],
+     "answers": [
+      0,
+      2,
+      3
+     ],
+     "explanation": "Porosity (void volume / total volume, a fraction from 0 to 1) sets how much water a material can hold and varies with grain size (fine clays are more porous). Poorly sorted sediments have LOWER porosity because small grains fill the gaps between large ones; the official key also marked B, which is incorrect.",
+     "confidence": "high"
+    },
+    {
+     "id": "q4",
+     "num": "4",
+     "type": "multi",
+     "prompt": "What is true of suspended load? (Mark ALL correct answers)",
+     "points": 4,
+     "topic": "d",
+     "answerSource": "key",
+     "choices": [
+      "This is used to describe the dissolved ions that are carried in solution in a stream or river.",
+      "This is used to describe the sediment that is carried by the flow of a river and almost never touches the river bed.",
+      "It is generally comprised of particles of fine sand, silt, or clay",
+      "It is generally comprised of Na⁺, K⁺, and PO₄³⁻"
+     ],
+     "answers": [
+      1,
+      2
+     ],
+     "explanation": "Suspended load is fine sediment (clay, silt, fine sand) held up in the flow by turbulence; dissolved ions make up the dissolved load."
+    },
+    {
+     "id": "q5",
+     "num": "5",
+     "type": "multi",
+     "prompt": "What is the force between groundwater and the surface of rocks/sediment (due to ions on the surface of mineral grains)? (Mark ALL correct answers)",
+     "points": 4,
+     "topic": "g",
+     "answerSource": "key",
+     "choices": [
+      "capillarity",
+      "London dispersion forces",
+      "capillary tension",
+      "force of molecular attraction"
+     ],
+     "answers": [
+      3
+     ],
+     "explanation": "Water is held as thin films on grain surfaces by molecular attraction (adhesion) to charged mineral surfaces; this is what keeps specific retention water from draining."
+    },
+    {
+     "id": "q6",
+     "num": "6",
+     "type": "multi",
+     "prompt": "The following are often found in rocks that form karst formations: (Mark ALL correct answers)",
+     "points": 4,
+     "topic": "g",
+     "answerSource": "key",
+     "choices": [
+      "NaCl",
+      "CaSO₄",
+      "CaCO₃",
+      "NH₄"
+     ],
+     "answers": [
+      2
+     ],
+     "explanation": "Most karst forms in limestone and dolomite, whose main mineral is calcite (CaCO₃). (Evaporite karst in gypsum/anhydrite, CaSO₄, and salt also exists but is much less common; the key counts only CaCO₃.)"
+    },
+    {
+     "id": "q7",
+     "num": "7",
+     "type": "multi",
+     "prompt": "Where is the water fastest in a meandering stream? (Mark ALL correct answers)",
+     "points": 4,
+     "topic": "f",
+     "answerSource": "key",
+     "choices": [
+      "At the surface of the water",
+      "Right below the surface of the water",
+      "Along the sides of the channel",
+      "At the very bottom of the channel"
+     ],
+     "answers": [
+      1
+     ],
+     "explanation": "Friction with the bed and banks slows flow there, and slight air resistance slows the very surface, so maximum velocity is just below the surface (over the deepest part of the channel)."
+    },
+    {
+     "id": "q8",
+     "num": "8",
+     "type": "multi",
+     "prompt": "Which of the following occur when a lake undergoes turnover? (Mark ALL correct answers)",
+     "points": 4,
+     "topic": "h",
+     "answerSource": "key",
+     "choices": [
+      "The water throughout the lake mixes",
+      "The water at the very bottom of the lake remains dense and cold",
+      "The water becomes a uniform temperature",
+      "Thermocline disappears"
+     ],
+     "answers": [
+      0,
+      2,
+      3
+     ],
+     "explanation": "Turnover happens when the lake becomes nearly uniform in temperature and density, the thermocline disappears, and wind mixes the whole water column."
+    },
+    {
+     "id": "q9",
+     "num": "9",
+     "type": "multi",
+     "prompt": "Stream capacity is dependent on: (Mark ALL correct answers)",
+     "points": 4,
+     "topic": "d",
+     "answerSource": "corrected",
+     "choices": [
+      "Type of rock that composes the river channel",
+      "Volume of the river",
+      "Wetted perimeter of the river channel",
+      "Velocity of the river"
+     ],
+     "answers": [
+      1,
+      3
+     ],
+     "explanation": "Capacity (maximum total load) is directly related to discharge - the volume of water flowing, which is velocity × area - so both volume and velocity matter. The official key marked only D (velocity); B is added because textbooks (e.g. Tarbuck) state capacity increases with the volume of water (discharge).",
+     "confidence": "medium"
+    },
+    {
+     "id": "q10",
+     "num": "10",
+     "type": "multi",
+     "prompt": "The following are all examples of nick points except: (Mark ALL correct answers)",
+     "points": 4,
+     "topic": "e",
+     "answerSource": "key",
+     "choices": [
+      "lake",
+      "cascade waterfall",
+      "fault",
+      "fan waterfall"
+     ],
+     "answers": [
+      2
+     ],
+     "explanation": "Knickpoints are sharp changes in channel slope such as waterfalls or lakes; a fault is a possible cause of a knickpoint, not a knickpoint itself."
+    },
+    {
+     "id": "q11",
+     "num": "11",
+     "type": "mc",
+     "prompt": "As the velocity of a stream decreases, which transported particle size would settle to the stream's bottom first?",
+     "points": 1,
+     "topic": "d",
+     "answerSource": "key",
+     "choices": [
+      "clay",
+      "silt",
+      "pebble",
+      "sand"
+     ],
+     "answer": 2,
+     "explanation": "The largest, heaviest particles (pebbles) settle first as velocity drops; clay settles last."
+    },
+    {
+     "id": "q12",
+     "num": "12",
+     "type": "mc",
+     "prompt": "Which or the following is not an environmental function of wetlands?",
+     "points": 1,
+     "topic": "h",
+     "answerSource": "corrected",
+     "choices": [
+      "increasing runoff",
+      "absorbing and removing pollutants from water",
+      "trapping carbon that would otherwise be released into the air",
+      "controlling floods"
+     ],
+     "answer": 0,
+     "explanation": "Wetlands store water and slow it down, DECREASING runoff; they also filter pollutants, store carbon (peat) and reduce floods. The official key marked C (trapping carbon), which is a real wetland function, so it is incorrect.",
+     "confidence": "high"
+    },
+    {
+     "id": "q13",
+     "num": "13",
+     "type": "mc",
+     "prompt": "The terms subsidence refers to",
+     "points": 1,
+     "topic": "j",
+     "answerSource": "key",
+     "choices": [
+      "failure of the groundwater supply",
+      "accumulation of sill behind a dam",
+      "sinking of ground when water has been withdrawn",
+      "intrusion of salt water into a freshwater aquifer"
+     ],
+     "answer": 2,
+     "explanation": "Land subsidence is the sinking of the ground surface when groundwater withdrawal lets fine-grained sediments compact."
+    },
+    {
+     "id": "q14",
+     "num": "14",
+     "type": "mc",
+     "prompt": "A common feature of thermal pollution and artificial eutrophication is that they both",
+     "points": 1,
+     "topic": "j",
+     "answerSource": "key",
+     "choices": [
+      "have sources that are difficult to identify and control.",
+      "cause large mats or algae to bloom in fresh water.",
+      "are a result or power plants and other industrial activity.",
+      "decrease the amount of oxygen dissolved in water"
+     ],
+     "answer": 3,
+     "explanation": "Warm water holds less dissolved oxygen, and eutrophication leads to oxygen depletion when algae die and decompose."
+    },
+    {
+     "id": "q15",
+     "num": "15",
+     "type": "mc",
+     "prompt": "Karst landscapes occur in areas high in",
+     "points": 1,
+     "topic": "g",
+     "answerSource": "key",
+     "choices": [
+      "calcium",
+      "limestone",
+      "shale",
+      "sandstone"
+     ],
+     "answer": 1,
+     "explanation": "Karst develops where soluble carbonate rock, chiefly limestone, is dissolved by slightly acidic groundwater."
+    },
+    {
+     "id": "q16",
+     "num": "16",
+     "type": "mc",
+     "prompt": "Which of these landforms is characteristic of an area with karst topography?",
+     "points": 1,
+     "topic": "g",
+     "answerSource": "key",
+     "choices": [
+      "mountains",
+      "canyons",
+      "sinkholes",
+      "drumlins"
+     ],
+     "answer": 2,
+     "explanation": "Sinkholes (dolines) are the signature landform of karst."
+    },
+    {
+     "id": "q17",
+     "num": "17",
+     "type": "mc",
+     "prompt": "Four of the following are harmful environmental effects of a severe drought, one is not. Choose the one that is not.",
+     "points": 1,
+     "topic": "b",
+     "answerSource": "key",
+     "choices": [
+      "dries out soil",
+      "reduces moisture in the air from evaporation",
+      "reduces stream flows",
+      "decreases tree growth and biomass",
+      "reduces crop yields"
+     ],
+     "answer": 1,
+     "explanation": "Per the key: drying soil, lower streamflow, reduced tree growth and lower crop yields are direct harmful effects; reduced atmospheric moisture is a feedback rather than a listed ecological harm."
+    },
+    {
+     "id": "q18",
+     "num": "18",
+     "type": "mc",
+     "prompt": "Ocean water ____________ than fresh water.",
+     "points": 1,
+     "topic": "a",
+     "answerSource": "key",
+     "choices": [
+      "freezes at a higher temperature",
+      "contains more salts",
+      "supports fewer fish",
+      "is less abundant"
+     ],
+     "answer": 1,
+     "explanation": "Seawater has ~35 ppt dissolved salts; it freezes at a LOWER temperature (about -1.9 °C) and is far more abundant (~97% of Earth's water)."
+    },
+    {
+     "id": "q19",
+     "num": "19",
+     "type": "mc",
+     "prompt": "Which of the following statements is not correct?",
+     "points": 1,
+     "topic": "f",
+     "answerSource": "key",
+     "choices": [
+      "Lakes may contain a region that receives little sunlight.",
+      "Wetlands help remove Pollutants from water.",
+      "Swamps are dominated by woody shrubs and water-loving trees.",
+      "Rivers generally move faster, and their oxygen levels decrease, as they near the ocean"
+     ],
+     "answer": 3,
+     "explanation": "In the standard freshwater-biome description, rivers near the mouth are slower, warmer and murkier with lower oxygen - so the claim that they move faster makes this statement the incorrect one; the other three statements are true."
+    },
+    {
+     "id": "q20",
+     "num": "20",
+     "type": "mc",
+     "prompt": "Which factor least affects the rate of runoff?",
+     "points": 1,
+     "topic": "a",
+     "answerSource": "key",
+     "choices": [
+      "slope",
+      "vegetation",
+      "volume of runoff",
+      "nearness to water"
+     ],
+     "answer": 3,
+     "explanation": "Runoff rate depends on slope, vegetation cover and the amount of water; simple proximity to a water body has little effect."
+    },
+    {
+     "id": "q21",
+     "num": "21",
+     "type": "multi",
+     "prompt": "Which of the following terms are associated with transportation? (Mark ALL correct answers)",
+     "points": 4,
+     "topic": "d",
+     "answerSource": "key",
+     "choices": [
+      "Saltation",
+      "Solution",
+      "Corrosion",
+      "Attrition",
+      "Traction",
+      "Suspension"
+     ],
+     "answers": [
+      0,
+      1,
+      4,
+      5
+     ],
+     "explanation": "Streams transport sediment by traction (rolling/sliding), saltation (bouncing), suspension and solution; corrosion and attrition are erosion processes."
+    },
+    {
+     "id": "q22",
+     "num": "22",
+     "type": "mc",
+     "prompt": "What will occur if the precipitation rate is greater than the initial infiltration capacity?",
+     "points": 1,
+     "topic": "a",
+     "answerSource": "corrected",
+     "choices": [
+      "The precipitation will immediately pool at the surface.",
+      "The precipitation will immediately infiltrate into the ground",
+      "The precipitation will infiltrate, but some precipitation will remain on the land surface.",
+      "The precipitation will never infiltrate into the ground."
+     ],
+     "answer": 2,
+     "explanation": "Water still infiltrates at the infiltration capacity; only the excess (rainfall rate minus infiltration capacity) ponds and becomes Hortonian overland flow. The official key marked A ('immediately pool'), which wrongly implies no water infiltrates.",
+     "confidence": "medium"
+    },
+    {
+     "id": "q23",
+     "num": "23",
+     "type": "mc",
+     "prompt": "The respective depth and width of a rectangular channel are 4 meters and 10 meters. Calculate the discharge of water through the channel if the bed slope is 1/600 and Chezy's constant is 50.\n________ m³/s",
+     "points": 1,
+     "topic": "f",
+     "answerSource": "key",
+     "choices": [
+      "3.04",
+      "3.33",
+      "121.66",
+      "145.99"
+     ],
+     "answer": 2,
+     "explanation": "A = 4 × 10 = 40 m²; P = 10 + 2(4) = 18 m; R = 40/18 = 2.222 m; V = C√(RS) = 50√(2.222/600) = 3.04 m/s; Q = VA = 3.04 × 40 ≈ 121.7 m³/s."
+    },
+    {
+     "id": "q24",
+     "num": "24",
+     "type": "mc",
+     "prompt": "Streams with which characteristic are likely to have the most biodiversity?",
+     "points": 1,
+     "topic": "c",
+     "answerSource": "key",
+     "choices": [
+      "Strahler order of 0",
+      "Lower Strahler order",
+      "Higher Strahler order",
+      "Strahler orders have no impact on biodiversity"
+     ],
+     "answer": 2,
+     "explanation": "Per the key, higher-order streams (more habitat variety and inputs) support more species. (The River Continuum Concept places peak diversity in mid-order streams, 3-5.)"
+    },
+    {
+     "id": "q25",
+     "num": "25",
+     "type": "mc",
+     "prompt": "Which of the following is not a common pollutant associated with point source pollution?",
+     "points": 1,
+     "topic": "j",
+     "answerSource": "key",
+     "choices": [
+      "Carbon dioxide",
+      "Heavy metals",
+      "Nitrogen oxides",
+      "Ammonium nitrate"
+     ],
+     "answer": 3,
+     "explanation": "Ammonium nitrate is a fertilizer that enters water mainly through diffuse agricultural runoff (nonpoint source); CO₂, NOₓ and heavy metals come from smokestacks and industrial outfalls."
+    },
+    {
+     "id": "q26",
+     "num": "26",
+     "type": "mc",
+     "prompt": "Between points A and B on a river, there is a river-parallel distance of 1.08 km and a straight-line distance of 0.60 km, what is the sinuosity of this river?",
+     "points": 1,
+     "topic": "d",
+     "answerSource": "key",
+     "choices": [
+      ".48",
+      ".56",
+      "1.68",
+      "1.8"
+     ],
+     "answer": 3,
+     "explanation": "Sinuosity = 1.08 / 0.60 = 1.8."
+    },
+    {
+     "id": "q27",
+     "num": "27",
+     "type": "mc",
+     "prompt": "Which type of rock would you expect to find a cavern in?",
+     "points": 1,
+     "topic": "g",
+     "answerSource": "corrected",
+     "choices": [
+      "Granite",
+      "Shale",
+      "Both",
+      "Neither"
+     ],
+     "answer": 3,
+     "explanation": "Caverns form by dissolution of soluble rock (limestone, dolomite, gypsum). Granite's silicate minerals are essentially insoluble, and shale is insoluble and nearly impermeable, so neither normally hosts caverns. The official key marked A (granite), which is incorrect.",
+     "confidence": "high"
+    },
+    {
+     "id": "q28",
+     "num": "28",
+     "type": "mc",
+     "prompt": "On the outside of a meander curve, when compared to the inside, the river's velocity is ______.",
+     "points": 1,
+     "topic": "d",
+     "answerSource": "key",
+     "choices": [
+      "Equal",
+      "Lower",
+      "higher",
+      "variable"
+     ],
+     "answer": 2,
+     "explanation": "Flow is fastest on the outside of a bend (cut bank erosion) and slowest on the inside (point bar deposition)."
+    },
+    {
+     "id": "q29",
+     "num": "29",
+     "type": "mc",
+     "prompt": "What identifies the \"competence\" of a stream?",
+     "points": 1,
+     "topic": "d",
+     "answerSource": "key",
+     "choices": [
+      "Stream velocity",
+      "The maximum particle size the stream carries",
+      "The volume of water in a particular section of a stream",
+      "The quantity of sediment carried by a stream"
+     ],
+     "answer": 1,
+     "explanation": "Competence is the largest particle a stream can move; capacity is the total load."
+    },
+    {
+     "id": "q30",
+     "num": "30",
+     "type": "mc",
+     "prompt": "What is the name of the device used to measure evaporation?",
+     "points": 1,
+     "topic": "k",
+     "answerSource": "key",
+     "choices": [
+      "Turbidimeter",
+      "Hygrometer",
+      "Atmometer",
+      "Lysimeter"
+     ],
+     "answer": 2,
+     "explanation": "An atmometer (evaporimeter) measures evaporation."
+    },
+    {
+     "id": "q31",
+     "num": "31",
+     "type": "mc",
+     "prompt": "How are oxbow lakes formed?",
+     "points": 1,
+     "topic": "e",
+     "answerSource": "key",
+     "choices": [
+      "Tectonic activity",
+      "Erosion and deposition",
+      "High stream velocity",
+      "Flooding",
+      "Glaciers"
+     ],
+     "answer": 1,
+     "explanation": "Erosion on outer banks narrows a meander neck until it is cut through, and deposition seals off the abandoned loop."
+    },
+    {
+     "id": "q32",
+     "num": "32",
+     "type": "mc",
+     "prompt": "Where could one find a knickpoint?",
+     "points": 1,
+     "topic": "e",
+     "answerSource": "key",
+     "choices": [
+      "Niagara Falls on the Canada-United States border",
+      "Bridalveil Fall in Yosemite",
+      "Dry Falls in Washington",
+      "All of the above",
+      "None of the above"
+     ],
+     "answer": 3,
+     "explanation": "All are knickpoints: Niagara (resistant caprock retreating upstream), Bridalveil (hanging valley left by glaciation) and Dry Falls (an abandoned Ice Age flood cataract)."
+    },
+    {
+     "id": "q33",
+     "num": "33",
+     "type": "mc",
+     "prompt": "What direction do knickpoints migrate, why?",
+     "points": 1,
+     "topic": "e",
+     "answerSource": "key",
+     "choices": [
+      "Upstream due to erosion",
+      "Upstream due to sediment deposition",
+      "Downstream due to erosion",
+      "Downstream due to sediment deposition"
+     ],
+     "answer": 0,
+     "explanation": "Erosion is concentrated at the steep step (e.g. undercutting at a waterfall's base), so the knickpoint retreats upstream (headward)."
+    },
+    {
+     "id": "q34",
+     "num": "34",
+     "type": "mc",
+     "prompt": "Which of the following sediments forms the most effective aquiclude?",
+     "points": 1,
+     "topic": "g",
+     "answerSource": "key",
+     "choices": [
+      "Sand",
+      "Clay",
+      "Gravel",
+      "Sandstone"
+     ],
+     "answer": 1,
+     "explanation": "Clay has tiny, poorly connected pores and very low hydraulic conductivity, so it blocks groundwater flow."
+    },
+    {
+     "id": "q35",
+     "num": "35",
+     "type": "mc",
+     "prompt": "Which of the following causes river rejuvenation?",
+     "points": 1,
+     "topic": "e",
+     "answerSource": "key",
+     "choices": [
+      "Rise in sea level",
+      "Uplift",
+      "Heavy Rain",
+      "Bifurcation"
+     ],
+     "answer": 1,
+     "explanation": "Rejuvenation occurs when base level drops relative to the land - by uplift or a fall (not rise) in sea level - renewing downcutting."
+    },
+    {
+     "id": "q36",
+     "num": "36",
+     "type": "mc",
+     "prompt": "Which of the following is not a form of accordant drainage?",
+     "points": 1,
+     "topic": "c",
+     "answerSource": "key",
+     "choices": [
+      "Consequent",
+      "Antecedent",
+      "Resequent",
+      "Subsequent",
+      "Insequent"
+     ],
+     "answer": 1,
+     "explanation": "Antecedent streams existed before the uplift and cut across the structure, so they are discordant; the others follow (accord with) the slope or structure."
+    },
+    {
+     "id": "q37",
+     "num": "37",
+     "type": "mc",
+     "prompt": "Which of the following is not a zone of a stream?",
+     "points": 1,
+     "topic": "e",
+     "answerSource": "key",
+     "choices": [
+      "Fluvial zone",
+      "Deposition zone",
+      "Headwater zone",
+      "Transfer zone"
+     ],
+     "answer": 0,
+     "explanation": "Schumm's three zones of a river system are the headwater (production/erosion) zone, transfer zone and deposition zone; the whole system is fluvial."
+    },
+    {
+     "id": "q38",
+     "num": "38",
+     "type": "multi",
+     "prompt": "Which of the following contribute to the formation of sinkholes? Select all that apply:",
+     "points": 2,
+     "topic": "g",
+     "answerSource": "key",
+     "choices": [
+      "Excess withdrawal of groundwater",
+      "Cave roof collapses",
+      "Limestone bedrock erosion",
+      "Water table lowers"
+     ],
+     "answers": [
+      0,
+      1,
+      2,
+      3
+     ],
+     "explanation": "Dissolution of limestone creates voids; lowering the water table (e.g. by over-pumping) removes buoyant support so cave roofs and overlying sediment collapse."
+    },
+    {
+     "id": "q39",
+     "num": "39",
+     "type": "mc",
+     "prompt": "What is the maximum salinity in freshwater?",
+     "points": 1,
+     "topic": "a",
+     "answerSource": "key",
+     "choices": [
+      "10 ppm",
+      "100 ppm",
+      "500 ppm",
+      "1000 ppm"
+     ],
+     "answer": 2,
+     "explanation": "Per the key, 500 ppm (0.5 ppt, the Venice-system limit for fresh/limnetic water). Note that many sources, including the USGS, use < 1,000 ppm for freshwater."
+    },
+    {
+     "id": "q40",
+     "num": "40",
+     "type": "mc",
+     "prompt": "What causes the formation of knickpoints?",
+     "points": 1,
+     "topic": "e",
+     "answerSource": "key",
+     "choices": [
+      "Isostatic rebound",
+      "Tectonic uplifting",
+      "Decreased ocean water influx",
+      "All of the above"
+     ],
+     "answer": 3,
+     "explanation": "Anything that drops base level relative to the land - isostatic rebound, tectonic uplift, or a fall in sea level - creates a knickpoint."
+    },
+    {
+     "id": "q41",
+     "num": "41",
+     "type": "mc",
+     "prompt": "What type of sediment load is deposited first when a river enters the ocean?",
+     "points": 1,
+     "topic": "e",
+     "answerSource": "key",
+     "choices": [
+      "Dissolved load",
+      "Bed load",
+      "Suspended load",
+      "None of the above"
+     ],
+     "answer": 1,
+     "explanation": "The coarse bed load drops first as velocity falls at the river mouth; suspended load travels farther and dissolved load does not settle."
+    },
+    {
+     "id": "q42",
+     "num": "42",
+     "type": "mc",
+     "prompt": "What desalination method uses high pressure to force saltwater through a membrane filter?",
+     "points": 1,
+     "topic": "j",
+     "answerSource": "key",
+     "choices": [
+      "Diffusion",
+      "Distillation",
+      "Active Transport",
+      "Reverse osmosis"
+     ],
+     "answer": 3,
+     "explanation": "Reverse osmosis applies pressure greater than the osmotic pressure to push water through a semipermeable membrane, leaving salts behind."
+    },
+    {
+     "id": "q43",
+     "num": "43",
+     "type": "mc",
+     "prompt": "Which of these organisms do not live in a freshwater environment?",
+     "points": 1,
+     "topic": "h",
+     "answerSource": "key",
+     "choices": [
+      "Mayfly",
+      "Asian carp",
+      "Zooxanthellae",
+      "Water lettuce"
+     ],
+     "answer": 2,
+     "explanation": "Zooxanthellae are marine dinoflagellates living symbiotically in corals; mayfly larvae, Asian carp and water lettuce are freshwater organisms."
+    },
+    {
+     "id": "q44",
+     "num": "44",
+     "type": "mc",
+     "prompt": "Which of the following wetlands is known for its lack of nutrients and inability to support large plantlife?",
+     "points": 1,
+     "topic": "h",
+     "answerSource": "key",
+     "choices": [
+      "Fens",
+      "Swamps",
+      "Marshes",
+      "Bogs"
+     ],
+     "answer": 3,
+     "explanation": "Bogs are rain-fed, acidic and nutrient-poor, supporting mainly mosses and small shrubs."
+    },
+    {
+     "id": "q45",
+     "num": "45",
+     "type": "mc",
+     "prompt": "Which of the following effects does sediment have on aquatic organisms?",
+     "points": 1,
+     "topic": "j",
+     "answerSource": "key",
+     "choices": [
+      "Increasing small-order stream productivity",
+      "Habitat destruction",
+      "Increasing biodiversity",
+      "Reducing competition among aggressive species"
+     ],
+     "answer": 1,
+     "explanation": "Excess sediment smothers gravel spawning beds and benthic habitat, clogs gills and blocks light."
+    }
+   ]
+  },
+  {
+   "title": "Fill in the blank and identification",
+   "questions": [
+    {
+     "id": "q46",
+     "num": "46",
+     "type": "short",
+     "prompt": "The emergence of groundwater at the land surface, usually at a clearly defined point is known as ____________________",
+     "points": 2,
+     "topic": "g",
+     "answerSource": "key",
+     "accept": [
+      "spring"
+     ],
+     "explanation": "A spring is a point where groundwater discharges at the surface."
+    },
+    {
+     "id": "q47",
+     "num": "47",
+     "type": "short",
+     "prompt": "The equation describing the flow of a fluid through a porous medium is known as ___________'s Law.",
+     "points": 2,
+     "topic": "g",
+     "answerSource": "key",
+     "accept": [
+      "Darcy"
+     ],
+     "explanation": "Darcy's Law: Q = KA(Δh/ΔL)."
+    },
+    {
+     "id": "q48",
+     "num": "48",
+     "type": "short",
+     "prompt": "A stream that receives groundwater discharge is known as a(n) ____________________ stream.",
+     "points": 2,
+     "topic": "g",
+     "answerSource": "key",
+     "accept": [
+      "gaining",
+      "effluent"
+     ],
+     "explanation": "Gaining (effluent) streams receive groundwater because the water table is higher than the stream surface."
+    },
+    {
+     "id": "q49",
+     "num": "49",
+     "type": "numeric",
+     "prompt": "Pure water reaches its maximum density at ____________________ ° centigrade.",
+     "points": 2,
+     "topic": "a",
+     "answerSource": "key",
+     "value": 4,
+     "tol": 0.1,
+     "explanation": "Pure water is densest at about 4 °C (3.98 °C), which is why ice floats and lakes stratify.",
+     "unit": "°C"
+    },
+    {
+     "id": "q50",
+     "num": "50",
+     "type": "short",
+     "prompt": "Stream flow in which all water molecules travel in roughly parallel paths is known as ____________________ flow.",
+     "points": 2,
+     "topic": "f",
+     "answerSource": "key",
+     "accept": [
+      "laminar"
+     ],
+     "explanation": "Laminar flow moves in smooth parallel layers; turbulent flow is chaotic."
+    },
+    {
+     "id": "q51a",
+     "num": "51a",
+     "type": "short",
+     "prompt": "First blank: a ______ has an outlet to drain the water.",
+     "points": 2,
+     "topic": "c",
+     "answerSource": "key",
+     "accept": [
+      "valley"
+     ],
+     "explanation": "A valley drains through an outlet.",
+     "context": "A valley has a lot in common with a basin; the difference is a ______ has an outlet to drain the water, while a ______ doesn't."
+    },
+    {
+     "id": "q51b",
+     "num": "51b",
+     "type": "short",
+     "prompt": "Second blank: a ______ doesn't (has no outlet).",
+     "points": 2,
+     "topic": "c",
+     "answerSource": "key",
+     "accept": [
+      "basin",
+      "closed basin"
+     ],
+     "explanation": "A (closed) basin has no outlet, so water collects in it.",
+     "context": "A valley has a lot in common with a basin; the difference is a ______ has an outlet to drain the water, while a ______ doesn't."
+    },
+    {
+     "id": "q52",
+     "num": "52",
+     "type": "short",
+     "prompt": "______ valleys are usually characterized by V shape cross-sections and steep slopes.",
+     "points": 2,
+     "topic": "e",
+     "answerSource": "key",
+     "accept": [
+      "river",
+      "stream",
+      "fluvial",
+      "V-shaped"
+     ],
+     "explanation": "Valleys cut by downcutting rivers are V-shaped; glacial valleys are U-shaped."
+    },
+    {
+     "id": "q53",
+     "num": "53",
+     "type": "short",
+     "prompt": "The Nile River Valley is a classic example of a _______ valley.",
+     "points": 2,
+     "topic": "e",
+     "answerSource": "key",
+     "accept": [
+      "flat-floored",
+      "flat floored",
+      "flat-bottomed"
+     ],
+     "explanation": "The lower Nile flows across a broad, flat-floored valley filled with alluvium."
+    },
+    {
+     "id": "q54",
+     "num": "54",
+     "type": "short",
+     "prompt": "______ valleys are formed when tectonic plates underneath the earth's surface expand the crust.",
+     "points": 2,
+     "topic": "e",
+     "answerSource": "key",
+     "accept": [
+      "rift"
+     ],
+     "explanation": "Rift valleys form where the crust is stretched and blocks drop down along normal faults."
+    },
+    {
+     "id": "q55b",
+     "num": "55b",
+     "type": "numeric",
+     "prompt": "Assume Lincoln Creek runs 10,000 ft in distance (channel length, not displacement) and 9,000 ft in displacement only (straight-line distance), and averages 15 ft of width and 3 ft of depth. Calculate its sinuosity. ______ (100th place)",
+     "points": 2,
+     "topic": "d",
+     "answerSource": "key",
+     "value": 1.11,
+     "tol": 0.01,
+     "explanation": "Sinuosity = channel length / straight-line distance = 10,000 / 9,000 = 1.11 (width and depth are not needed)."
+    },
+    {
+     "id": "q56a",
+     "num": "56a",
+     "type": "mc",
+     "prompt": "Which of the letters represents a lake which is being fed only by groundwater and drained by stream flow?",
+     "points": 2,
+     "topic": "h",
+     "answerSource": "key",
+     "choices": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F"
+     ],
+     "answer": 1,
+     "explanation": "In B groundwater flow arrows point into the lake from all sides and the only outflow is the stream leaving the lake.",
+     "figures": [
+      {
+       "page": 10,
+       "imgs": [
+        "p10i1"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "q56b",
+     "num": "56b",
+     "type": "mc",
+     "prompt": "Which of the letters represents a reservoir created behind a dam?",
+     "points": 2,
+     "topic": "j",
+     "answerSource": "key",
+     "choices": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F"
+     ],
+     "answer": 4,
+     "explanation": "E shows a dammed, elongated valley-shaped water body with groundwater flowing outward from it - a reservoir.",
+     "figures": [
+      {
+       "page": 10,
+       "imgs": [
+        "p10i1"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "q56c",
+     "num": "56c",
+     "type": "mc",
+     "prompt": "The water level created by this reservoir (E) is _____ than the adjacent ground-water level.",
+     "points": 2,
+     "topic": "j",
+     "answerSource": "key",
+     "choices": [
+      "less",
+      "greater"
+     ],
+     "answer": 1,
+     "explanation": "Groundwater flow arrows point away from the reservoir, so its water level is higher than the surrounding water table and it loses water to the ground.",
+     "figures": [
+      {
+       "page": 10,
+       "imgs": [
+        "p10i1"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "q57",
+     "num": "57",
+     "type": "short",
+     "prompt": "The volcanoes originally start out with completely flat slopes of lava but over time, valleys are carved into the sides by streams. What is the name of this process?",
+     "points": 2,
+     "topic": "e",
+     "answerSource": "key",
+     "accept": [
+      "downcutting",
+      "dissection",
+      "fluvial dissection",
+      "incision",
+      "vertical erosion"
+     ],
+     "explanation": "Streams cutting downward into the volcano's flanks (downcutting, which dissects the slopes) carve radial valleys."
+    },
+    {
+     "id": "q58",
+     "num": "58",
+     "type": "short",
+     "prompt": "The Manoa stream has a sinuosity of 1.67. What type of stream is the Manoa stream? _________ stream",
+     "points": 2,
+     "topic": "d",
+     "answerSource": "key",
+     "accept": [
+      "meandering"
+     ],
+     "explanation": "Sinuosity above 1.5 is classed as meandering."
+    },
+    {
+     "id": "q59",
+     "num": "59",
+     "type": "short",
+     "prompt": "An _________ lake is generally warm, stratified, and mixes sporadically.",
+     "points": 2,
+     "topic": "h",
+     "answerSource": "key",
+     "accept": [
+      "oligomictic"
+     ],
+     "explanation": "Oligomictic lakes (often warm tropical lakes) are stable and stratified, mixing only rarely/irregularly."
+    },
+    {
+     "id": "q60",
+     "num": "60",
+     "type": "short",
+     "prompt": "________ is the name of year round unfrozen ground, usually found underneath permafrost?",
+     "points": 2,
+     "topic": "a",
+     "answerSource": "key",
+     "accept": [
+      "talik"
+     ],
+     "explanation": "A talik is a layer or body of ground that stays unfrozen year-round within or beneath permafrost. (The key also accepted 'active layer', but the active layer is the seasonally thawing layer ABOVE permafrost.)"
+    },
+    {
+     "id": "q61",
+     "num": "61",
+     "type": "short",
+     "prompt": "On the drive to Horseshoe Bend you drive past many dry stream beds. These beds have what type of stream in them?",
+     "points": 2,
+     "topic": "f",
+     "answerSource": "key",
+     "accept": [
+      "ephemeral"
+     ],
+     "explanation": "Ephemeral streams flow only briefly after rainfall and are dry most of the time, typical of the arid Southwest."
+    },
+    {
+     "id": "q62",
+     "num": "62",
+     "type": "free",
+     "prompt": "What are the 3 common/not so common names that a dry stream bed is called? (ENTER ALPHABETICALLY)",
+     "points": 6,
+     "topic": "c",
+     "answerSource": "key",
+     "rubric": [
+      {
+       "text": "arroyo",
+       "pts": 2
+      },
+      {
+       "text": "dry wash (wash)",
+       "pts": 2
+      },
+      {
+       "text": "wadi",
+       "pts": 2
+      }
+     ],
+     "modelAnswer": "Arroyo, dry wash, wadi.",
+     "explanation": "Arroyo (Spanish, US Southwest), wash/dry wash (US), and wadi (Arabic, Middle East/North Africa) all name dry stream channels that flow only after rain."
+    },
+    {
+     "id": "q63",
+     "num": "63",
+     "type": "short",
+     "prompt": "________ zone is another name for the aerated zone?",
+     "points": 2,
+     "topic": "g",
+     "answerSource": "key",
+     "accept": [
+      "vadose",
+      "unsaturated"
+     ],
+     "explanation": "The zone of aeration above the water table is also called the vadose (unsaturated) zone."
+    },
+    {
+     "id": "q64a",
+     "num": "64a",
+     "type": "short",
+     "prompt": "Top layer:",
+     "points": 2,
+     "topic": "h",
+     "answerSource": "key",
+     "accept": [
+      "epilimnion"
+     ],
+     "explanation": "The epilimnion is the warm, mixed surface layer.",
+     "context": "Order the epilimnion, hypolimnion, and metalimnion from the top of the lake to the bottom."
+    },
+    {
+     "id": "q64b",
+     "num": "64b",
+     "type": "short",
+     "prompt": "Middle layer:",
+     "points": 2,
+     "topic": "h",
+     "answerSource": "key",
+     "accept": [
+      "metalimnion"
+     ],
+     "explanation": "The metalimnion contains the thermocline.",
+     "context": "Order the epilimnion, hypolimnion, and metalimnion from the top of the lake to the bottom."
+    },
+    {
+     "id": "q64c",
+     "num": "64c",
+     "type": "short",
+     "prompt": "Bottom layer:",
+     "points": 2,
+     "topic": "h",
+     "answerSource": "key",
+     "accept": [
+      "hypolimnion"
+     ],
+     "explanation": "The hypolimnion is the cold, dense bottom layer.",
+     "context": "Order the epilimnion, hypolimnion, and metalimnion from the top of the lake to the bottom."
+    },
+    {
+     "id": "q65a",
+     "num": "65a",
+     "type": "mc",
+     "prompt": "A. Agricultural runoff",
+     "points": 2,
+     "topic": "j",
+     "answerSource": "key",
+     "choices": [
+      "point",
+      "nonpoint"
+     ],
+     "answer": 1,
+     "explanation": "Runoff from fields is diffuse - nonpoint source.",
+     "context": "Determine whether it is a point source or nonpoint source of pollution."
+    },
+    {
+     "id": "q65b",
+     "num": "65b",
+     "type": "mc",
+     "prompt": "B. Wastewater treatment pipes",
+     "points": 2,
+     "topic": "j",
+     "answerSource": "key",
+     "choices": [
+      "point",
+      "nonpoint"
+     ],
+     "answer": 0,
+     "explanation": "A discharge pipe is a single identifiable outlet - point source.",
+     "context": "Determine whether it is a point source or nonpoint source of pollution."
+    },
+    {
+     "id": "q65c",
+     "num": "65c",
+     "type": "mc",
+     "prompt": "C. Rain with chemicals",
+     "points": 2,
+     "topic": "j",
+     "answerSource": "key",
+     "choices": [
+      "point",
+      "nonpoint"
+     ],
+     "answer": 1,
+     "explanation": "Polluted precipitation falls over a wide area - nonpoint source.",
+     "context": "Determine whether it is a point source or nonpoint source of pollution."
+    },
+    {
+     "id": "q66",
+     "num": "66",
+     "type": "short",
+     "prompt": "This diagram is an example of a _______ drainage system.",
+     "points": 2,
+     "topic": "c",
+     "answerSource": "key",
+     "accept": [
+      "dendritic"
+     ],
+     "explanation": "The tree-like branching pattern of tributaries is dendritic drainage.",
+     "figures": [
+      {
+       "page": 11,
+       "imgs": [
+        "p11i1"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "q67",
+     "num": "67",
+     "type": "short",
+     "prompt": "What rock makes up Karst landscapes?",
+     "points": 2,
+     "topic": "g",
+     "answerSource": "key",
+     "accept": [
+      "limestone",
+      "carbonate rock",
+      "dolomite"
+     ],
+     "explanation": "Karst forms mainly in limestone (and dolomite) dissolved by carbonic acid."
+    },
+    {
+     "id": "q68a",
+     "num": "68a",
+     "type": "short",
+     "prompt": "Waterfall A",
+     "points": 2,
+     "topic": "e",
+     "answerSource": "key",
+     "accept": [
+      "multistep",
+      "multi-step",
+      "tiered"
+     ],
+     "explanation": "A series of small falls in sequence, each with its own pool - a multi-step falls.",
+     "figures": [
+      {
+       "page": 12,
+       "imgs": [
+        "p12i1"
+       ]
+      }
+     ],
+     "context": "Identify the following waterfalls with their appropriate names (waterfall types)."
+    },
+    {
+     "id": "q68b",
+     "num": "68b",
+     "type": "short",
+     "prompt": "Waterfall B",
+     "points": 2,
+     "topic": "e",
+     "answerSource": "key",
+     "accept": [
+      "plunge"
+     ],
+     "explanation": "Water drops vertically, losing contact with the rock face - a plunge falls.",
+     "figures": [
+      {
+       "page": 12,
+       "imgs": [
+        "p12i1"
+       ]
+      }
+     ],
+     "context": "Identify the following waterfalls with their appropriate names (waterfall types)."
+    },
+    {
+     "id": "q68c",
+     "num": "68c",
+     "type": "short",
+     "prompt": "Waterfall C",
+     "points": 2,
+     "topic": "e",
+     "answerSource": "key",
+     "accept": [
+      "cascade"
+     ],
+     "explanation": "Water descends over a series of rock steps while staying in contact with the rock - a cascade.",
+     "figures": [
+      {
+       "page": 12,
+       "imgs": [
+        "p12i1"
+       ]
+      }
+     ],
+     "context": "Identify the following waterfalls with their appropriate names (waterfall types)."
+    },
+    {
+     "id": "q69a",
+     "num": "69a",
+     "type": "short",
+     "prompt": "Waterfall D",
+     "points": 2,
+     "topic": "e",
+     "answerSource": "key",
+     "accept": [
+      "punchbowl",
+      "punch bowl"
+     ],
+     "explanation": "Water is constricted into a narrow stream and drops into a wide pool - a punchbowl falls.",
+     "figures": [
+      {
+       "page": 12,
+       "imgs": [
+        "p12i2"
+       ]
+      }
+     ],
+     "context": "Identify the following waterfalls with their appropriate names (waterfall types)."
+    },
+    {
+     "id": "q69b",
+     "num": "69b",
+     "type": "short",
+     "prompt": "Waterfall E",
+     "points": 2,
+     "topic": "e",
+     "answerSource": "key",
+     "accept": [
+      "cataract"
+     ],
+     "explanation": "A wide, powerful waterfall dropping over a broad ledge - a cataract.",
+     "figures": [
+      {
+       "page": 12,
+       "imgs": [
+        "p12i2"
+       ]
+      }
+     ],
+     "context": "Identify the following waterfalls with their appropriate names (waterfall types)."
+    },
+    {
+     "id": "q69c",
+     "num": "69c",
+     "type": "short",
+     "prompt": "Waterfall F",
+     "points": 2,
+     "topic": "e",
+     "answerSource": "key",
+     "accept": [
+      "fan"
+     ],
+     "explanation": "Water spreads out horizontally as it descends while staying in contact with the rock - a fan falls.",
+     "figures": [
+      {
+       "page": 12,
+       "imgs": [
+        "p12i2"
+       ]
+      }
+     ],
+     "context": "Identify the following waterfalls with their appropriate names (waterfall types)."
+    }
+   ]
+  },
+  {
+   "title": "Free response",
+   "questions": [
+    {
+     "id": "q70",
+     "num": "70",
+     "type": "free",
+     "prompt": "How does a lake form from a glacier?",
+     "points": 6,
+     "topic": "h",
+     "answerSource": "key",
+     "rubric": [
+      {
+       "text": "As glaciers retreated (end of the last glacial period) they left behind large blocks of stagnant ice buried in or surrounded by sediment (outwash/till)",
+       "pts": 2
+      },
+      {
+       "text": "The ice blocks sat in hollows (e.g. between drumlins or hills); when they melted, the sediment collapsed, leaving depressions",
+       "pts": 2
+      },
+      {
+       "text": "The depressions filled with water to form kettle lakes (other glacial lakes form in basins scoured by ice or dammed by moraines)",
+       "pts": 2
+      }
+     ],
+     "modelAnswer": "Near the end of the last glacial period, glaciers retreated and often left behind large blocks of ice buried in or surrounded by glacial sediment, in hollows between drumlins or hills. As the climate warmed these ice blocks melted, the overlying sediment collapsed, and the resulting depressions (kettles) filled with water to form kettle lakes. Glaciers also form lakes by scouring out bedrock basins (tarns, finger lakes) or by damming valleys with moraines.",
+     "explanation": "The key's answer focuses on kettle lakes formed from melting stranded ice blocks."
+    },
+    {
+     "id": "q71",
+     "num": "71",
+     "type": "free",
+     "prompt": "What is the role of the stagnation zone beneath a lake?",
+     "points": 6,
+     "topic": "h",
+     "answerSource": "key",
+     "rubric": [
+      {
+       "text": "Context: in seepage lakes surrounded by the water table on all sides, a stagnation zone (where groundwater flow lines diverge, head is high) forms beneath the lake",
+       "pts": 2
+      },
+      {
+       "text": "It causes upward seepage of groundwater through the lake bottom",
+       "pts": 2
+      },
+      {
+       "text": "As long as the stagnation zone is present, the lake cannot lose water through its bottom (no downward leakage)",
+       "pts": 2
+      }
+     ],
+     "modelAnswer": "In seepage lakes that are surrounded by the water table on all sides, a groundwater stagnation zone develops beneath the lake. It leads to upward seepage through the lake bottom, and as long as the stagnation zone is present the lake will never lose water through its bottom.",
+     "explanation": "Key: the answer just needs to say the lake never loses water through the bottom OR that it leads to upward seepage."
+    },
+    {
+     "id": "q72",
+     "num": "72",
+     "type": "free",
+     "prompt": "Define \"critical zone\".",
+     "points": 6,
+     "topic": "a",
+     "answerSource": "key",
+     "rubric": [
+      {
+       "text": "The thin, near-surface layer of Earth - from the top of the vegetation canopy down through soil to the base of weathered bedrock/groundwater",
+       "pts": 3
+      },
+      {
+       "text": "Where rock, soil, water, air and living organisms interact, regulating the habitat and sustaining life",
+       "pts": 3
+      }
+     ],
+     "modelAnswer": "The critical zone is the thin, near-surface layer of the Earth extending from the top of the vegetation canopy down through the soil to the bottom of weathered bedrock and groundwater, where air, water, soil, rock and organisms interact to make life possible.",
+     "explanation": "The term emphasizes that this thin zone is 'critical' for sustaining terrestrial life."
+    },
+    {
+     "id": "q73a",
+     "num": "73a",
+     "type": "short",
+     "prompt": "What type of lake will Horseshoe Bend become over time?",
+     "points": 3,
+     "topic": "e",
+     "answerSource": "key",
+     "accept": [
+      "oxbow lake",
+      "oxbow"
+     ],
+     "explanation": "Horseshoe Bend is a tight meander loop; if the river cuts through its narrow neck, the abandoned loop would become an oxbow lake."
+    },
+    {
+     "id": "q73b",
+     "num": "73b",
+     "type": "free",
+     "prompt": "How are these lakes (oxbow lakes) formed?",
+     "points": 3,
+     "topic": "e",
+     "answerSource": "key",
+     "rubric": [
+      {
+       "text": "Erosion on the outer banks of a meander narrows the neck until the stream cuts through it (often during a flood), taking the shorter, steeper path",
+       "pts": 2
+      },
+      {
+       "text": "Deposition seals off the old loop, leaving it as an isolated lake",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Erosion on the outside banks of a meander narrows the neck of the loop until the stream breaks through, seeking the shortest, steepest route downhill. Deposition then seals the ends of the abandoned meander, leaving a crescent-shaped oxbow lake.",
+     "explanation": "Oxbow lakes are cut-off meander loops."
+    },
+    {
+     "id": "q74",
+     "num": "74",
+     "type": "free",
+     "prompt": "Why is it difficult to farm in an area of Karst topography, even if soil quality is good and rainfall is adequate?",
+     "points": 6,
+     "topic": "g",
+     "answerSource": "key",
+     "rubric": [
+      {
+       "text": "Water drains very quickly down through sinkholes, large voids and fractures in the soluble bedrock into underground conduits",
+       "pts": 3
+      },
+      {
+       "text": "So little water stays at the surface or in streams/soil for crops and irrigation is hard to access (there are few surface streams)",
+       "pts": 3
+      }
+     ],
+     "modelAnswer": "The large voids, fractures and sinkholes in karst bedrock let water drain very quickly away from the surface into underground conduits, so there is little surface water or soil moisture available for crops and it is difficult to access for farming.",
+     "explanation": "Key grading: essentially all or nothing for the rapid-drainage idea."
+    },
+    {
+     "id": "q75",
+     "num": "75",
+     "type": "short",
+     "prompt": "The walls above the river prevent water from exiting, what type of floodplain feature could this be classified as?",
+     "points": 6,
+     "topic": "e",
+     "answerSource": "key",
+     "accept": [
+      "levee",
+      "natural levee"
+     ],
+     "explanation": "Levees are raised banks along a river that keep water within the channel."
+    },
+    {
+     "id": "q76",
+     "num": "76",
+     "type": "free",
+     "prompt": "What differentiates aquifers, aquitards, aquicludes, and aquifuges? Describe the sediment forms that characterize each of these geological formations.",
+     "points": 6.0,
+     "topic": "g",
+     "answerSource": "key",
+     "rubric": [
+      {
+       "text": "Aquifer: permeable; stores AND yields significant water - e.g. sand, gravel, sandstone",
+       "pts": 1.5
+      },
+      {
+       "text": "Aquitard: partially/poorly permeable; stores water but transmits it only slowly - e.g. sandy clay, silt",
+       "pts": 1.5
+      },
+      {
+       "text": "Aquiclude: essentially impermeable; can store (porous) water but cannot transmit/yield it - e.g. clay",
+       "pts": 1.5
+      },
+      {
+       "text": "Aquifuge: impermeable and non-porous; neither stores nor transmits water - e.g. compact unfractured granite or basalt",
+       "pts": 1.5
+      }
+     ],
+     "modelAnswer": "Aquifers are permeable formations that both store and yield water in useful amounts (sand, gravel, permeable sandstone). Aquitards are partially permeable formations that store water but yield it only slowly (sandy clay, silt). Aquicludes are impermeable formations that may hold water but cannot transmit it (dense clay). Aquifuges are impermeable formations that can neither store nor transmit water (compact, unfractured rock such as granite or basalt).",
+     "explanation": "The sequence is ordered by decreasing ability to store and transmit water."
+    }
+   ]
+  }
+ ]
+}

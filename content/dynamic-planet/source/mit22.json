@@ -1,0 +1,699 @@
+{
+  "id": "mit22",
+  "title": "MIT Invitational 2022",
+  "tournament": "MIT Invitational",
+  "year": 2022,
+  "division": "C",
+  "timeLimit": 50,
+  "officialKey": true,
+  "notes": "23 sections of 4 problems, 2 points each (the original also gave a 2-point bonus for a perfect section, not included here). Answers come from the official key; two key answers that are physically wrong were corrected (Problem 68 lake sediment, Problem 83 deuterium in evaporated water). A few key answers are debatable and are flagged in their explanations.",
+  "skipped": [],
+  "sections": [
+    {
+      "title": "Section 1 - Topographic Map Features",
+      "context": "In this section, you will be examining various freshwater features on several topographic maps that are shown in Figures 1 and 2.",
+      "questions": [
+        {"id": "q1a", "num": "1a", "type": "short", "points": 1, "topic": "e", "answerSource": "key",
+         "prompt": "Examine Figure 1a. What type of geologic feature is Long Pond?",
+         "accept": ["oxbow lake", "oxbow", "horseshoe lake", "cutoff lake", "cutoff meander", "billabong"],
+         "explanation": "Long Pond is a crescent-shaped body of water beside the meandering White River: a meander loop that was cut off from the main channel, i.e. an oxbow lake.",
+         "figures": [{"page": 27, "imgs": ["p27i1"]}]},
+        {"id": "q1b", "num": "1b", "type": "short", "points": 1, "topic": "k", "answerSource": "key",
+         "prompt": "Now examine Figure 1c. Identify the main geologic feature shown in this figure.",
+         "accept": ["waterfall", "falls", "cascade"],
+         "explanation": "The stream crosses a band of very closely spaced contour lines (a cliff) just before entering the lake, which on a topographic map indicates a waterfall.",
+         "figures": [{"page": 27, "imgs": ["p27i3"]}]},
+        {"id": "q2", "num": "2", "type": "free", "points": 2, "topic": "k", "answerSource": "key",
+         "prompt": "Examine Figure 1b. Draw (sketch) a longitudinal profile of the mainstem (i.e. trunk) of Dingley Creek from near Ragged Peak to the Tuolumne River. Assume this mainstem is 10000 feet long. (The contour intervals of this figure are in feet.)",
+         "rubric": [
+           {"text": "y-axis is elevation and x-axis is river length / horizontal distance (required for any credit)", "pts": 0.5},
+           {"text": "Profile starts at about 10,250 ft elevation", "pts": 0.5},
+           {"text": "Profile ends below 8,500 ft and above 8,250 ft", "pts": 0.5},
+           {"text": "Reasonable gradient (generally concave-up: steeper near the head, gentler downstream)", "pts": 0.5}
+         ],
+         "modelAnswer": "A graph with elevation (ft) on the y-axis and distance along the channel (0-10,000 ft) on the x-axis. The line starts at about 10,250 ft near Ragged Peak and descends to roughly 8,300-8,500 ft where Dingley Creek meets the Tuolumne River, with a typical concave-up shape (steeper near the head).",
+         "explanation": "A longitudinal profile plots channel elevation against downstream distance; the start and end elevations are read from the contours where the creek begins and where it joins the Tuolumne.",
+         "figures": [{"page": 27, "imgs": ["p27i2"]}]},
+        {"id": "q3", "num": "3", "type": "short", "points": 2, "topic": "k", "answerSource": "key",
+         "prompt": "Consider the figures of Cherry Lake in Figure 2. All these maps are north-oriented (i.e. North is toward the top of the image). Which direction does Cherry Creek flow? Format your answer with two directions (e.g. from East to West, from Northeast to Southwest).",
+         "accept": ["from north to south", "north to south", "N to S", "southward", "south"],
+         "explanation": "Cherry Creek enters the lake at its north end (Fig. 2b) and exits below the dam at the south end (Fig. 2c), so it flows from north to south.",
+         "figures": [{"page": 28, "imgs": ["p28i1", "p28i2", "p28i3"]}]},
+        {"id": "q4", "num": "4", "type": "free", "points": 2, "topic": "h", "answerSource": "key",
+         "prompt": "Again, consider the figures of Cherry Lake in Figure 2. Infer how Cherry Lake was formed.",
+         "rubric": [
+           {"text": "Cherry Lake was formed by damming Cherry Creek (it is a reservoir)", "pts": 1},
+           {"text": "Identifies the dam at the south (outlet) end of the lake, visible as the straight structure in Fig. 2c", "pts": 1}
+         ],
+         "modelAnswer": "Cherry Lake is a reservoir formed by a dam built across Cherry Creek at the south end of the lake; the straight dam crest is visible in Figure 2c, with Cherry Creek continuing below it.",
+         "explanation": "The straight, abrupt southern shoreline with the creek continuing downstream below it is the signature of a dam, so the lake was formed by impounding Cherry Creek.",
+         "figures": [{"page": 28, "imgs": ["p28i1", "p28i2", "p28i3"]}]}
+      ]
+    },
+    {
+      "title": "Section 2 - Stream Drainage Systems",
+      "questions": [
+        {"id": "q5", "num": "5", "type": "mc", "points": 2, "topic": "c", "answerSource": "key",
+         "prompt": "Order the following classifications of water flow in chronological order from precipitation to just before entering a stream: Sheetflow, Gullies, Rills.",
+         "choices": ["Sheetflow, rills, gullies", "Sheetflow, gullies, rills", "Rills, sheetflow, gullies", "Rills, gullies, sheetflow", "Gullies, rills, sheetflow", "Gullies, sheetflow, rills"],
+         "answer": 0,
+         "explanation": "Overland flow starts as unconfined sheetflow, concentrates into small rills, and rills merge into larger gullies before reaching a stream channel."},
+        {"id": "q6a", "num": "6a", "type": "short", "points": 1, "topic": "c", "answerSource": "key",
+         "prompt": "Examine Figure 3. What drainage system is shown in Figure 3a?",
+         "accept": ["dendritic", "dendritic drainage"],
+         "explanation": "The tree-like, randomly branching tributaries joining at acute angles are a dendritic pattern.",
+         "figures": [{"page": 29, "imgs": ["p29i1"]}]},
+        {"id": "q6b", "num": "6b", "type": "short", "points": 1, "topic": "c", "answerSource": "key",
+         "prompt": "Examine Figure 3. What drainage system is shown in Figure 3b?",
+         "accept": ["radial", "radial drainage", "centrifugal"],
+         "explanation": "Streams radiate outward in all directions from the central high point of a volcanic island, which is a radial pattern.",
+         "figures": [{"page": 29, "imgs": ["p29i2"]}]},
+        {"id": "q7a", "num": "7a", "type": "free", "points": 1, "topic": "c", "answerSource": "key",
+         "prompt": "Suppose there are two areas of land of interest: Area A and Area B. Area A exhibits hilly terrain underlain by uniform bedrock. Which drainage system does Area A most likely have, and why?",
+         "rubric": [
+           {"text": "Dendritic", "pts": 0.5},
+           {"text": "Because the bedrock is uniform, there is no structural control, so streams are shaped mainly by the (hilly) terrain/slope", "pts": 0.5}
+         ],
+         "modelAnswer": "Dendritic. With uniform bedrock there are no weak zones or structures to guide the streams, so they branch freely following the slope of the hilly terrain.",
+         "explanation": "Dendritic drainage develops where rock resistance is uniform and there is no structural control."},
+        {"id": "q7b", "num": "7b", "type": "free", "points": 1, "topic": "c", "answerSource": "key",
+         "prompt": "Area B is underlain by various igneous rock strata of comparable resistance. Which drainage system does Area B most likely have, and why?",
+         "rubric": [
+           {"text": "Rectangular", "pts": 0.5},
+           {"text": "Water flows along (and erodes) the joints/fractures in the rock, producing right-angle bends", "pts": 0.5}
+         ],
+         "modelAnswer": "Rectangular. The igneous rock is jointed, and streams follow the joint/fracture sets, which produces channels with right-angle bends and junctions.",
+         "explanation": "Rectangular patterns form where streams follow intersecting joints or faults in otherwise resistant bedrock (official key answer)."},
+        {"id": "q8", "num": "8", "type": "numeric", "points": 2, "topic": "c", "answerSource": "key",
+         "prompt": "Consider an area that exhibits two mountain valleys adjacent to each other. The middle range of mountains is lower elevation than each of the outlining mountain ranges is. How many total drainage basins are present in this area?",
+         "value": 3, "tol": 0,
+         "explanation": "Each valley is its own drainage basin (2), and since the middle ridge is lower than the outer ranges, the two valleys together also form one larger basin, for 3 total."}
+      ]
+    },
+    {
+      "title": "Section 3 - Stream Order",
+      "context": "Examine the stream system diagram shown in Figure 15a (the red marks indicate the stream sections to label).",
+      "questions": [
+        {"id": "q9", "num": "9", "type": "free", "points": 2, "topic": "c", "answerSource": "key",
+         "prompt": "In Figure 15a, assume the outermost tributaries all exhibit a discharge of 1 unit. Label all stream sections (including the outermost tributaries) with their respective discharge amounts.",
+         "rubric": [
+           {"text": "All five outermost tributaries (exterior links) labeled 1", "pts": 0.5},
+           {"text": "Each of the two segments formed where two tributaries join (upper left and upper right) labeled 2", "pts": 0.5},
+           {"text": "Segment below where those two 2's join labeled 4", "pts": 0.5},
+           {"text": "Trunk below the final junction (with the lone left tributary) labeled 5", "pts": 0.5}
+         ],
+         "modelAnswer": "Exterior tributaries: 1 each (five of them). The upper-left pair joins to make 2; the upper-right pair joins to make 2; these two join to make 4; the lone tributary on the left (1) joins that to give 5 for the trunk to the mouth.",
+         "explanation": "With every exterior link carrying 1 unit and no other inputs, discharge simply adds at each junction (this is Shreve magnitude).",
+         "figures": [{"page": 34, "imgs": ["p34i1"]}]},
+        {"id": "q10", "num": "10", "type": "short", "points": 2, "topic": "c", "answerSource": "key",
+         "prompt": "In your labeling of Figure 15a, what type of stream ordering did you exhibit?",
+         "accept": ["Shreve", "Shreve stream order", "Shreve magnitude", "stream magnitude"],
+         "explanation": "Adding the values of joining links at each junction is Shreve's ordering (magnitude), which counts the number of upstream exterior links.",
+         "figures": [{"page": 34, "imgs": ["p34i1"]}]},
+        {"id": "q11", "num": "11", "type": "free", "points": 2, "topic": "c", "answerSource": "key",
+         "prompt": "How does Horton's stream order fundamentally differ from classical stream ordering?",
+         "rubric": [
+           {"text": "Horton ordering is top-down: the outermost (headwater) tributaries are order 1 and order increases downstream", "pts": 1},
+           {"text": "Classical (Gravelius/Hack) ordering is bottom-up: the main stream at the mouth is order 1 and tributaries get higher numbers", "pts": 1}
+         ],
+         "modelAnswer": "Horton's ordering starts at the headwaters (smallest fingertip tributaries = 1) and numbers increase downstream, whereas classical ordering starts at the mouth (main stem = 1) and numbers increase going up into the tributaries.",
+         "explanation": "Classical (Gravelius) ordering assigns 1 to the main stem from the mouth, while Horton (and later Strahler) reversed it so headwater streams are order 1."},
+        {"id": "q12a", "num": "12a", "type": "numeric", "points": 1.5, "topic": "c", "answerSource": "key",
+         "prompt": "Consider a stream system labeled with Strahler stream order. If a certain stream section has Strahler number 4, at least how many outermost tributaries must the stream system contain?",
+         "value": 8, "tol": 0,
+         "explanation": "Order n requires two order n-1 streams to meet, so an order-4 segment needs at least 2 order-3, 4 order-2 and 2^3 = 8 order-1 streams."},
+        {"id": "q12b", "num": "12b", "type": "short", "points": 0.5, "topic": "c", "answerSource": "key",
+         "prompt": "At most how many outermost tributaries must the stream system contain?",
+         "accept": ["no upper bound", "unbounded", "infinite", "no maximum", "there is no maximum", "unlimited", "infinitely many"],
+         "explanation": "Strahler order only increases when two streams of equal order meet, so any number of order-1 streams can join an order-2 stream without raising its order; there is no upper limit."}
+      ]
+    },
+    {
+      "title": "Section 4 - Channel Type and Meanders",
+      "questions": [
+        {"id": "q13", "num": "13", "type": "mc", "points": 2, "topic": "d", "answerSource": "key",
+         "prompt": "Suppose a certain channel has potholes. Is this channel more likely a:",
+         "choices": ["bedrock channel", "alluvial channel"], "answer": 0,
+         "explanation": "Potholes are drilled into solid rock by swirling sediment (abrasion), so they form in bedrock channels."},
+        {"id": "q14", "num": "14", "type": "mc", "points": 2, "topic": "d", "answerSource": "key",
+         "prompt": "Suppose a certain stream's load is mainly sand and gravel. Would you expect this stream to be a",
+         "choices": ["braided channel", "meandering channel"], "answer": 0,
+         "explanation": "Abundant coarse bedload (sand and gravel) with non-cohesive banks favors braided channels; meandering channels typically carry finer, suspended (silt/clay) load."},
+        {"id": "q15a", "num": "15a", "type": "numeric", "points": 0.5, "topic": "d", "answerSource": "key",
+         "prompt": "Examine Figure 5a. What is the sinuosity of the river on the left? Report your answer to 2 decimal places.",
+         "value": 1.0, "tol": 0.005,
+         "explanation": "The left river is straight, so channel length = straight-line distance and sinuosity = 1 km / 1 km = 1.00.",
+         "figures": [{"page": 30, "imgs": ["p30i1"]}]},
+        {"id": "q15b", "num": "15b", "type": "numeric", "points": 1, "topic": "d", "answerSource": "key",
+         "prompt": "Examine Figure 5a. What is the sinuosity of the river on the right? Report your answer to 2 decimal places.",
+         "value": 1.57, "tol": 0.01,
+         "explanation": "The right river is two semicircles of radius 0.25 km: length = 2 × (π × 0.25) = 1.571 km; sinuosity = 1.571 / 1 = 1.57.",
+         "figures": [{"page": 30, "imgs": ["p30i1"]}]},
+        {"id": "q15c", "num": "15c", "type": "mc", "points": 0.5, "topic": "d", "answerSource": "key",
+         "prompt": "Would the river on the right in Figure 5a be classified as a meandering channel?",
+         "choices": ["Yes", "No"], "answer": 0,
+         "explanation": "Channels with sinuosity greater than about 1.5 are classified as meandering, and 1.57 > 1.5.",
+         "figures": [{"page": 30, "imgs": ["p30i1"]}]},
+        {"id": "q16", "num": "16", "type": "short", "points": 2, "topic": "d", "answerSource": "key",
+         "prompt": "Consider a meandering river that, overall, runs from north to south. In one of its eastbound meanders, we define the meander center as the circumcenter of the triangle defined by the point where the meander begins, the farthest east point of the meander, and the point where the meander ends. (If you are unfamiliar with triangles' circumcenters, just think of it as approximately the center of a triangle.) Over time, in what direction will the meander center move?",
+         "accept": ["southeast", "SE", "south-east", "southeastward", "to the southeast"],
+         "explanation": "Meanders grow laterally (outward, here to the east, by cut-bank erosion) and also migrate down-valley (here to the south), so the meander center moves southeast."}
+      ]
+    },
+    {
+      "title": "Section 5 - Capacity and Competence",
+      "questions": [
+        {"id": "q17", "num": "17", "type": "short", "points": 2, "topic": "d", "answerSource": "key",
+         "prompt": "Suppose a stream's total load is 100 units. Give as exact of a bound as possible on the stream's capacity.",
+         "accept": ["greater than or equal to 100", "at least 100", ">= 100", "≥ 100", "capacity ≥ 100 units", "100 or more"],
+         "explanation": "Capacity is the maximum load a stream can carry, so a stream actually carrying 100 units must have a capacity of at least 100 units."},
+        {"id": "q18", "num": "18", "type": "mc", "points": 2, "topic": "d", "answerSource": "key",
+         "prompt": "Consider two groups of sediment: Group A consists of sediment of grain size 0.01 mm, and Group B consists of sediment of grain size 0.1 mm. Which group of sediment requires a higher competence stream to be transported?",
+         "choices": ["Group A", "Group B"], "answer": 1,
+         "explanation": "Competence refers to the largest grain a stream can carry; on the Hjulström curve, keeping the coarser 0.1 mm grains in transport (above the settling/deposition curve) needs a higher velocity than 0.01 mm silt. (Note: eroding cohesive fine silt from the bed can need a higher velocity, but the question is about transport.)"},
+        {"id": "q19", "num": "19", "type": "free", "points": 2, "topic": "d", "answerSource": "key",
+         "prompt": "In these next two problems, we partially derive the definition of stream power. Suppose over a certain section of a stream, the cross section area is the same, and the velocity is the same. However, the stream is still moving downhill, so it is losing potential energy. How is this potential energy used by the stream?",
+         "rubric": [
+           {"text": "The energy is used to overcome friction / do work (turbulence, heat, erosion and transport)", "pts": 1},
+           {"text": "Specifically against the stream perimeter: the bed and banks (wetted perimeter)", "pts": 1}
+         ],
+         "modelAnswer": "Because velocity (kinetic energy) doesn't change, the lost potential energy is spent doing work against friction with the channel perimeter (bed and banks), dissipated through turbulence/heat and in eroding and moving sediment.",
+         "explanation": "With constant velocity there is no gain in kinetic energy, so the potential energy lost going downhill must be dissipated as frictional work on the bed and banks."},
+        {"id": "q20", "num": "20", "type": "short", "points": 2, "topic": "d", "answerSource": "key",
+         "prompt": "If a ball of mass m falls a distance of height h, it loses exactly mgh potential energy (where g is gravitational acceleration). Using this, write an equation that describes the power of a stream in terms of the mass of a section of water m, the gravitational acceleration constant g, the velocity of the stream v, and the slope of the stream θ.",
+         "accept": ["P = mgv sin θ", "P = mgv sin(theta)", "mgv sin θ", "P = m g v sinθ", "mgvsintheta"],
+         "explanation": "Power is energy per time: the water drops vertically at a rate v·sin θ, so P = d(mgh)/dt = m g v sin θ."}
+      ]
+    },
+    {
+      "title": "Section 6 - Weathering and Erosion",
+      "questions": [
+        {"id": "q21", "num": "21", "type": "mc", "points": 2, "topic": "e", "answerSource": "key",
+         "prompt": "We can characterize a stream as having three general parts: a zone of erosion, a zone of deposition, and a zone of transportation. Order these zones from the head of the stream to the mouth.",
+         "choices": ["Erosion, transportation, deposition", "Erosion, deposition, transportation", "Transportation, erosion, deposition", "Transportation, deposition, erosion", "Deposition, transportation, erosion", "Deposition, erosion, transportation"],
+         "answer": 0,
+         "explanation": "Steep headwaters are dominated by erosion, the middle course mainly transports sediment, and the low-gradient lower course near the mouth is dominated by deposition."},
+        {"id": "q22", "num": "22", "type": "free", "points": 2, "topic": "d", "answerSource": "key",
+         "prompt": "As sediment travels inside a stream, it generally takes on a rounded shape. Explain why this is the case.",
+         "rubric": [
+           {"text": "Angular/projecting parts are the most likely to strike other particles and the bed (abrasion/attrition), so they get worn off first (or equivalently: grains tend toward minimum surface area to volume)", "pts": 2}
+         ],
+         "modelAnswer": "As grains are rolled, bounced and knocked against each other and the bed (attrition and abrasion), the sharp corners and edges stick out the most and take the most impacts, so they are chipped and ground away first. Over distance the grain approaches a rounded shape with a minimal surface-area-to-volume ratio.",
+         "explanation": "Corners and edges are preferentially worn away by collisions during transport, so particles become progressively rounder downstream."},
+        {"id": "q23", "num": "23", "type": "free", "points": 2, "topic": "d", "answerSource": "key",
+         "prompt": "Suppose there exists a river that has no bed sediment load and no suspended sediment load. Now, suppose you introduce a large amount of equally-sized sediment particles at the head of the stream and wait for an extended period of time. You then sample the most-recently deposited sediment along different sections of the river. How would you expect the sediment sampled near the mouth of the river would compare with the sediment sampled near the head of the river?",
+         "rubric": [
+           {"text": "Sediment at the mouth is smaller (finer) and/or more rounded than at the head (either characteristic earns full credit)", "pts": 2}
+         ],
+         "modelAnswer": "Sediment near the mouth would be smaller and more rounded, because the particles have been abraded and broken down (attrition) during the long transport downstream.",
+         "explanation": "Transport distance wears particles down, so downstream sediment becomes finer and better rounded."},
+        {"id": "q24a", "num": "24a", "type": "mc", "points": 1, "topic": "d", "answerSource": "key",
+         "prompt": "Suppose you remove all the suspended and bed load sediment from a certain river. Immediately after this removal, how would you expect the amount of quarrying performed by the stream to change?",
+         "choices": ["Increase", "Decrease", "Remain unchanged"], "answer": 2,
+         "explanation": "Quarrying (plucking) is driven by the hydraulic force of flowing water on fractured bedrock, which depends on flow velocity, not on the sediment load (unlike abrasion)."},
+        {"id": "q24b", "num": "24b", "type": "mc", "points": 1, "topic": "d", "answerSource": "key",
+         "prompt": "How would the amount of quarrying performed change after a considerably long time has passed?",
+         "choices": ["Increase", "Decrease", "Remain unchanged"], "answer": 2,
+         "explanation": "Removing the load did not change the stream's gradient or base level (and so its velocity), so quarrying stays the same in the long run as well (official key)."}
+      ]
+    },
+    {
+      "title": "Section 7 - Base Level",
+      "questions": [
+        {"id": "q25", "num": "25", "type": "free", "points": 2, "topic": "e", "answerSource": "key",
+         "prompt": "Can the ultimate base level of a stream ever be lowered? Give an example if so.",
+         "rubric": [
+           {"text": "Answers yes", "pts": 1},
+           {"text": "Gives a reasonable example involving sea level falling (e.g., growth of ice sheets during a glaciation)", "pts": 1}
+         ],
+         "modelAnswer": "Yes. The ultimate base level is sea level, which falls when, for example, ice sheets grow during a glacial period and lock up ocean water.",
+         "explanation": "Ultimate base level is sea level, and eustatic sea-level fall (e.g., during ice ages) lowers it."},
+        {"id": "q26", "num": "26", "type": "short", "points": 2, "topic": "e", "answerSource": "key",
+         "prompt": "Are the ultimate base levels of all streams the same?",
+         "accept": ["yes", "no"],
+         "explanation": "The key accepts either answer because it depends on definition; the intended answer was yes, since sea level is the ultimate base level for all streams (though streams draining into closed interior basins are sometimes treated differently)."},
+        {"id": "q27a", "num": "27a", "type": "mc", "points": 1, "topic": "e", "answerSource": "key",
+         "prompt": "Suppose the local base level of a stream is lowered over time. Would you expect to see the stream's floodplain exhibit terraces?",
+         "choices": ["Yes", "No"], "answer": 0,
+         "explanation": "Lowering base level causes the stream to incise (downcut) into its old floodplain, leaving the abandoned floodplain as terraces."},
+        {"id": "q27b", "num": "27b", "type": "mc", "points": 1, "topic": "e", "answerSource": "key",
+         "prompt": "What if the local base level was raised over time? Would you expect to see the stream's floodplain exhibit terraces?",
+         "choices": ["Yes", "No"], "answer": 1,
+         "explanation": "Raising base level causes aggradation (deposition) rather than incision, and terraces are fundamentally erosional (incision) features."},
+        {"id": "q28", "num": "28", "type": "free", "points": 2, "topic": "e", "answerSource": "key",
+         "prompt": "Can the local base level of a stream change without a tectonic event? Give an example if so.",
+         "rubric": [
+           {"text": "Answers yes", "pts": 1},
+           {"text": "Gives a reasonable non-tectonic example (key: a drastic increase in precipitation raising the lake/river the stream drains into; also reasonable: a landslide, beaver dam or human dam creating a new lake, a lake draining, or the stream eroding through a resistant rock layer)", "pts": 1}
+         ],
+         "modelAnswer": "Yes. For example, building a dam (or a landslide) creates a reservoir that becomes a new, higher local base level upstream; or a drastic increase in precipitation raises the level of the lake the stream flows into.",
+         "explanation": "Local base levels are set by lakes, resistant layers and trunk streams, all of which can change by climate, erosion, landslides or human action without tectonics."}
+      ]
+    },
+    {
+      "title": "Section 8 - River Valley Landforms",
+      "questions": [
+        {"id": "q29", "num": "29", "type": "mc", "points": 2, "topic": "d", "answerSource": "key",
+         "prompt": "You are analyzing the sediment composition of the banks of two rivers: River A and River B. The bank of River A is composed almost entirely of clay, while the bank of River B is composed almost entirely of sand. Assuming River A and B are located in similar climates and at similar elevations, which river would you expect to be narrower?",
+         "choices": ["River A", "River B"], "answer": 0,
+         "explanation": "Cohesive clay banks resist erosion and stand steeply, giving narrow, deep channels; non-cohesive sandy banks erode easily, giving wide, shallow channels."},
+        {"id": "q30", "num": "30", "type": "free", "points": 2, "topic": "e", "answerSource": "key",
+         "prompt": "Examine the cross section of a river shown in Figure 6a. Explain why natural levees naturally take on such a shape.",
+         "rubric": [
+           {"text": "When water overflows the channel during a flood, its velocity decreases rapidly", "pts": 1},
+           {"text": "So its capacity/competence drops and the coarsest sediment is deposited right next to the channel, with less and finer sediment farther away, giving the tapered (wedge/triangle) shape", "pts": 1}
+         ],
+         "modelAnswer": "During floods, water spilling out of the channel slows abruptly as it spreads over the floodplain. The drop in velocity reduces the flow's capacity, so most (and the coarsest) sediment is dropped right at the channel edge and progressively less is deposited farther away, building a ridge that is highest at the bank and tapers away from the river.",
+         "explanation": "Deposition is greatest where velocity drops most sharply (at the bank) and decreases with distance, so levees are wedge-shaped.",
+         "figures": [{"page": 30, "imgs": ["p30i2"]}]},
+        {"id": "q31", "num": "31", "type": "mc", "points": 2, "topic": "c", "answerSource": "key",
+         "prompt": "Consider two streams that are close by: Stream A and Stream B. Suppose Stream A is experiencing headward erosion, and stream capture between the two streams occurs. Which stream was present at higher elevation before the capture?",
+         "choices": ["Stream A", "Stream B"], "answer": 1,
+         "explanation": "In stream piracy, the more aggressively eroding stream (A) at lower elevation erodes headward and captures the higher stream (B), whose water then drains down into A."},
+        {"id": "q32", "num": "32", "type": "free", "points": 2, "topic": "e", "answerSource": "key",
+         "prompt": "Although both deltas and alluvial fans are primarily depositional landforms, they depend on erosional processes to become their characteristic shapes. Explain why this is the case.",
+         "rubric": [
+           {"text": "Sediment buildup forces flow out of the main channel, forming distributaries that erode new paths", "pts": 1},
+           {"text": "These distributaries then deposit sediment of their own, spreading deposition and building the fan-like shape", "pts": 1}
+         ],
+         "modelAnswer": "As sediment accumulates, it blocks the main channel and forces water to break out and erode new channels (distributaries). Each distributary then deposits its own sediment, and repeated switching between distributaries spreads deposits across a wide arc, producing the characteristic fan shape of deltas and alluvial fans.",
+         "explanation": "The fan shape results from channel avulsion: distributaries cut new channels and deposit sediment in different directions over time."}
+      ]
+    },
+    {
+      "title": "Section 9 - Velocity and Discharge I",
+      "questions": [
+        {"id": "q33", "num": "33", "type": "mc", "points": 2, "topic": "f", "answerSource": "key",
+         "prompt": "Consider a specific point in a river. Can the river discharge at this point change over time?",
+         "choices": ["Yes", "No"], "answer": 0,
+         "explanation": "Discharge at a point varies with the amount of water entering the system (e.g., storms, snowmelt, droughts), as shown by hydrographs."},
+        {"id": "q34", "num": "34", "type": "free", "points": 2, "topic": "f", "answerSource": "key",
+         "prompt": "Consider a meandering river. Why is its stream velocity greatest at the outside edges of its meanders? What geologic feature does this result in at the outside edge?",
+         "rubric": [
+           {"text": "Explains the high outside velocity (key: discharge is approximately the same through the bend, so water on the outer edge must move faster to cover the longer path; also accept: momentum/centrifugal effect pushes the fastest water and thalweg to the outside of the bend)", "pts": 1.5},
+           {"text": "Results in a cut bank (erosion of the outer bank)", "pts": 0.5}
+         ],
+         "modelAnswer": "Through a bend the stream must pass virtually the same discharge, and water on the outside of the bend has a longer distance to travel, so it moves faster to keep up (momentum also carries the fastest water to the outside). The fast flow erodes the outer bank, forming a cut bank.",
+         "explanation": "The fastest water (thalweg) swings to the outside of bends, eroding a steep cut bank while the slow inside builds a point bar."},
+        {"id": "q35", "num": "35", "type": "short", "points": 2, "topic": "f", "answerSource": "key",
+         "prompt": "Suppose a river had a rectangular cross-section at some point along its path. Describe which area of this cross section experiences the greatest velocity assuming the river perimeter is uniform.",
+         "accept": ["just below the center of the surface", "just below the surface in the center", "just below the center", "center just below the surface", "middle just below the surface"],
+         "explanation": "Friction slows water near the bed and banks, and air friction slightly slows the very top, so maximum velocity is in the center, just below the surface."},
+        {"id": "q36a", "num": "36a", "type": "mc", "points": 1, "topic": "f", "answerSource": "key",
+         "prompt": "Consider the two cross sections of the same river at different points in time (Time A and Time B) shown in Figures 7a and 7b. At which time does the river have higher discharge at this cross section?",
+         "choices": ["Time A", "Time B", "They are the same"], "answer": 1,
+         "explanation": "At Time B the water is deeper (larger cross-sectional area) and faster, so Q = A × v is greater.",
+         "figures": [{"page": 30, "imgs": ["p30i3", "p30i4"]}]},
+        {"id": "q36b", "num": "36b", "type": "mc", "points": 1, "topic": "f", "answerSource": "key",
+         "prompt": "At which time does the river have higher average velocity at this cross section?",
+         "choices": ["Time A", "Time B", "They are the same"], "answer": 1,
+         "explanation": "Deeper flow has a larger hydraulic radius (less of the water is slowed by bed friction), so average velocity is higher at Time B.",
+         "figures": [{"page": 30, "imgs": ["p30i3", "p30i4"]}]}
+      ]
+    },
+    {
+      "title": "Section 10 - Velocity and Discharge II",
+      "context": "Examine the cross section diagrams shown in Figure 8. (a) Rectangular cross section: surface length 6 m, depth 7 m. (b) Isosceles trapezoidal cross section: surface length 6 m, base length 8 m, depth 6 m. (c) Isosceles triangle cross section: surface length 6 m, depth 7 m. Figures are not necessarily drawn to scale.",
+      "questions": [
+        {"id": "q37a", "num": "37a", "type": "numeric", "points": 0.67, "topic": "f", "answerSource": "key", "unit": "m²",
+         "prompt": "Calculate the cross sectional area of river 8a. Report your answer to two decimal places.",
+         "value": 42, "tol": 0.01,
+         "explanation": "Rectangle: A = width × depth = 6 × 7 = 42.00 m².",
+         "figures": [{"page": 31, "imgs": ["p31i1", "p31i2", "p31i3"]}]},
+        {"id": "q37b", "num": "37b", "type": "numeric", "points": 0.67, "topic": "f", "answerSource": "key", "unit": "m²",
+         "prompt": "Calculate the cross sectional area of river 8b. Report your answer to two decimal places.",
+         "value": 42, "tol": 0.01,
+         "explanation": "Trapezoid: A = (6 + 8)/2 × 6 = 42.00 m².",
+         "figures": [{"page": 31, "imgs": ["p31i1", "p31i2", "p31i3"]}]},
+        {"id": "q37c", "num": "37c", "type": "numeric", "points": 0.66, "topic": "f", "answerSource": "key", "unit": "m²",
+         "prompt": "Calculate the cross sectional area of river 8c. Report your answer to two decimal places.",
+         "value": 21, "tol": 0.01,
+         "explanation": "Triangle: A = ½ × 6 × 7 = 21.00 m².",
+         "figures": [{"page": 31, "imgs": ["p31i1", "p31i2", "p31i3"]}]},
+        {"id": "q38a", "num": "38a", "type": "numeric", "points": 0.67, "topic": "f", "answerSource": "key", "unit": "m",
+         "prompt": "Now calculate the wetted perimeter of river 8a. Report your answer to two decimal places.",
+         "value": 20, "tol": 0.01,
+         "explanation": "Wetted perimeter excludes the water surface: 7 + 6 + 7 = 20.00 m.",
+         "figures": [{"page": 31, "imgs": ["p31i1", "p31i2", "p31i3"]}]},
+        {"id": "q38b", "num": "38b", "type": "numeric", "points": 0.67, "topic": "f", "answerSource": "key", "unit": "m",
+         "prompt": "Now calculate the wetted perimeter of river 8b. Report your answer to two decimal places.",
+         "value": 20.17, "tol": 0.02,
+         "explanation": "Each sloping side spans 1 m horizontally ((8 − 6)/2) and 6 m vertically, so its length is √(1² + 6²) = √37 = 6.083 m. P = 8 + 2√37 = 20.17 m.",
+         "figures": [{"page": 31, "imgs": ["p31i1", "p31i2", "p31i3"]}]},
+        {"id": "q38c", "num": "38c", "type": "numeric", "points": 0.66, "topic": "f", "answerSource": "key", "unit": "m",
+         "prompt": "Now calculate the wetted perimeter of river 8c. Report your answer to two decimal places.",
+         "value": 15.23, "tol": 0.02,
+         "explanation": "Each side spans 3 m horizontally and 7 m vertically: √(3² + 7²) = √58 = 7.616 m. P = 2√58 = 15.23 m.",
+         "figures": [{"page": 31, "imgs": ["p31i1", "p31i2", "p31i3"]}]},
+        {"id": "q39", "num": "39", "type": "mc", "points": 2, "topic": "f", "answerSource": "key",
+         "prompt": "Given this, rank the rivers (8a, 8b, and 8c) from least discharge to greatest discharge.",
+         "choices": ["8a, 8b, 8c", "8a, 8c, 8b", "8b, 8a, 8c", "8b, 8c, 8a", "8c, 8a, 8b", "8c, 8b, 8a"], "answer": 5,
+         "explanation": "By the Chézy/Manning equations Q depends on A and hydraulic radius R = A/P: 8c has the smallest A (21) and R (1.38), so least; 8a (R = 42/20 = 2.10) beats 8b (R = 42/20.17 = 2.08). Order: 8c, 8b, 8a.",
+         "figures": [{"page": 31, "imgs": ["p31i1", "p31i2", "p31i3"]}]},
+        {"id": "q40", "num": "40", "type": "mc", "points": 2, "topic": "d", "answerSource": "key",
+         "prompt": "Which of the three rivers 8a, 8b, and 8c is least likely to exist in nature?",
+         "choices": ["8a (rectangular)", "8b (trapezoidal)", "8c (triangular)"], "answer": 1,
+         "explanation": "The trapezoid is wider at the bottom (8 m) than at the surface (6 m), meaning overhanging, undercut banks, which would collapse."}
+      ]
+    },
+    {
+      "title": "Section 11 - Springs and Geysers",
+      "questions": [
+        {"id": "q41", "num": "41", "type": "free", "points": 2, "topic": "g", "answerSource": "key",
+         "prompt": "Explain the process by which a geyser erupts.",
+         "rubric": [
+           {"text": "Water near the top of the geyser column/chamber is lost (boils/steams off or is pushed out by rising steam bubbles)", "pts": 0.5},
+           {"text": "This reduces the pressure (weight of overlying water) on the water deeper in the chamber", "pts": 0.5},
+           {"text": "Lower pressure lowers the boiling point of the deep, superheated water", "pts": 0.5},
+           {"text": "So the deep water flashes to steam, expanding rapidly and violently ejecting the water above (a runaway positive feedback)", "pts": 0.5}
+         ],
+         "modelAnswer": "Groundwater in a constricted chamber is heated by hot rock/magma; because of the pressure of the overlying water column it becomes superheated (above 100 °C) without boiling. When some water near the top boils off or is pushed out (by rising steam bubbles), the pressure on the deeper water drops, lowering its boiling point. The superheated water then flashes into steam, which expands enormously and blasts the water column out of the vent - a positive feedback that produces the eruption. The chamber then refills and reheats.",
+         "explanation": "Geyser eruptions are driven by a pressure drop that lets superheated water at depth flash to steam all at once."},
+        {"id": "q42", "num": "42", "type": "mc", "points": 2, "topic": "g", "answerSource": "key",
+         "prompt": "Figure 9 shows three graphs showing temperature of water versus depth in a geyser chamber. Which graph is most realistic?",
+         "choices": ["Graph 1", "Graph 2", "Graph 3"], "answer": 2,
+         "explanation": "Only Graph 3 exceeds 100 °C at depth; water at the bottom of a geyser is superheated (hotter than the surface boiling point) because of the pressure of the overlying water.",
+         "figures": [{"page": 32, "imgs": ["p32i1", "p32i2", "p32i3"]}]},
+        {"id": "q43", "num": "43", "type": "mc", "points": 2, "topic": "g", "answerSource": "key",
+         "prompt": "Suppose the ground is tangent to the water table at some point. (A line is tangent to a curve if the line and curve intersect at a point but do not cross each other). Would you expect a spring to form at this point?",
+         "choices": ["Yes", "No"], "answer": 1,
+         "explanation": "A spring forms where the water table actually intersects (crosses above) the land surface so water discharges; merely touching it does not produce outflow."},
+        {"id": "q44", "num": "44", "type": "mc", "points": 2, "topic": "g", "answerSource": "key",
+         "prompt": "Suppose a geologic event causes a geyser chamber to expand drastically in width. After precipitation refills the chamber, would you expect future geyser eruptions to be",
+         "choices": ["more powerful", "less powerful", "the same as geyser eruptions before"], "answer": 1,
+         "explanation": "A wide chamber allows convection that mixes the water and weakens the steep temperature/pressure contrast needed for superheating, so eruptions are weaker (geysers need narrow constrictions)."}
+      ]
+    },
+    {
+      "title": "Section 12 - Groundwater Movement and the Cone of Depression",
+      "questions": [
+        {"id": "q45", "num": "45", "type": "mc", "points": 2, "topic": "g", "answerSource": "key",
+         "prompt": "If the water table is above the surface of a stream, the stream is a gaining stream. If the water table is below the base of a stream, the stream is a losing stream. If the water table is between the surface and the base of a stream, is the stream a",
+         "choices": ["gaining stream", "losing stream"], "answer": 1,
+         "explanation": "The stream surface stands higher than the adjacent water table, so the hydraulic head is higher in the stream and water flows out of it into the ground."},
+        {"id": "q46", "num": "46", "type": "free", "points": 2, "topic": "g", "answerSource": "key",
+         "prompt": "The cone of depression is a feature that forms around the bottom of a well that is pumped heavily: it is a cone-shaped zone of groundwater-free ground. In the next few problems, we will discuss why this zone is cone-shaped in particular.\nSuppose a well was pumping an extremely thin aquifer that is underlain by impermeable bedrock. For the purposes of this exercise, we can just think of this aquifer as a flat plane. What shape would the well's depression take in this case, and why?",
+         "rubric": [
+           {"text": "The suction (negative pressure) from the well acts equally on groundwater at equal distances from the well (required for the next point)", "pts": 1},
+           {"text": "So the depression is a circle centered on the well", "pts": 1}
+         ],
+         "modelAnswer": "A circle centered on the well, because in a flat, uniform plane the pull of the well acts equally in all directions on water at the same distance from the well.",
+         "explanation": "In a uniform, isotropic plane the drawdown depends only on distance from the well, which gives a circular footprint."},
+        {"id": "q47", "num": "47", "type": "short", "points": 2, "topic": "g", "answerSource": "key",
+         "prompt": "Now suppose the aquifer does actually have depth. Which force is now present in this hypothetical example that wasn't important in the previous, flat-aquifer example?",
+         "accept": ["gravity", "gravitational force", "weight"],
+         "explanation": "With vertical extent, gravity acts on the water and pulls it downward as well as toward the well."},
+        {"id": "q48", "num": "48", "type": "free", "points": 2, "topic": "g", "answerSource": "key",
+         "prompt": "With this additional force in mind, explain why the depression takes on a cone shape.",
+         "rubric": [
+           {"text": "The horizontal pull (negative pressure) toward the well combines with gravity pulling downward", "pts": 1},
+           {"text": "The net force on the water points diagonally downward toward the well, so the water table slopes down toward the well in all directions, forming a cone (deepest at the well)", "pts": 1}
+         ],
+         "modelAnswer": "The well's suction pulls water horizontally toward it equally in all directions, while gravity pulls water downward. Together they produce a net flow diagonally down toward the well, so the water table slopes downward toward the well from every side, with drawdown greatest at the well - a cone (circular in plan, sloping in section).",
+         "explanation": "Circular symmetry in plan plus a downward-sloping water surface toward the well produces a cone."}
+      ]
+    },
+    {
+      "title": "Section 13 - Saltwater Intrusion and Groundwater Chemistry",
+      "questions": [
+        {"id": "q49", "num": "49", "type": "mc", "points": 2, "topic": "g", "answerSource": "key",
+         "prompt": "In saltwater intrusion, does the saltwater primarily penetrate",
+         "choices": ["laterally into an aquifer", "vertically into an aquifer"], "answer": 1,
+         "explanation": "The key's answer is vertical: pumping a well lowers the water table and, by the Ghyben-Herzberg relation (about 40 m of interface rise per 1 m of drawdown), saltwater rises up beneath the well (upconing / cone of ascension). Note that lateral encroachment of the interface also occurs in real coastal aquifers."},
+        {"id": "q50", "num": "50", "type": "free", "points": 2, "topic": "g", "answerSource": "key",
+         "prompt": "Explain why aquifers form a lens shape near ocean coastlines.",
+         "rubric": [
+           {"text": "Saltwater from the ocean extends into the ground beneath the land (forming a wedge/triangle under the coast)", "pts": 1},
+           {"text": "Because saltwater is denser than freshwater, the less dense freshwater floats on top of it as a lens (thickest inland, thinning toward the coast)", "pts": 1}
+         ],
+         "modelAnswer": "Seawater penetrates beneath the coastline as a wedge. Since freshwater is less dense than saltwater, the fresh groundwater recharged on land floats on top of the saltwater, forming a lens that is thickest in the middle/inland and thins to nothing at the shore (Ghyben-Herzberg: about 40 m of freshwater below sea level for every 1 m of water table above sea level).",
+         "explanation": "Density difference makes fresh groundwater float on seawater, giving a lens-shaped freshwater body."},
+        {"id": "q51", "num": "51", "type": "free", "points": 2, "topic": "g", "answerSource": "key",
+         "prompt": "Explain how carbonate forms in groundwater from dissolution of CO₂ gas by giving the necessary chemical equations.",
+         "rubric": [
+           {"text": "Correct sequence: CO₂ + H₂O ⇌ H₂CO₃ ⇌ HCO₃⁻ + H⁺ ⇌ CO₃²⁻ + 2H⁺", "pts": 1.5},
+           {"text": "Uses double (equilibrium) arrows", "pts": 0.5}
+         ],
+         "modelAnswer": "CO₂ + H₂O ⇌ H₂CO₃ (carbonic acid) ⇌ HCO₃⁻ + H⁺ (bicarbonate) ⇌ CO₃²⁻ + 2H⁺ (carbonate).",
+         "explanation": "Dissolved CO₂ forms carbonic acid, which dissociates in two steps to bicarbonate and then carbonate, each step an equilibrium."},
+        {"id": "q52", "num": "52", "type": "free", "points": 2, "topic": "g", "answerSource": "key",
+         "prompt": "Recall Le Châtelier's principle from chemistry: if equilibrium of a reaction is disturbed, the system adjusts to attempt to return to equilibrium. So if an immense amount of reactants are added, the chemical reaction will form the products at a faster rate. Using Le Châtelier's principle, explain why the removal of CO₂ from groundwater induces calcite precipitation. You must give the relevant chemical equation.",
+         "rubric": [
+           {"text": "Gives a correct calcite dissolution equilibrium, e.g. CaCO₃ + CO₂ + H₂O ⇌ Ca²⁺ + 2HCO₃⁻ (key's version: CaCO₃ + 2H⁺ ⇌ H₂CO₃ + Ca²⁺)", "pts": 1},
+           {"text": "Explains that removing CO₂ removes dissolution-side reactants (CO₂ / acid, H⁺), so the equilibrium shifts back toward solid CaCO₃ and calcite precipitates", "pts": 1}
+         ],
+         "modelAnswer": "Calcite dissolves by CaCO₃ + CO₂ + H₂O ⇌ Ca²⁺ + 2HCO₃⁻. When CO₂ is removed (e.g., degassing as groundwater enters a cave), a reactant of the dissolution reaction is removed, so by Le Châtelier's principle the equilibrium shifts to the left, converting Ca²⁺ and HCO₃⁻ back into solid CaCO₃ - calcite precipitates (forming speleothems).",
+         "explanation": "Loss of CO₂ makes the water less acidic and drives the dissolution reaction in reverse, precipitating calcite."}
+      ]
+    },
+    {
+      "title": "Section 14 - Karst Topography",
+      "questions": [
+        {"id": "q53", "num": "53", "type": "short", "points": 2, "topic": "g", "answerSource": "key",
+         "prompt": "What is the name of the landmark shown in Figure 10a?",
+         "accept": ["Karst Plateau", "Kras Plateau", "Kras", "Karst", "Carso", "Classical Karst"],
+         "explanation": "Figure 10a shows the limestone cliffs of the Karst (Kras) Plateau along the Gulf of Trieste (Slovenia/Italy), the region that gave karst topography its name.",
+         "figures": [{"page": 32, "imgs": ["p32i4"]}]},
+        {"id": "q54", "num": "54", "type": "mc", "points": 2, "topic": "g", "answerSource": "key",
+         "prompt": "Figure 10b is a cross-section diagram showing various caverns found in an area that were created by rivers (the freshwater features have been omitted). Which side of the diagram is closer to the surface?",
+         "choices": ["Top", "Bottom"], "answer": 0,
+         "explanation": "As the river cuts down, the water table drops quickly at first and then slows as local base level is approached, so the lowest caverns spend the longest time at the water table and become the largest; the side with smaller caverns (the top) is closer to the surface.",
+         "figures": [{"page": 32, "imgs": ["p32i5"]}]},
+        {"id": "q55", "num": "55", "type": "short", "points": 2, "topic": "g", "answerSource": "key",
+         "prompt": "Figure 10c shows the cross section of a speleothem. Give a more precise name for this speleothem.",
+         "accept": ["stalactite", "soda straw stalactite", "soda straw"],
+         "explanation": "The cross section has a hollow central canal through which water drips, which identifies a stalactite (stalagmites are solid).",
+         "figures": [{"page": 32, "imgs": ["p32i6"]}]},
+        {"id": "q56", "num": "56", "type": "short", "points": 2, "topic": "g", "answerSource": "key",
+         "prompt": "Using the associated letters (A, B, C, and D), rank the following biomes from least likely to have extensive karst topography to most likely.\nA. Precipitation: 80 in/year. Extensive flora.\nB. Precipitation: 80 in/year. Sparse flora.\nC. Precipitation: 40 in/year. Sparse flora.\nD. Precipitation: 20 in/year. Extensive flora.",
+         "accept": ["D, C, B, A", "DCBA", "D C B A", "D-C-B-A"],
+         "explanation": "Precipitation (water to dissolve limestone) matters most, then vegetation (decaying plants add soil CO₂, making water more acidic). Least to most: D (driest), C, B, A (wettest with extensive flora)."}
+      ]
+    },
+    {
+      "title": "Section 15 - Lake Types I",
+      "context": "In this section, we will explore Hutchinson's lake types as described in A Treatise on Limnology.",
+      "questions": [
+        {"id": "q57", "num": "57", "type": "short", "points": 2, "topic": "h", "answerSource": "key",
+         "prompt": "Which of Hutchinson's lake types (described in A Treatise on Limnology) is most abundant?",
+         "accept": ["glacial", "glacial lakes", "glacier lakes"],
+         "explanation": "Glacial lakes (cirque lakes, kettles, moraine-dammed and scoured-basin lakes) are by far the most numerous lake type, especially across formerly glaciated northern regions."},
+        {"id": "q58", "num": "58", "type": "short", "points": 2, "topic": "h", "answerSource": "key",
+         "prompt": "Which of Hutchinson's types is Lake Tahoe (found on the border of California and Nevada)?",
+         "accept": ["tectonic", "tectonic lake", "tectonic basin", "fault-block", "graben"],
+         "explanation": "Lake Tahoe occupies a down-dropped fault block (graben) between the Sierra Nevada and Carson Range, making it a tectonic lake."},
+        {"id": "q59", "num": "59", "type": "short", "points": 2, "topic": "h", "answerSource": "key",
+         "prompt": "Which famous U.S. lake is pictured in Figure 11a?",
+         "accept": ["Crater Lake"],
+         "explanation": "The photo shows Wizard Island inside the collapsed caldera of Mount Mazama, i.e. Crater Lake, Oregon.",
+         "figures": [{"page": 33, "imgs": ["p33i1"]}]},
+        {"id": "q60", "num": "60", "type": "free", "points": 2, "topic": "h", "answerSource": "key",
+         "prompt": "Explain the formation of an aeolian lake.",
+         "rubric": [
+           {"text": "Wind-blown sediment (usually sand, e.g. dunes) is involved (required for the next point)", "pts": 1},
+           {"text": "It creates an enclosed basin/dam where water can pool to form a lake (e.g. dunes damming a drainage, or a wind-scoured deflation hollow)", "pts": 1}
+         ],
+         "modelAnswer": "Aeolian lakes form by wind action: wind-blown sand (dunes) can block a drainage or enclose a low area so that water pools behind/between the dunes, or wind can scour out a deflation basin that later fills with water.",
+         "explanation": "Aeolian means wind-related: the basin is created by wind deposition (dune damming) or wind erosion (deflation)."}
+      ]
+    },
+    {
+      "title": "Section 16 - Lake Types II",
+      "context": "You are examining two lakes (Lake A and Lake B) that experience very similar climates and are located at the same latitude. Initially, Lake A has two rivers flowing into it and one river flowing out. Lake B has one river flowing into it and no rivers flowing out. All rivers considered are of similar magnitude and characteristics.",
+      "questions": [
+        {"id": "q61", "num": "61", "type": "mc", "points": 2, "topic": "h", "answerSource": "key",
+         "prompt": "Which lake is more likely to be a saline lake?",
+         "choices": ["Lake A", "Lake B", "Both are equally likely"], "answer": 1,
+         "explanation": "Lake B is closed (endorheic): dissolved salts brought in by its river can only leave by evaporation of water, so they accumulate and salinity rises."},
+        {"id": "q62", "num": "62", "type": "mc", "points": 2, "topic": "h", "answerSource": "key",
+         "prompt": "Now suppose a long time passes, and Lake B now has had one river flowing out for a substantial amount of time. Lake A remains unchanged. Now, which lake is more likely to be a saline lake?",
+         "choices": ["Lake A", "Lake B", "Both are equally likely"], "answer": 2,
+         "explanation": "Both lakes are now open: outflow carries salts away, so neither accumulates salt, making them equally (un)likely to be saline."},
+        {"id": "q63", "num": "63", "type": "free", "points": 2, "topic": "h", "answerSource": "key",
+         "prompt": "What geologic phenomenon or event could have caused the increase in precipitation which led to Lake B having an outflowing river?",
+         "rubric": [
+           {"text": "Names a reasonable event that increases available liquid water locally or globally (key: glacial melting / deglaciation; also reasonable: shift to a wetter climate, e.g. a pluvial period)", "pts": 2}
+         ],
+         "modelAnswer": "Glacial melting (deglaciation): melting ice increases the liquid water available and the regional precipitation/inflow, raising the lake until it overflows and develops an outlet.",
+         "explanation": "Any event that increases inflow enough for the lake to rise to its spill point would open the basin; the key's example is glacial melting."},
+        {"id": "q64", "num": "64", "type": "mc", "points": 2, "topic": "h", "answerSource": "key",
+         "prompt": "Now suppose all outflowing rivers from both lakes stop flowing, and a long time passes. After this, which lake is more likely to be a saline lake?",
+         "choices": ["Lake A", "Lake B", "Both are equally likely"], "answer": 0,
+         "explanation": "Both lakes are now closed, but Lake A has two inflowing rivers, delivering twice the dissolved salt load, so it becomes saline faster."}
+      ]
+    },
+    {
+      "title": "Section 17 - Lake Characteristics",
+      "questions": [
+        {"id": "q65", "num": "65", "type": "short", "points": 2, "topic": "h", "answerSource": "key",
+         "prompt": "What type of circulation would cause rows of debris/organic matter to form on a lake surface?",
+         "accept": ["Langmuir circulation", "Langmuir cells", "Langmuir"],
+         "explanation": "Wind-driven Langmuir circulation creates parallel counter-rotating cells; floating material collects in the convergence zones as streaks (windrows)."},
+        {"id": "q66", "num": "66", "type": "mc", "points": 2, "topic": "a", "answerSource": "key",
+         "prompt": "Suppose you have two jars full of freshwater: Jar A and Jar B. The two jars are identical except for their contents. In Jar A, the water is all 1°C, while in Jar B, the water is somewhere between 2-4°C. Is Jar A as a whole:",
+         "choices": ["less dense than Jar B is", "more dense than Jar B is", "the same density that Jar B is", "There is insufficient information to answer this question."], "answer": 0,
+         "explanation": "Freshwater density increases from 0 °C up to its maximum at about 4 °C, so any water between 2 and 4 °C is denser than water at 1 °C."},
+        {"id": "q67", "num": "67", "type": "short", "points": 2, "topic": "h", "answerSource": "key",
+         "prompt": "Lakes can be separated into four distinct zones: the benthic zone, the littoral zone, the limnetic zone, and the profundal zone. Order these zones from most deep/interior to most shallow/exterior.",
+         "accept": ["benthic, profundal, limnetic, littoral", "benthic profundal limnetic littoral"],
+         "explanation": "Per the key: benthic (the bottom sediments), profundal (deep water below light penetration), limnetic (open, lighted surface water), littoral (shallow nearshore)."},
+        {"id": "q68", "num": "68", "type": "mc", "points": 2, "topic": "h", "answerSource": "corrected", "confidence": "high",
+         "prompt": "You sample the sediment from a lake bed in two places and find that one sample (Sample A) generally contains larger sediment than the other (Sample B). Your partner analyzes the two samples and finds that one (Sample X) is more oxidized than the other (Sample Y). Which sample does sample A most likely correspond with?",
+         "choices": ["Sample X", "Sample Y"], "answer": 0,
+         "explanation": "Coarse sediment accumulates near shore (littoral zone, where wave energy winnows fines) while fine sediment is focused into the deep basin, whose bottom water and sediments are oxygen-poor; so the coarser Sample A is the more oxidized Sample X. The official key said Sample Y, reasoning that coarse sediment comes from the lake interior, which reverses the normal pattern."}
+      ]
+    },
+    {
+      "title": "Section 18 - Lake Stratification",
+      "questions": [
+        {"id": "q69", "num": "69", "type": "short", "points": 2, "topic": "h", "answerSource": "key",
+         "prompt": "During which season do dimictic lakes exhibit inverse temperature stratification?",
+         "accept": ["winter"],
+         "explanation": "Under winter ice, the coldest water (0 °C) sits at the top and denser ~4 °C water sits at the bottom: inverse stratification."},
+        {"id": "q70", "num": "70", "type": "free", "points": 2, "topic": "h", "answerSource": "key",
+         "prompt": "Consider a stratified lake. The colder water is, the more dissolved oxygen it can contain. However, the epilimnion has a higher concentration of dissolved oxygen than the hypolimnion does. Explain why this is the case.",
+         "rubric": [
+           {"text": "The epilimnion is in contact with the atmosphere (and has photosynthesis), so oxygen is resupplied to it", "pts": 1},
+           {"text": "Stratification prevents mixing between layers, so oxygen cannot reach the hypolimnion (where decomposition consumes it)", "pts": 1}
+         ],
+         "modelAnswer": "The epilimnion is the top layer, in contact with the air and in the sunlit zone, so oxygen is constantly added by diffusion, wind mixing and photosynthesis. Because the lake is stratified, the thermocline blocks mixing, so oxygen is not carried down to the hypolimnion, where decomposition of sinking organic matter keeps consuming it.",
+         "explanation": "Oxygen supply, not solubility, controls the difference: the isolated hypolimnion has no oxygen source during stratification."},
+        {"id": "q71", "num": "71", "type": "free", "points": 2, "topic": "h", "answerSource": "key",
+         "prompt": "Explain how a frozen amictic lake may still exhibit some amount of mixing.",
+         "rubric": [
+           {"text": "Names a non-wind heat source that drives convection: solar heating through the ice, or geothermal heat released from the bottom sediments (either earns full credit; answers based on wind are incorrect)", "pts": 2}
+         ],
+         "modelAnswer": "Even under permanent ice, sunlight penetrating the ice can warm the water just below it, and heat stored in or released from the bottom sediments can warm bottom water; either creates density differences that drive small-scale convective mixing.",
+         "explanation": "Ice cover blocks wind mixing, so any mixing must come from heating (solar radiation through ice or sediment heat) that sets up convection."},
+        {"id": "q72", "num": "72", "type": "free", "points": 2, "topic": "h", "answerSource": "key",
+         "prompt": "Given the previous problem, can amictic lakes still exhibit internal waves? Explain why.",
+         "rubric": [
+           {"text": "Yes", "pts": 1},
+           {"text": "Because amictic lakes are still stratified (have density layers), and internal waves travel along density interfaces; the small-scale mixing does not remove stratification", "pts": 1}
+         ],
+         "modelAnswer": "Yes. Amictic lakes remain stratified, and internal waves occur along density interfaces within stratified water; the minor convective mixing is small-scale and does not destroy the stratification.",
+         "explanation": "Internal waves require stratification, which amictic lakes have (key: all or nothing)."}
+      ]
+    },
+    {
+      "title": "Section 19 - Wetlands",
+      "questions": [
+        {"id": "q73", "num": "73", "type": "free", "points": 2, "topic": "h", "answerSource": "key",
+         "prompt": "Explain the difference between a marsh and a swamp.",
+         "rubric": [
+           {"text": "Swamps are dominated by woody plants (forested / trees and shrubs) while marshes are dominated by herbaceous (non-woody) vegetation such as grasses, reeds and sedges (all or nothing)", "pts": 2}
+         ],
+         "modelAnswer": "A swamp is a forested wetland dominated by trees and shrubs, while a marsh is dominated by soft-stemmed (herbaceous) plants like grasses, reeds, cattails and sedges.",
+         "explanation": "The defining difference is vegetation type: woody (swamp) versus herbaceous (marsh)."},
+        {"id": "q74", "num": "74", "type": "free", "points": 2, "topic": "h", "answerSource": "key",
+         "prompt": "What is peat? Explain why bogs have a relatively high amount of peat.",
+         "rubric": [
+           {"text": "Peat is partially decomposed organic (plant) matter accumulated in waterlogged conditions (required for the next point)", "pts": 1},
+           {"text": "Bogs have little oxygen in their waterlogged (and acidic, cold) soils, so decomposition is very slow and organic matter accumulates", "pts": 1}
+         ],
+         "modelAnswer": "Peat is partially decomposed plant/organic material. Bogs are waterlogged, so their soils contain very little oxygen (and are acidic and nutrient-poor), which slows decomposition so dead plant material (especially Sphagnum moss) builds up faster than it breaks down.",
+         "explanation": "Low oxygen (plus acidity) suppresses decomposers, so organic matter accumulates as peat."},
+        {"id": "q75", "num": "75", "type": "numeric", "points": 2, "topic": "a", "answerSource": "key",
+         "prompt": "Examine the diagram of a certain wetland's water budget in Figure 12a. P represents precipitation, ET represents evapotranspiration, So represents surface output, and Go represents ground output. V represents volume, and t represents time. What is the missing value for P?",
+         "value": 145, "tol": 0,
+         "explanation": "ΔV/Δt = inputs − outputs: 19 = P − 102 − 24, so P = 102 + 24 + 19 = 145.",
+         "figures": [{"page": 33, "imgs": ["p33i2"]}]},
+        {"id": "q76", "num": "76", "type": "short", "points": 2, "topic": "h", "answerSource": "key",
+         "prompt": "Given your answer to the previous question, what type of wetland is being diagrammed in 12a? Explain.",
+         "accept": ["bog", "ombrotrophic bog", "raised bog"],
+         "explanation": "Bog: its only water input is precipitation (no surface or groundwater inflow), which is the defining trait of an ombrotrophic bog.",
+         "figures": [{"page": 33, "imgs": ["p33i2"]}]}
+      ]
+    },
+    {
+      "title": "Section 20 - Land Use",
+      "questions": [
+        {"id": "q77", "num": "77", "type": "short", "points": 2, "topic": "j", "answerSource": "key",
+         "prompt": "Which river is the Mississippi river threatening to divert into, thereby abandoning the Mississippi river delta? (Much effort has been made to prevent this diversion.)",
+         "accept": ["Atchafalaya River", "Atchafalaya"],
+         "explanation": "The Atchafalaya offers a much shorter, steeper path to the Gulf; the Old River Control Structure was built to keep the Mississippi from switching into it."},
+        {"id": "q78", "num": "78", "type": "mc", "points": 2, "topic": "j", "answerSource": "key",
+         "prompt": "Suppose a river that has manmade levees at one section floods. Would the height of the flood upstream of the levees be",
+         "choices": ["greater than the height of the flood at the levees", "less than the height of the flood at the levees", "equal to the height of the flood at the levees"], "answer": 1,
+         "explanation": "Upstream, without levees, floodwater can spread out over the floodplain, so its stage is lower; levees confine the same discharge to the channel, raising the flood height there (official key)."},
+        {"id": "q79", "num": "79", "type": "mc", "points": 2, "topic": "j", "answerSource": "key",
+         "prompt": "Again, suppose a river that has manmade levees at one section floods at that section when experiencing a discharge of x. Suppose the levees were then removed from that river, and some time later, the river experiences a discharge of x again. Would the new flood be greater than, less than, or equal to the height of the first flood?",
+         "choices": ["greater than the height of the first flood", "less than the height of the first flood", "equal to the height of the first flood"], "answer": 1,
+         "explanation": "Levees confine flow and raise the water level for a given discharge; without them the same discharge spreads across the floodplain at a lower stage."},
+        {"id": "q80", "num": "80", "type": "free", "points": 2, "topic": "j", "answerSource": "key",
+         "prompt": "Suppose a well has been over-pumped, causing land subsidence. The well is then left unused for some years, only to be over-pumped at the same rate later on. This time, the land subsidence is much more severe (i.e. happens at a faster rate). Explain why this is the case.",
+         "rubric": [
+           {"text": "The first pumping period permanently compacted the sediments of the former zone of saturation (lost pore space/storage)", "pts": 1},
+           {"text": "So the second period must draw water from a larger volume of ground to obtain the same volume of water, causing faster subsidence", "pts": 1}
+         ],
+         "modelAnswer": "The first over-pumping caused (largely irreversible) compaction of the aquifer materials, reducing their porosity and storage. When pumping resumes at the same rate, the compacted aquifer holds less water per volume, so the same pumping must dewater a larger volume of ground, causing the land to subside faster.",
+         "explanation": "Compaction from the first episode reduced aquifer storage, so the same withdrawal affects more ground the second time (key's reasoning)."}
+      ]
+    },
+    {
+      "title": "Section 21 - Hydrologic Cycle",
+      "questions": [
+        {"id": "q81", "num": "81", "type": "short", "points": 2, "topic": "b", "answerSource": "key",
+         "prompt": "Which U.S. state experiences the most rainfall yearly?",
+         "accept": ["Hawaii"],
+         "explanation": "Hawaii has the highest statewide average annual precipitation (about 60-70 in), driven by orographic lifting of moist trade winds."},
+        {"id": "q82", "num": "82", "type": "numeric", "points": 2, "topic": "a", "answerSource": "key", "unit": "km³",
+         "prompt": "Examine the table of water budget for a given area shown in Figure 13a. About how much infiltration did the area experience?",
+         "value": 9, "tol": 0,
+         "explanation": "Precipitation is partitioned into infiltration and runoff: infiltration = 15 − 6 = 9 km³ (transpiration and evaporation happen afterward from that water).",
+         "figures": [{"page": 33, "imgs": ["p33i3"]}]},
+        {"id": "q83", "num": "83", "type": "mc", "points": 2, "topic": "a", "answerSource": "corrected", "confidence": "high",
+         "prompt": "The constituent elements of water (hydrogen and oxygen) can be found in different isotopes. Consider the isotope of hydrogen that contains a proton and a neutron: this isotope is known as deuterium. When water is evaporated from the ocean, would you expect the evaporated water to contain relatively more or less deuterium than the surface of the ocean?",
+         "choices": ["More", "Less"], "answer": 1,
+         "explanation": "Lighter water molecules (¹H₂¹⁶O) evaporate more readily than heavier ones containing deuterium, so water vapor is depleted in deuterium (negative δD) relative to the ocean. The official key said 'More', which contradicts the standard isotope fractionation that its own next answer relies on."},
+        {"id": "q84", "num": "84", "type": "mc", "points": 2, "topic": "a", "answerSource": "key",
+         "prompt": "Would you expect the relative amount of deuterium to be greater in an aquifer located in New York or an aquifer located in Kansas?",
+         "choices": ["New York", "Kansas"], "answer": 0,
+         "explanation": "Heavy isotopes rain out first as air masses move inland (continental effect), so coastal precipitation, and the groundwater it recharges, is richer in deuterium than precipitation far inland."}
+      ]
+    },
+    {
+      "title": "Section 22 - Pollution",
+      "questions": [
+        {"id": "q85", "num": "85", "type": "short", "points": 2, "topic": "j", "answerSource": "key",
+         "prompt": "Which lake is the most radioactively polluted in the world?",
+         "accept": ["Lake Karachay", "Karachay", "Karachai", "Karachaj"],
+         "explanation": "Lake Karachay in Russia's southern Urals was used as a dump for radioactive waste from the Mayak nuclear facility, making it the most radioactively polluted lake on Earth."},
+        {"id": "q86", "num": "86", "type": "mc", "points": 2, "topic": "g", "answerSource": "key",
+         "prompt": "Would an aquifer formed in a region of karst topography be more or less able to purify polluted water than a standard aquifer? Or would they be equally able?",
+         "choices": ["more able", "less able", "equally able"], "answer": 1,
+         "explanation": "Karst aquifers transmit water rapidly through large conduits and sinkholes with little filtration or residence time, so contaminants pass through largely unpurified."},
+        {"id": "q87", "num": "87", "type": "mc", "points": 2, "topic": "g", "answerSource": "key",
+         "prompt": "Examine the diagrams shown in Figure 14a that indicate sediment size and spacing of two aquifers. Which aquifer is more likely to be better at purifying contaminated groundwater?",
+         "choices": ["left", "right"], "answer": 1,
+         "explanation": "The fine-grained aquifer (right) has small pores and large grain surface area, so water moves slowly and contaminants are filtered and adsorbed more effectively.",
+         "figures": [{"page": 33, "imgs": ["p33i4"]}]},
+        {"id": "q88", "num": "88", "type": "mc", "points": 2, "topic": "j", "answerSource": "key",
+         "prompt": "Suppose various plastics are polluting a lake. Would you expect a plastic with the same density as water to be flushed (i.e. removed from the lake by natural outflow) faster, the same speed as, or slower than a plastic with lower density than water?",
+         "choices": ["faster", "slower", "equal speed"], "answer": 1,
+         "explanation": "Floating (less dense) plastic stays at the surface where it is carried to the outlet, while neutrally buoyant plastic is mixed through the whole water column and leaves more slowly."}
+      ]
+    },
+    {
+      "title": "Section 23 - Critical Zone Hydrology",
+      "questions": [
+        {"id": "q89", "num": "89", "type": "short", "points": 2, "topic": "a", "answerSource": "key",
+         "prompt": "What term describes an area of year-round unfrozen ground in a permafrost area?",
+         "accept": ["talik"],
+         "explanation": "A talik is a layer or body of unfrozen ground within permafrost, often beneath lakes and rivers."},
+        {"id": "q90", "num": "90", "type": "mc", "points": 2, "topic": "a", "answerSource": "key",
+         "prompt": "Does organic material in the critical zone increase or decrease infiltration?",
+         "choices": ["increase", "decrease"], "answer": 0,
+         "explanation": "Organic matter improves soil structure (aggregation, macropores from roots and organisms), which increases infiltration."},
+        {"id": "q91", "num": "91", "type": "mc", "points": 2, "topic": "a", "answerSource": "key",
+         "prompt": "You are examining a pingo over time and find it to have collapsed in the winter months. Which of the two types of pingos can this pingo be?",
+         "choices": ["Hydrostatic (closed-system) pingo only", "Hydraulic (open-system) pingo only", "Either a hydrostatic (closed-system) or a hydraulic (open-system) pingo"], "answer": 2,
+         "explanation": "Both closed-system (hydrostatic) and open-system (hydraulic) pingos can collapse when their ice core melts or ruptures, so collapse alone does not distinguish them."},
+        {"id": "q92", "num": "92", "type": "short", "points": 2, "topic": "a", "answerSource": "key",
+         "prompt": "You are examining a different pingo and find various regions of permafrost-free ground near it. Which of the two types of pingos can this pingo be?",
+         "accept": ["hydraulic pingo", "open-system pingo", "hydraulic", "open system"],
+         "explanation": "Hydraulic (open-system) pingos form in discontinuous permafrost where groundwater flows through unfrozen gaps; hydrostatic (closed-system) pingos form in continuous permafrost, typically in drained lake basins."}
+      ]
+    }
+  ]
+}

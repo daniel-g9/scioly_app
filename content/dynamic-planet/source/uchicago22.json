@@ -1,0 +1,479 @@
+{
+  "id": "uchicago22",
+  "title": "UChicago Invitational 2022",
+  "tournament": "University of Chicago Invitational",
+  "year": 2022,
+  "division": "C",
+  "timeLimit": 50,
+  "officialKey": true,
+  "notes": "Scilympiad answer key. Three key answers were corrected (Q8, Q19, Q21) - see the explanations.",
+  "skipped": [],
+  "sections": [
+    {
+      "title": "Dynamic Planet C",
+      "questions": [
+        {
+          "id": "q1", "num": "1", "type": "free", "points": 1, "topic": "g", "answerSource": "key",
+          "prompt": "Define groundwater.",
+          "rubric": [{"text": "Water below the ground surface that completely fills (saturates) the pores and fractures of soil/rock - i.e. water in the zone of saturation below the water table", "pts": 1}],
+          "modelAnswer": "Groundwater is water that occurs below the ground surface in zones of porous materials where all the cracks (fractures) and pore spaces are filled with water, and that water is at a pressure higher than atmospheric pressure (the zone of saturation, below the water table).",
+          "explanation": "Water held in the unsaturated (vadose) zone is soil moisture, not groundwater; groundwater is only the water in the saturated zone."
+        },
+        {
+          "id": "q2", "num": "2", "type": "numeric", "points": 1, "topic": "a", "answerSource": "key",
+          "prompt": "How much of the hydrosphere is groundwater? (answer as a percent)",
+          "value": 1.7, "tol": 0.3, "unit": "%",
+          "explanation": "About 1.7% of all water on Earth is groundwater (USGS estimate ~1.69%); that is roughly 30% of all fresh water."
+        },
+        {
+          "id": "q3a", "num": "3a", "type": "short", "points": 1, "topic": "g", "answerSource": "key",
+          "prompt": "Fill in the blanks on the diagram. What zone is labeled a (above the capillary fringe and water table)?",
+          "figures": [{"page": 2, "imgs": ["p2i1"]}],
+          "accept": ["zone of aeration", "unsaturated zone", "vadose zone"],
+          "explanation": "Above the water table, pores contain both air and water (as in the upper sand-grain inset), so it is the unsaturated zone of aeration (vadose zone)."
+        },
+        {
+          "id": "q3b", "num": "3b", "type": "short", "points": 1, "topic": "g", "answerSource": "key",
+          "prompt": "Fill in the blanks on the diagram. What zone is labeled b (below the water table)?",
+          "figures": [{"page": 2, "imgs": ["p2i1"]}],
+          "accept": ["zone of saturation", "saturated zone", "groundwater zone", "phreatic zone"],
+          "explanation": "Below the water table all pores are filled with water (lower inset), which is the zone of saturation (phreatic zone)."
+        },
+        {
+          "id": "q4", "num": "4", "type": "mc", "points": 1, "topic": "g", "answerSource": "key",
+          "prompt": "There is ___ atmospheric pressure above the water table and ___ atmospheric pressure below the water table.",
+          "choices": ["positive, negative", "negative, negative", "negative, positive", "positive, positive"],
+          "answer": 2,
+          "explanation": "The water table is where pore-water pressure equals atmospheric pressure; above it water is held under tension (negative gauge pressure), below it pressure exceeds atmospheric (positive)."
+        },
+        {
+          "id": "q5", "num": "5", "type": "mc", "points": 1, "topic": "g", "answerSource": "key",
+          "prompt": "Natural groundwater is commonly:",
+          "choices": ["very acidic", "very basic", "slightly acidic", "slightly basic", "pretty much neutral"],
+          "answer": 2,
+          "explanation": "Rain and soil water absorb CO₂ from the air and from soil gases, forming weak carbonic acid, so natural groundwater is typically slightly acidic."
+        },
+        {
+          "id": "q6", "num": "6", "type": "free", "points": 1, "topic": "g", "answerSource": "key",
+          "prompt": "Explain your reasoning for the previous question (natural groundwater is commonly slightly acidic).",
+          "rubric": [{"text": "Dissolved CO₂ (from the atmosphere and especially from soil gases/decay) forms weak carbonic acid (H₂CO₃)", "pts": 1}],
+          "modelAnswer": "Natural groundwater is commonly slightly acidic because it contains dissolved carbon dioxide (CO₂) picked up from the atmosphere and from soil gases produced by root respiration and decay; CO₂ + H₂O forms weak carbonic acid.",
+          "explanation": "Soil air can contain many times more CO₂ than the atmosphere, so infiltrating water becomes a weak carbonic acid solution."
+        },
+        {
+          "id": "q7", "num": "7", "type": "free", "points": 2, "topic": "g", "answerSource": "key",
+          "prompt": "Describe the role that groundwater plays in karst formations. What chemically allows it to occur?",
+          "rubric": [
+            {"text": "Groundwater moving along joints/fractures and bedding planes dissolves soluble rock (limestone/dolomite), enlarging openings into caves, sinkholes and karst topography", "pts": 1},
+            {"text": "Chemistry: groundwater is slightly acidic (carbonic acid from dissolved CO₂), which dissolves calcite (CaCO₃ + H₂CO₃ -> Ca²⁺ + 2HCO₃⁻) and carries it away in solution", "pts": 1}
+          ],
+          "modelAnswer": "Most caves develop when slightly acidic groundwater dissolves limestone along joints and bedding planes, opening up cavern systems as calcite is carried away in solution. Where groundwater dissolves carbonate rock, a distinctive landscape called karst topography (sinkholes, caves, disappearing streams, springs) develops. It occurs because CO₂ dissolved in the water forms carbonic acid, which reacts with calcium carbonate to form soluble calcium bicarbonate.",
+          "explanation": "Karst is a dissolution landscape: carbonic acid in groundwater makes calcite soluble, and flowing groundwater removes it."
+        },
+        {
+          "id": "q8", "num": "8", "type": "free", "points": 2, "topic": "g", "answerSource": "corrected", "confidence": "high",
+          "prompt": "Would you expect to find a cavern in granite? Would you expect to discover a cavern in shale? Defend your answers.",
+          "rubric": [
+            {"text": "Granite: No (generally) - it is made of silicate minerals (quartz, feldspar) that are essentially insoluble in carbonic acid, so solution caverns do not form", "pts": 1},
+            {"text": "Shale: No - it is not soluble (clay minerals) and has very low permeability, so groundwater cannot circulate through it to dissolve caverns", "pts": 1}
+          ],
+          "modelAnswer": "No to both. Caverns form by dissolution of soluble rock (limestone, dolomite, gypsum, salt) by slightly acidic groundwater. Granite is composed of silicate minerals (quartz, feldspar, mica) that are nearly insoluble, so solution caverns do not develop (at most small fracture or talus caves). Shale is composed of clay minerals that do not dissolve in carbonic acid and is nearly impermeable, so groundwater cannot circulate through it to dissolve openings.",
+          "explanation": "The official key said 'Yes in granite, it can dissolve in water' - this is incorrect; granite's silicate minerals are essentially insoluble, so neither rock normally hosts solution caverns."
+        },
+        {
+          "id": "q9", "num": "9", "type": "mc", "points": 2, "topic": "g", "answerSource": "key",
+          "prompt": "The drop in the water table around a pumped well is the",
+          "choices": ["drawdown", "hydraulic head", "porosity", "fluid potential"],
+          "answer": 0,
+          "explanation": "Pumping lowers the water table into a cone of depression; the amount of lowering at a point is called drawdown."
+        },
+        {
+          "id": "q10", "num": "10", "type": "free", "points": 3, "topic": "g", "answerSource": "key",
+          "prompt": "Define the terms in Darcy's law: v, Q, K, Δh, ΔL, A",
+          "rubric": [
+            {"text": "v = (Darcy) velocity / specific discharge of groundwater flow (m/s)", "pts": 0.5},
+            {"text": "Q = volumetric flow rate / discharge (m³/s)", "pts": 0.5},
+            {"text": "K = hydraulic conductivity - how easily water flows through the material (m/s)", "pts": 0.5},
+            {"text": "Δh = difference in hydraulic head between two measuring points (m)", "pts": 0.5},
+            {"text": "ΔL = length of the flow path between the points where head is measured (m)", "pts": 0.5},
+            {"text": "A = cross-sectional area perpendicular to flow (m²)", "pts": 0.5}
+          ],
+          "modelAnswer": "Q = K·A·(Δh/ΔL) and v = Q/A = K·(Δh/ΔL). v = Darcy velocity (specific discharge) of groundwater flow (m/s); Q = volumetric flow rate or groundwater discharge (m³/s); K = saturated hydraulic conductivity, the proportionality constant reflecting how easily water flows through the material (m/s); Δh = difference in hydraulic head between two measuring points (m); ΔL = length along the flow path between the head measurements (m); A = cross-sectional area of flow perpendicular to the flow direction (m²).",
+          "explanation": "Δh/ΔL is the hydraulic gradient; Darcy's law says flow is proportional to conductivity, area and gradient."
+        },
+        {
+          "id": "q11", "num": "11", "type": "free", "points": 4, "topic": "c",  "answerSource": "key",
+          "prompt": "Describe four different types of topographical drainage networks. What factors are responsible for the formation of each?",
+          "rubric": [
+            {"text": "Pattern 1 described with its controlling factor (e.g. radial - streams flow outward like wheel spokes from a central high point such as a volcano/cone-shaped mountain or dome)", "pts": 1},
+            {"text": "Pattern 2 described with its controlling factor (e.g. rectangular - right-angle bends following a rectangular grid of joints/fractures/faults)", "pts": 1},
+            {"text": "Pattern 3 described with its controlling factor (e.g. trellis - long parallel streams in valleys between parallel ridges of folded/tilted resistant and weak rock, joined by short tributaries)", "pts": 1},
+            {"text": "Pattern 4 described with its controlling factor (e.g. parallel - streams flowing side by side on a uniform, fairly steep slope; or dendritic - tree-like branching on uniform, homogeneous rock with no structural control)", "pts": 1}
+          ],
+          "modelAnswer": "Radial: streams radiate outward like spokes from a central high point such as a volcanic cone or dome. Rectangular: streams make right-angle bends because they follow a rectangular grid of joints or faults that break the bedrock. Trellis: in a landscape of parallel ridges and valleys (folded or tilted alternating resistant and weak rock), major tributaries flow down the valleys and join a trunk stream that cuts across the ridges, looking like a garden trellis. Parallel: on a uniform, fairly steep slope, many streams with parallel courses develop at once. (Dendritic - tree-like branching on uniform, flat-lying or crystalline rock without structural control - is also acceptable.)",
+          "explanation": "Drainage patterns reflect the underlying topography and geologic structure: slope, rock uniformity, fractures and folds."
+        },
+        {
+          "id": "q12", "num": "12", "type": "mc", "points": 1, "topic": "f", "answerSource": "key",
+          "prompt": "Why are there variations in velocity in the same stream?",
+          "choices": ["the gravitational pull of the earth is stronger at some points along the stream", "stochastic variation", "wind at different points along the stream cause its speed to change", "friction along the walls and bed of the stream slows the flow of water"],
+          "answer": 3,
+          "explanation": "Friction with the bed and banks slows water near the channel boundaries, so velocity is greatest near the surface in the middle (or outside of bends) and slowest at the edges."
+        },
+        {
+          "id": "q13", "num": "13", "type": "free", "points": 2, "topic": "f", "answerSource": "key",
+          "prompt": "Name at least 2 factors that control a stream's velocity.",
+          "rubric": [
+            {"text": "One valid factor: gradient (slope), channel shape/cross-section, channel roughness, or discharge", "pts": 1},
+            {"text": "A second, different valid factor from that list", "pts": 1}
+          ],
+          "modelAnswer": "Gradient (slope), channel shape (cross-sectional form / hydraulic radius), channel roughness, and discharge.",
+          "explanation": "Steeper gradients and larger discharges increase velocity; wide shallow or rough channels increase friction and slow the flow."
+        },
+        {
+          "id": "q14", "num": "14", "type": "mc", "points": 1, "topic": "e", "answerSource": "key",
+          "prompt": "The broad strip of land built up by sedimentation on either side of a stream channel is",
+          "choices": ["a flood plain", "a delta", "an alluvial fan", "a meander"],
+          "answer": 0,
+          "explanation": "A floodplain is the flat land beside a channel built of sediment deposited when the stream overflows its banks."
+        },
+        {
+          "id": "q15", "num": "15", "type": "mc", "points": 1, "topic": "d", "answerSource": "key",
+          "prompt": "A river's velocity is _____ on the outside of a meander curve compared to the inside.",
+          "choices": ["equal", "lower", "higher"],
+          "answer": 2,
+          "explanation": "Flow is fastest on the outside of a bend (eroding a cut bank) and slowest on the inside (depositing a point bar)."
+        },
+        {
+          "id": "q16", "num": "16", "type": "numeric", "points": 1, "topic": "d", "answerSource": "key",
+          "prompt": "A stream that doesn't meander at all has a sinuosity of___.",
+          "value": 1, "tol": 0,
+          "explanation": "Sinuosity = channel length / straight-line valley length; a perfectly straight channel has a ratio of 1."
+        },
+        {
+          "id": "q17", "num": "17", "type": "free", "points": 3, "topic": "d", "answerSource": "key",
+          "prompt": "How do clastic sediments differ from organic sediment and chemical sediment?",
+          "rubric": [
+            {"text": "Clastic: made of fragments (clasts) of pre-existing weathered rock/minerals, transported (rounded and sorted) and deposited mechanically", "pts": 1},
+            {"text": "Chemical: formed by precipitation of minerals from solution (e.g. evaporation - salt, gypsum; chemical limestone)", "pts": 1},
+            {"text": "Organic (biogenic): formed from the remains or activity of organisms (shells, plant material - e.g. coal/peat, coquina, chalk)", "pts": 1}
+          ],
+          "modelAnswer": "Clastic sediment consists of fragments (clasts) of pre-existing weathered rock and minerals that are rounded and sorted during transport and then deposited mechanically. Chemical sediment forms when dissolved ions precipitate out of solution, for example by evaporation (rock salt, gypsum) or inorganic precipitation (some limestones). Organic (biogenic) sediment forms from the remains or activity of organisms, such as shell fragments or accumulated plant matter (peat, coal).",
+          "explanation": "The three categories are distinguished by origin: broken rock, precipitation from water, or biological material."
+        },
+        {
+          "id": "q18", "num": "18", "type": "mc", "points": 1, "topic": "d", "answerSource": "key",
+          "prompt": "The competence of a stream is",
+          "choices": ["its speed", "the maximum particle size it carries", "the total quantity of sediment it can carry", "the amount of water in the stream"],
+          "answer": 1,
+          "explanation": "Competence is the largest grain size a stream can move; it depends mainly on velocity."
+        },
+        {
+          "id": "q19", "num": "19", "type": "mc", "points": 1, "topic": "d", "answerSource": "corrected", "confidence": "high",
+          "prompt": "The capacity of a stream is",
+          "choices": ["its speed", "the maximum particle size it carries", "the total quantity of sediment it can carry", "the amount of water in the stream"],
+          "answer": 2,
+          "explanation": "Capacity is the maximum total load of sediment a stream can carry (it depends mainly on discharge). The official key marked B, which is the definition of competence (previous question)."
+        },
+        {
+          "id": "q20", "num": "20", "type": "mc", "points": 1, "topic": "d", "answerSource": "key",
+          "prompt": "Coarser sediment tends to settle out _____ and finer sediment settles out _____.",
+          "choices": ["upstream, downstream", "downstream, upstream", "north of the equator, south of the equator", "south of the equator, north of the equator"],
+          "answer": 0,
+          "explanation": "As gradient and velocity decrease downstream, coarse grains are dropped first and fine grains are carried farther, so sediment fines downstream."
+        },
+        {
+          "id": "q21", "num": "21", "type": "free", "points": 3, "topic": "j", "answerSource": "corrected", "confidence": "medium",
+          "prompt": "How does acidification affect algal populations?",
+          "rubric": [
+            {"text": "Acid-sensitive algae (e.g. many diatoms, some phytoplankton) decline, so species diversity drops", "pts": 1},
+            {"text": "Acid-tolerant species take over - notably mats of filamentous green algae on lake bottoms/shallows", "pts": 1},
+            {"text": "Mechanism/consequence: low pH and mobilized aluminum stress cells and alter nutrient availability (e.g. phosphorus bound by aluminum); the altered algal base disrupts the food web", "pts": 1}
+          ],
+          "modelAnswer": "Acidification reduces the diversity of algal communities: acid-sensitive species such as many diatoms and other phytoplankton decline or disappear, while a few acid-tolerant species become dominant - especially thick mats of filamentous green algae that grow over the bottom of acidified lakes and streams. Low pH and aluminum mobilized from soils stress algal cells and change nutrient availability (e.g. aluminum binds phosphorus), and the shift in the algal community disrupts the food web for grazers and fish.",
+          "explanation": "The official key answer ('they increase and then collapse, which depletes O₂') describes eutrophication from nutrient pollution, not acidification; acidification mainly lowers diversity and favors acid-tolerant filamentous algae."
+        },
+        {
+          "id": "q22", "num": "22", "type": "multi", "points": 2, "topic": "j", "answerSource": "key",
+          "prompt": "Select all that would help counter the effects of acid precipitation.",
+          "choices": ["burning low-sulfur fuels for industry and power production and decreasing the emission of nitrogen compounds in automobile exhaust", "adding lye (sodium hydroxide) to lakes and watersheds to neutralize the effects of the acid", "adding lime (calcium carbonate) to lakes and watersheds to neutralize the effects of the acid", "adding hydrochloric acid to lakes and watersheds to neutralize the effects of the acid", "increasing methane emissions"],
+          "answers": [0, 2],
+          "explanation": "Reducing SO₂ and NOₓ emissions attacks the cause, and liming (CaCO₃) safely buffers acidified lakes; lye is a dangerous strong base and is not used, and HCl would add acid."
+        },
+        {
+          "id": "q23", "num": "23", "type": "mc", "points": 1, "topic": "j", "answerSource": "key",
+          "prompt": "Which of the following pollution sources is geogenic?",
+          "choices": ["Agricultural fertilizer runoff", "Leakage from septic tanks into aquifers", "Radioactive leakage from bedrock into aquifers", "Microplastic in rivers"],
+          "answer": 2,
+          "explanation": "Geogenic contamination comes from natural geologic sources, e.g. radon/uranium (or arsenic, fluoride) released from bedrock; the others are human (anthropogenic) sources."
+        },
+        {
+          "id": "q24", "num": "24", "type": "mc", "points": 1, "topic": "g", "answerSource": "key",
+          "prompt": "Aquifers provide water for millions of people. But when aquifers are used at faster rate than they can replenished a deficit occurs which causes a number of problems. What is it called when aquifers in coastal areas start to fill with ocean water?",
+          "choices": ["Confined", "Saltwater intrusion", "Artesian", "Depletion", "Groundwater"],
+          "answer": 1,
+          "explanation": "Over-pumping lowers freshwater heads so the denser seawater wedge moves inland into the aquifer - saltwater intrusion."
+        },
+        {
+          "id": "q25", "num": "25", "type": "mc", "points": 1, "topic": "g", "answerSource": "key",
+          "prompt": "The following diagram shows the formation process for what feature?",
+          "figures": [{"page": 6, "imgs": ["p6i1"]}],
+          "choices": ["Tundra well", "Glacial mound", "Artesian well", "Open-system pingo", "Karst window", "Closed-system pingo"],
+          "answer": 3,
+          "explanation": "Groundwater rising under artesian pressure through a talik in discontinuous permafrost freezes into a growing ice lens that domes the surface - an open-system (hydraulic) pingo. Closed-system pingos form from freezing of a drained lake basin in continuous permafrost."
+        },
+        {
+          "id": "q26", "num": "26", "type": "mc", "points": 1, "topic": "h", "answerSource": "key",
+          "prompt": "What agent of erosion is mostly responsible for the depressions occupied by both the kettle lakes and finger lakes found in New York State?",
+          "choices": ["Wind", "Glaciers", "Waves", "Streams"],
+          "answer": 1,
+          "explanation": "Kettles form where buried glacial ice blocks melted, and the Finger Lakes occupy valleys deepened by glacial scour."
+        },
+        {
+          "id": "q27", "num": "27", "type": "free", "points": 2, "topic": "d", "answerSource": "key",
+          "prompt": "What causes a turbidity current?",
+          "rubric": [
+            {"text": "Sediment-laden water is denser than the surrounding water, so it flows rapidly downslope under gravity", "pts": 1},
+            {"text": "Triggered when sediment (mud/sand) is suddenly stirred up/loosened, e.g. by earthquakes, slope failures/landslides, storms or sediment-rich river floods", "pts": 1}
+          ],
+          "modelAnswer": "A turbidity current is a fast-moving, sediment-laden flow that travels downslope because the suspended sediment makes it denser than the surrounding water. It is triggered when sediment is suddenly put into suspension - e.g. earthquakes or landslides that loosen mud and sand on a slope, storm waves, or a sediment-rich river flood entering a lake or ocean.",
+          "explanation": "Turbidity currents are density currents driven by suspended sediment rather than by temperature or salinity differences."
+        },
+        {
+          "id": "q28", "num": "28", "type": "mc", "points": 1, "topic": "k", "answerSource": "key",
+          "prompt": "The instrument used for measuring evaporation is called a:",
+          "choices": ["Hygrometer", "Turbidometer", "Atmometer", "Lysimeter", "Ombrometer", "Phytometer"],
+          "answer": 2,
+          "explanation": "An atmometer (evaporimeter) measures evaporation; a hygrometer measures humidity, an ombrometer measures rainfall, and a phytometer measures plant transpiration."
+        },
+        {
+          "id": "q29", "num": "29", "type": "mc", "points": 1, "topic": "b", "answerSource": "key",
+          "prompt": "What defines a rainfall intensity of light rain?",
+          "choices": ["When the rainfall period lasts for under 10 minutes.", "When the precipitation rate is between 2.5 to 7.6 mm per hour.", "When the rain droplets are less than 1 cm in length.", "When the precipitation rate is <2.5 mm per hour."],
+          "answer": 3,
+          "explanation": "Light rain is < 2.5 mm/h; 2.5-7.6 mm/h is moderate rain and > 7.6 mm/h is heavy rain."
+        },
+        {
+          "id": "q30", "num": "30", "type": "multi", "points": 1, "topic": "a", "answerSource": "key",
+          "prompt": "Which of the following factors affect water infiltration of a formation?",
+          "choices": ["Type of soil medium", "Vegetative cover", "Soil compaction", "Wind velocity", "Soil acidity"],
+          "answers": [0, 1, 2],
+          "explanation": "Infiltration depends on soil texture/type, vegetation (roots and litter keep the surface open) and compaction (which closes pores)."
+        },
+        {
+          "id": "q31", "num": "31", "type": "mc", "points": 1, "topic": "f", "answerSource": "key",
+          "prompt": "A hydrograph is the graphical representation of:",
+          "choices": ["runoff and time", "rainfall and time", "groundwater flow and time", "porosity and grain size", "discharge and size"],
+          "answer": 0,
+          "explanation": "A hydrograph plots stream discharge (runoff) against time."
+        },
+        {
+          "id": "q32", "num": "32", "type": "multi", "points": 1, "topic": "j", "answerSource": "key",
+          "prompt": "Which of the following are point-source pollution?",
+          "choices": ["Sewage treatment plant", "Paper mill", "Automobile emissions", "Runoff from a farm", "Runoff from a city"],
+          "answers": [0, 1],
+          "explanation": "Point sources discharge from a single identifiable location such as a pipe from a treatment plant or factory; vehicle emissions and urban/farm runoff are nonpoint sources."
+        },
+        {
+          "id": "q33", "num": "33", "type": "mc", "points": 1, "topic": "j", "answerSource": "key",
+          "prompt": "All of the following characteristics apply to the riparian zone EXCEPT:",
+          "choices": ["high species diversity", "high sun exposure", "wildlife corridor", "biofilters"],
+          "answer": 1,
+          "explanation": "Riparian zones are vegetated streamside strips that shade the water; they are diverse, act as wildlife corridors and filter runoff."
+        },
+        {
+          "id": "q34", "num": "34", "type": "mc", "points": 1, "topic": "g", "answerSource": "key",
+          "prompt": "The uppermost level at which the water in a given area fully saturates rock or soil is called a:",
+          "choices": ["Impermeable surface", "Groundwater recharge", "Water table", "Mantle level"],
+          "answer": 2,
+          "explanation": "The water table is the top of the zone of saturation."
+        },
+        {
+          "id": "q35", "num": "35", "type": "mc", "points": 1, "topic": "g", "answerSource": "key",
+          "prompt": "What are other names for disappearing streams?",
+          "choices": ["Karst stream", "Losing stream", "Vanishing stream", "Ephemeral spring"],
+          "answer": 1,
+          "explanation": "A disappearing (sinking) stream loses its flow into the ground, e.g. through a swallow hole in karst; it is also called a losing (influent) stream."
+        },
+        {
+          "id": "q36", "num": "36", "type": "multi", "points": 1, "topic": "h", "answerSource": "key",
+          "prompt": "Which of the following are true about bogs?",
+          "choices": ["Have an impermeable clay layer", "Low in nutrients and highly acidic", "High in nutrients and highly acidic", "Located in cold, temperate climates", "Located in tropical climates", "Type of wetland that accumulates peat"],
+          "answers": [1, 3, 5],
+          "explanation": "Bogs are rain-fed peat-accumulating wetlands (sphagnum moss) that are acidic and nutrient-poor, found mainly in cool, northern climates."
+        },
+        {
+          "id": "q37", "num": "37", "type": "free", "points": 3, "topic": "j", "answerSource": "key",
+          "prompt": "If an area is susceptible to erosion, what is a land-use change that could be implemented to prevent further erosion?",
+          "rubric": [
+            {"text": "Names a specific soil conservation / land-use measure (e.g. cover crops, grassed waterways, contour plowing/terracing, no-till, reforestation, riparian buffer strips)", "pts": 1},
+            {"text": "Explains how it works: keeps vegetation/roots on the soil, protects the surface from raindrop impact and slows runoff", "pts": 1},
+            {"text": "States the result: reduced soil loss and reduced stream sediment load", "pts": 1}
+          ],
+          "modelAnswer": "Incorporate soil conservation measures such as planting cover crops on farmland, establishing grassed waterways, contour plowing/terracing, or replanting forest and riparian buffer strips. Vegetation and roots hold the soil, protect it from raindrop impact and slow overland flow so more water infiltrates, which significantly reduces erosion and stream sediment load.",
+          "explanation": "Keeping the ground covered and slowing runoff are the main ways to reduce soil erosion."
+        },
+        {
+          "id": "q38", "num": "38", "type": "free", "points": 3, "topic": "j", "answerSource": "key",
+          "prompt": "What are negative environmental impacts of man-made dams?",
+          "rubric": [
+            {"text": "Trap sediment in the reservoir, starving downstream channels/deltas/beaches (downstream erosion, channel incision)", "pts": 1},
+            {"text": "Alter flow regime and water quality - reduced/regulated floods, changed temperature and dissolved oxygen downstream", "pts": 1},
+            {"text": "Ecological harm - block fish migration/breeding grounds, flood and destroy upstream habitat", "pts": 1}
+          ],
+          "modelAnswer": "Dams alter aquatic ecology and river hydrology both upstream and downstream. They trap sediment in the reservoir so downstream reaches, deltas and beaches are starved of sediment and erode; they change the natural flow regime (fewer floods), water temperature and oxygen levels; they block migrating fish and breeding grounds; and the reservoir floods and destroys upstream habitat (and dam failure can cause catastrophic flooding).",
+          "explanation": "Any three distinct impacts (sediment trapping, flow/water-quality change, habitat and migration loss) earn full credit."
+        },
+        {
+          "id": "q39", "num": "39", "type": "mc", "points": 1, "topic": "h", "answerSource": "key",
+          "prompt": "What is the deepest layer in a thermally stratified lake called?",
+          "choices": ["Thermocline", "Epilimnion", "Hypolimnion", "Metalimnion", "Bathylimnion"],
+          "answer": 2,
+          "explanation": "A stratified lake has a warm epilimnion on top, the metalimnion (with the thermocline) in the middle, and the cold, dense hypolimnion at the bottom."
+        },
+        {
+          "id": "q40", "num": "40", "type": "free", "points": 2, "topic": "h", "answerSource": "key",
+          "prompt": "Explain how and why a lake turnover occurs.",
+          "rubric": [
+            {"text": "Seasonal surface warming (spring) or cooling (fall) brings the surface water to the same temperature/density as the bottom water (about 4 °C, water's maximum density), removing the stratification", "pts": 1},
+            {"text": "With no density barrier, wind mixes the whole water column - oxygen is carried to the bottom and nutrients from the bottom are brought up", "pts": 1}
+          ],
+          "modelAnswer": "Due to seasonal changes in sunlight and air temperature, surface water warms in spring and cools in fall. When the surface water reaches the same temperature (and density) as the bottom water - about 4 °C, where water is densest - the thermal stratification disappears. With no density difference to resist it, wind mixes the entire lake: oxygen from the surface is carried to the bottom and nutrients trapped near the bottom are mixed throughout the lake.",
+          "explanation": "Turnover happens because water density depends on temperature; equal densities let wind mix the lake top to bottom."
+        },
+        {
+          "id": "q41", "num": "41", "type": "free", "points": 2, "topic": "c", "answerSource": "key",
+          "prompt": "What is the difference between the Strahler and Shreve methods for determining stream order?",
+          "rubric": [
+            {"text": "Strahler: two streams of the same order join to make the next higher order; when streams of different order join, the higher order is kept", "pts": 1},
+            {"text": "Shreve: the orders (magnitudes) are added at every confluence, so magnitude = number of upstream first-order streams", "pts": 1}
+          ],
+          "modelAnswer": "In the Strahler method, when two streams of the same order meet the resulting stream is one order higher, and when streams of different orders meet the result takes the higher of the two orders. In the Shreve method, the numbers are added together at each confluence, so a link's magnitude equals the total number of first-order streams upstream of it.",
+          "explanation": "Strahler order only increases when equal orders meet; Shreve magnitude is additive."
+        },
+        {
+          "id": "q42", "num": "42", "type": "free", "points": 1, "topic": "k", "answerSource": "key",
+          "prompt": "What does it mean to delineate a watershed on a topographic map?",
+          "rubric": [{"text": "Drawing the watershed boundary (drainage divide) on the map - following ridgelines/high points, crossing contour lines at right angles - to outline all the land that drains to a given outlet point", "pts": 1}],
+          "modelAnswer": "Delineating a watershed means using the contour lines on a topographic map to draw its boundary (the drainage divide): starting at the outlet, you trace along ridgelines and hilltops, crossing contours at right angles, to enclose all the land whose runoff drains to that point.",
+          "explanation": "The key's answer was 'drawing contour lines on a topo map to identify a watershed's boundaries'; more precisely, you read the contours to draw the divide line."
+        },
+        {
+          "id": "q43", "num": "43", "type": "free", "points": 2, "topic": "e", "answerSource": "key",
+          "prompt": "How is a natural levee formed?",
+          "rubric": [
+            {"text": "During a flood the stream overtops its banks; as the water spreads onto the wide floodplain its velocity drops sharply", "pts": 1},
+            {"text": "The sudden loss of velocity makes the coarsest suspended sediment drop right at the channel edge, building raised ridges along the banks over repeated floods", "pts": 1}
+          ],
+          "modelAnswer": "A stream reaches its greatest velocity near bankfull stage. When it floods over its banks onto the wide floodplain, the flow suddenly has a much larger area and slower velocity, so the coarser sediment it was carrying is deposited right next to the channel. Repeated floods build these deposits into raised ridges along the banks - natural levees.",
+          "explanation": "Levees are highest and coarsest next to the channel and slope gently away, because deposition happens where velocity first drops."
+        },
+        {
+          "id": "q44", "num": "44", "type": "free", "points": 2, "topic": "d", "answerSource": "key",
+          "prompt": "What is the difference in suspension caused by laminar flow vs. turbulent flow?",
+          "rubric": [
+            {"text": "Laminar flow: smooth, parallel layers with no upward eddies, so it is poor at keeping sediment suspended (water tends to be clear)", "pts": 1},
+            {"text": "Turbulent flow: chaotic eddies with upward velocity components lift and keep sediment in suspension (water is often muddy), so it carries much more suspended load", "pts": 1}
+          ],
+          "modelAnswer": "Slow streams tend to have laminar flow - straight-line flow with a smooth surface - and clear water, because there are no upward-moving eddies to hold grains up. Fast streams tend to be turbulent, with chaotic flow paths and a rough surface; the eddies continually lift particles, so turbulent flow is much more effective at keeping sediment in suspension and the water may be muddy.",
+          "explanation": "Suspension requires upward turbulent velocities that exceed the particles' settling velocity."
+        },
+        {
+          "id": "q45", "num": "45", "type": "multi", "points": 1, "topic": "e", "answerSource": "key",
+          "prompt": "According to the Davis cycle of erosion, what characterizes an old-age stream?",
+          "choices": ["Steep gradients of surrounding terrain", "Meandering", "Slow movement", "Wide floodplain", "High erosion", "V-shaped valleys"],
+          "answers": [1, 2, 3],
+          "explanation": "Davis's old-age stage has low relief, low gradient and slow, meandering streams on broad floodplains; steep slopes, V-shaped valleys and rapid downcutting characterize youth."
+        },
+        {
+          "id": "q46", "num": "46", "type": "multi", "points": 1, "topic": "e", "answerSource": "key",
+          "prompt": "How is an oxbow lake formed?",
+          "choices": ["Tectonic activity", "Erosion", "Deposition", "Increased stream velocity", "Flooding"],
+          "answers": [1, 2],
+          "explanation": "Erosion on the outer banks narrows a meander neck until the river cuts through, and deposition then seals off the abandoned loop, leaving an oxbow lake."
+        },
+        {
+          "id": "q47a", "num": "47a", "type": "numeric", "points": 2, "topic": "g", "answerSource": "key",
+          "prompt": "Solve for the value of Q using Darcy's Law given the following information:\n1. A confined aquifer has a source of recharge.\n2. K for the aquifer is 50 m/day, and porosity n is 0.2.\n3. The piezometric head in two wells 1000 m apart is 55 m and 50 m respectively, from a common datum.\n4. The average thickness of the aquifer is 30 m, and the average width of the aquifer is 5 km = 5000 m.",
+          "figures": [{"page": 11, "imgs": ["p11i1"]}],
+          "value": 37500, "tol": 750, "unit": "m³/day",
+          "explanation": "A = 30 m × 5000 m = 1.5×10⁵ m²; gradient = (55 - 50)/1000 = 5×10⁻³; Q = K·A·i = 50 × 1.5×10⁵ × 0.005 = 37,500 m³/day."
+        },
+        {
+          "id": "q47b", "num": "47b", "type": "numeric", "points": 2, "topic": "g", "answerSource": "key",
+          "prompt": "For the same aquifer (K = 50 m/day, porosity 0.2, heads of 55 m and 50 m in wells 1000 m apart, thickness 30 m, width 5000 m), solve for V, the Darcy velocity.",
+          "figures": [{"page": 11, "imgs": ["p11i1"]}],
+          "value": 0.25, "tol": 0.01, "unit": "m/day",
+          "explanation": "Darcy velocity V = Q/A = 37,500 / 1.5×10⁵ = 0.25 m/day (= K·i). Porosity is only needed for the average linear (seepage) velocity, 0.25/0.2 = 1.25 m/day."
+        },
+        {
+          "id": "q48", "num": "48", "type": "numeric", "points": 4, "topic": "g", "answerSource": "key",
+          "prompt": "Determine the flow rate Q of the seepage from the river to the channel given the following information:\n1. A channel runs almost parallel to a river, and they are 2000 ft apart.\n2. The water level in the river is at an elevation of 120 ft. The channel is at an elevation of 110 ft.\n3. A pervious formation averaging 30 ft thick and with hydraulic conductivity K of 0.25 ft/hr joins them.\n(Give Q in ft³/day per 1-ft length of river/channel.)",
+          "figures": [{"page": 11, "imgs": ["p11i2"]}],
+          "value": 0.9, "tol": 0.03, "unit": "ft³/day per ft",
+          "explanation": "For a 1-ft length: A = 30 × 1 = 30 ft²; K = 0.25 ft/hr × 24 = 6 ft/day; i = (120 - 110)/2000 = 0.005; Q = 6 × 30 × 0.005 = 0.9 ft³/day per foot (= 0.0375 ft³/hr per foot)."
+        },
+        {
+          "id": "q49", "num": "49", "type": "mc", "points": 1, "topic": "h", "answerSource": "key",
+          "prompt": "Which of the following would describe a glacial lake?",
+          "choices": ["Mesotrophic", "Oligotrophic", "Eutrophic", "Hypotrophic", "Hypertrophic"],
+          "answer": 1,
+          "explanation": "Young, deep, cold glacial lakes typically have low nutrient levels and clear, oxygen-rich water - oligotrophic."
+        },
+        {
+          "id": "q50", "num": "50", "type": "free", "points": 1, "topic": "e", "answerSource": "key",
+          "prompt": "Describe 2 ways that nick points (or knickpoints) are formed.",
+          "rubric": [
+            {"text": "One valid mechanism, e.g. uplift/fault offset or a drop in base level (sea-level fall) that starts a new wave of downcutting", "pts": 0.5},
+            {"text": "A second valid mechanism, e.g. differential erosion of resistant vs. weak rock (varying lithology), or glaciation leaving a hanging valley, or a landslide/lava dam", "pts": 0.5}
+          ],
+          "modelAnswer": "Knickpoints form where there is an abrupt change in channel gradient, for example (1) tectonic uplift or fault displacement, or a drop in base level such as a sea-level fall, which steepens the lower river and migrates upstream; (2) a change in lithology, where a resistant rock layer (e.g. igneous rock over shale) erodes more slowly than the rock downstream; also glaciation that leaves tributaries as hanging valleys.",
+          "explanation": "Any process that suddenly steepens a section of the long profile - base-level change, uplift, resistant rock or glacial over-deepening - makes a knickpoint."
+        },
+        {
+          "id": "q51", "num": "51", "type": "free", "points": 3, "topic": "f", "answerSource": "key",
+          "prompt": "Explain the components of Chezy's equation, and what the equation is used to calculate.",
+          "rubric": [
+            {"text": "Equation V = C·√(R·S) and use: average velocity (and hence discharge Q = VA) for steady, uniform open-channel flow", "pts": 1},
+            {"text": "R = hydraulic radius (hydraulic mean depth = flow area / wetted perimeter); S (or i) = slope of the channel bed/energy gradient", "pts": 1},
+            {"text": "C = Chezy coefficient/constant reflecting channel roughness (resistance to flow); V = mean velocity", "pts": 1}
+          ],
+          "modelAnswer": "Chezy's equation, V = C√(R·S), is used to calculate the mean velocity - and from it the discharge (Q = V·A) - of steady, uniform flow in an open channel. V is the average velocity, R (also m) is the hydraulic radius or hydraulic mean depth (cross-sectional area divided by wetted perimeter), S (or i) is the slope of the channel bed, and C is Chezy's constant, which depends on channel roughness.",
+          "explanation": "Chezy's equation is the forerunner of Manning's equation; Manning's n relates to C by C = R^(1/6)/n (SI)."
+        },
+        {
+          "id": "q52", "num": "52", "type": "short", "points": 1, "topic": "g", "answerSource": "key",
+          "context": "Use the map of a karst topography and identify the following features in the next 4 questions.",
+          "prompt": "What feature is shown by arrow 1?",
+          "figures": [{"page": 12, "imgs": ["p12i1"]}],
+          "accept": ["sinkhole", "doline", "sink"],
+          "explanation": "Arrow 1 points to small closed circular depressions (hachured contours) - sinkholes formed by dissolution or collapse of underlying limestone."
+        },
+        {
+          "id": "q53", "num": "53", "type": "short", "points": 1, "topic": "g", "answerSource": "key",
+          "context": "Use the map of a karst topography and identify the following features in the next 4 questions.",
+          "prompt": "What feature is shown by arrow 2?",
+          "figures": [{"page": 12, "imgs": ["p12i1"]}],
+          "accept": ["solution valley", "basin", "uvala", "karst valley", "compound sinkhole"],
+          "explanation": "Arrow 2 marks larger elongated closed depressions formed where several sinkholes merge - solution valleys (uvalas)."
+        },
+        {
+          "id": "q54", "num": "54", "type": "short", "points": 1, "topic": "g", "answerSource": "key",
+          "context": "Use the map of a karst topography and identify the following features in the next 4 questions.",
+          "prompt": "What feature is shown by arrow 3?",
+          "figures": [{"page": 12, "imgs": ["p12i1"]}],
+          "accept": ["solution lake", "sinkhole lake", "sinkhole pond", "karst lake"],
+          "explanation": "Arrow 3 points to round lakes occupying sinkholes that extend below the water table - solution (sinkhole) lakes."
+        },
+        {
+          "id": "q55", "num": "55", "type": "short", "points": 1, "topic": "h", "answerSource": "key",
+          "context": "Use the map of a karst topography and identify the following features in the next 4 questions.",
+          "prompt": "Arrow #4 shows a large solution lake that has been invaded by vegetation. What has formed?",
+          "figures": [{"page": 12, "imgs": ["p12i1"]}],
+          "accept": ["swamp", "bog", "marsh", "wetland"],
+          "explanation": "As a shallow solution lake fills with sediment and vegetation it becomes a wetland - shown by the swamp symbol on the map."
+        }
+      ]
+    }
+  ]
+}

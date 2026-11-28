@@ -1,0 +1,566 @@
+{
+  "id": "utinv22",
+  "title": "UT Invitational 2022",
+  "tournament": "University of Texas at Austin Invitational",
+  "year": 2022,
+  "division": "C",
+  "timeLimit": 50,
+  "officialKey": false,
+  "notes": "No answer key was available, so every answer was worked out independently. The separate 'images sheet' (Figures A-G) is not in the file. Questions that cannot be answered without those figures were skipped. Figure-based questions that can be answered from the text or from general principles were kept, and their prompts say the figure is unavailable.",
+  "skipped": [
+    {"num": "1", "reason": "Needs Figure A (topographic map of Lincoln Lake), which is missing from the file"},
+    {"num": "2", "reason": "Needs Figure A (topographic map of Lincoln Lake), which is missing from the file"},
+    {"num": "4", "reason": "Gradient must be read from elevations on Figure A, which is missing"},
+    {"num": "7", "reason": "Strahler order must be counted on Figure A, which is missing"},
+    {"num": "8", "reason": "Drainage pattern must be read from Figure A, which is missing"},
+    {"num": "12c", "reason": "Chezy coefficient needs the channel slope from Q4, which comes from the missing Figure A"},
+    {"num": "14", "reason": "Coordinates must be read from Figure B, which is missing"},
+    {"num": "16", "reason": "Channel type of Stockton Valley Creek must be read from Figure B, which is missing"},
+    {"num": "26 (letter)", "reason": "Letter label is on Figure D, which is missing (the feature-name half is kept)"},
+    {"num": "27 (letter)", "reason": "Letter label is on Figure D, which is missing (the name half is kept)"},
+    {"num": "38", "reason": "Zone 2 is defined only on Figure F, which is missing"},
+    {"num": "48a", "reason": "Letter label is on Figure G, which is missing"},
+    {"num": "48b (letter)", "reason": "Letter label is on Figure G, which is missing (the fill-in-the-blank half is kept)"},
+    {"num": "48e", "reason": "How the well was contaminated depends on what Figure G shows, and Figure G is missing"}
+  ],
+  "sections": [
+    {
+      "title": "Lincoln Lake and Lincoln Creek (Figure A)",
+      "context": "These questions originally referred to Figure A, a topographic map of Lincoln Lake and Lincoln Creek. The figure is not available. The questions kept here can be answered from the text.",
+      "questions": [
+        {
+          "id": "q3", "num": "3", "type": "mc",
+          "prompt": "The stream southwest of Lincoln Lake, named Lincoln Creek, is heading in what direction?",
+          "choices": ["Northeast", "Southwest", "Straight upwards (into the sky)", "Impossible to tell"],
+          "answer": 1, "points": 1, "topic": "k", "answerSource": "claude", "confidence": "medium",
+          "explanation": "Q13 says Lincoln Lake's only outflow is through Lincoln Creek, so the creek is the lake's outlet and flows away from it, which is toward the southwest. On the map, contours crossing the creek would point their V's upstream (northeast)."
+        },
+        {
+          "id": "q5", "num": "5", "type": "numeric",
+          "prompt": "Assume Lincoln Creek runs 10,000 ft in distance along the channel (from Q4) and 9,000 ft in displacement only (straight-line distance), and averages 15 ft of width and 3 ft of depth. Calculate its sinuosity.",
+          "value": 1.11, "tol": 0.02, "unit": "",
+          "points": 2, "topic": "d", "answerSource": "claude", "confidence": "high",
+          "explanation": "Sinuosity = channel length / straight-line distance = 10,000 ft / 9,000 ft = 1.11. Width and depth are distractors."
+        },
+        {
+          "id": "q6", "num": "6", "type": "multi",
+          "prompt": "Assuming the stream is in fluvial equilibrium, how would the characteristics of the stream and bed change in the stream southwest of Lincoln Lake as distance from the lake increases? Select all that apply.",
+          "choices": ["The streambed would generally have larger rocks", "The stream would generally have larger velocity", "The stream would generally carry more sediment", "The stream would generally carry finer sediment", "The streambed is more likely to be bedrock than sedimentary"],
+          "answers": [1, 2, 3], "points": 2, "topic": "e", "answerSource": "claude", "confidence": "medium",
+          "explanation": "Downstream in a graded stream, discharge grows and the channel gets smoother and more efficient. Mean velocity therefore rises slightly despite the gentler slope, and the stream carries a larger total load. Bed sediment gets finer through abrasion and sorting, and the bed becomes alluvial rather than bedrock."
+        },
+        {
+          "id": "q9", "num": "9", "type": "mc",
+          "prompt": "Using the map and data from previous questions, what type of stream is this?",
+          "choices": ["Braided", "Meandering", "Straight", "Not enough information to determine"],
+          "answer": 2, "points": 1, "topic": "d", "answerSource": "claude", "confidence": "medium",
+          "explanation": "A sinuosity of about 1.11 is far below the ~1.5 threshold for meandering, and the creek is described as one channel (15 ft wide), not braided. That makes it a straight (low-sinuosity) channel. The map could not be checked."
+        },
+        {
+          "id": "q10", "num": "10", "type": "free",
+          "prompt": "Near Lincoln Lake, sharp angular rocks are commonly found, in contrast to the small smooth rocks more characteristic of lakes and streams. Explain where these rocks are from and how they likely eroded to that shape.",
+          "points": 3, "topic": "e", "answerSource": "claude", "confidence": "medium",
+          "rubric": [
+            {"text": "Source: broken off the surrounding bedrock cliffs or slopes (e.g., the glacial cirque headwall), falling as rockfall or talus, or plucked and deposited by glaciers", "pts": 1},
+            {"text": "Mechanism: mechanical (physical) weathering, especially frost wedging (freeze-thaw) and/or glacial plucking, which fractures rock along joints into angular blocks", "pts": 1},
+            {"text": "They stay angular because they have traveled only a short distance and have not been abraded or rounded by water transport", "pts": 1}
+          ],
+          "modelAnswer": "The angular rocks are fragments of the local bedrock from the steep slopes and cirque walls around the lake. Frost wedging (repeated freeze-thaw in cracks) and glacial plucking broke them off along joints, and they fell or were dumped as talus or glacial debris. They have moved only a short distance and were never tumbled in flowing water, so they were not abraded into rounded shapes."
+        },
+        {
+          "id": "q11a", "num": "11a", "type": "mc",
+          "prompt": "If channel efficiency were to reduce due to bed conditions, how would you expect the following to change, if at all? Hydraulic radius",
+          "choices": ["Increase", "Decrease", "No change"],
+          "answer": 1, "points": 0.5, "topic": "f", "answerSource": "claude", "confidence": "medium",
+          "explanation": "Hydraulic radius (A/P) is the standard measure of channel efficiency. Lower efficiency means a smaller hydraulic radius, because the rougher bed puts relatively more perimeter in contact with the water."
+        },
+        {
+          "id": "q11b", "num": "11b", "type": "mc",
+          "prompt": "If channel efficiency were to reduce due to bed conditions, how would you expect the following to change, if at all? Wetted perimeter",
+          "choices": ["Increase", "Decrease", "No change"],
+          "answer": 0, "points": 0.5, "topic": "f", "answerSource": "claude", "confidence": "medium",
+          "explanation": "An irregular, bouldery bed increases the length of boundary in contact with the water, so the wetted perimeter increases and efficiency drops."
+        },
+        {
+          "id": "q11c", "num": "11c", "type": "mc",
+          "prompt": "If channel efficiency were to reduce due to bed conditions, how would you expect the following to change, if at all? Channel roughness",
+          "choices": ["Increase", "Decrease", "No change"],
+          "answer": 0, "points": 0.5, "topic": "f", "answerSource": "claude", "confidence": "high",
+          "explanation": "Bed conditions that reduce efficiency (boulders, vegetation, bedforms) raise channel roughness (Manning's n)."
+        },
+        {
+          "id": "q11d", "num": "11d", "type": "mc",
+          "prompt": "If channel efficiency were to reduce due to bed conditions, how would you expect the following to change, if at all? Average velocity",
+          "choices": ["Increase", "Decrease", "No change"],
+          "answer": 1, "points": 0.5, "topic": "f", "answerSource": "claude", "confidence": "high",
+          "explanation": "More friction means more energy is lost, so average velocity decreases (Manning: v is proportional to R^(2/3) S^(1/2) / n)."
+        },
+        {
+          "id": "q11e", "num": "11e", "type": "mc",
+          "prompt": "If channel efficiency were to reduce due to bed conditions, how would you expect the following to change, if at all? Capacity",
+          "choices": ["Increase", "Decrease", "No change"],
+          "answer": 1, "points": 0.5, "topic": "d", "answerSource": "claude", "confidence": "high",
+          "explanation": "Slower flow can carry less total load, so capacity decreases."
+        },
+        {
+          "id": "q11f", "num": "11f", "type": "mc",
+          "prompt": "If channel efficiency were to reduce due to bed conditions, how would you expect the following to change, if at all? Competence",
+          "choices": ["Increase", "Decrease", "No change"],
+          "answer": 1, "points": 0.5, "topic": "d", "answerSource": "claude", "confidence": "high",
+          "explanation": "Competence (largest particle that can be moved) depends on velocity, so it decreases when velocity drops."
+        }
+      ]
+    },
+    {
+      "title": "Lincoln Creek and Lincoln Lake calculations",
+      "context": "A cross-section of Lincoln Creek can be modeled as a rectangle 15 ft wide and 3 ft deep. Experimental markers indicate the average velocity of Lincoln Creek is 30 ft/s. Lincoln Lake can be roughly modeled as a hemisphere with radius 1000 ft, with the flat circular part forming the lake surface.",
+      "questions": [
+        {
+          "id": "q12a", "num": "12a", "type": "numeric",
+          "prompt": "Using the rectangular model (15 ft wide, 3 ft deep), calculate the wetted perimeter of Lincoln Creek.",
+          "value": 21, "tol": 0.2, "unit": "ft",
+          "points": 1, "topic": "f", "answerSource": "claude", "confidence": "high",
+          "explanation": "Wetted perimeter = bottom + two sides = 15 + 2(3) = 21 ft. The water surface is not counted."
+        },
+        {
+          "id": "q12b", "num": "12b", "type": "numeric",
+          "prompt": "Using the rectangular model, calculate the hydraulic radius of Lincoln Creek.",
+          "value": 2.14, "tol": 0.05, "unit": "ft",
+          "points": 2, "topic": "f", "answerSource": "claude", "confidence": "high",
+          "explanation": "R = A / P = (15 x 3) / 21 = 45 / 21 = 2.14 ft."
+        },
+        {
+          "id": "q12d", "num": "12d", "type": "free",
+          "prompt": "At which part of the stream (upstream closer to Lincoln Lake or downstream farther away) would this rectangular model apply better? Explain why.",
+          "points": 3, "topic": "d", "answerSource": "claude", "confidence": "medium",
+          "rubric": [
+            {"text": "Downstream (farther from the lake)", "pts": 1},
+            {"text": "Downstream channels are wider and shallower, with flatter, smoother alluvial (sand/gravel) beds and more regular banks, so the cross-section is closer to a rectangle", "pts": 1},
+            {"text": "Upstream near the lake the channel is steep, narrow and irregular (V-shaped, bedrock or boulder bed, step-pools), so a rectangle is a poor fit", "pts": 1}
+          ],
+          "modelAnswer": "Downstream. Near the cirque lake, the mountain channel is steep and narrow, with an irregular boulder or bedrock bed and V-shaped sides, so its cross-section is far from rectangular. Farther downstream the stream is graded and alluvial. It is wider relative to its depth, with a fairly flat bed of finer sediment and more regular banks, so a rectangular cross-section (and the hydraulic radius it gives) is a better approximation."
+        },
+        {
+          "id": "q13a", "num": "13a", "type": "numeric",
+          "prompt": "Lincoln Lake is modeled as a hemisphere of radius 1000 ft. Calculate the volume of Lincoln Lake in ft³ (scientific notation).",
+          "value": 2.094e9, "tol": 0.04e9, "unit": "ft³",
+          "points": 1, "topic": "h", "answerSource": "claude", "confidence": "high",
+          "explanation": "V = (2/3)πr³ = (2/3)π(1000)³ = 2.09 x 10⁹ ft³."
+        },
+        {
+          "id": "q13b", "num": "13b", "type": "numeric",
+          "prompt": "Assume Lincoln Lake experiences an inflow from 15 inches of rain per year. Calculate its inflow from rain in ft³/yr.",
+          "value": 3.93e6, "tol": 0.08e6, "unit": "ft³/yr",
+          "points": 2, "topic": "h", "answerSource": "claude", "confidence": "high",
+          "explanation": "Rain falls on the circular surface: A = πr² = π(1000)² = 3.14 x 10⁶ ft². 15 in = 1.25 ft, so inflow = 3.14 x 10⁶ x 1.25 = 3.93 x 10⁶ ft³/yr."
+        },
+        {
+          "id": "q13c", "num": "13c", "type": "numeric",
+          "prompt": "Assume Lincoln Lake's only outflow is through Lincoln Creek (rectangle 15 ft wide x 3 ft deep, average velocity 30 ft/s). Calculate the outflow rate in ft³/yr.",
+          "value": 4.26e10, "tol": 0.06e10, "unit": "ft³/yr",
+          "points": 2, "topic": "h", "answerSource": "claude", "confidence": "high",
+          "explanation": "Q = A·v = 45 ft² x 30 ft/s = 1350 ft³/s. Multiply by 3.154 x 10⁷ s/yr to get about 4.26 x 10¹⁰ ft³/yr."
+        },
+        {
+          "id": "q13d", "num": "13d", "type": "mc",
+          "prompt": "Assume Lincoln Lake's total inflow is 4.0 x 10¹⁰ ft³/yr. Will the lake level rise or fall?",
+          "choices": ["Rise", "Fall", "Stay the same"],
+          "answer": 1, "points": 1, "topic": "h", "answerSource": "claude", "confidence": "high",
+          "explanation": "Outflow (about 4.26 x 10¹⁰ ft³/yr) exceeds inflow (4.0 x 10¹⁰ ft³/yr), so storage decreases and the lake level falls."
+        },
+        {
+          "id": "q13e", "num": "13e", "type": "numeric",
+          "prompt": "For this question only, assume Lincoln Lake is in volumetric equilibrium with the given inflow rate of 4.0 x 10¹⁰ ft³/yr. What is its residence time in days?",
+          "value": 19.1, "tol": 0.5, "unit": "days",
+          "points": 2, "topic": "h", "answerSource": "claude", "confidence": "high",
+          "explanation": "Residence time = V / flux = 2.094 x 10⁹ / 4.0 x 10¹⁰ = 0.0524 yr. Multiplying by 365 days/yr gives about 19.1 days."
+        }
+      ]
+    },
+    {
+      "title": "Karst and porosity (Figures B and C)",
+      "context": "These questions originally referred to Figure B, a topographic map of a karst area with sinkholes and Stockton Valley Creek. The figure is not available.",
+      "questions": [
+        {
+          "id": "q15", "num": "15", "type": "short",
+          "prompt": "While unmarked on the map, there are small streams that flow into the sinkhole. What are these called?",
+          "accept": ["sinking streams", "disappearing streams", "losing streams", "swallets", "swallow holes", "lost streams", "insurgences"],
+          "points": 1, "topic": "g", "answerSource": "claude", "confidence": "medium",
+          "explanation": "Surface streams that flow into a sinkhole and vanish underground into the karst aquifer are called sinking (disappearing) streams. The point where they enter is a swallet or swallow hole."
+        },
+        {
+          "id": "q17", "num": "17", "type": "mc",
+          "prompt": "Many of the tributary river valleys contain extremely large, angular debris that is characteristic of the higher elevations in the area. This can be best explained due to formations of:",
+          "choices": ["Sinkholes", "Springs", "Permafrost", "Solutional caves"],
+          "answer": 2, "points": 1, "topic": "e", "answerSource": "claude", "confidence": "medium",
+          "explanation": "Large angular blocks (block fields and boulder streams) form under periglacial permafrost conditions. Intense frost shattering breaks up the bedrock and solifluction moves the blocks downslope. Dissolution features would not produce angular blocks."
+        },
+        {
+          "id": "q18", "num": "18", "type": "free",
+          "prompt": "Would carbonates be more strongly eroded by surface water or ground water? Briefly explain why.",
+          "points": 2, "topic": "g", "answerSource": "claude", "confidence": "medium",
+          "rubric": [
+            {"text": "Groundwater", "pts": 1},
+            {"text": "Explanation: groundwater picks up extra CO2 from soil respiration, making more carbonic acid (more acidic), and/or it stays in prolonged contact with the rock along joints, dissolving carbonate (karst, caves)", "pts": 1}
+          ],
+          "modelAnswer": "Groundwater. As water infiltrates through the soil it absorbs CO₂ from root and microbial respiration, which forms carbonic acid at concentrations well above those in surface water that is in equilibrium with the atmosphere. It also flows slowly through joints and bedding planes, staying in contact with the rock for a long time. This chemical dissolution is how caves and other karst features form."
+        },
+        {
+          "id": "q19a", "num": "19a", "type": "free",
+          "prompt": "Calcium carbonate exhibits orthorhombic packing, which displays a primary porosity of 0.39. What does primary porosity mean? What does the value of 0.39 indicate?",
+          "points": 2, "topic": "g", "answerSource": "claude", "confidence": "high",
+          "rubric": [
+            {"text": "Primary porosity = the original pore space formed when the rock/sediment was deposited or formed (spaces between grains), as opposed to later fractures or dissolution", "pts": 1},
+            {"text": "0.39 means 39% of the total volume of the material is void (pore) space", "pts": 1}
+          ],
+          "modelAnswer": "Primary porosity is the void space created when the sediment or rock originally formed, such as the gaps between packed grains. Secondary porosity forms later from fractures or dissolution. A porosity of 0.39 means 39% of the material's total volume is open pore space."
+        },
+        {
+          "id": "q19b", "num": "19b", "type": "free",
+          "prompt": "Would calcium carbonate's secondary porosity be greater or lower than its primary porosity? Briefly explain why.",
+          "points": 2, "topic": "g", "answerSource": "claude", "confidence": "medium",
+          "rubric": [
+            {"text": "Greater", "pts": 1},
+            {"text": "Calcium carbonate (limestone) is soluble in slightly acidic (carbonic acid) water, so dissolution widens fractures/joints into solution channels, vugs and caves, creating large secondary pore space", "pts": 1}
+          ],
+          "modelAnswer": "Greater. Calcium carbonate dissolves in carbonic-acid-rich water. Over time, dissolution enlarges joints, fractures and bedding planes into solution channels, vugs and caves. In carbonate rocks this secondary (post-formation) porosity typically dominates and exceeds the original intergranular porosity."
+        },
+        {
+          "id": "q19c", "num": "19c", "type": "numeric",
+          "prompt": "Assume that calcium carbonate is instead packed cubically (as shown in Figure C, not available: equal spheres stacked directly on top of each other in a simple cubic arrangement). Assume the calcium and carbonate ions are the same size, spherical, and maximized. Calculate the primary porosity of this arrangement (as a decimal).",
+          "value": 0.476, "tol": 0.01, "unit": "",
+          "points": 3, "topic": "g", "answerSource": "claude", "confidence": "high",
+          "explanation": "Each sphere of radius r sits in a cube of side 2r. Solid fraction = (4/3)πr³ / (2r)³ = π/6 = 0.524, so porosity = 1 - π/6 = 0.476 (47.6%), independent of grain size."
+        },
+        {
+          "id": "q20", "num": "20", "type": "mc",
+          "prompt": "While unshown on the topographic map, the limestone is full of joints and fractures. As it erodes and widens, it becomes known as a…",
+          "choices": ["Clint", "Grike", "Karren", "Fracture"],
+          "answer": 1, "points": 1, "topic": "g", "answerSource": "claude", "confidence": "high",
+          "explanation": "In limestone pavement, the joints widened by dissolution are grikes. The blocks between them are clints, and karren is the general term for small-scale solution sculpturing."
+        }
+      ]
+    },
+    {
+      "title": "Soil water, vadose zone and interflow",
+      "questions": [
+        {
+          "id": "q21", "num": "21", "type": "mc",
+          "prompt": "What percentage of freshwater does soil moisture make up?",
+          "choices": ["0.05%", "0.26%", "0.03%", "0.006%"],
+          "answer": 0, "points": 1, "topic": "a", "answerSource": "claude", "confidence": "high",
+          "explanation": "USGS (Shiklomanov) data give soil moisture as about 16,500 km³, or 0.05% of Earth's freshwater. 0.26% is freshwater lakes and 0.006% is rivers."
+        },
+        {
+          "id": "q22", "num": "22", "type": "mc",
+          "prompt": "True or False: The pore water pressure is greater than the atmospheric pressure in the vadose zone due to capillary forces.",
+          "choices": ["True", "False"],
+          "answer": 1, "points": 1, "topic": "g", "answerSource": "claude", "confidence": "high",
+          "explanation": "In the vadose zone, water is held by capillary tension, so pore water pressure is below atmospheric (negative gauge pressure)."
+        },
+        {
+          "id": "q22b", "num": "22 (explain)", "type": "mc",
+          "prompt": "(Q22 continued) If false, why? In the vadose zone, pore water pressure is actually ___ atmospheric pressure.",
+          "choices": ["greater than", "equal to", "less than"],
+          "answer": 2, "points": 1, "topic": "g", "answerSource": "claude", "confidence": "high",
+          "explanation": "Capillary forces pull water up and hold it under tension, so pore pressure in the unsaturated zone is less than atmospheric. It equals atmospheric at the water table and exceeds it below the water table."
+        },
+        {
+          "id": "q23a", "num": "23a", "type": "mc",
+          "prompt": "Pick one: Media with smaller pore sizes have ___ capillary fringes.",
+          "choices": ["thicker", "thinner"],
+          "answer": 0, "points": 1, "topic": "g", "answerSource": "claude", "confidence": "high",
+          "explanation": "Capillary rise is inversely proportional to pore radius, so fine-grained media (silt, clay) have thicker capillary fringes than coarse media (gravel)."
+        },
+        {
+          "id": "q23b", "num": "23b", "type": "free",
+          "prompt": "Explain why smaller pores lead to thicker capillary fringes.",
+          "points": 1, "topic": "g", "answerSource": "claude", "confidence": "high",
+          "rubric": [
+            {"text": "Capillary rise h = 2γcosθ/(ρgr) is inversely proportional to pore radius: in narrow pores the adhesive/surface-tension force is large relative to the weight of the small water column, so water is drawn higher above the water table", "pts": 1}
+          ],
+          "modelAnswer": "Capillary rise is inversely proportional to pore (tube) radius: h = 2γcosθ/(ρgr). In small pores, the upward pull of surface tension and adhesion along the pore walls is large compared with the weight of the thin water column it supports, so water rises higher. The result is a thicker capillary fringe."
+        },
+        {
+          "id": "q24", "num": "24", "type": "mc",
+          "prompt": "Water in the unsaturated zone that flows laterally into a surface body of water, like a river, is called _____.",
+          "choices": ["Overland Flow", "Baseflow", "Interflow", "Outflow", "None of the above"],
+          "answer": 2, "points": 1, "topic": "a", "answerSource": "claude", "confidence": "high",
+          "explanation": "Interflow (throughflow) is lateral flow in the unsaturated zone that reaches a stream. Baseflow comes from the saturated zone (groundwater)."
+        },
+        {
+          "id": "q25", "num": "25", "type": "mc",
+          "prompt": "Interflow can be highly variable depending on the geology of a drainage basin. Which of these vadose zone geologies would induce the most significant interflow?",
+          "choices": ["Thin, permeable sandy layer over a fractured bedrock", "Thick, permeable sandy layer", "Thin layer of loam soil", "Thick layer of gravel over thin layer of loam soil"],
+          "answer": 3, "points": 1, "topic": "a", "answerSource": "claude", "confidence": "low",
+          "explanation": "Interflow is strongest where a highly permeable layer overlies a less permeable layer that blocks downward percolation and diverts water sideways. Gravel over loam is the clearest example of that contrast. Fractured bedrock would let water continue downward, and a thick uniform sand layer simply drains to the water table."
+        }
+      ]
+    },
+    {
+      "title": "Groundwater features and infiltration (Figures D and E)",
+      "context": "These questions originally referred to Figure D, a groundwater cross-section in which point A appears to be the water table (see Q29), and Figure E, an infiltration-capacity curve. The figures are not available.",
+      "questions": [
+        {
+          "id": "q26", "num": "26", "type": "short",
+          "prompt": "(Figure D) A feature shown in the figure is common at the base of slopes in hilly terrain. What is its name? (The letter part of this question is omitted.)",
+          "accept": ["spring", "seep", "seepage spring", "contact spring", "depression spring"],
+          "points": 1, "topic": "g", "answerSource": "claude", "confidence": "medium",
+          "explanation": "Springs (or seeps) commonly emerge at the base of slopes where the water table intersects the land surface."
+        },
+        {
+          "id": "q27", "num": "27", "type": "short",
+          "prompt": "(Figure D) What is the name of the level that the water in a confined aquifer would reach if it were not trapped between confining layers? (The letter part of this question is omitted.)",
+          "accept": ["potentiometric surface", "piezometric surface", "potentiometric level", "piezometric level"],
+          "points": 1, "topic": "g", "answerSource": "claude", "confidence": "high",
+          "explanation": "The potentiometric (piezometric) surface is the level to which confined water would rise in a well. When it lies above the land surface, wells flow (artesian)."
+        },
+        {
+          "id": "q28", "num": "28", "type": "free",
+          "prompt": "(Figure D; point A is the water table) What features could possibly form when point A is just under the surface and/or intersecting the surface? Justify your answers using recharge rates.",
+          "points": 2, "topic": "g", "answerSource": "claude", "confidence": "medium",
+          "rubric": [
+            {"text": "Names features: springs/seeps, wetlands (marshes, swamps), lakes/ponds and/or gaining (perennial) streams", "pts": 1},
+            {"text": "Justification: high recharge (relative to discharge) raises the water table to or above the land surface, so groundwater discharges at the surface; low recharge or drought lowers the water table and these features dry up", "pts": 1}
+          ],
+          "modelAnswer": "When the water table is at or just below the surface, groundwater discharges at the surface, forming springs and seeps, wetlands (marshes and swamps), lakes or ponds, and gaining perennial streams. This happens where recharge is high relative to discharge, for example in humid climates or wet seasons, which raises the water table until it meets the land surface. If recharge drops (drought), the water table falls and these features shrink or dry up."
+        },
+        {
+          "id": "q29", "num": "29", "type": "free",
+          "prompt": "(Figure D; point A is the water table) Why is the location of point A significant in identifying effluent or influent streams?",
+          "points": 1, "topic": "g", "answerSource": "claude", "confidence": "high",
+          "rubric": [
+            {"text": "If the water table is above the stream surface, groundwater flows into the stream (effluent/gaining); if it is below the stream surface, the stream loses water to the ground (influent/losing)", "pts": 1}
+          ],
+          "modelAnswer": "Water flows from higher to lower head. Where the water table (A) stands higher than the stream surface, groundwater discharges into the stream, making it effluent (gaining). Where the water table is below the stream, water seeps out of the channel into the ground, making it influent (losing)."
+        },
+        {
+          "id": "q30", "num": "30", "type": "mc",
+          "prompt": "(Figure E: infiltration capacity vs. time) What will occur if the precipitation rate is lower than the equilibrium infiltration capacity?",
+          "choices": ["The precipitation will immediately pool at the surface.", "The precipitation will immediately infiltrate into the ground.", "The precipitation will infiltrate, but some precipitation will remain on the land surface.", "The precipitation will pool at the surface and gradually infiltrate into the ground.", "None of the above."],
+          "answer": 1, "points": 1, "topic": "a", "answerSource": "claude", "confidence": "high",
+          "explanation": "Infiltration capacity never drops below its equilibrium value, so rain arriving more slowly than that always infiltrates immediately and no ponding or runoff occurs."
+        },
+        {
+          "id": "q31", "num": "31", "type": "mc",
+          "prompt": "(Figure E) What will occur if the precipitation rate is greater than the equilibrium infiltration capacity but less than the initial infiltration capacity?",
+          "choices": ["The precipitation will immediately pool at the surface.", "The precipitation will immediately infiltrate into the ground.", "The precipitation will infiltrate, but some precipitation will remain on the land surface.", "The precipitation will pool at the surface and gradually infiltrate into the ground.", "None of the above."],
+          "answer": 2, "points": 1, "topic": "a", "answerSource": "claude", "confidence": "medium",
+          "explanation": "At first the rain infiltrates completely. As the soil wets, infiltration capacity falls below the rainfall rate, and the excess then stays on the surface as ponding or runoff."
+        },
+        {
+          "id": "q32", "num": "32", "type": "mc",
+          "prompt": "(Figure E) What will occur if the precipitation rate is greater than the initial infiltration capacity?",
+          "choices": ["The precipitation will immediately pool at the surface.", "The precipitation will immediately infiltrate into the ground.", "The precipitation will infiltrate, but some precipitation will remain on the land surface.", "The precipitation will never infiltrate into the ground.", "None of the above."],
+          "answer": 0, "points": 1, "topic": "a", "answerSource": "claude", "confidence": "medium",
+          "explanation": "Rain arrives faster than the soil can ever absorb it, so excess water ponds at the surface from the start. Some still infiltrates at the capacity rate, which rules out 'never infiltrate'."
+        }
+      ]
+    },
+    {
+      "title": "Streams, precipitation and permafrost (Figure F)",
+      "questions": [
+        {
+          "id": "q33", "num": "33", "type": "mc",
+          "prompt": "Having a Manning roughness coefficient of 0.020 is most associated with what type of channel?",
+          "choices": ["Smoothed concrete", "Winding natural streams with weeds", "Straight, unlined earth canal", "Mountain streams with rocky beds"],
+          "answer": 2, "points": 1, "topic": "f", "answerSource": "claude", "confidence": "high",
+          "explanation": "Typical n values are about 0.012 for finished concrete, about 0.018-0.025 for straight clean earth canals, about 0.035-0.05 for weedy winding streams, and 0.04-0.07 for rocky mountain streams."
+        },
+        {
+          "id": "q34", "num": "34", "type": "mc",
+          "prompt": "In what situation would a gaining stream temporarily become a losing stream?",
+          "choices": ["Drought", "Reduced ice melt", "Pumping groundwater", "Floods"],
+          "answer": 3, "points": 1, "topic": "g", "answerSource": "claude", "confidence": "high",
+          "explanation": "During a flood, the stream stage rises above the adjacent water table and water moves into the banks as bank storage. That temporary reversal makes the stream losing until the flood recedes."
+        },
+        {
+          "id": "q35", "num": "35", "type": "mc",
+          "prompt": "Select the answer choice that lists the following processes in order.\n1. Raindrops must reach sufficient size to ensure they will not evaporate before reaching the ground.\n2. Droplets coalesce to form raindrops.\n3. A humid air mass is cooled to dew-point temperature.\n4. Condensation of the nuclei is present.",
+          "choices": ["4, 3, 2, 1", "3, 4, 2, 1", "3, 4, 1, 2", "1, 2, 3, 4"],
+          "answer": 1, "points": 1, "topic": "a", "answerSource": "claude", "confidence": "high",
+          "explanation": "The air first cools to its dew point (3), then vapor condenses on condensation nuclei (4). The droplets then coalesce into raindrops (2), which must grow large enough to fall without evaporating (1)."
+        },
+        {
+          "id": "q36", "num": "36", "type": "short",
+          "prompt": "(Figure F: permafrost cross-section, not available) The area labeled 1 refers to a zone above the permafrost where thawing occurs at some point in the year. What is the name of this zone?",
+          "accept": ["active layer"],
+          "points": 1, "topic": "g", "answerSource": "claude", "confidence": "high",
+          "explanation": "The active layer is the near-surface layer above permafrost that thaws each summer and refreezes each winter."
+        },
+        {
+          "id": "q37", "num": "37", "type": "free",
+          "prompt": "List three conditions for permafrost to be thicker.",
+          "points": 3, "topic": "g", "answerSource": "claude", "confidence": "high",
+          "rubric": [
+            {"text": "One valid condition, e.g., colder mean annual air/ground temperature (higher latitude or altitude)", "pts": 1},
+            {"text": "A second valid condition, e.g., thin or absent winter snow cover (less insulation, so the ground cools more), or a long period of cold climate (old permafrost)", "pts": 1},
+            {"text": "A third valid condition, e.g., low geothermal heat flow, high thermal conductivity of ground materials, insulating peat/vegetation in summer, or no nearby water bodies (lakes/rivers create thawed taliks)", "pts": 1}
+          ],
+          "modelAnswer": "Permafrost is thicker where (1) the mean annual air and ground temperature is colder (high latitude or altitude), (2) winter snow cover is thin, so the cold penetrates the ground, (3) geothermal heat flow from below is low, and (4) cold conditions have persisted for a long time. It is also favored by ground with high thermal conductivity, a summer-insulating peat or moss layer, and the absence of lakes or rivers, which keep the ground beneath them thawed."
+        },
+        {
+          "id": "q39", "num": "39", "type": "mc",
+          "prompt": "If frozen ground can act as a low-conductivity aquitard, then the unfrozen ground beneath it can serve as a ____ ____, and the unfrozen active layer above it can be considered as a _____ _____.",
+          "choices": ["Confined Aquitard; Confined Aquifer", "Unconfined Aquitard; Confined Aquifer", "Unconfined Aquifer; Confined Aquifer", "Perched Aquifer; Unconfined Aquifer", "Confined Aquifer; Perched Aquifer"],
+          "answer": 4, "points": 1, "topic": "g", "answerSource": "claude", "confidence": "high",
+          "explanation": "Sub-permafrost water is capped by frozen ground, making it a confined aquifer. Supra-permafrost water in the active layer sits on top of the frozen layer, making it a perched aquifer."
+        }
+      ]
+    },
+    {
+      "title": "Water quality, critical zone and weathering",
+      "questions": [
+        {
+          "id": "q40", "num": "40", "type": "mc",
+          "prompt": "Algal blooms in the Gulf of Mexico are commonly associated with high concentrations of phosphates and nitrates. What is the most likely cause?",
+          "choices": ["Crude oil pollution", "Household chemicals pollution (bleach and detergent)", "Fertilizer runoff", "Algal blooms cannot be caused by phosphates and nitrates"],
+          "answer": 2, "points": 1, "topic": "j", "answerSource": "claude", "confidence": "high",
+          "explanation": "Agricultural fertilizer runoff from the Mississippi basin delivers nitrogen and phosphorus to the Gulf, fueling algal blooms and the hypoxic 'dead zone'."
+        },
+        {
+          "id": "q41", "num": "41", "type": "mc",
+          "prompt": "How would increased water stratification in a lake affect its pollution?",
+          "choices": ["It would be polluted longer due to less dilution", "It would be polluted for shorter due to more dilution", "Stratification cleans pollution by cycling water based on density", "None of the above are true"],
+          "answer": 0, "points": 1, "topic": "h", "answerSource": "claude", "confidence": "high",
+          "explanation": "Stratification suppresses vertical mixing, so pollutants stay concentrated in one layer longer instead of being diluted through the whole lake."
+        },
+        {
+          "id": "q42", "num": "42", "type": "mc",
+          "prompt": "Which of the following generally has the longest pollutant residence time in a significant concentration?",
+          "choices": ["Deep ocean", "Groundwater", "Lakes", "Streams"],
+          "answer": 1, "points": 1, "topic": "j", "answerSource": "claude", "confidence": "medium",
+          "explanation": "Groundwater moves very slowly (residence times of decades to thousands of years) with little dilution or mixing, so contamination persists at high concentration. The ocean dilutes pollutants enormously."
+        },
+        {
+          "id": "q43", "num": "43", "type": "mc",
+          "prompt": "Which of the following best describes a critical zone?",
+          "choices": ["Anything between the lowest limit of groundwater to the highest vegetation", "Regions at a critical tipping point of hydrological change", "Areas with ice features threatened by global warming", "Location identified to be important for human water usage"],
+          "answer": 0, "points": 1, "topic": "a", "answerSource": "claude", "confidence": "high",
+          "explanation": "The critical zone is Earth's near-surface layer from the top of the vegetation canopy down to the bottom of circulating groundwater."
+        },
+        {
+          "id": "q44", "num": "44", "type": "mc",
+          "prompt": "Which of the following best describes a saprolite?",
+          "choices": ["Consolidated soil mass with vegetation", "Weathered bedrock with its original structure intact", "Unconsolidated soil mass with larger rocks", "Lightly fractured but unexposed bedrock"],
+          "answer": 1, "points": 1, "topic": "a", "answerSource": "claude", "confidence": "high",
+          "explanation": "Saprolite is chemically weathered bedrock that has decomposed in place but still preserves the parent rock's original structure and fabric."
+        },
+        {
+          "id": "q45a", "num": "45a", "type": "free",
+          "context": "Total weathering rate W for a regolith of thickness C is modeled differently above and below a critical thickness Cc, depending on the chemical weathering rate Wc and a constant k:\nfor C < Cc:  W = Wc (1.0 + k·C/Cc − C²/Cc²)\nfor C > Cc:  W = Wc·k·e^(−k(C − Cc))",
+          "prompt": "How does the trend of weathering rate change when the critical point is reached?",
+          "points": 1, "topic": "a", "answerSource": "claude", "confidence": "medium",
+          "figures": [{"page": 10, "imgs": ["p10i1", "p10i2"]}],
+          "rubric": [
+            {"text": "Below Cc the weathering rate rises with regolith thickness (a humped/quadratic curve); once C exceeds Cc it decreases (decays exponentially) as thickness increases", "pts": 1}
+          ],
+          "modelAnswer": "Below the critical thickness, weathering rate increases with regolith thickness (a humped, quadratic dependence). Past the critical point the trend reverses, and the rate decreases exponentially as the regolith gets thicker, because the bedrock is increasingly shielded from water and surface processes."
+        },
+        {
+          "id": "q45b", "num": "45b", "type": "mc",
+          "context": "Total weathering rate W for a regolith of thickness C is modeled differently above and below a critical thickness Cc, depending on the chemical weathering rate Wc and a constant k:\nfor C < Cc:  W = Wc (1.0 + k·C/Cc − C²/Cc²)\nfor C > Cc:  W = Wc·k·e^(−k(C − Cc))",
+          "prompt": "When the system is purely mechanical weathering, disaggregation relieves stress on solid rock, leading to increased stability. In this case, would the critical thickness be high or low?",
+          "choices": ["High", "Low"],
+          "answer": 1, "points": 2, "topic": "a", "answerSource": "claude", "confidence": "medium",
+          "figures": [{"page": 10, "imgs": ["p10i1", "p10i2"]}],
+          "explanation": "If producing regolith relieves stress and stabilizes the rock, weathering slows almost as soon as any regolith accumulates. The peak therefore comes at a very small thickness, so the critical thickness is low, with essentially monotonic decline."
+        },
+        {
+          "id": "q45c", "num": "45c", "type": "free",
+          "context": "Total weathering rate W for a regolith of thickness C is modeled differently above and below a critical thickness Cc, depending on the chemical weathering rate Wc and a constant k:\nfor C < Cc:  W = Wc (1.0 + k·C/Cc − C²/Cc²)\nfor C > Cc:  W = Wc·k·e^(−k(C − Cc))",
+          "prompt": "Are the changes in weathering rate at the critical thickness due mostly to chemical weathering or mechanical weathering? Explain how you know from the previous information.",
+          "points": 2, "topic": "a", "answerSource": "claude", "confidence": "medium",
+          "figures": [{"page": 10, "imgs": ["p10i1", "p10i2"]}],
+          "rubric": [
+            {"text": "Chemical weathering", "pts": 1},
+            {"text": "Reason: the model is scaled by the chemical weathering rate Wc, and purely mechanical weathering would give a low critical thickness (rate falling from the start). A thick hump/critical thickness requires a regolith layer that holds water and acids against the bedrock, which is a chemical-weathering effect", "pts": 1}
+          ],
+          "modelAnswer": "Mostly chemical weathering. The rate law is written in terms of the chemical weathering rate Wc. Part (b) shows that purely mechanical weathering would stabilize the rock and give a very low critical thickness. The rise in weathering rate up to a substantial critical thickness, followed by a decline, reflects a thin regolith that holds water and acids against fresh rock (speeding chemical attack) until it becomes thick enough to shield the bedrock."
+        },
+        {
+          "id": "q45d", "num": "45d", "type": "free",
+          "prompt": "In most cases, weathering leads to greater porosity. How does this change the rate of chemical weathering? Explain why.",
+          "points": 2, "topic": "a", "answerSource": "claude", "confidence": "high",
+          "rubric": [
+            {"text": "It increases the rate of chemical weathering", "pts": 1},
+            {"text": "Greater porosity lets more water/acids penetrate and flow through, and exposes more mineral surface area to reaction (and removes dissolved products)", "pts": 1}
+          ],
+          "modelAnswer": "It increases the rate of chemical weathering (a positive feedback). Higher porosity lets more water, oxygen and carbonic or organic acids penetrate the rock and circulate through it. It also exposes more mineral surface area to reaction and flushes away dissolved products, keeping reactions far from equilibrium."
+        },
+        {
+          "id": "q46", "num": "46", "type": "mc",
+          "prompt": "Which of the following statements below does NOT describe the transition between laminar flow and turbulent flow?",
+          "choices": ["The inertial forces of water movement become more influential than the viscous forces.", "The water particles begin to rush past each other in a rapid and organized fashion.", "The water particles stop moving along a parallel streamline.", "The moving fluid gains kinetic energy."],
+          "answer": 1, "points": 1, "topic": "f", "answerSource": "claude", "confidence": "high",
+          "explanation": "Turbulent flow is chaotic and disorganized (eddies), not organized, so (b) is the false description. The other statements describe a rising Reynolds number and the breakdown of parallel streamlines."
+        },
+        {
+          "id": "q47", "num": "47", "type": "mc",
+          "prompt": "Darcy's Law is valid when the resistive forces of viscosity predominate, so oftentimes, Darcy's Law only applies to slowly moving water. Knowing this information, which of the following does NOT usually violate Darcy's Law?",
+          "choices": ["Solution openings", "Basalt flows", "Pumping wells", "Groundwater", "All of them usually violate Darcy's Law"],
+          "answer": 3, "points": 1, "topic": "g", "answerSource": "claude", "confidence": "high",
+          "explanation": "Ordinary groundwater flow through porous media is slow and laminar, so Darcy's Law applies. Large solution openings, lava tubes and fractures in basalt, and the zone right around pumping wells can carry fast, turbulent flow that violates it."
+        }
+      ]
+    },
+    {
+      "title": "Lakes and groundwater (Figure G)",
+      "context": "These questions originally referred to Figure G, a diagram of lakes and streams (lettered A-F) interacting with groundwater around the town of Whoville. The figure is not available.",
+      "questions": [
+        {
+          "id": "q48b", "num": "48b", "type": "short",
+          "prompt": "The water level of a reservoir created behind a dam is _____ than the adjacent ground-water level. (The letter part of this question is omitted.)",
+          "accept": ["higher", "greater"],
+          "points": 0.5, "topic": "h", "answerSource": "claude", "confidence": "high",
+          "explanation": "Damming raises the reservoir water surface above the surrounding water table, so the reservoir tends to lose water to the adjacent groundwater."
+        },
+        {
+          "id": "q48c", "num": "48c", "type": "short",
+          "prompt": "The lake represented in stream F is a terminal lake. What is the primary way that water is discharged?",
+          "accept": ["evaporation", "evapotranspiration"],
+          "points": 1, "topic": "h", "answerSource": "claude", "confidence": "high",
+          "explanation": "A terminal (endorheic) lake has no surface outlet, so water leaves mainly by evaporation, which is why such lakes tend to become saline."
+        },
+        {
+          "id": "q48d", "num": "48d", "type": "free",
+          "prompt": "In the middle of Whoville is the lake represented by the letter A. Concerned about the bleak scenery, Carrie plants willow trees all around the border of the lake. How would the water table and the lake inflow at the bottom be affected by Carrie's actions?",
+          "points": 2, "topic": "h", "answerSource": "claude", "confidence": "medium",
+          "rubric": [
+            {"text": "Willows are phreatophytes whose transpiration draws water from the water table, so the water table around the lake shore is lowered (forming a depression in the water table)", "pts": 1},
+            {"text": "Groundwater inflow through the lake bottom decreases (it may even reverse so the lake seeps water out into the ground near shore)", "pts": 1}
+          ],
+          "modelAnswer": "Willows are phreatophytes. Their roots tap the water table and transpire large amounts of water, which lowers the water table around the lake margin and can create a depression in the water table near the shore. The hydraulic gradient toward the lake becomes smaller, so groundwater inflow through the lake bottom decreases. It can even reverse near shore, with lake water seeping out toward the trees."
+        },
+        {
+          "id": "q48f", "num": "48f", "type": "free",
+          "prompt": "What is the role of the stagnation zone beneath a lake?",
+          "points": 1, "topic": "h", "answerSource": "claude", "confidence": "medium",
+          "rubric": [
+            {"text": "It is the zone of very slow (stagnant) flow / groundwater divide that separates the lake's local flow system from deeper (regional) flow; if continuous with head above lake level, it prevents lake water from seeping out to the deeper groundwater system", "pts": 1}
+          ],
+          "modelAnswer": "The stagnation zone is a region of near-zero groundwater flow (a groundwater divide) beneath or on the down-gradient side of a lake. It separates the lake's local flow system from the regional system. If the stagnation zone is continuous and its head is above the lake level, lake water cannot leak through the lake bed into deeper groundwater, so the lake stays a discharge point. If it is absent or weak, the lake can lose water to the groundwater system."
+        }
+      ]
+    },
+    {
+      "title": "Surface runoff",
+      "questions": [
+        {
+          "id": "q49", "num": "49", "type": "mc",
+          "prompt": "True/False: Hydrologists often refer to puddles as depression storage.",
+          "choices": ["True", "False"],
+          "answer": 0, "points": 1, "topic": "a", "answerSource": "claude", "confidence": "high",
+          "explanation": "Water held in surface puddles and small hollows is called depression storage. It eventually evaporates or infiltrates instead of running off."
+        },
+        {
+          "id": "q50", "num": "50", "type": "multi",
+          "prompt": "In areas where the soil has a high infiltration rate, Horton overland flow occurs _______. (select all that apply)",
+          "choices": ["During intense storms", "When the soil is saturated", "When the soil is frozen", "When the depression storage is filled"],
+          "answers": [0, 2, 3], "points": 2, "topic": "a", "answerSource": "claude", "confidence": "low",
+          "explanation": "Horton (infiltration-excess) overland flow needs rain falling faster than the soil can absorb it, as in intense storms or on frozen ground where infiltration is blocked. Runoff begins only once surface depression storage is full. Flow from saturated soil is saturation-excess (Dunne) overland flow, not Horton flow."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1327 @@
+{
+ "id": "finaltest",
+ "title": "Dynamic Planet Final Test",
+ "tournament": "Unknown (practice/final test)",
+ "year": null,
+ "division": null,
+ "timeLimit": 50,
+ "officialKey": false,
+ "notes": "No answer key was provided; every answer was worked out independently. Scoring from the cover: multiple choice 2 pts, written response 5 pts, matching 1 pt each (one-word fill-in blanks scored at 2 pts here). Several questions are oddly worded (Q4, Q5, Q9, Q16, Q17) - their answers are best guesses at the writer's intent and are marked low/medium confidence.",
+ "skipped": [],
+ "sections": [
+  {
+   "title": "Part 1 - Questions 1-18",
+   "questions": [
+    {
+     "id": "q1",
+     "num": "1",
+     "type": "free",
+     "prompt": "What is Manning's Formula for discharge?",
+     "points": 5,
+     "topic": "f",
+     "answerSource": "claude",
+     "confidence": "high",
+     "rubric": [
+      {
+       "text": "Writes Q = (k/n)·A·R^(2/3)·S^(1/2) (k = 1 for SI units, 1.49 for US customary)",
+       "pts": 2
+      },
+      {
+       "text": "Defines A = cross-sectional area and R = hydraulic radius (A / wetted perimeter)",
+       "pts": 1.5
+      },
+      {
+       "text": "Defines S = channel slope (energy gradient) and n = Manning roughness coefficient",
+       "pts": 1.5
+      }
+     ],
+     "modelAnswer": "Q = (k/n) · A · R^(2/3) · S^(1/2), where Q is discharge, k = 1.0 (SI) or 1.49 (US units), n is Manning's roughness coefficient, A is cross-sectional flow area, R is hydraulic radius (A divided by wetted perimeter) and S is the channel slope. (Equivalently V = (k/n)R^(2/3)S^(1/2) and Q = VA.)",
+     "explanation": "Manning's equation gives mean velocity from roughness, hydraulic radius and slope; multiplying by area gives discharge."
+    },
+    {
+     "id": "q2",
+     "num": "2",
+     "type": "mc",
+     "prompt": "How much of the world's freshwater is concentrated in the great lakes?",
+     "points": 2,
+     "topic": "h",
+     "answerSource": "claude",
+     "confidence": "high",
+     "choices": [
+      "30%",
+      "22%",
+      "24%",
+      "21%"
+     ],
+     "answer": 3,
+     "explanation": "The EPA and Great Lakes agencies state the Great Lakes hold about 21% of the world's surface freshwater (84% of North America's)."
+    },
+    {
+     "id": "q3",
+     "num": "3",
+     "type": "mc",
+     "prompt": "Which of the following correctly describes a Meromictic Lake?",
+     "points": 2,
+     "topic": "h",
+     "answerSource": "claude",
+     "confidence": "high",
+     "choices": [
+      "A lake that has uniform temperature from top to bottom at least once a year",
+      "A lake which has layers of water that do not mix",
+      "A lake that has layers mix at least once per year",
+      "None of the above"
+     ],
+     "answer": 1,
+     "explanation": "A meromictic lake is permanently stratified - its bottom layer (monimolimnion) never mixes with the upper water."
+    },
+    {
+     "id": "q4",
+     "num": "4",
+     "type": "mc",
+     "prompt": "Which are factor(s) that determine when waves will break?",
+     "points": 2,
+     "topic": "h",
+     "answerSource": "claude",
+     "confidence": "medium",
+     "choices": [
+      "Climate",
+      "Slope to the ocean floor",
+      "Which zone the wave is in",
+      "B and C"
+     ],
+     "answer": 3,
+     "explanation": "Waves break when water depth becomes too shallow (roughly depth ≈ 1.3 × wave height), which depends on the bottom slope and on whether the wave has entered the shallow surf/breaker zone."
+    },
+    {
+     "id": "q5",
+     "num": "5",
+     "type": "short",
+     "prompt": "___ is the most common form of vertical structure (in lakes).",
+     "points": 2,
+     "topic": "h",
+     "answerSource": "claude",
+     "confidence": "medium",
+     "accept": [
+      "thermal stratification",
+      "stratification",
+      "temperature stratification",
+      "thermocline"
+     ],
+     "explanation": "The most common vertical structure in lakes is thermal (density) stratification into epilimnion, metalimnion/thermocline and hypolimnion."
+    },
+    {
+     "id": "q6",
+     "num": "6",
+     "type": "mc",
+     "prompt": "What is the Ca²⁺ ion balance percentage for freshwater?",
+     "points": 2,
+     "topic": "h",
+     "answerSource": "claude",
+     "confidence": "medium",
+     "choices": [
+      "17%",
+      "63%",
+      "68%",
+      "23%"
+     ],
+     "answer": 1,
+     "explanation": "In average world river (fresh) water, calcium is the dominant cation at about 63% of cation equivalents (Mg²⁺ ≈ 17%, Na⁺ ≈ 16%, K⁺ ≈ 3%; Livingstone/Wetzel)."
+    },
+    {
+     "id": "q7",
+     "num": "7",
+     "type": "mc",
+     "prompt": "What percentage of freshwater is stored in swamps/marshes?",
+     "points": 2,
+     "topic": "h",
+     "answerSource": "claude",
+     "confidence": "high",
+     "choices": [
+      "0.03%",
+      "0.02%",
+      "0.01%",
+      "0.04%"
+     ],
+     "answer": 0,
+     "explanation": "Gleick's world water table lists swamp/marsh water at about 11,470 km³, roughly 0.03% of Earth's freshwater."
+    },
+    {
+     "id": "q8",
+     "num": "8",
+     "type": "short",
+     "prompt": "___ Lakes are lakes that have a high concentration of Ca²⁺ and Mg²⁺.",
+     "points": 2,
+     "topic": "h",
+     "answerSource": "claude",
+     "confidence": "medium",
+     "accept": [
+      "hard water",
+      "hardwater",
+      "hard",
+      "marl",
+      "calcareous",
+      "alkaline"
+     ],
+     "explanation": "Water rich in dissolved calcium and magnesium is 'hard', so these are hard-water (often marl/calcareous) lakes."
+    },
+    {
+     "id": "q9",
+     "num": "9",
+     "type": "mc",
+     "prompt": "Which of the following is an example of lithification?",
+     "points": 2,
+     "topic": "i",
+     "answerSource": "claude",
+     "confidence": "low",
+     "choices": [
+      "Colonial Vertebrates",
+      "Algae",
+      "Sedimentary",
+      "None of the above"
+     ],
+     "answer": 2,
+     "explanation": "Lithification is the compaction and cementation of loose sediment into sedimentary rock, so 'sedimentary' (rock formation) is the intended answer. The question is poorly worded; this is a best guess."
+    },
+    {
+     "id": "q10",
+     "num": "10",
+     "type": "mc",
+     "prompt": "Which of the following is/are true?",
+     "points": 2,
+     "topic": "h",
+     "answerSource": "claude",
+     "confidence": "medium",
+     "choices": [
+      "Swamps and Marshes have acidic water",
+      "Bogs, Marshes, and Swamps are the same type of wetland with just differing locations",
+      "Bogs have acidic groundwater",
+      "A and B"
+     ],
+     "answer": 2,
+     "explanation": "Bogs are acidic, nutrient-poor peatlands (acidic from sphagnum moss). Marshes and swamps are usually near-neutral, and the three are distinct wetland types defined by vegetation and water source."
+    },
+    {
+     "id": "q11",
+     "num": "11",
+     "type": "mc",
+     "prompt": "True or False: The condition of a wetland is completely dependent on the groundwater's quality.",
+     "points": 2,
+     "topic": "h",
+     "answerSource": "claude",
+     "confidence": "high",
+     "choices": [
+      "True",
+      "False"
+     ],
+     "answer": 1,
+     "explanation": "Wetlands also depend on precipitation, surface inflow, tides, climate and land use, not only on groundwater, so 'completely dependent' is false."
+    },
+    {
+     "id": "q12",
+     "num": "12",
+     "type": "mc",
+     "prompt": "Identify a bog:",
+     "points": 2,
+     "topic": "h",
+     "answerSource": "claude",
+     "confidence": "medium",
+     "choices": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "answer": 0,
+     "explanation": "Picture A shows an open, hummocky peatland with dark pools and low mossy vegetation, typical of a bog. B is a forested swamp, C is a grassy marsh, and D is tidal salt-marsh channels from the air.",
+     "figures": [
+      {
+       "page": 3,
+       "box": [
+        0.16,
+        0.15,
+        0.87,
+        0.335
+       ]
+      }
+     ]
+    },
+    {
+     "id": "q13",
+     "num": "13",
+     "type": "short",
+     "prompt": "Canyons form where the rate of stream ____ is faster than the mass wasting of the rock lining the walls along the sides of the channel.",
+     "points": 2,
+     "topic": "e",
+     "answerSource": "claude",
+     "confidence": "high",
+     "accept": [
+      "downcutting",
+      "incision",
+      "erosion",
+      "vertical erosion",
+      "down cutting"
+     ],
+     "explanation": "When a river cuts down (incises) faster than slopes can fail back, the walls stay steep and a canyon forms."
+    },
+    {
+     "id": "q14",
+     "num": "14",
+     "type": "mc",
+     "prompt": "Which of the following is an effect of dam construction?",
+     "points": 2,
+     "topic": "j",
+     "answerSource": "claude",
+     "confidence": "medium",
+     "choices": [
+      "Disturbance of reproduction cycles of surrounding species",
+      "Flooding",
+      "Altered recreational activities",
+      "A and C"
+     ],
+     "answer": 3,
+     "explanation": "Dams block fish migration/spawning and change recreation (reservoir boating vs. river activities). Choice D combines both. Reservoirs do flood land upstream, but the intended combined answer is A and C."
+    },
+    {
+     "id": "q15",
+     "num": "15",
+     "type": "mc",
+     "prompt": "Which of the statements below is true?",
+     "points": 2,
+     "topic": "a",
+     "answerSource": "claude",
+     "confidence": "medium",
+     "choices": [
+      "The intensity, inches/hour, of mist is 0.005 in/hour",
+      "Moderate rain is 50 rain drops per second per square foot",
+      "Water makes up of 99% of the earth",
+      "None of the above"
+     ],
+     "answer": 3,
+     "explanation": "The USGS raindrop table lists mist at about 0.002 in/hr and moderate rain at 46 drops per second per square foot, and water covers about 71% of Earth's surface. All three statements are false."
+    },
+    {
+     "id": "q16",
+     "num": "16",
+     "type": "mc",
+     "prompt": "Which of the following are causes of a patterned ground?",
+     "points": 2,
+     "topic": "a",
+     "answerSource": "claude",
+     "confidence": "low",
+     "choices": [
+      "Rock Domain",
+      "Frost Heaves",
+      "None of the above",
+      "A and B"
+     ],
+     "answer": 3,
+     "explanation": "Patterned ground forms in periglacial areas by freeze-thaw frost heave that sorts stones. In the sorting model, stones are pushed into 'stone (rock) domains' and fines into 'soil domains', so the writer likely intended A and B. Frost heave is the essential cause."
+    },
+    {
+     "id": "q17",
+     "num": "17",
+     "type": "mc",
+     "prompt": "Which of the following are type(s) of floods?",
+     "points": 2,
+     "topic": "f",
+     "answerSource": "claude",
+     "confidence": "low",
+     "choices": [
+      "Areal",
+      "Shoreline",
+      "Burst",
+      "A and B"
+     ],
+     "answer": 3,
+     "explanation": "Flood types include areal (flat-land/pluvial) flooding and coastal/shoreline flooding; 'burst' is not a standard flood category (outburst floods are a special catastrophic case). The intended answer is most likely A and B."
+    },
+    {
+     "id": "q18",
+     "num": "18",
+     "type": "free",
+     "prompt": "What is a Secchi (\"Seechi\") Disk?",
+     "points": 5,
+     "topic": "k",
+     "answerSource": "claude",
+     "confidence": "high",
+     "rubric": [
+      {
+       "text": "A black-and-white (or white) disk ~20-30 cm across lowered on a rope/tape into water",
+       "pts": 2
+      },
+      {
+       "text": "Depth at which it disappears from view = Secchi depth, a measure of water transparency/clarity (turbidity)",
+       "pts": 2
+      },
+      {
+       "text": "Used to estimate light penetration / algal productivity / trophic state (deeper = clearer, more oligotrophic)",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "A Secchi disk is a flat disk (about 20 cm, often black and white quadrants) lowered on a marked line into a lake. The depth at which it just disappears is the Secchi depth, a measure of water clarity/transparency. Secchi depth reflects light penetration and is used to estimate algal abundance and trophic state (clear oligotrophic lakes have large Secchi depths, eutrophic lakes small).",
+     "explanation": "The Secchi disk is the standard simple tool for measuring water transparency in lakes."
+    }
+   ]
+  },
+  {
+   "title": "Matching - River diagram",
+   "context": "Matching: Place the correct term in the correct spot (labels 1-9 on the diagram). Each term may be used more than once: source, tributary, levee, delta, estuary, mouth, confluence, meander, oxbow lake.",
+   "questions": [
+    {
+     "id": "qM1",
+     "num": "M1",
+     "type": "mc",
+     "prompt": "Which term matches label 1 on the river diagram?",
+     "points": 1,
+     "topic": "e",
+     "answerSource": "claude",
+     "confidence": "medium",
+     "choices": [
+      "source",
+      "tributary",
+      "levee",
+      "delta",
+      "estuary",
+      "mouth",
+      "confluence",
+      "meander",
+      "oxbow lake"
+     ],
+     "answer": 0,
+     "explanation": "Label 1 is at the mountain headwaters where the river begins - the source.",
+     "figures": [
+      {
+       "page": 4,
+       "imgs": [
+        "p4i1"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "qM2",
+     "num": "M2",
+     "type": "mc",
+     "prompt": "Which term matches label 2 on the river diagram?",
+     "points": 1,
+     "topic": "e",
+     "answerSource": "claude",
+     "confidence": "medium",
+     "choices": [
+      "source",
+      "tributary",
+      "levee",
+      "delta",
+      "estuary",
+      "mouth",
+      "confluence",
+      "meander",
+      "oxbow lake"
+     ],
+     "answer": 1,
+     "explanation": "Label 2 points to the small winding stream on the hillside that flows into the main river - a tributary.",
+     "figures": [
+      {
+       "page": 4,
+       "imgs": [
+        "p4i1"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "qM3",
+     "num": "M3",
+     "type": "mc",
+     "prompt": "Which term matches label 3 on the river diagram?",
+     "points": 1,
+     "topic": "e",
+     "answerSource": "claude",
+     "confidence": "medium",
+     "choices": [
+      "source",
+      "tributary",
+      "levee",
+      "delta",
+      "estuary",
+      "mouth",
+      "confluence",
+      "meander",
+      "oxbow lake"
+     ],
+     "answer": 6,
+     "explanation": "Label 3 points to where that tributary joins the main river - the confluence.",
+     "figures": [
+      {
+       "page": 4,
+       "imgs": [
+        "p4i1"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "qM4",
+     "num": "M4",
+     "type": "mc",
+     "prompt": "Which term matches label 4 on the river diagram?",
+     "points": 1,
+     "topic": "e",
+     "answerSource": "claude",
+     "confidence": "low",
+     "choices": [
+      "source",
+      "tributary",
+      "levee",
+      "delta",
+      "estuary",
+      "mouth",
+      "confluence",
+      "meander",
+      "oxbow lake"
+     ],
+     "answer": 2,
+     "explanation": "Label 4 points along the bank of the main channel just downstream - interpreted as the levee (raised bank). Labels 4-5 are hard to tell apart in this low-resolution diagram.",
+     "figures": [
+      {
+       "page": 4,
+       "imgs": [
+        "p4i1"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "qM5",
+     "num": "M5",
+     "type": "mc",
+     "prompt": "Which term matches label 5 on the river diagram?",
+     "points": 1,
+     "topic": "e",
+     "answerSource": "claude",
+     "confidence": "low",
+     "choices": [
+      "source",
+      "tributary",
+      "levee",
+      "delta",
+      "estuary",
+      "mouth",
+      "confluence",
+      "meander",
+      "oxbow lake"
+     ],
+     "answer": 7,
+     "explanation": "Label 5 points to a large looping bend of the river - a meander.",
+     "figures": [
+      {
+       "page": 4,
+       "imgs": [
+        "p4i1"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "qM6",
+     "num": "M6",
+     "type": "mc",
+     "prompt": "Which term matches label 6 on the river diagram?",
+     "points": 1,
+     "topic": "e",
+     "answerSource": "claude",
+     "confidence": "medium",
+     "choices": [
+      "source",
+      "tributary",
+      "levee",
+      "delta",
+      "estuary",
+      "mouth",
+      "confluence",
+      "meander",
+      "oxbow lake"
+     ],
+     "answer": 8,
+     "explanation": "Label 6 points to the small isolated crescent of water beside the river - an oxbow lake.",
+     "figures": [
+      {
+       "page": 4,
+       "imgs": [
+        "p4i1"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "qM7",
+     "num": "M7",
+     "type": "mc",
+     "prompt": "Which term matches label 7 on the river diagram?",
+     "points": 1,
+     "topic": "e",
+     "answerSource": "claude",
+     "confidence": "low",
+     "choices": [
+      "source",
+      "tributary",
+      "levee",
+      "delta",
+      "estuary",
+      "mouth",
+      "confluence",
+      "meander",
+      "oxbow lake"
+     ],
+     "answer": 4,
+     "explanation": "Bracket 7 spans the wide, tidal lower reach where river meets sea - interpreted as the estuary.",
+     "figures": [
+      {
+       "page": 4,
+       "imgs": [
+        "p4i1"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "qM8",
+     "num": "M8",
+     "type": "mc",
+     "prompt": "Which term matches label 8 on the river diagram?",
+     "points": 1,
+     "topic": "e",
+     "answerSource": "claude",
+     "confidence": "medium",
+     "choices": [
+      "source",
+      "tributary",
+      "levee",
+      "delta",
+      "estuary",
+      "mouth",
+      "confluence",
+      "meander",
+      "oxbow lake"
+     ],
+     "answer": 3,
+     "explanation": "Label 8 points to the islands of sediment deposited where the river enters the sea - the delta.",
+     "figures": [
+      {
+       "page": 4,
+       "imgs": [
+        "p4i1"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "qM9",
+     "num": "M9",
+     "type": "mc",
+     "prompt": "Which term matches label 9 on the river diagram?",
+     "points": 1,
+     "topic": "e",
+     "answerSource": "claude",
+     "confidence": "low",
+     "choices": [
+      "source",
+      "tributary",
+      "levee",
+      "delta",
+      "estuary",
+      "mouth",
+      "confluence",
+      "meander",
+      "oxbow lake"
+     ],
+     "answer": 5,
+     "explanation": "Bracket 9 marks where the river ends at the sea - the mouth.",
+     "figures": [
+      {
+       "page": 4,
+       "imgs": [
+        "p4i1"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Part 2 - Questions 19-40",
+   "questions": [
+    {
+     "id": "q19",
+     "num": "19",
+     "type": "mc",
+     "prompt": "Which of the following are formed through meander bend cutoffs, channel avulsions (abandonment of an entire channel segment), or mid-channel deposition and subsequent vegetation?",
+     "points": 2,
+     "topic": "d",
+     "answerSource": "claude",
+     "confidence": "high",
+     "choices": [
+      "Anabranching Rivers",
+      "Straight Rivers",
+      "Meandering Rivers",
+      "Braided Rivers"
+     ],
+     "answer": 0,
+     "explanation": "Anabranching rivers are multi-channel systems separated by stable, vegetated islands created by cutoffs, avulsions, or vegetated mid-channel bars. Braided channels instead split around unstable, unvegetated bars."
+    },
+    {
+     "id": "q20",
+     "num": "20",
+     "type": "mc",
+     "prompt": "_______ is a process where particles loosened by rain-splash erosion are transported by runoff water down the slope of a surface.",
+     "points": 2,
+     "topic": "j",
+     "answerSource": "claude",
+     "confidence": "high",
+     "choices": [
+      "Rain Splash Erosion",
+      "Sheet Erosion",
+      "Rill Erosion",
+      "Gullys"
+     ],
+     "answer": 1,
+     "explanation": "Sheet erosion is the removal of a thin, uniform layer of soil by overland flow carrying particles loosened by raindrop splash."
+    },
+    {
+     "id": "q21",
+     "num": "21",
+     "type": "free",
+     "prompt": "Name at least 5 sources of water pollution (1 pt each).",
+     "points": 5,
+     "topic": "j",
+     "answerSource": "claude",
+     "confidence": "high",
+     "rubric": [
+      {
+       "text": "Source 1 (e.g., agricultural runoff of fertilizer/pesticides/manure)",
+       "pts": 1
+      },
+      {
+       "text": "Source 2 (e.g., sewage/wastewater treatment discharge or septic tanks)",
+       "pts": 1
+      },
+      {
+       "text": "Source 3 (e.g., industrial discharge/factory effluent)",
+       "pts": 1
+      },
+      {
+       "text": "Source 4 (e.g., urban stormwater runoff - oil, road salt, trash)",
+       "pts": 1
+      },
+      {
+       "text": "Source 5 (e.g., mining/acid mine drainage, oil spills, landfill leachate, acid rain/atmospheric deposition, thermal pollution, sediment from construction)",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Agricultural runoff (fertilizers, pesticides, animal waste); sewage and septic-system leakage; industrial effluent; urban stormwater runoff (oil, metals, road salt); mining/acid mine drainage; oil spills; landfill leachate; atmospheric deposition (acid rain); thermal pollution from power plants; sediment from construction and logging.",
+     "explanation": "Any five distinct point or nonpoint sources earn credit."
+    },
+    {
+     "id": "q22",
+     "num": "22",
+     "type": "free",
+     "prompt": "Name the three main steps of transpiration (2 pts each).",
+     "points": 6,
+     "topic": "a",
+     "answerSource": "claude",
+     "confidence": "medium",
+     "rubric": [
+      {
+       "text": "Step 1: Water is absorbed by the roots and moves up through the xylem to the leaves (pulled by cohesion-tension)",
+       "pts": 2
+      },
+      {
+       "text": "Step 2: Water evaporates from the surfaces of mesophyll cells into the air spaces inside the leaf",
+       "pts": 2
+      },
+      {
+       "text": "Step 3: Water vapor diffuses out of the leaf through open stomata into the atmosphere",
+       "pts": 2
+      }
+     ],
+     "modelAnswer": "(1) Roots take up soil water and it travels up the xylem to the leaves, pulled by the cohesion-tension mechanism. (2) In the leaf, water evaporates from the wet walls of mesophyll cells into the intercellular air spaces. (3) The water vapor diffuses out through the stomata into the drier outside air.",
+     "explanation": "Transpiration is evaporation from leaves driven by the vapor-pressure gradient; the stomata control the final diffusion step."
+    },
+    {
+     "id": "q23",
+     "num": "23",
+     "type": "mc",
+     "prompt": "Transpiration is an invisible but important process. Choose the correct statement below:",
+     "points": 2,
+     "topic": "a",
+     "answerSource": "claude",
+     "confidence": "high",
+     "choices": [
+      "A growing leaf will transpire many times more water than its own weight",
+      "An acre of corn gives off 5000 gallons of water each day",
+      "A fully grown pine tree transpires 7000 gallons of water each year",
+      "Transpiration is immeasurable"
+     ],
+     "answer": 0,
+     "explanation": "USGS: during a growing season a leaf transpires many times more water than its own weight. An acre of corn gives off about 3,000-4,000 gallons per day, and a large oak about 40,000 gallons per year."
+    },
+    {
+     "id": "q24",
+     "num": "24",
+     "type": "short",
+     "prompt": "Name the soil moisture regime of the midwest.",
+     "points": 5,
+     "topic": "a",
+     "answerSource": "claude",
+     "confidence": "medium",
+     "accept": [
+      "udic",
+      "udic regime"
+     ],
+     "explanation": "Most of the humid U.S. Midwest (Corn Belt) has a udic soil moisture regime: the soil is not dry for long periods because precipitation exceeds evapotranspiration in most years. The drier western Great Plains are ustic."
+    },
+    {
+     "id": "q25",
+     "num": "25",
+     "type": "mc",
+     "prompt": "What type of drainage pattern is this?",
+     "points": 2,
+     "topic": "c",
+     "answerSource": "claude",
+     "confidence": "high",
+     "choices": [
+      "Parallel Drainage",
+      "Rectangular drainage patterns",
+      "Contorted patterns",
+      "Dendritic Drainage"
+     ],
+     "answer": 3,
+     "explanation": "The tree-like branching of tributaries joining at acute angles is a dendritic pattern.",
+     "figures": [
+      {
+       "page": 5,
+       "imgs": [
+        "p5i1"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "q26",
+     "num": "26",
+     "type": "mc",
+     "prompt": "True or False: Darcy's law can be applied in laminar flow",
+     "points": 2,
+     "topic": "g",
+     "answerSource": "claude",
+     "confidence": "high",
+     "choices": [
+      "True",
+      "False"
+     ],
+     "answer": 0,
+     "explanation": "Darcy's law is valid for slow, laminar groundwater flow (low Reynolds number); it breaks down in turbulent flow."
+    },
+    {
+     "id": "q27",
+     "num": "27",
+     "type": "mc",
+     "prompt": "Which channel has a higher sinuosity?",
+     "points": 2,
+     "topic": "d",
+     "answerSource": "claude",
+     "confidence": "high",
+     "choices": [
+      "Straight",
+      "Meandering with many bends",
+      "Meandering with few bends",
+      "Meandering with many cutoffs"
+     ],
+     "answer": 1,
+     "explanation": "Sinuosity = channel length / straight-line distance; more bends add channel length. Cutoffs shorten the channel."
+    },
+    {
+     "id": "q28",
+     "num": "28",
+     "type": "mc",
+     "prompt": "The ground below the water table contains ____.",
+     "points": 2,
+     "topic": "g",
+     "answerSource": "claude",
+     "confidence": "high",
+     "choices": [
+      "Zone of aeration",
+      "Zone of saturation",
+      "Zone of permeability",
+      "Zone of porosity"
+     ],
+     "answer": 1,
+     "explanation": "Below the water table all pores are filled with water - the zone of saturation."
+    },
+    {
+     "id": "q29",
+     "num": "29",
+     "type": "mc",
+     "prompt": "Karst features form from which type of rock?",
+     "points": 2,
+     "topic": "g",
+     "answerSource": "claude",
+     "confidence": "high",
+     "choices": [
+      "Limestone",
+      "Marble",
+      "Granite",
+      "Gneiss"
+     ],
+     "answer": 0,
+     "explanation": "Karst develops mainly on soluble carbonate rock, chiefly limestone (also dolomite and gypsum)."
+    },
+    {
+     "id": "q30",
+     "num": "30",
+     "type": "mc",
+     "prompt": "Glacial lakes form",
+     "points": 2,
+     "topic": "h",
+     "answerSource": "claude",
+     "confidence": "high",
+     "choices": [
+      "when a glacier retreats and meltwater fills the hole left behind.",
+      "when a glacier forms and fills the hole.",
+      "when a glacier retreats and the empty hole is left behind.",
+      "when a glacier forms and creates a basin."
+     ],
+     "answer": 0,
+     "explanation": "Glaciers scour basins or leave depressions (kettles, cirques), which fill with meltwater when the ice retreats."
+    },
+    {
+     "id": "q31",
+     "num": "31",
+     "type": "mc",
+     "prompt": "The combination of a second and third order stream produces",
+     "points": 2,
+     "topic": "c",
+     "answerSource": "claude",
+     "confidence": "high",
+     "choices": [
+      "First order",
+      "Second order",
+      "Third order",
+      "Fourth order"
+     ],
+     "answer": 2,
+     "explanation": "In Strahler ordering, order increases only when two streams of equal order meet; a 2nd joining a 3rd stays 3rd order."
+    },
+    {
+     "id": "q32",
+     "num": "32",
+     "type": "mc",
+     "prompt": "What is a watershed?",
+     "points": 2,
+     "topic": "c",
+     "answerSource": "claude",
+     "confidence": "high",
+     "choices": [
+      "an area or ridge of land that separates waters flowing to different rivers, basins, or seas",
+      "rivers that separate the land",
+      "a large body of water surrounded by land",
+      "a river or stream flowing into a larger river or lake"
+     ],
+     "answer": 0,
+     "explanation": "In its original (British) sense, a watershed is the drainage divide - the ridge separating waters flowing to different basins. The other choices describe a river, a lake, and a tributary."
+    },
+    {
+     "id": "q33",
+     "num": "33",
+     "type": "mc",
+     "prompt": "What is the difference between porosity and permeability in rocks?",
+     "points": 2,
+     "topic": "g",
+     "answerSource": "claude",
+     "confidence": "high",
+     "choices": [
+      "Porosity is the percentage of void space in a rock, while permeability is percentage of rock space",
+      "Porosity is the ability of fluids to move through rocks, while permeability is the percentage of void space in a rock",
+      "Porosity is the percentage of rock space, while permeability is percentage of void space in a rock",
+      "Porosity is the percentage of void space in a rock, while permeability is the ability of fluids to move through rocks"
+     ],
+     "answer": 3,
+     "explanation": "Porosity is storage (fraction of void space); permeability is transmission (how easily fluid flows through connected pores)."
+    },
+    {
+     "id": "q34",
+     "num": "34",
+     "type": "mc",
+     "prompt": "How do sinkholes form?",
+     "points": 2,
+     "topic": "g",
+     "answerSource": "claude",
+     "confidence": "high",
+     "choices": [
+      "When the land surface above collapses or sinks into the cavities",
+      "When the wind blows away the soil and rock",
+      "When the surrounding land is lifted above the sinkhole",
+      "When a river stops flowing and leaves a depression"
+     ],
+     "answer": 0,
+     "explanation": "Sinkholes form when the surface subsides or collapses into cavities dissolved in the underlying soluble rock."
+    },
+    {
+     "id": "q35",
+     "num": "35",
+     "type": "mc",
+     "prompt": "The hydraulic gradient can be thought of as the",
+     "points": 2,
+     "topic": "g",
+     "answerSource": "claude",
+     "confidence": "high",
+     "choices": [
+      "Depth of the water table",
+      "The slope of the water table",
+      "The length of the water table",
+      "The permeability of the water table"
+     ],
+     "answer": 1,
+     "explanation": "Hydraulic gradient = change in head / distance, i.e., the slope of the water table (or potentiometric surface)."
+    },
+    {
+     "id": "q36",
+     "num": "36",
+     "type": "mc",
+     "prompt": "Leakance describes",
+     "points": 2,
+     "topic": "g",
+     "answerSource": "claude",
+     "confidence": "medium",
+     "choices": [
+      "Infiltration of water deep underground",
+      "The movement of water in confined aquifers to the ocean",
+      "The exchange of water between lakes and groundwater",
+      "The exchange of water between confined and unconfined aquifers"
+     ],
+     "answer": 3,
+     "explanation": "Leakance (K'/b' of a confining layer) quantifies vertical leakage through an aquitard between aquifers, such as an unconfined aquifer and the confined aquifer below it."
+    },
+    {
+     "id": "q37",
+     "num": "37",
+     "type": "mc",
+     "prompt": "Which type of valley is characterised by steep sides that curve at the base of the valley wall?",
+     "points": 2,
+     "topic": "e",
+     "answerSource": "claude",
+     "confidence": "high",
+     "choices": [
+      "V-Shaped Valley",
+      "Glacial Troughs",
+      "Flat-Floored Valley",
+      "S-Shaped Valley"
+     ],
+     "answer": 1,
+     "explanation": "Glacial troughs are U-shaped: steep walls that curve smoothly into a broad floor."
+    },
+    {
+     "id": "q38",
+     "num": "38",
+     "type": "mc",
+     "prompt": "Which of the following has coarser and denser particles that stay on the bed of the stream but later move because of saltation?",
+     "points": 2,
+     "topic": "d",
+     "answerSource": "claude",
+     "confidence": "high",
+     "choices": [
+      "Dissolved Load",
+      "Bed Load",
+      "Suspended Load",
+      "None of the above"
+     ],
+     "answer": 1,
+     "explanation": "Bed load is the coarse, dense material moved along the bed by rolling, sliding and saltation."
+    },
+    {
+     "id": "q39",
+     "num": "39",
+     "type": "free",
+     "prompt": "What is the degree of turbulence determined by?",
+     "points": 5,
+     "topic": "f",
+     "answerSource": "claude",
+     "confidence": "medium",
+     "rubric": [
+      {
+       "text": "Names the Reynolds number as the measure of turbulence (Re > ~2000 turbulent, < ~500 laminar in open channels)",
+       "pts": 2
+      },
+      {
+       "text": "Increases with flow velocity",
+       "pts": 1
+      },
+      {
+       "text": "Increases with depth/hydraulic radius (characteristic length)",
+       "pts": 1
+      },
+      {
+       "text": "Decreases with fluid viscosity (also affected by channel roughness/obstacles)",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Turbulence is governed by the Reynolds number, Re = V·R/ν (velocity × depth or hydraulic radius ÷ kinematic viscosity). Faster, deeper flow and lower viscosity (warmer water) give higher Re and more turbulence. Bed/bank roughness and obstacles also add turbulence. Nearly all natural streams are turbulent.",
+     "explanation": "The Reynolds number compares inertial to viscous forces; high values mean turbulent flow."
+    },
+    {
+     "id": "q40",
+     "num": "40",
+     "type": "free",
+     "prompt": "What are the two initial stages of formation of caves (2.5 pts each)?",
+     "points": 5,
+     "topic": "g",
+     "answerSource": "claude",
+     "confidence": "low",
+     "rubric": [
+      {
+       "text": "Stage 1: Below the water table (phreatic zone), slightly acidic groundwater (carbonic acid from CO₂) dissolves limestone along joints, fractures and bedding planes, enlarging them into water-filled passages (inception/enlargement)",
+       "pts": 2.5
+      },
+      {
+       "text": "Stage 2: The water table drops (stream downcutting/uplift), the passages drain and become air-filled; in the vadose zone dripping water then deposits speleothems (stalactites, stalagmites)",
+       "pts": 2.5
+      }
+     ],
+     "modelAnswer": "1) Dissolution stage: CO₂-charged groundwater (carbonic acid) moving through joints and bedding planes in limestone below the water table dissolves the rock, widening cracks into a network of water-filled passages. 2) Draining stage: as nearby streams downcut and the water table falls, the passages are drained and filled with air; water seeping in from above now degasses CO₂ and deposits calcite as speleothems.",
+     "explanation": "Caves are dissolved out in the phreatic zone first and are later exposed when the water table falls."
+    }
+   ]
+  },
+  {
+   "title": "Matching - Terms and definitions",
+   "context": "Match the term with the definition: A. Gradient, B. Base level, C. Dynamic equilibrium, D. Nick points, E. Waterfalls, F. Stream capture, G. Deltas, H. Fans",
+   "questions": [
+    {
+     "id": "q41",
+     "num": "41",
+     "type": "mc",
+     "prompt": "___ wetlands that form as rivers empty their water and sediment into another body of water.",
+     "points": 1,
+     "topic": "e",
+     "answerSource": "claude",
+     "confidence": "high",
+     "choices": [
+      "Gradient",
+      "Base level",
+      "Dynamic equilibrium",
+      "Nick points",
+      "Waterfalls",
+      "Stream capture",
+      "Deltas",
+      "Fans"
+     ],
+     "answer": 6,
+     "explanation": "Deltas form where a river enters a standing body of water and deposits sediment, often creating wetland."
+    },
+    {
+     "id": "q42",
+     "num": "42",
+     "type": "mc",
+     "prompt": "___ a measure of how steeply it (a stream) loses height.",
+     "points": 1,
+     "topic": "e",
+     "answerSource": "claude",
+     "confidence": "high",
+     "choices": [
+      "Gradient",
+      "Base level",
+      "Dynamic equilibrium",
+      "Nick points",
+      "Waterfalls",
+      "Stream capture",
+      "Deltas",
+      "Fans"
+     ],
+     "answer": 0,
+     "explanation": "Gradient is the vertical drop per unit horizontal distance."
+    },
+    {
+     "id": "q43",
+     "num": "43",
+     "type": "mc",
+     "prompt": "___ part of a river or channel where there is a sharp change in channel slope.",
+     "points": 1,
+     "topic": "e",
+     "answerSource": "claude",
+     "confidence": "high",
+     "choices": [
+      "Gradient",
+      "Base level",
+      "Dynamic equilibrium",
+      "Nick points",
+      "Waterfalls",
+      "Stream capture",
+      "Deltas",
+      "Fans"
+     ],
+     "answer": 3,
+     "explanation": "A knickpoint (nick point) is an abrupt steepening in the long profile."
+    },
+    {
+     "id": "q44",
+     "num": "44",
+     "type": "mc",
+     "prompt": "___ a point in a river where water flows over a steep drop that is close to or directly vertical.",
+     "points": 1,
+     "topic": "e",
+     "answerSource": "claude",
+     "confidence": "high",
+     "choices": [
+      "Gradient",
+      "Base level",
+      "Dynamic equilibrium",
+      "Nick points",
+      "Waterfalls",
+      "Stream capture",
+      "Deltas",
+      "Fans"
+     ],
+     "answer": 4,
+     "explanation": "A waterfall is a near-vertical drop in the channel."
+    },
+    {
+     "id": "q45",
+     "num": "45",
+     "type": "mc",
+     "prompt": "___ when the net effect of the flowing water is neither erosion of the bed nor deposition of sediment.",
+     "points": 1,
+     "topic": "e",
+     "answerSource": "claude",
+     "confidence": "high",
+     "choices": [
+      "Gradient",
+      "Base level",
+      "Dynamic equilibrium",
+      "Nick points",
+      "Waterfalls",
+      "Stream capture",
+      "Deltas",
+      "Fans"
+     ],
+     "answer": 2,
+     "explanation": "Dynamic equilibrium (a graded condition) means erosion and deposition are balanced."
+    },
+    {
+     "id": "q46",
+     "num": "46",
+     "type": "mc",
+     "prompt": "___ the imaginary horizontal level or surface to which sub-aerial erosion proceeds.",
+     "points": 1,
+     "topic": "e",
+     "answerSource": "claude",
+     "confidence": "high",
+     "choices": [
+      "Gradient",
+      "Base level",
+      "Dynamic equilibrium",
+      "Nick points",
+      "Waterfalls",
+      "Stream capture",
+      "Deltas",
+      "Fans"
+     ],
+     "answer": 1,
+     "explanation": "Base level is the lowest level to which a stream can erode, ultimately sea level."
+    },
+    {
+     "id": "q47",
+     "num": "47",
+     "type": "mc",
+     "prompt": "___ a triangle-shaped deposit of gravel, sand, and even smaller pieces of sediment, such as silt.",
+     "points": 1,
+     "topic": "e",
+     "answerSource": "claude",
+     "confidence": "high",
+     "choices": [
+      "Gradient",
+      "Base level",
+      "Dynamic equilibrium",
+      "Nick points",
+      "Waterfalls",
+      "Stream capture",
+      "Deltas",
+      "Fans"
+     ],
+     "answer": 7,
+     "explanation": "This is National Geographic's definition of an alluvial fan."
+    },
+    {
+     "id": "q48",
+     "num": "48",
+     "type": "mc",
+     "prompt": "___ when an actively eroding low level stream encroaches on the drainage of a nearby stream flowing at a higher level and diverts part of the water of the higher stream.",
+     "points": 1,
+     "topic": "e",
+     "answerSource": "claude",
+     "confidence": "high",
+     "choices": [
+      "Gradient",
+      "Base level",
+      "Dynamic equilibrium",
+      "Nick points",
+      "Waterfalls",
+      "Stream capture",
+      "Deltas",
+      "Fans"
+     ],
+     "answer": 5,
+     "explanation": "Stream capture (piracy) occurs when headward erosion of one stream diverts another stream's flow."
+    }
+   ]
+  },
+  {
+   "title": "Map and calculation",
+   "questions": [
+    {
+     "id": "q49",
+     "num": "49",
+     "type": "short",
+     "prompt": "Which direction does Big Meadow (Creek) flow?",
+     "points": 5,
+     "topic": "k",
+     "answerSource": "claude",
+     "confidence": "medium",
+     "accept": [
+      "south",
+      "southeast",
+      "south-southeast",
+      "s",
+      "se",
+      "southward"
+     ],
+     "explanation": "Big Meadow Creek heads on the south flank of the Palouse Range near Moscow Mountain and runs toward the bottom (south/slightly southeast) of the map, away from the high ground. Contours V upstream (north) where they cross it.",
+     "figures": [
+      {
+       "page": 7,
+       "box": [
+        0.11,
+        0.55,
+        0.6,
+        0.825
+       ]
+      }
+     ]
+    },
+    {
+     "id": "q50",
+     "num": "50",
+     "type": "numeric",
+     "prompt": "Calculate how much water flows through a stream on average in L/hour, if 100. cm of rainfall each year for a watershed of 100. m². Assume runoff is 50% of rainfall.",
+     "points": 5,
+     "topic": "a",
+     "answerSource": "claude",
+     "confidence": "high",
+     "value": 5.71,
+     "tol": 0.15,
+     "unit": "L/hour",
+     "explanation": "Rain volume = 1.00 m × 100 m² = 100 m³/yr; runoff = 50% = 50 m³/yr = 50,000 L/yr. Divide by 8,760 h/yr: 50,000 / 8,760 ≈ 5.71 L/hour."
+    }
+   ]
+  }
+ ]
+}

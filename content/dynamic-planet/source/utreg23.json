@@ -1,0 +1,1131 @@
+{
+ "id": "utreg23",
+ "title": "UT Regional 2023",
+ "tournament": "UT Regional (Austin, TX)",
+ "year": 2023,
+ "division": "B/C",
+ "timeLimit": 50,
+ "officialKey": false,
+ "notes": "This file is the class copy only, with no answer key, so every answer was worked out independently. Q4-6 (stream-order labeling) are skipped because the river diagrams were on a separate answer sheet that isn't in the file. Q51 is Division C only.",
+ "skipped": [
+  {
+   "num": "4",
+   "reason": "Stream-order labeling of river A on a separate answer sheet that is not included in the file"
+  },
+  {
+   "num": "5",
+   "reason": "Strahler labeling of river B on a separate answer sheet that is not included in the file"
+  },
+  {
+   "num": "6",
+   "reason": "Shreve labeling of river C on a separate answer sheet that is not included in the file"
+  }
+ ],
+ "sections": [
+  {
+   "title": "Stream Drainage Systems",
+   "questions": [
+    {
+     "id": "q1",
+     "num": "1",
+     "type": "mc",
+     "prompt": "Which of these is a Strahler 12th order stream?",
+     "points": 2,
+     "topic": "c",
+     "answerSource": "claude",
+     "confidence": "high",
+     "choices": [
+      "Nile",
+      "Mississippi",
+      "Amazon",
+      "Yangtze"
+     ],
+     "answer": 2,
+     "explanation": "The Amazon is usually cited as the only 12th-order river (Strahler); the Mississippi is about 10th order."
+    },
+    {
+     "id": "q2",
+     "num": "2",
+     "type": "mc",
+     "prompt": "What is the most common drainage pattern?",
+     "points": 2,
+     "topic": "c",
+     "answerSource": "claude",
+     "confidence": "high",
+     "choices": [
+      "Dendritic",
+      "Radial",
+      "Trellis",
+      "Rectangular"
+     ],
+     "answer": 0,
+     "explanation": "Dendritic (tree-like) drainage forms on uniform rock with no structural control, which is the most widespread situation."
+    },
+    {
+     "id": "q3",
+     "num": "3",
+     "type": "mc",
+     "prompt": "What percent of water is found within lakes, streams, groundwater, and the river?",
+     "points": 2,
+     "topic": "a",
+     "answerSource": "claude",
+     "confidence": "low",
+     "choices": [
+      "5%",
+      "2%",
+      "7%",
+      "10%"
+     ],
+     "answer": 1,
+     "explanation": "Of all Earth's water, groundwater is about 1.7% and lakes and rivers add only ~0.01%, for about 2% in total. (About 97% is ocean and ~1.7% is ice.) The question is vaguely worded."
+    },
+    {
+     "id": "q7",
+     "num": "7",
+     "type": "free",
+     "prompt": "Describe how the dendritic drainage pattern forms.",
+     "points": 3,
+     "topic": "c",
+     "answerSource": "claude",
+     "confidence": "high",
+     "rubric": [
+      {
+       "text": "Forms on rock/sediment of uniform resistance (e.g., flat-lying sedimentary rock, granite) with no strong structural control",
+       "pts": 1.5
+      },
+      {
+       "text": "Tributaries erode headward randomly and join larger streams at acute (V-shaped) angles, producing a branching tree-like/leaf-vein network",
+       "pts": 1.5
+      }
+     ],
+     "modelAnswer": "Dendritic drainage develops where the underlying rock or sediment is uniformly resistant (e.g., horizontal sedimentary layers or massive igneous rock) with no faults, joints or folds to guide flow. Streams follow the regional slope and erode headward in random directions, and tributaries join larger streams at acute angles, building a branching, tree-like network.",
+     "explanation": "With no geologic control, streams branch randomly downslope, like tree branches."
+    },
+    {
+     "id": "q8",
+     "num": "8",
+     "type": "free",
+     "prompt": "Describe how the trellis drainage pattern forms.",
+     "points": 3,
+     "topic": "c",
+     "answerSource": "claude",
+     "confidence": "high",
+     "rubric": [
+      {
+       "text": "Forms on folded/tilted alternating resistant and weak rock layers (ridge-and-valley topography)",
+       "pts": 1.5
+      },
+      {
+       "text": "Main (subsequent) streams follow the weak-rock valleys parallel to ridges; short tributaries flow down ridge flanks and join at nearly right angles",
+       "pts": 1.5
+      }
+     ],
+     "modelAnswer": "Trellis drainage forms in folded or tilted sedimentary rock where resistant layers (ridges) alternate with weak layers (valleys). Long main streams erode along the parallel belts of weak rock, and short tributaries run down the ridge sides to join them at nearly right angles, producing a garden-trellis pattern (e.g., the Appalachian Valley and Ridge).",
+     "explanation": "Differential erosion of alternating strong and weak folded layers controls where the streams run."
+    }
+   ]
+  },
+  {
+   "title": "River Sediment",
+   "questions": [
+    {
+     "id": "q9",
+     "num": "9",
+     "type": "mc",
+     "prompt": "Which of the following characteristics would give the fastest settling sediment?",
+     "points": 2,
+     "topic": "d",
+     "answerSource": "claude",
+     "confidence": "high",
+     "choices": [
+      "Flat, Dense",
+      "Spherical, Dense",
+      "Flat, Less Dense",
+      "Spherical, Less Dense"
+     ],
+     "answer": 1,
+     "explanation": "Settling velocity increases with particle density and is greatest for compact spherical shapes, which have the least drag per unit mass."
+    },
+    {
+     "id": "q10",
+     "num": "10",
+     "type": "mc",
+     "prompt": "What does it mean when a trunk stream is in balance?",
+     "points": 2,
+     "topic": "e",
+     "answerSource": "claude",
+     "confidence": "high",
+     "choices": [
+      "The trunk has the same amount of tributaries on both sides",
+      "The rate of erosion equals the rate of deposition",
+      "The rate of water inflow is the same as outflow",
+      "The trunk has symmetrical depth on both sides"
+     ],
+     "answer": 1,
+     "explanation": "A graded (balanced) stream is in equilibrium: it carries its load with no net erosion or deposition."
+    },
+    {
+     "id": "q11",
+     "num": "11",
+     "type": "mc",
+     "prompt": "If a stream's velocity increases by two (doubles), by what factor does its competence increase?",
+     "points": 2,
+     "topic": "d",
+     "answerSource": "claude",
+     "confidence": "medium",
+     "choices": [
+      "1",
+      "2",
+      "4",
+      "8"
+     ],
+     "answer": 2,
+     "explanation": "Textbooks (e.g., Tarbuck) state that competence increases roughly as the square of velocity, so doubling velocity gives about 4×. (By the 'sixth-power law', the maximum particle mass increases 64×, but that is not offered.)"
+    },
+    {
+     "id": "q12",
+     "num": "12",
+     "type": "mc",
+     "prompt": "What two factors control the type and amount of material carried in suspension?",
+     "points": 2,
+     "topic": "d",
+     "answerSource": "claude",
+     "confidence": "high",
+     "choices": [
+      "Water Velocity, Settling Velocity",
+      "Discharge Rate, River Width",
+      "Water pH, Water Temperature",
+      "Water Capacity, Water Depth"
+     ],
+     "answer": 0,
+     "explanation": "Suspension depends on the flow's velocity/turbulence and on each grain's settling velocity."
+    },
+    {
+     "id": "q13",
+     "num": "13",
+     "type": "mc",
+     "prompt": "Which of the following loads is least affected by the stream velocity?",
+     "points": 2,
+     "topic": "d",
+     "answerSource": "claude",
+     "confidence": "high",
+     "choices": [
+      "Suspended load",
+      "Dissolved Load",
+      "Bedload",
+      "None of the above"
+     ],
+     "answer": 1,
+     "explanation": "Dissolved ions stay in solution regardless of flow speed; the amount depends on water chemistry and rock type, not velocity."
+    },
+    {
+     "id": "q14",
+     "num": "14",
+     "type": "free",
+     "prompt": "How does a pothole form in a river?",
+     "points": 3,
+     "topic": "d",
+     "answerSource": "claude",
+     "confidence": "high",
+     "rubric": [
+      {
+       "text": "Forms in bedrock channels where turbulent eddies/vortices swirl water in one spot",
+       "pts": 1
+      },
+      {
+       "text": "Pebbles/sand caught in the eddy act as tools that grind (abrasion/corrasion) the rock",
+       "pts": 1
+      },
+      {
+       "text": "The swirling abrasion drills a circular depression that deepens and widens over time",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Potholes form in bedrock stream beds where turbulent flow creates whirlpool-like eddies. Pebbles and sand trapped in the eddy are spun around and grind (abrade) the rock, drilling a smooth, cylindrical hole that deepens and widens over time.",
+     "explanation": "Potholes are carved by abrasion from sediment spun in fixed eddies."
+    },
+    {
+     "id": "q15",
+     "num": "15",
+     "type": "free",
+     "prompt": "Describe what the dissolved load is:",
+     "points": 3,
+     "topic": "d",
+     "answerSource": "claude",
+     "confidence": "high",
+     "rubric": [
+      {
+       "text": "Material carried in solution as ions (e.g., Ca²⁺, HCO₃⁻, Na⁺, Cl⁻)",
+       "pts": 1
+      },
+      {
+       "text": "Comes mainly from chemical weathering of rock and groundwater inflow",
+       "pts": 1
+      },
+      {
+       "text": "Invisible and largely independent of velocity; stays in water until precipitation/evaporation",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "The dissolved load is material carried in solution as ions such as calcium, bicarbonate, sodium and chloride. It comes mostly from groundwater that has chemically weathered rock. It is invisible and is carried regardless of how fast the water flows.",
+     "explanation": "Dissolved load is chemically weathered material carried as ions."
+    },
+    {
+     "id": "q16",
+     "num": "16",
+     "type": "free",
+     "prompt": "Describe what the suspended load is:",
+     "points": 3,
+     "topic": "d",
+     "answerSource": "claude",
+     "confidence": "high",
+     "rubric": [
+      {
+       "text": "Fine particles (mainly clay and silt, some fine sand)",
+       "pts": 1
+      },
+      {
+       "text": "Held up within the water column by turbulence/upward eddies",
+       "pts": 1
+      },
+      {
+       "text": "Makes water muddy/turbid; usually the largest part of a river's load and increases with velocity/discharge",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "The suspended load is fine sediment (clay, silt and some fine sand) kept within the water column by turbulent eddies. It makes rivers look muddy, usually makes up most of a river's load, and grows dramatically during floods.",
+     "explanation": "Turbulence keeps fine grains suspended above the bed."
+    },
+    {
+     "id": "q17",
+     "num": "17",
+     "type": "free",
+     "prompt": "Describe the process of saltation in the bedload.",
+     "points": 3,
+     "topic": "d",
+     "answerSource": "claude",
+     "confidence": "high",
+     "rubric": [
+      {
+       "text": "Grains (sand/small gravel) are lifted off the bed by flow (lift/turbulence)",
+       "pts": 1
+      },
+      {
+       "text": "They travel in short hops/jumps along curved paths downstream",
+       "pts": 1
+      },
+      {
+       "text": "They fall back and hit the bed, dislodging other grains, then repeat",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "In saltation, sand and small pebbles are lifted briefly off the bed by the flow, carried a short distance in a curved hop, and fall back. The impact can knock other grains loose, so the bed load moves downstream in a series of jumps.",
+     "explanation": "Saltation is the hopping mode of bed-load transport, between rolling and full suspension."
+    },
+    {
+     "id": "q18",
+     "num": "18",
+     "type": "free",
+     "prompt": "When does the Dissolved load leave the water (aka stop being transported)?",
+     "points": 2,
+     "topic": "d",
+     "answerSource": "claude",
+     "confidence": "high",
+     "rubric": [
+      {
+       "text": "When chemical conditions change so minerals precipitate out (e.g., saturation from evaporation, temperature or pH change, CO₂ loss)",
+       "pts": 1
+      },
+      {
+       "text": "Or when the water reaches a lake/ocean or evaporates (e.g., forming evaporites, travertine)",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Dissolved load leaves the water only through chemical change: when the water becomes supersaturated (by evaporation, a temperature or pH change, or CO₂ degassing), so minerals precipitate (e.g., travertine, evaporites). Otherwise it is carried all the way to a lake or the ocean. Slowing the flow does not make it drop out.",
+     "explanation": "Velocity does not control dissolved load; precipitation/evaporation does."
+    },
+    {
+     "id": "q19",
+     "num": "19",
+     "type": "free",
+     "prompt": "When does the Suspended load leave the water (aka stop being transported)?",
+     "points": 2,
+     "topic": "d",
+     "answerSource": "claude",
+     "confidence": "high",
+     "rubric": [
+      {
+       "text": "When velocity/turbulence decreases (e.g., entering a lake, ocean or floodplain, flood waters receding)",
+       "pts": 1
+      },
+      {
+       "text": "So particles settle out according to their settling velocity (larger grains first; clay last, possibly helped by flocculation)",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Suspended load settles out when the flow slows and turbulence can no longer support the particles: when a river enters a lake or the sea, spreads over a floodplain, or as a flood recedes. Grains then settle at their settling velocities, coarse first and fine clays last.",
+     "explanation": "Deposition of suspended sediment follows a drop in velocity/turbulence."
+    },
+    {
+     "id": "q20",
+     "num": "20",
+     "type": "free",
+     "prompt": "What is the difference between competence and capacity?",
+     "points": 3,
+     "topic": "d",
+     "answerSource": "claude",
+     "confidence": "high",
+     "rubric": [
+      {
+       "text": "Competence = the largest/maximum particle size a stream can transport",
+       "pts": 1
+      },
+      {
+       "text": "Capacity = the maximum total amount (quantity) of sediment a stream can carry",
+       "pts": 1
+      },
+      {
+       "text": "Competence depends mainly on velocity; capacity depends mainly on discharge (and velocity)",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Competence is the largest particle size a stream can move, which is controlled mainly by velocity (roughly ∝ v²). Capacity is the maximum total load the stream can carry, which depends mainly on discharge. Both increase during floods.",
+     "explanation": "One measures biggest grain, the other total amount."
+    }
+   ]
+  },
+  {
+   "title": "Stream Channels and Measurement",
+   "questions": [
+    {
+     "id": "q21",
+     "num": "21",
+     "type": "mc",
+     "prompt": "Where is the maximum velocity in the above meandering stream?",
+     "points": 2,
+     "topic": "d",
+     "answerSource": "claude",
+     "confidence": "medium",
+     "choices": [
+      "X",
+      "Y",
+      "Z"
+     ],
+     "answer": 1,
+     "explanation": "At a bend the fastest flow (thalweg) swings toward the outer bank. In the diagram Y lies on the outer (concave, cut-bank) side of the bend and X on the inner point-bar side.",
+     "figures": [
+      {
+       "page": 5,
+       "imgs": [
+        "p5i1"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "q22",
+     "num": "22",
+     "type": "mc",
+     "prompt": "Where is the deepest point in a meandering stream?",
+     "points": 2,
+     "topic": "d",
+     "answerSource": "claude",
+     "confidence": "medium",
+     "choices": [
+      "X",
+      "Y",
+      "Z"
+     ],
+     "answer": 1,
+     "explanation": "The fast flow on the outside of the bend scours a pool, so the deepest point is at the outer bank (Y), not in the middle.",
+     "figures": [
+      {
+       "page": 5,
+       "imgs": [
+        "p5i1"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "q23",
+     "num": "23",
+     "type": "mc",
+     "prompt": "What's it called when erosion cuts through between two meanders and isolates a smaller bend?",
+     "points": 2,
+     "topic": "e",
+     "answerSource": "claude",
+     "confidence": "high",
+     "choices": [
+      "Oxbow Lake",
+      "Orphan Lake",
+      "Fluvial Lake",
+      "Tarn"
+     ],
+     "answer": 0,
+     "explanation": "A neck or chute cutoff abandons the meander loop, which becomes a crescent-shaped oxbow lake."
+    },
+    {
+     "id": "q24",
+     "num": "24",
+     "type": "mc",
+     "prompt": "What is one benefit of ADCP over normal current meters?",
+     "points": 2,
+     "topic": "k",
+     "answerSource": "claude",
+     "confidence": "high",
+     "choices": [
+      "ADCP is cheaper than normal current meters",
+      "ADCP creates profiles for the majority of the cross section instead of just at point locations",
+      "ADCP is less intrusive to the wildlife",
+      "ADCP allows for measurement of river under an ice cover"
+     ],
+     "answer": 1,
+     "explanation": "An Acoustic Doppler Current Profiler measures velocity in many depth cells across the whole section (a profile), rather than at individual points like a mechanical meter."
+    },
+    {
+     "id": "q25",
+     "num": "25",
+     "type": "mc",
+     "prompt": "What is shown in the image above?",
+     "points": 2,
+     "topic": "k",
+     "answerSource": "claude",
+     "confidence": "medium",
+     "choices": [
+      "Pygmy meter",
+      "Vortex Meter",
+      "Flow Probe",
+      "Current Meter"
+     ],
+     "answer": 3,
+     "explanation": "The cup-wheel rotor with a large tail vane is a Price AA (vertical-axis) current meter. The pygmy meter is a smaller version with no tailpiece.",
+     "figures": [
+      {
+       "page": 6,
+       "imgs": [
+        "p6i1"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "q26",
+     "num": "26",
+     "type": "free",
+     "prompt": "Why are braided channels wider and shallower than meandering streams?",
+     "points": 3,
+     "topic": "d",
+     "answerSource": "claude",
+     "confidence": "high",
+     "rubric": [
+      {
+       "text": "Braided streams carry a very high (coarse) bed load relative to discharge / more sediment than the flow can move",
+       "pts": 1
+      },
+      {
+       "text": "Sediment is deposited as mid-channel bars, splitting flow into multiple threads",
+       "pts": 1
+      },
+      {
+       "text": "Banks are easily eroded (non-cohesive, little vegetation), so flow spreads laterally - wide and shallow instead of deep single channel",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Braided rivers carry a large, coarse bed load that exceeds what the flow can move, so they deposit bars in mid-channel. The flow splits around the bars and attacks weak, sparsely vegetated, non-cohesive banks, so the channel widens rather than deepens. Meandering rivers carry finer, mostly suspended load and have cohesive, vegetated banks, which keeps them in a single, narrower, deeper channel.",
+     "explanation": "Excess coarse sediment and erodible banks spread braided flow out sideways."
+    },
+    {
+     "id": "q27",
+     "num": "27",
+     "type": "free",
+     "prompt": "What about the environment determines whether a stream will meander or be braided?",
+     "points": 3,
+     "topic": "d",
+     "answerSource": "claude",
+     "confidence": "high",
+     "rubric": [
+      {
+       "text": "Sediment supply/type: high coarse bed load -> braided; finer, mostly suspended load -> meandering",
+       "pts": 1
+      },
+      {
+       "text": "Gradient and discharge variability: steeper slopes, flashy/variable discharge (e.g., glacial meltwater, arid) -> braided; gentle slopes, steady flow -> meandering",
+       "pts": 1
+      },
+      {
+       "text": "Bank strength/vegetation: weak non-cohesive banks with little vegetation -> braided; cohesive, vegetated banks -> meandering",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Braided streams develop where sediment supply is high and coarse, gradients are relatively steep, discharge fluctuates widely (glacial outwash, arid regions), and banks are easily eroded with little vegetation. Meandering streams form on gentle gradients with steadier discharge, finer (suspended) loads, and cohesive, vegetated banks.",
+     "explanation": "Sediment load, slope, discharge variability and bank cohesion decide channel pattern."
+    },
+    {
+     "id": "q28",
+     "num": "28",
+     "type": "free",
+     "prompt": "How does an Acoustic Doppler Current Profiler measure the velocity of water?",
+     "points": 3,
+     "topic": "k",
+     "answerSource": "claude",
+     "confidence": "high",
+     "rubric": [
+      {
+       "text": "Transmits pulses of sound (acoustic pings) of known frequency into the water",
+       "pts": 1
+      },
+      {
+       "text": "Sound reflects (backscatters) off suspended particles moving with the water",
+       "pts": 1
+      },
+      {
+       "text": "Measures the Doppler frequency shift of the echo, which is proportional to particle/water velocity; time of return gives depth cells -> velocity profile",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "An ADCP sends pulses of sound at a known frequency into the water. The sound reflects off suspended sediment and plankton that move with the current. The frequency of the returning echo is Doppler-shifted in proportion to the particles' velocity, and the return time tells which depth cell the echo came from, so it builds a velocity profile.",
+     "explanation": "Velocity is computed from the Doppler shift of sound echoed by particles in the water."
+    },
+    {
+     "id": "q29",
+     "num": "29",
+     "type": "numeric",
+     "prompt": "Assume you have a river flowing with a velocity of 15 m/s. This river is in the shape of a semicircle with a radius of 3 meters. Calculate the discharge of this river.",
+     "points": 3,
+     "topic": "f",
+     "answerSource": "claude",
+     "confidence": "high",
+     "value": 212.1,
+     "tol": 4,
+     "unit": "m³/s",
+     "explanation": "A = πr²/2 = π(3)²/2 = 14.14 m²; Q = vA = 15 × 14.14 ≈ 212 m³/s."
+    },
+    {
+     "id": "q30",
+     "num": "30",
+     "type": "free",
+     "prompt": "Why does a river flow the quickest near the center of the stream?",
+     "points": 3,
+     "topic": "f",
+     "answerSource": "claude",
+     "confidence": "high",
+     "rubric": [
+      {
+       "text": "Friction (drag) with the bed and banks slows water near the edges/bottom",
+       "pts": 1.5
+      },
+      {
+       "text": "The center (and just below the surface) is farthest from these boundaries, so it has the least frictional resistance and flows fastest",
+       "pts": 1.5
+      }
+     ],
+     "modelAnswer": "Water touching the bed and banks is slowed by friction, and this drag is passed inward through the flow. Water in the middle of the channel, just below the surface, is farthest from all the boundaries, so it meets the least resistance and moves fastest. Air friction at the surface slightly slows the very top layer.",
+     "explanation": "Boundary friction produces a velocity gradient with the maximum away from the walls."
+    }
+   ]
+  },
+  {
+   "title": "Groundwater",
+   "questions": [
+    {
+     "id": "q31",
+     "num": "31",
+     "type": "mc",
+     "prompt": "Which of the following has the greatest porosity?",
+     "points": 2,
+     "topic": "g",
+     "answerSource": "claude",
+     "confidence": "high",
+     "choices": [
+      "Gravel",
+      "Clay",
+      "Sand",
+      "Igneous Rocks"
+     ],
+     "answer": 1,
+     "explanation": "Clay has very high porosity (~35-50%+, up to 70%) because its flat, tiny grains pack loosely, even though its permeability is very low."
+    },
+    {
+     "id": "q32",
+     "num": "32",
+     "type": "mc",
+     "prompt": "Which of the following would be best for an aquitard?",
+     "points": 2,
+     "topic": "g",
+     "answerSource": "claude",
+     "confidence": "high",
+     "choices": [
+      "Gravel",
+      "Clay",
+      "Sand",
+      "Igneous Rocks"
+     ],
+     "answer": 1,
+     "explanation": "An aquitard needs low permeability; clay's tiny, poorly connected pores transmit water very slowly."
+    },
+    {
+     "id": "q33",
+     "num": "33",
+     "type": "free",
+     "prompt": "How can a highly porous rock have poor permeability?",
+     "points": 3,
+     "topic": "g",
+     "answerSource": "claude",
+     "confidence": "high",
+     "rubric": [
+      {
+       "text": "Pores are very small (e.g., clay/shale), so capillary/surface tension and friction hold water and resist flow",
+       "pts": 1.5
+      },
+      {
+       "text": "Pores are poorly connected/isolated (e.g., vesicular pumice), so water can't move through even though there is lots of void space",
+       "pts": 1.5
+      }
+     ],
+     "modelAnswer": "Porosity is only the amount of void space; permeability requires that the pores be large enough and interconnected. In clay or shale the pores are so tiny that water is held by surface tension and molecular attraction, so it barely flows. In rocks like pumice the pores are isolated vesicles that don't connect. Either way, porosity is high but permeability is low.",
+     "explanation": "Permeability depends on pore size and connectivity, not just total pore volume."
+    },
+    {
+     "id": "q34",
+     "num": "34",
+     "type": "free",
+     "prompt": "How do drawdown and cones of depression lead to the depletion of nearby wells?",
+     "points": 3,
+     "topic": "g",
+     "answerSource": "claude",
+     "confidence": "high",
+     "rubric": [
+      {
+       "text": "Pumping lowers the water table around a well (drawdown), forming a cone-shaped depression",
+       "pts": 1
+      },
+      {
+       "text": "The cone spreads outward with heavy pumping, and cones from neighboring wells can overlap",
+       "pts": 1
+      },
+      {
+       "text": "Water levels at nearby (especially shallow) wells drop below their intake, so they yield less or go dry",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Pumping a well draws water out faster than it can flow in, lowering the water table around the well (drawdown) in a cone of depression. With heavy or long-term pumping the cone widens and deepens, and overlapping cones from several wells lower the water table regionally. Nearby wells, especially shallow ones, then sit above the lowered water table and yield less or go dry.",
+     "explanation": "Overlapping cones of depression lower the regional water table below shallow wells."
+    },
+    {
+     "id": "q35",
+     "num": "35",
+     "type": "free",
+     "prompt": "In sedimentary rocks, most porosity is provided by space between the individual grains. However, how is porosity provided in more tightly interlocked rock types such as igneous and metamorphic rocks?",
+     "points": 3,
+     "topic": "g",
+     "answerSource": "claude",
+     "confidence": "high",
+     "rubric": [
+      {
+       "text": "Through fractures/joints/cracks (secondary porosity)",
+       "pts": 1.5
+      },
+      {
+       "text": "Also faults, weathering, vesicles (gas bubbles in volcanic rock) or dissolution openings",
+       "pts": 1.5
+      }
+     ],
+     "modelAnswer": "Crystalline igneous and metamorphic rocks have almost no primary pore space, so their porosity is secondary: water is stored in fractures, joints and faults, in zones of weathering, and (in volcanic rocks) in vesicles and lava tubes.",
+     "explanation": "Secondary porosity (fractures) dominates in crystalline rock."
+    },
+    {
+     "id": "q36",
+     "num": "36",
+     "type": "free",
+     "prompt": "When considering the path of groundwater underground, explain how water can sometimes turn upwards and travel against the force of gravity?",
+     "points": 3,
+     "topic": "g",
+     "answerSource": "claude",
+     "confidence": "high",
+     "rubric": [
+      {
+       "text": "Groundwater flows from high to low hydraulic head (pressure + elevation), not simply downhill",
+       "pts": 1
+      },
+      {
+       "text": "Water beneath high recharge areas is under pressure from the weight of overlying water",
+       "pts": 1
+      },
+      {
+       "text": "Near discharge areas (streams, lakes, springs) head is lower, so flow paths curve upward toward them (also artesian/confined pressure)",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Groundwater moves from areas of higher hydraulic head to lower head, where head combines elevation and pressure. Under recharge areas (hills) the water table is high and the water below is pressurized by the weight of water above. Discharge zones such as streams, lakes and springs have lower head, so flow lines curve downward and then upward to emerge there. Confined (artesian) aquifers can push water upward the same way.",
+     "explanation": "Pressure (head) differences, not just gravity, drive groundwater flow."
+    },
+    {
+     "id": "q37",
+     "num": "37",
+     "type": "free",
+     "prompt": "Why are urban areas more susceptible to flash floods than more natural areas?",
+     "points": 3,
+     "topic": "j",
+     "answerSource": "claude",
+     "confidence": "high",
+     "rubric": [
+      {
+       "text": "Impervious surfaces (pavement, roofs) prevent infiltration, so more rainfall becomes runoff",
+       "pts": 1
+      },
+      {
+       "text": "Storm drains/gutters/channelized streams deliver runoff to streams very quickly (shorter lag time)",
+       "pts": 1
+      },
+      {
+       "text": "Result: higher, sharper peak discharge; also less vegetation/wetland storage to slow water",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Urban areas are covered by impervious surfaces (roads, parking lots, roofs), so little rain infiltrates and most becomes runoff. Gutters, storm sewers and straightened channels carry that runoff to streams very quickly. Lag time is shortened and peak discharge is much higher, so streams rise suddenly in a flash flood. Removing vegetation and wetlands also removes natural storage.",
+     "explanation": "Impervious cover and efficient drainage produce flashy, high-peak hydrographs."
+    },
+    {
+     "id": "q38",
+     "num": "38",
+     "type": "free",
+     "prompt": "Usually, a well must be below the water table in order to contain water; however, this is not the case for artesian wells. Why is this?",
+     "points": 3,
+     "topic": "g",
+     "answerSource": "claude",
+     "confidence": "high",
+     "rubric": [
+      {
+       "text": "Artesian wells tap a confined aquifer sandwiched between impermeable layers (aquicludes/aquitards)",
+       "pts": 1
+      },
+      {
+       "text": "The aquifer is recharged at a higher elevation, so the water is under pressure (potentiometric surface above the aquifer top)",
+       "pts": 1
+      },
+      {
+       "text": "This pressure pushes water up the well above the aquifer, even to the surface (flowing artesian) without pumping",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "An artesian well taps a confined aquifer trapped between impermeable layers and recharged at a higher elevation. The water in the aquifer is under hydrostatic pressure, so its potentiometric surface lies above the top of the aquifer. When a well pierces the confining layer, the pressure forces water up the well to the potentiometric level, and to the surface if that level is above ground (a flowing artesian well). No local water table is needed.",
+     "explanation": "Confining pressure from higher recharge raises water above the aquifer."
+    }
+   ]
+  },
+  {
+   "title": "Lakes and Karst Topography",
+   "questions": [
+    {
+     "id": "q39",
+     "num": "39",
+     "type": "mc",
+     "prompt": "Which of the following is not a common rock type found in karst topographies?",
+     "points": 2,
+     "topic": "g",
+     "answerSource": "claude",
+     "confidence": "high",
+     "choices": [
+      "Limestone",
+      "Dolomite",
+      "Gypsum",
+      "Quartz"
+     ],
+     "answer": 3,
+     "explanation": "Karst forms on soluble rocks: limestone, dolomite, gypsum and salt. Quartz is nearly insoluble."
+    },
+    {
+     "id": "q40",
+     "num": "40",
+     "type": "mc",
+     "prompt": "Which acid is most commonly the cause of karst topography?",
+     "points": 2,
+     "topic": "g",
+     "answerSource": "claude",
+     "confidence": "high",
+     "choices": [
+      "Sulfuric Acid",
+      "Carbonic Acid",
+      "Hydrochloric Acid",
+      "Nitric Acid"
+     ],
+     "answer": 1,
+     "explanation": "Rain and soil water absorb CO₂ to form weak carbonic acid (H₂CO₃), which dissolves limestone. Sulfuric-acid karst exists but is rare."
+    },
+    {
+     "id": "q41",
+     "num": "41",
+     "type": "free",
+     "prompt": "Why might water from wells in karst topography be unsafe to drink from?",
+     "points": 3,
+     "topic": "g",
+     "answerSource": "claude",
+     "confidence": "high",
+     "rubric": [
+      {
+       "text": "Water moves rapidly through open conduits, fractures and sinkholes",
+       "pts": 1
+      },
+      {
+       "text": "Little or no filtration by soil/sediment, so surface contaminants (sewage, fertilizer, pesticides, bacteria) reach the aquifer quickly",
+       "pts": 1
+      },
+      {
+       "text": "Sinkholes/sinking streams act as direct pathways, so contamination spreads fast and unpredictably to wells",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "In karst, surface water enters the aquifer directly through sinkholes, sinking streams and fractures, then moves rapidly through open conduits. Water is barely filtered by soil or sediment, so bacteria, sewage, fertilizer, pesticides and spills can reach wells within hours to days and spread unpredictably.",
+     "explanation": "Rapid conduit flow means almost no natural filtration in karst aquifers."
+    },
+    {
+     "id": "q42",
+     "num": "42",
+     "type": "free",
+     "prompt": "How do speleothems form within cave systems?",
+     "points": 3,
+     "topic": "g",
+     "answerSource": "claude",
+     "confidence": "high",
+     "rubric": [
+      {
+       "text": "Water percolating through limestone dissolves CaCO₃ (carrying Ca²⁺ and HCO₃⁻, high CO₂)",
+       "pts": 1
+      },
+      {
+       "text": "When it enters the air-filled cave, CO₂ degasses (and some evaporation occurs), so the water becomes supersaturated",
+       "pts": 1
+      },
+      {
+       "text": "Calcite precipitates, building stalactites, stalagmites, flowstone, etc. over time",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Rainwater picks up CO₂ in the soil and dissolves calcite as it seeps through limestone. When the drip water enters an air-filled cave with lower CO₂, it degasses CO₂ (and evaporates a little), becomes supersaturated in calcium carbonate, and deposits calcite. Layer by layer this builds stalactites, stalagmites, columns and flowstone.",
+     "explanation": "CO₂ degassing reverses the dissolution reaction and precipitates calcite."
+    },
+    {
+     "id": "q43",
+     "num": "43",
+     "type": "mc",
+     "prompt": "In which season is the epilimnion most distinct?",
+     "points": 2,
+     "topic": "h",
+     "answerSource": "claude",
+     "confidence": "high",
+     "choices": [
+      "Summer",
+      "Spring",
+      "Fall",
+      "Winter"
+     ],
+     "answer": 0,
+     "explanation": "In summer surface warming creates a warm, well-defined epilimnion above a strong thermocline."
+    },
+    {
+     "id": "q44",
+     "num": "44",
+     "type": "mc",
+     "prompt": "When lakes are heavily stratified, which resource is the hypolimnion most limited in?",
+     "points": 2,
+     "topic": "h",
+     "answerSource": "claude",
+     "confidence": "high",
+     "choices": [
+      "Phosphorus",
+      "Nitrogen",
+      "Oxygen",
+      "Carbon"
+     ],
+     "answer": 2,
+     "explanation": "The hypolimnion is cut off from the atmosphere and from photosynthesis while decomposition consumes oxygen, so dissolved oxygen becomes depleted."
+    },
+    {
+     "id": "q45",
+     "num": "45",
+     "type": "free",
+     "prompt": "Briefly describe how a kettle lake forms.",
+     "points": 3,
+     "topic": "h",
+     "answerSource": "claude",
+     "confidence": "high",
+     "rubric": [
+      {
+       "text": "A block of glacial ice breaks off/is left behind by a retreating glacier",
+       "pts": 1
+      },
+      {
+       "text": "The block is buried or partly buried by outwash/till",
+       "pts": 1
+      },
+      {
+       "text": "The ice melts, the sediment collapses into a depression (kettle) that fills with water (groundwater/precipitation)",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "As a glacier retreats, large blocks of stagnant ice break off and are buried or surrounded by outwash and till. When the ice block later melts, the overlying sediment collapses, leaving a depression (kettle) that fills with groundwater or rain to form a kettle lake.",
+     "explanation": "Kettles are collapse depressions left by buried, melted ice blocks."
+    },
+    {
+     "id": "q46",
+     "num": "46",
+     "type": "free",
+     "prompt": "Tectonic motion may lead to the creation of a depression in the land called a graben. Describe how this graben may then become a lake.",
+     "points": 3,
+     "topic": "h",
+     "answerSource": "claude",
+     "confidence": "high",
+     "rubric": [
+      {
+       "text": "A graben is a block of crust that drops down between two (normal) faults during extension/rifting",
+       "pts": 1
+      },
+      {
+       "text": "This creates a low, enclosed elongated basin",
+       "pts": 1
+      },
+      {
+       "text": "Water from streams, runoff, groundwater and rain collects in the basin faster than it drains/evaporates, forming a (deep, elongated) tectonic lake, e.g., Lake Baikal, Lake Tanganyika",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "When the crust is stretched, a block drops down between two parallel normal faults, forming a graben: a long, deep, enclosed trough. Streams, runoff, groundwater and precipitation drain into the low basin, and if inflow exceeds outflow and evaporation the trough fills to form a long, deep rift lake such as Lake Baikal or Lake Tanganyika.",
+     "explanation": "Fault-bounded subsidence creates a closed basin that fills with water."
+    },
+    {
+     "id": "q47",
+     "num": "47",
+     "type": "free",
+     "prompt": "How can glacial moraines create lakes?",
+     "points": 3,
+     "topic": "h",
+     "answerSource": "claude",
+     "confidence": "high",
+     "rubric": [
+      {
+       "text": "Moraines are ridges of unsorted till deposited at a glacier's end or sides",
+       "pts": 1
+      },
+      {
+       "text": "A terminal/recessional moraine can act as a natural dam across a valley",
+       "pts": 1
+      },
+      {
+       "text": "Meltwater/river water is impounded behind the moraine (or fills depressions in hummocky moraine), forming a moraine-dammed lake (e.g., Finger Lakes partly)",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Moraines are ridges of till left at a glacier's front (terminal/recessional) or sides. When a glacier retreats, a moraine can block a valley like a dam, and meltwater and stream water pond behind it to form a moraine-dammed lake. Hummocky ground moraine can also hold water in small depressions.",
+     "explanation": "Till ridges act as natural dams that impound meltwater."
+    }
+   ]
+  },
+  {
+   "title": "Land Use Changes",
+   "questions": [
+    {
+     "id": "q48",
+     "num": "48",
+     "type": "free",
+     "prompt": "Why do flood-control dams erode deltas and floodplains?",
+     "points": 3,
+     "topic": "j",
+     "answerSource": "claude",
+     "confidence": "high",
+     "rubric": [
+      {
+       "text": "The reservoir traps sediment behind the dam (sediment-starved, 'hungry water' released)",
+       "pts": 1
+      },
+      {
+       "text": "Floods that would deposit new sediment on floodplains/deltas are prevented",
+       "pts": 1
+      },
+      {
+       "text": "Without sediment replenishment, erosion (by currents/waves, compaction/subsidence) exceeds deposition, so floodplains and deltas erode/shrink (e.g., Nile, Mississippi deltas)",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Dams trap most of a river's sediment in the reservoir, so the water released downstream is sediment-starved ('hungry water') and erodes the channel. Flood control also stops the overbank floods that normally deposit fresh sediment on floodplains and deltas. With no new sediment, waves, currents, compaction and subsidence remove land faster than it is replaced, so deltas and floodplains erode (e.g., the Nile below Aswan, the Mississippi delta).",
+     "explanation": "Dams cut off the sediment supply that builds deltas and floodplains."
+    },
+    {
+     "id": "q49",
+     "num": "49",
+     "type": "free",
+     "prompt": "Why does dam effectiveness decrease over time?",
+     "points": 3,
+     "topic": "j",
+     "answerSource": "claude",
+     "confidence": "high",
+     "rubric": [
+      {
+       "text": "Reservoirs fill with trapped sediment (siltation/sedimentation)",
+       "pts": 1.5
+      },
+      {
+       "text": "This reduces storage capacity, so the dam can hold back less flood water (and less water supply/hydropower); also aging/maintenance",
+       "pts": 1.5
+      }
+     ],
+     "modelAnswer": "The reservoir behind a dam gradually fills with sediment that the river can no longer carry downstream. As sediment accumulates, the storage volume shrinks, so the dam can hold back less floodwater and store less water for supply and power. Aging structures also need costly maintenance.",
+     "explanation": "Reservoir sedimentation steadily reduces storage capacity."
+    },
+    {
+     "id": "q50",
+     "num": "50",
+     "type": "free",
+     "prompt": "How do artificial cutoffs reduce flood damage?",
+     "points": 3,
+     "topic": "j",
+     "answerSource": "claude",
+     "confidence": "high",
+     "rubric": [
+      {
+       "text": "Engineers cut across the necks of meanders, straightening and shortening the channel",
+       "pts": 1
+      },
+      {
+       "text": "Shorter path increases the gradient and flow velocity",
+       "pts": 1
+      },
+      {
+       "text": "Floodwater moves downstream faster, lowering flood stage/peak height locally so less overbank flooding (though it may increase flooding/erosion downstream)",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Artificial cutoffs straighten a river by cutting across meander necks. Shortening the channel steepens its gradient, so water flows faster and drains downstream more quickly, lowering flood stages in that reach (e.g., Mississippi cutoffs in the 1930s-40s). The faster flow can increase erosion and flooding farther downstream.",
+     "explanation": "Straightening steepens the gradient and speeds water out of the reach."
+    }
+   ]
+  },
+  {
+   "title": "DIV C ONLY",
+   "questions": [
+    {
+     "id": "q51",
+     "num": "51",
+     "type": "numeric",
+     "prompt": "Calculate the specific flow rate (specific discharge) of the above water system. The distance between A and B is 9 kilometers. A is at a height of +1000 meters and B is at a height of +200 meters. The hydraulic conductivity is 12.5 meter/day.",
+     "points": 5,
+     "topic": "g",
+     "answerSource": "claude",
+     "confidence": "high",
+     "value": 1.11,
+     "tol": 0.03,
+     "unit": "m/day",
+     "explanation": "Darcy: q = K·Δh/L = 12.5 m/day × (1000 − 200) m / 9000 m = 12.5 × 0.0889 ≈ 1.11 m/day (≈1.29 × 10⁻⁵ m/s).",
+     "figures": [
+      {
+       "page": 9,
+       "imgs": [
+        "p9i1"
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

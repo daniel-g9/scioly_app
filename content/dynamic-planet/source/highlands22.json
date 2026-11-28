@@ -1,0 +1,1269 @@
+{
+ "id": "highlands22",
+ "title": "Highlands Invitational 2022",
+ "tournament": "Highlands Virtual Invitational",
+ "year": 2022,
+ "division": "C",
+ "timeLimit": 50,
+ "officialKey": true,
+ "notes": "Scilympiad answer key. The test used a separate online Image Key that is not in the file, so the 19 image-based questions (50 pts) are skipped. Q22 key answer corrected; Q33 is ambiguous (see note in the question).",
+ "skipped": [
+  {
+   "num": "1",
+   "reason": "Requires the external Image Key (Google Drive link), which is not included in the file (image 1a, water cycle)"
+  },
+  {
+   "num": "2",
+   "reason": "Requires the external Image Key (Google Drive link), which is not included in the file (18-pt water-cycle diagram labels A-R)"
+  },
+  {
+   "num": "3",
+   "reason": "Requires the external Image Key (Google Drive link), which is not included in the file (drainage pattern image 3a)"
+  },
+  {
+   "num": "4",
+   "reason": "Requires the external Image Key (Google Drive link), which is not included in the file (drainage pattern image 3b)"
+  },
+  {
+   "num": "5",
+   "reason": "Requires the external Image Key (Google Drive link), which is not included in the file (drainage pattern image 3c)"
+  },
+  {
+   "num": "6",
+   "reason": "Requires the external Image Key (Google Drive link), which is not included in the file (drainage pattern image 3d)"
+  },
+  {
+   "num": "8",
+   "reason": "Requires the external Image Key (Google Drive link), which is not included in the file (drainage pattern image 3e)"
+  },
+  {
+   "num": "9",
+   "reason": "Requires the external Image Key (Google Drive link), which is not included in the file (drainage pattern image 3f)"
+  },
+  {
+   "num": "10",
+   "reason": "Requires the external Image Key (Google Drive link), which is not included in the file (drainage pattern image 3g)"
+  },
+  {
+   "num": "11",
+   "reason": "Requires the external Image Key (Google Drive link), which is not included in the file (drainage pattern image 3h)"
+  },
+  {
+   "num": "12",
+   "reason": "Requires the external Image Key (Google Drive link), which is not included in the file (drainage pattern image 3i)"
+  },
+  {
+   "num": "13",
+   "reason": "Requires the external Image Key (Google Drive link), which is not included in the file (12-pt meander feature labels, image 4a)"
+  },
+  {
+   "num": "34",
+   "reason": "Requires the external Image Key (Google Drive link), which is not included in the file (image 18a hydrograph lines)"
+  },
+  {
+   "num": "37",
+   "reason": "Requires the external Image Key (Google Drive link), which is not included in the file (image 21a landform)"
+  },
+  {
+   "num": "41",
+   "reason": "Requires the external Image Key (Google Drive link), which is not included in the file (image 23a topographic symbol)"
+  },
+  {
+   "num": "42",
+   "reason": "Requires the external Image Key (Google Drive link), which is not included in the file (image 24a topographic symbol)"
+  },
+  {
+   "num": "43",
+   "reason": "Requires the external Image Key (Google Drive link), which is not included in the file (image 25a topographic symbol)"
+  },
+  {
+   "num": "44",
+   "reason": "Requires the external Image Key (Google Drive link), which is not included in the file (image 26a topographic symbol)"
+  },
+  {
+   "num": "45",
+   "reason": "Requires the external Image Key (Google Drive link), which is not included in the file (image 27a landform)"
+  }
+ ],
+ "sections": [
+  {
+   "title": "Dynamic Planet C",
+   "questions": [
+    {
+     "id": "q7",
+     "num": "7",
+     "type": "short",
+     "prompt": "Image 3d on the (missing) image key shows a RADIAL drainage pattern. What geologic feature is this drainage/stream pattern normally found at?",
+     "points": 1,
+     "topic": "c",
+     "answerSource": "key",
+     "accept": [
+      "volcano",
+      "volcanoes",
+      "cone-shaped mountain",
+      "dome",
+      "isolated hill",
+      "volcanic cone"
+     ],
+     "explanation": "Radial drainage flows outward in all directions from a central high point such as a volcanic cone or structural dome."
+    },
+    {
+     "id": "q14",
+     "num": "14",
+     "type": "free",
+     "prompt": "Describe the process of the formation of a meandering stream.",
+     "points": 4,
+     "topic": "e",
+     "answerSource": "key",
+     "rubric": [
+      {
+       "text": "Flow is fastest on the outside of a bend, eroding the outer bank (cut bank)",
+       "pts": 1
+      },
+      {
+       "text": "Flow is slower on the inside of the bend, depositing sediment as a point bar",
+       "pts": 1
+      },
+      {
+       "text": "Lateral erosion and deposition make bends migrate and grow more sinuous/elongated over time (a small irregularity or obstacle deflects flow and starts the process; helical flow)",
+       "pts": 1
+      },
+      {
+       "text": "Over long time scales this lateral migration widens the valley floor into a broad floodplain (and can cut off loops as oxbow lakes)",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "A stream that starts in a narrow V-shaped valley begins to erode laterally once its gradient is low. Any small irregularity deflects the flow toward one bank. Water moves fastest on the outside of a bend, eroding the cut bank, and slows on the inside, where sediment is deposited as a point bar; helical flow carries sediment from the outer to the inner bank. Through this erosion and deposition the bends become more pronounced, elongated and sinuous with time and migrate across the valley, building a broad, flat floodplain; eventually meander necks are cut through, leaving oxbow lakes.",
+     "explanation": "Meanders grow because erosion on the cut bank and deposition on the point bar shift the channel sideways."
+    },
+    {
+     "id": "q15",
+     "num": "15",
+     "type": "free",
+     "prompt": "Define Porosity",
+     "points": 1,
+     "topic": "g",
+     "answerSource": "key",
+     "rubric": [
+      {
+       "text": "The percentage/fraction of a rock or sediment's total volume that is open (pore) space: pore volume / total volume",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Porosity is the proportion of the total volume of a rock or sediment that consists of open space (pores and fractures): n = V(voids) / V(total).",
+     "explanation": "The key's answer was 'the total volume of open space'; porosity is properly expressed as a fraction or percentage of total volume."
+    },
+    {
+     "id": "q16",
+     "num": "16",
+     "type": "free",
+     "prompt": "Define Permeability",
+     "points": 1,
+     "topic": "g",
+     "answerSource": "key",
+     "rubric": [
+      {
+       "text": "The ability (ease) of a material to transmit water/fluid, which depends on how well its pores are interconnected",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Permeability is the capacity of a rock or sediment to transmit a fluid - the ease with which water flows through it, controlled by the size and interconnectedness of its pores.",
+     "explanation": "Porous material is only permeable if its pores are connected."
+    },
+    {
+     "id": "q17",
+     "num": "17",
+     "type": "free",
+     "prompt": "Referring back to the definition you answered for permeability, what increases the permeability of a waterway (i.e. of the material water flows through)?",
+     "points": 1,
+     "topic": "g",
+     "answerSource": "key",
+     "rubric": [
+      {
+       "text": "Larger, well-connected pores/openings that give large, straight (less tortuous) flow paths - e.g. coarse, well-sorted grains or fractures",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Permeability increases when pores are larger and better connected so water can follow large, straight (less tortuous) flow paths - e.g. coarse, well-sorted, rounded grains, or open fractures and solution channels.",
+     "explanation": "The key's answer was 'large and straight flow' paths."
+    },
+    {
+     "id": "q18",
+     "num": "18",
+     "type": "free",
+     "prompt": "Define Aquifers",
+     "points": 1,
+     "topic": "g",
+     "answerSource": "key",
+     "rubric": [
+      {
+       "text": "Porous and permeable rock or sediment that stores and freely transmits (yields) usable quantities of groundwater",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "An aquifer is a body of porous and permeable rock or sediment that stores groundwater and transmits it freely enough to yield useful quantities to wells and springs.",
+     "explanation": "Sand, gravel, sandstone and fractured/cavernous limestone make good aquifers."
+    },
+    {
+     "id": "q19",
+     "num": "19",
+     "type": "mc",
+     "prompt": "Do aquifers have high or low porosity and permeability?",
+     "points": 1,
+     "topic": "g",
+     "answerSource": "key",
+     "choices": [
+      "High",
+      "Low"
+     ],
+     "answer": 0,
+     "explanation": "Aquifers must both store (porosity) and transmit (permeability) water, so both are high."
+    },
+    {
+     "id": "q20",
+     "num": "20",
+     "type": "free",
+     "prompt": "Define Aquitards",
+     "points": 1,
+     "topic": "g",
+     "answerSource": "key",
+     "rubric": [
+      {
+       "text": "Layers of low permeability that hinder/slow (but may not completely prevent) groundwater movement",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "An aquitard is a layer of low-permeability material (such as clay, silt or shale) that hinders or retards groundwater movement between aquifers; it may transmit water only very slowly.",
+     "explanation": "Aquitards confine aquifers; truly impermeable layers are aquicludes."
+    },
+    {
+     "id": "q21",
+     "num": "21",
+     "type": "mc",
+     "prompt": "Do aquitards have low or high porosity and permeability?",
+     "points": 1,
+     "topic": "g",
+     "answerSource": "key",
+     "choices": [
+      "High",
+      "Low"
+     ],
+     "answer": 1,
+     "explanation": "Per the key: low. Their defining property is LOW permeability; note that clay aquitards can actually have high porosity, but their tiny pores transmit water very poorly."
+    },
+    {
+     "id": "q22",
+     "num": "22",
+     "type": "free",
+     "prompt": "Define Sinuosity",
+     "points": 1,
+     "topic": "d",
+     "answerSource": "corrected",
+     "rubric": [
+      {
+       "text": "The ratio of the channel (stream) length to the straight-line (valley) length between two points - a measure of how much a channel curves/meanders",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Sinuosity is the ratio of a stream's channel length to the straight-line (or valley) distance between the same two points; a straight channel has a sinuosity of 1, and meandering channels exceed about 1.5.",
+     "explanation": "The key's answer, 'the ability to curve or bend easily and flexibly', is not the hydrologic definition; sinuosity is a length ratio measuring how winding a channel is.",
+     "confidence": "high"
+    },
+    {
+     "id": "q23",
+     "num": "23",
+     "type": "free",
+     "prompt": "What are the differences between Permanent and Ephemeral Streams?",
+     "points": 2,
+     "topic": "f",
+     "answerSource": "key",
+     "rubric": [
+      {
+       "text": "Permanent (perennial) streams flow all year; they are usually gaining streams with the channel at or below the water table, in humid climates with sufficient rainfall/low evaporation",
+       "pts": 1
+      },
+      {
+       "text": "Ephemeral streams do not flow all year - only briefly after rain/flash floods; their channels lie above the water table (losing streams), typical of arid/semi-arid climates with low rainfall and high evaporation",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Permanent (perennial) streams flow all year. Their channels are at or below the water table, so they receive groundwater (gaining streams) and are typical of humid or temperate climates with sufficient rainfall and lower evaporation; discharge varies seasonally. Ephemeral streams do not flow all year; their channels lie above the water table (losing streams), they occur in arid or semi-arid climates with low rainfall and high evaporation, and they flow mostly during rare flash floods.",
+     "explanation": "The key difference is the position of the channel relative to the water table, which controls whether baseflow is available."
+    },
+    {
+     "id": "q24",
+     "num": "24",
+     "type": "free",
+     "prompt": "What is stream discharge and what is the formula for it?",
+     "points": 2,
+     "topic": "f",
+     "answerSource": "key",
+     "rubric": [
+      {
+       "text": "Discharge is the volume of water flowing past a point in a stream channel per unit time (e.g. m³/s)",
+       "pts": 1
+      },
+      {
+       "text": "Q = A × V (cross-sectional area × average velocity)",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Discharge is the volume of water flowing through a stream channel per unit time. Q = A × V, where A is the cross-sectional area of the channel (width × average depth) and V is the average velocity.",
+     "explanation": "The key writes it as D = Ac × Va (discharge = cross-sectional area × average velocity)."
+    },
+    {
+     "id": "q25",
+     "num": "25",
+     "type": "free",
+     "prompt": "Rivers are one of the reasons for shaping the Earth's surface. It does this through Erosion, sediment transport and deposition. What is the dissolved load, suspended load, and bed load?",
+     "points": 3,
+     "topic": "d",
+     "answerSource": "key",
+     "rubric": [
+      {
+       "text": "Dissolved load: ions in solution from chemical weathering of minerals",
+       "pts": 1
+      },
+      {
+       "text": "Suspended load: fine particles (silt and clay) held up within the flow by turbulence",
+       "pts": 1
+      },
+      {
+       "text": "Bed load: coarser particles (sand, gravel) that roll, slide or bounce (saltate) along the stream bed",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Dissolved load is ions in solution derived from chemical weathering of minerals. Suspended load is fine particles (mainly silt and clay) carried within the flow, kept up by turbulence. Bed load is coarser particles (sand, gravel, cobbles) that move along the stream bed by rolling, sliding (traction) and bouncing (saltation).",
+     "explanation": "Load type depends on particle size and flow turbulence."
+    },
+    {
+     "id": "q26",
+     "num": "26",
+     "type": "free",
+     "prompt": "What is stream capacity and what is it controlled by?",
+     "points": 2,
+     "topic": "d",
+     "answerSource": "key",
+     "rubric": [
+      {
+       "text": "Capacity is the maximum total amount (load) of sediment a stream can transport",
+       "pts": 1
+      },
+      {
+       "text": "It is controlled mainly by discharge (Q)",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Stream capacity is the maximum total quantity of sediment a stream can transport; it is controlled mainly by discharge (the greater the volume of flowing water, the greater the capacity).",
+     "explanation": "Capacity (total load) depends on discharge; competence (largest grain) depends on velocity."
+    },
+    {
+     "id": "q27",
+     "num": "27",
+     "type": "free",
+     "prompt": "What is stream competence?",
+     "points": 1,
+     "topic": "d",
+     "answerSource": "key",
+     "rubric": [
+      {
+       "text": "The maximum particle size a stream can transport, controlled mainly by velocity",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Competence is the largest (maximum size) particle a stream can transport; it is controlled mainly by flow velocity.",
+     "explanation": "Competence rises steeply with velocity, which is why floods can move boulders."
+    },
+    {
+     "id": "q28",
+     "num": "28",
+     "type": "free",
+     "prompt": "(Image 12a, a flood hydrograph, is on an image key that is not available.) What is the formula for discharge and how do you find it on a hydrograph?",
+     "points": 2,
+     "topic": "f",
+     "answerSource": "key",
+     "rubric": [
+      {
+       "text": "Discharge Q = volume / time (equivalently Q = A × V)",
+       "pts": 1
+      },
+      {
+       "text": "On a hydrograph, discharge is read on the y-axis against time; the area under the hydrograph curve gives the total volume of water passed",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Discharge Q = volume of water / time (equivalently cross-sectional area × velocity). On a hydrograph, discharge is plotted on the vertical axis against time; the area under the curve of a flood hydrograph represents the total volume of water that flowed past the gauge.",
+     "explanation": "The key: 'Q = Volume/Time; look at the area under the curve of a flood hydrograph - the total volume of water present.'"
+    },
+    {
+     "id": "q29",
+     "num": "29",
+     "type": "free",
+     "prompt": "What is meant by the term 'lag time'?",
+     "points": 1,
+     "topic": "f",
+     "answerSource": "key",
+     "rubric": [
+      {
+       "text": "The time difference between peak rainfall (height of the storm) and peak discharge (highest flow) of the river",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Lag time is the time between the peak of the rainfall (or center of mass of the storm) and the peak discharge of the river on a storm hydrograph.",
+     "explanation": "Lag time reflects how long rainwater takes to reach the channel."
+    },
+    {
+     "id": "q30",
+     "num": "30",
+     "type": "free",
+     "prompt": "What effect does urbanization have on a hydrograph?",
+     "points": 1,
+     "topic": "j",
+     "answerSource": "key",
+     "rubric": [
+      {
+       "text": "Impermeable surfaces and storm drains increase and speed runoff, giving a steeper rising limb, higher peak discharge and a shorter lag time",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Urbanization creates impermeable surfaces and storm drains, so less water infiltrates and runoff reaches the stream faster: the hydrograph has a steeper rising limb, a higher (flashier) peak discharge and a shorter lag time.",
+     "explanation": "Less infiltration also reduces baseflow between storms."
+    },
+    {
+     "id": "q31",
+     "num": "31",
+     "type": "free",
+     "prompt": "What does a 'rising limb' on a hydrograph indicate?",
+     "points": 1,
+     "topic": "f",
+     "answerSource": "key",
+     "rubric": [
+      {
+       "text": "How quickly discharge (river level) increases after a storm as runoff reaches the channel",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "The rising limb shows the increase in discharge (how quickly the river level rises) after rainfall as runoff reaches the channel; a steep rising limb means a rapid response.",
+     "explanation": "The rising limb runs from the start of the storm response to peak discharge."
+    },
+    {
+     "id": "q32",
+     "num": "32",
+     "type": "free",
+     "prompt": "What is a recurrence interval?",
+     "points": 1,
+     "topic": "f",
+     "answerSource": "key",
+     "rubric": [
+      {
+       "text": "The average (estimated) time between events of a given magnitude, e.g. floods equal to or greater than a certain discharge; RI = (n + 1)/m",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "A recurrence interval (return period) is the average or estimated average time between events of a given magnitude, such as floods of a certain discharge, calculated from the record as RI = (n + 1)/m. Its inverse is the annual exceedance probability.",
+     "explanation": "A 100-year flood has a 1% chance of being equaled or exceeded in any given year."
+    },
+    {
+     "id": "q33",
+     "num": "33",
+     "type": "numeric",
+     "prompt": "If a 100 year flood occurs on the Mississippi river in 2010, what is the probability that a flood of the same magnitude will occur in 2022? [The key interprets this as the probability of at least one such flood in the 12 years from 2010 to 2022; give a decimal.]",
+     "points": 1,
+     "topic": "f",
+     "answerSource": "key",
+     "value": 0.114,
+     "tol": 0.003,
+     "explanation": "Annual probability p = 1/100 = 0.01, independent of past floods. Probability of at least one in n = 12 years = 1 - (1 - 0.01)¹² = 1 - 0.886 = 0.114. (For the single year 2022 alone, the probability would simply be 0.01.)"
+    },
+    {
+     "id": "q35",
+     "num": "35",
+     "type": "free",
+     "prompt": "What is percolation?",
+     "points": 1,
+     "topic": "a",
+     "answerSource": "key",
+     "rubric": [
+      {
+       "text": "The downward movement (flux) of water through the soil and unsaturated zone toward the water table",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Percolation is the flux of water within the soil - the downward movement of infiltrated water through the soil and unsaturated zone toward the water table.",
+     "explanation": "Infiltration is entry into the soil surface; percolation is the movement downward through it."
+    },
+    {
+     "id": "q36",
+     "num": "36",
+     "type": "mc",
+     "prompt": "Larger grains have ______ infiltration rate and _______ percolation rate?",
+     "points": 1,
+     "topic": "a",
+     "answerSource": "key",
+     "choices": [
+      "Lower/ lower",
+      "higher/lower",
+      "lower/higher",
+      "higher/higher"
+     ],
+     "answer": 3,
+     "explanation": "Coarse grains have large, connected pores, so water both enters (infiltrates) and moves through (percolates) quickly."
+    },
+    {
+     "id": "q38",
+     "num": "38",
+     "type": "free",
+     "prompt": "Define cave",
+     "points": 1,
+     "topic": "g",
+     "answerSource": "key",
+     "rubric": [
+      {
+       "text": "A natural open cavity/underground void in rock (large enough to enter), most formed by dissolution of limestone bedrock",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "A cave is a natural open cavity in rock, large enough for a person to enter; most are formed by dissolution of limestone bedrock by slightly acidic groundwater.",
+     "explanation": "Caves are characteristic features of karst."
+    },
+    {
+     "id": "q39",
+     "num": "39",
+     "type": "free",
+     "prompt": "Define Karst Landscape",
+     "points": 1,
+     "topic": "g",
+     "answerSource": "key",
+     "rubric": [
+      {
+       "text": "Landscape formed by dissolution of soluble bedrock (limestone/dolomite/gypsum), characterized by sinkholes, caves, springs and sinking streams with little surface drainage",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "A karst landscape is terrain formed by the dissolution of soluble bedrock, mainly limestone, characterized by sinkholes, caves, disappearing streams, springs and underground drainage.",
+     "explanation": "The key: karst landscapes are formed in areas of abundant limestone bedrock and caves."
+    },
+    {
+     "id": "q40",
+     "num": "40",
+     "type": "free",
+     "prompt": "Define speleothems",
+     "points": 1,
+     "topic": "g",
+     "answerSource": "key",
+     "rubric": [
+      {
+       "text": "Mineral deposits formed in a cave by precipitation from dripping/flowing water, e.g. stalactites, stalagmites, flowstone",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Speleothems are structures formed in a cave by the deposition of minerals (usually calcite) from water, e.g. stalactites, stalagmites, columns and flowstone.",
+     "explanation": "They form when CO₂ degasses from dripping water, causing calcite to precipitate."
+    },
+    {
+     "id": "q46",
+     "num": "46",
+     "type": "free",
+     "prompt": "What is the difference between cover subsidence and cover collapse?",
+     "points": 2,
+     "topic": "g",
+     "answerSource": "key",
+     "rubric": [
+      {
+       "text": "Cover-subsidence sinkholes: permeable, sandy cover sediments gradually sift/ravel down into openings in the limestone, forming a slowly developing shallow bowl-shaped depression (years)",
+       "pts": 1
+      },
+      {
+       "text": "Cover-collapse sinkholes: cohesive, clay-rich overburden over limestone bridges a growing cavity until the roof suddenly collapses into a steep-sided sinkhole",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Cover-subsidence sinkholes form where the cover is permeable and sandy: grains gradually sift downward into dissolution openings, so the surface slowly subsides into a shallow bowl over years. Cover-collapse sinkholes form where the overburden contains cohesive clay over limestone: a soil cavity grows upward beneath the clay until the unsupported roof suddenly collapses, forming an abrupt, steep-sided sinkhole.",
+     "explanation": "The difference is gradual sagging of loose cover vs. sudden failure of a cohesive cover bridging a cavity."
+    },
+    {
+     "id": "q47",
+     "num": "47",
+     "type": "free",
+     "prompt": "What is the process for a cover collapse sinkhole?",
+     "points": 3,
+     "topic": "g",
+     "answerSource": "key",
+     "rubric": [
+      {
+       "text": "Sediments spall (fall) into a cavity in the underlying limestone",
+       "pts": 1
+      },
+      {
+       "text": "The cohesive (clay) cover sediments form a structural arch while the cavity migrates upward by progressive roof collapse",
+       "pts": 1
+      },
+      {
+       "text": "The cavity eventually breaches the ground surface, creating a sudden, dramatic steep-sided sinkhole",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Sediments spall into a cavity in the limestone. As spalling continues, the cohesive covering sediments form a structural arch. The cavity migrates upward by progressive roof collapse until the arch becomes too thin and the cavity breaches the ground surface, creating a sudden and dramatic sinkhole.",
+     "explanation": "Cover-collapse sinkholes are the most dangerous because they give little warning."
+    },
+    {
+     "id": "q48",
+     "num": "48",
+     "type": "free",
+     "prompt": "How are drainage basins formed?",
+     "points": 1,
+     "topic": "c",
+     "answerSource": "key",
+     "rubric": [
+      {
+       "text": "Water flowing downhill erodes channels that join into a stream network; the area drained by that network, bounded by divides (ridges/high ground), forms the basin",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "A drainage basin is formed by the action of water as it flows downhill and erodes streams and rivers; the network of channels drains an area bounded by topographic divides (ridges), and all runoff within that area flows to a common outlet.",
+     "explanation": "Basins are shaped by erosion of channels and the topography that separates neighboring networks."
+    },
+    {
+     "id": "q49",
+     "num": "49",
+     "type": "mc",
+     "prompt": "What percentage of glaciers and ice caps store all water on Earth?",
+     "points": 1,
+     "topic": "a",
+     "answerSource": "key",
+     "choices": [
+      "2%",
+      "3%",
+      "5%",
+      "10%"
+     ],
+     "answer": 0,
+     "explanation": "Ice caps, glaciers and permanent snow hold about 1.7-2% of all water on Earth (about 69% of fresh water)."
+    },
+    {
+     "id": "q50",
+     "num": "50",
+     "type": "mc",
+     "prompt": "Which of the following sediment types would have the greatest porosity to permeability ratio?",
+     "points": 1,
+     "topic": "g",
+     "answerSource": "key",
+     "choices": [
+      "Clay",
+      "Silt",
+      "Sand",
+      "Gravel",
+      "Cobble"
+     ],
+     "answer": 0,
+     "explanation": "Clay has the highest porosity (often 40-70%) but extremely low permeability because its pores are tiny, so its porosity:permeability ratio is greatest."
+    },
+    {
+     "id": "q51",
+     "num": "51",
+     "type": "free",
+     "prompt": "List all 21 types of lakes",
+     "points": 21,
+     "topic": "h",
+     "answerSource": "key",
+     "rubric": [
+      {
+       "text": "Cirque/tarn lakes",
+       "pts": 1
+      },
+      {
+       "text": "Glacial lakes",
+       "pts": 1
+      },
+      {
+       "text": "Rock hollow lakes",
+       "pts": 1
+      },
+      {
+       "text": "Volcanic lakes",
+       "pts": 1
+      },
+      {
+       "text": "Meteorite (impact crater) lakes",
+       "pts": 1
+      },
+      {
+       "text": "Solution lakes",
+       "pts": 1
+      },
+      {
+       "text": "Fluvial lakes",
+       "pts": 1
+      },
+      {
+       "text": "Oxbow lakes",
+       "pts": 1
+      },
+      {
+       "text": "Landslide lakes",
+       "pts": 1
+      },
+      {
+       "text": "Tectonic lakes",
+       "pts": 1
+      },
+      {
+       "text": "Aeolian lakes",
+       "pts": 1
+      },
+      {
+       "text": "Freshwater lakes",
+       "pts": 1
+      },
+      {
+       "text": "Organic/animal-made lakes (e.g. beaver ponds)",
+       "pts": 1
+      },
+      {
+       "text": "Barrier lakes",
+       "pts": 1
+      },
+      {
+       "text": "Saline lakes",
+       "pts": 1
+      },
+      {
+       "text": "Rift valley lakes",
+       "pts": 1
+      },
+      {
+       "text": "Karst lakes",
+       "pts": 1
+      },
+      {
+       "text": "Wind deflation lakes",
+       "pts": 1
+      },
+      {
+       "text": "Human-made/artificial lakes (reservoirs)",
+       "pts": 1
+      },
+      {
+       "text": "Temporary lakes",
+       "pts": 1
+      },
+      {
+       "text": "Permanent lakes",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "The key's 21 types: Cirque/tarn lakes; Glacial lakes; Rock hollow lakes; Volcanic lakes; Meteorite (impact crater) lakes; Solution lakes; Fluvial lakes; Oxbow lakes; Landslide lakes; Tectonic lakes; Aeolian lakes; Freshwater lakes; Organic/animal-made lakes (e.g. beaver ponds); Barrier lakes; Saline lakes; Rift valley lakes; Karst lakes; Wind deflation lakes; Human-made/artificial lakes (reservoirs); Temporary lakes; Permanent lakes.",
+     "explanation": "This list mixes lakes classified by origin (glacial, volcanic, tectonic, solution, fluvial, landslide, aeolian, organic, meteorite, artificial) with other categories (salinity, permanence). Give yourself 1 point per listed type you named."
+    },
+    {
+     "id": "q52",
+     "num": "52",
+     "type": "free",
+     "prompt": "What does Darcy's Law state?",
+     "points": 1,
+     "topic": "g",
+     "answerSource": "key",
+     "rubric": [
+      {
+       "text": "Flow rate through a porous medium is proportional to the hydraulic conductivity (permeability), the cross-sectional area and the hydraulic gradient: Q = -KA(dh/dl)",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Darcy's law states that the rate of fluid flow through a porous medium is proportional to the hydraulic gradient (head or pressure drop over distance), the cross-sectional area and the hydraulic conductivity: Q = -KA(dh/dl). In terms of intrinsic permeability, q = -(k/μ)(dP/dx) - flux equals the negative of permeability divided by viscosity times the pressure gradient.",
+     "explanation": "The negative sign shows flow goes from high head to low head."
+    },
+    {
+     "id": "q53",
+     "num": "53",
+     "type": "free",
+     "prompt": "What is the main difference between a braided stream channel and an anastomose channel?",
+     "points": 1,
+     "topic": "d",
+     "answerSource": "key",
+     "rubric": [
+      {
+       "text": "Braided channels constantly divide and rejoin around temporary, unvegetated sediment bars (unstable, high energy, coarse load); anastomosing channels are multiple stable channels separated by permanent vegetated islands/floodplain that do not readily divide and reconnect (low energy, cohesive banks)",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Both have multiple channels, but braided streams are high-energy, steep, coarse-load systems whose channels constantly divide and rejoin around temporary, unvegetated bars, while anastomosing rivers are low-gradient, low-energy systems of relatively stable, often sinuous channels separated by permanent vegetated islands with cohesive banks that do not easily divide or reconnect.",
+     "explanation": "The key: anastomose channels are like braided channels but do not divide or reconnect as easily."
+    },
+    {
+     "id": "q54",
+     "num": "54",
+     "type": "free",
+     "prompt": "Define potential evapotranspiration and describe at least three parameters that it depends on.",
+     "points": 4,
+     "topic": "a",
+     "answerSource": "key",
+     "rubric": [
+      {
+       "text": "Definition: the maximum amount of water that could be evaporated and transpired from a surface if water supply were unlimited, given the atmospheric conditions",
+       "pts": 1
+      },
+      {
+       "text": "Parameter 1 described, e.g. air temperature - warmer air increases evaporation",
+       "pts": 1
+      },
+      {
+       "text": "Parameter 2 described, e.g. solar radiation/insolation - supplies the energy for vaporization",
+       "pts": 1
+      },
+      {
+       "text": "Parameter 3 described, e.g. wind speed (removes moist air) or relative humidity/vapor pressure deficit (drier air increases ET)",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Potential evapotranspiration (PET) is the maximum amount of water vapor that could be evaporated and transpired from a vegetated surface if soil water were unlimited, given the atmospheric conditions. It depends on air temperature (warmer air increases evaporation), solar radiation/insolation (energy for vaporization), wind speed (carries away moist air), and relative humidity or vapor pressure deficit (drier air increases evaporation).",
+     "explanation": "Actual evapotranspiration is less than PET when soil water is limited."
+    },
+    {
+     "id": "q55",
+     "num": "55",
+     "type": "multi",
+     "prompt": "Which of the following are reasons for removing dams from rivers (mark all that are correct)?",
+     "points": 1,
+     "topic": "j",
+     "answerSource": "key",
+     "choices": [
+      "Allowing fish migration",
+      "Reduce flooding",
+      "Filling of the reservoir behind the dam with sediment",
+      "Reducing the effects of upstream land impacts on stream water quality"
+     ],
+     "answers": [
+      0,
+      2
+     ],
+     "explanation": "Dams are removed to restore fish passage and because reservoirs fill with sediment (making the dam useless or unsafe); dams reduce rather than cause flooding, and removal does not reduce upstream land-use impacts."
+    },
+    {
+     "id": "q56",
+     "num": "56",
+     "type": "mc",
+     "prompt": "True or False: Inflow of groundwater contaminated with agricultural chemicals to an estuary is an example of nonpoint pollution.",
+     "points": 1,
+     "topic": "j",
+     "answerSource": "key",
+     "choices": [
+      "True",
+      "False"
+     ],
+     "answer": 0,
+     "explanation": "Agricultural chemicals leach over large areas and arrive via diffuse groundwater discharge, so this is nonpoint pollution."
+    },
+    {
+     "id": "q57",
+     "num": "57",
+     "type": "free",
+     "prompt": "Define Pingo",
+     "points": 1,
+     "topic": "g",
+     "answerSource": "key",
+     "rubric": [
+      {
+       "text": "A mound/hill with a core of ice, formed in permafrost environments",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "A pingo is a dome-shaped hill with a core of ice that forms in permafrost regions when groundwater freezes and expands, pushing up the overlying sediment.",
+     "explanation": "Pingos are open-system (artesian groundwater) or closed-system (drained lake) types."
+    },
+    {
+     "id": "q58",
+     "num": "58",
+     "type": "free",
+     "prompt": "Define Permafrost:",
+     "points": 1,
+     "topic": "a",
+     "answerSource": "key",
+     "rubric": [
+      {
+       "text": "Ground (soil, sediment or rock) that remains permanently frozen - at or below 0 °C for at least two consecutive years",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Permafrost is ground (soil, sediment or rock) that remains at or below 0 °C for at least two consecutive years, i.e. permanently frozen ground.",
+     "explanation": "Above it lies the seasonally thawing active layer."
+    },
+    {
+     "id": "q59",
+     "num": "59",
+     "type": "mc",
+     "prompt": "What two processes are most likely to lead to a rise in the water table",
+     "points": 1,
+     "topic": "g",
+     "answerSource": "key",
+     "choices": [
+      "Erosion and evaporation",
+      "Infiltration and evaporation",
+      "Erosion and precipitation",
+      "Infiltration and precipitation"
+     ],
+     "answer": 3,
+     "explanation": "Precipitation that infiltrates and percolates down recharges the saturated zone, raising the water table."
+    },
+    {
+     "id": "q60",
+     "num": "60",
+     "type": "mc",
+     "prompt": "On a topographic map, the point of the \"V\" shapes in contour lines around rivers and streams point__________.",
+     "points": 1,
+     "topic": "k",
+     "answerSource": "key",
+     "choices": [
+      "Downstream",
+      "Toward the center",
+      "Toward the banks",
+      "Upstream"
+     ],
+     "answer": 3,
+     "explanation": "Contours bend upstream where they cross a valley (the 'rule of Vs'), so the V points uphill/upstream."
+    },
+    {
+     "id": "q61",
+     "num": "61",
+     "type": "free",
+     "prompt": "Name 4 types of waterfalls",
+     "points": 1.0,
+     "topic": "e",
+     "answerSource": "key",
+     "rubric": [
+      {
+       "text": "Waterfall type 1 (any of: punchbowl, plunge, multi-step, horsetail, frozen, fan, chute, cataract, cascade, block, segmented, tiered)",
+       "pts": 0.25
+      },
+      {
+       "text": "Waterfall type 2 (different, from the same list)",
+       "pts": 0.25
+      },
+      {
+       "text": "Waterfall type 3 (different)",
+       "pts": 0.25
+      },
+      {
+       "text": "Waterfall type 4 (different)",
+       "pts": 0.25
+      }
+     ],
+     "modelAnswer": "Plunge, horsetail, cascade, fan (others: punchbowl, multi-step, block, cataract, chute, segmented, tiered, frozen).",
+     "explanation": "Waterfalls are classified by how water descends and its contact with the rock."
+    },
+    {
+     "id": "q62a",
+     "num": "62a",
+     "type": "free",
+     "prompt": "Define Epilimnion",
+     "points": 1,
+     "topic": "h",
+     "answerSource": "key",
+     "rubric": [
+      {
+       "text": "The upper, warm, well-mixed layer of water in a thermally stratified lake",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "The epilimnion is the warm, less dense, well-mixed upper layer of a thermally stratified lake.",
+     "explanation": "It is mixed by wind and in contact with the atmosphere."
+    },
+    {
+     "id": "q62b",
+     "num": "62b",
+     "type": "free",
+     "prompt": "Define Hypolimnion",
+     "points": 1,
+     "topic": "h",
+     "answerSource": "key",
+     "rubric": [
+      {
+       "text": "The lower, colder, denser, relatively stagnant layer of water in a thermally stratified lake",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "The hypolimnion is the cold, dense, relatively stagnant bottom layer of a stratified lake, isolated from the atmosphere.",
+     "explanation": "Its oxygen can be depleted during stratification."
+    },
+    {
+     "id": "q63",
+     "num": "63",
+     "type": "short",
+     "prompt": "What separates the epilimnion from the hypolimnion?",
+     "points": 1,
+     "topic": "h",
+     "answerSource": "key",
+     "accept": [
+      "thermocline",
+      "metalimnion"
+     ],
+     "explanation": "The metalimnion, containing the thermocline (zone of rapid temperature change), separates the two layers."
+    },
+    {
+     "id": "q64",
+     "num": "64",
+     "type": "short",
+     "prompt": "Which lake zone is sometimes referred to as the \"lake's digestive system,\" as bacteria decompose organic matter in this area?",
+     "points": 1,
+     "topic": "h",
+     "answerSource": "key",
+     "accept": [
+      "benthic zone",
+      "benthic"
+     ],
+     "explanation": "The benthic zone (lake bottom sediments) is where bacteria decompose dead algae, plants and animal waste."
+    },
+    {
+     "id": "q65",
+     "num": "65",
+     "type": "short",
+     "prompt": "What term describes the average time that it takes to completely renew the water volume of a lake?",
+     "points": 1,
+     "topic": "h",
+     "answerSource": "key",
+     "accept": [
+      "flushing time",
+      "residence time",
+      "retention time",
+      "hydraulic residence time",
+      "renewal time"
+     ],
+     "explanation": "Flushing (residence/retention) time = lake volume ÷ outflow rate."
+    },
+    {
+     "id": "q66",
+     "num": "66",
+     "type": "mc",
+     "prompt": "Approximately how much of the extracted groundwater on Earth is used for agricultural purposes?",
+     "points": 1,
+     "topic": "j",
+     "answerSource": "key",
+     "choices": [
+      "15%",
+      "25%",
+      "40%",
+      "70%"
+     ],
+     "answer": 3,
+     "explanation": "About 70% of groundwater withdrawn worldwide (69% per the UN World Water Development Report) is used for agriculture, mainly irrigation."
+    },
+    {
+     "id": "q67",
+     "num": "67",
+     "type": "mc",
+     "prompt": "Which term refers to a dry lake bed?",
+     "points": 1,
+     "topic": "h",
+     "answerSource": "key",
+     "choices": [
+      "Playa",
+      "Arroyo",
+      "Thalweg",
+      "Eddy"
+     ],
+     "answer": 0,
+     "explanation": "A playa is a flat, dry lake bed in a desert basin; an arroyo is a dry stream channel and the thalweg is the deepest line of a channel."
+    },
+    {
+     "id": "q68",
+     "num": "68",
+     "type": "free",
+     "prompt": "At UCI which term from above (Playa, Arroyo, Thalweg, Eddy) is a dorm name at Mesa Court? And what language does it come from? (Tie-breaker)",
+     "points": 1.0,
+     "topic": "h",
+     "answerSource": "key",
+     "rubric": [
+      {
+       "text": "Playa",
+       "pts": 0.5
+      },
+      {
+       "text": "Spanish",
+       "pts": 0.5
+      }
+     ],
+     "modelAnswer": "Playa - from Spanish ('beach').",
+     "explanation": "Trivia tie-breaker: 'playa' is Spanish for beach; the dorm part is UC Irvine trivia."
+    },
+    {
+     "id": "q69",
+     "num": "69",
+     "type": "mc",
+     "prompt": "A clast of 1.2 mm is classified as a?",
+     "points": 1,
+     "topic": "d",
+     "answerSource": "key",
+     "choices": [
+      "Silt",
+      "Clay",
+      "Sand",
+      "Gravel"
+     ],
+     "answer": 2,
+     "explanation": "On the Wentworth scale sand is 1/16-2 mm (1.2 mm is very coarse sand); gravel begins at 2 mm."
+    },
+    {
+     "id": "q70",
+     "num": "70",
+     "type": "mc",
+     "prompt": "A river is flowing at a velocity of 12 cm/s. What kind of sediments can be transported?",
+     "points": 1,
+     "topic": "d",
+     "answerSource": "key",
+     "choices": [
+      "Clay",
+      "Clay and silt",
+      "Clay, silt, gravel",
+      "Clay, silt, sand"
+     ],
+     "answer": 3,
+     "explanation": "On the Hjulström diagram, at 12 cm/s clay and silt stay suspended and sand already in motion stays in transport (sand settles only below a few cm/s for fine sand); gravel needs much higher velocity."
+    },
+    {
+     "id": "q71",
+     "num": "71",
+     "type": "mc",
+     "prompt": "Which of the following can cause the formation of knickpoints?",
+     "points": 1,
+     "topic": "e",
+     "answerSource": "key",
+     "choices": [
+      "Tectonic uplifting",
+      "Decreased ocean water influx",
+      "Isostatic rebound",
+      "All of the above"
+     ],
+     "answer": 3,
+     "explanation": "Uplift, isostatic rebound and a fall in sea level all lower base level relative to the land, creating knickpoints."
+    },
+    {
+     "id": "q72",
+     "num": "72",
+     "type": "mc",
+     "prompt": "Which of the following provide evidence for river capture?",
+     "points": 1,
+     "topic": "c",
+     "answerSource": "key",
+     "choices": [
+      "Cols",
+      "Water grapes",
+      "Under-fit streams",
+      "All of the above",
+      "None of the above"
+     ],
+     "answer": 3,
+     "explanation": "Evidence of river capture includes elbows of capture, wind gaps/cols (abandoned valleys), water gaps, and misfit (under-fit) streams left too small for their valleys. ('Water grapes' appears to be a typo for water gaps.)"
+    },
+    {
+     "id": "q73",
+     "num": "73",
+     "type": "mc",
+     "prompt": "Which of the following processes does NOT follow permafrost melting?",
+     "points": 1,
+     "topic": "a",
+     "answerSource": "key",
+     "choices": [
+      "Mountain slope stabilization",
+      "Release of natural metal deposits",
+      "Swamp and lake formation",
+      "Emission of methane and carbon dioxide"
+     ],
+     "answer": 0,
+     "explanation": "Thawing permafrost DEstabilizes slopes (landslides, thaw slumps); it also forms thermokarst lakes/wetlands, releases stored mercury/metals, and emits CO₂ and methane."
+    },
+    {
+     "id": "q74",
+     "num": "74",
+     "type": "free",
+     "prompt": "Define Groundwater",
+     "points": 1,
+     "topic": "g",
+     "answerSource": "key",
+     "rubric": [
+      {
+       "text": "Water below the ground surface that fully saturates the pores and fractures of soil/rock (zone of saturation, below the water table), at pressure greater than atmospheric",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Groundwater is water that occurs below the ground surface in zones where all the pore spaces and fractures of rock or sediment are filled with water (the zone of saturation, below the water table), and that water is at a pressure higher than atmospheric.",
+     "explanation": "Water in the unsaturated zone is soil moisture, not groundwater."
+    },
+    {
+     "id": "q75",
+     "num": "75",
+     "type": "numeric",
+     "prompt": "How much of the hydrosphere is groundwater? (answer as a percent)",
+     "points": 1,
+     "topic": "a",
+     "answerSource": "key",
+     "value": 1.7,
+     "tol": 0.3,
+     "explanation": "About 1.7% of all water on Earth is groundwater (USGS ~1.69%), roughly 30% of fresh water.",
+     "unit": "%"
+    },
+    {
+     "id": "q76",
+     "num": "76",
+     "type": "mc",
+     "prompt": "Which factor influences the quality of drinking water the most?",
+     "points": 1,
+     "topic": "j",
+     "answerSource": "key",
+     "choices": [
+      "pH",
+      "Dissolved Oxygen",
+      "TDS",
+      "Temperature"
+     ],
+     "answer": 2,
+     "explanation": "Per the key: total dissolved solids (TDS) - the dissolved salts and minerals - most affect drinking water taste and suitability (EPA secondary standard 500 mg/L)."
+    },
+    {
+     "id": "q77",
+     "num": "77",
+     "type": "mc",
+     "prompt": "Suppose a certain stream's load is mainly sand and gravel. Would you expect this stream to be a:",
+     "points": 1,
+     "topic": "d",
+     "answerSource": "key",
+     "choices": [
+      "Meandering channel",
+      "Bedrock channel",
+      "Braided channel",
+      "Alluvial channel"
+     ],
+     "answer": 2,
+     "explanation": "A coarse, abundant bed load of sand and gravel builds mid-channel bars that split the flow, producing a braided channel."
+    },
+    {
+     "id": "q78",
+     "num": "78",
+     "type": "mc",
+     "prompt": "Suppose a certain channel has potholes. Is this channel more likely a:",
+     "points": 1,
+     "topic": "d",
+     "answerSource": "key",
+     "choices": [
+      "Alluvial channel",
+      "Braided channel",
+      "Bedrock channel",
+      "Meandering channel"
+     ],
+     "answer": 2,
+     "explanation": "Potholes are drilled into solid rock by swirling pebbles, so they indicate a bedrock channel."
+    },
+    {
+     "id": "q79",
+     "num": "79",
+     "type": "numeric",
+     "prompt": "A stream that doesn't meander at all has a sinuosity of____?",
+     "points": 1,
+     "topic": "d",
+     "answerSource": "key",
+     "value": 1,
+     "tol": 0,
+     "explanation": "Sinuosity = channel length / straight-line length; a perfectly straight channel has sinuosity 1."
+    }
+   ]
+  }
+ ]
+}

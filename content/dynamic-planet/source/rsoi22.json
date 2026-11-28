@@ -1,0 +1,4008 @@
+{
+ "id": "rsoi22",
+ "title": "RSOI (Rickards) 2022",
+ "tournament": "Rickards Science Olympiad Invitational (RSOI)",
+ "year": 2022,
+ "division": "C",
+ "timeLimit": 50,
+ "officialKey": true,
+ "notes": "Official key (answers in bold). Questions restart at 1 in each section, so they are numbered section.question (e.g., 4.7). The test is very long (145 questions, 328 pts) and was not meant to be finished. Several key answers were corrected: 1.15 Manning arithmetic, 3.8 chemistry, 7.3 competence, 9.15 recurrence-interval units. Section 1 Q7-8 are skipped because they used a Google Drive map that isn't included.",
+ "skipped": [
+  {
+   "num": "1.7",
+   "reason": "Uses an external Google Drive topographic map (link only) that is not included in the file"
+  },
+  {
+   "num": "1.8",
+   "reason": "Uses the same external Google Drive map that is not included in the file"
+  }
+ ],
+ "sections": [
+  {
+   "title": "Section 1: Maps & Graphs & Some Calculations (40 pts)",
+   "questions": [
+    {
+     "id": "q1_1",
+     "num": "1.1",
+     "type": "free",
+     "prompt": "What direction (ordinal or cardinal) is the main river flowing, assuming the top is North? How can you tell?",
+     "points": 2,
+     "topic": "k",
+     "answerSource": "key",
+     "rubric": [
+      {
+       "text": "Southeast",
+       "pts": 1
+      },
+      {
+       "text": "Reason: contour lines form V's that point upstream (V's open/point opposite to flow)",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Southeast. Where contour lines cross the stream they bend into V shapes pointing upstream (toward higher elevation), so the water flows the opposite way, toward the southeast.",
+     "explanation": "The 'rule of V's': contour V's point upstream.",
+     "figures": [
+      {
+       "page": 2,
+       "imgs": [
+        "p2i1"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "q1_2",
+     "num": "1.2",
+     "type": "short",
+     "prompt": "What type of creek/stream is Sand Creek?",
+     "points": 1,
+     "topic": "c",
+     "answerSource": "key",
+     "accept": [
+      "perennial",
+      "perennial stream"
+     ],
+     "explanation": "Sand Creek is drawn as a solid blue line, the topographic-map symbol for a perennial (year-round) stream; intermittent streams are dashed blue.",
+     "figures": [
+      {
+       "page": 2,
+       "imgs": [
+        "p2i1"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "q1_3",
+     "num": "1.3",
+     "type": "numeric",
+     "prompt": "What is the gradient of this map? (The key's answer is the contour interval of the map.)",
+     "points": 2,
+     "topic": "k",
+     "answerSource": "key",
+     "value": 40,
+     "tol": 0,
+     "unit": "ft",
+     "explanation": "Key: 40 ft. Index contours (e.g., 8400, 8600) are 200 ft apart with 5 intervals between them, so the contour interval is 40 ft.",
+     "figures": [
+      {
+       "page": 2,
+       "imgs": [
+        "p2i1"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "q1_4",
+     "num": "1.4",
+     "type": "free",
+     "prompt": "Based on the contour lines, what can you determine about the region?",
+     "points": 1,
+     "topic": "k",
+     "answerSource": "key",
+     "rubric": [
+      {
+       "text": "Mountainous/hilly region with steep slopes (closely spaced contours)",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "It is a mountainous region with steep slopes - the contour lines are closely spaced.",
+     "explanation": "Closely spaced contours mean elevation changes rapidly over short distances, i.e., steep slopes.",
+     "figures": [
+      {
+       "page": 2,
+       "imgs": [
+        "p2i1"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "q1_5",
+     "num": "1.5",
+     "type": "short",
+     "prompt": "Based on the colors of the picture, what can you determine about the region?",
+     "points": 1,
+     "topic": "k",
+     "answerSource": "key",
+     "accept": [
+      "mostly forest",
+      "forest",
+      "forested",
+      "wooded",
+      "vegetated"
+     ],
+     "explanation": "Green tint on topographic maps marks wooded/forest cover (the map is in Dixie National Forest).",
+     "figures": [
+      {
+       "page": 2,
+       "imgs": [
+        "p2i1"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "q1_6",
+     "num": "1.6",
+     "type": "mc",
+     "prompt": "What direction will groundwater flow in the black box? (choose the numbered side of the box)",
+     "points": 1,
+     "topic": "g",
+     "answerSource": "key",
+     "choices": [
+      "1",
+      "2",
+      "3",
+      "4"
+     ],
+     "answer": 1,
+     "explanation": "Groundwater flows downslope toward the stream (the discharge area), here toward side 2 next to the creek.",
+     "figures": [
+      {
+       "page": 2,
+       "imgs": [
+        "p2i1"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "q1_9",
+     "num": "1.9",
+     "type": "short",
+     "prompt": "What is the name for the diagram above?",
+     "points": 1,
+     "topic": "f",
+     "answerSource": "key",
+     "accept": [
+      "hydrograph",
+      "storm hydrograph",
+      "flood hydrograph"
+     ],
+     "explanation": "A graph of discharge vs. time with rainfall bars is a (storm) hydrograph.",
+     "figures": [
+      {
+       "page": 4,
+       "imgs": [
+        "p4i1"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "q1_10A",
+     "num": "1.10A",
+     "type": "short",
+     "prompt": "Label part A of the hydrograph.",
+     "points": 0.6,
+     "topic": "f",
+     "answerSource": "key",
+     "accept": [
+      "peak flow",
+      "peak discharge",
+      "peak"
+     ],
+     "explanation": "A marks the highest point of the discharge curve - peak discharge.",
+     "figures": [
+      {
+       "page": 4,
+       "imgs": [
+        "p4i1"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "q1_10B",
+     "num": "1.10B",
+     "type": "short",
+     "prompt": "Label part B of the hydrograph.",
+     "points": 0.6,
+     "topic": "f",
+     "answerSource": "key",
+     "accept": [
+      "peak rainfall",
+      "maximum rainfall",
+      "peak precipitation"
+     ],
+     "explanation": "B marks the tallest rainfall bar - peak rainfall.",
+     "figures": [
+      {
+       "page": 4,
+       "imgs": [
+        "p4i1"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "q1_10C",
+     "num": "1.10C",
+     "type": "short",
+     "prompt": "Label part C of the hydrograph.",
+     "points": 0.6,
+     "topic": "f",
+     "answerSource": "key",
+     "accept": [
+      "rising limb"
+     ],
+     "explanation": "C is the rising limb, where discharge increases after the rain.",
+     "figures": [
+      {
+       "page": 4,
+       "imgs": [
+        "p4i1"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "q1_10D",
+     "num": "1.10D",
+     "type": "short",
+     "prompt": "Label part D of the hydrograph.",
+     "points": 0.6,
+     "topic": "f",
+     "answerSource": "key",
+     "accept": [
+      "falling limb",
+      "recessional limb",
+      "recession limb"
+     ],
+     "explanation": "D is the falling (recession) limb as discharge returns toward baseflow.",
+     "figures": [
+      {
+       "page": 4,
+       "imgs": [
+        "p4i1"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "q1_10E",
+     "num": "1.10E",
+     "type": "short",
+     "prompt": "Label part E of the hydrograph.",
+     "points": 0.6,
+     "topic": "f",
+     "answerSource": "key",
+     "accept": [
+      "lag time",
+      "lag"
+     ],
+     "explanation": "E is the time between peak rainfall and peak discharge - the lag time.",
+     "figures": [
+      {
+       "page": 4,
+       "imgs": [
+        "p4i1"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "q1_11",
+     "num": "1.11",
+     "type": "free",
+     "prompt": "Pretend that this is a hydrograph of a river near farms in a region which gets abundant rainfall. Would the farmers want a longer or shorter part E? Why? (basically, in the diagram above, would you want a longer or shorter E?)",
+     "points": 3,
+     "topic": "f",
+     "answerSource": "key",
+     "rubric": [
+      {
+       "text": "Longer (lag time)",
+       "pts": 1
+      },
+      {
+       "text": "Shorter lag time means the river rises quickly to a high peak (flashy response)",
+       "pts": 1
+      },
+      {
+       "text": "which increases risk of (flash) flooding of the farmland; a longer lag gives a lower, more gradual peak",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Longer. A short lag time means rain reaches the river quickly and discharge rises fast to a high peak, which brings a high risk of flash flooding of the fields. A long lag time gives a lower, more gradual peak, so flooding is less likely.",
+     "explanation": "Longer lag time = more infiltration/storage = lower, later peak.",
+     "figures": [
+      {
+       "page": 4,
+       "imgs": [
+        "p4i1"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "q1_12",
+     "num": "1.12",
+     "type": "free",
+     "prompt": "What 2 graphs/statistics must be combined to create a hydrograph?",
+     "points": 2,
+     "topic": "f",
+     "answerSource": "key",
+     "rubric": [
+      {
+       "text": "Rainfall/precipitation (bar graph)",
+       "pts": 1
+      },
+      {
+       "text": "Discharge/streamflow over time (line graph)",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Rainfall (precipitation, usually as a bar graph) and river discharge (streamflow, as a line graph), plotted against the same time axis.",
+     "explanation": "A storm hydrograph overlays precipitation and discharge on one time axis."
+    },
+    {
+     "id": "q1_13a",
+     "num": "1.13a",
+     "type": "numeric",
+     "prompt": "Find the velocity of the river at t = 18 hours.",
+     "context": "The cross-sectional area of the river is shown in the graph (in meters). The discharge graph is the hydrograph shown a few questions ago (Q1.9). Find the velocity of the river in m/s at the given time.",
+     "points": 2,
+     "topic": "f",
+     "answerSource": "key",
+     "value": 2.22,
+     "tol": 0.3,
+     "unit": "m/s",
+     "explanation": "Area = 6×4 rectangle minus the 6 m² below the bed = 18 m². Q(18 h) ≈ 40 m³/s from the hydrograph, so v = Q/A = 40/18 ≈ 2.22 m/s.",
+     "figures": [
+      {
+       "page": 5,
+       "imgs": [
+        "p5i1"
+       ]
+      },
+      {
+       "page": 4,
+       "imgs": [
+        "p4i1"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "q1_13b",
+     "num": "1.13b",
+     "type": "numeric",
+     "prompt": "Find the velocity of the river at t = 22 hours.",
+     "context": "The cross-sectional area of the river is shown in the graph (in meters). The discharge graph is the hydrograph shown a few questions ago (Q1.9). Find the velocity of the river in m/s at the given time.",
+     "points": 2,
+     "topic": "f",
+     "answerSource": "key",
+     "value": 2.89,
+     "tol": 0.15,
+     "unit": "m/s",
+     "explanation": "Q(22 h) ≈ 52 m³/s (peak). v = 52/18 ≈ 2.89 m/s.",
+     "figures": [
+      {
+       "page": 5,
+       "imgs": [
+        "p5i1"
+       ]
+      },
+      {
+       "page": 4,
+       "imgs": [
+        "p4i1"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "q1_13c",
+     "num": "1.13c",
+     "type": "numeric",
+     "prompt": "Find the velocity of the river at t = 30 hours.",
+     "context": "The cross-sectional area of the river is shown in the graph (in meters). The discharge graph is the hydrograph shown a few questions ago (Q1.9). Find the velocity of the river in m/s at the given time.",
+     "points": 2,
+     "topic": "f",
+     "answerSource": "key",
+     "value": 0.56,
+     "tol": 0.08,
+     "unit": "m/s",
+     "explanation": "Q(30 h) ≈ 10 m³/s. v = 10/18 ≈ 0.56 m/s.",
+     "figures": [
+      {
+       "page": 5,
+       "imgs": [
+        "p5i1"
+       ]
+      },
+      {
+       "page": 4,
+       "imgs": [
+        "p4i1"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "q1_14",
+     "num": "1.14",
+     "type": "numeric",
+     "prompt": "Let's just do some not-so quick calculations. Stream A has a semi-circle for its channel shape, with a radius of 5m. The straight channel remains full to the top. The channel has a length of 1000m and over the whole length of the channel, the height decreases by 50m. The surface has a roughness coefficient of 1.38. What is the flow rate/discharge of stream A (in m³/s)?",
+     "points": 5,
+     "topic": "f",
+     "answerSource": "key",
+     "value": 11.72,
+     "tol": 0.3,
+     "unit": "m³/s",
+     "explanation": "Manning: Q = (1/n)·A·R^(2/3)·S^(1/2). A = π(5)²/2 = 39.27 m²; wetted perimeter = π(5) = 15.71 m; R = 2.5 m; S = 50/1000 = 0.05. Q = 39.27 × 2.5^(2/3) × 0.05^(1/2) / 1.38 = 39.27 × 1.842 × 0.2236 / 1.38 ≈ 11.72 m³/s."
+    },
+    {
+     "id": "q1_15",
+     "num": "1.15",
+     "type": "numeric",
+     "prompt": "Stream B has a channel with a shape of a trapezoid (shown; water fills it to a depth of 4 m) and flows parallel to Stream A (same slope and roughness: S = 0.05, n = 1.38). What is the discharge/flow rate of Stream B?",
+     "points": 7,
+     "topic": "f",
+     "answerSource": "corrected",
+     "confidence": "high",
+     "value": 4.95,
+     "tol": 0.15,
+     "unit": "m³/s",
+     "explanation": "A = ½(4 + 20/3)(4) = 21.33 m²; each side = √(4² + (4/3)²) = 4.216 m, so P = 4 + 2(4.216) = 12.43 m and R = 1.716 m. Q = 21.33 × 1.716^(2/3) × 0.05^(1/2) / 1.38 = 21.33 × 1.434 × 0.2236 / 1.38 ≈ 4.95 m³/s. The key listed 1.11 m³/s with the same A and R, which is an arithmetic error.",
+     "figures": [
+      {
+       "page": 6,
+       "imgs": [
+        "p6i1"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Section 2: Streams & Channels (26 pts)",
+   "questions": [
+    {
+     "id": "q2_1",
+     "num": "2.1",
+     "type": "numeric",
+     "prompt": "What is the Strahler order of the main stream above? (The main stream is the vertical one in the middle flowing from the top of the image to the bottom)",
+     "points": 2,
+     "topic": "c",
+     "answerSource": "key",
+     "value": 4,
+     "tol": 0,
+     "explanation": "Strahler order increases by one only where two streams of equal order join; following the network down, the main stem reaches order 4.",
+     "figures": [
+      {
+       "page": 6,
+       "imgs": [
+        "p6i2"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "q2_2",
+     "num": "2.2",
+     "type": "numeric",
+     "prompt": "What is the Shreve order (magnitude) of the main stream?",
+     "points": 2,
+     "topic": "c",
+     "answerSource": "key",
+     "value": 13,
+     "tol": 0,
+     "explanation": "Shreve magnitude adds the orders at every junction, so the outlet's magnitude equals the number of first-order (source) streams: 13.",
+     "figures": [
+      {
+       "page": 6,
+       "imgs": [
+        "p6i2"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "q2_3a",
+     "num": "2.3a",
+     "type": "mc",
+     "prompt": "Which of the above drainage patterns form where bedrock has been eroded in different magnitudes of strength? (letter)",
+     "context": "Use the drainage-pattern diagram (A-F). Answers must be from A to F, and A-F can be used multiple times or may not be used at all.",
+     "points": 0.5,
+     "topic": "c",
+     "answerSource": "key",
+     "choices": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F"
+     ],
+     "answer": 3,
+     "explanation": "D is trellis: alternating resistant and weak (folded) layers erode differently, so long parallel streams are fed by short right-angle tributaries.",
+     "figures": [
+      {
+       "page": 7,
+       "imgs": [
+        "p7i1"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "q2_3b",
+     "num": "2.3b",
+     "type": "short",
+     "prompt": "Which of the above drainage patterns form where bedrock has been eroded in different magnitudes of strength - what is the name of this drainage system?",
+     "context": "Use the drainage-pattern diagram (A-F). Answers must be from A to F, and A-F can be used multiple times or may not be used at all.",
+     "points": 0.5,
+     "topic": "c",
+     "answerSource": "key",
+     "accept": [
+      "trellis"
+     ],
+     "explanation": "D is trellis: alternating resistant and weak (folded) layers erode differently, so long parallel streams are fed by short right-angle tributaries.",
+     "figures": [
+      {
+       "page": 7,
+       "imgs": [
+        "p7i1"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "q2_4a",
+     "num": "2.4a",
+     "type": "mc",
+     "prompt": "Which of the above drainage patterns form when there is a steep slope, such as a mountain range? (letter)",
+     "context": "Use the drainage-pattern diagram (A-F). Answers must be from A to F, and A-F can be used multiple times or may not be used at all.",
+     "points": 0.5,
+     "topic": "c",
+     "answerSource": "key",
+     "choices": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F"
+     ],
+     "answer": 1,
+     "explanation": "B is parallel drainage, which forms on steep, uniform slopes where streams run side by side downslope.",
+     "figures": [
+      {
+       "page": 7,
+       "imgs": [
+        "p7i1"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "q2_4b",
+     "num": "2.4b",
+     "type": "short",
+     "prompt": "Which of the above drainage patterns form when there is a steep slope, such as a mountain range - what is the name of this drainage system?",
+     "context": "Use the drainage-pattern diagram (A-F). Answers must be from A to F, and A-F can be used multiple times or may not be used at all.",
+     "points": 0.5,
+     "topic": "c",
+     "answerSource": "key",
+     "accept": [
+      "parallel"
+     ],
+     "explanation": "B is parallel drainage, which forms on steep, uniform slopes where streams run side by side downslope.",
+     "figures": [
+      {
+       "page": 7,
+       "imgs": [
+        "p7i1"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "q2_5a",
+     "num": "2.5a",
+     "type": "mc",
+     "prompt": "Which of the above drainage patterns form when there is a peak like a volcano? (letter)",
+     "context": "Use the drainage-pattern diagram (A-F). Answers must be from A to F, and A-F can be used multiple times or may not be used at all.",
+     "points": 0.5,
+     "topic": "c",
+     "answerSource": "key",
+     "choices": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F"
+     ],
+     "answer": 2,
+     "explanation": "C is radial drainage, with streams flowing outward in all directions from a central high point such as a volcano.",
+     "figures": [
+      {
+       "page": 7,
+       "imgs": [
+        "p7i1"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "q2_5b",
+     "num": "2.5b",
+     "type": "short",
+     "prompt": "Which of the above drainage patterns form when there is a peak like a volcano - what is the name of this drainage system?",
+     "context": "Use the drainage-pattern diagram (A-F). Answers must be from A to F, and A-F can be used multiple times or may not be used at all.",
+     "points": 0.5,
+     "topic": "c",
+     "answerSource": "key",
+     "accept": [
+      "radial"
+     ],
+     "explanation": "C is radial drainage, with streams flowing outward in all directions from a central high point such as a volcano.",
+     "figures": [
+      {
+       "page": 7,
+       "imgs": [
+        "p7i1"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "q2_6a",
+     "num": "2.6a",
+     "type": "mc",
+     "prompt": "Which of the above drainage patterns form where the rock has not been folded, such as on granite rock? (letter)",
+     "context": "Use the drainage-pattern diagram (A-F). Answers must be from A to F, and A-F can be used multiple times or may not be used at all.",
+     "points": 0.5,
+     "topic": "c",
+     "answerSource": "key",
+     "choices": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F"
+     ],
+     "answer": 4,
+     "explanation": "E is dendritic drainage, which forms on uniform rock with no structural control.",
+     "figures": [
+      {
+       "page": 7,
+       "imgs": [
+        "p7i1"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "q2_6b",
+     "num": "2.6b",
+     "type": "short",
+     "prompt": "Which of the above drainage patterns form where the rock has not been folded, such as on granite rock - what is the name of this drainage system?",
+     "context": "Use the drainage-pattern diagram (A-F). Answers must be from A to F, and A-F can be used multiple times or may not be used at all.",
+     "points": 0.5,
+     "topic": "c",
+     "answerSource": "key",
+     "accept": [
+      "dendritic"
+     ],
+     "explanation": "E is dendritic drainage, which forms on uniform rock with no structural control.",
+     "figures": [
+      {
+       "page": 7,
+       "imgs": [
+        "p7i1"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "q2_7a",
+     "num": "2.7a",
+     "type": "mc",
+     "prompt": "Which of the above drainage patterns form on a region of faulting and basically no topography? (letter)",
+     "context": "Use the drainage-pattern diagram (A-F). Answers must be from A to F, and A-F can be used multiple times or may not be used at all.",
+     "points": 0.5,
+     "topic": "c",
+     "answerSource": "key",
+     "choices": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F"
+     ],
+     "answer": 0,
+     "explanation": "A is rectangular drainage, where streams follow intersecting joints/faults and make right-angle bends.",
+     "figures": [
+      {
+       "page": 7,
+       "imgs": [
+        "p7i1"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "q2_7b",
+     "num": "2.7b",
+     "type": "short",
+     "prompt": "Which of the above drainage patterns form on a region of faulting and basically no topography - what is the name of this drainage system?",
+     "context": "Use the drainage-pattern diagram (A-F). Answers must be from A to F, and A-F can be used multiple times or may not be used at all.",
+     "points": 0.5,
+     "topic": "c",
+     "answerSource": "key",
+     "accept": [
+      "rectangular"
+     ],
+     "explanation": "A is rectangular drainage, where streams follow intersecting joints/faults and make right-angle bends.",
+     "figures": [
+      {
+       "page": 7,
+       "imgs": [
+        "p7i1"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "q2_8a",
+     "num": "2.8a",
+     "type": "mc",
+     "prompt": "Which of the above drainage patterns is the most common drainage pattern? (letter)",
+     "context": "Use the drainage-pattern diagram (A-F). Answers must be from A to F, and A-F can be used multiple times or may not be used at all.",
+     "points": 0.5,
+     "topic": "c",
+     "answerSource": "key",
+     "choices": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F"
+     ],
+     "answer": 4,
+     "explanation": "E, dendritic, is the most common drainage pattern.",
+     "figures": [
+      {
+       "page": 7,
+       "imgs": [
+        "p7i1"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "q2_8b",
+     "num": "2.8b",
+     "type": "short",
+     "prompt": "Which of the above drainage patterns is the most common drainage pattern - what is the name of this drainage system?",
+     "context": "Use the drainage-pattern diagram (A-F). Answers must be from A to F, and A-F can be used multiple times or may not be used at all.",
+     "points": 0.5,
+     "topic": "c",
+     "answerSource": "key",
+     "accept": [
+      "dendritic"
+     ],
+     "explanation": "E, dendritic, is the most common drainage pattern.",
+     "figures": [
+      {
+       "page": 7,
+       "imgs": [
+        "p7i1"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "q2_9",
+     "num": "2.9",
+     "type": "short",
+     "prompt": "What do you call the point where a tributary meets the mainstem?",
+     "points": 1,
+     "topic": "c",
+     "answerSource": "key",
+     "accept": [
+      "confluence"
+     ],
+     "explanation": "A confluence is the junction where two streams join."
+    },
+    {
+     "id": "q2_10",
+     "num": "2.10",
+     "type": "free",
+     "prompt": "What is the major difference between a major drainage divide and a minor drainage divide?",
+     "points": 2,
+     "topic": "c",
+     "answerSource": "key",
+     "rubric": [
+      {
+       "text": "Major divide: water on either side flows to different oceans/seas and never meets (e.g., Continental Divide)",
+       "pts": 1
+      },
+      {
+       "text": "Minor divide: water on either side eventually meets at a confluence downstream (separates sub-basins of the same system)",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Across a major drainage divide, water on the two sides never meets again until (or even beyond) the ocean - it drains to different seas, as at the Continental Divide. Across a minor divide, the waters eventually join at a confluence downstream, because the divide only separates sub-basins of the same river system.",
+     "explanation": "The difference is whether the waters ever reunite."
+    },
+    {
+     "id": "q2_11a",
+     "num": "2.11a",
+     "type": "short",
+     "prompt": "An endorheic basin, also known as a _______ drainage basin, ... (first blank)",
+     "points": 1,
+     "topic": "c",
+     "answerSource": "key",
+     "accept": [
+      "closed",
+      "internal",
+      "interior",
+      "terminal"
+     ],
+     "explanation": "Endorheic basins are closed (internal) drainage basins with no outlet to the sea."
+    },
+    {
+     "id": "q2_11b",
+     "num": "2.11b",
+     "type": "short",
+     "prompt": "...and the water in a basin meets at a single point in a drainage basin, known as a ________. (second blank)",
+     "points": 1,
+     "topic": "c",
+     "answerSource": "key",
+     "accept": [
+      "sink",
+      "terminal lake",
+      "terminal point"
+     ],
+     "explanation": "Water in a closed basin collects at a sink (often a terminal lake or playa) where it leaves only by evaporation or seepage."
+    },
+    {
+     "id": "q2_12",
+     "num": "2.12",
+     "type": "free",
+     "prompt": "Name 3 catchment factors and describe how they affect the catchment area.",
+     "points": 3,
+     "topic": "c",
+     "answerSource": "key",
+     "rubric": [
+      {
+       "text": "Factor 1 named (e.g., topography/relief/slope) (0.5) + sensible effect, e.g., steeper slopes -> faster runoff, higher peaks (0.5)",
+       "pts": 1
+      },
+      {
+       "text": "Factor 2 named (e.g., size or shape of basin) (0.5) + effect, e.g., larger/circular basins collect more water, shorter lag/higher peaks for circular shapes (0.5)",
+       "pts": 1
+      },
+      {
+       "text": "Factor 3 named (e.g., soil/geology or land use/vegetation) (0.5) + effect, e.g., permeable soil/forest -> more infiltration, less runoff; urban impervious -> more runoff (0.5)",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Topography: steep slopes make runoff move faster, so the hydrograph has a short lag and a high peak. Size: larger catchments collect more water and have larger total discharge and longer lag times. Shape: circular basins concentrate flow at the outlet quickly (higher peak) compared with elongated basins. Soil/geology: permeable soils and rock increase infiltration and reduce runoff, while clay or bedrock increase runoff. Land use: forests intercept and absorb water, while urban surfaces increase runoff.",
+     "explanation": "0.5 pt per factor and 0.5 pt per reasonable explanation."
+    },
+    {
+     "id": "q2_13",
+     "num": "2.13",
+     "type": "free",
+     "prompt": "Name 2 specific types of intermittent streams which form in specific climates.",
+     "points": 2,
+     "topic": "c",
+     "answerSource": "key",
+     "rubric": [
+      {
+       "text": "Arroyo / wash / wadi (dry/arid climates; flows only after rain)",
+       "pts": 1
+      },
+      {
+       "text": "Glacial (meltwater) streams (cold climates; flow seasonally with melting)",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Arroyos (washes/wadis) in deserts, which flow only after rainstorms, and glacial meltwater streams in cold climates, which flow only during the melt season.",
+     "explanation": "Intermittent streams flow only part of the year because of the climate's seasonal water supply."
+    },
+    {
+     "id": "q2_14a",
+     "num": "2.14a",
+     "type": "numeric",
+     "prompt": "Mr. Stream is driving from the beginning to the end of a 11-mile stream. He drives 4 mi directly SE, then drives 6 miles directly South. What is the sinuosity ratio of the river?",
+     "points": 3,
+     "topic": "d",
+     "answerSource": "key",
+     "value": 1.19,
+     "tol": 0.02,
+     "explanation": "The angle between the SE and S legs is 135°. Law of cosines: d² = 4² + 6² − 2(4)(6)cos135° = 52 + 33.94 = 85.94, so d = 9.27 mi. Sinuosity = 11/9.27 ≈ 1.19."
+    },
+    {
+     "id": "q2_14b",
+     "num": "2.14b",
+     "type": "short",
+     "prompt": "What type of channel is this (sinuosity ≈ 1.19)?",
+     "points": 1,
+     "topic": "d",
+     "answerSource": "key",
+     "accept": [
+      "straight",
+      "sinuous"
+     ],
+     "explanation": "Key: straight. Under the common two-way split (sinuosity < 1.5 straight/sinuous, ≥ 1.5 meandering) it is not meandering; 'sinuous' is also accepted."
+    },
+    {
+     "id": "q2_15",
+     "num": "2.15",
+     "type": "free",
+     "prompt": "How does a braided channel form?",
+     "points": 2,
+     "topic": "d",
+     "answerSource": "key",
+     "rubric": [
+      {
+       "text": "Excess sediment load (high bed load) and/or reduced flow causes deposition of bars in the channel",
+       "pts": 1
+      },
+      {
+       "text": "Flow splits around bars into multiple interweaving channels that repeatedly divide and rejoin",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "When a stream carries more sediment than it can move (high, coarse bed load) or its flow drops, it deposits bars in the middle of the channel. Water flows around both sides of each bar, more bars form, and the stream ends up as many shallow, interweaving channels that divide and rejoin.",
+     "explanation": "Braiding results from sediment overload depositing mid-channel bars."
+    }
+   ]
+  },
+  {
+   "title": "Section 3: Karst Landscapes (30 pts)",
+   "questions": [
+    {
+     "id": "q3_1",
+     "num": "3.1",
+     "type": "free",
+     "prompt": "What rock makes up Karst landscapes? What is the relation of the ability to form Karst and the purity of this rock.",
+     "points": 2,
+     "topic": "g",
+     "answerSource": "key",
+     "rubric": [
+      {
+       "text": "Limestone (carbonate rock; also dolomite/gypsum)",
+       "pts": 1
+      },
+      {
+       "text": "The purer the limestone (higher CaCO₃ content), the more readily karst forms",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Karst forms mainly on limestone (also dolomite and gypsum). The purer the limestone (the higher its calcium carbonate content and the less insoluble clay/sand), the better developed the karst.",
+     "explanation": "Insoluble impurities leave residue that clogs fractures and slows dissolution."
+    },
+    {
+     "id": "q3_2",
+     "num": "3.2",
+     "type": "free",
+     "prompt": "What are 2 benefits and 1 harm of farming on Karst landscapes?",
+     "points": 2,
+     "topic": "g",
+     "answerSource": "key",
+     "rubric": [
+      {
+       "text": "Two benefits, e.g., fertile soil (e.g., terra rossa), abundant water/springs/rainfall, good drainage (0.5 each)",
+       "pts": 1
+      },
+      {
+       "text": "One harm, e.g., sinkhole collapse, water drains quickly through cracks so little surface water, easy groundwater contamination by fertilizer/manure",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Benefits: fertile soils and plentiful rainfall/spring water. Harms: sinkholes can open in fields, water drains quickly through cracks so surface water is scarce, and fertilizer, manure and pesticides easily contaminate the groundwater.",
+     "explanation": "Karst has fertile soils but very vulnerable, fast-draining groundwater."
+    },
+    {
+     "id": "q3_3",
+     "num": "3.3",
+     "type": "free",
+     "prompt": "What is a doline karst? Why are the sinkholes in these karst especially problematic?",
+     "points": 2,
+     "topic": "g",
+     "answerSource": "key",
+     "rubric": [
+      {
+       "text": "Doline karst: landscape dominated by dolines (sinkholes) - rolling plains with few surface streams/valleys",
+       "pts": 1
+      },
+      {
+       "text": "Sinkholes can form suddenly/collapse abruptly, causing property damage (and direct contamination pathways)",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Doline karst is a landscape pocked with many dolines (sinkholes): typically rolling plains with few surface streams and often no surface valleys. The sinkholes are a problem because they can form suddenly and collapse abruptly, causing heavy property damage, and they funnel surface pollutants straight into the aquifer.",
+     "explanation": "Doline = sinkhole; doline karst is sinkhole-dominated terrain."
+    },
+    {
+     "id": "q3_4",
+     "num": "3.4",
+     "type": "free",
+     "prompt": "Name the 2 main harms to Karst formations.",
+     "points": 1,
+     "topic": "g",
+     "answerSource": "key",
+     "rubric": [
+      {
+       "text": "Contamination (groundwater pollution) and collapse (sinkholes/subsidence) - 0.5 each",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Contamination (pollution of the karst groundwater) and collapse (sinkhole formation/subsidence).",
+     "explanation": "Karst is especially prone to rapid pollution and to ground collapse."
+    },
+    {
+     "id": "q3_5",
+     "num": "3.5",
+     "type": "short",
+     "prompt": "What mineral composes the majority of speleothems?",
+     "points": 1,
+     "topic": "g",
+     "answerSource": "key",
+     "accept": [
+      "calcite",
+      "calcium carbonate",
+      "caco3",
+      "aragonite"
+     ],
+     "explanation": "Most speleothems are CaCO₃ minerals - calcite (sometimes aragonite)."
+    },
+    {
+     "id": "q3_6",
+     "num": "3.6",
+     "type": "free",
+     "prompt": "What is the main chemical reaction that occurs in the formation of a Karst landscape?",
+     "points": 2,
+     "topic": "g",
+     "answerSource": "key",
+     "rubric": [
+      {
+       "text": "Carbonic acid formation: H₂O + CO₂ → H₂CO₃",
+       "pts": 1
+      },
+      {
+       "text": "(Dissolution of limestone: CaCO₃ + H₂CO₃ → Ca²⁺ + 2HCO₃⁻ - accept as the main reaction too)",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "H₂O + CO₂ → H₂CO₃ (carbonic acid), which then dissolves limestone: CaCO₃ + H₂CO₃ → Ca²⁺ + 2HCO₃⁻ (Ca(HCO₃)₂ in solution).",
+     "explanation": "Key answer: H₂O + CO₂ → H₂CO₃; the carbonic acid then dissolves calcite."
+    },
+    {
+     "id": "q3_7",
+     "num": "3.7",
+     "type": "free",
+     "prompt": "Describe the process of the formation of caves.",
+     "points": 2,
+     "topic": "g",
+     "answerSource": "key",
+     "rubric": [
+      {
+       "text": "Rainwater absorbs CO₂ (atmosphere/soil) forming weak carbonic acid that percolates down",
+       "pts": 1
+      },
+      {
+       "text": "The acid dissolves limestone along joints/bedding planes, enlarging them over time into passages/caves (later drained as the water table drops)",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Rainwater picks up CO₂ from the air and soil to form weak carbonic acid. As it percolates through joints and bedding planes in limestone, it dissolves the rock and gradually enlarges the openings into passages and caverns. When the water table drops, the caves are drained and fill with air.",
+     "explanation": "Caves are dissolution features enlarged along existing fractures."
+    },
+    {
+     "id": "q3_8",
+     "num": "3.8",
+     "type": "free",
+     "prompt": "Let's say, hypothetically, carbon dioxide was removed from the Karst landscape. Why would calcite precipitation be formed if there was excess CaCO₃? Give the chemical reaction as well.",
+     "points": 4,
+     "topic": "g",
+     "answerSource": "corrected",
+     "confidence": "high",
+     "rubric": [
+      {
+       "text": "Gives the equilibrium: CaCO₃ + H₂O + CO₂ ⇌ Ca²⁺ + 2HCO₃⁻",
+       "pts": 1.5
+      },
+      {
+       "text": "Removing CO₂ shifts the equilibrium to the left (Le Chatelier's principle)",
+       "pts": 1.5
+      },
+      {
+       "text": "So dissolved Ca²⁺ and HCO₃⁻ recombine and the water becomes supersaturated, precipitating calcite (as in speleothem formation)",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Calcite dissolution is the equilibrium CaCO₃ + H₂O + CO₂ ⇌ Ca²⁺ + 2HCO₃⁻. If CO₂ is removed (e.g., degassing), Le Chatelier's principle shifts the reaction to the left, so the dissolved calcium and bicarbonate recombine and the water becomes supersaturated in CaCO₃, which precipitates as calcite. This is the same process that builds stalactites when cave drip water loses CO₂.",
+     "explanation": "The key gave CaCO₃ + 2H⁺ ⇌ H₂CO₃ + Ca²⁺ and a vague 'balancing' argument. The correct reasoning is the CO₂-calcite equilibrium shifting left when CO₂ is removed."
+    },
+    {
+     "id": "q3_9",
+     "num": "3.9",
+     "type": "free",
+     "prompt": "What is karstification?",
+     "points": 2,
+     "topic": "g",
+     "answerSource": "key",
+     "rubric": [
+      {
+       "text": "The process of dissolution (chemical weathering) of soluble rocks (limestone, dolomite, gypsum) by water",
+       "pts": 1
+      },
+      {
+       "text": "that produces karst landforms (sinkholes, caves, underground drainage)",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Karstification is the dissolution of soluble rocks (limestone, dolomite, gypsum) by slightly acidic water, which over time produces karst features such as sinkholes, caves, springs and underground drainage.",
+     "explanation": "Karstification = the karst-forming dissolution process."
+    },
+    {
+     "id": "q3_10",
+     "num": "3.10",
+     "type": "free",
+     "prompt": "Why could pumping groundwater be problematic for karst landscapes?",
+     "points": 2,
+     "topic": "g",
+     "answerSource": "key",
+     "rubric": [
+      {
+       "text": "Pumping lowers the water table",
+       "pts": 1
+      },
+      {
+       "text": "Removes the buoyant support/water pressure that held up cavity roofs, causing collapse into sinkholes (also draws contaminants in quickly)",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Pumping lowers the water table. Water in underground cavities had been helping support the overlying rock and sediment, and once it is removed that support (buoyancy/pressure) is lost, so cavity roofs can collapse and form sinkholes. Pumping can also pull contaminants rapidly through the conduits.",
+     "explanation": "Lowering the water table removes support from cavity roofs, triggering sinkholes."
+    },
+    {
+     "id": "q3_11",
+     "num": "3.11",
+     "type": "free",
+     "prompt": "What is the major difference between a sinkhole and a karst gulf?",
+     "points": 1,
+     "topic": "g",
+     "answerSource": "key",
+     "rubric": [
+      {
+       "text": "A karst gulf is a much larger (huge, deep) depression that can contain many smaller sinkholes",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "A karst gulf is basically a huge sinkhole: a very large, deep closed depression (up to hundreds of meters deep) that can contain many smaller sinkholes.",
+     "explanation": "Size and compound nature distinguish a karst gulf from a single sinkhole."
+    },
+    {
+     "id": "q3_12",
+     "num": "3.12",
+     "type": "free",
+     "prompt": "What is a Vauclusian spring?",
+     "points": 2,
+     "topic": "g",
+     "answerSource": "key",
+     "rubric": [
+      {
+       "text": "A spring fed from a deep cave/shaft (flooded conduit) system",
+       "pts": 1
+      },
+      {
+       "text": "where water rises upward under pressure (from depth) to the surface",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "A Vauclusian spring (named for Fontaine de Vaucluse, France) is a karst spring fed by a deep flooded cave or shaft system, where water surges upward to the surface under hydrostatic pressure.",
+     "explanation": "Vauclusian springs rise from deep, water-filled karst conduits."
+    },
+    {
+     "id": "q3_13",
+     "num": "3.13",
+     "type": "free",
+     "prompt": "How do streams \"disappear\"?",
+     "points": 2,
+     "topic": "g",
+     "answerSource": "key",
+     "rubric": [
+      {
+       "text": "They flow into sinkholes/swallow holes (ponors) or fractures in karst",
+       "pts": 1
+      },
+      {
+       "text": "and continue underground through caves/conduits (sinking/losing streams), reappearing later at springs",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Streams don't really disappear: in karst they sink into swallow holes, sinkholes or fractures and continue flowing underground through caves and conduits, often reappearing downstream at a spring.",
+     "explanation": "Disappearing (sinking) streams are captured by underground karst drainage."
+    },
+    {
+     "id": "q3_14",
+     "num": "3.14",
+     "type": "free",
+     "prompt": "How does a losing stream lose water and how does a gaining stream gain water?",
+     "points": 2,
+     "topic": "g",
+     "answerSource": "key",
+     "rubric": [
+      {
+       "text": "Losing stream: water table is below the channel bed, so water seeps out through the bed into the ground (recharging groundwater)",
+       "pts": 1
+      },
+      {
+       "text": "Gaining stream: water table is above the stream surface, so groundwater flows into the channel (baseflow)",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "A losing stream sits above the water table, so water seeps down through its bed into the aquifer. A gaining stream is intersected by a water table that stands higher than the stream surface, so groundwater discharges into the channel as baseflow.",
+     "explanation": "Direction of exchange depends on whether the water table is above or below the stream."
+    },
+    {
+     "id": "q3_15",
+     "num": "3.15",
+     "type": "free",
+     "prompt": "If you have 2 regions which may possibly be Karst landscapes and they have the same amount of precipitation, how can you use flora to tell which one has a higher probability of being a Karst landscape, assuming all else is equal? What does flora indicate about the landscape?",
+     "points": 3,
+     "topic": "g",
+     "answerSource": "key",
+     "rubric": [
+      {
+       "text": "The region with more (dense) vegetation/flora is more likely to be karst",
+       "pts": 1
+      },
+      {
+       "text": "Plant roots and decaying organic matter add CO₂ to the soil",
+       "pts": 1
+      },
+      {
+       "text": "More soil CO₂ makes the infiltrating water more acidic (carbonic acid), increasing limestone dissolution",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "The region with more flora is more likely to be karst. Vegetation (root respiration and decay of organic matter) produces abundant CO₂ in the soil. Water passing through takes up the CO₂ and becomes more acidic carbonic acid, which dissolves limestone faster.",
+     "explanation": "Soil CO₂ from plants drives karst dissolution."
+    }
+   ]
+  },
+  {
+   "title": "Section 4: River Valleys (40 pts)",
+   "questions": [
+    {
+     "id": "q4_1",
+     "num": "4.1",
+     "type": "free",
+     "prompt": "There are 2 river valleys, let's call them x and y which have the exact same characteristics, except for their age. Mr. Billy Bob wants to do some whitewater rafting through some rapids. If river valley x was formed very recently in the geologic record, while river valley y was formed some time before river valley x, which river valley should Mr. Billy Bob go to for the best places to whitewater raft? Why? Assume that Mr. Billy Bob is immortal and is trying to find the hardest river to whitewater raft out of the 2.",
+     "points": 2,
+     "topic": "e",
+     "answerSource": "key",
+     "rubric": [
+      {
+       "text": "River valley X (the younger one)",
+       "pts": 1
+      },
+      {
+       "text": "Younger valleys are steeper/have higher gradients and are still downcutting, giving more rapids and whitewater",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "River valley X. Young valleys have steep gradients and are still actively downcutting, so they have more rapids, waterfalls and whitewater than older, graded valleys.",
+     "explanation": "Youthful streams are steep and turbulent."
+    },
+    {
+     "id": "q4_2",
+     "num": "4.2",
+     "type": "free",
+     "prompt": "We once again encounter two different river valleys, this time called A and B. Mr. Billy Bob, tired of rapids, wants a nice, straight path to get to his destination. He knows that river valley A has uniformly resistant bands, while river valley B does not have uniformly resistant rock bands. Which one of these should Mr. Billy Bob take to get the straightest path? Why?",
+     "points": 2,
+     "topic": "e",
+     "answerSource": "key",
+     "rubric": [
+      {
+       "text": "River valley A",
+       "pts": 1
+      },
+      {
+       "text": "Uniform resistance means no differential erosion, so the river isn't deflected into bends/knickpoints - smoother, straighter course",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "River valley A. With uniformly resistant rock there is no differential erosion to deflect the river or create ledges, so it flows more smoothly with fewer bends.",
+     "explanation": "Variable rock resistance causes differential erosion that bends and steps a river."
+    },
+    {
+     "id": "q4_3",
+     "num": "4.3",
+     "type": "free",
+     "prompt": "So, it actually turns out River Valley B and River Valley Y (now let us call it River Valley BY) were the same river valley. How would you characterize the river's gradient at the source and at the base level based on the characteristics of River Valley Y and River Valley B? The river's highest gradient is 100ft/mi. Express your answer in limits where source is -infinity and base level is infinity, x is the position of the river in miles, and f(x) is the gradient in ft/mi. You can just write a complete sentence using limits, no need for limits notation.",
+     "points": 3,
+     "topic": "e",
+     "answerSource": "key",
+     "rubric": [
+      {
+       "text": "Steep gradient at the source: as x → -∞, f(x) → 100 ft/mi",
+       "pts": 1.5
+      },
+      {
+       "text": "Gradient decreases downstream (concave-up profile): as x → +∞ (base level), f(x) → 0",
+       "pts": 1.5
+      }
+     ],
+     "modelAnswer": "At the source the gradient is steep: as x approaches negative infinity, f(x) approaches 100 ft/mi. The gradient decreases downstream along a concave-up long profile, so as x approaches positive infinity (base level), f(x) approaches 0.",
+     "explanation": "A graded long profile is steep near the head and flattens toward base level."
+    },
+    {
+     "id": "q4_4",
+     "num": "4.4",
+     "type": "short",
+     "prompt": "Hypothetically, river Valley BY actually is the river valley of the Mississippi River. What is the base level of this river? The answer is NOT a number.",
+     "points": 2,
+     "topic": "e",
+     "answerSource": "key",
+     "accept": [
+      "sea level",
+      "the ocean",
+      "gulf of mexico",
+      "ocean level"
+     ],
+     "explanation": "The Mississippi empties into the Gulf of Mexico, so its ultimate base level is sea level."
+    },
+    {
+     "id": "q4_5",
+     "num": "4.5",
+     "type": "free",
+     "prompt": "During the path of river valley BY, it encounters a region with little vegetation, and right after, there is a region with a lot of vegetation. Both regions are exactly the same besides the vegetation content. How would the bank erosion change from the first region to the second region or would it even change? Why or why not?",
+     "points": 3,
+     "topic": "e",
+     "answerSource": "key",
+     "rubric": [
+      {
+       "text": "Bank erosion is greater in the first (sparse vegetation) region / decreases in the vegetated region",
+       "pts": 1
+      },
+      {
+       "text": "Roots bind and reinforce bank soil",
+       "pts": 1
+      },
+      {
+       "text": "and vegetation slows near-bank flow, so banks resist erosion",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Bank erosion would be higher in the first, sparsely vegetated region and lower in the second. Roots bind and strengthen the bank material, and stems slow the water flowing along the bank, so vegetated banks resist erosion.",
+     "explanation": "Riparian vegetation stabilizes banks."
+    },
+    {
+     "id": "q4_6",
+     "num": "4.6",
+     "type": "mc",
+     "prompt": "How are terraces formed?",
+     "points": 2,
+     "topic": "e",
+     "answerSource": "key",
+     "choices": [
+      "Downcutting/carving down",
+      "Sea level rise",
+      "Constant flooding",
+      "Upcutting"
+     ],
+     "answer": 0,
+     "explanation": "River terraces are abandoned former floodplains left high when the river downcuts (e.g., after rejuvenation or a base-level drop)."
+    },
+    {
+     "id": "q4_7_1",
+     "num": "4.7.1",
+     "type": "short",
+     "prompt": "Identify the type of waterfall shown in picture 1.",
+     "context": "Identify the type of waterfall (10 pictures). Key: 0.5 pt each + 1 for all correct (scored here as 0.6 each).",
+     "points": 0.6,
+     "topic": "e",
+     "answerSource": "key",
+     "accept": [
+      "fan"
+     ],
+     "explanation": "Water spreads horizontally while staying in contact with the rock - a fan waterfall.",
+     "figures": [
+      {
+       "page": 12,
+       "imgs": [
+        "p12i1"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "q4_7_2",
+     "num": "4.7.2",
+     "type": "short",
+     "prompt": "Identify the type of waterfall shown in picture 2.",
+     "context": "Identify the type of waterfall (10 pictures). Key: 0.5 pt each + 1 for all correct (scored here as 0.6 each).",
+     "points": 0.6,
+     "topic": "e",
+     "answerSource": "key",
+     "accept": [
+      "moulin"
+     ],
+     "explanation": "A vertical shaft in glacial ice where meltwater plunges down - a moulin.",
+     "figures": [
+      {
+       "page": 12,
+       "imgs": [
+        "p12i2"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "q4_7_3",
+     "num": "4.7.3",
+     "type": "short",
+     "prompt": "Identify the type of waterfall shown in picture 3.",
+     "context": "Identify the type of waterfall (10 pictures). Key: 0.5 pt each + 1 for all correct (scored here as 0.6 each).",
+     "points": 0.6,
+     "topic": "e",
+     "answerSource": "key",
+     "accept": [
+      "segmented"
+     ],
+     "explanation": "The flow splits into separate distinct streams - a segmented waterfall.",
+     "figures": [
+      {
+       "page": 12,
+       "imgs": [
+        "p12i3"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "q4_7_4",
+     "num": "4.7.4",
+     "type": "short",
+     "prompt": "Identify the type of waterfall shown in picture 4.",
+     "context": "Identify the type of waterfall (10 pictures). Key: 0.5 pt each + 1 for all correct (scored here as 0.6 each).",
+     "points": 0.6,
+     "topic": "e",
+     "answerSource": "key",
+     "accept": [
+      "punchbowl"
+     ],
+     "explanation": "Water is constricted and shoots out into a wide round pool - a punchbowl.",
+     "figures": [
+      {
+       "page": 12,
+       "imgs": [
+        "p12i4"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "q4_7_5",
+     "num": "4.7.5",
+     "type": "short",
+     "prompt": "Identify the type of waterfall shown in picture 5.",
+     "context": "Identify the type of waterfall (10 pictures). Key: 0.5 pt each + 1 for all correct (scored here as 0.6 each).",
+     "points": 0.6,
+     "topic": "e",
+     "answerSource": "key",
+     "accept": [
+      "block",
+      "ledge",
+      "cataract",
+      "block/ledge/cataract"
+     ],
+     "explanation": "A wide sheet descending from a broad stream - a block (ledge/cataract) waterfall.",
+     "figures": [
+      {
+       "page": 12,
+       "imgs": [
+        "p12i5"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "q4_7_6",
+     "num": "4.7.6",
+     "type": "short",
+     "prompt": "Identify the type of waterfall shown in picture 6.",
+     "context": "Identify the type of waterfall (10 pictures). Key: 0.5 pt each + 1 for all correct (scored here as 0.6 each).",
+     "points": 0.6,
+     "topic": "e",
+     "answerSource": "key",
+     "accept": [
+      "tiered",
+      "multi-step",
+      "multistep",
+      "stepped"
+     ],
+     "explanation": "A series of distinct drops, each with its own pool - tiered (multi-step).",
+     "figures": [
+      {
+       "page": 12,
+       "imgs": [
+        "p12i6"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "q4_7_7",
+     "num": "4.7.7",
+     "type": "short",
+     "prompt": "Identify the type of waterfall shown in picture 7.",
+     "context": "Identify the type of waterfall (10 pictures). Key: 0.5 pt each + 1 for all correct (scored here as 0.6 each).",
+     "points": 0.6,
+     "topic": "e",
+     "answerSource": "key",
+     "accept": [
+      "horsetail"
+     ],
+     "explanation": "The water keeps contact with the rock as it descends - a horsetail.",
+     "figures": [
+      {
+       "page": 12,
+       "imgs": [
+        "p12i7"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "q4_7_8",
+     "num": "4.7.8",
+     "type": "short",
+     "prompt": "Identify the type of waterfall shown in picture 8.",
+     "context": "Identify the type of waterfall (10 pictures). Key: 0.5 pt each + 1 for all correct (scored here as 0.6 each).",
+     "points": 0.6,
+     "topic": "e",
+     "answerSource": "key",
+     "accept": [
+      "cascade"
+     ],
+     "explanation": "Water descends a series of rock steps - a cascade.",
+     "figures": [
+      {
+       "page": 12,
+       "imgs": [
+        "p12i8"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "q4_7_9",
+     "num": "4.7.9",
+     "type": "short",
+     "prompt": "Identify the type of waterfall shown in picture 9.",
+     "context": "Identify the type of waterfall (10 pictures). Key: 0.5 pt each + 1 for all correct (scored here as 0.6 each).",
+     "points": 0.6,
+     "topic": "e",
+     "answerSource": "key",
+     "accept": [
+      "plunge"
+     ],
+     "explanation": "The water free-falls vertically, losing contact with the rock - a plunge waterfall.",
+     "figures": [
+      {
+       "page": 12,
+       "imgs": [
+        "p12i9"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "q4_7_10",
+     "num": "4.7.10",
+     "type": "short",
+     "prompt": "Identify the type of waterfall shown in picture 10.",
+     "context": "Identify the type of waterfall (10 pictures). Key: 0.5 pt each + 1 for all correct (scored here as 0.6 each).",
+     "points": 0.6,
+     "topic": "e",
+     "answerSource": "key",
+     "accept": [
+      "slide"
+     ],
+     "explanation": "Water glides down a sloping rock surface while staying in contact - a slide.",
+     "figures": [
+      {
+       "page": 12,
+       "imgs": [
+        "p12i10"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "q4_8",
+     "num": "4.8",
+     "type": "free",
+     "prompt": "A particle of alluvium travels all the way from rest to an alluvial fan. Describe the process for how this occurs and what regions/places the particle has to pass through.",
+     "points": 3,
+     "topic": "e",
+     "answerSource": "key",
+     "rubric": [
+      {
+       "text": "Particle is eroded/picked up and transported by flowing water (stream, often during a flood)",
+       "pts": 1
+      },
+      {
+       "text": "Travels through the feeder canyon (mountain valley) to the apex at the mountain front",
+       "pts": 1
+      },
+      {
+       "text": "At the apex the channel widens, gradient/velocity drop, and it is deposited spread out on the fan surface",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "The particle is picked up by a flowing stream (commonly during a flood) and carried down a confined feeder canyon to the apex, the narrow point where the canyon exits the mountain front. Beyond the apex the flow spreads out and the gradient drops, so velocity falls and the particle is deposited on the fan surface.",
+     "explanation": "Alluvial fans form where confined flow suddenly loses confinement and slope."
+    },
+    {
+     "id": "q4_9",
+     "num": "4.9",
+     "type": "mc",
+     "prompt": "What is a floodplain?",
+     "points": 1,
+     "topic": "e",
+     "answerSource": "key",
+     "choices": [
+      "Area of land near a stream/river",
+      "Plains/Prairies when, with heavy rain, can lead to flash floods",
+      "Area of land surrounding a lake",
+      "Beaches (near the ocean)"
+     ],
+     "answer": 0,
+     "explanation": "A floodplain is the flat land next to a river that is built by and covered during floods."
+    },
+    {
+     "id": "q4_10",
+     "num": "4.10",
+     "type": "free",
+     "prompt": "Reelfoot Lake, found in Tennessee, is a shallow oxbow lake created by an earthquake. How can an earthquake form an oxbow lake?",
+     "points": 2,
+     "topic": "e",
+     "answerSource": "key",
+     "rubric": [
+      {
+       "text": "Ground shaking/uplift/subsidence changes the land surface (e.g., the 1811-12 New Madrid quakes)",
+       "pts": 1
+      },
+      {
+       "text": "This forces the river to change course/cut off a bend or dams flow, leaving an isolated water body",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Earthquakes can uplift or drop the ground and change the river's gradient. During the 1811-12 New Madrid earthquakes this forced the Mississippi to shift course; abandoned channel segments and subsided areas filled with water and were cut off from the river, forming lakes like Reelfoot Lake.",
+     "explanation": "Tectonic deformation can force avulsion/cutoff of river channels."
+    },
+    {
+     "id": "q4_11",
+     "num": "4.11",
+     "type": "free",
+     "prompt": "There are 3 types of bedding which can be found in a simple delta: bottomset, foreset (\"frontset\"), topset. Order these 3 types of bedding in order of finest to coarsest.",
+     "points": 3,
+     "topic": "e",
+     "answerSource": "key",
+     "rubric": [
+      {
+       "text": "Bottomset beds are the finest (silt/clay settled offshore)",
+       "pts": 1.5
+      },
+      {
+       "text": "Key order: Bottomset, Topset, Foreset (coarsest). Many textbooks list topset beds as coarse, so 'Bottomset, Foreset, Topset' is also defensible.",
+       "pts": 1.5
+      }
+     ],
+     "modelAnswer": "Bottomset (finest), topset, foreset (coarsest) per the key. Bottomset beds are fine silt and clay carried far out and settled from suspension; foreset beds are the inclined sand and gravel dumped at the delta front; topset beds are the fluvial channel and floodplain sediments on top.",
+     "explanation": "The fine material travels farthest (bottomsets); the delta-front foresets are coarse."
+    },
+    {
+     "id": "q4_12",
+     "num": "4.12",
+     "type": "free",
+     "prompt": "Oxbow lakes are formed when the bends are cutoff for a shorter path, but how do these cutoffs/chutes occur?",
+     "points": 3,
+     "topic": "e",
+     "answerSource": "key",
+     "rubric": [
+      {
+       "text": "Lateral erosion on outer banks narrows the neck between two meander loops",
+       "pts": 1
+      },
+      {
+       "text": "During floods/high water the river breaks through the neck (neck cutoff) or across the point bar (chute cutoff)",
+       "pts": 1
+      },
+      {
+       "text": "The steeper, shorter path captures the flow; sediment seals off the old loop, leaving an oxbow lake",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Erosion on the outsides of adjacent bends narrows the neck of a meander loop. During high water the river cuts through the neck (neck cutoff) or across the point bar along a chute (chute cutoff). The new, shorter, steeper path takes the flow, and deposition seals the ends of the old loop, leaving an isolated oxbow lake.",
+     "explanation": "Cutoffs happen when bend migration and floods create a shorter, steeper path."
+    },
+    {
+     "id": "q4_13",
+     "num": "4.13",
+     "type": "free",
+     "prompt": "How do levees form naturally? Name 1 advantage of creating levees artificially, and 1 disadvantage of creating levees artificially.",
+     "points": 4,
+     "topic": "e",
+     "answerSource": "key",
+     "rubric": [
+      {
+       "text": "Natural levees: during floods, water spills over the banks and slows, depositing coarsest sediment right next to the channel",
+       "pts": 2
+      },
+      {
+       "text": "Advantage (e.g., protect land/towns from flooding; can be built higher/stronger)",
+       "pts": 1
+      },
+      {
+       "text": "Disadvantage (e.g., expensive; can fail catastrophically; raise flood stage downstream; cut floodplain off from sediment/nutrients)",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "When a river overflows its banks during a flood, the water slows abruptly outside the channel and drops its coarsest sediment right next to the channel. Repeated floods build these deposits into ridges - natural levees. Artificial levees can be built higher and stronger to protect towns and farms from flooding. However, they are expensive, can fail catastrophically, push flood water downstream (higher stages elsewhere), and stop sediment from replenishing the floodplain.",
+     "explanation": "Levees form from overbank deposition; artificial ones trade local protection for other costs."
+    },
+    {
+     "id": "q4_14",
+     "num": "4.14",
+     "type": "free",
+     "prompt": "Point bars generally reflect what characteristic of a river? What happens to the point bar when the river is flooded?",
+     "points": 2,
+     "topic": "d",
+     "answerSource": "key",
+     "rubric": [
+      {
+       "text": "Key: the river's capacity (sediment load deposited on the inner bend reflects how much it can carry)",
+       "pts": 1
+      },
+      {
+       "text": "When flooded, the point bar is submerged and can accumulate debris/driftwood and new sediment",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "The key says point bars reflect the river's capacity: they form from load deposited on the slow inside of a bend. During a flood the point bar is submerged and receives new sediment, debris and driftwood.",
+     "explanation": "Point bars are depositional features on the inner, slower side of meanders."
+    },
+    {
+     "id": "q4_15",
+     "num": "4.15",
+     "type": "free",
+     "prompt": "Let's finish this section with an easy question. How do the meanders in a meandering stream form?",
+     "points": 2,
+     "topic": "e",
+     "answerSource": "key",
+     "rubric": [
+      {
+       "text": "Water flows faster on the outer bend, eroding the outer bank (cut bank)",
+       "pts": 1
+      },
+      {
+       "text": "and deposits sediment on the inner bends (point bars), so bends grow and migrate",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Flow swings to the outside of each bend, where faster water erodes the bank (cut bank), while slower water on the inside deposits sediment as point bars. Erosion on the outside and deposition on the inside make the bends grow and migrate into meanders.",
+     "explanation": "Asymmetric erosion/deposition across a bend amplifies curvature."
+    }
+   ]
+  },
+  {
+   "title": "Section 5: Lakes (50 pts)",
+   "questions": [
+    {
+     "id": "q5_1",
+     "num": "5.1",
+     "type": "mc",
+     "prompt": "The world's largest artificial lake by volume:",
+     "points": 1,
+     "topic": "h",
+     "answerSource": "key",
+     "choices": [
+      "Lake Volta",
+      "Manicouagan Réservoir",
+      "Lake Kariba",
+      "Lake Nasser"
+     ],
+     "answer": 2,
+     "explanation": "Lake Kariba (Zambia-Zimbabwe) holds about 180 km³, the largest reservoir by volume."
+    },
+    {
+     "id": "q5_2",
+     "num": "5.2",
+     "type": "free",
+     "prompt": "Describe the formation of a tectonic lake.",
+     "points": 2,
+     "topic": "h",
+     "answerSource": "key",
+     "rubric": [
+      {
+       "text": "Formed by deformation/movement of Earth's crust (faulting, tilting, folding, warping, rifting)",
+       "pts": 1
+      },
+      {
+       "text": "which creates a depression/basin (e.g., graben) that fills with water",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Tectonic lakes form when movements of Earth's crust - faulting, rifting, tilting, folding or warping - create a basin (such as a down-dropped graben) that then fills with water. Examples: Lake Baikal, Lake Tanganyika.",
+     "explanation": "Crustal deformation creates the basin."
+    },
+    {
+     "id": "q5_3",
+     "num": "5.3",
+     "type": "numeric",
+     "prompt": "What percent of Earth's liquid surface freshwater is contained in lakes?",
+     "points": 1,
+     "topic": "h",
+     "answerSource": "key",
+     "value": 87,
+     "tol": 5,
+     "unit": "%",
+     "explanation": "USGS: about 87% of liquid surface freshwater is in lakes (swamps ~11%, rivers ~2%)."
+    },
+    {
+     "id": "q5_4A",
+     "num": "5.4A",
+     "type": "short",
+     "prompt": "Label part A of the lake zone diagram.",
+     "points": 1,
+     "topic": "h",
+     "answerSource": "key",
+     "accept": [
+      "littoral zone",
+      "littoral"
+     ],
+     "explanation": "A spans the shallow nearshore area with rooted plants - the littoral zone.",
+     "figures": [
+      {
+       "page": 15,
+       "imgs": [
+        "p15i1"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "q5_4B",
+     "num": "5.4B",
+     "type": "short",
+     "prompt": "Label part B of the lake zone diagram.",
+     "points": 1,
+     "topic": "h",
+     "answerSource": "key",
+     "accept": [
+      "limnetic zone",
+      "limnetic",
+      "pelagic",
+      "open water zone"
+     ],
+     "explanation": "B is the open-water area beyond the littoral zone - the limnetic zone.",
+     "figures": [
+      {
+       "page": 15,
+       "imgs": [
+        "p15i1"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "q5_4C",
+     "num": "5.4C",
+     "type": "short",
+     "prompt": "Label part C of the lake zone diagram.",
+     "points": 1,
+     "topic": "h",
+     "answerSource": "key",
+     "accept": [
+      "photic",
+      "photic zone",
+      "euphotic",
+      "euphotic zone"
+     ],
+     "explanation": "C is the upper light zone where photosynthesis is possible - the photic zone.",
+     "figures": [
+      {
+       "page": 15,
+       "imgs": [
+        "p15i1"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "q5_4D",
+     "num": "5.4D",
+     "type": "short",
+     "prompt": "Label part D of the lake zone diagram.",
+     "points": 1,
+     "topic": "h",
+     "answerSource": "key",
+     "accept": [
+      "epilimnion"
+     ],
+     "explanation": "D is the warm, mixed upper temperature layer - the epilimnion.",
+     "figures": [
+      {
+       "page": 15,
+       "imgs": [
+        "p15i1"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "q5_4E",
+     "num": "5.4E",
+     "type": "short",
+     "prompt": "Label part E of the lake zone diagram.",
+     "points": 1,
+     "topic": "h",
+     "answerSource": "key",
+     "accept": [
+      "aphotic",
+      "aphotic zone",
+      "profundal"
+     ],
+     "explanation": "E is the lower light zone where light is insufficient for photosynthesis - the aphotic zone.",
+     "figures": [
+      {
+       "page": 15,
+       "imgs": [
+        "p15i1"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "q5_4F",
+     "num": "5.4F",
+     "type": "short",
+     "prompt": "Label part F of the lake zone diagram.",
+     "points": 1,
+     "topic": "h",
+     "answerSource": "key",
+     "accept": [
+      "thermocline",
+      "metalimnion"
+     ],
+     "explanation": "F is the layer of rapid temperature change - the thermocline (metalimnion).",
+     "figures": [
+      {
+       "page": 15,
+       "imgs": [
+        "p15i1"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "q5_4G",
+     "num": "5.4G",
+     "type": "short",
+     "prompt": "Label part G of the lake zone diagram.",
+     "points": 1,
+     "topic": "h",
+     "answerSource": "key",
+     "accept": [
+      "hypolimnion"
+     ],
+     "explanation": "G is the cold, dense bottom temperature layer - the hypolimnion.",
+     "figures": [
+      {
+       "page": 15,
+       "imgs": [
+        "p15i1"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "q5_5",
+     "num": "5.5",
+     "type": "free",
+     "prompt": "Compare and contrast a cold monomictic lake with a warm monomictic lake. Give as many details as possible.",
+     "points": 6,
+     "topic": "h",
+     "answerSource": "key",
+     "rubric": [
+      {
+       "text": "Similarity: both mix (turn over) only once per year",
+       "pts": 1
+      },
+      {
+       "text": "Cold monomictic: ice-covered most of the year; water stays ≤ 4 °C",
+       "pts": 1
+      },
+      {
+       "text": "Cold monomictic: ice prevents winter mixing; mixes once in the brief summer (no significant stratification then)",
+       "pts": 1
+      },
+      {
+       "text": "Warm monomictic: never freezes; thermally stratified most of the year (warm epilimnion over cool hypolimnion, no summer mixing)",
+       "pts": 1
+      },
+      {
+       "text": "Warm monomictic: mixes once in winter when surface cools to bottom temperature",
+       "pts": 1
+      },
+      {
+       "text": "Cold = polar/cold-climate/high-altitude lakes; warm = temperate-warm/tropical/subtropical (or coastal) lakes",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Both mix completely only once a year. Cold monomictic lakes are ice-covered most of the year and never rise above 4 °C. The ice prevents winter mixing, and during their brief summer they lack strong stratification and mix top to bottom; they occur in polar and cold regions. Warm monomictic lakes never freeze and are thermally stratified for most of the year, with the warm epilimnion over the colder hypolimnion preventing mixing. In winter the surface cools to the bottom temperature and the lake mixes thoroughly; they are typical of warm temperate and tropical regions.",
+     "explanation": "Monomictic = one mixing period per year; cold ones mix in summer, warm ones in winter."
+    },
+    {
+     "id": "q5_6",
+     "num": "5.6",
+     "type": "short",
+     "prompt": "What type of lake is the image below?",
+     "points": 1,
+     "topic": "h",
+     "answerSource": "key",
+     "accept": [
+      "solution lake",
+      "solution",
+      "karst lake",
+      "sinkhole lake",
+      "doline lake"
+     ],
+     "explanation": "The clear, round, steep-sided pool in a forest is a sinkhole filled with groundwater - a solution (karst) lake formed by dissolution of limestone.",
+     "figures": [
+      {
+       "page": 16,
+       "imgs": [
+        "p16i1"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "q5_7",
+     "num": "5.7",
+     "type": "free",
+     "prompt": "What is the type of lake below and how does it form?",
+     "points": 2,
+     "topic": "h",
+     "answerSource": "key",
+     "rubric": [
+      {
+       "text": "Oasis lake (desert lake)",
+       "pts": 1
+      },
+      {
+       "text": "Groundwater from an aquifer/underground river reaches the surface (under pressure or where the land is low/eroded to the water table) and pools in the desert",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "An oasis lake. In a desert, groundwater from an aquifer or underground river reaches the surface - under artesian pressure or where wind has eroded the land down to the water table - and enough water collects to form a lake.",
+     "explanation": "Oases are where groundwater reaches the surface in deserts.",
+     "figures": [
+      {
+       "page": 16,
+       "imgs": [
+        "p16i2"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "q5_8",
+     "num": "5.8",
+     "type": "free",
+     "prompt": "What is the relationship between calderas and the formation of lakes? What is the name of this type of lake? Give an example of it.",
+     "points": 4,
+     "topic": "h",
+     "answerSource": "key",
+     "rubric": [
+      {
+       "text": "A caldera forms when a volcano erupts and the summit collapses into the emptied magma chamber",
+       "pts": 1.5
+      },
+      {
+       "text": "Precipitation/snowmelt/groundwater fills the caldera",
+       "pts": 1
+      },
+      {
+       "text": "Name: caldera (volcanic crater) lake",
+       "pts": 1
+      },
+      {
+       "text": "Example: Crater Lake (Oregon), also Lake Toba, Taupō, etc.",
+       "pts": 0.5
+      }
+     ],
+     "modelAnswer": "When a volcano erupts and empties its magma chamber, the summit collapses into a large basin called a caldera. Rain, snowmelt and groundwater collect in it to form a caldera (volcanic crater) lake, e.g., Crater Lake in Oregon (also Lake Toba, Lake Taupō).",
+     "explanation": "Caldera collapse creates deep closed basins that fill with water."
+    },
+    {
+     "id": "q5_9",
+     "num": "5.9",
+     "type": "free",
+     "prompt": "There are 3 lakes. Lake A has one inflow and one outflow stream. Lake B has one outflow stream. Lake C has one inflow stream. All lakes have the same characteristics besides the inflow and outflow. Assume that the inflow of all lakes are equal to the outflow of all lakes. How will the level of water change in each of the lakes in relation to each other? What is the primary source of the loss of water in each?",
+     "points": 4,
+     "topic": "h",
+     "answerSource": "key",
+     "rubric": [
+      {
+       "text": "Lake A: level stays about the same (inflow balances outflow)",
+       "pts": 1
+      },
+      {
+       "text": "Lake B: level decreases (only outflow)",
+       "pts": 1
+      },
+      {
+       "text": "Lake C: level increases (only inflow)",
+       "pts": 1
+      },
+      {
+       "text": "Main loss: outlet stream for A and B; evaporation (and seepage/infiltration) for C (closed lake)",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Lake A stays roughly constant because inflow balances outflow. Lake B loses water and its level drops because it has an outflow but no inflow. Lake C gains water and rises because it has inflow but no outlet. Lakes A and B lose water mainly through their outlet stream; Lake C (a closed lake) loses water mainly by evaporation and seepage into the ground.",
+     "explanation": "Simple water-budget reasoning: change in storage = inputs − outputs."
+    },
+    {
+     "id": "q5_10",
+     "num": "5.10",
+     "type": "free",
+     "prompt": "Why can thermal stratification lead to problems for aquatic plants in the hypolimnion in deep lakes?",
+     "points": 3,
+     "topic": "h",
+     "answerSource": "key",
+     "rubric": [
+      {
+       "text": "Stratification isolates the hypolimnion from the atmosphere/surface - no mixing to resupply oxygen",
+       "pts": 1
+      },
+      {
+       "text": "Little light reaches it, so little photosynthesis; decomposition consumes oxygen",
+       "pts": 1
+      },
+      {
+       "text": "Result: hypoxia/anoxia (oxygen depletion) that harms organisms needing oxygen",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "During stratification the hypolimnion is sealed off from the atmosphere and doesn't mix with the oxygenated surface water. Little light reaches it, so photosynthesis is minimal, while decomposition of sinking organic matter uses up oxygen. The hypolimnion becomes oxygen-depleted (hypoxic/anoxic), which harms organisms that need oxygen.",
+     "explanation": "No mixing + decomposition = oxygen depletion at depth."
+    },
+    {
+     "id": "q5_11",
+     "num": "5.11",
+     "type": "free",
+     "prompt": "Rank the following 4 trophic classifications in order of increasing productivity: Hypertrophic, Mesotrophic, Oligotrophic, Eutrophic. Explain how you know using Secchi depth and what Secchi depth measures.",
+     "points": 5,
+     "topic": "h",
+     "answerSource": "key",
+     "rubric": [
+      {
+       "text": "Order: Oligotrophic < Mesotrophic < Eutrophic < Hypertrophic",
+       "pts": 2
+      },
+      {
+       "text": "Secchi depth measures water transparency/clarity (depth at which a Secchi disk disappears)",
+       "pts": 1.5
+      },
+      {
+       "text": "More productive lakes have more algae/turbidity, so a shallower Secchi depth; oligotrophic lakes have the greatest Secchi depth",
+       "pts": 1.5
+      }
+     ],
+     "modelAnswer": "Oligotrophic, mesotrophic, eutrophic, hypertrophic. Secchi depth measures water transparency: it is the depth at which a black-and-white disk lowered into the water disappears from view. Productive lakes have more algae (chlorophyll) and particles, so light is blocked and the Secchi depth is shallow. Oligotrophic lakes are clearest and have the deepest Secchi depths.",
+     "explanation": "Secchi depth decreases as trophic state/productivity increases."
+    },
+    {
+     "id": "q5_12",
+     "num": "5.12",
+     "type": "mc",
+     "prompt": "This diagram is an isotherm of Lake Maggiore. The lines are in degrees celsius. How would you classify this lake in terms of stratification?",
+     "points": 1,
+     "topic": "h",
+     "answerSource": "key",
+     "choices": [
+      "Monomictic",
+      "Amictic",
+      "Dimictic",
+      "Polymictic"
+     ],
+     "answer": 0,
+     "explanation": "Lake Maggiore never freezes (winter water stays near 7 °C, roughly uniform), stratifies in summer, and mixes once in winter - (warm) monomictic.",
+     "figures": [
+      {
+       "page": 18,
+       "imgs": [
+        "p18i1"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "q5_13",
+     "num": "5.13",
+     "type": "free",
+     "prompt": "Give a quick explanation of how each process can lead to lake formation. The processes are glaciation, rifting, and faulting.",
+     "points": 6,
+     "topic": "h",
+     "answerSource": "key",
+     "rubric": [
+      {
+       "text": "Glaciation: glaciers erode/scour basins and leave depressions (cirques, kettles, moraine dams) that fill with meltwater as they retreat",
+       "pts": 2
+      },
+      {
+       "text": "Rifting: crust pulls apart, and blocks subside along faults in the rift zone, making deep elongated basins (e.g., Baikal, Tanganyika)",
+       "pts": 2
+      },
+      {
+       "text": "Faulting: movement along faults drops/tilts blocks (graben, sag ponds), creating a depression that collects runoff/groundwater",
+       "pts": 2
+      }
+     ],
+     "modelAnswer": "Glaciation: advancing glaciers scour basins, and when they retreat they leave depressions (cirques, kettles, moraine-dammed valleys) that fill with meltwater. Rifting: as the crust is pulled apart, blocks subside along faults in the rift zone, creating long, deep basins that fill with water (Lake Baikal, the East African rift lakes). Faulting: displacement along faults drops or tilts crustal blocks, forming a depression (graben, sag pond) where rainfall and groundwater collect.",
+     "explanation": "Each process creates a closed depression that later fills with water."
+    },
+    {
+     "id": "q5_14",
+     "num": "5.14",
+     "type": "free",
+     "prompt": "What is a seiche and how is it formed?",
+     "points": 3,
+     "topic": "h",
+     "answerSource": "key",
+     "rubric": [
+      {
+       "text": "A seiche is a standing wave/oscillation of the water surface in an enclosed or partly enclosed body of water (lake)",
+       "pts": 1.5
+      },
+      {
+       "text": "Formed by strong winds and/or rapid atmospheric-pressure changes that push water to one end; when released it sloshes back and forth (also earthquakes)",
+       "pts": 1.5
+      }
+     ],
+     "modelAnswer": "A seiche is a standing wave in an enclosed or partly enclosed body of water such as a lake, where the water surface sloshes back and forth. It forms when strong winds or rapid changes in atmospheric pressure (or sometimes earthquakes) pile water up at one end; when the forcing stops, the water oscillates.",
+     "explanation": "Seiches are wind/pressure-driven standing waves in lakes."
+    },
+    {
+     "id": "q5_15",
+     "num": "5.15",
+     "type": "free",
+     "prompt": "What are the 2 main reasons why freshwater acidifies? Explain how these reasons acidify water.",
+     "points": 4,
+     "topic": "j",
+     "answerSource": "key",
+     "rubric": [
+      {
+       "text": "Atmospheric deposition (acid rain/snow/fog, dry deposition)",
+       "pts": 1
+      },
+      {
+       "text": "Explanation: SO₂ and NOₓ from fossil-fuel burning form sulfuric/nitric acid that falls into lakes and streams",
+       "pts": 1
+      },
+      {
+       "text": "Soil leaching / runoff (from soils/agriculture)",
+       "pts": 1
+      },
+      {
+       "text": "Explanation: water draining acidic soils (or soils stripped of buffering base cations) carries acids/aluminum, fertilizers and chemicals into water bodies",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "1) Atmospheric deposition: SO₂ and NOₓ from burning fossil fuels form sulfuric and nitric acid that reach lakes and streams as acid rain, snow, fog or dry particles. 2) Soil leaching: excess water draining through soils removes buffering base cations and carries acids (and aluminum, fertilizer-derived nitrogen and other chemicals) into water bodies.",
+     "explanation": "Key: atmospheric deposition and soil leaching."
+    }
+   ]
+  },
+  {
+   "title": "Section 6: Groundwater (38 pts)",
+   "questions": [
+    {
+     "id": "q6_1A",
+     "num": "6.1A",
+     "type": "short",
+     "prompt": "Label part A in the diagram.",
+     "points": 1,
+     "topic": "g",
+     "answerSource": "key",
+     "accept": [
+      "well",
+      "pumping well"
+     ],
+     "explanation": "A is the pumping well.",
+     "figures": [
+      {
+       "page": 19,
+       "imgs": [
+        "p19i1"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "q6_1B",
+     "num": "6.1B",
+     "type": "short",
+     "prompt": "Label part B in the diagram.",
+     "points": 1,
+     "topic": "g",
+     "answerSource": "key",
+     "accept": [
+      "water table"
+     ],
+     "explanation": "B points to the dashed line at the top of the freshwater - the water table.",
+     "figures": [
+      {
+       "page": 19,
+       "imgs": [
+        "p19i1"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "q6_1C",
+     "num": "6.1C",
+     "type": "short",
+     "prompt": "Label part C in the diagram.",
+     "points": 1,
+     "topic": "g",
+     "answerSource": "key",
+     "accept": [
+      "cone of depression",
+      "drawdown"
+     ],
+     "explanation": "C is the dip in the water table around the pumping well - the cone of depression.",
+     "figures": [
+      {
+       "page": 19,
+       "imgs": [
+        "p19i1"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "q6_1D",
+     "num": "6.1D",
+     "type": "short",
+     "prompt": "Label part D in the diagram.",
+     "points": 1,
+     "topic": "g",
+     "answerSource": "key",
+     "accept": [
+      "sea level",
+      "mean sea level"
+     ],
+     "explanation": "D marks the level of the ocean surface - sea level.",
+     "figures": [
+      {
+       "page": 19,
+       "imgs": [
+        "p19i1"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "q6_1E",
+     "num": "6.1E",
+     "type": "short",
+     "prompt": "Label part E in the diagram.",
+     "points": 1,
+     "topic": "g",
+     "answerSource": "key",
+     "accept": [
+      "freshwater-seawater interface",
+      "saltwater interface",
+      "fresh/salt water interface",
+      "transition zone",
+      "interface"
+     ],
+     "explanation": "E is the boundary between fresh groundwater and denser seawater.",
+     "figures": [
+      {
+       "page": 19,
+       "imgs": [
+        "p19i1"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "q6_1F",
+     "num": "6.1F",
+     "type": "short",
+     "prompt": "Label part F in the diagram.",
+     "points": 1,
+     "topic": "g",
+     "answerSource": "key",
+     "accept": [
+      "saltwater intrusion",
+      "seawater intrusion",
+      "saltwater upconing",
+      "upconing"
+     ],
+     "explanation": "F shows salt water rising toward the well (upconing) - saltwater intrusion.",
+     "figures": [
+      {
+       "page": 19,
+       "imgs": [
+        "p19i1"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "q6_2",
+     "num": "6.2",
+     "type": "free",
+     "prompt": "This isn't your normal groundwater/aquifer diagram, but rather a diagram of a specific type of groundwater interaction. What is the specific type of aquifer shown here? How can you tell?",
+     "points": 3,
+     "topic": "g",
+     "answerSource": "key",
+     "rubric": [
+      {
+       "text": "Coastal aquifer",
+       "pts": 1.5
+      },
+      {
+       "text": "Evidence: freshwater meets/overlies seawater along an interface near the coast (saltwater intrusion toward the well)",
+       "pts": 1.5
+      }
+     ],
+     "modelAnswer": "A coastal aquifer. You can tell because fresh groundwater meets denser seawater along an interface at the coast, and pumping draws salt water up toward the well (saltwater intrusion).",
+     "explanation": "Fresh-salt interface = coastal aquifer.",
+     "figures": [
+      {
+       "page": 19,
+       "imgs": [
+        "p19i1"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "q6_3",
+     "num": "6.3",
+     "type": "free",
+     "prompt": "What effect does excess phosphorus have on the quality of groundwater? Explain.",
+     "points": 2,
+     "topic": "j",
+     "answerSource": "key",
+     "rubric": [
+      {
+       "text": "Lowers water quality (nutrient pollution)",
+       "pts": 1
+      },
+      {
+       "text": "Excess nutrients feed algae/plant growth (eutrophication) where the water discharges, leading to low dissolved oxygen that harms animals",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "It degrades water quality. Phosphorus is a nutrient, so where the groundwater discharges into lakes and streams it fuels excessive algae and plant growth (eutrophication). Decay of that growth uses up dissolved oxygen and harms aquatic animals.",
+     "explanation": "Phosphorus is usually the limiting nutrient for freshwater algae."
+    },
+    {
+     "id": "q6_4",
+     "num": "6.4",
+     "type": "free",
+     "prompt": "Why is laminar flow characterized as parallel lines? Name 2 characteristics of laminar flow as well.",
+     "points": 3,
+     "topic": "f",
+     "answerSource": "key",
+     "rubric": [
+      {
+       "text": "Fluid moves in smooth parallel layers/streamlines that don't cross or mix",
+       "pts": 1
+      },
+      {
+       "text": "Characteristic 1 (e.g., low velocity / low Reynolds number)",
+       "pts": 1
+      },
+      {
+       "text": "Characteristic 2 (e.g., little or no mixing/eddies/turbulence; viscous forces dominate; high momentum diffusion, low convection)",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "In laminar flow, water moves in smooth layers that slide past each other along parallel streamlines without crossing or mixing, so it is drawn as parallel lines. It occurs at low velocities (low Reynolds number), viscous forces dominate, and there are no eddies, so there is little mixing (momentum is transferred by diffusion rather than convection).",
+     "explanation": "Laminar = orderly layered flow; typical of groundwater."
+    },
+    {
+     "id": "q6_5",
+     "num": "6.5",
+     "type": "numeric",
+     "prompt": "What is the recharge rate in m of a freshwater lens with precipitation of 10 m and evapotranspiration of 8 m?",
+     "points": 2,
+     "topic": "g",
+     "answerSource": "key",
+     "value": 2,
+     "tol": 0.05,
+     "unit": "m",
+     "explanation": "Recharge ≈ precipitation − evapotranspiration = 10 − 8 = 2 m."
+    },
+    {
+     "id": "q6_6",
+     "num": "6.6",
+     "type": "free",
+     "prompt": "A certain region uses a well, but overuses this well. What will the community need to do to this well to continue using this well? Why?",
+     "points": 2,
+     "topic": "g",
+     "answerSource": "key",
+     "rubric": [
+      {
+       "text": "Deepen the well (drill deeper)",
+       "pts": 1
+      },
+      {
+       "text": "Overpumping lowers the water table below the well intake, so the well must reach the lowered water table",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "They will need to drill the well deeper. Pumping faster than recharge lowers the water table, eventually below the bottom of the well, so the well must be deepened to keep reaching saturated ground (better still, reduce pumping).",
+     "explanation": "Overdraft lowers the water table."
+    },
+    {
+     "id": "q6_7",
+     "num": "6.7",
+     "type": "free",
+     "prompt": "How does water exactly move up in an artesian well if gravity pulls the water down?",
+     "points": 2,
+     "topic": "g",
+     "answerSource": "key",
+     "rubric": [
+      {
+       "text": "Confined aquifer is recharged at a higher elevation and trapped between impermeable layers",
+       "pts": 1
+      },
+      {
+       "text": "The weight of the water in the aquifer creates hydrostatic pressure that pushes water up the well (toward the potentiometric surface)",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "The aquifer is confined between impermeable layers and recharged at a higher elevation. The weight of the water upslope puts the confined water under hydrostatic pressure, and when a well taps the aquifer that pressure pushes the water up the well toward the potentiometric surface, even to ground level.",
+     "explanation": "Hydrostatic pressure in a confined aquifer drives artesian flow."
+    },
+    {
+     "id": "q6_8",
+     "num": "6.8",
+     "type": "multi",
+     "prompt": "On which of the following can a perched water table be formed? Select all that apply.",
+     "points": 2,
+     "topic": "g",
+     "answerSource": "key",
+     "choices": [
+      "Aquiclude",
+      "Aquitard",
+      "Aquifer",
+      "Artesian well",
+      "Piezometric Surface"
+     ],
+     "answers": [
+      0,
+      1
+     ],
+     "explanation": "A perched water table forms where infiltrating water is held up above the main water table by a local low-permeability layer - an aquiclude or aquitard (e.g., a clay lens)."
+    },
+    {
+     "id": "q6_9",
+     "num": "6.9",
+     "type": "short",
+     "prompt": "If a perched water table intersects a valley wall, how/from where will the water be discharged?",
+     "points": 1,
+     "topic": "g",
+     "answerSource": "key",
+     "accept": [
+      "spring",
+      "springs",
+      "as a spring",
+      "seep",
+      "hillside spring"
+     ],
+     "explanation": "Where the perched water table meets the land surface on a valley wall, groundwater flows out as a spring (contact spring)."
+    },
+    {
+     "id": "q6_10",
+     "num": "6.10",
+     "type": "free",
+     "prompt": "Aquifer R is an unconfined aquifer and Aquifer P is a confined aquifer. What is the difference between a cone of depression in Aquifer R and Aquifer P?",
+     "points": 3,
+     "topic": "g",
+     "answerSource": "key",
+     "rubric": [
+      {
+       "text": "Unconfined (R): the actual water table is lowered - pores are physically drained",
+       "pts": 1.5
+      },
+      {
+       "text": "Confined (P): the aquifer stays saturated; only the pressure (potentiometric) surface/pressure head drops",
+       "pts": 1.5
+      }
+     ],
+     "modelAnswer": "In unconfined Aquifer R, the cone of depression is a real lowering of the water table: the pores around the well are drained. In confined Aquifer P, the aquifer stays saturated and only the pressure head drops, so the cone is in the potentiometric surface.",
+     "explanation": "Confined cones are pressure cones, not dewatered zones."
+    },
+    {
+     "id": "q6_11",
+     "num": "6.11",
+     "type": "mc",
+     "prompt": "Over time, aquifer R has 2 cones of depressions which intersect each other. How does this affect the water level of the aquifer, if at all?",
+     "points": 1,
+     "topic": "g",
+     "answerSource": "key",
+     "choices": [
+      "No change",
+      "Increase",
+      "Decrease"
+     ],
+     "answer": 2,
+     "explanation": "Where cones of depression overlap, their drawdowns add, lowering the water level further."
+    },
+    {
+     "id": "q6_12",
+     "num": "6.12",
+     "type": "free",
+     "prompt": "In terms of flow patterns, how is the use of Darcy's formula limited? If we have a short period of time, what do we add to Darcy's formula to account for this?",
+     "points": 3,
+     "topic": "g",
+     "answerSource": "key",
+     "rubric": [
+      {
+       "text": "Darcy's law only applies to laminar flow (low Reynolds number), not turbulent flow (e.g., karst conduits, fractures, near wells)",
+       "pts": 1.5
+      },
+      {
+       "text": "For short periods (transient, unsteady flow), add a time derivative (storage term), e.g., the transient groundwater flow equation",
+       "pts": 1.5
+      }
+     ],
+     "modelAnswer": "Darcy's law is valid only for laminar flow, not for turbulent flow such as in karst conduits, large fractures, or close to pumping wells. It also assumes steady state. For short time periods (transient flow) a time-derivative storage term must be added, giving the groundwater flow (diffusion) equation.",
+     "explanation": "Darcy = laminar, steady flow; transient problems need a ∂h/∂t term."
+    },
+    {
+     "id": "q6_13",
+     "num": "6.13",
+     "type": "numeric",
+     "prompt": "What is the specific discharge in m/s of an aquifer with a hydraulic gradient of 0.25 and passes through medium sand, which has a hydraulic conductivity of 3 m/d?",
+     "points": 4,
+     "topic": "g",
+     "answerSource": "key",
+     "value": 8.68e-06,
+     "tol": 2e-07,
+     "unit": "m/s",
+     "explanation": "Darcy: q = K·i. K = 3 m/day ÷ 86,400 s/day = 3.472 × 10⁻⁵ m/s; q = 3.472 × 10⁻⁵ × 0.25 = 8.68 × 10⁻⁶ m/s."
+    },
+    {
+     "id": "q6_14",
+     "num": "6.14",
+     "type": "multi",
+     "prompt": "Which of the following defines the zone of saturation or is another name? Choose all that apply.",
+     "points": 1,
+     "topic": "g",
+     "answerSource": "key",
+     "choices": [
+      "Phreatic Zone",
+      "Vadose Zone",
+      "Pores in rock/soil contain air and water",
+      "Pores contain only water"
+     ],
+     "answers": [
+      0,
+      3
+     ],
+     "explanation": "The zone of saturation (phreatic zone) is where all pores are filled with water. The vadose zone has pores with both air and water."
+    },
+    {
+     "id": "q6_15",
+     "num": "6.15",
+     "type": "free",
+     "prompt": "There are 2 aquifers, aquifer C and aquifer D. They both are located in the same region and the water company is deciding which groundwater to get water from. If the main difference is that aquifer C is much older than aquifer D, from which aquifer should the water company get the water from to have the chance of getting the cleanest/healthiest water? Why?",
+     "points": 3,
+     "topic": "g",
+     "answerSource": "key",
+     "rubric": [
+      {
+       "text": "Aquifer D (the younger one)",
+       "pts": 1
+      },
+      {
+       "text": "Water in the older aquifer has been in contact with rock longer and dissolved more minerals/elements",
+       "pts": 1
+      },
+      {
+       "text": "so it is more likely to contain high dissolved solids or harmful elements (e.g., arsenic, salts)",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Aquifer D. Over time groundwater dissolves more and more material from the surrounding rock, so the water in the older aquifer C is likely to contain more dissolved solids, including potentially harmful elements, than the younger aquifer D.",
+     "explanation": "Key reasoning: longer water-rock contact means more dissolved material."
+    }
+   ]
+  },
+  {
+   "title": "Section 7: Sediments & Stream flow (30 pts)",
+   "questions": [
+    {
+     "id": "q7_1",
+     "num": "7.1",
+     "type": "short",
+     "prompt": "Rank the stream load from largest to smallest (particle size): bed load, dissolved load, suspended load.",
+     "points": 2,
+     "topic": "d",
+     "answerSource": "key",
+     "accept": [
+      "bed load, suspended load, dissolved load",
+      "bedload, suspended load, dissolved load",
+      "bed, suspended, dissolved"
+     ],
+     "explanation": "Bed load is the coarsest (sand to boulders), suspended load is fine silt and clay, and dissolved load is individual ions."
+    },
+    {
+     "id": "q7_2",
+     "num": "7.2",
+     "type": "numeric",
+     "prompt": "A sandstone rock has a volume of 27 cubic centimeters and voidspace of 6.4 cubic centimeters, what is the porosity of the sample? Round to the nearest hundredth place. (answer as a decimal fraction)",
+     "points": 3,
+     "topic": "g",
+     "answerSource": "key",
+     "value": 0.24,
+     "tol": 0.01,
+     "explanation": "Porosity = void volume / total volume = 6.4 / 27 = 0.237 ≈ 0.24 (24%)."
+    },
+    {
+     "id": "q7_3",
+     "num": "7.3",
+     "type": "mc",
+     "prompt": "Consider the following rivers:\nRiver 1: Width at mouth is 20m, depth at mouth is 20m, max discharge is 100 m³/s.\nRiver 2: Width at mouth is 300m, depth at mouth is 10m, max discharge is 1000 m³/s.\nRiver 3: Width at mouth is 50,000m, depth at mouth is 20m, max discharge is 100,000 m³/s.\nWhich has the highest stream competence?",
+     "points": 3,
+     "topic": "d",
+     "answerSource": "corrected",
+     "confidence": "medium",
+     "choices": [
+      "River 1",
+      "River 2",
+      "River 3"
+     ],
+     "answer": 1,
+     "explanation": "Competence (largest grain that can be moved) depends on velocity. v = Q/(width × depth): River 1 = 100/400 = 0.25 m/s, River 2 = 1000/3000 = 0.33 m/s, River 3 = 100,000/1,000,000 = 0.10 m/s. River 2 is fastest, so it has the highest competence. The key said River 1, which doesn't follow from the data."
+    },
+    {
+     "id": "q7_4",
+     "num": "7.4",
+     "type": "free",
+     "prompt": "Explain the difference between permeability and porosity.",
+     "points": 2,
+     "topic": "g",
+     "answerSource": "key",
+     "rubric": [
+      {
+       "text": "Porosity: the percentage/amount of open (pore) space in a rock or sediment that can hold water",
+       "pts": 1
+      },
+      {
+       "text": "Permeability: the ability of the material to transmit water (how easily water flows through connected pores)",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Porosity is the fraction of a rock's volume that is open pore space, which is how much water it can hold. Permeability is how easily water can flow through the rock, which depends on pore size and connectivity.",
+     "explanation": "Storage vs. transmission."
+    },
+    {
+     "id": "q7_5",
+     "num": "7.5",
+     "type": "numeric",
+     "prompt": "There is a semicircle cross section of a river. The max depth is 5.6 m, the water velocity is 7.9 meters/second. What is the stream flow of this location in m³/sec?",
+     "points": 5,
+     "topic": "f",
+     "answerSource": "key",
+     "value": 389.15,
+     "tol": 1,
+     "unit": "m³/s",
+     "explanation": "The max depth of a semicircular channel equals its radius (5.6 m). A = πr²/2 = π(5.6)²/2 = 49.26 m²; Q = vA = 7.9 × 49.26 ≈ 389 m³/s."
+    },
+    {
+     "id": "q7_6",
+     "num": "7.6",
+     "type": "mc",
+     "prompt": "What type of channel is in the above image?",
+     "points": 1,
+     "topic": "d",
+     "answerSource": "key",
+     "choices": [
+      "Braided",
+      "Straight",
+      "Meandering",
+      "Hybrid"
+     ],
+     "answer": 2,
+     "explanation": "The single channel with large, looping bends is meandering.",
+     "figures": [
+      {
+       "page": 22,
+       "imgs": [
+        "p22i1"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "q7_7",
+     "num": "7.7",
+     "type": "mc",
+     "prompt": "What is the estimated sinuosity of the channel in the above image?",
+     "points": 1,
+     "topic": "d",
+     "answerSource": "key",
+     "choices": [
+      "2.0",
+      "2.7",
+      "3.5",
+      "7.4"
+     ],
+     "answer": 2,
+     "explanation": "The channel length is roughly 3.5 times the straight-line valley distance across the image (highly meandering).",
+     "figures": [
+      {
+       "page": 22,
+       "imgs": [
+        "p22i1"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "q7_8",
+     "num": "7.8",
+     "type": "numeric",
+     "prompt": "Two cities are 30.7 miles apart with a stream connecting them. If a raft floats down the stream between the towns, it will have traveled 34.9 miles. What is the stream's sinuosity?",
+     "points": 3,
+     "topic": "d",
+     "answerSource": "key",
+     "value": 1.14,
+     "tol": 0.05,
+     "explanation": "Sinuosity = channel length / straight-line distance = 34.9 / 30.7 = 1.14 (key: 1.1)."
+    },
+    {
+     "id": "q7_9",
+     "num": "7.9",
+     "type": "short",
+     "prompt": "What type of channel is in question 7.8 (sinuosity ≈ 1.14)?",
+     "points": 1,
+     "topic": "d",
+     "answerSource": "key",
+     "accept": [
+      "straight",
+      "sinuous"
+     ],
+     "explanation": "With sinuosity well under 1.5 the key classifies it as straight; under a three-way scheme (1.05-1.5) it would be 'sinuous', which is also accepted."
+    },
+    {
+     "id": "q7_10",
+     "num": "7.10",
+     "type": "free",
+     "prompt": "What is a braided channel and how are they formed?",
+     "points": 2,
+     "topic": "d",
+     "answerSource": "key",
+     "rubric": [
+      {
+       "text": "A channel divided into many smaller, interweaving channels separated by bars/temporary islands (eyots)",
+       "pts": 1
+      },
+      {
+       "text": "Formed when sediment load is high (exceeds transport capacity), so bars are deposited in the channel",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "A braided channel is a river divided into many small, interweaving channels separated by bars or temporary islands (eyots). It forms when the river carries more (coarse) sediment than it can transport, so it deposits bars that split the flow.",
+     "explanation": "Excess sediment load builds bars that split the flow."
+    },
+    {
+     "id": "q7_11",
+     "num": "7.11",
+     "type": "mc",
+     "prompt": "A clast of diameter 20 mm is classified as",
+     "points": 1,
+     "topic": "d",
+     "answerSource": "key",
+     "choices": [
+      "Sand",
+      "Pebble",
+      "Boulder",
+      "Silt"
+     ],
+     "answer": 1,
+     "explanation": "On the Wentworth scale, pebbles are 4-64 mm, so a 20 mm clast is a pebble."
+    },
+    {
+     "id": "q7_12",
+     "num": "7.12",
+     "type": "multi",
+     "prompt": "What are the typical sediment types in an aeolian environment?",
+     "points": 2,
+     "topic": "d",
+     "answerSource": "key",
+     "choices": [
+      "Gravel",
+      "Sand",
+      "Clay",
+      "Silt",
+      "Silica mud",
+      "Carbonates"
+     ],
+     "answers": [
+      1,
+      3
+     ],
+     "explanation": "Wind can move sand (dunes, by saltation) and silt (loess, in suspension); gravel is too heavy and clay is too cohesive."
+    },
+    {
+     "id": "q7_13",
+     "num": "7.13",
+     "type": "free",
+     "prompt": "What is the difference between clastic and chemical sediments?",
+     "points": 2,
+     "topic": "i",
+     "answerSource": "key",
+     "rubric": [
+      {
+       "text": "Clastic: solid fragments/particles of pre-existing rock (weathered and transported as grains)",
+       "pts": 1
+      },
+      {
+       "text": "Chemical: material transported as dissolved ions in solution that precipitates out (e.g., evaporites, some limestones)",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Clastic sediments are solid fragments of pre-existing rocks and minerals that are weathered, transported and deposited as grains. Chemical sediments are carried as dissolved ions in solution and form when minerals precipitate out (e.g., rock salt, gypsum, travertine).",
+     "explanation": "Fragments vs. precipitates."
+    },
+    {
+     "id": "q7_14",
+     "num": "7.14",
+     "type": "short",
+     "prompt": "What are the largest particles a stream can transport if its velocity is 12 cm/sec?",
+     "points": 1,
+     "topic": "d",
+     "answerSource": "key",
+     "accept": [
+      "silt"
+     ],
+     "explanation": "Using the standard particle-size vs. stream-velocity chart, ~12 cm/s keeps particles up to about silt size in transport (key: silt)."
+    },
+    {
+     "id": "q7_15",
+     "num": "7.15",
+     "type": "mc",
+     "prompt": "Stream erosion occurs the most in ___",
+     "points": 1,
+     "topic": "d",
+     "answerSource": "key",
+     "choices": [
+      "The outer bend of the stream",
+      "The end of the stream",
+      "The inner bend of the stream",
+      "The source of the stream"
+     ],
+     "answer": 0,
+     "explanation": "Fastest, deepest flow along the outer bend erodes the cut bank."
+    }
+   ]
+  },
+  {
+   "title": "Section 8: Wetlands & Critical Zone Hydrology (28 points)",
+   "questions": [
+    {
+     "id": "q8_1",
+     "num": "8.1",
+     "type": "multi",
+     "prompt": "Which of the following forces cause infiltration?",
+     "points": 2,
+     "topic": "a",
+     "answerSource": "key",
+     "choices": [
+      "Matric forces",
+      "Capillary",
+      "Friction",
+      "Gravity",
+      "Air resistance"
+     ],
+     "answers": [
+      0,
+      1,
+      3
+     ],
+     "explanation": "Infiltration is driven by gravity plus matric/capillary suction that pulls water into dry soil pores."
+    },
+    {
+     "id": "q8_2",
+     "num": "8.2",
+     "type": "free",
+     "prompt": "What is a similarity between hydraulic and hydrostatic pingos?",
+     "points": 2,
+     "topic": "a",
+     "answerSource": "key",
+     "rubric": [
+      {
+       "text": "Both are ice-cored mounds that form in permafrost regions",
+       "pts": 1
+      },
+      {
+       "text": "Both form when water freezes into an ice lens/core that pushes up the overlying ground (as permafrost advances/freezes)",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Both are ice-cored mounds in permafrost regions. In both, pressurized water freezes into a growing ice lens/core that heaves the ground upward, driven by advancing (aggrading) permafrost.",
+     "explanation": "Key: both result from advancing permafrost / both form an ice lens."
+    },
+    {
+     "id": "q8_3",
+     "num": "8.3",
+     "type": "mc",
+     "prompt": "Mangrove forests are an example of what type of wetland?",
+     "points": 1,
+     "topic": "h",
+     "answerSource": "key",
+     "choices": [
+      "Marsh",
+      "Fen",
+      "Bog",
+      "Swamp"
+     ],
+     "answer": 3,
+     "explanation": "Mangroves are woody (tree-dominated) coastal wetlands, so they are swamps."
+    },
+    {
+     "id": "q8_4",
+     "num": "8.4",
+     "type": "short",
+     "prompt": "Identify the wetland above.",
+     "points": 1,
+     "topic": "h",
+     "answerSource": "key",
+     "accept": [
+      "bog",
+      "peat bog",
+      "peatland"
+     ],
+     "explanation": "An open peatland with sphagnum mats, pools and stunted conifers is a bog.",
+     "figures": [
+      {
+       "page": 24,
+       "imgs": [
+        "p24i1"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "q8_5",
+     "num": "8.5",
+     "type": "free",
+     "prompt": "Explain the formation of the wetland (from 8.4).",
+     "points": 1,
+     "topic": "h",
+     "answerSource": "key",
+     "rubric": [
+      {
+       "text": "Peat accumulates from slowly decaying dead plant material (especially sphagnum moss) in waterlogged, acidic, nutrient-poor conditions",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Bogs form where waterlogged, acidic, nutrient-poor conditions (often fed only by rain) slow decomposition, so dead plant material, especially sphagnum moss, accumulates as peat.",
+     "explanation": "Slow decay in acidic, saturated conditions builds peat.",
+     "figures": [
+      {
+       "page": 24,
+       "imgs": [
+        "p24i1"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "q8_6",
+     "num": "8.6",
+     "type": "short",
+     "prompt": "What is the main water source (of the wetland in 8.4)?",
+     "points": 1,
+     "topic": "h",
+     "answerSource": "key",
+     "accept": [
+      "precipitation",
+      "rain",
+      "rainfall",
+      "rain and snow"
+     ],
+     "explanation": "Bogs are ombrotrophic: fed mainly by precipitation rather than groundwater or streams.",
+     "figures": [
+      {
+       "page": 24,
+       "imgs": [
+        "p24i1"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "q8_7",
+     "num": "8.7",
+     "type": "free",
+     "prompt": "Explain the difference between a marsh and a swamp.",
+     "points": 2,
+     "topic": "h",
+     "answerSource": "key",
+     "rubric": [
+      {
+       "text": "Marsh: dominated by herbaceous (non-woody) plants - grasses, reeds, sedges, cattails",
+       "pts": 1
+      },
+      {
+       "text": "Swamp: dominated by woody plants - trees and shrubs (forested wetland)",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Marshes are dominated by herbaceous (non-woody) vegetation such as grasses, reeds, sedges and cattails, while swamps are forested wetlands dominated by trees and shrubs.",
+     "explanation": "The difference is herbaceous vs. woody vegetation."
+    },
+    {
+     "id": "q8_8",
+     "num": "8.8",
+     "type": "free",
+     "prompt": "What are two factors differentiating wetlands from other terrestrial landforms?",
+     "points": 1,
+     "topic": "h",
+     "answerSource": "key",
+     "rubric": [
+      {
+       "text": "Hydric (anoxic, saturated/flooded) soils and characteristic water-adapted (hydrophytic) vegetation (0.5 each; wetland hydrology also accepted)",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Wetlands have hydric soils that are saturated or flooded long enough to become anoxic, and they support characteristic aquatic or water-adapted (hydrophytic) plants. Their wetland hydrology (frequent saturation) causes both.",
+     "explanation": "Wetlands are defined by hydrology, hydric soils, and hydrophytes."
+    },
+    {
+     "id": "q8_9a",
+     "num": "8.9a",
+     "type": "short",
+     "prompt": "Wetlands can be classified as 3 things based on the hydrology. What is the scientific name for wetlands associated with streams?",
+     "points": 0.67,
+     "topic": "h",
+     "answerSource": "key",
+     "accept": [
+      "riverine"
+     ],
+     "explanation": "Riverine wetlands occur along rivers and streams."
+    },
+    {
+     "id": "q8_9b",
+     "num": "8.9b",
+     "type": "short",
+     "prompt": "Wetlands can be classified as 3 things based on the hydrology. What is the scientific name for wetlands associated with lakes and reservoirs?",
+     "points": 0.67,
+     "topic": "h",
+     "answerSource": "key",
+     "accept": [
+      "lacustrine"
+     ],
+     "explanation": "Lacustrine wetlands occur in or around lakes and reservoirs."
+    },
+    {
+     "id": "q8_9c",
+     "num": "8.9c",
+     "type": "short",
+     "prompt": "Wetlands can be classified as 3 things based on the hydrology. What is the scientific name for wetlands isolated?",
+     "points": 0.66,
+     "topic": "h",
+     "answerSource": "key",
+     "accept": [
+      "palustrine"
+     ],
+     "explanation": "Palustrine wetlands are inland, non-tidal wetlands not tied to a river channel or lake (marshes, swamps, bogs, ponds)."
+    },
+    {
+     "id": "q8_10",
+     "num": "8.10",
+     "type": "free",
+     "prompt": "What is a vernal pool? Why are they often overlooked when talking about wetlands?",
+     "points": 2,
+     "topic": "h",
+     "answerSource": "key",
+     "rubric": [
+      {
+       "text": "A seasonal/temporary pool (fills in spring/wet season, dries in summer) providing habitat (e.g., amphibians, fairy shrimp)",
+       "pts": 1
+      },
+      {
+       "text": "Overlooked because they are small and only hold water for a short part of the year (dry much of the time)",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "A vernal pool is a seasonal, temporary pool that fills with water in spring or the wet season and dries out later, providing important fish-free breeding habitat for amphibians and invertebrates. They are often overlooked because they are small and are flooded only briefly, so they look like dry ground much of the year.",
+     "explanation": "Seasonality and small size make vernal pools easy to miss."
+    },
+    {
+     "id": "q8_11",
+     "num": "8.11",
+     "type": "free",
+     "prompt": "Areas A and B are two areas right next to each other with similar characteristics except that area B has a smaller region made up of wetlands than area A. During a flood, which area would you rather live in to face the least effects? Why?",
+     "points": 3,
+     "topic": "h",
+     "answerSource": "key",
+     "rubric": [
+      {
+       "text": "Area A (more wetland)",
+       "pts": 1
+      },
+      {
+       "text": "Wetlands absorb and store floodwater like a sponge",
+       "pts": 1
+      },
+      {
+       "text": "and slowly release it, reducing peak flood levels/flood damage",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Area A. Wetlands act like sponges: they absorb and store floodwater and release it slowly, which lowers flood peaks and reduces flooding effects.",
+     "explanation": "Wetland storage attenuates floods."
+    },
+    {
+     "id": "q8_12",
+     "num": "8.12",
+     "type": "free",
+     "prompt": "What is permafrost? If all the permafrost melted/thawed from Earth, how would that affect the Earth's climate?",
+     "points": 3,
+     "topic": "a",
+     "answerSource": "key",
+     "rubric": [
+      {
+       "text": "Permafrost = ground (soil/rock) that stays frozen (≤ 0 °C) for at least two consecutive years",
+       "pts": 1.5
+      },
+      {
+       "text": "Thawing releases stored carbon as CO₂ and methane (greenhouse gases), increasing global warming (positive feedback)",
+       "pts": 1.5
+      }
+     ],
+     "modelAnswer": "Permafrost is ground that remains at or below 0 °C for two or more consecutive years. If it all thawed, microbes would decompose the huge stores of frozen organic carbon and release CO₂ and methane, strongly amplifying global warming (a positive feedback).",
+     "explanation": "Permafrost holds a large carbon pool."
+    },
+    {
+     "id": "q8_13",
+     "num": "8.13",
+     "type": "free",
+     "prompt": "How does a saltwater marsh form?",
+     "points": 2,
+     "topic": "h",
+     "answerSource": "key",
+     "rubric": [
+      {
+       "text": "Forms in sheltered coastal areas (low wave energy) where rivers/tides deposit fine sediment as mudflats",
+       "pts": 1
+      },
+      {
+       "text": "Mudflats build up in elevation, are flooded less, salt-tolerant plants colonize and trap more sediment, building the marsh",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Salt marshes form in sheltered coastal areas with low wave energy, where rivers and tides deposit fine sediment as mudflats. As the flats build up they are flooded less often, so salt-tolerant plants (e.g., Spartina) colonize. The plants slow the water and trap more sediment, raising the marsh further, and other species then move in.",
+     "explanation": "Sediment accretion plus plant colonization builds a salt marsh."
+    },
+    {
+     "id": "q8_14",
+     "num": "8.14",
+     "type": "short",
+     "prompt": "What is the boundary between the upper wet part of the soil and the dry lower part?",
+     "points": 2,
+     "topic": "a",
+     "answerSource": "key",
+     "accept": [
+      "wetting front"
+     ],
+     "explanation": "During infiltration, the wetting front is the sharp boundary between the wetted upper soil and the drier soil below."
+    },
+    {
+     "id": "q8_15",
+     "num": "8.15",
+     "type": "short",
+     "prompt": "What region has the greatest concentration of pingos?",
+     "points": 3,
+     "topic": "a",
+     "answerSource": "key",
+     "accept": [
+      "tuktoyaktuk",
+      "tuktoyaktuk peninsula",
+      "mackenzie delta",
+      "tuktoyaktuk peninsula, canada"
+     ],
+     "explanation": "The Tuktoyaktuk Peninsula (Mackenzie Delta area, NW Territories, Canada) has about 1,350 pingos, the world's greatest concentration."
+    }
+   ]
+  },
+  {
+   "title": "Section 9: Land changes, Hydro cycle, and Pollution (36 points)",
+   "questions": [
+    {
+     "id": "q9_1a",
+     "num": "9.1a",
+     "type": "mc",
+     "prompt": "Classify as point or nonpoint source pollution: Sewage plant leaks chemicals",
+     "points": 0.5,
+     "topic": "j",
+     "answerSource": "key",
+     "choices": [
+      "Point source (P)",
+      "Nonpoint source (NP)"
+     ],
+     "answer": 0,
+     "explanation": "Point sources come from a single identifiable location (a pipe, plant, ship or factory); nonpoint sources are diffuse (runoff, rain, broad land use)."
+    },
+    {
+     "id": "q9_1b",
+     "num": "9.1b",
+     "type": "mc",
+     "prompt": "Classify as point or nonpoint source pollution: Runoff from streets",
+     "points": 0.5,
+     "topic": "j",
+     "answerSource": "key",
+     "choices": [
+      "Point source (P)",
+      "Nonpoint source (NP)"
+     ],
+     "answer": 1,
+     "explanation": "Point sources come from a single identifiable location (a pipe, plant, ship or factory); nonpoint sources are diffuse (runoff, rain, broad land use)."
+    },
+    {
+     "id": "q9_1c",
+     "num": "9.1c",
+     "type": "mc",
+     "prompt": "Classify as point or nonpoint source pollution: Animal waste from ranches",
+     "points": 0.5,
+     "topic": "j",
+     "answerSource": "key",
+     "choices": [
+      "Point source (P)",
+      "Nonpoint source (NP)"
+     ],
+     "answer": 1,
+     "explanation": "Point sources come from a single identifiable location (a pipe, plant, ship or factory); nonpoint sources are diffuse (runoff, rain, broad land use)."
+    },
+    {
+     "id": "q9_1d",
+     "num": "9.1d",
+     "type": "mc",
+     "prompt": "Classify as point or nonpoint source pollution: Chemical rain",
+     "points": 0.5,
+     "topic": "j",
+     "answerSource": "key",
+     "choices": [
+      "Point source (P)",
+      "Nonpoint source (NP)"
+     ],
+     "answer": 1,
+     "explanation": "Point sources come from a single identifiable location (a pipe, plant, ship or factory); nonpoint sources are diffuse (runoff, rain, broad land use)."
+    },
+    {
+     "id": "q9_1e",
+     "num": "9.1e",
+     "type": "mc",
+     "prompt": "Classify as point or nonpoint source pollution: Ship has an oil leak",
+     "points": 0.5,
+     "topic": "j",
+     "answerSource": "key",
+     "choices": [
+      "Point source (P)",
+      "Nonpoint source (NP)"
+     ],
+     "answer": 0,
+     "explanation": "Point sources come from a single identifiable location (a pipe, plant, ship or factory); nonpoint sources are diffuse (runoff, rain, broad land use)."
+    },
+    {
+     "id": "q9_1f",
+     "num": "9.1f",
+     "type": "mc",
+     "prompt": "Classify as point or nonpoint source pollution: Forest",
+     "points": 0.5,
+     "topic": "j",
+     "answerSource": "key",
+     "choices": [
+      "Point source (P)",
+      "Nonpoint source (NP)"
+     ],
+     "answer": 1,
+     "explanation": "Point sources come from a single identifiable location (a pipe, plant, ship or factory); nonpoint sources are diffuse (runoff, rain, broad land use)."
+    },
+    {
+     "id": "q9_1g",
+     "num": "9.1g",
+     "type": "mc",
+     "prompt": "Classify as point or nonpoint source pollution: Pesticides",
+     "points": 0.5,
+     "topic": "j",
+     "answerSource": "key",
+     "choices": [
+      "Point source (P)",
+      "Nonpoint source (NP)"
+     ],
+     "answer": 1,
+     "explanation": "Point sources come from a single identifiable location (a pipe, plant, ship or factory); nonpoint sources are diffuse (runoff, rain, broad land use)."
+    },
+    {
+     "id": "q9_1h",
+     "num": "9.1h",
+     "type": "mc",
+     "prompt": "Classify as point or nonpoint source pollution: Tire factory",
+     "points": 0.5,
+     "topic": "j",
+     "answerSource": "key",
+     "choices": [
+      "Point source (P)",
+      "Nonpoint source (NP)"
+     ],
+     "answer": 0,
+     "explanation": "Point sources come from a single identifiable location (a pipe, plant, ship or factory); nonpoint sources are diffuse (runoff, rain, broad land use)."
+    },
+    {
+     "id": "q9_2",
+     "num": "9.2",
+     "type": "free",
+     "prompt": "Besides evaporation, what other process can lead to more moisture in the atmosphere? Why is this process less common?",
+     "points": 2,
+     "topic": "a",
+     "answerSource": "key",
+     "rubric": [
+      {
+       "text": "Sublimation (ice/snow → water vapor directly)",
+       "pts": 1
+      },
+      {
+       "text": "Less common because it requires ice/snow plus special conditions (low humidity, strong sun/wind, low pressure) and needs much more energy (latent heat of fusion + vaporization)",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Sublimation, where ice or snow turns directly into vapor. It is less common because it needs exposed ice or snow plus dry air, strong sunlight or wind, and low pressure, and it takes more energy than evaporation (fusion plus vaporization heat). (Transpiration is another major source but is not what the key wanted.)",
+     "explanation": "Key: sublimation."
+    },
+    {
+     "id": "q9_3a",
+     "num": "9.3a",
+     "type": "short",
+     "prompt": "What is the process called when water falls from clouds in a liquid form?",
+     "points": 1,
+     "topic": "a",
+     "answerSource": "key",
+     "accept": [
+      "precipitation",
+      "rain",
+      "rainfall"
+     ],
+     "explanation": "Liquid water falling from clouds is precipitation (rain)."
+    },
+    {
+     "id": "q9_3b",
+     "num": "9.3b",
+     "type": "free",
+     "prompt": "Why does liquid water fall to the ground from clouds?",
+     "points": 2,
+     "topic": "a",
+     "answerSource": "key",
+     "rubric": [
+      {
+       "text": "Cloud droplets grow larger (by condensation and collision-coalescence/Bergeron process)",
+       "pts": 1
+      },
+      {
+       "text": "until they are too heavy for updrafts/air resistance to keep them aloft, so gravity pulls them down",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Tiny cloud droplets grow as more vapor condenses on them and as they collide and merge (collision-coalescence, or ice crystals growing by the Bergeron process). Once they are too heavy for updrafts to support, gravity pulls them to the ground.",
+     "explanation": "Droplet growth until weight beats updraft."
+    },
+    {
+     "id": "q9_4",
+     "num": "9.4",
+     "type": "free",
+     "prompt": "What is evapotranspiration?",
+     "points": 1,
+     "topic": "a",
+     "answerSource": "key",
+     "rubric": [
+      {
+       "text": "The sum of evaporation (from surfaces/soil/water) and transpiration (from plants)",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Evapotranspiration is the combined loss of water to the atmosphere by evaporation from land and water surfaces plus transpiration from plants.",
+     "explanation": "ET = evaporation + transpiration."
+    },
+    {
+     "id": "q9_5",
+     "num": "9.5",
+     "type": "short",
+     "prompt": "Order the following processes from how water starts in the ocean and ends up back in the ocean: Runoff, Condensation, Evaporation, Precipitation.",
+     "points": 2,
+     "topic": "a",
+     "answerSource": "key",
+     "accept": [
+      "evaporation, condensation, precipitation, runoff"
+     ],
+     "explanation": "Water evaporates from the ocean, condenses into clouds, falls as precipitation, and runs off back to the sea."
+    },
+    {
+     "id": "q9_6",
+     "num": "9.6",
+     "type": "multi",
+     "prompt": "Once water hits the ground, which of the following can happen to the liquid water before it goes into the ocean? Choose all that apply.",
+     "points": 2,
+     "topic": "a",
+     "answerSource": "key",
+     "choices": [
+      "Runoff",
+      "Evaporate",
+      "Infiltrate",
+      "Plant uptake",
+      "Desublimation"
+     ],
+     "answers": [
+      0,
+      1,
+      2,
+      3
+     ],
+     "explanation": "Liquid water on the ground can run off, evaporate, infiltrate, or be taken up by plants. Desublimation is vapor turning directly to ice."
+    },
+    {
+     "id": "q9_7",
+     "num": "9.7",
+     "type": "free",
+     "prompt": "How could nuclear power plants lead to the pollution of water? (The power plant does not blow up or anything like that lol)",
+     "points": 2,
+     "topic": "j",
+     "answerSource": "key",
+     "rubric": [
+      {
+       "text": "Plants use large amounts of water for cooling; water may contact radioactive material or become contaminated (e.g., tritium leaks)",
+       "pts": 1
+      },
+      {
+       "text": "Improper disposal/leaks contaminate surface or groundwater; also thermal pollution from discharging heated water (lowers dissolved oxygen)",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Nuclear plants use huge amounts of water for cooling. Water can contact radioactive materials (e.g., tritium leaks), and if it is not properly treated or contained it can contaminate surface and groundwater. Discharging heated cooling water also causes thermal pollution, lowering dissolved oxygen downstream.",
+     "explanation": "Radioactive leaks and thermal pollution are both accepted."
+    },
+    {
+     "id": "q9_8a",
+     "num": "9.8a",
+     "type": "free",
+     "prompt": "What is meant by \"anthropogenic\" contamination?",
+     "points": 1,
+     "topic": "j",
+     "answerSource": "key",
+     "rubric": [
+      {
+       "text": "Contamination caused/created by humans (human activities)",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Anthropogenic contamination is pollution that results from human activities rather than natural processes.",
+     "explanation": "Anthropo- = human; -genic = produced by."
+    },
+    {
+     "id": "q9_8b",
+     "num": "9.8b",
+     "type": "multi",
+     "prompt": "Which of the following (from question 9.1) are anthropogenic?",
+     "points": 2,
+     "topic": "j",
+     "answerSource": "key",
+     "choices": [
+      "a. Sewage plant leaks chemicals",
+      "b. Runoff from streets",
+      "c. Animal waste from ranches",
+      "d. Chemical rain",
+      "e. Ship has an oil leak",
+      "f. Forest",
+      "g. Pesticides",
+      "h. Tire factory"
+     ],
+     "answers": [
+      0,
+      1,
+      2,
+      4,
+      6,
+      7
+     ],
+     "explanation": "Key: a, b, c, e, g, h - all are human-made sources. 'Chemical rain' (acid rain) is largely from human emissions too, but the key did not count it, and forest runoff is natural."
+    },
+    {
+     "id": "q9_9",
+     "num": "9.9",
+     "type": "short",
+     "prompt": "What is the leading type of contaminants of freshwater surface lakes and rivers in the US?",
+     "points": 2,
+     "topic": "j",
+     "answerSource": "key",
+     "accept": [
+      "nutrients",
+      "nutrient pollution",
+      "nitrogen and phosphorus",
+      "nitrates and phosphates",
+      "nitrates",
+      "phosphates"
+     ],
+     "explanation": "Excess nutrients (nitrogen and phosphorus) from agriculture and wastewater are the most widespread pollution problem in U.S. lakes and rivers, per the key."
+    },
+    {
+     "id": "q9_10",
+     "num": "9.10",
+     "type": "free",
+     "prompt": "Flooding can be very destructive and change the landscape completely. However, flooding can be beneficial occasionally to certain regions, although it is destructive. How could flooding be beneficial to the groundwater of a certain region? How could flooding be detrimental to the groundwater of a region? Name 1 for each.",
+     "points": 3,
+     "topic": "j",
+     "answerSource": "key",
+     "rubric": [
+      {
+       "text": "Benefit: floodwater infiltrates and recharges aquifers (also brings nutrients/sediment to soils)",
+       "pts": 1.5
+      },
+      {
+       "text": "Harm: floodwater carries contaminants (sewage, chemicals, fertilizer, saltwater) into wells/groundwater",
+       "pts": 1.5
+      }
+     ],
+     "modelAnswer": "Beneficial: floodwater spread across the floodplain infiltrates and recharges groundwater (and deposits nutrient-rich sediment). Detrimental: floodwaters pick up sewage, fuel, chemicals, fertilizers or salt water and carry these contaminants into wells and aquifers.",
+     "explanation": "Floods both recharge and contaminate aquifers."
+    },
+    {
+     "id": "q9_11",
+     "num": "9.11",
+     "type": "free",
+     "prompt": "A certain company would like to divert a stream, but knows that there could be consequences to the stream. Name 2 of these consequences.",
+     "points": 2,
+     "topic": "j",
+     "answerSource": "key",
+     "rubric": [
+      {
+       "text": "Consequence 1 (e.g., reduced flow/water levels downstream, harming habitats/users)",
+       "pts": 1
+      },
+      {
+       "text": "Consequence 2 (e.g., degraded water quality/higher temperature; altered channel form - erosion/sedimentation; habitat/fish migration disruption)",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Reduced flow and lower water levels downstream (harming ecosystems and water users); poorer water quality (higher temperatures, concentrated pollutants); changed channel characteristics (erosion or sediment buildup); and disrupted habitats and fish migration.",
+     "explanation": "Any two reasonable impacts."
+    },
+    {
+     "id": "q9_12",
+     "num": "9.12",
+     "type": "free",
+     "prompt": "What is sedimentation in hydrology?",
+     "points": 2,
+     "topic": "d",
+     "answerSource": "key",
+     "rubric": [
+      {
+       "text": "The settling/deposition of suspended particles (sediment) out of water",
+       "pts": 1
+      },
+      {
+       "text": "due to gravity when the water slows (or is still)",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Sedimentation is the process by which particles suspended in water settle out and are deposited under gravity when the flow slows down or becomes still.",
+     "explanation": "Gravity settling of suspended particles."
+    },
+    {
+     "id": "q9_13",
+     "num": "9.13",
+     "type": "short",
+     "prompt": "Order the following precipitation sizes from smallest to largest: cloudburst, excessive rain, drizzle, mist, moderate rain, heavy rain, fog, light rain.",
+     "points": 3,
+     "topic": "b",
+     "answerSource": "key",
+     "accept": [
+      "fog, mist, drizzle, light rain, moderate rain, heavy rain, excessive rain, cloudburst"
+     ],
+     "explanation": "USGS drop sizes: fog 0.01 mm, mist 0.1 mm, drizzle 0.96 mm, light rain 1.24 mm, moderate 1.6 mm, heavy 2.05 mm, excessive 2.4 mm, cloudburst 2.85 mm."
+    },
+    {
+     "id": "q9_14",
+     "num": "9.14",
+     "type": "free",
+     "prompt": "Why does runoff occur if water should simply be infiltrating the ground?",
+     "points": 2,
+     "topic": "a",
+     "answerSource": "key",
+     "rubric": [
+      {
+       "text": "The ground becomes saturated (or rainfall intensity exceeds the infiltration capacity)",
+       "pts": 1
+      },
+      {
+       "text": "so excess water cannot infiltrate and flows over the surface (also impervious/frozen/compacted surfaces)",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Runoff occurs when the soil is already saturated (saturation-excess) or rain falls faster than the soil's infiltration capacity (infiltration-excess). Impervious, frozen or compacted surfaces also block infiltration, so the extra water flows overland.",
+     "explanation": "Infiltration capacity is limited."
+    },
+    {
+     "id": "q9_15",
+     "num": "9.15",
+     "type": "numeric",
+     "prompt": "In a period of 50 years, there were 6 floods in the town of ScIEncE OLyMpiAD. What is the recurrence interval for the 3rd worst flood?",
+     "points": 3,
+     "topic": "f",
+     "answerSource": "corrected",
+     "confidence": "high",
+     "value": 17,
+     "tol": 0.5,
+     "unit": "years",
+     "explanation": "R = (n + 1)/m = (50 + 1)/3 = 17 years (annual exceedance probability = 1/17 ≈ 5.9%). The key wrote '17%', but a recurrence interval is in years."
+    }
+   ]
+  },
+  {
+   "title": "Section 10: Trivia! (10 pts)",
+   "questions": [
+    {
+     "id": "q10_1a",
+     "num": "10.1a",
+     "type": "short",
+     "prompt": "What is the largest freshwater lake in the world by surface area? (Caspian Sea is not counted as a lake)",
+     "points": 0.5,
+     "topic": "h",
+     "answerSource": "key",
+     "accept": [
+      "lake superior",
+      "superior"
+     ],
+     "explanation": "Lake Superior (~82,100 km²) is the largest freshwater lake by area."
+    },
+    {
+     "id": "q10_1b",
+     "num": "10.1b",
+     "type": "short",
+     "prompt": "What is the largest freshwater lake in the world by volume?",
+     "points": 0.5,
+     "topic": "h",
+     "answerSource": "key",
+     "accept": [
+      "lake baikal",
+      "baikal"
+     ],
+     "explanation": "Lake Baikal (~23,600 km³) holds about 20-23% of Earth's unfrozen surface freshwater."
+    },
+    {
+     "id": "q10_2a",
+     "num": "10.2a",
+     "type": "numeric",
+     "prompt": "What percent of Earth's surface is covered by water? (nearest whole number, no % sign)",
+     "points": 0.33,
+     "topic": "a",
+     "answerSource": "key",
+     "value": 71,
+     "tol": 1,
+     "unit": "%",
+     "explanation": "About 71% of Earth's surface is water."
+    },
+    {
+     "id": "q10_2b",
+     "num": "10.2b",
+     "type": "numeric",
+     "prompt": "What percent of water is freshwater? (nearest tenth)",
+     "points": 0.33,
+     "topic": "a",
+     "answerSource": "key",
+     "value": 2.5,
+     "tol": 0.1,
+     "unit": "%",
+     "explanation": "About 2.5% of Earth's water is fresh."
+    },
+    {
+     "id": "q10_2c",
+     "num": "10.2c",
+     "type": "numeric",
+     "prompt": "So, what percent of Earth's surface is covered by freshwater? (nearest tenth; use the two previous answers)",
+     "points": 0.34,
+     "topic": "a",
+     "answerSource": "key",
+     "value": 1.8,
+     "tol": 0.1,
+     "unit": "%",
+     "explanation": "Following the question's logic: 71% × 2.5% ≈ 1.8%."
+    },
+    {
+     "id": "q10_3",
+     "num": "10.3",
+     "type": "short",
+     "prompt": "What process occurs when water in clouds becomes rain?",
+     "points": 1,
+     "topic": "a",
+     "answerSource": "key",
+     "accept": [
+      "condensation",
+      "coalescence",
+      "collision-coalescence",
+      "precipitation"
+     ],
+     "explanation": "Key: condensation - vapor condenses onto droplets that grow (with coalescence) until they fall as rain."
+    },
+    {
+     "id": "q10_4a",
+     "num": "10.4a",
+     "type": "short",
+     "prompt": "What is the largest watershed in the US?",
+     "points": 0.5,
+     "topic": "c",
+     "answerSource": "key",
+     "accept": [
+      "mississippi river watershed",
+      "mississippi",
+      "mississippi river basin",
+      "mississippi-missouri"
+     ],
+     "explanation": "The Mississippi River basin drains about 41% of the contiguous U.S."
+    },
+    {
+     "id": "q10_4b",
+     "num": "10.4b",
+     "type": "numeric",
+     "prompt": "Through how many US states does this watershed pass?",
+     "points": 0.5,
+     "topic": "c",
+     "answerSource": "key",
+     "value": 31,
+     "tol": 0,
+     "unit": "states",
+     "explanation": "The Mississippi River watershed covers all or part of 31 states (plus 2 Canadian provinces)."
+    },
+    {
+     "id": "q10_5",
+     "num": "10.5",
+     "type": "numeric",
+     "prompt": "What percent of the Earth's land surface is made up of Karst? (key accepts 8-15%)",
+     "points": 1,
+     "topic": "g",
+     "answerSource": "key",
+     "value": 11.5,
+     "tol": 3.5,
+     "unit": "%",
+     "explanation": "Estimates range from about 7-20%; the key accepts 8-15% (commonly quoted as roughly 10-15% of ice-free land)."
+    },
+    {
+     "id": "q10_6",
+     "num": "10.6",
+     "type": "short",
+     "prompt": "Which country has the most freshwater lakes in the world?",
+     "points": 1,
+     "topic": "h",
+     "answerSource": "key",
+     "accept": [
+      "canada"
+     ],
+     "explanation": "Canada has more lakes than any other country (about 60% of the world's lakes)."
+    },
+    {
+     "id": "q10_7",
+     "num": "10.7",
+     "type": "short",
+     "prompt": "What are the 3 longest rivers in the world by length? Rank them in order of longest to shortest.",
+     "points": 1,
+     "topic": "c",
+     "answerSource": "key",
+     "accept": [
+      "amazon, nile, yangtze",
+      "nile, amazon, yangtze"
+     ],
+     "explanation": "Key: Amazon, Nile, Yangtze. Which of the Amazon and Nile is longer is disputed (most references list the Nile first), so either order is accepted. The Yangtze is third."
+    },
+    {
+     "id": "q10_8",
+     "num": "10.8",
+     "type": "short",
+     "prompt": "Which US state has the most rivers?",
+     "points": 1,
+     "topic": "c",
+     "answerSource": "key",
+     "accept": [
+      "alaska"
+     ],
+     "explanation": "Alaska has over 12,000 named rivers, the most of any state."
+    },
+    {
+     "id": "q10_9a",
+     "num": "10.9a",
+     "type": "short",
+     "prompt": "What is the smallest Great Lake by volume?",
+     "points": 0.5,
+     "topic": "h",
+     "answerSource": "key",
+     "accept": [
+      "lake erie",
+      "erie"
+     ],
+     "explanation": "Lake Erie is the shallowest and smallest by volume (~484 km³)."
+    },
+    {
+     "id": "q10_9b",
+     "num": "10.9b",
+     "type": "short",
+     "prompt": "What is the smallest Great Lake by surface area?",
+     "points": 0.5,
+     "topic": "h",
+     "answerSource": "key",
+     "accept": [
+      "lake ontario",
+      "ontario"
+     ],
+     "explanation": "Lake Ontario has the smallest surface area (~18,960 km²)."
+    },
+    {
+     "id": "q10_10",
+     "num": "10.10",
+     "type": "short",
+     "prompt": "Which US state had the least precipitation in 2021 and is the driest state?",
+     "points": 1,
+     "topic": "b",
+     "answerSource": "key",
+     "accept": [
+      "nevada"
+     ],
+     "explanation": "Nevada is the driest U.S. state (about 10 inches of precipitation per year)."
+    }
+   ]
+  }
+ ]
+}
