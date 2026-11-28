@@ -17,6 +17,10 @@ create table if not exists public.progress (
   primary key (user_id, event)
 );
 
+-- Newer Supabase projects don't expose new tables automatically; signed-in users need these grants.
+-- (The policies below still limit each user to their own rows. Signed-out visitors get nothing.)
+grant select, insert, update, delete on public.profiles, public.progress to authenticated;
+
 alter table public.profiles enable row level security;
 alter table public.progress enable row level security;
 
