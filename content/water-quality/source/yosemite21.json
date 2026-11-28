@@ -1,0 +1,2156 @@
+{
+ "id": "yosemite21",
+ "title": "Yosemite Invitational 2021",
+ "tournament": "Yosemite Invitational",
+ "year": 2021,
+ "division": "C",
+ "timeLimit": 50,
+ "officialKey": false,
+ "notes": "The file has no answer key, so every answer was worked out (answerSource claude); check low-confidence ones. Questions 1-50 are 2 points each as printed; the test gives no point values for Parts II and III, so 2 points per item (4 for the life table) were assumed. Equation symbols in #31 were lost in the file and were reconstructed.",
+ "skipped": [],
+ "sections": [
+  {
+   "title": "Part I: Marine & Estuary Ecology",
+   "questions": [
+    {
+     "num": "1",
+     "type": "mc",
+     "topic": "e",
+     "prompt": "Based on the food web image, the large fish is a:",
+     "choices": [
+      "Tertiary consumer",
+      "Secondary consumer",
+      "Primary consumer",
+      "Producer"
+     ],
+     "answer": 0,
+     "explanation": "The large fish eats small fish, which eat plant-eating invertebrates (primary consumers), so small fish are secondary consumers and the large fish is a tertiary consumer. (It also eats amphibians, but its highest common position is tertiary.)",
+     "confidence": "medium",
+     "figures": [
+      {
+       "media": "image15.png"
+      }
+     ],
+     "points": 2,
+     "answerSource": "claude",
+     "id": "q1"
+    },
+    {
+     "num": "2",
+     "type": "multi",
+     "topic": "c",
+     "prompt": "Which of the following describes water's special properties? (Select all that apply.)",
+     "choices": [
+      "Water is a universal solvent.",
+      "Water has a low heat of vaporization.",
+      "Water has unusual changes in state.",
+      "Water molecules form hydrogen bonds with each other.",
+      "Liquid water has a low viscosity."
+     ],
+     "answers": [
+      0,
+      2,
+      3
+     ],
+     "confidence": "medium",
+     "explanation": "Water dissolves more substances than any other liquid, hydrogen bonds between molecules give it unusual properties, and it changes state unusually (ice is less dense than liquid water). Its heat of vaporization is high, not low; low viscosity is not usually listed as one of its special properties.",
+     "points": 2,
+     "answerSource": "claude",
+     "id": "q2"
+    },
+    {
+     "num": "3",
+     "type": "mc",
+     "topic": "e",
+     "prompt": "Which of the following is not a valid reason or an example that calls for enforcing top-down controls in marine water columns?",
+     "choices": [
+      "Commercial fishing can remove a considerable proportion of the stock of a particular fish species, leading to depletions.",
+      "Biomanipulation of coastal phytoplankton growth to increase nutrient supply.",
+      "Trophic cascading.",
+      "Marine fish habitats not bounded by land often drift into areas inappropriate for their survival."
+     ],
+     "answer": 1,
+     "explanation": "Changing nutrient supply to phytoplankton is a bottom-up (resource) control, not a top-down (predator) control. Overfishing and trophic cascades are classic top-down effects.",
+     "confidence": "medium",
+     "points": 2,
+     "answerSource": "claude",
+     "id": "q3"
+    },
+    {
+     "num": "4",
+     "type": "free",
+     "topic": "b",
+     "prompt": "Complete the following equation by giving the coefficient of each product (A, B, C and D):\n106 CH₂O + 16 NH₃ + 1 H₃PO₄ + O₂ → A CO₂ + B NH₃ + C H₃PO₄ + D H₂O",
+     "points": 2,
+     "rubric": [
+      {
+       "text": "A = 106 (CO₂)",
+       "pts": 0.5
+      },
+      {
+       "text": "B = 16 (NH₃)",
+       "pts": 0.5
+      },
+      {
+       "text": "C = 1 (H₃PO₄)",
+       "pts": 0.5
+      },
+      {
+       "text": "D = 106 (H₂O)",
+       "pts": 0.5
+      }
+     ],
+     "modelAnswer": "A = 106, B = 16, C = 1, D = 106. This is the decomposition (respiration) of Redfield organic matter: (CH₂O)₁₀₆(NH₃)₁₆H₃PO₄ + 106 O₂ → 106 CO₂ + 16 NH₃ + H₃PO₄ + 106 H₂O.",
+     "explanation": "Each CH₂O is oxidized by one O₂ to one CO₂ and one H₂O, so carbon and water both get 106; the N and P simply carry through as 16 NH₃ and 1 H₃PO₄. (The test prints the O₂ coefficient as 1; it should be 106.)",
+     "confidence": "medium",
+     "answerSource": "claude",
+     "id": "q4"
+    },
+    {
+     "num": "5",
+     "type": "short",
+     "topic": "b",
+     "prompt": "The ratio of carbon, nitrogen and phosphorus in the preceding equation (Question 4) is known as:",
+     "accept": [
+      "Redfield ratio",
+      "Redfield",
+      "Redfield stoichiometry",
+      "106:16:1"
+     ],
+     "explanation": "The C:N:P ratio of 106:16:1 found in marine phytoplankton is the Redfield ratio, after Alfred Redfield.",
+     "confidence": "high",
+     "points": 2,
+     "answerSource": "claude",
+     "id": "q5"
+    },
+    {
+     "num": "6",
+     "type": "mc",
+     "topic": "b",
+     "prompt": "The reaction N₂ + 3H₂ → 2NH₃ → organic N refers to which nitrogenous phase?",
+     "choices": [
+      "Ammonification",
+      "Nitrification",
+      "Denitrification",
+      "Fixation"
+     ],
+     "answer": 3,
+     "explanation": "Converting atmospheric N₂ into ammonia that is then built into organic nitrogen is nitrogen fixation.",
+     "confidence": "high",
+     "points": 2,
+     "answerSource": "claude",
+     "id": "q6"
+    },
+    {
+     "num": "7",
+     "type": "free",
+     "topic": "f",
+     "prompt": "Identify a major issue with nitrogen enrichment in a body of water inhabited by plants and animals.",
+     "points": 2,
+     "rubric": [
+      {
+       "text": "Eutrophication / excessive algae or plant growth (algal blooms)",
+       "pts": 1
+      },
+      {
+       "text": "Leads to oxygen depletion (hypoxia), fish kills or loss of light for submerged plants",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Nitrogen enrichment causes eutrophication: algal blooms grow, block light, then die and decompose, using up dissolved oxygen and causing hypoxic dead zones and fish kills.",
+     "explanation": "Excess nitrogen fuels algal blooms; their decomposition consumes dissolved oxygen, which harms fish and other animals.",
+     "confidence": "high",
+     "answerSource": "claude",
+     "id": "q7"
+    },
+    {
+     "num": "8",
+     "type": "mc",
+     "topic": "c",
+     "prompt": "(Tie-breaker 1) Compound(s) that do not serve to maintain osmotic balance in coastal environments:",
+     "choices": [
+      "Betaines",
+      "Prolines",
+      "Dimethylsulphoniopropionate (DMSP)",
+      "Dimethyl sulfoxide (DMSO)"
+     ],
+     "answer": 3,
+     "explanation": "Glycine betaine, proline and DMSP are compatible solutes (osmolytes) that marine algae and plants accumulate. DMSO is a breakdown/oxidation product of DMSP and DMS, not a main osmolyte.",
+     "confidence": "medium",
+     "points": 2,
+     "answerSource": "claude",
+     "id": "q8"
+    },
+    {
+     "num": "9",
+     "type": "mc",
+     "topic": "a",
+     "prompt": "Which of the following types of wetland identifies this bog?",
+     "choices": [
+      "Riverine",
+      "Lacustrine",
+      "Palustrine",
+      "Estuarine",
+      "Marine"
+     ],
+     "answer": 2,
+     "explanation": "In the Cowardin classification, inland non-tidal wetlands dominated by mosses, shrubs and emergent plants, such as bogs, fens and marshes, are palustrine.",
+     "confidence": "high",
+     "figures": [
+      {
+       "media": "image9.jpg"
+      }
+     ],
+     "points": 2,
+     "answerSource": "claude",
+     "id": "q9"
+    },
+    {
+     "num": "10",
+     "type": "short",
+     "topic": "a",
+     "prompt": "(Tie-breaker 2) What is the dead plant material that bogs accumulate?",
+     "accept": [
+      "peat",
+      "sphagnum peat",
+      "peat moss"
+     ],
+     "explanation": "Bogs are cold, acidic and low in oxygen, so dead plant material (mostly Sphagnum moss) decays very slowly and builds up as peat.",
+     "confidence": "high",
+     "points": 2,
+     "answerSource": "claude",
+     "id": "q10"
+    },
+    {
+     "num": "11",
+     "type": "short",
+     "topic": "a",
+     "prompt": "(Tie-breaker 3) What family of naturally occurring organic compounds are bogs characterized by?",
+     "accept": [
+      "humic substances",
+      "humic acids",
+      "humic acid",
+      "humic and fulvic acids",
+      "tannins",
+      "phenolic compounds"
+     ],
+     "explanation": "Bog water is stained brown and made acidic by humic substances (humic and fulvic acids, tannins) leached from decaying peat.",
+     "confidence": "low",
+     "points": 2,
+     "answerSource": "claude",
+     "id": "q11"
+    },
+    {
+     "num": "12",
+     "type": "mc",
+     "topic": "b",
+     "prompt": "The process by which a gas changes into a liquid is:",
+     "choices": [
+      "Evaporation",
+      "Precipitation",
+      "Condensation",
+      "Sublimation"
+     ],
+     "answer": 2,
+     "explanation": "Condensation is the change from gas (water vapor) to liquid, for example when clouds form.",
+     "confidence": "high",
+     "points": 2,
+     "answerSource": "claude",
+     "id": "q12"
+    },
+    {
+     "num": "13",
+     "type": "mc",
+     "topic": "c",
+     "prompt": "Water boils at around which temperature, assuming atmospheric pressure equals 1 atm?",
+     "choices": [
+      "0 F and 32 C",
+      "32 F and 100 F",
+      "32 F and 212 C",
+      "100 C and 212 F"
+     ],
+     "answer": 3,
+     "explanation": "At 1 atm, water boils at 100 °C, which is 212 °F.",
+     "confidence": "high",
+     "points": 2,
+     "answerSource": "claude",
+     "id": "q13"
+    },
+    {
+     "num": "14",
+     "type": "mc",
+     "topic": "b",
+     "prompt": "Which of the following is not an example of the slow carbon cycle?",
+     "choices": [
+      "Volcanic eruption.",
+      "Heat and pressure forming pools of stored carbon.",
+      "A phytoplankton dies and sinks to the bottom of the ocean.",
+      "Carbon dioxide is transformed into sugar by a plant."
+     ],
+     "answer": 3,
+     "explanation": "Photosynthesis moves carbon in days to years, which is the fast (biological) carbon cycle. Volcanism, burial of dead plankton in sediments and formation of fossil carbon take millions of years.",
+     "confidence": "medium",
+     "points": 2,
+     "answerSource": "claude",
+     "id": "q14"
+    },
+    {
+     "num": "15",
+     "type": "mc",
+     "topic": "b",
+     "prompt": "Is the following cycle a positive or negative feedback loop? (1 means positive, 2 means negative.)\nAir warms → More water vapor in the air → More clouds form → More solar radiation reflected to space → Less solar radiation absorbed by surface → Ice and ocean cool, more ice forms → Air cools",
+     "choices": [
+      "1 (positive feedback)",
+      "2 (negative feedback)"
+     ],
+     "answer": 1,
+     "explanation": "The initial warming leads to more clouds that reflect sunlight and cool the surface, which opposes the original change. A loop that counteracts its starting change is negative feedback. (The printed loop ends with 'Air warms'; it should read 'air cools'.)",
+     "confidence": "high",
+     "points": 2,
+     "answerSource": "claude",
+     "id": "q15"
+    },
+    {
+     "num": "16",
+     "type": "numeric",
+     "topic": "c",
+     "prompt": "The [H⁺] of water in a stream is 5.3 × 10⁻⁶ mol/L. What is the pOH?",
+     "value": 8.72,
+     "tol": 0.02,
+     "explanation": "pH = −log(5.3 × 10⁻⁶) = 5.28, and pOH = 14 − 5.28 = 8.72.",
+     "confidence": "high",
+     "points": 2,
+     "answerSource": "claude",
+     "id": "q16"
+    },
+    {
+     "num": "17",
+     "type": "mc",
+     "topic": "b",
+     "prompt": "The only biologically available form of phosphorus compound is:",
+     "choices": [
+      "Monosodium phosphate (NaH₂PO₄)",
+      "Disodium phosphate (Na₂HPO₄)",
+      "Trisodium phosphate (Na₃PO₄)",
+      "Orthophosphates (all contain PO₄³⁻)",
+      "Diammonium phosphate ((NH₄)₂HPO₄)"
+     ],
+     "answer": 3,
+     "explanation": "Algae and plants take up phosphorus as dissolved orthophosphate (PO₄³⁻ and its protonated forms), often called reactive phosphorus.",
+     "confidence": "high",
+     "points": 2,
+     "answerSource": "claude",
+     "id": "q17"
+    },
+    {
+     "num": "18",
+     "type": "short",
+     "topic": "b",
+     "prompt": "(Tie-breaker 4) Some organisms may store excess phosphorus as:",
+     "accept": [
+      "polyphosphate",
+      "polyphosphates",
+      "polyphosphate granules",
+      "volutin",
+      "poly-P"
+     ],
+     "explanation": "Many bacteria and algae take up phosphorus beyond their immediate needs ('luxury uptake') and store it as polyphosphate granules; this is the basis of biological phosphorus removal.",
+     "confidence": "medium",
+     "points": 2,
+     "answerSource": "claude",
+     "id": "q18"
+    },
+    {
+     "num": "19",
+     "type": "mc",
+     "topic": "d",
+     "prompt": "Which of the following is not a current remedy for phosphate-caused foaming and eutrophication?",
+     "choices": [
+      "Using lower phosphate formulas in detergents.",
+      "Diverting the discharge to a less sensitive location.",
+      "Precipitating the phosphate with Fe³⁺, Al³⁺, or Ca²⁺.",
+      "Removal with lime above an operating pH of 8."
+     ],
+     "answer": 3,
+     "explanation": "Lime precipitation of phosphate (as hydroxyapatite) needs a pH of about 10 or higher, so 'above pH 8' is not a working remedy. Low-phosphate detergents, diverting discharges and chemical precipitation with iron, aluminum or calcium salts are all used.",
+     "confidence": "low",
+     "points": 2,
+     "answerSource": "claude",
+     "id": "q19"
+    },
+    {
+     "num": "20",
+     "type": "mc",
+     "topic": "d",
+     "prompt": "The recommended TDS for drinking water is:",
+     "choices": [
+      "<500 mg/L",
+      "<650 mg/L",
+      "<900 mg/L",
+      "<1200 mg/L"
+     ],
+     "answer": 0,
+     "explanation": "The EPA secondary drinking water standard for total dissolved solids is 500 mg/L.",
+     "confidence": "high",
+     "points": 2,
+     "answerSource": "claude",
+     "id": "q20"
+    },
+    {
+     "num": "21",
+     "type": "mc",
+     "topic": "a",
+     "prompt": "Which soil horizon matches this description: dark color, accumulated minerals and humus leached from upper horizons?",
+     "choices": [
+      "O-horizon",
+      "A-horizon",
+      "E-horizon",
+      "C-horizon",
+      "None of the above"
+     ],
+     "answer": 4,
+     "explanation": "The horizon where minerals and humus leached from above accumulate (illuviation) is the B-horizon (subsoil), which isn't listed. The A-horizon is dark from humus but loses minerals; the E-horizon is the leached zone.",
+     "confidence": "medium",
+     "points": 2,
+     "answerSource": "claude",
+     "id": "q21"
+    },
+    {
+     "num": "22",
+     "type": "short",
+     "topic": "d",
+     "prompt": "The act passed by the US Congress in 1974 that establishes a cooperative program among local, state and federal agencies to ensure safe drinking water for consumers.",
+     "accept": [
+      "Safe Drinking Water Act",
+      "SDWA",
+      "Safe Drinking Water Act of 1974"
+     ],
+     "explanation": "The Safe Drinking Water Act (1974) lets the EPA set drinking water standards that states and water systems enforce.",
+     "confidence": "high",
+     "points": 2,
+     "answerSource": "claude",
+     "id": "q22"
+    },
+    {
+     "num": "23",
+     "type": "short",
+     "topic": "a",
+     "prompt": "A natural underground layer of porous, water-bearing materials usually capable of yielding a large amount or supply of water.",
+     "accept": [
+      "aquifer",
+      "aquifers"
+     ],
+     "explanation": "An aquifer is a permeable layer of rock or sediment that stores and transmits groundwater to wells and springs.",
+     "confidence": "high",
+     "points": 2,
+     "answerSource": "claude",
+     "id": "q23"
+    },
+    {
+     "num": "24",
+     "type": "short",
+     "topic": "a",
+     "prompt": "Pertaining to groundwater, a well or underground basin where the water is under a pressure greater than atmospheric and will rise above the level of its upper confining surface if given an opportunity to do so.",
+     "accept": [
+      "artesian",
+      "artesian well",
+      "artesian aquifer",
+      "confined aquifer",
+      "artesian basin"
+     ],
+     "explanation": "In an artesian (confined) aquifer, water trapped beneath an impermeable layer is under pressure, so it rises above the top of the aquifer in a well.",
+     "confidence": "high",
+     "points": 2,
+     "answerSource": "claude",
+     "id": "q24"
+    },
+    {
+     "num": "25",
+     "type": "multi",
+     "topic": "d",
+     "prompt": "Select any and all groundwater characteristics:",
+     "choices": [
+      "Suspended solids",
+      "Higher turbidity",
+      "Low color",
+      "High hardness",
+      "Free from microbes"
+     ],
+     "answers": [
+      2,
+      3,
+      4
+     ],
+     "confidence": "medium",
+     "explanation": "Water filtered through soil and rock is clear (low turbidity, few suspended solids, low color) and usually free of microbes, but it dissolves minerals, so groundwater tends to be hard.",
+     "points": 2,
+     "answerSource": "claude",
+     "id": "q25"
+    },
+    {
+     "num": "26",
+     "type": "mc",
+     "topic": "d",
+     "prompt": "Which wastewater treatment process produces potable drinking water?",
+     "choices": [
+      "Primary Treatment",
+      "Secondary Treatment",
+      "Tertiary Treatment",
+      "None of the above"
+     ],
+     "answer": 2,
+     "explanation": "Primary treatment removes settleable solids and secondary treatment removes organic matter biologically; only tertiary (advanced) treatment, with filtration, nutrient removal and disinfection, can bring wastewater to near-potable quality.",
+     "confidence": "low",
+     "points": 2,
+     "answerSource": "claude",
+     "id": "q26"
+    },
+    {
+     "num": "27a",
+     "type": "free",
+     "topic": "d",
+     "prompt": "Groundwater intended for potable use?",
+     "points": 2,
+     "rubric": [
+      {
+       "text": "Softening (groundwater is often hard)",
+       "pts": 1
+      },
+      {
+       "text": "Aeration (to remove dissolved gases such as H₂S/CO₂ or oxidize iron and manganese) and/or disinfection",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Groundwater is usually clear and low in microbes but hard and may contain dissolved iron, manganese and gases, so it needs aeration (to strip gases and oxidize Fe/Mn, followed by filtration), softening, and disinfection (chlorination) before distribution.",
+     "explanation": "Groundwater has few particles and microbes but lots of dissolved minerals and gases, so the treatment targets hardness, iron/manganese and gases.",
+     "confidence": "medium",
+     "context": "What kind of treatment processes (e.g. filtration, softening, aeration) might be needed for each water source?",
+     "answerSource": "claude",
+     "id": "q27a"
+    },
+    {
+     "num": "27b",
+     "type": "free",
+     "topic": "d",
+     "prompt": "Water taken from a mountain reservoir and intended for potable use?",
+     "points": 2,
+     "rubric": [
+      {
+       "text": "Little treatment needed: water is usually soft and clean",
+       "pts": 1
+      },
+      {
+       "text": "Disinfection (chlorination) and possibly filtration / screening",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Mountain reservoir water is usually soft, low in dissolved solids and fairly clear, so it often needs only screening, simple filtration and disinfection (chlorination); pH adjustment may be added to make soft water less corrosive.",
+     "explanation": "Clean, soft surface water needs the least treatment, but as surface water it can still carry microbes, so disinfection is the key step.",
+     "confidence": "medium",
+     "context": "What kind of treatment processes (e.g. filtration, softening, aeration) might be needed for each water source?",
+     "answerSource": "claude",
+     "id": "q27b"
+    },
+    {
+     "num": "27c",
+     "type": "free",
+     "topic": "d",
+     "prompt": "Water taken from the river and intended for potable use?",
+     "points": 2,
+     "rubric": [
+      {
+       "text": "Coagulation/flocculation and sedimentation to remove turbidity and suspended solids",
+       "pts": 1
+      },
+      {
+       "text": "Filtration and disinfection to remove remaining particles and pathogens",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "River water is turbid and can carry pathogens, organic matter and pollutants, so it needs full conventional treatment: screening, coagulation and flocculation, sedimentation, filtration, and disinfection (with activated carbon for taste/odor if needed).",
+     "explanation": "River water has the most suspended solids and microbes of the three, so it needs the complete treatment train.",
+     "confidence": "medium",
+     "context": "What kind of treatment processes (e.g. filtration, softening, aeration) might be needed for each water source?",
+     "answerSource": "claude",
+     "id": "q27c"
+    },
+    {
+     "num": "28",
+     "type": "mc",
+     "topic": "f",
+     "prompt": "What is killing the Chesapeake Bay? Nitrogen, phosphorus and sediment. Which of the following sources produces the most Chesapeake Bay nitrogen pollution?",
+     "choices": [
+      "Septic",
+      "Wastewater treatment and factories",
+      "Air pollution",
+      "Urban and suburban runoff",
+      "Agricultural runoff"
+     ],
+     "answer": 4,
+     "explanation": "Agriculture (fertilizer and manure runoff) is the largest single source of nitrogen to the Chesapeake Bay, at roughly 40% of the load.",
+     "confidence": "high",
+     "points": 2,
+     "answerSource": "claude",
+     "id": "q28"
+    },
+    {
+     "num": "29",
+     "type": "free",
+     "topic": "b",
+     "prompt": "Ammonium is nitrified to nitrite (NO₂⁻) by Nitrosomonas and then to NO₃⁻ by Nitrobacter. Complete the rest of the overall equation:\nNH₄⁺ + 2O₂ →",
+     "points": 2,
+     "rubric": [
+      {
+       "text": "NO₃⁻ as the nitrogen product",
+       "pts": 1
+      },
+      {
+       "text": "2H⁺ + H₂O as the other products (balanced)",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "NH₄⁺ + 2O₂ → NO₃⁻ + 2H⁺ + H₂O",
+     "explanation": "Overall nitrification oxidizes ammonium to nitrate, releasing two hydrogen ions (which is why nitrification lowers pH and alkalinity) and one water molecule; atoms and charge balance.",
+     "confidence": "high",
+     "answerSource": "claude",
+     "id": "q29"
+    },
+    {
+     "num": "30",
+     "type": "mc",
+     "topic": "d",
+     "prompt": "If raw sewage contains 10 mg/L phosphate, and a secondary sewage-treatment plant removes 25% of the phosphate, would a secondary treatment plant provide potable water if 0.3 mg/L is the maximum phosphate concentration allowable in drinking water? (True = Yes, False = No)",
+     "choices": [
+      "True",
+      "False"
+     ],
+     "answer": 1,
+     "explanation": "After removing 25%, 10 × 0.75 = 7.5 mg/L phosphate remains, far above the 0.3 mg/L limit, so the water would not be potable.",
+     "confidence": "high",
+     "points": 2,
+     "answerSource": "claude",
+     "id": "q30"
+    },
+    {
+     "num": "31",
+     "type": "multi",
+     "topic": "e",
+     "prompt": "In 1926 Volterra came up with a model to describe the evolution of predator and prey fish populations in the Adriatic Sea. Let N(t) denote the prey population and P(t) the predator population at time t ≥ 0. Select the correct answers that match with what he assumed. (The equations in the choices were images in the original file; they are written out here.)",
+     "choices": [
+      "When N = 0, the per capita growth rate of the predator, (1/P)(dP/dt), was constant (and positive).",
+      "(1/N)(dN/dt) = a − abP, where N means prey, a and b are constants, and P means predators.",
+      "In the absence of predators (P = 0), the per capita growth rate of the prey population N was constant.",
+      "When P > 0, (1/N)(dN/dt) falls linearly as a function of predator population P."
+     ],
+     "answers": [
+      2,
+      3
+     ],
+     "confidence": "low",
+     "explanation": "Volterra assumed prey grow at a constant per capita rate a with no predators, and that this rate falls linearly with predator numbers: (1/N)(dN/dt) = a − bP. With no prey, predators decline at a constant negative (not positive) per capita rate. The equation in choice B was garbled in the file, so check it against the original if possible.",
+     "points": 2,
+     "answerSource": "claude",
+     "id": "q31"
+    },
+    {
+     "num": "32",
+     "type": "short",
+     "topic": "e",
+     "prompt": "What must be true regarding the relationship of interspecific competition to intraspecific competition for two species to coexist? In other words, which competition must be greater than the other for coexistence?",
+     "accept": [
+      "intraspecific competition must be greater than interspecific competition",
+      "intraspecific",
+      "intraspecific greater than interspecific",
+      "intraspecific > interspecific"
+     ],
+     "explanation": "In the Lotka-Volterra competition model, stable coexistence requires each species to limit itself (intraspecific competition) more than it limits the other species (interspecific competition).",
+     "confidence": "high",
+     "points": 2,
+     "answerSource": "claude",
+     "id": "q32"
+    },
+    {
+     "num": "33",
+     "type": "short",
+     "topic": "a",
+     "prompt": "What is the water system in the following image called?",
+     "accept": [
+      "watershed",
+      "drainage basin",
+      "catchment",
+      "river basin"
+     ],
+     "explanation": "The diagram shows all the land (bounded by a ridge, the watershed divide) that drains into one stream system, which is a watershed or drainage basin.",
+     "confidence": "high",
+     "figures": [
+      {
+       "media": "image5.png"
+      }
+     ],
+     "points": 2,
+     "answerSource": "claude",
+     "id": "q33"
+    },
+    {
+     "num": "34a",
+     "type": "free",
+     "topic": "f",
+     "prompt": "Identify two sediment problems.",
+     "points": 2,
+     "rubric": [
+      {
+       "text": "One problem, e.g. increased turbidity blocks sunlight for aquatic plants/algae",
+       "pts": 1
+      },
+      {
+       "text": "A second problem, e.g. smothers fish spawning beds, eggs or benthic organisms; clogs gills; carries attached pollutants/nutrients; fills in channels and reservoirs",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "1) Suspended sediment increases turbidity, blocking light so submerged plants and algae can't photosynthesize. 2) Settling sediment smothers fish eggs, spawning gravel and bottom-dwelling invertebrates; it also clogs fish gills and carries attached nutrients, metals and pesticides.",
+     "explanation": "Sediment harms water quality both while suspended (turbidity, warmer water, clogged gills) and once settled (burying habitat, filling channels).",
+     "confidence": "high",
+     "context": "Sediment is the loose sand, clay, silt and other soil particles that settle at the bottom of a body of water. Sediment can come from soil erosion or from the decomposition of plants and animals. Wind, water and ice help carry these particles to rivers, lakes and streams.",
+     "answerSource": "claude",
+     "id": "q34a"
+    },
+    {
+     "num": "34b",
+     "type": "free",
+     "topic": "f",
+     "prompt": "Propose two sediment solutions.",
+     "points": 2,
+     "rubric": [
+      {
+       "text": "One solution, e.g. riparian buffer strips / planting vegetation along banks",
+       "pts": 1
+      },
+      {
+       "text": "A second solution, e.g. erosion and sediment controls at construction sites (silt fences, sediment basins), cover crops / conservation tillage, streambank stabilization",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "1) Plant riparian buffers and keep vegetation on streambanks so roots hold soil and slow runoff. 2) Require erosion controls (silt fences, sediment ponds, mulching) at construction sites and use conservation tillage and cover crops on farms.",
+     "explanation": "Solutions either keep soil from eroding in the first place or trap it before it reaches the water.",
+     "confidence": "high",
+     "context": "Sediment is the loose sand, clay, silt and other soil particles that settle at the bottom of a body of water. Sediment can come from soil erosion or from the decomposition of plants and animals. Wind, water and ice help carry these particles to rivers, lakes and streams.",
+     "answerSource": "claude",
+     "id": "q34b"
+    },
+    {
+     "num": "35",
+     "type": "mc",
+     "topic": "e",
+     "prompt": "Which of the following statements describes a sea otter and the way it exerts top-down pressure via predation?",
+     "choices": [
+      "A common species that has a strong effect on its community.",
+      "A rare or uncommon species that has a strong effect on its community.",
+      "An abundant species that may or may not affect other species.",
+      "A species that takes up a great deal of space in a community."
+     ],
+     "answer": 1,
+     "explanation": "Sea otters are a keystone species: relatively uncommon, but by eating sea urchins they keep kelp forests from being overgrazed, an effect far larger than their abundance. A common species with a strong effect is a dominant species.",
+     "confidence": "medium",
+     "points": 2,
+     "answerSource": "claude",
+     "id": "q35"
+    },
+    {
+     "num": "36",
+     "type": "mc",
+     "topic": "a",
+     "prompt": "True or false: Some aquatic communities are defined by physical features of the abiotic environment rather than by the dominant organisms.",
+     "choices": [
+      "True",
+      "False"
+     ],
+     "answer": 0,
+     "explanation": "Many aquatic communities are named and defined by physical features, for example the intertidal zone, the pelagic zone or a rocky shore, rather than by a dominant species such as kelp or coral.",
+     "confidence": "medium",
+     "points": 2,
+     "answerSource": "claude",
+     "id": "q36"
+    },
+    {
+     "num": "37",
+     "type": "mc",
+     "topic": "f",
+     "prompt": "Which of the following is not a benefit of watershed resource management?",
+     "choices": [
+      "Can potentially improve sustainability of resource use while improving economic viability.",
+      "Can help build community amongst watershed stakeholders by bringing different stakeholders together to address a common problem.",
+      "Can help improve efficiency of resource management by identifying highest priority issues and fostering collaboration.",
+      "Helps identify and address both point and nonpoint sources of pollution.",
+      "Simplifies the task of managing aquatic resources."
+     ],
+     "answer": 4,
+     "explanation": "Watershed management brings in many stakeholders, land uses and pollution sources at once, so it makes management more comprehensive but also more complex, not simpler.",
+     "confidence": "high",
+     "points": 2,
+     "answerSource": "claude",
+     "id": "q37"
+    },
+    {
+     "num": "38",
+     "type": "mc",
+     "topic": "e",
+     "prompt": "Which of the following describes a K-selected species?",
+     "choices": [
+      "Small-sized.",
+      "Early maturity.",
+      "Short life expectancy.",
+      "Energy used to make each individual is high."
+     ],
+     "answer": 3,
+     "explanation": "K-selected species are large, mature late, live long and invest a lot of energy in each of a few offspring. Small size, early maturity and short life are r-selected traits.",
+     "confidence": "high",
+     "points": 2,
+     "answerSource": "claude",
+     "id": "q38"
+    },
+    {
+     "num": "39",
+     "type": "short",
+     "topic": "e",
+     "prompt": "Based on the survivorship curve image, which type would a banded coral shrimp be categorized under?",
+     "accept": [
+      "Type III",
+      "III",
+      "Type 3",
+      "3"
+     ],
+     "explanation": "Banded coral shrimp release many tiny planktonic larvae with no parental care after hatching; most die young, which is a Type III survivorship curve.",
+     "confidence": "high",
+     "figures": [
+      {
+       "media": "image6.png"
+      }
+     ],
+     "points": 2,
+     "answerSource": "claude",
+     "id": "q39"
+    },
+    {
+     "num": "40",
+     "type": "mc",
+     "topic": "c",
+     "prompt": "True or false: Iron is an important minor element in aquatic chemistry because it plays a vital role in oxygen transport.",
+     "choices": [
+      "True",
+      "False"
+     ],
+     "answer": 0,
+     "explanation": "Iron is a key micronutrient: it is part of hemoglobin, which carries oxygen in animal blood, and it is also needed by phytoplankton for photosynthesis and nitrogen fixation. The statement was garbled in the file ('plays a vital oxygen transport mechanism'), so this is a best guess at the intended answer.",
+     "confidence": "low",
+     "points": 2,
+     "answerSource": "claude",
+     "id": "q40"
+    },
+    {
+     "num": "41",
+     "type": "mc",
+     "topic": "f",
+     "prompt": "What does TMDL stand for?",
+     "choices": [
+      "Tidal & Marine Decay Luminescence",
+      "Track Mass, Density & Length",
+      "Total Maximum Daily Load",
+      "None of the above"
+     ],
+     "answer": 2,
+     "explanation": "A Total Maximum Daily Load is the most of a pollutant a water body can receive per day and still meet water quality standards, set under the Clean Water Act.",
+     "confidence": "high",
+     "points": 2,
+     "answerSource": "claude",
+     "id": "q41"
+    },
+    {
+     "num": "42",
+     "type": "mc",
+     "topic": "a",
+     "prompt": "Which of the following about estuaries is correct?",
+     "choices": [
+      "San Francisco estuary is a type of tectonic estuary and Chesapeake Bay is a coastal plain estuary.",
+      "San Francisco estuary is a coastal plain estuary and Chesapeake Bay is a barrier island estuary.",
+      "San Francisco estuary is a tectonic estuary and Chesapeake Bay is a barrier island estuary.",
+      "San Francisco estuary is a barrier island estuary and Chesapeake Bay is a coastal plain estuary."
+     ],
+     "answer": 0,
+     "explanation": "San Francisco Bay formed from faulting and crustal movement (tectonic estuary); Chesapeake Bay is the drowned river valley of the Susquehanna (coastal plain estuary).",
+     "confidence": "high",
+     "points": 2,
+     "answerSource": "claude",
+     "id": "q42"
+    },
+    {
+     "num": "43",
+     "type": "mc",
+     "topic": "f",
+     "prompt": "Which of the following garbage patches is located between Hawaii and California and is thought to cover an area three times the size of France?",
+     "choices": [
+      "The Australian Current Patch",
+      "The Great Pacific Patch",
+      "The Great Atlantic Patch",
+      "The Indian Ocean Patch"
+     ],
+     "answer": 1,
+     "explanation": "The Great Pacific Garbage Patch sits in the North Pacific Gyre between Hawaii and California and covers about 1.6 million km², roughly three times the area of France.",
+     "confidence": "high",
+     "points": 2,
+     "answerSource": "claude",
+     "id": "q43"
+    },
+    {
+     "num": "44",
+     "type": "mc",
+     "topic": "a",
+     "prompt": "The submergence of coastal terrain can signify the presence of:",
+     "choices": [
+      "Estuaries",
+      "Marine terraces",
+      "Beach drifting",
+      "Tombolos",
+      "Atolls"
+     ],
+     "answer": 0,
+     "explanation": "When sea level rises over a coast, river valleys are drowned and become estuaries (rias and coastal plain estuaries). Marine terraces signify emergence, not submergence.",
+     "confidence": "medium",
+     "points": 2,
+     "answerSource": "claude",
+     "id": "q44"
+    },
+    {
+     "num": "45",
+     "type": "short",
+     "topic": "i",
+     "prompt": "This group of primary producers is an important water quality indicator because it responds quickly to changes. What are these?",
+     "accept": [
+      "periphyton",
+      "algae",
+      "diatoms",
+      "attached algae",
+      "benthic algae"
+     ],
+     "explanation": "Algae, especially periphyton and diatoms attached to submerged surfaces, have short life cycles and respond quickly to changes in nutrients, pH and pollution, so they are used as water quality indicators. The photo shows stems coated with attached algal growth.",
+     "confidence": "low",
+     "figures": [
+      {
+       "media": "image7.jpg"
+      }
+     ],
+     "points": 2,
+     "answerSource": "claude",
+     "id": "q45"
+    },
+    {
+     "num": "46",
+     "type": "numeric",
+     "topic": "a",
+     "prompt": "(Tie-breaker 5) Of the 32 largest cities in the world, how many are located on estuaries?",
+     "value": 22,
+     "tol": 0,
+     "explanation": "NOAA's often-quoted figure is that 22 of the 32 largest cities in the world are located on estuaries.",
+     "confidence": "medium",
+     "points": 2,
+     "answerSource": "claude",
+     "id": "q46"
+    },
+    {
+     "num": "47",
+     "type": "numeric",
+     "topic": "e",
+     "prompt": "Non-native species are often introduced to estuaries in the ballast water of ships. One of these organisms is the zebra mussel. Suppose the number of zebra mussels in a river grows at an exponential growth rate of 250% per year. What is their doubling time? Growth formula: P(t) = P₀(a)ᵗ. Round your final answer to two significant figures.",
+     "value": 0.55,
+     "tol": 0.02,
+     "explanation": "A 250% increase per year means the population is multiplied by a = 1 + 2.50 = 3.5 each year. Doubling: 2 = 3.5ᵗ, so t = ln 2 / ln 3.5 = 0.553 ≈ 0.55 years. (If the test meant a = 2.5, the answer would be 0.76 years.)",
+     "confidence": "medium",
+     "unit": "years",
+     "points": 2,
+     "answerSource": "claude",
+     "id": "q47"
+    },
+    {
+     "num": "48",
+     "type": "free",
+     "topic": "a",
+     "prompt": "Describe, in a paragraph, how salt marshes can be a natural disturbance to estuaries. Be sure to relate this to winter ice.",
+     "points": 2,
+     "rubric": [
+      {
+       "text": "Winter ice freezes onto the marsh surface / marsh grass and sediment",
+       "pts": 0.5
+      },
+      {
+       "text": "When the ice moves or breaks up (tides, storms, spring thaw) it tears out or scours chunks of marsh peat and vegetation (ice rafting)",
+       "pts": 0.5
+      },
+      {
+       "text": "The rafted chunks are dropped elsewhere, smothering vegetation or creating new patches; bare scoured areas form pannes",
+       "pts": 0.5
+      },
+      {
+       "text": "This disturbance opens space for colonization / succession and redistributes sediment and organic matter in the estuary",
+       "pts": 0.5
+      }
+     ],
+     "modelAnswer": "In winter, sea ice forms on the marsh surface and freezes onto the grass and the top layer of peat. When tides lift the ice or it breaks up during storms and the spring thaw, the ice carries away large blocks of frozen marsh sediment and vegetation (ice rafting) and scrapes the marsh surface. The rafted blocks are dumped elsewhere in the marsh or on mudflats, where they smother existing plants or start new patches of marsh, while the scoured spots become bare pannes. This natural disturbance resets succession, creates open space for pioneer plants and redistributes sediment and organic material through the estuary.",
+     "explanation": "Ice rafting and ice scour are the main way marsh material itself disturbs northern estuaries: chunks of marsh are torn up and moved, opening space and moving sediment.",
+     "confidence": "medium",
+     "answerSource": "claude",
+     "id": "q48"
+    },
+    {
+     "num": "49",
+     "type": "mc",
+     "topic": "a",
+     "prompt": "The California Current is caused by:",
+     "choices": [
+      "Thermohaline circulation",
+      "El Niño",
+      "Coastal upwelling",
+      "Gyre circulation"
+     ],
+     "answer": 3,
+     "explanation": "The California Current is the eastern boundary current of the North Pacific Subtropical Gyre, flowing south along the west coast. Coastal upwelling happens along it, but the current itself is part of the gyre.",
+     "confidence": "medium",
+     "points": 2,
+     "answerSource": "claude",
+     "id": "q49"
+    },
+    {
+     "num": "50",
+     "type": "short",
+     "topic": "a",
+     "prompt": "Use one word to identify the following image.",
+     "accept": [
+      "downwelling",
+      "down-welling"
+     ],
+     "explanation": "Wind from the south along a west coast (Northern Hemisphere) pushes surface water toward shore through Ekman transport (Coriolis effect); the water piles up and sinks, which is downwelling.",
+     "confidence": "high",
+     "figures": [
+      {
+       "media": "image19.png"
+      }
+     ],
+     "points": 2,
+     "answerSource": "claude",
+     "id": "q50"
+    }
+   ]
+  },
+  {
+   "title": "Part II: Coral Reef Macroflora & Fauna Identification",
+   "questions": [
+    {
+     "num": "51a",
+     "type": "short",
+     "topic": "h",
+     "prompt": "Identify Figure A.",
+     "accept": [
+      "sea fan",
+      "common sea fan",
+      "Gorgonia ventalina",
+      "Venus sea fan",
+      "gorgonian",
+      "sea fan with aspergillosis"
+     ],
+     "explanation": "The flat, net-like fan of a gorgonian with purple-ringed lesions is a common sea fan (Gorgonia ventalina) with aspergillosis.",
+     "confidence": "high",
+     "context": "Use Figure A and your prior knowledge to answer the following questions.",
+     "figures": [
+      {
+       "media": "image2.jpg"
+      }
+     ],
+     "points": 2,
+     "answerSource": "claude",
+     "id": "q51a"
+    },
+    {
+     "num": "51b",
+     "type": "free",
+     "topic": "g",
+     "prompt": "Identify and describe its relationship with zooxanthellae.",
+     "points": 2,
+     "rubric": [
+      {
+       "text": "Mutualism (mutualistic symbiosis)",
+       "pts": 1
+      },
+      {
+       "text": "Zooxanthellae photosynthesize and give the sea fan sugars/oxygen; the sea fan gives them shelter, CO₂ and nutrients (wastes)",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "It is mutualism. Symbiotic dinoflagellates (zooxanthellae, Symbiodinium) live in the sea fan's polyp tissue and photosynthesize, supplying sugars and oxygen; the sea fan provides a protected, sunlit home plus CO₂ and nitrogen/phosphorus wastes.",
+     "explanation": "Gorgonian sea fans host zooxanthellae just as reef-building corals do, and both partners benefit.",
+     "confidence": "high",
+     "context": "Use Figure A and your prior knowledge to answer the following questions.",
+     "figures": [
+      {
+       "media": "image2.jpg"
+      }
+     ],
+     "answerSource": "claude",
+     "id": "q51b"
+    },
+    {
+     "num": "51c",
+     "type": "free",
+     "topic": "g",
+     "prompt": "Identify and describe the disease's causation and symptoms.",
+     "points": 2,
+     "rubric": [
+      {
+       "text": "Aspergillosis, caused by the fungus Aspergillus sydowii (from soil, carried by runoff or African dust)",
+       "pts": 1
+      },
+      {
+       "text": "Symptoms: purple ring-like lesions/galls around areas of tissue loss, exposing the skeleton and making holes in the fan",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "The disease is sea fan aspergillosis, caused by the terrestrial fungus Aspergillus sydowii, which reaches reefs in runoff and Saharan dust and spreads more in warm, stressed water. Infected fans develop purple (purpled) rings and galls around lesions where tissue dies, leaving bare skeleton and holes; the purple is the fan's immune response.",
+     "explanation": "Aspergillosis is the best-known sea fan disease and the purple-ringed lesions in Figure A are its signature.",
+     "confidence": "high",
+     "context": "Use Figure A and your prior knowledge to answer the following questions.",
+     "figures": [
+      {
+       "media": "image2.jpg"
+      }
+     ],
+     "answerSource": "claude",
+     "id": "q51c"
+    },
+    {
+     "num": "51d",
+     "type": "free",
+     "topic": "g",
+     "prompt": "Describe how you could identify the pathogenic microorganisms responsible for causing the diseased coral using Koch's postulates.",
+     "points": 2,
+     "rubric": [
+      {
+       "text": "Find the suspected microbe in all diseased sea fans (and not in healthy ones) and isolate it",
+       "pts": 0.5
+      },
+      {
+       "text": "Grow it in pure culture",
+       "pts": 0.5
+      },
+      {
+       "text": "Inoculate healthy sea fans with the culture and see the same disease develop",
+       "pts": 0.5
+      },
+      {
+       "text": "Re-isolate the same microbe from the newly infected fans",
+       "pts": 0.5
+      }
+     ],
+     "modelAnswer": "1) Sample diseased and healthy sea fans and show the suspected microbe is present in all diseased tissue but absent from healthy tissue. 2) Isolate it and grow it in pure culture. 3) Inoculate healthy sea fans with the pure culture; they should develop the same lesions. 4) Re-isolate the microbe from the experimentally infected fans and confirm it is the same organism.",
+     "explanation": "Koch's postulates are the four steps that link a specific microbe to a disease; they were used to show Aspergillus sydowii causes sea fan aspergillosis.",
+     "confidence": "high",
+     "context": "Use Figure A and your prior knowledge to answer the following questions.",
+     "figures": [
+      {
+       "media": "image2.jpg"
+      }
+     ],
+     "answerSource": "claude",
+     "id": "q51d"
+    },
+    {
+     "num": "52a",
+     "type": "short",
+     "topic": "h",
+     "prompt": "Identify Figure B.",
+     "accept": [
+      "flamingo tongue snail",
+      "flamingo tongue",
+      "Cyphoma gibbosum",
+      "flamingo tongue cowrie"
+     ],
+     "explanation": "The spotted orange-and-black mantle covering the shell identifies the flamingo tongue snail (Cyphoma gibbosum).",
+     "confidence": "high",
+     "context": "Use Figure B and your prior knowledge to answer the following questions.",
+     "figures": [
+      {
+       "media": "image23.jpg"
+      }
+     ],
+     "points": 2,
+     "answerSource": "claude",
+     "id": "q52a"
+    },
+    {
+     "num": "52b",
+     "type": "short",
+     "topic": "h",
+     "prompt": "Identify the region that Figure B is only found in.",
+     "accept": [
+      "Caribbean",
+      "Caribbean Sea",
+      "tropical western Atlantic",
+      "western Atlantic",
+      "Caribbean and western Atlantic"
+     ],
+     "explanation": "Flamingo tongue snails live only on reefs of the tropical western Atlantic, mainly the Caribbean (also Florida, Bahamas and Bermuda).",
+     "confidence": "high",
+     "context": "Use Figure B and your prior knowledge to answer the following questions.",
+     "figures": [
+      {
+       "media": "image23.jpg"
+      }
+     ],
+     "points": 2,
+     "answerSource": "claude",
+     "id": "q52b"
+    },
+    {
+     "num": "52c",
+     "type": "short",
+     "topic": "h",
+     "prompt": "Identify the phenomenon where its bright colors serve as a warning of its poison to potential predators.",
+     "accept": [
+      "aposematism",
+      "aposematic coloration",
+      "warning coloration"
+     ],
+     "explanation": "Bright warning colors that advertise toxicity are aposematism; the flamingo tongue stores toxic compounds from the gorgonians it eats.",
+     "confidence": "high",
+     "context": "Use Figure B and your prior knowledge to answer the following questions.",
+     "figures": [
+      {
+       "media": "image23.jpg"
+      }
+     ],
+     "points": 2,
+     "answerSource": "claude",
+     "id": "q52c"
+    },
+    {
+     "num": "52d",
+     "type": "free",
+     "topic": "h",
+     "prompt": "Describe how Figure B consumes Figure A.",
+     "points": 2,
+     "rubric": [
+      {
+       "text": "It crawls on the sea fan / gorgonian and grazes on the living polyps and tissue",
+       "pts": 1
+      },
+      {
+       "text": "It scrapes the tissue with its radula, leaving bare skeleton behind (and sequesters the gorgonian's toxins)",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "The flamingo tongue crawls along the branches of sea fans and other gorgonians and eats the living polyps and soft tissue, scraping them off with its radula. It leaves feeding scars of bare skeleton, usually moving on before killing the whole colony, and stores the gorgonian's defensive chemicals in its own tissue.",
+     "explanation": "Flamingo tongues are specialized predators of gorgonians such as the sea fan in Figure A.",
+     "confidence": "high",
+     "context": "Use Figure B and your prior knowledge to answer the following questions.",
+     "figures": [
+      {
+       "media": "image23.jpg"
+      }
+     ],
+     "answerSource": "claude",
+     "id": "q52d"
+    },
+    {
+     "num": "53a",
+     "type": "short",
+     "topic": "h",
+     "prompt": "Identify Figure C.",
+     "accept": [
+      "humpback grouper",
+      "Cromileptes altivelis",
+      "barramundi cod",
+      "panther grouper",
+      "grouper"
+     ],
+     "explanation": "The pale body covered with round black spots, small head and humped back identify the humpback grouper (barramundi cod), Cromileptes altivelis.",
+     "confidence": "medium",
+     "context": "Use Figure C and your prior knowledge to answer the following questions.",
+     "figures": [
+      {
+       "media": "image3.jpg"
+      }
+     ],
+     "points": 2,
+     "answerSource": "claude",
+     "id": "q53a"
+    },
+    {
+     "num": "53b",
+     "type": "free",
+     "topic": "g",
+     "prompt": "Describe how we can help these fish from being endangered.",
+     "points": 2,
+     "rubric": [
+      {
+       "text": "Reduce overfishing: catch limits, size limits, bans on catching for the live reef food fish / aquarium trade",
+       "pts": 1
+      },
+      {
+       "text": "Protect habitat and spawning aggregations with marine protected areas, or supply markets through aquaculture",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Limit fishing pressure (catch quotas, minimum sizes, closed seasons and bans on destructive capture for the live reef fish and aquarium trades), protect reef habitat and spawning aggregations inside marine protected areas, and raise groupers in aquaculture to reduce demand for wild fish.",
+     "explanation": "Groupers are threatened mainly by overfishing (especially of spawning aggregations) and reef habitat loss.",
+     "confidence": "high",
+     "context": "Use Figure C and your prior knowledge to answer the following questions.",
+     "figures": [
+      {
+       "media": "image3.jpg"
+      }
+     ],
+     "answerSource": "claude",
+     "id": "q53b"
+    },
+    {
+     "num": "53c",
+     "type": "free",
+     "topic": "e",
+     "prompt": "Describe what a protogynous hermaphrodite is.",
+     "points": 2,
+     "rubric": [
+      {
+       "text": "An organism that begins life as a female",
+       "pts": 1
+      },
+      {
+       "text": "and later changes sex to become male",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "A protogynous hermaphrodite starts adult life as a female and later changes sex to a male, usually when it reaches a large size or a dominant male disappears. Groupers and many wrasses and parrotfish are protogynous.",
+     "explanation": "'Proto-' (first) + '-gyn' (female): female first, then male.",
+     "confidence": "high",
+     "context": "Use Figure C and your prior knowledge to answer the following questions.",
+     "figures": [
+      {
+       "media": "image3.jpg"
+      }
+     ],
+     "answerSource": "claude",
+     "id": "q53c"
+    },
+    {
+     "num": "53d",
+     "type": "mc",
+     "topic": "h",
+     "prompt": "True or False: Figure C is not a demersal fish.",
+     "choices": [
+      "True",
+      "False"
+     ],
+     "answer": 1,
+     "explanation": "Groupers are demersal fish that live on or near the reef bottom, so the statement that it is not demersal is false.",
+     "confidence": "high",
+     "context": "Use Figure C and your prior knowledge to answer the following questions.",
+     "figures": [
+      {
+       "media": "image3.jpg"
+      }
+     ],
+     "points": 2,
+     "answerSource": "claude",
+     "id": "q53d"
+    },
+    {
+     "num": "54a",
+     "type": "short",
+     "topic": "h",
+     "prompt": "Identify Figure D.",
+     "accept": [
+      "slate pencil urchin",
+      "slate pencil sea urchin",
+      "Heterocentrotus mamillatus",
+      "pencil urchin",
+      "red pencil urchin",
+      "sea urchin"
+     ],
+     "explanation": "The thick, blunt, reddish pencil-like spines identify the slate pencil urchin (Heterocentrotus mamillatus).",
+     "confidence": "high",
+     "context": "Use Figure D and your prior knowledge to answer the following questions.",
+     "figures": [
+      {
+       "media": "image18.jpg"
+      }
+     ],
+     "points": 2,
+     "answerSource": "claude",
+     "id": "q54a"
+    },
+    {
+     "num": "54b",
+     "type": "free",
+     "topic": "g",
+     "prompt": "What bacterial disease causes its loss of spines and skin lesions? What two pathogens are responsible for the disease?",
+     "points": 2,
+     "rubric": [
+      {
+       "text": "Bald sea urchin disease",
+       "pts": 1
+      },
+      {
+       "text": "Vibrio anguillarum and Aeromonas salmonicida",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Bald sea urchin disease, caused by the bacteria Vibrio anguillarum and Aeromonas salmonicida. Infected urchins develop green-black lesions on the test and lose spines in those areas.",
+     "explanation": "Bald sea urchin disease is named for the bare patches left when spines fall out around lesions.",
+     "confidence": "medium",
+     "context": "Use Figure D and your prior knowledge to answer the following questions.",
+     "figures": [
+      {
+       "media": "image18.jpg"
+      }
+     ],
+     "answerSource": "claude",
+     "id": "q54b"
+    },
+    {
+     "num": "54c",
+     "type": "short",
+     "topic": "h",
+     "prompt": "What is the center of its entire chewing organ colloquially known as?",
+     "accept": [
+      "Aristotle's lantern",
+      "Aristotles lantern",
+      "Aristotle lantern"
+     ],
+     "explanation": "A sea urchin's jaw apparatus of five teeth and supporting plates is called Aristotle's lantern, after Aristotle's description of it as looking like a horn lantern.",
+     "confidence": "high",
+     "context": "Use Figure D and your prior knowledge to answer the following questions.",
+     "figures": [
+      {
+       "media": "image18.jpg"
+      }
+     ],
+     "points": 2,
+     "answerSource": "claude",
+     "id": "q54c"
+    },
+    {
+     "num": "54d",
+     "type": "short",
+     "topic": "h",
+     "prompt": "What type of symmetry does it develop during its early juvenile stage before replacing it with a broadly five-fold symmetry appearance?",
+     "accept": [
+      "bilateral symmetry",
+      "bilateral"
+     ],
+     "explanation": "Echinoderm larvae (the urchin pluteus) are bilaterally symmetrical; at metamorphosis they develop the adult five-fold (pentaradial) symmetry.",
+     "confidence": "high",
+     "context": "Use Figure D and your prior knowledge to answer the following questions.",
+     "figures": [
+      {
+       "media": "image18.jpg"
+      }
+     ],
+     "points": 2,
+     "answerSource": "claude",
+     "id": "q54d"
+    },
+    {
+     "num": "55",
+     "type": "free",
+     "topic": "h",
+     "prompt": "Identify the predator and prey in the following image.",
+     "points": 2,
+     "rubric": [
+      {
+       "text": "Predator: giant triton (triton's trumpet, Charonia tritonis)",
+       "pts": 1
+      },
+      {
+       "text": "Prey: crown-of-thorns starfish (Acanthaster planci)",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Predator: giant triton snail (Charonia tritonis). Prey: crown-of-thorns starfish (Acanthaster planci).",
+     "explanation": "The giant triton is one of the few natural predators of the coral-eating crown-of-thorns starfish, which is why overharvesting tritons for their shells may contribute to COTS outbreaks.",
+     "confidence": "high",
+     "figures": [
+      {
+       "media": "image12.jpg"
+      }
+     ],
+     "answerSource": "claude",
+     "id": "q55"
+    },
+    {
+     "num": "56",
+     "type": "short",
+     "topic": "h",
+     "prompt": "Identify the organism in the following image.",
+     "accept": [
+      "bumphead parrotfish",
+      "Bolbometopon muricatum",
+      "green humphead parrotfish",
+      "humphead parrotfish",
+      "parrotfish"
+     ],
+     "explanation": "The large blunt bulging forehead, fused beak-like teeth and green-gray body identify the bumphead parrotfish (Bolbometopon muricatum).",
+     "confidence": "high",
+     "figures": [
+      {
+       "media": "image21.jpg"
+      }
+     ],
+     "points": 2,
+     "answerSource": "claude",
+     "id": "q56"
+    },
+    {
+     "num": "57",
+     "type": "short",
+     "topic": "h",
+     "prompt": "Identify the organism in the following image.",
+     "accept": [
+      "humphead wrasse",
+      "Napoleon wrasse",
+      "Cheilinus undulatus",
+      "Maori wrasse",
+      "wrasse"
+     ],
+     "explanation": "The huge wrasse with a hump on the forehead, thick lips and maze-like lines on the face is the humphead (Napoleon) wrasse, Cheilinus undulatus.",
+     "confidence": "high",
+     "figures": [
+      {
+       "media": "image8.jpg"
+      }
+     ],
+     "points": 2,
+     "answerSource": "claude",
+     "id": "q57"
+    },
+    {
+     "num": "58",
+     "type": "short",
+     "topic": "h",
+     "prompt": "Identify the organism in the following image.",
+     "accept": [
+      "moray eel",
+      "moray",
+      "California moray",
+      "green moray",
+      "Gymnothorax"
+     ],
+     "explanation": "The long scaleless eel-like body, large mouth and continuous dorsal fin identify a moray eel; the yellow-brown mottled one among kelp looks like a California moray (Gymnothorax mordax).",
+     "confidence": "medium",
+     "figures": [
+      {
+       "media": "image4.jpg"
+      }
+     ],
+     "points": 2,
+     "answerSource": "claude",
+     "id": "q58"
+    },
+    {
+     "num": "59",
+     "type": "short",
+     "topic": "h",
+     "prompt": "Identify the organism in the following image.",
+     "accept": [
+      "banded coral shrimp",
+      "Stenopus hispidus",
+      "banded cleaner shrimp",
+      "boxer shrimp"
+     ],
+     "explanation": "Red-and-white banded claws and very long white antennae identify the banded coral shrimp (Stenopus hispidus), a cleaner shrimp.",
+     "confidence": "high",
+     "figures": [
+      {
+       "media": "image20.jpg"
+      }
+     ],
+     "points": 2,
+     "answerSource": "claude",
+     "id": "q59"
+    },
+    {
+     "num": "60",
+     "type": "short",
+     "topic": "h",
+     "prompt": "Correctly type the scientific name of the organism in Question 58.",
+     "accept": [
+      "Gymnothorax mordax",
+      "Gymnothorax funebris",
+      "Gymnothorax",
+      "Gymnothorax spp."
+     ],
+     "explanation": "Most morays belong to the genus Gymnothorax. The pictured eel looks like the California moray, Gymnothorax mordax; if the test meant the Caribbean green moray, it is Gymnothorax funebris.",
+     "confidence": "low",
+     "points": 2,
+     "answerSource": "claude",
+     "id": "q60"
+    }
+   ]
+  },
+  {
+   "title": "Part III: Free-Response Scenarios",
+   "questions": [
+    {
+     "num": "61a",
+     "type": "free",
+     "topic": "d",
+     "prompt": "Describe a generalized schematic of raw sewage water being processed leading up to the activated sludge process (primary to secondary treatment).",
+     "points": 2,
+     "rubric": [
+      {
+       "text": "Preliminary/primary: screening (bar racks) and grit removal, then a primary clarifier/sedimentation tank where solids settle out",
+       "pts": 1
+      },
+      {
+       "text": "Secondary: aeration basin where microbes (activated sludge) digest organic matter, then a secondary clarifier; settled sludge is returned/wasted",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Raw sewage passes through bar screens and a grit chamber to remove large objects and sand, then into a primary clarifier where settleable solids sink (primary sludge) and grease is skimmed. The primary effluent flows to an aeration basin, where air is bubbled in and microbes (activated sludge) consume dissolved organic matter (BOD). The mixed liquor then goes to a secondary clarifier; settled sludge is partly returned to the aeration basin and partly wasted.",
+     "explanation": "Primary treatment is physical (settling); secondary treatment is biological (microbes eating organic matter with oxygen).",
+     "confidence": "high",
+     "context": "Scenario I: Wastewater Technology. After the activated sludge treatment stage, industrial wastewater generally still contains some nitrogen in the forms of organic nitrogen and ammonia, so additional treatment may be required to remove nitrogen from the waste stream. One method for removing nitrogen from wastewater is air-stripping ammonia. The pH must be raised with caustic compounds to about 10 or higher to convert all ammoniacal nitrogen to the volatile NH₃ form. Air-stripping ammonia is not a treatment, but a way of transforming contaminants from one phase to another. The image is a schematic of an air-stripping system.",
+     "figures": [
+      {
+       "media": "image22.png"
+      }
+     ],
+     "answerSource": "claude",
+     "id": "q61a"
+    },
+    {
+     "num": "61b",
+     "type": "short",
+     "topic": "d",
+     "prompt": "Name one caustic compound that helps with raising the pH of wastewater.",
+     "accept": [
+      "lime",
+      "calcium hydroxide",
+      "Ca(OH)₂",
+      "Ca(OH)2",
+      "sodium hydroxide",
+      "NaOH",
+      "caustic soda",
+      "quicklime",
+      "calcium oxide",
+      "CaO",
+      "slaked lime",
+      "hydrated lime"
+     ],
+     "explanation": "Lime (calcium hydroxide, Ca(OH)₂) is the usual choice for ammonia stripping because it is cheap; sodium hydroxide (caustic soda) also works.",
+     "confidence": "high",
+     "context": "Scenario I: Wastewater Technology. After the activated sludge treatment stage, industrial wastewater generally still contains some nitrogen in the forms of organic nitrogen and ammonia, so additional treatment may be required to remove nitrogen from the waste stream. One method for removing nitrogen from wastewater is air-stripping ammonia. The pH must be raised with caustic compounds to about 10 or higher to convert all ammoniacal nitrogen to the volatile NH₃ form. Air-stripping ammonia is not a treatment, but a way of transforming contaminants from one phase to another. The image is a schematic of an air-stripping system.",
+     "figures": [
+      {
+       "media": "image22.png"
+      }
+     ],
+     "points": 2,
+     "answerSource": "claude",
+     "id": "q61b"
+    },
+    {
+     "num": "61c",
+     "type": "free",
+     "topic": "d",
+     "prompt": "Based on your response in the previous part, write a balanced ionic chemical equation that describes how the reactants in the air stripper are being converted into its products.",
+     "points": 2,
+     "rubric": [
+      {
+       "text": "NH₄⁺ + OH⁻ (from the caustic) as reactants",
+       "pts": 1
+      },
+      {
+       "text": "→ NH₃ (gas) + H₂O, balanced",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "NH₄⁺(aq) + OH⁻(aq) → NH₃(g) + H₂O(l). With lime: 2NH₄⁺ + Ca(OH)₂ → 2NH₃(g) + 2H₂O + Ca²⁺.",
+     "explanation": "Hydroxide from the caustic removes a proton from ammonium, producing volatile ammonia gas that can be stripped out with air. (The test says 'part c'; it refers to the caustic named in the part before this one.)",
+     "confidence": "high",
+     "context": "Scenario I: Wastewater Technology. After the activated sludge treatment stage, industrial wastewater generally still contains some nitrogen in the forms of organic nitrogen and ammonia, so additional treatment may be required to remove nitrogen from the waste stream. One method for removing nitrogen from wastewater is air-stripping ammonia. The pH must be raised with caustic compounds to about 10 or higher to convert all ammoniacal nitrogen to the volatile NH₃ form. Air-stripping ammonia is not a treatment, but a way of transforming contaminants from one phase to another. The image is a schematic of an air-stripping system.",
+     "figures": [
+      {
+       "media": "image22.png"
+      }
+     ],
+     "answerSource": "claude",
+     "id": "q61c"
+    },
+    {
+     "num": "61d",
+     "type": "free",
+     "topic": "d",
+     "prompt": "Describe how the air stripper works to convert liquid contaminants into ammonia gas (vapor).",
+     "points": 2,
+     "rubric": [
+      {
+       "text": "High-pH water is sprayed in at the top and trickles down over packing material that gives a large air-water surface area",
+       "pts": 1
+      },
+      {
+       "text": "Air blown in at the bottom flows up (countercurrent), so dissolved NH₃ transfers into the air and exits the top for treatment; cleaned water leaves at the bottom",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "The pH-raised wastewater enters at the top and is sprayed over packing material, so it trickles down as thin films with a large surface area. A blower forces air in at the bottom, flowing up against the water. Because the air contains almost no ammonia, dissolved NH₃ diffuses out of the water into the air (following Henry's law); the ammonia-laden air exits the top to off-gas treatment, and the cleaned water collects at the bottom.",
+     "explanation": "Air stripping maximizes contact between water and clean air so the volatile NH₃ moves from the liquid phase to the gas phase.",
+     "confidence": "high",
+     "context": "Scenario I: Wastewater Technology. After the activated sludge treatment stage, industrial wastewater generally still contains some nitrogen in the forms of organic nitrogen and ammonia, so additional treatment may be required to remove nitrogen from the waste stream. One method for removing nitrogen from wastewater is air-stripping ammonia. The pH must be raised with caustic compounds to about 10 or higher to convert all ammoniacal nitrogen to the volatile NH₃ form. Air-stripping ammonia is not a treatment, but a way of transforming contaminants from one phase to another. The image is a schematic of an air-stripping system.",
+     "figures": [
+      {
+       "media": "image22.png"
+      }
+     ],
+     "answerSource": "claude",
+     "id": "q61d"
+    },
+    {
+     "num": "61e",
+     "type": "free",
+     "topic": "d",
+     "prompt": "Identify one advantage and one disadvantage of air stripping.",
+     "points": 2,
+     "rubric": [
+      {
+       "text": "Advantage, e.g. simple and relatively inexpensive, effective for high ammonia concentrations, unaffected by toxic substances that would harm biological nitrification",
+       "pts": 1
+      },
+      {
+       "text": "Disadvantage, e.g. calcium carbonate scaling/fouling of packing, poor efficiency in cold weather, only moves ammonia to the air (air pollution), need to raise and then lower pH, noise/odor",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Advantage: it is simple, fairly cheap and reliable, and can remove large amounts of ammonia without depending on sensitive nitrifying bacteria. Disadvantage: lime causes calcium carbonate scale on the packing, removal drops sharply in cold weather, the pH must be readjusted afterward, and the ammonia is only transferred to the air unless the off-gas is treated.",
+     "explanation": "The test itself notes that stripping moves the contaminant to another phase rather than destroying it.",
+     "confidence": "high",
+     "context": "Scenario I: Wastewater Technology. After the activated sludge treatment stage, industrial wastewater generally still contains some nitrogen in the forms of organic nitrogen and ammonia, so additional treatment may be required to remove nitrogen from the waste stream. One method for removing nitrogen from wastewater is air-stripping ammonia. The pH must be raised with caustic compounds to about 10 or higher to convert all ammoniacal nitrogen to the volatile NH₃ form. Air-stripping ammonia is not a treatment, but a way of transforming contaminants from one phase to another. The image is a schematic of an air-stripping system.",
+     "figures": [
+      {
+       "media": "image22.png"
+      }
+     ],
+     "answerSource": "claude",
+     "id": "q61e"
+    },
+    {
+     "num": "62a",
+     "type": "short",
+     "topic": "c",
+     "prompt": "What graphical color do you expect to not be depicted on the map of the year 2100?",
+     "accept": [
+      "dark blue",
+      "blue",
+      "purple",
+      "indigo",
+      "violet"
+     ],
+     "explanation": "The darkest blue/purple on the scale means Ω ≈ 4 to 5. It already shrinks from 2000 to 2050 as the oceans acidify, so by 2100 no water should be that saturated.",
+     "confidence": "medium",
+     "context": "Scenario II: Marine Carbonate Chemistry. Aragonite is a form of calcium carbonate that many marine animals use to build their skeletons and shells. Aragonite saturation is a ratio that compares the amount of aragonite actually present with the total amount the water could hold if it were completely saturated. The more negative the change in aragonite saturation, the larger the decrease in aragonite available in the water, and the harder it is for marine creatures to produce skeletons and shells. The image shows the saturation state of aragonite in 2000 and 2050.",
+     "figures": [
+      {
+       "media": "image17.png"
+      }
+     ],
+     "points": 2,
+     "answerSource": "claude",
+     "id": "q62a"
+    },
+    {
+     "num": "62b",
+     "type": "free",
+     "topic": "c",
+     "prompt": "What is the reason for not depicting that color?",
+     "points": 2,
+     "rubric": [
+      {
+       "text": "Ocean acidification: oceans absorb more atmospheric CO₂, forming carbonic acid",
+       "pts": 1
+      },
+      {
+       "text": "which lowers carbonate ion concentration, so aragonite saturation drops everywhere and no area stays that high",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "As the ocean absorbs more CO₂ from the atmosphere, it forms carbonic acid, lowering pH. The extra H⁺ combines with carbonate ions to form bicarbonate, reducing the carbonate available, so aragonite saturation falls everywhere and the highest saturation values (dark blue) disappear by 2100.",
+     "explanation": "Ω depends on [Ca²⁺][CO₃²⁻]; calcium stays roughly constant, so falling carbonate from acidification drives Ω down.",
+     "confidence": "medium",
+     "context": "Scenario II: Marine Carbonate Chemistry. Aragonite is a form of calcium carbonate that many marine animals use to build their skeletons and shells. Aragonite saturation is a ratio that compares the amount of aragonite actually present with the total amount the water could hold if it were completely saturated. The more negative the change in aragonite saturation, the larger the decrease in aragonite available in the water, and the harder it is for marine creatures to produce skeletons and shells. The image shows the saturation state of aragonite in 2000 and 2050.",
+     "figures": [
+      {
+       "media": "image17.png"
+      }
+     ],
+     "answerSource": "claude",
+     "id": "q62b"
+    },
+    {
+     "num": "62c",
+     "type": "short",
+     "topic": "c",
+     "prompt": "What is the state of seawater when Ω > 1?",
+     "accept": [
+      "supersaturated",
+      "supersaturated with aragonite",
+      "oversaturated",
+      "saturated"
+     ],
+     "explanation": "Ω > 1 means the water holds more carbonate minerals than equilibrium (supersaturated), so aragonite tends to form and organisms can build shells easily; Ω < 1 means undersaturated, and shells tend to dissolve.",
+     "confidence": "high",
+     "context": "Scenario II: Marine Carbonate Chemistry. Aragonite is a form of calcium carbonate that many marine animals use to build their skeletons and shells. Aragonite saturation is a ratio that compares the amount of aragonite actually present with the total amount the water could hold if it were completely saturated. The more negative the change in aragonite saturation, the larger the decrease in aragonite available in the water, and the harder it is for marine creatures to produce skeletons and shells. The image shows the saturation state of aragonite in 2000 and 2050.",
+     "figures": [
+      {
+       "media": "image17.png"
+      }
+     ],
+     "points": 2,
+     "answerSource": "claude",
+     "id": "q62c"
+    },
+    {
+     "num": "62d",
+     "type": "free",
+     "topic": "i",
+     "prompt": "Identify what region has the largest and lowest concentrations of water hardness.",
+     "points": 2,
+     "rubric": [
+      {
+       "text": "Largest: the interior West / Great Plains / Southwest and Midwest (red areas, 181-250 mg/L)",
+       "pts": 1
+      },
+      {
+       "text": "Lowest: the Southeast and Atlantic coast, New England and the Pacific Northwest (0-60 mg/L)",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Hardest water (181-250 mg/L as CaCO₃) is in the interior: the Great Plains, Southwest (e.g. Texas, Arizona, New Mexico) and parts of the Midwest. Softest water (0-60 mg/L) is in the Southeast/Atlantic coastal states, New England and the Pacific Northwest.",
+     "explanation": "Hard water comes from limestone and arid-region soils; soft water is found where rocks are crystalline and rainfall is high.",
+     "confidence": "medium",
+     "context": "Water hardness is defined as the amount of dissolved minerals, largely calcium and magnesium, in a water source. It often represents the largest part of the total dissolved solids found in wastewater treatment. The image shows a map of water hardness (as CaCO₃, mg/L) in the United States during the 1975 water year.",
+     "figures": [
+      {
+       "media": "image1.gif"
+      }
+     ],
+     "answerSource": "claude",
+     "id": "q62d"
+    },
+    {
+     "num": "62e",
+     "type": "numeric",
+     "topic": "i",
+     "prompt": "Calculate the total hardness as CaCO₃ of a water sample in which Ca²⁺ = 129 mg/L and Mg²⁺ = 18 mg/L. Round your answer to the nearest whole number.\nCaCO₃ ⇌ Ca²⁺(aq) + CO₃²⁻(aq)\nEquivalent weight = (molecular or atomic weight) / (magnitude of ionic charge)\nMultiplying factor = (equivalent weight of CaCO₃) / (equivalent weight of the ion)\nTotal hardness = (Ca²⁺ factor)(Ca²⁺, mg/L) + (Mg²⁺ factor)(Mg²⁺, mg/L)",
+     "value": 396,
+     "tol": 2,
+     "explanation": "Equivalent weights: CaCO₃ = 100/2 = 50, Ca²⁺ = 40.08/2 = 20.04, Mg²⁺ = 24.31/2 = 12.15. Factors: 50/20.04 = 2.50 and 50/12.15 = 4.12. Total hardness = 2.50(129) + 4.12(18) = 322 + 74 = 396 mg/L as CaCO₃.",
+     "confidence": "high",
+     "context": "Water hardness is defined as the amount of dissolved minerals, largely calcium and magnesium, in a water source. It often represents the largest part of the total dissolved solids found in wastewater treatment. The image shows a map of water hardness (as CaCO₃, mg/L) in the United States during the 1975 water year.",
+     "unit": "mg/L as CaCO₃",
+     "points": 2,
+     "answerSource": "claude",
+     "id": "q62e"
+    },
+    {
+     "num": "62f",
+     "type": "free",
+     "topic": "i",
+     "prompt": "Describe how high and low levels of water hardness may affect aquatic life.",
+     "points": 2,
+     "rubric": [
+      {
+       "text": "High hardness: Ca/Mg reduce the toxicity of heavy metals and buffer pH; very high hardness can stress some organisms",
+       "pts": 1
+      },
+      {
+       "text": "Low hardness (soft water): metals are more toxic, water is poorly buffered so pH swings, and shell/skeleton builders lack calcium",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Moderately hard water helps aquatic life: calcium and magnesium compete with heavy metals such as copper and cadmium at the gills, reducing their toxicity, and the carbonate that comes with hardness buffers pH. Calcium is also needed for shells and bones. Soft water is poorly buffered, so pH swings more (for example with acid rain), metals are more toxic, and snails, crustaceans and mollusks struggle to build shells. Very high hardness can stress species adapted to soft water.",
+     "explanation": "Hardness matters mainly through calcium supply, buffering and its effect on metal toxicity.",
+     "confidence": "medium",
+     "context": "Water hardness is defined as the amount of dissolved minerals, largely calcium and magnesium, in a water source. It often represents the largest part of the total dissolved solids found in wastewater treatment. The image shows a map of water hardness (as CaCO₃, mg/L) in the United States during the 1975 water year.",
+     "answerSource": "claude",
+     "id": "q62f"
+    },
+    {
+     "num": "62g",
+     "type": "free",
+     "topic": "d",
+     "prompt": "Identify two economic advantages to limiting the level of hardness (by softening water).",
+     "points": 2,
+     "rubric": [
+      {
+       "text": "Less scale buildup in pipes, water heaters and boilers (lower maintenance/energy costs, longer equipment life)",
+       "pts": 1
+      },
+      {
+       "text": "Less soap and detergent needed (and less spotting/damage to fabrics and fixtures)",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "1) Softened water deposits less calcium carbonate scale in pipes, boilers and water heaters, saving energy and repair or replacement costs. 2) Soft water lathers easily, so households and industries use less soap and detergent.",
+     "explanation": "Hard-water minerals precipitate as scale when heated and react with soap to form scum, both of which cost money.",
+     "confidence": "high",
+     "context": "Water hardness is defined as the amount of dissolved minerals, largely calcium and magnesium, in a water source. It often represents the largest part of the total dissolved solids found in wastewater treatment. The image shows a map of water hardness (as CaCO₃, mg/L) in the United States during the 1975 water year.",
+     "answerSource": "claude",
+     "id": "q62g"
+    },
+    {
+     "num": "63a",
+     "type": "free",
+     "topic": "f",
+     "prompt": "Identify what overuse of phosphates and their presence in river and lake waters can cause.",
+     "points": 2,
+     "rubric": [
+      {
+       "text": "Eutrophication / algal blooms (including harmful algal blooms)",
+       "pts": 1
+      },
+      {
+       "text": "Oxygen depletion (hypoxia) and fish kills when the algae decompose",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Phosphorus is usually the limiting nutrient in fresh water, so runoff of excess phosphate causes eutrophication: algal and cyanobacterial blooms, loss of light for submerged plants, and, when the algae die and decompose, low dissolved oxygen and fish kills.",
+     "explanation": "Phosphate runoff from fertilizer and manure fertilizes algae instead of crops.",
+     "confidence": "high",
+     "context": "Scenario III: Watershed Resource Management. Trends in watershed management enable stakeholders to isolate raw sewage constituents and microorganisms from river or lake water and avoid spreading waterborne communicable disease. Trend analysis involves long-term, repeated sampling to assess the water body. Identifying pollution sources and mapping out solutions are among the first steps in watershed management planning. The image shows a tractor spreading liquid manure/fertilizer on a field.",
+     "figures": [
+      {
+       "media": "image13.jpg"
+      }
+     ],
+     "answerSource": "claude",
+     "id": "q63a"
+    },
+    {
+     "num": "63b",
+     "type": "free",
+     "topic": "f",
+     "prompt": "Sometimes, phosphate-containing fertilizer also contains cadmium, a heavy metal that can cause itai-itai disease. Describe how an irrigation solution containing high amounts of sodium chloride can affect cadmium concentration in crops.",
+     "points": 2,
+     "rubric": [
+      {
+       "text": "Chloride forms soluble complexes with cadmium (CdCl⁺, CdCl₂) and Na⁺ competes for soil exchange sites, releasing Cd from soil particles",
+       "pts": 1
+      },
+      {
+       "text": "So more cadmium is mobile and taken up by roots, increasing cadmium concentration in crops",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Saline irrigation water increases cadmium in crops. Chloride ions form soluble chloro-cadmium complexes (CdCl⁺) that desorb cadmium from soil particles, and sodium competes for cation exchange sites, so more cadmium stays dissolved in soil water. Roots take up this mobile cadmium, raising its concentration in the plant.",
+     "explanation": "Salinity (especially chloride) is a well-documented factor that increases cadmium uptake by crops such as potatoes, wheat and Swiss chard.",
+     "confidence": "medium",
+     "context": "Scenario III: Watershed Resource Management. Trends in watershed management enable stakeholders to isolate raw sewage constituents and microorganisms from river or lake water and avoid spreading waterborne communicable disease. Trend analysis involves long-term, repeated sampling to assess the water body. Identifying pollution sources and mapping out solutions are among the first steps in watershed management planning. The image shows a tractor spreading liquid manure/fertilizer on a field.",
+     "figures": [
+      {
+       "media": "image13.jpg"
+      }
+     ],
+     "answerSource": "claude",
+     "id": "q63b"
+    },
+    {
+     "num": "63c",
+     "type": "free",
+     "topic": "f",
+     "prompt": "Describe how you would reduce the acidity levels in cadmium-containing soil and plants.",
+     "points": 2,
+     "rubric": [
+      {
+       "text": "Add lime (calcium carbonate / agricultural lime) or other alkaline amendments to raise soil pH",
+       "pts": 1
+      },
+      {
+       "text": "Higher pH makes cadmium less soluble/more strongly bound to soil (also adding organic matter), so plants take up less",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Apply agricultural lime (CaCO₃) or dolomite, possibly with organic matter such as compost, to raise soil pH toward neutral. At higher pH cadmium binds more strongly to soil particles and precipitates, so less is dissolved and taken up by plants.",
+     "explanation": "Cadmium is much more mobile in acidic soils, so liming is the standard way to reduce crop uptake.",
+     "confidence": "medium",
+     "context": "Scenario III: Watershed Resource Management. Trends in watershed management enable stakeholders to isolate raw sewage constituents and microorganisms from river or lake water and avoid spreading waterborne communicable disease. Trend analysis involves long-term, repeated sampling to assess the water body. Identifying pollution sources and mapping out solutions are among the first steps in watershed management planning. The image shows a tractor spreading liquid manure/fertilizer on a field.",
+     "figures": [
+      {
+       "media": "image13.jpg"
+      }
+     ],
+     "answerSource": "claude",
+     "id": "q63c"
+    },
+    {
+     "num": "63d",
+     "type": "free",
+     "topic": "f",
+     "prompt": "Identify two ways of conducting educational programs that can greatly influence the success of watershed management.",
+     "points": 2,
+     "rubric": [
+      {
+       "text": "One way, e.g. community workshops/stakeholder meetings for farmers, residents and officials",
+       "pts": 1
+      },
+      {
+       "text": "A second way, e.g. school curricula/field trips, citizen-science water monitoring, outreach campaigns (signs, storm drain stenciling, media)",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "1) Hold workshops and field days for farmers and landowners on best management practices (nutrient management, buffers). 2) Run school and citizen-science programs where students and volunteers monitor stream water quality, plus public outreach such as storm drain stenciling, signs and social media.",
+     "explanation": "Watershed plans succeed only when the people whose land drains to the water understand and support them.",
+     "confidence": "high",
+     "context": "Scenario III: Watershed Resource Management. Trends in watershed management enable stakeholders to isolate raw sewage constituents and microorganisms from river or lake water and avoid spreading waterborne communicable disease. Trend analysis involves long-term, repeated sampling to assess the water body. Identifying pollution sources and mapping out solutions are among the first steps in watershed management planning. The image shows a tractor spreading liquid manure/fertilizer on a field.",
+     "figures": [
+      {
+       "media": "image13.jpg"
+      }
+     ],
+     "answerSource": "claude",
+     "id": "q63d"
+    },
+    {
+     "num": "64a",
+     "type": "free",
+     "topic": "e",
+     "prompt": "Define the term fecundity.",
+     "points": 2,
+     "rubric": [
+      {
+       "text": "The reproductive capacity/output of an individual",
+       "pts": 1
+      },
+      {
+       "text": "measured as the number of offspring (eggs, young) produced per individual per unit time or lifetime",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Fecundity is an organism's reproductive output: the number of offspring (such as eggs or young) an individual produces over a period of time or its lifetime.",
+     "explanation": "Fecundity counts potential offspring produced, which differs from fertility or the number that survive.",
+     "confidence": "high",
+     "context": "Scenario IV: Life History Table & Population Dynamics. You are studying the common rabbit. In a large rabbit colony, you mark 1200 newborn rabbits and observe them for the next 4 years. Formulas: dₓ = nₓ − nₓ₊₁, qₓ = dₓ/nₓ, and mₓ = 1 − (lₓ₊₁/lₓ).\nAge x | nₓ (alive at start of year) | lₓ (survivorship)\n0 | 1200 | 1\n1 | 800 | ?\n2 | 440 | ?\n3 | 150 | ?\n4 | 0 | 0",
+     "answerSource": "claude",
+     "id": "q64a"
+    },
+    {
+     "num": "64b",
+     "type": "free",
+     "topic": "e",
+     "prompt": "Describe how natural selection relates to fecundity.",
+     "points": 2,
+     "rubric": [
+      {
+       "text": "Natural selection favors traits that maximize lifetime reproductive success (fitness), so fecundity is under selection",
+       "pts": 1
+      },
+      {
+       "text": "Trade-off: high fecundity with little parental investment is favored where juvenile mortality is high (r-selection); low fecundity with more care where survival is predictable (K-selection)",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Fitness is measured by reproductive success, so natural selection acts directly on fecundity. But energy is limited, so organisms trade off number of offspring against investment in each. In unpredictable environments with high juvenile mortality, selection favors high fecundity (many small eggs, r-selection); in stable, competitive environments it favors fewer, larger, better-cared-for offspring (K-selection).",
+     "explanation": "Selection does not simply maximize fecundity; it optimizes it against survival and parental investment.",
+     "confidence": "medium",
+     "context": "Scenario IV: Life History Table & Population Dynamics. You are studying the common rabbit. In a large rabbit colony, you mark 1200 newborn rabbits and observe them for the next 4 years. Formulas: dₓ = nₓ − nₓ₊₁, qₓ = dₓ/nₓ, and mₓ = 1 − (lₓ₊₁/lₓ).\nAge x | nₓ (alive at start of year) | lₓ (survivorship)\n0 | 1200 | 1\n1 | 800 | ?\n2 | 440 | ?\n3 | 150 | ?\n4 | 0 | 0",
+     "answerSource": "claude",
+     "id": "q64b"
+    },
+    {
+     "num": "64c",
+     "type": "free",
+     "topic": "e",
+     "prompt": "Discuss two methodologies in quantifying egg production patterns in marine invertebrates such as the banded coral shrimp.",
+     "points": 2,
+     "rubric": [
+      {
+       "text": "One method, e.g. directly counting eggs carried (brooded) by gravid females and relating count to body size (fecundity-size regression)",
+       "pts": 1
+      },
+      {
+       "text": "A second method, e.g. keeping females in the lab and recording spawning frequency / number of broods over time, or gonad histology / gonadosomatic index",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "1) Collect egg-bearing (ovigerous) females, remove and count the eggs (directly or by weighing a subsample), and regress egg number against female carapace length to describe brood fecundity. 2) Keep females in aquaria and record how often they spawn and how many eggs each brood contains over time (or examine ovaries by histology / gonadosomatic index) to get seasonal or lifetime egg production.",
+     "explanation": "Fecundity studies combine brood size (eggs per batch) with spawning frequency (batches per time).",
+     "confidence": "low",
+     "context": "Scenario IV: Life History Table & Population Dynamics. You are studying the common rabbit. In a large rabbit colony, you mark 1200 newborn rabbits and observe them for the next 4 years. Formulas: dₓ = nₓ − nₓ₊₁, qₓ = dₓ/nₓ, and mₓ = 1 − (lₓ₊₁/lₓ).\nAge x | nₓ (alive at start of year) | lₓ (survivorship)\n0 | 1200 | 1\n1 | 800 | ?\n2 | 440 | ?\n3 | 150 | ?\n4 | 0 | 0",
+     "answerSource": "claude",
+     "id": "q64c"
+    },
+    {
+     "num": "64d",
+     "type": "free",
+     "topic": "e",
+     "prompt": "Calculate the remaining values in the life table (lₓ, dₓ, qₓ, mₓ and lₓmₓ for ages 0-3).",
+     "points": 4,
+     "rubric": [
+      {
+       "text": "lₓ: 1, 0.667, 0.367, 0.125, 0",
+       "pts": 1
+      },
+      {
+       "text": "dₓ: 400, 360, 290, 150",
+       "pts": 1
+      },
+      {
+       "text": "qₓ: 0.333, 0.450, 0.659, 1.00",
+       "pts": 1
+      },
+      {
+       "text": "mₓ: 0.333, 0.450, 0.659, 1.00 and lₓmₓ: 0.333, 0.300, 0.242, 0.125",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "x | nₓ | lₓ | dₓ | qₓ | mₓ | lₓmₓ\n0 | 1200 | 1 | 400 | 0.333 | 0.333 | 0.333\n1 | 800 | 0.667 | 360 | 0.450 | 0.450 | 0.300\n2 | 440 | 0.367 | 290 | 0.659 | 0.659 | 0.242\n3 | 150 | 0.125 | 150 | 1.00 | 1.00 | 0.125\n4 | 0 | 0 | - | - | - | -",
+     "explanation": "lₓ = nₓ/n₀ (e.g. 800/1200 = 0.667); dₓ = nₓ − nₓ₊₁; qₓ = dₓ/nₓ. With the test's formula mₓ = 1 − lₓ₊₁/lₓ, mₓ comes out equal to qₓ.",
+     "confidence": "medium",
+     "context": "Scenario IV: Life History Table & Population Dynamics. You are studying the common rabbit. In a large rabbit colony, you mark 1200 newborn rabbits and observe them for the next 4 years. Formulas: dₓ = nₓ − nₓ₊₁, qₓ = dₓ/nₓ, and mₓ = 1 − (lₓ₊₁/lₓ).\nAge x | nₓ (alive at start of year) | lₓ (survivorship)\n0 | 1200 | 1\n1 | 800 | ?\n2 | 440 | ?\n3 | 150 | ?\n4 | 0 | 0",
+     "figures": [
+      {
+       "media": "image11.png"
+      }
+     ],
+     "answerSource": "claude",
+     "id": "q64d"
+    },
+    {
+     "num": "64e",
+     "type": "numeric",
+     "topic": "e",
+     "prompt": "Calculate the net rate of reproduction, R₀ = Σ(lₓmₓ).",
+     "value": 1.0,
+     "tol": 0.02,
+     "explanation": "R₀ = 0.333 + 0.300 + 0.242 + 0.125 = 1.00. (With the test's mₓ formula, Σlₓmₓ = Σdₓ/n₀ = 1200/1200 = 1 exactly.)",
+     "confidence": "medium",
+     "context": "Scenario IV: Life History Table & Population Dynamics. You are studying the common rabbit. In a large rabbit colony, you mark 1200 newborn rabbits and observe them for the next 4 years. Formulas: dₓ = nₓ − nₓ₊₁, qₓ = dₓ/nₓ, and mₓ = 1 − (lₓ₊₁/lₓ).\nAge x | nₓ (alive at start of year) | lₓ (survivorship)\n0 | 1200 | 1\n1 | 800 | ?\n2 | 440 | ?\n3 | 150 | ?\n4 | 0 | 0",
+     "points": 2,
+     "answerSource": "claude",
+     "id": "q64e"
+    },
+    {
+     "num": "64f",
+     "type": "mc",
+     "topic": "e",
+     "prompt": "What do you expect of this population over the next few years: remain stable, increase in size, or decrease in size?",
+     "choices": [
+      "Remain stable",
+      "Increase in size",
+      "Decrease in size"
+     ],
+     "answer": 0,
+     "explanation": "R₀ = 1 means each individual replaces itself exactly once over its lifetime, so the population should stay about the same size (R₀ > 1 grows, R₀ < 1 shrinks).",
+     "confidence": "medium",
+     "context": "Scenario IV: Life History Table & Population Dynamics. You are studying the common rabbit. In a large rabbit colony, you mark 1200 newborn rabbits and observe them for the next 4 years. Formulas: dₓ = nₓ − nₓ₊₁, qₓ = dₓ/nₓ, and mₓ = 1 − (lₓ₊₁/lₓ).\nAge x | nₓ (alive at start of year) | lₓ (survivorship)\n0 | 1200 | 1\n1 | 800 | ?\n2 | 440 | ?\n3 | 150 | ?\n4 | 0 | 0",
+     "points": 2,
+     "answerSource": "claude",
+     "id": "q64f"
+    }
+   ]
+  }
+ ]
+}

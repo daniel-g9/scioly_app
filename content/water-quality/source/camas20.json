@@ -1,0 +1,2153 @@
+{
+ "id": "camas20",
+ "title": "Camas Invitational 2020",
+ "tournament": "Camas Invitational",
+ "year": 2020,
+ "division": "C",
+ "timeLimit": 50,
+ "officialKey": true,
+ "notes": "Answers are from the official Camas key, including the grader's notes. Question 95 is skipped because it needs a video that isn't in the file; the organism ID questions (50-53) are split into a name part and a role part.",
+ "skipped": [
+  {
+   "num": "95",
+   "reason": "depends on an aragonite saturation simulation video (Scilympiad) that isn't in the file"
+  }
+ ],
+ "sections": [
+  {
+   "title": "Properties of Water",
+   "questions": [
+    {
+     "id": "q1",
+     "num": "1",
+     "type": "free",
+     "prompt": "Explain the following property of water and its importance to life on Earth: large heat capacity.",
+     "points": 2,
+     "topic": "c",
+     "answerSource": "key",
+     "rubric": [
+      {
+       "text": "Meaning: a lot of heat is needed to raise the temperature of water",
+       "pts": 1
+      },
+      {
+       "text": "Importance: water temperatures (and climate) change slowly, e.g. little day-night change, giving life a stable environment",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Water has a large heat capacity, meaning a lot of heat energy is needed to raise its temperature. As a result, bodies of water change temperature slowly (little change from day to night), which keeps climates stable and gives organisms time to adjust.",
+     "explanation": "Students often explain the effect on life but forget to say what the property means; both are needed."
+    },
+    {
+     "id": "q2",
+     "num": "2",
+     "type": "free",
+     "prompt": "Explain the following property of water and its importance to life on Earth: large heat of vaporization.",
+     "points": 2,
+     "topic": "c",
+     "answerSource": "key",
+     "rubric": [
+      {
+       "text": "Meaning: a lot of heat is needed to evaporate water",
+       "pts": 1
+      },
+      {
+       "text": "Importance: evaporation carries away a lot of heat, e.g. sweating cools animals (temperature regulation)",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "A large heat of vaporization means a lot of heat is needed to evaporate water. That is why sweating works: as sweat evaporates it removes a lot of excess heat, helping animals regulate their temperature.",
+     "explanation": "Evaporative cooling, in organisms and at the ocean surface, depends on water absorbing lots of energy as it changes to vapor."
+    },
+    {
+     "id": "q3",
+     "num": "3",
+     "type": "free",
+     "prompt": "Explain the following property of water and its importance to life on Earth: hydrogen bonding.",
+     "points": 2,
+     "topic": "c",
+     "answerSource": "key",
+     "rubric": [
+      {
+       "text": "Meaning: attraction between an H covalently bonded to an electronegative atom and another electronegative atom (e.g. H of one H₂O to O of another)",
+       "pts": 1
+      },
+      {
+       "text": "Importance: e.g. cohesion/adhesion, surface tension, capillary action in plants, DNA/protein structure, or ice being less dense than water",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "A hydrogen bond is a dipole-dipole attraction between a hydrogen atom covalently bonded to an electronegative atom and another electronegative atom (e.g. the H of one water molecule and the O of another). It gives water cohesion and adhesion, surface tension and capillary action (fluid transport in plants), holds DNA and proteins in shape, and creates the open lattice that makes ice less dense than water.",
+     "explanation": "Almost all of water's unusual properties come from hydrogen bonding between molecules."
+    },
+    {
+     "id": "q4",
+     "num": "4",
+     "type": "free",
+     "prompt": "Explain the following property of water and its importance to life on Earth: polarity (i.e. good solvent).",
+     "points": 2,
+     "topic": "c",
+     "answerSource": "key",
+     "rubric": [
+      {
+       "text": "Meaning: water dissolves many polar and ionic substances",
+       "pts": 1
+      },
+      {
+       "text": "Importance: it carries nutrients through the water cycle/organisms to many places, so life can exist widely",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Because water is polar it can dissolve many polar and ionic substances. It therefore carries nutrients through the water cycle and through organisms, spreading them so life can exist in many places.",
+     "explanation": "Water's partial charges surround and separate ions and polar molecules, making it the universal solvent of life."
+    },
+    {
+     "id": "q5",
+     "num": "5",
+     "type": "numeric",
+     "prompt": "Using the graph of the density of fresh water, at what temperature (to the nearest degree C) is the density of freshwater the largest?",
+     "points": 1,
+     "topic": "c",
+     "answerSource": "key",
+     "value": 4,
+     "tol": 0,
+     "unit": "°C",
+     "figures": [
+      {
+       "page": 2,
+       "imgs": [
+        "p2i1"
+       ]
+      }
+     ],
+     "explanation": "The density curve peaks at about 4 °C (0.99997 g/cm³)."
+    },
+    {
+     "id": "q6",
+     "num": "6",
+     "type": "mc",
+     "prompt": "For temperatures above this maximum, _________ water rises and _________ water descends.",
+     "points": 1,
+     "topic": "c",
+     "answerSource": "key",
+     "choices": [
+      "Warm, cool",
+      "Cool, warm"
+     ],
+     "answer": 0,
+     "figures": [
+      {
+       "page": 2,
+       "imgs": [
+        "p2i1"
+       ]
+      }
+     ],
+     "explanation": "Above 4 °C, warmer water is less dense, so warm water rises and cooler (denser) water sinks."
+    },
+    {
+     "id": "q7",
+     "num": "7",
+     "type": "mc",
+     "prompt": "For temperatures below this maximum, _________ water rises and _________ water descends.",
+     "points": 1,
+     "topic": "c",
+     "answerSource": "key",
+     "choices": [
+      "Warm, cool",
+      "Cool, warm"
+     ],
+     "answer": 1,
+     "figures": [
+      {
+       "page": 2,
+       "imgs": [
+        "p2i1"
+       ]
+      }
+     ],
+     "explanation": "Below 4 °C the trend reverses: colder water is less dense, so cool water rises and the warmer (near 4 °C) water sinks."
+    },
+    {
+     "id": "q8",
+     "num": "8",
+     "type": "free",
+     "prompt": "What two implications does this property of water (maximum density at 4 °C) have on the formation of ice? How did these impact life on Earth?",
+     "points": 3,
+     "topic": "c",
+     "answerSource": "key",
+     "rubric": [
+      {
+       "text": "Ice forms starting at the top of a body of water",
+       "pts": 1
+      },
+      {
+       "text": "Ice floats",
+       "pts": 1
+      },
+      {
+       "text": "Impact: water stays liquid under the ice, so life persists in places that freeze every year (otherwise lakes would freeze solid)",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "1. Ice forms at the top of a body of water, because the coldest water rises to the surface. 2. Ice floats. Together these leave a layer of liquid water under the ice, so aquatic life survives in places that freeze every year; if ice formed at the bottom or sank, whole lakes would freeze solid.",
+     "explanation": "Because water below 4 °C is less dense, the coldest water collects at the surface and freezes there, insulating the water below."
+    }
+   ]
+  },
+  {
+   "title": "Nutrient Cycling",
+   "questions": [
+    {
+     "id": "q9",
+     "num": "9",
+     "type": "mc",
+     "prompt": "Of the following options, which is the largest carbon reservoir?",
+     "points": 1,
+     "topic": "b",
+     "answerSource": "key",
+     "choices": [
+      "Atmosphere",
+      "Vegetation",
+      "Soils and Detritus",
+      "Surface ocean",
+      "Deep ocean"
+     ],
+     "answer": 4,
+     "explanation": "The deep ocean holds about 38,000 GT of dissolved inorganic carbon, far more than the atmosphere, plants or soils."
+    },
+    {
+     "id": "q10",
+     "num": "10",
+     "type": "mc",
+     "prompt": "What percent of the atmosphere is carbon dioxide?",
+     "points": 1,
+     "topic": "b",
+     "answerSource": "key",
+     "choices": [
+      "40%",
+      "4%",
+      "0.4%",
+      "0.04%",
+      "0.004%"
+     ],
+     "answer": 3,
+     "explanation": "CO₂ is about 400+ ppm, which is 0.04% of the atmosphere."
+    },
+    {
+     "id": "q11",
+     "num": "11",
+     "type": "short",
+     "prompt": "Using the carbon diagram, what is the largest carbon reservoir?",
+     "points": 1,
+     "topic": "b",
+     "answerSource": "key",
+     "accept": [
+      "marine sedimentary rock",
+      "sedimentary rock",
+      "marine sedimentary rocks"
+     ],
+     "context": "Carbon diagram: reservoirs in GT of carbon, fluxes in GT C/yr. The arrow on the far left (10) is fossil fuel burning by humans; the arrow on the far right (0.3) is CO₂ emitted by volcanoes and other geologically active regions.",
+     "figures": [
+      {
+       "page": 3,
+       "imgs": [
+        "p3i1"
+       ]
+      }
+     ],
+     "explanation": "Marine sedimentary rock holds about 1,000,000 GT of carbon, far more than any other reservoir shown."
+    },
+    {
+     "id": "q12",
+     "num": "12",
+     "type": "numeric",
+     "prompt": "Volcanoes and other geological sources emit what percent of the CO₂ that humans emit by burning fossil fuels?",
+     "points": 2,
+     "topic": "b",
+     "answerSource": "key",
+     "value": 3,
+     "tol": 0.2,
+     "unit": "%",
+     "context": "Carbon diagram: reservoirs in GT of carbon, fluxes in GT C/yr. The arrow on the far left (10) is fossil fuel burning by humans; the arrow on the far right (0.3) is CO₂ emitted by volcanoes and other geologically active regions.",
+     "figures": [
+      {
+       "page": 3,
+       "imgs": [
+        "p3i1"
+       ]
+      }
+     ],
+     "explanation": "Volcanoes etc.: 0.3 GT/yr; fossil fuels: 10 GT/yr. 0.3/10 = 0.03 = 3%."
+    },
+    {
+     "id": "q13",
+     "num": "13",
+     "type": "numeric",
+     "prompt": "What is the net increase in GT of carbon in the atmosphere each year (nearest tenth)?",
+     "points": 2,
+     "topic": "b",
+     "answerSource": "key",
+     "value": 6.3,
+     "tol": 0.05,
+     "unit": "GT/yr",
+     "context": "Carbon diagram: reservoirs in GT of carbon, fluxes in GT C/yr. The arrow on the far left (10) is fossil fuel burning by humans; the arrow on the far right (0.3) is CO₂ emitted by volcanoes and other geologically active regions.",
+     "figures": [
+      {
+       "page": 3,
+       "imgs": [
+        "p3i1"
+       ]
+      }
+     ],
+     "explanation": "Fluxes in minus fluxes out of the atmosphere: 10 + 60 + 60 + 100 + 0.3 − 122 − 102 = 6.3 GT/yr."
+    },
+    {
+     "id": "q14",
+     "num": "14",
+     "type": "numeric",
+     "prompt": "How many GT of carbon from human fossil fuel burning end up in the land per year (to the nearest GT)? (Without human impact, exchanges between the atmosphere and land are roughly balanced.)",
+     "points": 2,
+     "topic": "b",
+     "answerSource": "key",
+     "value": 2,
+     "tol": 0,
+     "unit": "GT/yr",
+     "context": "Carbon diagram: reservoirs in GT of carbon, fluxes in GT C/yr. The arrow on the far left (10) is fossil fuel burning by humans; the arrow on the far right (0.3) is CO₂ emitted by volcanoes and other geologically active regions.",
+     "figures": [
+      {
+       "page": 3,
+       "imgs": [
+        "p3i1"
+       ]
+      }
+     ],
+     "explanation": "Fluxes into land minus fluxes out: 122 − 60 − 60 − (less than 0.1) ≈ 2 GT/yr."
+    },
+    {
+     "id": "q15",
+     "num": "15",
+     "type": "numeric",
+     "prompt": "How many GT of carbon from human fossil fuel burning end up in the oceans per year (nearest tenth)? (Without human impact, exchanges between the atmosphere and oceans are roughly balanced.)",
+     "points": 2,
+     "topic": "b",
+     "answerSource": "key",
+     "value": 1.7,
+     "tol": 0.05,
+     "unit": "GT/yr",
+     "context": "Carbon diagram: reservoirs in GT of carbon, fluxes in GT C/yr. The arrow on the far left (10) is fossil fuel burning by humans; the arrow on the far right (0.3) is CO₂ emitted by volcanoes and other geologically active regions.",
+     "figures": [
+      {
+       "page": 3,
+       "imgs": [
+        "p3i1"
+       ]
+      }
+     ],
+     "explanation": "Fluxes into the ocean minus fluxes out: 102 − 100 − 0.3 = 1.7 GT/yr. Check: 6.3 (atmosphere) + 2 (land) + 1.7 (ocean) = 10 GT, the human emissions."
+    },
+    {
+     "id": "q16",
+     "num": "16",
+     "type": "short",
+     "prompt": "What is the largest source of accessible nitrogen (readily cycled through the nitrogen cycle)?",
+     "points": 1,
+     "topic": "b",
+     "answerSource": "key",
+     "accept": [
+      "atmosphere",
+      "the atmosphere",
+      "atmospheric nitrogen",
+      "air",
+      "N2 in the atmosphere",
+      "atmospheric N₂"
+     ],
+     "explanation": "About 78% of the atmosphere is N₂. Rocks and sediments deep in the Earth hold more nitrogen, but they are not accessible to the cycle."
+    },
+    {
+     "id": "q17",
+     "num": "17",
+     "type": "free",
+     "prompt": "Define the term limiting nutrient.",
+     "points": 2,
+     "topic": "b",
+     "answerSource": "key",
+     "rubric": [
+      {
+       "text": "The necessary nutrient that is MOST scarce (runs out first)",
+       "pts": 1
+      },
+      {
+       "text": "It therefore determines/limits the maximum size of the population (growth)",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "The limiting nutrient is the necessary nutrient in shortest supply relative to need, so it runs out first. It therefore sets the maximum possible growth or population size of organisms.",
+     "explanation": "Being scarce isn't enough: it must be the scarcest of the required nutrients, so adding it (and only it) increases growth."
+    },
+    {
+     "id": "q18",
+     "num": "18",
+     "type": "free",
+     "prompt": "Despite the large amount of nitrogen on Earth, why is nitrogen often the limiting nutrient in many ecosystems?",
+     "points": 2,
+     "topic": "b",
+     "answerSource": "key",
+     "rubric": [
+      {
+       "text": "Most accessible nitrogen is diatomic N₂ gas in the atmosphere",
+       "pts": 1
+      },
+      {
+       "text": "N₂ is very unreactive (strong triple bond) and can't be used by most organisms without fixation",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Most accessible nitrogen is N₂ gas in the atmosphere, which is very unreactive and metabolically unusable to most life; only nitrogen-fixing organisms can convert it to usable forms.",
+     "explanation": "The N≡N triple bond takes a lot of energy to break, so usable nitrogen (ammonium, nitrate) stays scarce."
+    },
+    {
+     "id": "q19",
+     "num": "19",
+     "type": "free",
+     "prompt": "What is one way human activity affects the nitrogen cycle in marine ecosystems?",
+     "points": 2,
+     "topic": "b",
+     "answerSource": "key",
+     "rubric": [
+      {
+       "text": "Names a human source, e.g. fertilizer runoff adds nitrogen, or fossil fuel burning releases nitrogen oxides",
+       "pts": 1
+      },
+      {
+       "text": "Gives the effect, e.g. algae blooms leading to hypoxia/dead zones (eutrophication), or acid rain lowering water pH",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Fertilizer runoff adds extra nitrogen to coastal waters, causing large algae blooms and then hypoxia (eutrophication and dead zones). (Another answer: burning fossil fuels releases nitrogen oxides, which cause acid rain that lowers the pH of water.)",
+     "explanation": "Humans now fix more nitrogen than all natural processes combined, and much of it ends up in coastal waters."
+    },
+    {
+     "id": "q20",
+     "num": "20",
+     "type": "short",
+     "prompt": "Unlike most of the other nutrient cycles, phosphorus doesn't have a significant presence in which 'sphere'?",
+     "points": 1,
+     "topic": "b",
+     "answerSource": "key",
+     "accept": [
+      "atmosphere",
+      "the atmosphere"
+     ],
+     "explanation": "Phosphorus has no significant gas phase, so it cycles through rocks, soil, water and organisms but barely through the atmosphere."
+    },
+    {
+     "id": "q21",
+     "num": "21",
+     "type": "short",
+     "prompt": "What is one natural way that phosphorus can enter marine ecosystems?",
+     "points": 1,
+     "topic": "b",
+     "answerSource": "key",
+     "accept": [
+      "weathering of rocks",
+      "runoff from weathered rocks",
+      "weathering",
+      "leaching",
+      "aerosols",
+      "volcanic ash",
+      "river runoff",
+      "runoff",
+      "dust"
+     ],
+     "explanation": "Natural phosphorus comes mostly from weathered rock carried by rivers in runoff, plus leaching, aerosols/dust and volcanic ash."
+    },
+    {
+     "id": "q22",
+     "num": "22",
+     "type": "mc",
+     "prompt": "Phosphorus is more commonly the limiting nutrient in:",
+     "points": 1,
+     "topic": "b",
+     "answerSource": "key",
+     "choices": [
+      "Freshwater ecosystems",
+      "Saltwater ecosystems"
+     ],
+     "answer": 0,
+     "explanation": "Phosphorus usually limits freshwater systems, while nitrogen more often limits marine systems."
+    }
+   ]
+  },
+  {
+   "title": "Ocean Circulation and Garbage Patches",
+   "questions": [
+    {
+     "id": "q23",
+     "num": "23",
+     "type": "mc",
+     "prompt": "Which direction do gyres rotate in the northern hemisphere?",
+     "points": 1,
+     "topic": "a",
+     "answerSource": "key",
+     "choices": [
+      "Clockwise",
+      "Counterclockwise",
+      "It depends on the gyre"
+     ],
+     "answer": 0,
+     "explanation": "The Coriolis effect deflects currents to the right in the Northern Hemisphere, so the major gyres turn clockwise (counterclockwise in the Southern Hemisphere)."
+    },
+    {
+     "id": "q24",
+     "num": "24",
+     "type": "free",
+     "prompt": "How does the global oceanic circulation affect garbage patches?",
+     "points": 2,
+     "topic": "f",
+     "answerSource": "key",
+     "rubric": [
+      {
+       "text": "Ocean circulation determines where garbage patches form",
+       "pts": 1
+      },
+      {
+       "text": "Circular currents (gyres) collect floating debris in their centers",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Global ocean circulation determines where garbage patches are. The roughly circular currents of the gyres carry floating debris inward, where it accumulates in the calm centers of the gyres.",
+     "explanation": "Wind-driven currents and Ekman transport converge toward gyre centers, trapping floating plastic there."
+    },
+    {
+     "id": "q25",
+     "num": "25",
+     "type": "short",
+     "prompt": "The largest garbage patch is located in which gyre?",
+     "points": 1,
+     "topic": "f",
+     "answerSource": "key",
+     "accept": [
+      "North Pacific Gyre",
+      "North Pacific Subtropical Gyre",
+      "North Pacific"
+     ],
+     "explanation": "The Great Pacific Garbage Patch sits in the North Pacific Subtropical Gyre between Hawaii and California."
+    },
+    {
+     "id": "q26",
+     "num": "26",
+     "type": "free",
+     "prompt": "Explain the difference between bioaccumulation and biomagnification in terms of microplastics found in garbage patches.",
+     "points": 4,
+     "topic": "f",
+     "answerSource": "key",
+     "rubric": [
+      {
+       "text": "Bioaccumulation: a substance builds up within an individual organism over time",
+       "pts": 1
+      },
+      {
+       "text": "Biomagnification: concentration increases up trophic levels because predators eat many contaminated prey",
+       "pts": 1
+      },
+      {
+       "text": "Microplastic example of bioaccumulation: builds up in zooplankton and other filter feeders",
+       "pts": 1
+      },
+      {
+       "text": "Microplastic example of biomagnification: fish eating filter feeders have more, and top predators end up with the most",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Bioaccumulation is the build-up of a substance within one organism over its life; biomagnification is the increase in concentration from one trophic level to the next because predators eat many contaminated prey. Microplastics bioaccumulate in zooplankton and other filter feeders; fish that eat those filter feeders end up with higher concentrations, and the trend continues so top predators carry the most.",
+     "explanation": "Bioaccumulation happens within each organism; biomagnification is the trend across trophic levels."
+    },
+    {
+     "id": "q27",
+     "num": "27",
+     "type": "free",
+     "prompt": "What are two negative impacts of the five ocean garbage patches on ocean life?",
+     "points": 2,
+     "topic": "f",
+     "answerSource": "key",
+     "rubric": [
+      {
+       "text": "First impact, e.g. animals eat plastic mistaking it for food (feel full and starve), entanglement, ghost fishing by lost nets, or rafting species to new regions",
+       "pts": 1
+      },
+      {
+       "text": "A second, different impact from that list",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Animals eat plastic thinking it is food, fill their stomachs and stop eating real food; lost fishing nets keep catching and entangling animals (ghost fishing). Debris can also carry species to new regions where they harm native populations.",
+     "explanation": "Ingestion and entanglement are the most direct harms; rafting of invasive species is an indirect one."
+    }
+   ]
+  },
+  {
+   "title": "Estuaries: The Mississippi River",
+   "questions": [
+    {
+     "id": "q28",
+     "num": "28",
+     "type": "short",
+     "prompt": "What is the term for plants and animals that can tolerate both saltwater and freshwater?",
+     "points": 1,
+     "topic": "a",
+     "answerSource": "key",
+     "accept": [
+      "euryhaline",
+      "euryhaline organisms",
+      "euryhaline species"
+     ],
+     "context": "The Mississippi River watershed drains nearly 3 million square kilometers of North America and is both ecologically and economically important. The estuary at the mouth of the river hosts a wide diversity of ecosystems as well as several large cities.",
+     "explanation": "Euryhaline organisms tolerate a wide range of salinities (stenohaline organisms tolerate only a narrow range)."
+    },
+    {
+     "id": "q29",
+     "num": "29",
+     "type": "short",
+     "prompt": "Given that the Mississippi River is large and has a high volumetric flow rate, how would its estuary be classified by water circulation?",
+     "points": 2,
+     "topic": "a",
+     "answerSource": "key",
+     "accept": [
+      "salt wedge",
+      "salt wedge estuary",
+      "highly stratified",
+      "highly stratified estuary",
+      "stratified"
+     ],
+     "context": "The Mississippi River watershed drains nearly 3 million square kilometers of North America and is both ecologically and economically important. The estuary at the mouth of the river hosts a wide diversity of ecosystems as well as several large cities.",
+     "explanation": "A large, high-flow river overrides the denser seawater, which slides in underneath as a wedge: a salt wedge (highly stratified) estuary."
+    },
+    {
+     "id": "q30",
+     "num": "30",
+     "type": "free",
+     "prompt": "What is one consequence of this type of circulation to life in the estuary?",
+     "points": 1,
+     "topic": "a",
+     "answerSource": "key",
+     "rubric": [
+      {
+       "text": "A valid consequence, e.g. organisms must tolerate two very different salinities or live entirely within one layer, or stratification limits mixing and causes hypoxia in bottom water",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Organisms must either tolerate two very different salinities or live entirely within one layer; also, the layers of different density don't mix well, so bottom water can become hypoxic.",
+     "context": "The Mississippi River watershed drains nearly 3 million square kilometers of North America and is both ecologically and economically important. The estuary at the mouth of the river hosts a wide diversity of ecosystems as well as several large cities.",
+     "explanation": "Strong stratification separates fresh surface water from salty bottom water and blocks oxygen from mixing downward."
+    },
+    {
+     "id": "q31",
+     "num": "31",
+     "type": "free",
+     "prompt": "Name two ecosystem services provided by this estuary.",
+     "points": 2,
+     "topic": "a",
+     "answerSource": "key",
+     "rubric": [
+      {
+       "text": "First service, e.g. natural water filtration (removes excess nutrients, heavy metals, herbicides, pesticides), buffer zone, protection from storms, flooding or erosion",
+       "pts": 1
+      },
+      {
+       "text": "A second, different service",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Natural filtration of water (removing excess nutrients, heavy metals and pesticides) and protection of the coast from storms, flooding and erosion.",
+     "context": "The Mississippi River watershed drains nearly 3 million square kilometers of North America and is both ecologically and economically important. The estuary at the mouth of the river hosts a wide diversity of ecosystems as well as several large cities.",
+     "explanation": "Estuarine wetlands trap pollutants and sediment and absorb storm surge and floodwater."
+    },
+    {
+     "id": "q32",
+     "num": "32",
+     "type": "numeric",
+     "prompt": "Given that the OH⁻ concentration in the estuary is 1.5 × 10⁻⁶ M, calculate the pH of the estuary (round to the nearest tenth).",
+     "points": 2,
+     "topic": "c",
+     "answerSource": "key",
+     "value": 8.2,
+     "tol": 0.05,
+     "explanation": "pOH = −log(1.5 × 10⁻⁶) = 5.8; pH = 14 − pOH = 14 − 5.8 = 8.2."
+    },
+    {
+     "id": "q33",
+     "num": "33",
+     "type": "free",
+     "prompt": "Judging from the graphs, which location is closer to the mouth of the estuary? Explain using the graphs.",
+     "points": 2,
+     "topic": "i",
+     "answerSource": "key",
+     "rubric": [
+      {
+       "text": "Location 1",
+       "pts": 1
+      },
+      {
+       "text": "Reason: much higher salinity (up to ~25 ppt vs ~0.2 ppt); pH closer to seawater also accepted",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Location 1. Its salinity often reaches 10-25 ppt, while location 2 stays around 0.1-0.3 ppt (essentially fresh water), so location 1 is getting seawater from the mouth.",
+     "context": "Two monitoring locations in the Mississippi River estuary (USGS data, 2019): graphs of water temperature, dissolved oxygen, pH, salinity and turbidity for Location 1 (left) and Location 2 (right).",
+     "figures": [
+      {
+       "page": 8,
+       "imgs": [
+        "p8i5",
+        "p8i6"
+       ]
+      },
+      {
+       "page": 8,
+       "imgs": [
+        "p8i3",
+        "p8i4"
+       ]
+      }
+     ],
+     "explanation": "Salinity increases toward the ocean, so the saltier site is closer to the mouth."
+    },
+    {
+     "id": "q34",
+     "num": "34",
+     "type": "free",
+     "prompt": "What is one possible cause of the unusually high turbidity at location 1 near the beginning of the year?",
+     "points": 1,
+     "topic": "i",
+     "answerSource": "key",
+     "rubric": [
+      {
+       "text": "A plausible cause, e.g. heavy rain/runoff, dredging, mining, oil drilling, logging, fertilizer runoff or sedimentation pollution",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Heavy winter and spring rain and runoff washing sediment into the estuary (other answers: dredging, mining, oil drilling, logging, sedimentation pollution).",
+     "context": "Two monitoring locations in the Mississippi River estuary (USGS data, 2019): graphs of water temperature, dissolved oxygen, pH, salinity and turbidity for Location 1 (left) and Location 2 (right).",
+     "figures": [
+      {
+       "page": 9,
+       "imgs": [
+        "p9i1",
+        "p9i2"
+       ]
+      }
+     ],
+     "explanation": "Turbidity spikes usually follow storms and high flows that carry sediment, or activities that disturb the bottom."
+    },
+    {
+     "id": "q35",
+     "num": "35",
+     "type": "free",
+     "prompt": "Using the graphs, explain the relationship between temperature and dissolved oxygen. How does this explain the yearly changes of the two?",
+     "points": 3,
+     "topic": "i",
+     "answerSource": "key",
+     "rubric": [
+      {
+       "text": "Higher temperatures correlate with lower DO in the graphs (inverse relationship)",
+       "pts": 1
+      },
+      {
+       "text": "Warmer water can hold less dissolved oxygen",
+       "pts": 1
+      },
+      {
+       "text": "Temperatures peak in late summer/early fall, so DO is lowest then (and highest in winter)",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Temperature and DO are inversely related: when temperature is high, DO is low. Warmer water can hold less dissolved gas, so as water temperature peaks in late summer and early fall, DO reaches its yearly low; in winter cold water holds the most oxygen.",
+     "context": "Two monitoring locations in the Mississippi River estuary (USGS data, 2019): graphs of water temperature, dissolved oxygen, pH, salinity and turbidity for Location 1 (left) and Location 2 (right).",
+     "figures": [
+      {
+       "page": 7,
+       "imgs": [
+        "p7i1",
+        "p7i2"
+       ]
+      },
+      {
+       "page": 8,
+       "imgs": [
+        "p8i1",
+        "p8i2"
+       ]
+      }
+     ],
+     "explanation": "Oxygen solubility drops as water warms, which drives the seasonal mirror-image pattern in the graphs."
+    },
+    {
+     "id": "q36",
+     "num": "36",
+     "type": "free",
+     "prompt": "Which location is more likely to be near a wastewater treatment plant? Explain using the graphs.",
+     "points": 2,
+     "topic": "i",
+     "answerSource": "key",
+     "rubric": [
+      {
+       "text": "Location 1",
+       "pts": 1
+      },
+      {
+       "text": "Reason: larger range in DO / overall lower DO (watch the scales), or higher and more variable turbidity",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Location 1. Its DO swings much more and drops lower (near 0-2 mg/L at times), and its turbidity is higher and more variable, consistent with treated effluent adding organic matter and stirring up sediment.",
+     "context": "Two monitoring locations in the Mississippi River estuary (USGS data, 2019): graphs of water temperature, dissolved oxygen, pH, salinity and turbidity for Location 1 (left) and Location 2 (right).",
+     "figures": [
+      {
+       "page": 8,
+       "imgs": [
+        "p8i1",
+        "p8i2"
+       ]
+      },
+      {
+       "page": 9,
+       "imgs": [
+        "p9i1",
+        "p9i2"
+       ]
+      }
+     ],
+     "explanation": "Effluent still carries some organic load (raising BOD and lowering DO), and the large discharge volume can stir up sediment."
+    },
+    {
+     "id": "q37",
+     "num": "37",
+     "type": "free",
+     "prompt": "Explain what happens in primary, secondary, and tertiary treatment of wastewater.",
+     "points": 3,
+     "topic": "d",
+     "answerSource": "key",
+     "rubric": [
+      {
+       "text": "Primary: physical removal of solids by screening/settling (sludge)",
+       "pts": 1
+      },
+      {
+       "text": "Secondary: biological treatment, where microbes break down organic matter",
+       "pts": 1
+      },
+      {
+       "text": "Tertiary: advanced treatment such as filtration, nitrogen/phosphorus removal, or disinfection (UV, chlorination)",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Primary treatment removes physical contaminants by screening and letting solids settle out as sludge. Secondary treatment uses microorganisms to remove biological (organic) contaminants. Tertiary treatment polishes the water with filtration, nitrogen and phosphorus removal, and/or disinfection by UV or chlorination.",
+     "explanation": "Each stage targets a different kind of pollutant: solids, then dissolved organics, then nutrients and pathogens."
+    },
+    {
+     "id": "q38",
+     "num": "38",
+     "type": "free",
+     "prompt": "Explain how harmful algae blooms can cause dead zones.",
+     "points": 2,
+     "topic": "f",
+     "answerSource": "key",
+     "rubric": [
+      {
+       "text": "When the algae die, bacteria decompose them and use up the dissolved oxygen (hypoxia)",
+       "pts": 1
+      },
+      {
+       "text": "The low oxygen kills or drives away fish and other organisms, leaving a dead zone",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "When the bloom dies, the algae sink and bacteria decompose them, using up dissolved oxygen in the bottom water (hypoxia). The low oxygen kills fish and other organisms that can't escape, leaving a 'dead zone'. (Blooms shading out light to deeper plants also contributes.)",
+     "context": "One of the largest dead zones exists just beyond the mouth of the Mississippi River. A major cause of this dead zone is harmful algae blooms.",
+     "explanation": "It is the decomposers, not the living algae, that consume the oxygen, which is why dead zones form near the bottom."
+    },
+    {
+     "id": "q39",
+     "num": "39",
+     "type": "free",
+     "prompt": "What is a possible cause of these algae blooms in the context of this estuary?",
+     "points": 1,
+     "topic": "f",
+     "answerSource": "key",
+     "rubric": [
+      {
+       "text": "Excess nitrogen and phosphorus (nutrients) from fertilizer runoff entering the Mississippi",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Excess nitrogen and phosphorus from agricultural fertilizer runoff carried down the Mississippi River.",
+     "context": "One of the largest dead zones exists just beyond the mouth of the Mississippi River. A major cause of this dead zone is harmful algae blooms.",
+     "explanation": "The Mississippi drains the US farm belt, delivering huge nutrient loads to the Gulf each spring."
+    },
+    {
+     "id": "q40",
+     "num": "40",
+     "type": "numeric",
+     "prompt": "Below what dissolved oxygen concentration in mg/L is water considered hypoxic?",
+     "points": 1,
+     "topic": "i",
+     "answerSource": "key",
+     "value": 2,
+     "tol": 0,
+     "unit": "mg/L",
+     "context": "One of the largest dead zones exists just beyond the mouth of the Mississippi River. A major cause of this dead zone is harmful algae blooms.",
+     "explanation": "Water with less than 2 mg/L dissolved oxygen is considered hypoxic; most fish and shellfish can't survive there."
+    },
+    {
+     "id": "q41",
+     "num": "41",
+     "type": "free",
+     "prompt": "How will rising sea temperatures affect the size of this dead zone?",
+     "points": 2,
+     "topic": "f",
+     "answerSource": "key",
+     "rubric": [
+      {
+       "text": "It will increase",
+       "pts": 1
+      },
+      {
+       "text": "Because warmer water holds less dissolved oxygen",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "The dead zone will grow, because warmer water can hold less dissolved oxygen (and warming also strengthens stratification).",
+     "context": "One of the largest dead zones exists just beyond the mouth of the Mississippi River. A major cause of this dead zone is harmful algae blooms.",
+     "explanation": "Oxygen solubility decreases with temperature, so the same nutrient load produces a larger hypoxic area."
+    },
+    {
+     "id": "q42",
+     "num": "42",
+     "type": "free",
+     "prompt": "How would an increase in the frequency, length and size of this dead zone affect the economy of the region?",
+     "points": 2,
+     "topic": "f",
+     "answerSource": "key",
+     "rubric": [
+      {
+       "text": "Names a relevant economic effect, e.g. losses to commercial fishing, recreation and tourism because of die-offs of organisms",
+       "pts": 2
+      }
+     ],
+     "modelAnswer": "It would hurt commercial fishing (shrimp, fish), recreation and tourism, because large die-offs of organisms that can't leave the hypoxic area reduce catches and make the area less attractive.",
+     "context": "One of the largest dead zones exists just beyond the mouth of the Mississippi River. A major cause of this dead zone is harmful algae blooms.",
+     "explanation": "The Gulf's fishing and tourism industries depend on healthy, oxygenated coastal waters."
+    }
+   ]
+  },
+  {
+   "title": "Marine Ecology Case Study: The Deep Ocean",
+   "questions": [
+    {
+     "id": "q43",
+     "num": "43",
+     "type": "free",
+     "prompt": "Aside from hydrothermal vents, what are the two other major sources of nutrients and energy for deep ocean communities?",
+     "points": 2,
+     "topic": "e",
+     "answerSource": "key",
+     "rubric": [
+      {
+       "text": "Whale falls",
+       "pts": 1
+      },
+      {
+       "text": "Marine snow",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Whale falls (carcasses that sink to the seafloor) and marine snow (organic particles drifting down from surface waters).",
+     "context": "Case study: the deep ocean. Once thought to be nearly lifeless because of the lack of sunlight and extreme pressure and temperature, the deep ocean hosts a surprising amount of biodiversity and complex communities.",
+     "explanation": "Without sunlight, deep-sea food webs depend on food sinking from above or on chemosynthesis."
+    },
+    {
+     "id": "q44",
+     "num": "44",
+     "type": "mc",
+     "prompt": "Due to the scarcity of nutrients and energy in the deep ocean, most organisms are:",
+     "points": 1,
+     "topic": "e",
+     "answerSource": "key",
+     "choices": [
+      "Producers",
+      "Herbivores",
+      "Predators",
+      "Scavengers"
+     ],
+     "answer": 3,
+     "context": "Case study: the deep ocean. Once thought to be nearly lifeless because of the lack of sunlight and extreme pressure and temperature, the deep ocean hosts a surprising amount of biodiversity and complex communities.",
+     "explanation": "With no light for producers and little food, most deep-sea animals scavenge whatever sinks from above."
+    },
+    {
+     "id": "q45",
+     "num": "45",
+     "type": "numeric",
+     "prompt": "Many bacteria near hydrothermal vents use chemosynthesis. The following unbalanced equation is an example: H₂S + CO₂ + O₂ → C₆H₁₂O₆ + H₂O + S. Balance the equation and determine how many moles of H₂S would be required to create 4 mol of glucose, assuming H₂S is the limiting factor.",
+     "points": 3,
+     "topic": "b",
+     "answerSource": "key",
+     "value": 56,
+     "tol": 0,
+     "unit": "mol",
+     "context": "Case study: the deep ocean. Once thought to be nearly lifeless because of the lack of sunlight and extreme pressure and temperature, the deep ocean hosts a surprising amount of biodiversity and complex communities.",
+     "explanation": "Balanced (most reduced form): 14H₂S + 6CO₂ + O₂ → C₆H₁₂O₆ + 8H₂O + 14S (H: 28 = 12 + 16; O: 12 + 2 = 6 + 8; S: 14 = 14; C: 6 = 6). 14 mol H₂S per mol glucose × 4 mol glucose = 56 mol H₂S."
+    },
+    {
+     "id": "q46",
+     "num": "46",
+     "type": "mc",
+     "prompt": "The relationship that giant tube worms have with chemosynthetic bacteria is MOST similar to which of the following?",
+     "points": 1,
+     "topic": "e",
+     "answerSource": "key",
+     "choices": [
+      "Anemone and clownfish",
+      "Banded coral shrimp and most fish",
+      "Coral polyps and zooxanthellae",
+      "Sharks and remora"
+     ],
+     "answer": 2,
+     "context": "Case study: the deep ocean. Once thought to be nearly lifeless because of the lack of sunlight and extreme pressure and temperature, the deep ocean hosts a surprising amount of biodiversity and complex communities.",
+     "explanation": "Tube worms house chemosynthetic bacteria inside their tissues and get food from them, just as coral polyps house photosynthetic zooxanthellae: an internal (endosymbiotic) mutualism."
+    },
+    {
+     "id": "q47",
+     "num": "47",
+     "type": "short",
+     "prompt": "Identify one secondary consumer in the hydrothermal vent food web shown.",
+     "points": 1,
+     "topic": "e",
+     "answerSource": "key",
+     "accept": [
+      "galatheid crabs",
+      "galatheid crab",
+      "zoarcid fish",
+      "zoarcid",
+      "zoarcids"
+     ],
+     "figures": [
+      {
+       "page": 12,
+       "imgs": [
+        "p12i1"
+       ]
+      }
+     ],
+     "explanation": "Galatheid crabs and zoarcid fish eat primary consumers (amphipods, zooplankton, tubeworms), putting them two arrows above the bacteria."
+    },
+    {
+     "id": "q48",
+     "num": "48",
+     "type": "free",
+     "prompt": "How would a sudden decrease in the population of octopuses affect the rest of the food web?",
+     "points": 2,
+     "topic": "e",
+     "answerSource": "key",
+     "rubric": [
+      {
+       "text": "The octopuses' prey (galatheid crabs, zoarcid fish, mussels) would increase",
+       "pts": 1
+      },
+      {
+       "text": "Their prey (zooplankton, tubeworms, amphipods) would then decrease; ratfish might increase with less competition",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "The octopuses' prey (galatheid crabs, zoarcid fish and mussels) would increase. More crabs and zoarcids would then eat more zooplankton, tubeworms and amphipods, so those would decrease. Ratfish might increase because they face less competition for galatheid crabs.",
+     "figures": [
+      {
+       "page": 12,
+       "imgs": [
+        "p12i1"
+       ]
+      }
+     ],
+     "explanation": "Removing a top predator releases its prey and causes a trophic cascade down the web."
+    },
+    {
+     "id": "q49",
+     "num": "49",
+     "type": "mc",
+     "prompt": "Judging by the survivorship curves shown, the large majority of the organisms in the food web should be classified as:",
+     "points": 1,
+     "topic": "e",
+     "answerSource": "key",
+     "choices": [
+      "Type I",
+      "Type II",
+      "Type III"
+     ],
+     "answer": 2,
+     "figures": [
+      {
+       "page": 13,
+       "imgs": [
+        "p13i1"
+       ]
+      }
+     ],
+     "explanation": "Most vent organisms (bacteria, zooplankton, mussels, crabs, fish) produce many young with high early mortality: Type III survivorship."
+    }
+   ]
+  },
+  {
+   "title": "Coral Reef Organism Identification and Ecology",
+   "context": "Identify the organism (use the common name listed in the Water Quality rules) and explain its role in a coral reef.",
+   "questions": [
+    {
+     "id": "q50a",
+     "num": "50",
+     "type": "short",
+     "prompt": "Identify the common name of this organism (use the name listed in the Water Quality rules).",
+     "points": 1,
+     "topic": "h",
+     "answerSource": "key",
+     "accept": [
+      "sponge",
+      "sponges",
+      "sea sponge",
+      "tube sponge"
+     ],
+     "figures": [
+      {
+       "page": 13,
+       "imgs": [
+        "p13i2"
+       ]
+      }
+     ],
+     "explanation": "The porous, orange, vase-like body with large openings (oscula) is a sponge."
+    },
+    {
+     "id": "q50b",
+     "num": "50",
+     "type": "free",
+     "prompt": "Explain the role of this organism (a sponge) in a coral reef.",
+     "points": 1,
+     "topic": "h",
+     "answerSource": "key",
+     "rubric": [
+      {
+       "text": "A correct role, e.g. filters water, processes/recycles nutrients (C, N, P) driving productivity, buffers environmental change",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Sponges filter large volumes of water and process nutrients such as carbon, nitrogen and phosphorus, recycling them to drive reef productivity and buffering changes in the environment.",
+     "figures": [
+      {
+       "page": 13,
+       "imgs": [
+        "p13i2"
+       ]
+      }
+     ],
+     "explanation": "Through the 'sponge loop', sponges turn dissolved organic matter into food for other reef animals."
+    },
+    {
+     "id": "q51a",
+     "num": "51",
+     "type": "short",
+     "prompt": "Identify the common name of this organism (use the name listed in the Water Quality rules).",
+     "points": 1,
+     "topic": "h",
+     "answerSource": "key",
+     "accept": [
+      "Gorgonia",
+      "gorgonian",
+      "sea fan",
+      "common sea fan",
+      "Venus sea fan",
+      "purple sea fan",
+      "gorgonians"
+     ],
+     "figures": [
+      {
+       "page": 14,
+       "imgs": [
+        "p14i1"
+       ]
+      }
+     ],
+     "explanation": "The flat, purple, net-like fan is a gorgonian sea fan (Gorgonia)."
+    },
+    {
+     "id": "q51b",
+     "num": "51",
+     "type": "free",
+     "prompt": "Explain the role of this organism (Gorgonia) in a coral reef.",
+     "points": 1,
+     "topic": "h",
+     "answerSource": "key",
+     "rubric": [
+      {
+       "text": "A correct role, e.g. a soft coral that provides food for some organisms and shelter/habitat for others",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Gorgonia is a soft coral (sea fan) that is food for some organisms (e.g. flamingo tongue snails) and provides shelter and habitat for others.",
+     "figures": [
+      {
+       "page": 14,
+       "imgs": [
+        "p14i1"
+       ]
+      }
+     ],
+     "explanation": "Sea fans add three-dimensional structure to the reef that small animals live on and hide in."
+    },
+    {
+     "id": "q52a",
+     "num": "52",
+     "type": "short",
+     "prompt": "Identify the common name of this organism (use the name listed in the Water Quality rules).",
+     "points": 1,
+     "topic": "h",
+     "answerSource": "key",
+     "accept": [
+      "barramundi cod",
+      "humpback grouper",
+      "panther grouper",
+      "Cromileptes altivelis",
+      "high-finned grouper"
+     ],
+     "figures": [
+      {
+       "page": 14,
+       "imgs": [
+        "p14i2"
+       ]
+      }
+     ],
+     "explanation": "The cream-colored grouper with dark polka dots and a small head is the barramundi cod (also called the humpback or panther grouper)."
+    },
+    {
+     "id": "q52b",
+     "num": "52",
+     "type": "free",
+     "prompt": "Explain the role of this organism (barramundi cod) in a coral reef.",
+     "points": 1,
+     "topic": "h",
+     "answerSource": "key",
+     "rubric": [
+      {
+       "text": "A correct role, e.g. a solitary ambush predator of small fish and crustaceans",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "The barramundi cod is a solitary ambush predator that feeds on small fish and crustaceans, helping control their populations.",
+     "figures": [
+      {
+       "page": 14,
+       "imgs": [
+        "p14i2"
+       ]
+      }
+     ],
+     "explanation": "As a mid-level predator it helps regulate the populations of smaller reef animals."
+    },
+    {
+     "id": "q53a",
+     "num": "53",
+     "type": "short",
+     "prompt": "Identify the common name of this organism (use the name listed in the Water Quality rules).",
+     "points": 1,
+     "topic": "h",
+     "answerSource": "key",
+     "accept": [
+      "parrotfish",
+      "parrot fish",
+      "parrotfishes",
+      "stoplight parrotfish",
+      "bullethead parrotfish"
+     ],
+     "figures": [
+      {
+       "page": 14,
+       "imgs": [
+        "p14i3"
+       ]
+      }
+     ],
+     "explanation": "The colorful fish with a beak-like mouth of fused teeth is a parrotfish; the grader accepted any type of parrotfish."
+    },
+    {
+     "id": "q53b",
+     "num": "53",
+     "type": "free",
+     "prompt": "Explain the role of this organism (parrotfish) in a coral reef.",
+     "points": 1,
+     "topic": "g",
+     "answerSource": "key",
+     "rubric": [
+      {
+       "text": "A correct role, e.g. eats algae off coral, creates new surfaces for coral to settle, grinds coral into sand (bioerosion)",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Parrotfish scrape algae off coral and rock, clearing new surfaces for coral to settle, and grind up coral as they feed, excreting it as sand (bioerosion).",
+     "figures": [
+      {
+       "page": 14,
+       "imgs": [
+        "p14i3"
+       ]
+      }
+     ],
+     "explanation": "Grazing by parrotfish keeps algae from overgrowing corals."
+    },
+    {
+     "id": "q54",
+     "num": "54",
+     "type": "short",
+     "prompt": "Identify the following organism.",
+     "points": 1,
+     "topic": "h",
+     "answerSource": "key",
+     "accept": [
+      "banded coral shrimp",
+      "coral banded shrimp",
+      "banded cleaner shrimp",
+      "Stenopus hispidus",
+      "boxer shrimp"
+     ],
+     "figures": [
+      {
+       "page": 15,
+       "imgs": [
+        "p15i1"
+       ]
+      }
+     ],
+     "explanation": "The red-and-white banded body and claws with very long white antennae identify the banded coral shrimp."
+    },
+    {
+     "id": "q55",
+     "num": "55",
+     "type": "mc",
+     "prompt": "What kind of relationship does this organism (banded coral shrimp) have with the fish it services, such as the reef fish pictured earlier?",
+     "points": 1,
+     "topic": "e",
+     "answerSource": "key",
+     "choices": [
+      "Mutualism",
+      "Commensalism",
+      "Amensalism",
+      "Parasitism"
+     ],
+     "answer": 0,
+     "figures": [
+      {
+       "page": 15,
+       "imgs": [
+        "p15i1"
+       ]
+      }
+     ],
+     "explanation": "Banded coral shrimp are cleaners: they eat parasites and dead tissue off fish (food for the shrimp, health for the fish), so both benefit."
+    },
+    {
+     "id": "q56",
+     "num": "56",
+     "type": "short",
+     "prompt": "Identify the following organism.",
+     "points": 1,
+     "topic": "h",
+     "answerSource": "key",
+     "accept": [
+      "long-spined black sea urchin",
+      "long spined sea urchin",
+      "long-spined urchin",
+      "black sea urchin",
+      "Diadema",
+      "Diadema antillarum",
+      "long-spined black urchin",
+      "long-spined sea urchin"
+     ],
+     "figures": [
+      {
+       "page": 15,
+       "imgs": [
+        "p15i2"
+       ]
+      }
+     ],
+     "explanation": "A black urchin with very long, thin spines is the long-spined black sea urchin (Diadema)."
+    },
+    {
+     "id": "q57",
+     "num": "57",
+     "type": "short",
+     "prompt": "What is the main diet of the above organism (long-spined black sea urchin)?",
+     "points": 1,
+     "topic": "h",
+     "answerSource": "key",
+     "accept": [
+      "algae",
+      "algae covering coral",
+      "turf algae",
+      "macroalgae",
+      "seaweed"
+     ],
+     "figures": [
+      {
+       "page": 15,
+       "imgs": [
+        "p15i2"
+       ]
+      }
+     ],
+     "explanation": "Diadema graze the algae that grow over coral and rock."
+    },
+    {
+     "id": "q58",
+     "num": "58",
+     "type": "free",
+     "prompt": "How would a large decrease in their population affect the health of a coral reef?",
+     "points": 2,
+     "topic": "g",
+     "answerSource": "key",
+     "rubric": [
+      {
+       "text": "Algae would increase",
+       "pts": 1
+      },
+      {
+       "text": "The algae would overgrow corals and limit coral growth/settlement",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Algae would increase without the urchins grazing it, overgrowing the reef and limiting coral growth and settlement. (This happened in the Caribbean after a 1983 Diadema die-off.)",
+     "explanation": "Diadema are key herbivores; losing them shifts reefs from coral- to algae-dominated."
+    }
+   ]
+  },
+  {
+   "title": "Coral Reef Ecology",
+   "questions": [
+    {
+     "id": "q59",
+     "num": "59",
+     "type": "free",
+     "prompt": "Identify two ways the loss of coral reefs affects humans.",
+     "points": 2,
+     "topic": "g",
+     "answerSource": "key",
+     "rubric": [
+      {
+       "text": "First effect, e.g. loss of food source, loss of shoreline protection, reduced fisheries/fish nurseries, decreased tourism, loss of medicines",
+       "pts": 1
+      },
+      {
+       "text": "A second, different effect",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Loss of fisheries and food (reefs are nurseries for many fish) and loss of shoreline protection from waves and storms. Tourism income also falls.",
+     "explanation": "Reefs support hundreds of millions of people through food, coastal protection and tourism."
+    },
+    {
+     "id": "q60",
+     "num": "60",
+     "type": "free",
+     "prompt": "Name two conditions necessary for coral reefs.",
+     "points": 2,
+     "topic": "g",
+     "answerSource": "key",
+     "rubric": [
+      {
+       "text": "First condition, e.g. clear (low turbidity) water, warm temperatures, sunlight/shallow water, high pH/aragonite saturation, normal salinity, stable environment",
+       "pts": 1
+      },
+      {
+       "text": "A second, different condition",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Clear, sunlit water and warm temperatures (about 20-29 °C). Others: high pH and aragonite saturation, normal salinity, a stable environment.",
+     "explanation": "The zooxanthellae need light and the polyps need warm, clear, carbonate-rich water to build skeletons."
+    },
+    {
+     "id": "q61",
+     "num": "61",
+     "type": "short",
+     "prompt": "Between what latitudes do most coral reefs occur?",
+     "points": 1,
+     "topic": "g",
+     "answerSource": "key",
+     "accept": [
+      "30° N and 30° S",
+      "30 N and 30 S",
+      "30°N and 30°S",
+      "30 degrees north and south",
+      "between 30N and 30S",
+      "30"
+     ],
+     "explanation": "Most reefs lie between about 30° N and 30° S, where water stays warm enough year-round."
+    },
+    {
+     "id": "q62",
+     "num": "62",
+     "type": "free",
+     "prompt": "Explain the process of coral bleaching.",
+     "points": 2,
+     "topic": "g",
+     "answerSource": "key",
+     "rubric": [
+      {
+       "text": "Under stress, coral polyps expel (or consume) their zooxanthellae, so the coral looks white",
+       "pts": 1
+      },
+      {
+       "text": "If conditions persist, the polyps starve/die because the zooxanthellae supplied most of their energy",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Under stressful conditions, coral polyps expel (or digest) their zooxanthellae for short-term survival; without the pigmented algae the white skeleton shows through, which is 'bleaching'. If the stress lasts too long, the polyps starve, because the zooxanthellae provided most of their food.",
+     "explanation": "Bleached coral is still alive at first but loses its main food source."
+    },
+    {
+     "id": "q63",
+     "num": "63",
+     "type": "free",
+     "prompt": "What are two possible triggers of coral bleaching?",
+     "points": 2,
+     "topic": "g",
+     "answerSource": "key",
+     "rubric": [
+      {
+       "text": "First trigger, e.g. abnormal (high or low) water temperature, low oxygen, increased turbidity, salinity change, pollutants, ocean acidification, disease, exposure to air",
+       "pts": 1
+      },
+      {
+       "text": "A second, different trigger",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Unusually high water temperature (marine heat waves) and pollution such as runoff or sunscreen chemicals. Others: cold snaps, salinity changes, high turbidity, acidification, disease, exposure at low tide.",
+     "explanation": "Any large environmental change can stress the coral-algae partnership; heat is the most common trigger."
+    },
+    {
+     "id": "q64",
+     "num": "64",
+     "type": "short",
+     "prompt": "Identify the common name of the organism.",
+     "points": 1,
+     "topic": "h",
+     "answerSource": "key",
+     "accept": [
+      "crown-of-thorns starfish",
+      "crown of thorns starfish",
+      "crown-of-thorns sea star",
+      "crown of thorns",
+      "COTS",
+      "Acanthaster planci"
+     ],
+     "context": "Case study: the Great Barrier Reef, off the northeast coast of Australia, faces an increasing problem related to the organism shown.",
+     "figures": [
+      {
+       "page": 16,
+       "imgs": [
+        "p16i1"
+       ]
+      }
+     ],
+     "explanation": "The large, many-armed sea star covered in long venomous spines is the crown-of-thorns starfish."
+    },
+    {
+     "id": "q65",
+     "num": "65",
+     "type": "mc",
+     "prompt": "Is the organism above (crown-of-thorns starfish) considered an invasive species to the Great Barrier Reef?",
+     "points": 1,
+     "topic": "f",
+     "answerSource": "key",
+     "choices": [
+      "Yes",
+      "No"
+     ],
+     "answer": 1,
+     "context": "Case study: the Great Barrier Reef, off the northeast coast of Australia, faces an increasing problem related to the organism shown.",
+     "figures": [
+      {
+       "page": 16,
+       "imgs": [
+        "p16i1"
+       ]
+      }
+     ],
+     "explanation": "The crown-of-thorns starfish is native to the Great Barrier Reef; the problem is population outbreaks, not invasion (it is considered invasive in some other regions)."
+    },
+    {
+     "id": "q66",
+     "num": "66",
+     "type": "free",
+     "prompt": "How does an overabundance of this organism affect the Great Barrier Reef?",
+     "points": 1,
+     "topic": "g",
+     "answerSource": "key",
+     "rubric": [
+      {
+       "text": "Adults eat coral polyps, so outbreaks can quickly strip/decimate large areas of reef",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Adult crown-of-thorns starfish eat coral polyps, so large numbers (and they reproduce quickly) can rapidly kill large areas of coral.",
+     "context": "Case study: the Great Barrier Reef, off the northeast coast of Australia, faces an increasing problem related to the organism shown.",
+     "explanation": "During outbreaks, densities can reach thousands per hectare, consuming coral faster than it can regrow."
+    },
+    {
+     "id": "q67",
+     "num": "67",
+     "type": "free",
+     "prompt": "What are two reasons for the increasing number of outbreaks of these organisms?",
+     "points": 2,
+     "topic": "f",
+     "answerSource": "key",
+     "rubric": [
+      {
+       "text": "First reason, e.g. nutrient (fertilizer) runoff increases phytoplankton so more larvae survive, overcollection of triton snails, overfishing of other predators, warmer water speeding larval development, other stresses weakening reefs",
+       "pts": 1
+      },
+      {
+       "text": "A second, different reason",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Fertilizer runoff boosts phytoplankton, the food of the larvae, so far more survive; and overcollection of giant triton snails and overfishing of other predators removes natural controls. Warmer water also speeds larval development.",
+     "context": "Case study: the Great Barrier Reef, off the northeast coast of Australia, faces an increasing problem related to the organism shown.",
+     "explanation": "Outbreaks are linked to nutrient enrichment and loss of predators, both caused by humans."
+    },
+    {
+     "id": "q68",
+     "num": "68",
+     "type": "free",
+     "prompt": "What is the main method of dealing with an outbreak of these organisms in the Great Barrier Reef?",
+     "points": 1,
+     "topic": "f",
+     "answerSource": "key",
+     "rubric": [
+      {
+       "text": "Divers inject individual starfish with poison (e.g. bile salts or vinegar); manual removal was given partial credit",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Divers inject individual starfish with a poison (such as bile salts or vinegar) that kills them.",
+     "context": "Case study: the Great Barrier Reef, off the northeast coast of Australia, faces an increasing problem related to the organism shown.",
+     "explanation": "Injection is the main control method on the Great Barrier Reef because it kills the starfish in place without breaking them apart."
+    },
+    {
+     "id": "q69",
+     "num": "69",
+     "type": "free",
+     "prompt": "Name two natural predators of the above organism from the list in Part 2 of the Water Quality rules.",
+     "points": 2,
+     "topic": "h",
+     "answerSource": "key",
+     "rubric": [
+      {
+       "text": "Triton (giant triton snail)",
+       "pts": 1
+      },
+      {
+       "text": "Humphead wrasse",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "The giant triton snail and the humphead wrasse.",
+     "context": "Case study: the Great Barrier Reef, off the northeast coast of Australia, faces an increasing problem related to the organism shown.",
+     "explanation": "Both are on the rules' organism list and are among the few animals that can eat the spiny, toxic crown-of-thorns starfish."
+    },
+    {
+     "id": "q70",
+     "num": "70",
+     "type": "free",
+     "prompt": "Explain the difference between an r-selected and a K-selected species. Based on these descriptions, how would you classify the above organism and why?",
+     "points": 4,
+     "topic": "e",
+     "answerSource": "key",
+     "rubric": [
+      {
+       "text": "r-selected: common in unstable environments, many offspring with little or no parental care, only some survive",
+       "pts": 1
+      },
+      {
+       "text": "K-selected: common in stable environments, few offspring with lots of parental care, most survive",
+       "pts": 1
+      },
+      {
+       "text": "Crown-of-thorns starfish is r-selected",
+       "pts": 1
+      },
+      {
+       "text": "Because females release up to ~50 million eggs a year that fend for themselves",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "r-selected species live in unstable environments and produce many offspring with little or no parental care, hoping some survive. K-selected species live in stable environments and produce few offspring with lots of parental care. The crown-of-thorns starfish is r-selected: a female can release up to 50 million eggs a year that are left to fend for themselves.",
+     "context": "Case study: the Great Barrier Reef, off the northeast coast of Australia, faces an increasing problem related to the organism shown.",
+     "explanation": "Huge numbers of uncared-for larvae are the classic r-strategy, and they also explain why outbreaks can develop so fast."
+    },
+    {
+     "id": "q71",
+     "num": "71",
+     "type": "short",
+     "prompt": "In the graph of this organism's population in its native region, what does K represent?",
+     "points": 1,
+     "topic": "e",
+     "answerSource": "key",
+     "accept": [
+      "carrying capacity",
+      "the carrying capacity",
+      "K carrying capacity"
+     ],
+     "figures": [
+      {
+       "page": 18,
+       "imgs": [
+        "p18i1"
+       ]
+      }
+     ],
+     "explanation": "K is the carrying capacity: the maximum population the environment can support, where the logistic curve levels off."
+    },
+    {
+     "id": "q72",
+     "num": "72",
+     "type": "free",
+     "prompt": "Name one density-independent and one density-dependent factor that could affect the population of the above organism.",
+     "points": 2,
+     "topic": "e",
+     "answerSource": "key",
+     "rubric": [
+      {
+       "text": "Density-independent factor, e.g. temperature change, storms or other natural disasters",
+       "pts": 1
+      },
+      {
+       "text": "Density-dependent factor, e.g. food for larvae (phytoplankton), coral for adults, disease, number of predators, competition",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Density-independent: a temperature change or a severe storm. Density-dependent: availability of coral to eat, or disease.",
+     "figures": [
+      {
+       "page": 18,
+       "imgs": [
+        "p18i1"
+       ]
+      }
+     ],
+     "explanation": "Density-independent factors affect a population regardless of its size; density-dependent factors get stronger as the population gets crowded."
+    }
+   ]
+  },
+  {
+   "title": "Biological Oxygen Demand",
+   "questions": [
+    {
+     "id": "q73",
+     "num": "73",
+     "type": "numeric",
+     "prompt": "Given the reaction for the oxidation of glucose, C₆H₁₂O₆ + 6O₂ → 6CO₂ + 6H₂O, calculate the theoretical biochemical oxygen demand in mg O₂/L for 3.0 × 10⁻³ mol/L glucose. (Molar mass of O₂ = 32 g/mol.)",
+     "points": 3,
+     "topic": "i",
+     "answerSource": "key",
+     "value": 576,
+     "tol": 1,
+     "unit": "mg O₂/L",
+     "explanation": "3.0 × 10⁻³ mol glucose/L × 6 mol O₂/mol glucose × 32 g O₂/mol = 0.576 g O₂/L = 576 mg O₂/L."
+    },
+    {
+     "id": "q74",
+     "num": "74",
+     "type": "numeric",
+     "prompt": "Calculate the 5-day BOD in mg/L at 25 °C (round to the nearest tenth).",
+     "points": 4,
+     "topic": "i",
+     "answerSource": "key",
+     "value": 262.9,
+     "tol": 0.2,
+     "unit": "mg/L",
+     "context": "A carbonaceous BOD test was run at 25 °C: 10 mL of a waste sample was diluted with water to 500 mL.\nInitial DO of diluted sample: 12.3 mg/L\nFinal DO of diluted sample after 5 days: 4.2 mg/L\nInitial DO of seeded dilution water: 9.5 mg/L\nFinal DO of seeded dilution water: 6.6 mg/L",
+     "explanation": "BOD = [(D₁ − D₂) − (B₁ − B₂)f] / P, with P = 10/500 = 0.02 and f = (500 − 10)/500 = 0.98. [(12.3 − 4.2) − (9.5 − 6.6)(0.98)] / 0.02 = (8.1 − 2.842)/0.02 = 262.9 mg/L."
+    },
+    {
+     "id": "q75",
+     "num": "75",
+     "type": "free",
+     "prompt": "What does this BOD result tell us about the sample?",
+     "points": 1,
+     "topic": "i",
+     "answerSource": "key",
+     "rubric": [
+      {
+       "text": "It has a lot of organic matter (high BOD means much oxygen-consuming organic material)",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "The BOD is very high, so the sample definitely contains a lot of organic matter (it is heavily polluted waste).",
+     "context": "A carbonaceous BOD test was run at 25 °C: 10 mL of a waste sample was diluted with water to 500 mL.\nInitial DO of diluted sample: 12.3 mg/L\nFinal DO of diluted sample after 5 days: 4.2 mg/L\nInitial DO of seeded dilution water: 9.5 mg/L\nFinal DO of seeded dilution water: 6.6 mg/L",
+     "explanation": "BOD measures the oxygen microbes need to break down organic matter; values in the hundreds of mg/L are typical of raw sewage."
+    },
+    {
+     "id": "q76",
+     "num": "76",
+     "type": "free",
+     "prompt": "Why do we generally calculate BOD on the fifth day?",
+     "points": 2,
+     "topic": "i",
+     "answerSource": "key",
+     "rubric": [
+      {
+       "text": "To measure only carbonaceous BOD: after about 8-10 days nitrifying bacteria start using oxygen to oxidize ammonia",
+       "pts": 1
+      },
+      {
+       "text": "Complete oxidation takes very long (~99% by 20 days), too long to wait; by day 5 about 60-70% is done",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "After about 8-10 days nitrifying bacteria begin using oxygen to convert ammonia to nitrite, so stopping at 5 days measures only carbonaceous BOD. Also, complete oxidation takes a very long time (99% by about 20 days), which is too long to wait, while 60-70% is complete by day 5.",
+     "explanation": "BOD₅ is a practical standard: long enough to be meaningful, short enough to avoid nitrification and long waits."
+    },
+    {
+     "id": "q77",
+     "num": "77",
+     "type": "free",
+     "prompt": "Why might we need to dilute the original sample?",
+     "points": 2,
+     "topic": "i",
+     "answerSource": "key",
+     "rubric": [
+      {
+       "text": "Many samples (e.g. wastewater) need more oxygen than the BOD bottle holds",
+       "pts": 1
+      },
+      {
+       "text": "If all the oxygen is used up, the actual BOD can't be determined, so dilution keeps some DO left at the end",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Most wastewater samples require more oxygen than is available in the BOD bottle. If all the oxygen is used up you can't know the actual BOD, so the sample is diluted so that measurable DO remains after 5 days.",
+     "explanation": "Water holds only about 8-9 mg/L of oxygen at 20-25 °C, so samples with higher demand must be diluted."
+    },
+    {
+     "id": "q78",
+     "num": "78",
+     "type": "free",
+     "prompt": "The BOD test requires that the samples be kept in opaque bottles during the five-day period. Why?",
+     "points": 2,
+     "topic": "i",
+     "answerSource": "key",
+     "rubric": [
+      {
+       "text": "To prevent photosynthesis from adding oxygen",
+       "pts": 1
+      },
+      {
+       "text": "The method assumes the only change in DO is from respiration/decomposition, so photosynthetic O₂ would make the result wrong",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Darkness prevents photosynthesis by algae in the sample. The test assumes the only reason DO changes is consumption by respiration; any oxygen added by photosynthesis would make it impossible to tell how much was consumed.",
+     "explanation": "Light would let algae produce oxygen and hide part of the demand."
+    },
+    {
+     "id": "q79",
+     "num": "79",
+     "type": "mc",
+     "prompt": "If we didn't use an opaque bottle, the calculated BOD would most likely be:",
+     "points": 1,
+     "topic": "i",
+     "answerSource": "key",
+     "choices": [
+      "Higher than the actual value",
+      "Lower than the actual value"
+     ],
+     "answer": 1,
+     "explanation": "Photosynthesis would raise the final DO, making the DO drop (D₁ − D₂) smaller, so the calculated BOD would be too low."
+    }
+   ]
+  },
+  {
+   "title": "Salinity",
+   "questions": [
+    {
+     "id": "q80",
+     "num": "80",
+     "type": "mc",
+     "prompt": "What is the average salinity of the ocean?",
+     "points": 1,
+     "topic": "j",
+     "answerSource": "key",
+     "choices": [
+      "0.35 ppt",
+      "3.5 ppt",
+      "35 ppt",
+      "350 ppt"
+     ],
+     "answer": 2,
+     "explanation": "Average seawater contains about 35 g of salt per kg of water: 35 ppt (3.5%)."
+    },
+    {
+     "id": "q81",
+     "num": "81",
+     "type": "mc",
+     "prompt": "What effect does precipitation have on seawater salinity?",
+     "points": 1,
+     "topic": "j",
+     "answerSource": "key",
+     "choices": [
+      "increase",
+      "decrease"
+     ],
+     "answer": 1,
+     "explanation": "Rain adds fresh water, diluting the salt."
+    },
+    {
+     "id": "q82",
+     "num": "82",
+     "type": "mc",
+     "prompt": "What effect does runoff have on seawater salinity?",
+     "points": 1,
+     "topic": "j",
+     "answerSource": "key",
+     "choices": [
+      "increase",
+      "decrease"
+     ],
+     "answer": 1,
+     "explanation": "River and land runoff is fresh water, so it lowers salinity."
+    },
+    {
+     "id": "q83",
+     "num": "83",
+     "type": "mc",
+     "prompt": "What effect do icebergs melting have on seawater salinity?",
+     "points": 1,
+     "topic": "j",
+     "answerSource": "key",
+     "choices": [
+      "increase",
+      "decrease"
+     ],
+     "answer": 1,
+     "explanation": "Icebergs are frozen fresh water (from glaciers), so melting dilutes seawater."
+    },
+    {
+     "id": "q84",
+     "num": "84",
+     "type": "mc",
+     "prompt": "What effect does sea ice forming have on seawater salinity?",
+     "points": 1,
+     "topic": "j",
+     "answerSource": "key",
+     "choices": [
+      "increase",
+      "decrease"
+     ],
+     "answer": 0,
+     "explanation": "When sea ice forms, salt is left behind (brine rejection), raising the salinity of the water below."
+    },
+    {
+     "id": "q85",
+     "num": "85",
+     "type": "mc",
+     "prompt": "What effect does evaporation have on seawater salinity?",
+     "points": 1,
+     "topic": "j",
+     "answerSource": "key",
+     "choices": [
+      "increase",
+      "decrease"
+     ],
+     "answer": 0,
+     "explanation": "Evaporation removes water but leaves the salt, so salinity rises."
+    }
+   ]
+  },
+  {
+   "title": "Aragonite Saturation",
+   "questions": [
+    {
+     "id": "q86",
+     "num": "86",
+     "type": "free",
+     "prompt": "Why is it important for us to measure aragonite saturation?",
+     "points": 2,
+     "topic": "i",
+     "answerSource": "key",
+     "rubric": [
+      {
+       "text": "Aragonite is the form of calcium carbonate that corals and most mollusks use to build skeletons/shells (calcification)",
+       "pts": 1
+      },
+      {
+       "text": "So higher aragonite saturation means conditions are more favorable for coral (more likely to find coral)",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Corals and most mollusks build their skeletons and shells from aragonite, so aragonite saturation tells us whether they can calcify: the higher the saturation, the more likely coral can grow.",
+     "explanation": "When aragonite saturation drops, calcifying organisms must spend more energy building shells, and below Ω = 1 shells dissolve."
+    },
+    {
+     "id": "q87",
+     "num": "87",
+     "type": "free",
+     "prompt": "How does the addition of CO₂ to the atmosphere affect aragonite saturation in the oceans? Therefore, how is aragonite saturation related to pH?",
+     "points": 2,
+     "topic": "c",
+     "answerSource": "key",
+     "rubric": [
+      {
+       "text": "More CO₂ lowers aragonite saturation",
+       "pts": 1
+      },
+      {
+       "text": "More CO₂ also lowers pH (acidification), so aragonite saturation and pH decrease together (positive relationship)",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "More atmospheric CO₂ dissolves in the ocean and lowers aragonite saturation. The same process (ocean acidification) lowers pH, so aragonite saturation and pH rise and fall together.",
+     "explanation": "Dissolved CO₂ forms carbonic acid; the extra H⁺ converts carbonate ions to bicarbonate, lowering both pH and Ω."
+    },
+    {
+     "id": "q88",
+     "num": "88",
+     "type": "numeric",
+     "prompt": "Using the dissolution/precipitation reaction for aragonite, calculate the aragonite saturation state Ω given Ksp of aragonite = 6.0 × 10⁻⁹ at 25 °C and [Ca²⁺] = 1.0 × 10⁻⁴ M.",
+     "points": 3,
+     "topic": "i",
+     "answerSource": "key",
+     "value": 1.67,
+     "tol": 0.02,
+     "context": "Ca²⁺ + CO₃²⁻ ⇌ CaCO₃ (aragonite). Ksp of aragonite = 6.0 × 10⁻⁹ at 25 °C; [Ca²⁺] = 1.0 × 10⁻⁴ M.",
+     "explanation": "Ω = [Ca²⁺][CO₃²⁻]/Ksp. The key takes [CO₃²⁻] = [Ca²⁺] = 1.0 × 10⁻⁴ M (1:1 ratio), so Ω = (1.0 × 10⁻⁴)²/6.0 × 10⁻⁹ = 1.67."
+    },
+    {
+     "id": "q89",
+     "num": "89",
+     "type": "mc",
+     "prompt": "Is aragonite dissolving or precipitating in question 88?",
+     "points": 1,
+     "topic": "c",
+     "answerSource": "key",
+     "choices": [
+      "Dissolving",
+      "Precipitating"
+     ],
+     "answer": 1,
+     "context": "Ca²⁺ + CO₃²⁻ ⇌ CaCO₃ (aragonite). Ksp of aragonite = 6.0 × 10⁻⁹ at 25 °C; [Ca²⁺] = 1.0 × 10⁻⁴ M.",
+     "explanation": "Ω = 1.67 is greater than 1, so the water is supersaturated and aragonite tends to precipitate."
+    },
+    {
+     "id": "q90",
+     "num": "90",
+     "type": "free",
+     "prompt": "What would happen to Ω from question 88 if the CO₂ levels in the atmosphere were to increase? Explain.",
+     "points": 2,
+     "topic": "c",
+     "answerSource": "key",
+     "rubric": [
+      {
+       "text": "Ω would decrease",
+       "pts": 1
+      },
+      {
+       "text": "Because there would be relatively less CO₃²⁻ in the water",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Ω would decrease, because more dissolved CO₂ produces H⁺ that converts carbonate (CO₃²⁻) to bicarbonate, leaving less CO₃²⁻.",
+     "context": "Ca²⁺ + CO₃²⁻ ⇌ CaCO₃ (aragonite). Ksp of aragonite = 6.0 × 10⁻⁹ at 25 °C; [Ca²⁺] = 1.0 × 10⁻⁴ M.",
+     "explanation": "Ω is proportional to [CO₃²⁻], which acidification reduces."
+    },
+    {
+     "id": "q91",
+     "num": "91",
+     "type": "free",
+     "prompt": "What would happen to Ω from question 88 if the temperature of the water were to increase? Explain.",
+     "points": 2,
+     "topic": "c",
+     "answerSource": "key",
+     "rubric": [
+      {
+       "text": "Ω would increase",
+       "pts": 1
+      },
+      {
+       "text": "Because warmer water can become more supersaturated with aragonite (CaCO₃ is less soluble and warm water holds less CO₂)",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Ω would increase, because higher temperature allows the water to become more supersaturated with aragonite: carbonate minerals are less soluble in warm water, and warm water holds less CO₂.",
+     "context": "Ca²⁺ + CO₃²⁻ ⇌ CaCO₃ (aragonite). Ksp of aragonite = 6.0 × 10⁻⁹ at 25 °C; [Ca²⁺] = 1.0 × 10⁻⁴ M.",
+     "explanation": "Unlike most salts, calcium carbonate becomes less soluble as temperature rises, which is why warm tropical water has the highest saturation."
+    },
+    {
+     "id": "q92",
+     "num": "92",
+     "type": "numeric",
+     "prompt": "Give an approximate cutoff for aragonite saturations that coral reefs can be found at.",
+     "points": 1,
+     "topic": "i",
+     "answerSource": "key",
+     "value": 3,
+     "tol": 0,
+     "explanation": "Coral reefs are generally found where Ω is at least about 3; above 4 is optimal, and below 1 aragonite dissolves."
+    },
+    {
+     "id": "q93",
+     "num": "93",
+     "type": "mc",
+     "prompt": "Based on the answer to the previous question, is the aragonite saturation level found in question 88 adequate for coral reefs?",
+     "points": 1,
+     "topic": "i",
+     "answerSource": "key",
+     "choices": [
+      "Yes",
+      "No"
+     ],
+     "answer": 1,
+     "context": "Ca²⁺ + CO₃²⁻ ⇌ CaCO₃ (aragonite). Ksp of aragonite = 6.0 × 10⁻⁹ at 25 °C; [Ca²⁺] = 1.0 × 10⁻⁴ M.",
+     "explanation": "Ω = 1.67 is supersaturated but well below the cutoff of about 3 needed for reef growth."
+    },
+    {
+     "id": "q94",
+     "num": "94",
+     "type": "free",
+     "prompt": "The image is a frame from a simulation of ocean aragonite saturation (color scale: 0 is dark red, 1 is between red and orange, 3 is between orange and blue, 6 is dark blue). Explain the differences in aragonite saturation across latitude.",
+     "points": 2,
+     "topic": "c",
+     "answerSource": "key",
+     "rubric": [
+      {
+       "text": "Aragonite saturation is higher near the equator (lower toward the poles)",
+       "pts": 1
+      },
+      {
+       "text": "Because warmer water allows more supersaturation (CaCO₃ less soluble, less CO₂ dissolved), while cold high-latitude water holds more CO₂",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Aragonite saturation is highest near the equator and decreases toward the poles, because warm tropical water allows greater supersaturation (carbonate is less soluble and less CO₂ dissolves), while cold high-latitude water absorbs more CO₂.",
+     "figures": [
+      {
+       "page": 22,
+       "imgs": [
+        "p22i1"
+       ]
+      }
+     ],
+     "explanation": "Temperature controls CO₂ and CaCO₃ solubility, so polar waters are the first to become undersaturated."
+    }
+   ]
+  }
+ ]
+}

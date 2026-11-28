@@ -1,0 +1,1524 @@
+{
+ "id": "divc_key21",
+ "title": "UT Austin Regional 2021",
+ "tournament": "UT Austin Regional",
+ "year": 2021,
+ "division": "C",
+ "timeLimit": 50,
+ "officialKey": true,
+ "notes": "Answers come from the Scilympiad answer key (an online test by Shrayen Patel, given March 27, 2021, worth 126 points). Two true/false keys were corrected (56 and 65). The free-response rubrics include the test's bonus points, and question 50 took off points for wrong names.",
+ "skipped": [],
+ "sections": [
+  {
+   "title": "Water and Wastewater Treatment",
+   "questions": [
+    {
+     "id": "q1",
+     "num": "1",
+     "type": "short",
+     "prompt": "Community water ____________ prevents tooth decay both effectively & safely!",
+     "points": 1,
+     "topic": "d",
+     "accept": [
+      "fluoridation",
+      "fluoridization",
+      "fluorination"
+     ],
+     "answerSource": "key",
+     "explanation": "Adding fluoride to public water supplies (community water fluoridation) at about 0.7 mg/L reduces tooth decay."
+    },
+    {
+     "id": "q2",
+     "num": "2",
+     "type": "mc",
+     "prompt": "Direct potable water reuse involves some sort of environmental buffer (ex. river) prior to water treatment.",
+     "points": 1,
+     "topic": "d",
+     "choices": [
+      "True",
+      "False"
+     ],
+     "answer": 1,
+     "answerSource": "key",
+     "explanation": "That describes indirect potable reuse. Direct potable reuse sends purified wastewater straight to a drinking water plant or distribution system with no environmental buffer."
+    },
+    {
+     "id": "q3",
+     "num": "3",
+     "type": "numeric",
+     "prompt": "National Primary Drinking Water Regulations undergo review every __ years. (enter an integer ONLY)",
+     "points": 1,
+     "topic": "d",
+     "value": 6,
+     "tol": 0,
+     "unit": "years",
+     "answerSource": "key",
+     "explanation": "The Safe Drinking Water Act requires EPA to review each National Primary Drinking Water Regulation at least every 6 years (the Six-Year Review)."
+    },
+    {
+     "id": "q4",
+     "num": "4",
+     "type": "multi",
+     "prompt": "According to the EPA, which of the following processes accomplish the water treatment objective of removing suspended solids?",
+     "points": 4,
+     "topic": "d",
+     "choices": [
+      "Coagulation",
+      "Flocculation",
+      "Sedimentation",
+      "Electrodialysis",
+      "Ultraviolet Disinfection",
+      "Microfiltration"
+     ],
+     "answers": [
+      0,
+      1,
+      2,
+      5
+     ],
+     "answerSource": "key",
+     "explanation": "Coagulation and flocculation clump particles, sedimentation settles them out and microfiltration strains them. Electrodialysis removes dissolved ions and UV only disinfects."
+    },
+    {
+     "id": "q5",
+     "num": "5",
+     "type": "multi",
+     "prompt": "According to the EPA, which of the following processes accomplish the water treatment objective of disinfecting & removing trace organic compounds?",
+     "points": 4,
+     "topic": "d",
+     "choices": [
+      "Sedimentation",
+      "Ultrafiltration",
+      "Reverse Osmosis",
+      "Nanofiltration",
+      "Ultraviolet Disinfection",
+      "Pasteurization"
+     ],
+     "answers": [
+      2,
+      3
+     ],
+     "answerSource": "key",
+     "explanation": "Reverse osmosis and nanofiltration membranes are tight enough to reject both microbes and small dissolved organic molecules. The other processes do one job or the other, not both."
+    },
+    {
+     "id": "q6",
+     "num": "6",
+     "type": "mc",
+     "prompt": "Blending groundwater with surface water is a technique often used to improve water quality prior to treatment.",
+     "points": 1,
+     "topic": "d",
+     "choices": [
+      "True",
+      "False"
+     ],
+     "answer": 0,
+     "answerSource": "key",
+     "explanation": "Utilities often blend sources so that, for example, a high-nitrate or hard groundwater is diluted by surface water, making the mix easier to treat."
+    },
+    {
+     "id": "q7",
+     "num": "7",
+     "type": "mc",
+     "prompt": "Which step of the wastewater treatment process is depicted in the diagram below? (The diagram shows influent passing through screens, a grit chamber and a sedimentation tank.)",
+     "points": 1,
+     "topic": "d",
+     "figures": [
+      {
+       "page": 2,
+       "imgs": [
+        "p2i1"
+       ]
+      }
+     ],
+     "choices": [
+      "Primary",
+      "Secondary",
+      "Tertiary"
+     ],
+     "answer": 0,
+     "answerSource": "key",
+     "explanation": "Screening, grit removal and settling in a sedimentation tank are physical processes of preliminary/primary treatment. Secondary treatment is biological."
+    },
+    {
+     "id": "q8",
+     "num": "8",
+     "type": "free",
+     "prompt": "Why are grit chambers especially important in water treatment networks in coastal regions, such as Florida and Hawaii?",
+     "points": 3,
+     "topic": "d",
+     "rubric": [
+      {
+       "text": "High levels of sand or gravel may wash into the sewers along with stormwater (key grades all or nothing)",
+       "pts": 3
+      }
+     ],
+     "modelAnswer": "In sandy coastal areas, stormwater carries large amounts of sand and gravel into the sewer system. Grit chambers settle this grit out early so it doesn't wear out pumps or fill tanks downstream.",
+     "answerSource": "key",
+     "explanation": "Grit chambers protect pumps and later treatment units from abrasive sand and gravel, which is abundant where stormwater runs over sandy coastal soils."
+    },
+    {
+     "id": "q9",
+     "num": "9",
+     "type": "numeric",
+     "prompt": "Chlorination can kill more than __ % of harmful bacteria in a stream of effluent. (enter an integer ONLY)",
+     "points": 1,
+     "topic": "d",
+     "value": 99,
+     "tol": 0,
+     "unit": "%",
+     "answerSource": "key",
+     "explanation": "Chlorine disinfection typically achieves over 99% kill of pathogenic bacteria in treated effluent."
+    },
+    {
+     "id": "q10",
+     "num": "10",
+     "type": "free",
+     "prompt": "How can wastewater be used to track COVID-19?",
+     "points": 2,
+     "topic": "d",
+     "rubric": [
+      {
+       "text": "Feces / excretion / effluent from infected people carries the virus into wastewater",
+       "pts": 1
+      },
+      {
+       "text": "Wastewater samples can be tested for viral RNA by PCR, like a nasal swab",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Infected people shed SARS-CoV-2 RNA in their feces, which ends up in the sewer. Sampling wastewater at treatment plants and testing it with PCR shows how much virus is circulating in the community.",
+     "answerSource": "key",
+     "explanation": "Wastewater surveillance works because shed viral RNA can be detected by PCR in pooled sewage, giving a community-wide signal."
+    }
+   ]
+  },
+  {
+   "title": "Estuaries, Coral Reefs and Pollution",
+   "questions": [
+    {
+     "id": "q11",
+     "num": "11",
+     "type": "mc",
+     "prompt": "A single severe event (ex. hurricane) can dramatically affect an estuary.",
+     "points": 1,
+     "topic": "a",
+     "choices": [
+      "True",
+      "False"
+     ],
+     "answer": 0,
+     "answerSource": "key",
+     "explanation": "Hurricanes bring storm surge, huge freshwater and sediment inputs and nutrient pulses that can change salinity, oxygen and habitat in an estuary for months."
+    },
+    {
+     "id": "q12",
+     "num": "12",
+     "type": "multi",
+     "prompt": "Which of the following are TRUE regarding the importance of estuaries?",
+     "points": 3,
+     "topic": "a",
+     "choices": [
+      "Humans widely use estuaries for recreational activities such as boating and fishing",
+      "Estuaries protect human communities against flooding and help mitigate storm surges",
+      "Wastewater treatment facilities play little to no impact on estuarine water quality",
+      "Estuaries are dynamic ecosystems that incorporate diverse habitats"
+     ],
+     "answers": [
+      0,
+      1,
+      3
+     ],
+     "answerSource": "key",
+     "explanation": "Estuaries support recreation, buffer storm surge and contain many habitats. Wastewater discharges are a major influence on estuarine water quality, so C is false."
+    },
+    {
+     "id": "q13",
+     "num": "13",
+     "type": "numeric",
+     "prompt": "Over __ % of the world's coral reefs have died in the past 30 years. (enter an integer ONLY)",
+     "points": 1,
+     "topic": "g",
+     "value": 50,
+     "tol": 0,
+     "unit": "%",
+     "answerSource": "key",
+     "explanation": "Widely cited estimates say about half of the world's coral reefs have been lost in the last 30 years, mainly from warming, bleaching and pollution."
+    },
+    {
+     "id": "q14",
+     "num": "14",
+     "type": "free",
+     "prompt": "What are 2 modes of asexual coral reproduction?",
+     "points": 3,
+     "topic": "g",
+     "rubric": [
+      {
+       "text": "Budding",
+       "pts": 1
+      },
+      {
+       "text": "Fragmentation",
+       "pts": 1
+      },
+      {
+       "text": "Bonus point: both modes correct",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Budding (a polyp divides or buds off new polyps, growing the colony) and fragmentation (a broken piece of colony reattaches and grows).",
+     "answerSource": "key",
+     "explanation": "Corals reproduce asexually by budding new polyps and by fragmentation, when broken pieces settle and keep growing."
+    },
+    {
+     "id": "q15",
+     "num": "15",
+     "type": "free",
+     "prompt": "What are 2 modes of sexual coral reproduction? What is a major difference between the larvae produced from each of these two sexual reproductive methods?",
+     "points": 6,
+     "topic": "g",
+     "rubric": [
+      {
+       "text": "Broadcast spawning",
+       "pts": 1
+      },
+      {
+       "text": "Brooding",
+       "pts": 1
+      },
+      {
+       "text": "Bonus point: both modes correct",
+       "pts": 1
+      },
+      {
+       "text": "Brooding produces relatively big larvae that already contain zooxanthellae",
+       "pts": 1
+      },
+      {
+       "text": "Broadcast spawning produces larvae that generally take up zooxanthellae shortly after settlement",
+       "pts": 1
+      },
+      {
+       "text": "Bonus point: both parts of the difference correct",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "The two modes are broadcast spawning (eggs and sperm released into the water for external fertilization) and brooding (internal fertilization, larvae develop inside the polyp). Brooded larvae are relatively large and already contain zooxanthellae when released, while broadcast-spawned larvae usually acquire their zooxanthellae from the environment after settling.",
+     "answerSource": "key",
+     "explanation": "Brooding keeps larvae inside the parent long enough to inherit zooxanthellae, whereas spawned larvae must pick them up from the environment."
+    },
+    {
+     "id": "q16",
+     "num": "16",
+     "type": "mc",
+     "prompt": "Most coral species are gonochoric.",
+     "points": 1,
+     "topic": "g",
+     "choices": [
+      "True",
+      "False"
+     ],
+     "answer": 1,
+     "answerSource": "key",
+     "explanation": "Most reef-building corals are hermaphroditic (about 75%). Gonochoric species, with separate male and female colonies, are the minority."
+    },
+    {
+     "id": "q17",
+     "num": "17",
+     "type": "mc",
+     "prompt": "Some beaches turn what color from gametes washed ashore after a night of coral spawning?",
+     "points": 1,
+     "topic": "g",
+     "choices": [
+      "Red",
+      "Orange",
+      "Yellow",
+      "Green",
+      "Blue",
+      "Purple"
+     ],
+     "answer": 0,
+     "answerSource": "key",
+     "explanation": "Coral egg-sperm bundles are often pink to red, and mass spawning slicks can tint beaches and water red."
+    },
+    {
+     "id": "q18",
+     "num": "18",
+     "type": "mc",
+     "prompt": "A harmful algal bloom can look like foam on surfaces of water bodies when viewed from above.",
+     "points": 1,
+     "topic": "f",
+     "choices": [
+      "True",
+      "False"
+     ],
+     "answer": 0,
+     "answerSource": "key",
+     "explanation": "HABs can appear as scum, foam, mats or paint-like streaks on the water's surface."
+    },
+    {
+     "id": "q19",
+     "num": "19",
+     "type": "multi",
+     "prompt": "Which of the following are toxins produced from harmful algal blooms?",
+     "points": 3,
+     "topic": "f",
+     "choices": [
+      "Azaspiracid",
+      "Bufotoxin",
+      "Dioxin",
+      "Domoic acid",
+      "Saxitoxin",
+      "Ricin"
+     ],
+     "answers": [
+      0,
+      3,
+      4
+     ],
+     "answerSource": "key",
+     "explanation": "Azaspiracid, domoic acid (amnesic shellfish poisoning) and saxitoxin (paralytic shellfish poisoning) come from algae. Bufotoxin is from toads, dioxin is industrial, ricin is from castor beans."
+    },
+    {
+     "id": "q20",
+     "num": "20",
+     "type": "mc",
+     "prompt": "Harmful algal blooms are more likely to occur in rapid-moving water than slow-moving water, disregarding the other factors necessary for one to occur.",
+     "points": 1,
+     "topic": "f",
+     "choices": [
+      "True",
+      "False"
+     ],
+     "answer": 1,
+     "answerSource": "key",
+     "explanation": "Blooms favor calm, slow-moving or stagnant water, where cells can stay near the surface and build up."
+    },
+    {
+     "id": "q21",
+     "num": "21",
+     "type": "mc",
+     "prompt": "Dogs are more susceptible than humans to poisoning from a harmful algal bloom.",
+     "points": 1,
+     "topic": "f",
+     "choices": [
+      "True",
+      "False"
+     ],
+     "answer": 0,
+     "answerSource": "key",
+     "explanation": "Dogs swim in and drink bloom water and lick toxins off their fur, and are smaller, so they are poisoned more often and more severely than people."
+    },
+    {
+     "id": "q22",
+     "num": "22",
+     "type": "mc",
+     "prompt": "Which bond prevents per- and polyfluorinated alkyl (PFAS) chemicals from degrading in the environment?",
+     "points": 1,
+     "topic": "f",
+     "choices": [
+      "Carbon-hydrogen",
+      "Carbon-chlorine",
+      "Carbon-carbon",
+      "Carbon-fluorine"
+     ],
+     "answer": 3,
+     "answerSource": "key",
+     "explanation": "The carbon-fluorine bond is one of the strongest single bonds in chemistry, which makes PFAS 'forever chemicals'."
+    },
+    {
+     "id": "q23",
+     "num": "23",
+     "type": "multi",
+     "prompt": "Based on their chemical structure as pictured below, which of the following are categorized as PFAS chemicals?",
+     "points": 4,
+     "topic": "f",
+     "figures": [
+      {
+       "page": 4,
+       "box": [
+        0.11,
+        0.13,
+        0.9,
+        0.51
+       ]
+      }
+     ],
+     "choices": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F"
+     ],
+     "answers": [
+      0,
+      1,
+      2,
+      3
+     ],
+     "answerSource": "key",
+     "explanation": "Structures A-D each contain a fully fluorinated carbon (a -CF₂- or -CF₃ group), which meets the definition of PFAS. E (benzotriazole) and F (maleic acid) contain no fluorine."
+    },
+    {
+     "id": "q24",
+     "num": "24",
+     "type": "mc",
+     "prompt": "PFAS chemicals repel oil and water.",
+     "points": 1,
+     "topic": "f",
+     "choices": [
+      "True",
+      "False"
+     ],
+     "answer": 0,
+     "answerSource": "key",
+     "explanation": "Their fluorinated chains are both hydrophobic and oleophobic, which is why PFAS are used in stain-resistant and non-stick coatings."
+    },
+    {
+     "id": "q25",
+     "num": "25",
+     "type": "mc",
+     "prompt": "PFAS chemicals have relatively short half-lives.",
+     "points": 1,
+     "topic": "f",
+     "choices": [
+      "True",
+      "False"
+     ],
+     "answer": 1,
+     "answerSource": "key",
+     "explanation": "PFAS persist for very long times in the environment and have half-lives of years in the human body (e.g., PFOS about 5 years)."
+    },
+    {
+     "id": "q26",
+     "num": "26",
+     "type": "mc",
+     "prompt": "Most of the \"garbage\" in the five ocean garbage patches consists of what?",
+     "points": 1,
+     "topic": "f",
+     "choices": [
+      "Fishing gear",
+      "Water bottles",
+      "Micro-plastics",
+      "Bags",
+      "Wrappers"
+     ],
+     "answer": 2,
+     "answerSource": "key",
+     "explanation": "By count, garbage patches are mostly tiny microplastic fragments that make the water look like a 'plastic soup' rather than an island of trash."
+    },
+    {
+     "id": "q27",
+     "num": "27",
+     "type": "mc",
+     "prompt": "Based on the diagram below, how has the concentration of waste in the Great Pacific Garbage Patch changed over time?",
+     "points": 1,
+     "topic": "f",
+     "figures": [
+      {
+       "page": 5,
+       "imgs": [
+        "p5i1"
+       ]
+      }
+     ],
+     "choices": [
+      "Decreased",
+      "Remained constant",
+      "Increased"
+     ],
+     "answer": 2,
+     "answerSource": "key",
+     "explanation": "The measured concentration (kg/km²) both within and around the patch rises from 1965-1974 to 2015, roughly exponentially."
+    }
+   ]
+  },
+  {
+   "title": "Reef Organisms",
+   "questions": [
+    {
+     "id": "q28",
+     "num": "28",
+     "type": "short",
+     "prompt": "What is the common name of organism A? (enter exactly as printed in the rules manual, with NO spaces in between words if applicable)",
+     "points": 1,
+     "topic": "h",
+     "context": "Use the image of organism A for questions 28-32.",
+     "figures": [
+      {
+       "page": 5,
+       "imgs": [
+        "p5i2"
+       ]
+      }
+     ],
+     "accept": [
+      "grouper",
+      "groupers",
+      "giant grouper"
+     ],
+     "answerSource": "key",
+     "explanation": "Organism A is a grouper (a giant grouper), with a huge mouth and heavy, mottled body."
+    },
+    {
+     "id": "q29",
+     "num": "29",
+     "type": "short",
+     "prompt": "Most members of organism A are ___________ hermaphrodites.",
+     "points": 1,
+     "topic": "h",
+     "context": "Use the image of organism A for questions 28-32.",
+     "figures": [
+      {
+       "page": 5,
+       "imgs": [
+        "p5i2"
+       ]
+      }
+     ],
+     "accept": [
+      "protogynous",
+      "protogyny"
+     ],
+     "answerSource": "key",
+     "explanation": "Most groupers are protogynous hermaphrodites: they mature as females and some later change into males."
+    },
+    {
+     "id": "q30",
+     "num": "30",
+     "type": "numeric",
+     "prompt": "Members of organism A can grow up to ___ pounds. (enter an integer ONLY)",
+     "points": 1,
+     "topic": "h",
+     "context": "Use the image of organism A for questions 28-32.",
+     "figures": [
+      {
+       "page": 5,
+       "imgs": [
+        "p5i2"
+       ]
+      }
+     ],
+     "value": 800,
+     "tol": 0,
+     "unit": "pounds",
+     "answerSource": "key",
+     "explanation": "The largest groupers (Atlantic goliath and giant grouper) can reach around 800 pounds."
+    },
+    {
+     "id": "q31",
+     "num": "31",
+     "type": "mc",
+     "prompt": "Members of organism A tend to live in groups with a ratio of about 4-14 females to 1 male.",
+     "points": 1,
+     "topic": "h",
+     "context": "Use the image of organism A for questions 28-32.",
+     "figures": [
+      {
+       "page": 5,
+       "imgs": [
+        "p5i2"
+       ]
+      }
+     ],
+     "choices": [
+      "True",
+      "False"
+     ],
+     "answer": 0,
+     "answerSource": "key",
+     "explanation": "Groupers often form harems in which one dominant male lives with several females, about 4-14."
+    },
+    {
+     "id": "q32",
+     "num": "32",
+     "type": "mc",
+     "prompt": "Members of organism A cannot change skin color(s) to blend in with their environment.",
+     "points": 1,
+     "topic": "h",
+     "context": "Use the image of organism A for questions 28-32.",
+     "figures": [
+      {
+       "page": 5,
+       "imgs": [
+        "p5i2"
+       ]
+      }
+     ],
+     "choices": [
+      "True",
+      "False"
+     ],
+     "answer": 1,
+     "answerSource": "key",
+     "explanation": "Groupers can change color and pattern to camouflage themselves while ambushing prey."
+    },
+    {
+     "id": "q33",
+     "num": "33",
+     "type": "mc",
+     "prompt": "What is the common name of organism B?",
+     "points": 1,
+     "topic": "h",
+     "context": "Use the image of organism B for questions 33-39.",
+     "figures": [
+      {
+       "page": 6,
+       "imgs": [
+        "p6i1"
+       ]
+      }
+     ],
+     "choices": [
+      "Banded coral shrimp",
+      "Sponge",
+      "Lobster",
+      "Moray eel"
+     ],
+     "answer": 3,
+     "answerSource": "key",
+     "explanation": "Organism B is a long, snake-like fish with a continuous fin along its back: a moray eel."
+    },
+    {
+     "id": "q34",
+     "num": "34",
+     "type": "numeric",
+     "prompt": "Members of organism B have __ sets of jaws. (enter an integer ONLY)",
+     "points": 1,
+     "topic": "h",
+     "context": "Use the image of organism B for questions 33-39.",
+     "figures": [
+      {
+       "page": 6,
+       "imgs": [
+        "p6i1"
+       ]
+      }
+     ],
+     "value": 2,
+     "tol": 0,
+     "answerSource": "key",
+     "explanation": "Morays have normal oral jaws plus a second set of pharyngeal jaws in the throat."
+    },
+    {
+     "id": "q35",
+     "num": "35",
+     "type": "short",
+     "prompt": "Referring back to the previous question, these specific jaws are called __________ jaws.",
+     "points": 1,
+     "topic": "h",
+     "context": "Use the image of organism B for questions 33-39.",
+     "figures": [
+      {
+       "page": 6,
+       "imgs": [
+        "p6i1"
+       ]
+      }
+     ],
+     "accept": [
+      "pharyngeal"
+     ],
+     "answerSource": "key",
+     "explanation": "The second set, the pharyngeal jaws, shoots forward from the throat to grab prey and pull it into the esophagus."
+    },
+    {
+     "id": "q36",
+     "num": "36",
+     "type": "mc",
+     "prompt": "Most members of organism B are diurnal.",
+     "points": 1,
+     "topic": "h",
+     "context": "Use the image of organism B for questions 33-39.",
+     "figures": [
+      {
+       "page": 6,
+       "imgs": [
+        "p6i1"
+       ]
+      }
+     ],
+     "choices": [
+      "True",
+      "False"
+     ],
+     "answer": 1,
+     "answerSource": "key",
+     "explanation": "Most moray eels are nocturnal, hiding in crevices by day and hunting at night."
+    },
+    {
+     "id": "q37",
+     "num": "37",
+     "type": "free",
+     "prompt": "Members of organism B have one apparent long, single, unbroken structure merging what three fins together?",
+     "points": 4,
+     "topic": "h",
+     "context": "Use the image of organism B for questions 33-39.",
+     "figures": [
+      {
+       "page": 6,
+       "imgs": [
+        "p6i1"
+       ]
+      }
+     ],
+     "rubric": [
+      {
+       "text": "Dorsal fin",
+       "pts": 1
+      },
+      {
+       "text": "Caudal fin",
+       "pts": 1
+      },
+      {
+       "text": "Anal fin",
+       "pts": 1
+      },
+      {
+       "text": "Bonus point: all three fins named correctly",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "The dorsal, caudal and anal fins are merged into one continuous fin.",
+     "answerSource": "key",
+     "explanation": "Morays lack pectoral and pelvic fins; their dorsal, caudal and anal fins form one continuous fin."
+    },
+    {
+     "id": "q38",
+     "num": "38",
+     "type": "mc",
+     "prompt": "Members of organism B have strong night vision.",
+     "points": 1,
+     "topic": "h",
+     "context": "Use the image of organism B for questions 33-39.",
+     "figures": [
+      {
+       "page": 6,
+       "imgs": [
+        "p6i1"
+       ]
+      }
+     ],
+     "choices": [
+      "True",
+      "False"
+     ],
+     "answer": 1,
+     "answerSource": "key",
+     "explanation": "Morays have poor eyesight and rely mainly on their keen sense of smell to hunt."
+    },
+    {
+     "id": "q39",
+     "num": "39",
+     "type": "mc",
+     "prompt": "Members of organism B are currently listed as endangered on the IUCN Red List of Threatened Species.",
+     "points": 1,
+     "topic": "h",
+     "context": "Use the image of organism B for questions 33-39.",
+     "figures": [
+      {
+       "page": 6,
+       "imgs": [
+        "p6i1"
+       ]
+      }
+     ],
+     "choices": [
+      "True",
+      "False"
+     ],
+     "answer": 1,
+     "answerSource": "key",
+     "explanation": "Most moray species are listed as Least Concern."
+    },
+    {
+     "id": "q40",
+     "num": "40",
+     "type": "mc",
+     "prompt": "Organism C is a pencil urchin.",
+     "points": 1,
+     "topic": "h",
+     "context": "Use the image of organism C for questions 40-45.",
+     "figures": [
+      {
+       "page": 6,
+       "imgs": [
+        "p6i2"
+       ]
+      }
+     ],
+     "choices": [
+      "True",
+      "False"
+     ],
+     "answer": 1,
+     "answerSource": "key",
+     "explanation": "Organism C has very long, thin black spines: it is the long-spined sea urchin (Diadema). Pencil urchins have thick, blunt spines."
+    },
+    {
+     "id": "q41",
+     "num": "41",
+     "type": "free",
+     "prompt": "Why are members of organism C vital to the health & survival of coral reefs?",
+     "points": 2,
+     "topic": "h",
+     "context": "Use the image of organism C for questions 40-45.",
+     "figures": [
+      {
+       "page": 6,
+       "imgs": [
+        "p6i2"
+       ]
+      }
+     ],
+     "rubric": [
+      {
+       "text": "They eat algae",
+       "pts": 1
+      },
+      {
+       "text": "This prevents algae from overgrowing the coral reef / prevents algal blooms",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Long-spined sea urchins are major grazers that eat algae, keeping algae from overgrowing and smothering corals.",
+     "answerSource": "key",
+     "explanation": "Diadema grazing keeps reefs coral-dominated; when they died off in the Caribbean, algae took over many reefs."
+    },
+    {
+     "id": "q42",
+     "num": "42",
+     "type": "free",
+     "prompt": "How do members of organism C ensure eggs and sperm are released in the water at the same time to facilitate reproduction?",
+     "points": 2,
+     "topic": "h",
+     "context": "Use the image of organism C for questions 40-45.",
+     "figures": [
+      {
+       "page": 6,
+       "imgs": [
+        "p6i2"
+       ]
+      }
+     ],
+     "rubric": [
+      {
+       "text": "A male or female urchin releases a chemical into the water",
+       "pts": 1
+      },
+      {
+       "text": "Other urchins pick up the chemical signal and release their gametes too",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "One urchin releases a chemical cue (pheromone) with its gametes; nearby urchins sense it and spawn at the same time.",
+     "answerSource": "key",
+     "explanation": "Chemical signaling synchronizes spawning so eggs and sperm meet in the water."
+    },
+    {
+     "id": "q43",
+     "num": "43",
+     "type": "mc",
+     "prompt": "Members of organism C are currently listed as endangered on the IUCN Red List of Threatened Species.",
+     "points": 1,
+     "topic": "h",
+     "context": "Use the image of organism C for questions 40-45.",
+     "figures": [
+      {
+       "page": 6,
+       "imgs": [
+        "p6i2"
+       ]
+      }
+     ],
+     "choices": [
+      "True",
+      "False"
+     ],
+     "answer": 1,
+     "answerSource": "key",
+     "explanation": "The long-spined sea urchin is not listed as endangered by the IUCN."
+    },
+    {
+     "id": "q44",
+     "num": "44",
+     "type": "mc",
+     "prompt": "At one point in history, almost 90% of members of organism C died off.",
+     "points": 1,
+     "topic": "h",
+     "context": "Use the image of organism C for questions 40-45.",
+     "figures": [
+      {
+       "page": 6,
+       "imgs": [
+        "p6i2"
+       ]
+      }
+     ],
+     "choices": [
+      "True",
+      "False"
+     ],
+     "answer": 0,
+     "answerSource": "key",
+     "explanation": "In 1983-84 a disease killed over 90% of Diadema antillarum across the Caribbean."
+    },
+    {
+     "id": "q45",
+     "num": "45",
+     "type": "mc",
+     "prompt": "The spines on members of organism C usually grow up to how many centimeters?",
+     "points": 1,
+     "topic": "h",
+     "context": "Use the image of organism C for questions 40-45.",
+     "figures": [
+      {
+       "page": 6,
+       "imgs": [
+        "p6i2"
+       ]
+      }
+     ],
+     "choices": [
+      "1-3",
+      "4-6",
+      "7-9",
+      "10-12",
+      "13-15",
+      "16-18"
+     ],
+     "answer": 3,
+     "answerSource": "key",
+     "explanation": "Per the key, Diadema spines usually grow to about 10-12 cm (they can be longer in large individuals)."
+    },
+    {
+     "id": "q46",
+     "num": "46",
+     "type": "short",
+     "prompt": "What is the common name of organism D? (enter exactly as printed in the rules manual, with NO spaces in between words if applicable)",
+     "points": 1,
+     "topic": "h",
+     "context": "Use the image of organism D for questions 46-49.",
+     "figures": [
+      {
+       "page": 7,
+       "imgs": [
+        "p7i1"
+       ]
+      }
+     ],
+     "accept": [
+      "triton",
+      "giant triton",
+      "triton's trumpet",
+      "tritons trumpet"
+     ],
+     "answerSource": "key",
+     "explanation": "Organism D is a large spiral marine snail with a trumpet-shaped shell: the triton (Triton's trumpet)."
+    },
+    {
+     "id": "q47",
+     "num": "47",
+     "type": "free",
+     "prompt": "How do members of organism D prepare their prey for consumption?",
+     "points": 2,
+     "topic": "h",
+     "context": "Use the image of organism D for questions 46-49.",
+     "figures": [
+      {
+       "page": 7,
+       "imgs": [
+        "p7i1"
+       ]
+      }
+     ],
+     "rubric": [
+      {
+       "text": "With acidic saliva",
+       "pts": 1
+      },
+      {
+       "text": "Which paralyzes the prey and softens / erodes its limestone skeleton",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "The triton injects or applies acidic saliva that paralyzes its prey and softens and erodes its limestone (calcareous) skeleton, then eats it.",
+     "answerSource": "key",
+     "explanation": "Tritons use acidic, paralyzing saliva, which lets them eat well-armored prey like crown-of-thorns starfish."
+    },
+    {
+     "id": "q48",
+     "num": "48",
+     "type": "multi",
+     "prompt": "Which of the following are preyed on by members of organism D?",
+     "points": 3,
+     "topic": "h",
+     "context": "Use the image of organism D for questions 46-49.",
+     "figures": [
+      {
+       "page": 7,
+       "imgs": [
+        "p7i1"
+       ]
+      }
+     ],
+     "choices": [
+      "Crown of thorns starfish",
+      "Sea cucumbers",
+      "Snappers",
+      "Bumphead parrotfish",
+      "Lobsters"
+     ],
+     "answers": [
+      0,
+      1
+     ],
+     "answerSource": "key",
+     "explanation": "Tritons eat echinoderms such as crown-of-thorns starfish and sea cucumbers. They can't catch fast fish or eat lobsters."
+    },
+    {
+     "id": "q49",
+     "num": "49",
+     "type": "mc",
+     "prompt": "Members of organism D are cold-water predators.",
+     "points": 1,
+     "topic": "h",
+     "context": "Use the image of organism D for questions 46-49.",
+     "figures": [
+      {
+       "page": 7,
+       "imgs": [
+        "p7i1"
+       ]
+      }
+     ],
+     "choices": [
+      "True",
+      "False"
+     ],
+     "answer": 1,
+     "answerSource": "key",
+     "explanation": "Tritons live on warm, tropical Indo-Pacific reefs."
+    },
+    {
+     "id": "q50",
+     "num": "50",
+     "type": "free",
+     "prompt": "For EACH organism from the 2020-2021 Water Quality species list pictured below, identify the organism and its common name (example format: \"M - Lobster\"). If an organism is NOT part of the 2020-2021 Water Quality species list, do NOT name it below, as negative points ARE possible for this question (-1 for each incorrect answer).",
+     "points": 10,
+     "topic": "h",
+     "figures": [
+      {
+       "page": 8,
+       "box": [
+        0.12,
+        0.47,
+        0.9,
+        0.9
+       ]
+      },
+      {
+       "page": 9,
+       "imgs": [
+        "p9i1"
+       ]
+      }
+     ],
+     "rubric": [
+      {
+       "text": "J - butterflyfish",
+       "pts": 1
+      },
+      {
+       "text": "K - butterflyfish",
+       "pts": 1
+      },
+      {
+       "text": "L - butterflyfish",
+       "pts": 1
+      },
+      {
+       "text": "O - parrotfish",
+       "pts": 1
+      },
+      {
+       "text": "Q - parrotfish",
+       "pts": 1
+      },
+      {
+       "text": "R - sweetlips",
+       "pts": 1
+      },
+      {
+       "text": "Bonus: all correct with no organisms wrongly named (M, N, P and S left blank; -1 for each wrong name)",
+       "pts": 4
+      }
+     ],
+     "modelAnswer": "J - butterflyfish, K - butterflyfish, L - butterflyfish, O - parrotfish, Q - parrotfish, R - sweetlips. M (a tang), N (yellow tang), P (tuna) and S (rockfish) are not on the list and should be left blank.",
+     "answerSource": "key",
+     "explanation": "Butterflyfish are deep-bodied and disk-shaped with a small pointed snout, parrotfish have beak-like fused teeth, and sweetlips have thick lips and bold stripes."
+    }
+   ]
+  },
+  {
+   "title": "Water Monitoring",
+   "questions": [
+    {
+     "id": "q51",
+     "num": "51",
+     "type": "mc",
+     "prompt": "Temperature has the smallest impact of all analytes on the concentration of dissolved oxygen in a sample of water.",
+     "points": 1,
+     "topic": "i",
+     "choices": [
+      "True",
+      "False"
+     ],
+     "answer": 1,
+     "answerSource": "key",
+     "explanation": "Temperature is one of the biggest controls on DO: colder water holds much more oxygen than warm water."
+    },
+    {
+     "id": "q52",
+     "num": "52",
+     "type": "multi",
+     "prompt": "Which of the following have a DIRECT relationship with each other?",
+     "points": 5,
+     "topic": "i",
+     "choices": [
+      "Temperature & phosphates",
+      "Temperature & nitrates",
+      "Temperature & total dissolved solids",
+      "Temperature & biological oxygen demand",
+      "Temperature & dissolved oxygen",
+      "Temperature & fecal coliform"
+     ],
+     "answers": [
+      0,
+      1,
+      2,
+      3,
+      5
+     ],
+     "answerSource": "key",
+     "explanation": "Per the key, everything listed except dissolved oxygen rises with temperature: warm water speeds decomposition and microbial growth and dissolves more solids. DO decreases as temperature rises (inverse)."
+    },
+    {
+     "id": "q53",
+     "num": "53",
+     "type": "mc",
+     "prompt": "Temperature and turbidity have an INVERSE relationship with each other.",
+     "points": 1,
+     "topic": "i",
+     "choices": [
+      "True",
+      "False"
+     ],
+     "answer": 1,
+     "answerSource": "key",
+     "explanation": "Turbid water absorbs more sunlight and warms up, so turbidity and temperature tend to rise together (direct)."
+    },
+    {
+     "id": "q54",
+     "num": "54",
+     "type": "mc",
+     "prompt": "Temperature and pH have an INVERSE relationship with each other.",
+     "points": 1,
+     "topic": "i",
+     "choices": [
+      "True",
+      "False"
+     ],
+     "answer": 0,
+     "answerSource": "key",
+     "explanation": "As water warms, it ionizes more, so its neutral pH and measured pH drop: temperature and pH are inversely related."
+    },
+    {
+     "id": "q55",
+     "num": "55",
+     "type": "mc",
+     "prompt": "Sediment is the largest point source pollutant in the United States.",
+     "points": 1,
+     "topic": "i",
+     "choices": [
+      "True",
+      "False"
+     ],
+     "answer": 1,
+     "answerSource": "key",
+     "explanation": "Sediment is a leading pollutant of US waters, but it is a nonpoint source pollutant (runoff from fields, construction, streambanks)."
+    },
+    {
+     "id": "q56",
+     "num": "56",
+     "type": "mc",
+     "prompt": "A conductivity test is the most accurate test to determine the level of total dissolved solids (TDS) in a sample of water.",
+     "points": 1,
+     "topic": "i",
+     "choices": [
+      "True",
+      "False"
+     ],
+     "answer": 1,
+     "answerSource": "corrected",
+     "explanation": "Corrected: the key said True. Conductivity is a quick estimate of TDS using a conversion factor. The most accurate method is gravimetric: filter, evaporate a measured volume and weigh the residue."
+    },
+    {
+     "id": "q57",
+     "num": "57",
+     "type": "mc",
+     "prompt": "If the Secchi depth measured is 3 meters, the range of approximate depth that light can penetrate into the body of water is also 3 meters.",
+     "points": 1,
+     "topic": "i",
+     "choices": [
+      "True",
+      "False"
+     ],
+     "answer": 1,
+     "answerSource": "key",
+     "explanation": "Light penetrates deeper than the Secchi depth. The photic zone is usually estimated at about 2-3 times the Secchi depth."
+    },
+    {
+     "id": "q58",
+     "num": "58",
+     "type": "mc",
+     "prompt": "The scattering light method of detecting turbidity is used for samples of water with an apparent high turbidity.",
+     "points": 1,
+     "topic": "i",
+     "choices": [
+      "True",
+      "False"
+     ],
+     "answer": 1,
+     "answerSource": "key",
+     "explanation": "Nephelometry (measuring scattered light) is most sensitive for low turbidity. Very turbid samples are measured by attenuation (transmitted light) or diluted."
+    },
+    {
+     "id": "q59",
+     "num": "59",
+     "type": "free",
+     "prompt": "What is/are the difference(s) between the membrane filtration method and multiple-tube fermentation methods of testing for fecal coliform bacteria?",
+     "points": 10,
+     "topic": "i",
+     "rubric": [
+      {
+       "text": "Membrane filtration: sample portions filtered through standard filters (set diameter and pore size)",
+       "pts": 1
+      },
+      {
+       "text": "Filter placed on a selective nutrient medium in a petri plate",
+       "pts": 1
+      },
+      {
+       "text": "Plates incubated at a specified temperature for a specified time",
+       "pts": 1
+      },
+      {
+       "text": "Colonies grown on the filter are counted (method varies by bacteria type)",
+       "pts": 1
+      },
+      {
+       "text": "Multiple-tube fermentation: set quantities of sample added to tubes of nutrient broth",
+       "pts": 1
+      },
+      {
+       "text": "Tubes incubated at a specified temperature for a specified time",
+       "pts": 1
+      },
+      {
+       "text": "Tubes checked for gas and/or turbidity produced by the bacteria",
+       "pts": 1
+      },
+      {
+       "text": "Presence/absence of gas in the tubes used to calculate the Most Probable Number (MPN)",
+       "pts": 1
+      },
+      {
+       "text": "Bonus: detailed, valid description of both methods",
+       "pts": 2
+      }
+     ],
+     "modelAnswer": "Membrane filtration: several different-sized portions of sample are filtered through filters of standard diameter and pore size; each filter is placed on a selective nutrient medium in a petri plate, incubated at a set temperature for a set time, and the colonies that grow on the filter are counted directly. Multiple-tube fermentation: set quantities of sample are added to tubes of nutrient broth, incubated at a set temperature for a set time, and checked for gas and/or turbidity produced by the bacteria; the pattern of positive tubes is used to calculate a statistical estimate called the Most Probable Number (MPN).",
+     "answerSource": "key",
+     "explanation": "Membrane filtration gives a direct colony count, while multiple-tube fermentation gives a statistical estimate (MPN) from positive/negative tubes."
+    },
+    {
+     "id": "q60",
+     "num": "60",
+     "type": "numeric",
+     "prompt": "An aragonite saturation level greater than __ indicates supersaturation. (enter an integer ONLY)",
+     "points": 1,
+     "topic": "i",
+     "value": 1,
+     "tol": 0,
+     "answerSource": "key",
+     "explanation": "The aragonite saturation state Ω is the ion product divided by the solubility product. Ω > 1 means supersaturated (aragonite tends to form); Ω < 1 means undersaturated (it tends to dissolve)."
+    },
+    {
+     "id": "q61",
+     "num": "61",
+     "type": "free",
+     "prompt": "Based on the diagram below, what is the relationship between carbon dioxide levels and aragonite saturation levels? Explain why.",
+     "points": 5,
+     "topic": "c",
+     "figures": [
+      {
+       "page": 10,
+       "imgs": [
+        "p10i1"
+       ]
+      }
+     ],
+     "rubric": [
+      {
+       "text": "Inverse relationship",
+       "pts": 1
+      },
+      {
+       "text": "Adding CO₂ to surface seawater increases its acidity",
+       "pts": 1
+      },
+      {
+       "text": "Higher acidity means relatively less carbonate ion (CO₃²⁻) in seawater",
+       "pts": 1
+      },
+      {
+       "text": "So Ω decreases: the saturation state with respect to aragonite drops",
+       "pts": 1
+      },
+      {
+       "text": "Bonus: all four points earned",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "They are inversely related: as atmospheric CO₂ rises, aragonite saturation falls. CO₂ dissolving in seawater forms carbonic acid and increases acidity; the extra H⁺ combines with carbonate ions to form bicarbonate, so there is less CO₃²⁻ available, and the saturation state Ω for aragonite decreases.",
+     "answerSource": "key",
+     "explanation": "More CO₂ means more acid, which uses up carbonate ions and lowers aragonite saturation."
+    },
+    {
+     "id": "q62",
+     "num": "62",
+     "type": "short",
+     "prompt": "A ___________ measures the concentration of salt in a solution.",
+     "points": 1,
+     "topic": "j",
+     "accept": [
+      "salinometer",
+      "salinity meter",
+      "salimeter",
+      "salinometers"
+     ],
+     "answerSource": "key",
+     "explanation": "A salinometer measures salinity, usually through electrical conductivity."
+    },
+    {
+     "id": "q63",
+     "num": "63",
+     "type": "short",
+     "prompt": "A __________ measures the specific gravity of a sample of water.",
+     "points": 1,
+     "topic": "j",
+     "accept": [
+      "hydrometer",
+      "hydrometers"
+     ],
+     "answerSource": "key",
+     "explanation": "A hydrometer floats at a depth that depends on the liquid's density, giving its specific gravity."
+    },
+    {
+     "id": "q64",
+     "num": "64",
+     "type": "mc",
+     "prompt": "The standard oxidation/incubation test period for biological oxygen demand (BOD) is 5 days at 20 degrees Celsius (°C).",
+     "points": 1,
+     "topic": "i",
+     "choices": [
+      "True",
+      "False"
+     ],
+     "answer": 0,
+     "answerSource": "key",
+     "explanation": "The standard BOD₅ test incubates the sample in the dark for 5 days at 20 °C."
+    },
+    {
+     "id": "q65",
+     "num": "65",
+     "type": "mc",
+     "prompt": "If a sample of water is NOT diluted, its biological oxygen demand (BOD) can be calculated by subtracting its initial dissolved oxygen (DO) level from its final DO level.",
+     "points": 1,
+     "topic": "i",
+     "choices": [
+      "True",
+      "False"
+     ],
+     "answer": 1,
+     "answerSource": "corrected",
+     "explanation": "Corrected: the key said True. For an undiluted sample, BOD = initial DO − final DO, which is subtracting the final DO from the initial DO. Doing it as worded (final − initial) gives a negative number. The test writer probably meant the right formula, so know it either way."
+    },
+    {
+     "id": "q66",
+     "num": "66",
+     "type": "short",
+     "prompt": "To ensure proper biological activity during a BOD test, a sample of water must not contain any ________. (enter the full name of ONE element from the periodic table)",
+     "points": 1,
+     "topic": "i",
+     "accept": [
+      "chlorine"
+     ],
+     "answerSource": "key",
+     "explanation": "Residual chlorine kills the microbes that consume oxygen during the BOD test, so it must be removed (dechlorinated) first."
+    },
+    {
+     "id": "q67",
+     "num": "67",
+     "type": "mc",
+     "prompt": "Limestone is a source of natural alkalinity.",
+     "points": 1,
+     "topic": "c",
+     "choices": [
+      "True",
+      "False"
+     ],
+     "answer": 0,
+     "answerSource": "key",
+     "explanation": "Limestone (CaCO₃) dissolves to release carbonate and bicarbonate, which buffer water and give it alkalinity."
+    },
+    {
+     "id": "q68",
+     "num": "68",
+     "type": "mc",
+     "prompt": "The hardness of a sample of water depends on the level(s) of which of the following elements in the sample?",
+     "points": 1,
+     "topic": "i",
+     "choices": [
+      "Calcium",
+      "Magnesium",
+      "Both A & B",
+      "Neither A & B"
+     ],
+     "answer": 2,
+     "answerSource": "key",
+     "explanation": "Water hardness is mainly the total concentration of dissolved calcium and magnesium ions."
+    },
+    {
+     "id": "q69",
+     "num": "69",
+     "type": "mc",
+     "prompt": "On average, Utah has \"harder\" water than Alabama.",
+     "points": 1,
+     "topic": "i",
+     "choices": [
+      "True",
+      "False"
+     ],
+     "answer": 0,
+     "answerSource": "key",
+     "explanation": "Utah's water runs through limestone and other mineral-rich rock and is among the hardest in the US, while Alabama's is mostly soft."
+    }
+   ]
+  }
+ ]
+}

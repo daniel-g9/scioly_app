@@ -1,0 +1,2125 @@
+{
+ "id": "soaps21",
+ "title": "SOAPS Invitational 2021",
+ "tournament": "Science Olympiad at Penn State (SOAPS) Invitational",
+ "year": 2021,
+ "division": "C",
+ "timeLimit": 50,
+ "officialKey": true,
+ "notes": "Answers are from the official SOAPS key (marked in red). The key's answer to #48 (pencil urchin symmetry) was corrected. Numbers follow the test's automatic numbering, so the original's references to 'questions 58 and 59' and 'question 64' are #59-60 and #65 here.",
+ "skipped": [
+  {
+   "num": "-",
+   "reason": "team name, participant names and score fields"
+  }
+ ],
+ "sections": [
+  {
+   "title": "Part I: Marine and Estuary Ecology",
+   "questions": [
+    {
+     "id": "q1a",
+     "num": "1a",
+     "type": "mc",
+     "prompt": "Match the species to the survival curve that best describes it (curves A, B and C may be used more than once or not at all): Microalgae",
+     "points": 1,
+     "topic": "e",
+     "answerSource": "key",
+     "choices": [
+      "A",
+      "B",
+      "C"
+     ],
+     "answer": 0,
+     "context": "Survivorship curves (log scale): A = steep early drop (high early mortality), B = straight diagonal line (constant mortality), C = flat then sharp late drop (low mortality until old age).",
+     "figures": [
+      {
+       "media": "image3.jpg"
+      }
+     ],
+     "explanation": "Microalgae are r-selected: huge numbers of offspring with very high early mortality (Type III, curve A)."
+    },
+    {
+     "id": "q1b",
+     "num": "1b",
+     "type": "mc",
+     "prompt": "Match the species to the survival curve that best describes it (curves A, B and C may be used more than once or not at all): Cichlids",
+     "points": 1,
+     "topic": "e",
+     "answerSource": "key",
+     "choices": [
+      "A",
+      "B",
+      "C"
+     ],
+     "answer": 2,
+     "context": "Survivorship curves (log scale): A = steep early drop (high early mortality), B = straight diagonal line (constant mortality), C = flat then sharp late drop (low mortality until old age).",
+     "figures": [
+      {
+       "media": "image3.jpg"
+      }
+     ],
+     "explanation": "Cichlids guard their eggs and young, so most survive to adulthood: a Type I curve (C). The key lists them as K-selected."
+    },
+    {
+     "id": "q1c",
+     "num": "1c",
+     "type": "mc",
+     "prompt": "Match the species to the survival curve that best describes it (curves A, B and C may be used more than once or not at all): Blue whale",
+     "points": 1,
+     "topic": "e",
+     "answerSource": "key",
+     "choices": [
+      "A",
+      "B",
+      "C"
+     ],
+     "answer": 2,
+     "context": "Survivorship curves (log scale): A = steep early drop (high early mortality), B = straight diagonal line (constant mortality), C = flat then sharp late drop (low mortality until old age).",
+     "figures": [
+      {
+       "media": "image3.jpg"
+      }
+     ],
+     "explanation": "Blue whales have few offspring with heavy parental investment and low mortality until old age: Type I (C)."
+    },
+    {
+     "id": "q1d",
+     "num": "1d",
+     "type": "mc",
+     "prompt": "Match the species to the survival curve that best describes it (curves A, B and C may be used more than once or not at all): Salmon",
+     "points": 1,
+     "topic": "e",
+     "answerSource": "key",
+     "choices": [
+      "A",
+      "B",
+      "C"
+     ],
+     "answer": 0,
+     "context": "Survivorship curves (log scale): A = steep early drop (high early mortality), B = straight diagonal line (constant mortality), C = flat then sharp late drop (low mortality until old age).",
+     "figures": [
+      {
+       "media": "image3.jpg"
+      }
+     ],
+     "explanation": "Salmon release thousands of eggs with no parental care; most die young: Type III (A)."
+    },
+    {
+     "id": "q2",
+     "num": "2",
+     "type": "mc",
+     "prompt": "In selection theory, species that follow r-selection have offspring that develop _________ independence and species that follow K-selection have offspring with a _________ ability to learn.",
+     "points": 1,
+     "topic": "e",
+     "answerSource": "key",
+     "choices": [
+      "early, low",
+      "late, low",
+      "early, moderate",
+      "late, moderate",
+      "early, high",
+      "late, high"
+     ],
+     "answer": 4,
+     "explanation": "r-selected offspring must fend for themselves almost immediately (early independence), while K-selected offspring have long parental care and a high capacity for learning."
+    },
+    {
+     "id": "q3",
+     "num": "3",
+     "type": "mc",
+     "prompt": "In August and October of 2020, a harmful algal bloom occurred in Lake Erie, but it was less severe than the 2019 HAB. Which of the following do scientists say may have contributed to the lower severity of the HAB in 2020?",
+     "points": 1,
+     "topic": "f",
+     "answerSource": "key",
+     "choices": [
+      "High winds in September",
+      "Decreased rainfall in the spring",
+      "Lower TBP levels in the Maumee River",
+      "Both b and c are correct",
+      "a, b, and c are all correct",
+      "None of the above"
+     ],
+     "answer": 4,
+     "explanation": "Less spring rain meant less total bioavailable phosphorus (TBP) washed down the Maumee River, and September winds mixed the lake and broke up the bloom; all three were cited."
+    },
+    {
+     "id": "q4",
+     "num": "4",
+     "type": "numeric",
+     "prompt": "Water from the ocean that evaporates during the water cycle has a large effect on Earth's climate. This water vapor is responsible for raising the temperature of greenhouse warming by how many degrees Celsius?",
+     "points": 1,
+     "topic": "b",
+     "answerSource": "key",
+     "value": 23,
+     "tol": 1,
+     "unit": "°C",
+     "explanation": "Water vapor is the most important greenhouse gas; the key's figure is that it accounts for about 23 °C of natural greenhouse warming."
+    },
+    {
+     "id": "q5",
+     "num": "5",
+     "type": "short",
+     "prompt": "Where is the largest dead zone in the United States located?",
+     "points": 1,
+     "topic": "f",
+     "answerSource": "key",
+     "accept": [
+      "Gulf of Mexico",
+      "northern Gulf of Mexico",
+      "the Gulf",
+      "Gulf"
+     ],
+     "explanation": "Nutrient runoff from the Mississippi River watershed fuels algal blooms whose decomposition creates a large hypoxic dead zone in the northern Gulf of Mexico every summer."
+    },
+    {
+     "id": "q6",
+     "num": "6",
+     "type": "mc",
+     "prompt": "Which of the following cycles is the slowest at cycling nutrients?",
+     "points": 1,
+     "topic": "b",
+     "answerSource": "key",
+     "choices": [
+      "Carbon",
+      "Nitrogen",
+      "Sulfur",
+      "Phosphorus",
+      "a and d take about the same amount of time to complete a cycle",
+      "c and d take about the same amount of time to complete a cycle"
+     ],
+     "answer": 3,
+     "explanation": "Phosphorus has no significant gas phase, so it moves mainly through slow rock weathering and sediment uplift, making it the slowest cycle."
+    },
+    {
+     "id": "q7a",
+     "num": "7a",
+     "type": "mc",
+     "prompt": "Label each step of the water cycle shown in the figure. What process is labeled A?",
+     "points": 1,
+     "topic": "b",
+     "answerSource": "key",
+     "choices": [
+      "Transportation",
+      "Condensation",
+      "Evaporation",
+      "Precipitation",
+      "Sublimation",
+      "Surface flow",
+      "Percolation",
+      "Infiltration",
+      "Snow melt runoff",
+      "Plant uptake",
+      "Groundwater flow",
+      "Transpiration"
+     ],
+     "answer": 0,
+     "figures": [
+      {
+       "media": "image2.jpg"
+      }
+     ],
+     "explanation": "Arrows moving the clouds sideways show transportation (advection) of water vapor by wind."
+    },
+    {
+     "id": "q7b",
+     "num": "7b",
+     "type": "mc",
+     "prompt": "Label each step of the water cycle shown in the figure. What process is labeled B?",
+     "points": 1,
+     "topic": "b",
+     "answerSource": "key",
+     "choices": [
+      "Transportation",
+      "Condensation",
+      "Evaporation",
+      "Precipitation",
+      "Sublimation",
+      "Surface flow",
+      "Percolation",
+      "Infiltration",
+      "Snow melt runoff",
+      "Plant uptake",
+      "Groundwater flow",
+      "Transpiration"
+     ],
+     "answer": 1,
+     "figures": [
+      {
+       "media": "image2.jpg"
+      }
+     ],
+     "explanation": "Small clouds forming from rising vapor show condensation."
+    },
+    {
+     "id": "q7c",
+     "num": "7c",
+     "type": "mc",
+     "prompt": "Label each step of the water cycle shown in the figure. What process is labeled C?",
+     "points": 1,
+     "topic": "b",
+     "answerSource": "key",
+     "choices": [
+      "Transportation",
+      "Condensation",
+      "Evaporation",
+      "Precipitation",
+      "Sublimation",
+      "Surface flow",
+      "Percolation",
+      "Infiltration",
+      "Snow melt runoff",
+      "Plant uptake",
+      "Groundwater flow",
+      "Transpiration"
+     ],
+     "answer": 2,
+     "figures": [
+      {
+       "media": "image2.jpg"
+      }
+     ],
+     "explanation": "Wavy arrows rising from the ocean and lake surfaces show evaporation."
+    },
+    {
+     "id": "q7d",
+     "num": "7d",
+     "type": "mc",
+     "prompt": "Label each step of the water cycle shown in the figure. What process is labeled D?",
+     "points": 1,
+     "topic": "b",
+     "answerSource": "key",
+     "choices": [
+      "Transportation",
+      "Condensation",
+      "Evaporation",
+      "Precipitation",
+      "Sublimation",
+      "Surface flow",
+      "Percolation",
+      "Infiltration",
+      "Snow melt runoff",
+      "Plant uptake",
+      "Groundwater flow",
+      "Transpiration"
+     ],
+     "answer": 3,
+     "figures": [
+      {
+       "media": "image2.jpg"
+      }
+     ],
+     "explanation": "Rain and snow falling from clouds is precipitation."
+    },
+    {
+     "id": "q7e",
+     "num": "7e",
+     "type": "mc",
+     "prompt": "Label each step of the water cycle shown in the figure. What process is labeled E?",
+     "points": 1,
+     "topic": "b",
+     "answerSource": "key",
+     "choices": [
+      "Transportation",
+      "Condensation",
+      "Evaporation",
+      "Precipitation",
+      "Sublimation",
+      "Surface flow",
+      "Percolation",
+      "Infiltration",
+      "Snow melt runoff",
+      "Plant uptake",
+      "Groundwater flow",
+      "Transpiration"
+     ],
+     "answer": 4,
+     "figures": [
+      {
+       "media": "image2.jpg"
+      }
+     ],
+     "explanation": "The key labels E as sublimation (water passing directly from solid ice/snow to vapor)."
+    },
+    {
+     "id": "q7f",
+     "num": "7f",
+     "type": "mc",
+     "prompt": "Label each step of the water cycle shown in the figure. What process is labeled F?",
+     "points": 1,
+     "topic": "b",
+     "answerSource": "key",
+     "choices": [
+      "Transportation",
+      "Condensation",
+      "Evaporation",
+      "Precipitation",
+      "Sublimation",
+      "Surface flow",
+      "Percolation",
+      "Infiltration",
+      "Snow melt runoff",
+      "Plant uptake",
+      "Groundwater flow",
+      "Transpiration"
+     ],
+     "answer": 5,
+     "figures": [
+      {
+       "media": "image2.jpg"
+      }
+     ],
+     "explanation": "Water flowing over the land surface into the sea or lake is surface flow (runoff)."
+    },
+    {
+     "id": "q7g",
+     "num": "7g",
+     "type": "mc",
+     "prompt": "Label each step of the water cycle shown in the figure. What process is labeled G?",
+     "points": 1,
+     "topic": "b",
+     "answerSource": "key",
+     "choices": [
+      "Transportation",
+      "Condensation",
+      "Evaporation",
+      "Precipitation",
+      "Sublimation",
+      "Surface flow",
+      "Percolation",
+      "Infiltration",
+      "Snow melt runoff",
+      "Plant uptake",
+      "Groundwater flow",
+      "Transpiration"
+     ],
+     "answer": 6,
+     "figures": [
+      {
+       "media": "image2.jpg"
+      }
+     ],
+     "explanation": "Water moving deeper through soil and rock toward the groundwater is percolation."
+    },
+    {
+     "id": "q7h",
+     "num": "7h",
+     "type": "mc",
+     "prompt": "Label each step of the water cycle shown in the figure. What process is labeled H?",
+     "points": 1,
+     "topic": "b",
+     "answerSource": "key",
+     "choices": [
+      "Transportation",
+      "Condensation",
+      "Evaporation",
+      "Precipitation",
+      "Sublimation",
+      "Surface flow",
+      "Percolation",
+      "Infiltration",
+      "Snow melt runoff",
+      "Plant uptake",
+      "Groundwater flow",
+      "Transpiration"
+     ],
+     "answer": 7,
+     "figures": [
+      {
+       "media": "image2.jpg"
+      }
+     ],
+     "explanation": "Water soaking into the ground surface is infiltration."
+    },
+    {
+     "id": "q7i",
+     "num": "7i",
+     "type": "mc",
+     "prompt": "Label each step of the water cycle shown in the figure. What process is labeled I?",
+     "points": 1,
+     "topic": "b",
+     "answerSource": "key",
+     "choices": [
+      "Transportation",
+      "Condensation",
+      "Evaporation",
+      "Precipitation",
+      "Sublimation",
+      "Surface flow",
+      "Percolation",
+      "Infiltration",
+      "Snow melt runoff",
+      "Plant uptake",
+      "Groundwater flow",
+      "Transpiration"
+     ],
+     "answer": 8,
+     "figures": [
+      {
+       "media": "image2.jpg"
+      }
+     ],
+     "explanation": "Meltwater flowing down the mountain from the snowpack is snow melt runoff."
+    },
+    {
+     "id": "q7j",
+     "num": "7j",
+     "type": "mc",
+     "prompt": "Label each step of the water cycle shown in the figure. What process is labeled J?",
+     "points": 1,
+     "topic": "b",
+     "answerSource": "key",
+     "choices": [
+      "Transportation",
+      "Condensation",
+      "Evaporation",
+      "Precipitation",
+      "Sublimation",
+      "Surface flow",
+      "Percolation",
+      "Infiltration",
+      "Snow melt runoff",
+      "Plant uptake",
+      "Groundwater flow",
+      "Transpiration"
+     ],
+     "answer": 9,
+     "figures": [
+      {
+       "media": "image2.jpg"
+      }
+     ],
+     "explanation": "The arrow pointing up into the tree's roots is plant uptake."
+    },
+    {
+     "id": "q7k",
+     "num": "7k",
+     "type": "mc",
+     "prompt": "Label each step of the water cycle shown in the figure. What process is labeled K?",
+     "points": 1,
+     "topic": "b",
+     "answerSource": "key",
+     "choices": [
+      "Transportation",
+      "Condensation",
+      "Evaporation",
+      "Precipitation",
+      "Sublimation",
+      "Surface flow",
+      "Percolation",
+      "Infiltration",
+      "Snow melt runoff",
+      "Plant uptake",
+      "Groundwater flow",
+      "Transpiration"
+     ],
+     "answer": 10,
+     "figures": [
+      {
+       "media": "image2.jpg"
+      }
+     ],
+     "explanation": "The arrow moving water underground toward the ocean is groundwater flow."
+    },
+    {
+     "id": "q7l",
+     "num": "7l",
+     "type": "mc",
+     "prompt": "Label each step of the water cycle shown in the figure. What process is labeled L?",
+     "points": 1,
+     "topic": "b",
+     "answerSource": "key",
+     "choices": [
+      "Transportation",
+      "Condensation",
+      "Evaporation",
+      "Precipitation",
+      "Sublimation",
+      "Surface flow",
+      "Percolation",
+      "Infiltration",
+      "Snow melt runoff",
+      "Plant uptake",
+      "Groundwater flow",
+      "Transpiration"
+     ],
+     "answer": 11,
+     "figures": [
+      {
+       "media": "image2.jpg"
+      }
+     ],
+     "explanation": "Wavy arrows rising from the tree's leaves are transpiration."
+    },
+    {
+     "id": "q8",
+     "num": "8",
+     "type": "mc",
+     "prompt": "In the water cycle, where does water have the longest residence time among the locations listed below?",
+     "points": 1,
+     "topic": "b",
+     "answerSource": "key",
+     "choices": [
+      "Oceans",
+      "Swamps",
+      "Atmospheric",
+      "Rivers",
+      "Biospheric"
+     ],
+     "answer": 0,
+     "explanation": "Water stays in the ocean for thousands of years on average, compared with days in the atmosphere and weeks to months in rivers."
+    },
+    {
+     "id": "q9",
+     "num": "9",
+     "type": "free",
+     "prompt": "What is the process in the nitrogen cycle called where atmospheric nitrogen is converted to a biologically usable form? Provide an example of a species that would be responsible for this step in an estuary.",
+     "points": 2,
+     "topic": "b",
+     "answerSource": "key",
+     "rubric": [
+      {
+       "text": "Names nitrogen fixation",
+       "pts": 1
+      },
+      {
+       "text": "Gives an example such as cyanobacteria, heterotrophic or autotrophic bacteria, aquatic plants, or green algae",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Nitrogen fixation. In an estuary, cyanobacteria (blue-green algae) fix N₂ into ammonia.",
+     "explanation": "Nitrogen fixation turns N₂ gas into ammonia that organisms can use; in aquatic systems cyanobacteria are the main fixers."
+    },
+    {
+     "id": "q10",
+     "num": "10",
+     "type": "mc",
+     "prompt": "Which of the following statements about coagulation is correct?",
+     "points": 1,
+     "topic": "d",
+     "answerSource": "key",
+     "choices": [
+      "Metallic salts are often used as coagulants",
+      "The negative charges of particles are neutralized",
+      "Coagulants can only be inorganic substances",
+      "All of the above are correct",
+      "a and b are correct",
+      "None of the above"
+     ],
+     "answer": 4,
+     "explanation": "Coagulants such as alum and ferric salts neutralize the negative charges on suspended particles so they can clump; organic polymer coagulants also exist, so c is false."
+    },
+    {
+     "id": "q11",
+     "num": "11",
+     "type": "mc",
+     "prompt": "Which of the following statements about flocculation is correct?",
+     "points": 1,
+     "topic": "d",
+     "answerSource": "key",
+     "choices": [
+      "In potable water treatment flocculation is the step before coagulation",
+      "Flocculants can be in solid or liquid forms, but not emulsion forms",
+      "Cationic polymer emulsions are not used as flocculants because they are ineffective at forming large clumps of suspended particles",
+      "a and c are correct",
+      "b and c are correct",
+      "None of the above"
+     ],
+     "answer": 5,
+     "explanation": "Flocculation comes after coagulation, flocculants come as solids, liquids and emulsions, and cationic polymer emulsions are common flocculants, so every statement is false."
+    },
+    {
+     "id": "q12",
+     "num": "12",
+     "type": "mc",
+     "prompt": "Energy moving through a food chain:",
+     "points": 1,
+     "topic": "e",
+     "answerSource": "key",
+     "choices": [
+      "Is able to be recycled",
+      "Is lost by about 90% between trophic levels",
+      "Influences the number of organisms in successive trophic levels",
+      "a and c are correct",
+      "b and c are correct",
+      "None of the above"
+     ],
+     "answer": 4,
+     "explanation": "Energy flows one way (it is not recycled); about 90% is lost as heat at each step, which limits how many organisms each higher level can support."
+    },
+    {
+     "id": "q13",
+     "num": "13",
+     "type": "short",
+     "prompt": "If overfishing (of the piscivores) occurs, which type(s) of species will increase in abundance?",
+     "points": 1,
+     "topic": "e",
+     "answerSource": "key",
+     "accept": [
+      "planktivores and phytoplankton",
+      "phytoplankton and planktivores",
+      "planktivores, phytoplankton"
+     ],
+     "context": "Simple food chain: Phytoplankton → Zooplankton → Planktivores → Piscivores",
+     "explanation": "Removing piscivores releases planktivores from predation; more planktivores eat more zooplankton, so phytoplankton (released from grazing) also increase: a trophic cascade."
+    },
+    {
+     "id": "q14",
+     "num": "14",
+     "type": "mc",
+     "prompt": "If a food web becomes top-heavy, what effect will this have on the organisms at the top of the food web?",
+     "points": 1,
+     "topic": "e",
+     "answerSource": "key",
+     "choices": [
+      "They can become growth-stunted",
+      "They will start to consume organisms further down in the food web not consumed previously",
+      "They can completely die out",
+      "All of the above",
+      "a and c are correct",
+      "b and c are correct"
+     ],
+     "answer": 4,
+     "explanation": "Too many top consumers for the available prey leads to food shortage, so predators can become stunted or the population can crash."
+    },
+    {
+     "id": "q15",
+     "num": "15",
+     "type": "short",
+     "prompt": "What type of interaction occurs when one group of organisms indirectly affects another group by feeding on animals that eat them?",
+     "points": 1,
+     "topic": "e",
+     "answerSource": "key",
+     "accept": [
+      "cascade interaction",
+      "trophic cascade",
+      "cascade",
+      "cascading interaction",
+      "trophic cascade interaction"
+     ],
+     "explanation": "A predator that eats a herbivore indirectly benefits the herbivore's food: a (trophic) cascade interaction."
+    },
+    {
+     "id": "q16",
+     "num": "16",
+     "type": "free",
+     "prompt": "What condition is common in salt marshes? Explain why.",
+     "points": 2,
+     "topic": "a",
+     "answerSource": "key",
+     "rubric": [
+      {
+       "text": "Hypoxia (low dissolved oxygen)",
+       "pts": 1
+      },
+      {
+       "text": "Explains that frequent tidal flooding plus lots of decomposing plant material uses up oxygen",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Hypoxia. Salt marshes are frequently submerged by the tides and contain a lot of decomposing plant material; decomposers use up the dissolved oxygen.",
+     "explanation": "Decomposition of abundant marsh plant matter consumes oxygen in the waterlogged sediments and water, leaving them hypoxic."
+    },
+    {
+     "id": "q17",
+     "num": "17",
+     "type": "mc",
+     "prompt": "Which of the following statements about salt marshes is true?",
+     "points": 1,
+     "topic": "a",
+     "answerSource": "key",
+     "choices": [
+      "They protect shorelines from erosion",
+      "They reduce flooding and filter runoff",
+      "Salt marshes occur more frequently in mid to high latitudes",
+      "The United States has experienced a tremendous loss of salt marshes",
+      "All of the above",
+      "None of the above"
+     ],
+     "answer": 4,
+     "explanation": "Salt marshes buffer shorelines, absorb floodwater and filter runoff; they dominate temperate (mid-high latitude) coasts where mangroves can't grow, and the US has lost much of its original marsh area."
+    },
+    {
+     "id": "q18",
+     "num": "18",
+     "type": "mc",
+     "prompt": "Which of the following statements about mangroves is correct?",
+     "points": 1,
+     "topic": "a",
+     "answerSource": "key",
+     "choices": [
+      "They are found between the latitudes 40° and -40°",
+      "Indonesia has the largest amount of mangrove coverage",
+      "Mangroves grow in areas with high oxygen content in the water",
+      "Mangroves flood seasonally",
+      "All of the above",
+      "None of the above"
+     ],
+     "answer": 1,
+     "explanation": "Indonesia holds about a fifth of the world's mangroves. Mangroves mostly grow within about 25-30° of the equator, in low-oxygen mud (hence their aerial roots), and flood daily with the tides."
+    },
+    {
+     "id": "q19",
+     "num": "19",
+     "type": "free",
+     "prompt": "Explain the difference between a grazing food web and a detrital food web.",
+     "points": 2,
+     "topic": "e",
+     "answerSource": "key",
+     "rubric": [
+      {
+       "text": "Grazing food web: based on plants/photosynthetic organisms (producers) eaten by herbivores",
+       "pts": 1
+      },
+      {
+       "text": "Detrital food web: based on dead/decaying organic matter eaten by decomposers or detritivores",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "A grazing food web has plants or other photosynthetic organisms at its base, eaten by grazers. A detrital food web has dead, decaying organic matter at its base, consumed by decomposers and detritivores.",
+     "explanation": "The two webs differ in their energy source: living producers versus dead organic matter."
+    },
+    {
+     "id": "q20",
+     "num": "20",
+     "type": "mc",
+     "prompt": "Which of the following are true for estuaries?",
+     "points": 1,
+     "topic": "a",
+     "answerSource": "key",
+     "choices": [
+      "Provide a resting stop for migratory birds during long journeys",
+      "Provide many jobs and are a large source of income",
+      "Filter pesticides out of water while allowing heavy metals to pass",
+      "Dissipate storm surges",
+      "All of the above",
+      "a, b, and d are correct"
+     ],
+     "answer": 5,
+     "explanation": "Estuaries support migratory birds, fisheries and tourism, and buffer storm surges. Their wetlands trap heavy metals as well as pesticides, so c is false."
+    },
+    {
+     "id": "q21",
+     "num": "21",
+     "type": "short",
+     "prompt": "What is the nickname that has been given to estuaries?",
+     "points": 1,
+     "topic": "a",
+     "answerSource": "key",
+     "accept": [
+      "nurseries of the sea",
+      "nursery of the sea",
+      "nurseries of the ocean",
+      "nursery grounds of the sea"
+     ],
+     "explanation": "Many fish and shellfish spend their juvenile stages in sheltered, food-rich estuaries, which is why they're called the nurseries of the sea."
+    },
+    {
+     "id": "q22",
+     "num": "22",
+     "type": "free",
+     "prompt": "Explain why coral is capable of two different types of succession. Make sure to clearly identify what these types are.",
+     "points": 3,
+     "topic": "g",
+     "answerSource": "key",
+     "rubric": [
+      {
+       "text": "Identifies primary succession",
+       "pts": 1
+      },
+      {
+       "text": "Identifies secondary succession",
+       "pts": 1
+      },
+      {
+       "text": "Explains both: coral can colonize bare new substrate (e.g. fresh lava) as a pioneer (primary) and can regrow on top of existing reef in a disturbed area (secondary). No partial credit for this point.",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Coral can carry out both primary and secondary succession. It can be the first species to colonize new bare substrate, such as rock formed by a lava flow, which is primary succession. It can also settle and grow on top of old reef in an area that was disturbed, which is secondary succession.",
+     "explanation": "Primary succession starts on newly created surfaces with no life; secondary succession happens where an existing community was disturbed but the substrate remains."
+    },
+    {
+     "id": "q23",
+     "num": "23",
+     "type": "free",
+     "prompt": "Coral displays what type of selection strategy? Explain why it is categorized as such.",
+     "points": 2,
+     "topic": "e",
+     "answerSource": "key",
+     "rubric": [
+      {
+       "text": "r-strategy (r-selected)",
+       "pts": 1
+      },
+      {
+       "text": "Explains: colonies of polyps release millions of young at once with few resources devoted to each offspring",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Corals are r-strategists: a colony of polyps releases millions of gametes/larvae at a time and devotes few resources to each offspring.",
+     "explanation": "Many offspring and little parental investment are the defining traits of r-selection."
+    },
+    {
+     "id": "q24",
+     "num": "24",
+     "type": "mc",
+     "prompt": "Which of the following statements is correct about marine debris?",
+     "points": 1,
+     "topic": "f",
+     "answerSource": "key",
+     "choices": [
+      "It can transport species to their non-native areas",
+      "Most marine debris collects in the epipelagic zone",
+      "Marine debris cannot make it deep enough to reach the hadalpelagic zone",
+      "Marine debris can travel through a food chain",
+      "a and d are correct",
+      "b and c are correct"
+     ],
+     "answer": 4,
+     "explanation": "Floating debris rafts organisms to new regions, and microplastics move up food chains. Most debris eventually sinks to the seafloor, and plastic has been found in the deepest trenches."
+    },
+    {
+     "id": "q25",
+     "num": "25",
+     "type": "mc",
+     "prompt": "Which of the following statements about sedimentation pollution is correct?",
+     "points": 1,
+     "topic": "f",
+     "answerSource": "key",
+     "choices": [
+      "The sediment delivery ratio can be greater than 1.0",
+      "The sediment enrichment ratio can indicate the economic cost of chemical loss",
+      "In surface erosion the sediment transported has a finer texture than the source soil",
+      "Sedimentation pollution has both physical and chemical dimensions",
+      "a and c are correct",
+      "b, c, and d are correct"
+     ],
+     "answer": 5,
+     "explanation": "The delivery ratio (sediment delivered ÷ sediment eroded) can't exceed 1. Erosion preferentially carries finer particles, the enrichment ratio reflects chemicals lost with sediment, and sediment harms water both physically and chemically."
+    },
+    {
+     "id": "q26",
+     "num": "26",
+     "type": "mc",
+     "prompt": "In a fluctuating environment food webs are usually __________, and in environments where conditions are stable food webs tend to be ___________.",
+     "points": 1,
+     "topic": "e",
+     "answerSource": "key",
+     "choices": [
+      "long; short",
+      "short; long",
+      "less stable; more stable",
+      "detrital; grazing",
+      "detrital; microbial",
+      "microbial; detrital"
+     ],
+     "answer": 1,
+     "explanation": "Disturbance knocks out higher trophic levels, so variable environments support shorter food chains; stable environments allow longer chains."
+    },
+    {
+     "id": "q27",
+     "num": "27",
+     "type": "short",
+     "prompt": "What is Pennsylvania's largest surface water pollutant by volume?",
+     "points": 1,
+     "topic": "f",
+     "answerSource": "key",
+     "accept": [
+      "sediment",
+      "sedimentation",
+      "sedimentation pollution",
+      "sediment pollution",
+      "siltation"
+     ],
+     "explanation": "Eroded soil from farms, construction and streambanks is Pennsylvania's largest surface water pollutant by volume."
+    },
+    {
+     "id": "q28",
+     "num": "28",
+     "type": "short",
+     "prompt": "The San Francisco Bay is an example of what type of estuary?",
+     "points": 1,
+     "topic": "a",
+     "answerSource": "key",
+     "accept": [
+      "tectonic estuary",
+      "tectonic"
+     ],
+     "explanation": "San Francisco Bay formed where land dropped along faults and the sea flooded in, which makes it a tectonic estuary."
+    },
+    {
+     "id": "q29",
+     "num": "29",
+     "type": "free",
+     "prompt": "Name two of the four common chemicals found in sunscreen that can lead to coral bleaching and coral death in low concentrations.",
+     "points": 2,
+     "topic": "g",
+     "answerSource": "key",
+     "rubric": [
+      {
+       "text": "First chemical: oxybenzone (benzophenone-3, BP-3), butylparaben, octinoxate (ethylhexyl methoxycinnamate) or 4-methylbenzylidene camphor (4MBC)",
+       "pts": 1
+      },
+      {
+       "text": "A second, different chemical from the same list",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Oxybenzone and octinoxate (the others are butylparaben and 4-methylbenzylidene camphor).",
+     "explanation": "These UV filters can trigger viral infections in zooxanthellae and bleaching even at low concentrations, which is why places like Hawaii have banned some of them."
+    }
+   ]
+  },
+  {
+   "title": "Part II: Coral Reef Macroflora and Fauna Identification",
+   "questions": [
+    {
+     "id": "q30",
+     "num": "30",
+     "type": "short",
+     "prompt": "What is the common name of organism A?",
+     "points": 1,
+     "topic": "h",
+     "answerSource": "key",
+     "accept": [
+      "giant clam",
+      "giant clams",
+      "Tridacna",
+      "tridacnid clam"
+     ],
+     "figures": [
+      {
+       "media": "image4.png"
+      }
+     ],
+     "explanation": "The huge, colorful, wavy mantle between two heavy shells identifies a giant clam (Tridacna)."
+    },
+    {
+     "id": "q31",
+     "num": "31",
+     "type": "multi",
+     "prompt": "In which of the following colors are members of organism A found throughout the world? (Mark all correct answers.)",
+     "points": 3,
+     "topic": "h",
+     "answerSource": "key",
+     "choices": [
+      "Black",
+      "Blue",
+      "Green",
+      "Yellow",
+      "Purple",
+      "Brown"
+     ],
+     "answers": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "figures": [
+      {
+       "media": "image4.png"
+      }
+     ],
+     "explanation": "Giant clam mantles come in all of these colors, from their own pigments plus the zooxanthellae in their tissue."
+    },
+    {
+     "id": "q32",
+     "num": "32",
+     "type": "mc",
+     "prompt": "Organism A has a mutualistic relationship with zooxanthellae.",
+     "points": 1,
+     "topic": "h",
+     "answerSource": "key",
+     "choices": [
+      "True",
+      "False"
+     ],
+     "answer": 0,
+     "figures": [
+      {
+       "media": "image4.png"
+      }
+     ],
+     "explanation": "Giant clams host photosynthetic zooxanthellae that supply sugars, while the clam provides shelter and light exposure."
+    },
+    {
+     "id": "q33",
+     "num": "33",
+     "type": "mc",
+     "prompt": "Organism A is a filter-feeder.",
+     "points": 1,
+     "topic": "h",
+     "answerSource": "key",
+     "choices": [
+      "True",
+      "False"
+     ],
+     "answer": 0,
+     "figures": [
+      {
+       "media": "image4.png"
+      }
+     ],
+     "explanation": "Besides getting food from their zooxanthellae, giant clams filter plankton from the water."
+    },
+    {
+     "id": "q34",
+     "num": "34",
+     "type": "free",
+     "prompt": "Where do zooxanthellae primarily reside in organism A? Why?",
+     "points": 4,
+     "topic": "h",
+     "answerSource": "key",
+     "rubric": [
+      {
+       "text": "In the upper tissue of the enlarged mantle",
+       "pts": 1
+      },
+      {
+       "text": "And in the siphon",
+       "pts": 1
+      },
+      {
+       "text": "Because these tissues are exposed to sunlight",
+       "pts": 1
+      },
+      {
+       "text": "So the zooxanthellae can photosynthesize",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "They live mostly in the upper tissue of the enlarged mantle and the siphon, because those parts are exposed to sunlight, which the zooxanthellae need to photosynthesize.",
+     "figures": [
+      {
+       "media": "image4.png"
+      }
+     ],
+     "explanation": "The clam spreads its mantle toward the light like a solar panel for its symbionts."
+    },
+    {
+     "id": "q35",
+     "num": "35",
+     "type": "short",
+     "prompt": "What is the common name of organism B?",
+     "points": 1,
+     "topic": "h",
+     "answerSource": "key",
+     "accept": [
+      "butterflyfish",
+      "butterfly fish",
+      "butterflyfishes"
+     ],
+     "figures": [
+      {
+       "media": "image10.png"
+      }
+     ],
+     "explanation": "A small, deep-bodied, flattened fish with a pointed snout and bold markings is a butterflyfish (family Chaetodontidae)."
+    },
+    {
+     "id": "q36",
+     "num": "36",
+     "type": "mc",
+     "prompt": "All members of organism B have a deep, laterally compressed body.",
+     "points": 1,
+     "topic": "h",
+     "answerSource": "key",
+     "choices": [
+      "True",
+      "False"
+     ],
+     "answer": 0,
+     "figures": [
+      {
+       "media": "image10.png"
+      }
+     ],
+     "explanation": "Butterflyfish have a disc-shaped body flattened side to side, which lets them maneuver among corals."
+    },
+    {
+     "id": "q37",
+     "num": "37",
+     "type": "mc",
+     "prompt": "All members of organism B are obligate corallivores.",
+     "points": 1,
+     "topic": "h",
+     "answerSource": "key",
+     "choices": [
+      "True",
+      "False"
+     ],
+     "answer": 1,
+     "figures": [
+      {
+       "media": "image10.png"
+      }
+     ],
+     "explanation": "Some butterflyfish eat only coral polyps, but many also eat other invertebrates, algae or plankton."
+    },
+    {
+     "id": "q38",
+     "num": "38",
+     "type": "short",
+     "prompt": "Members of organism B typically have what feature near the back of their bodies to protect against predation?",
+     "points": 3,
+     "topic": "h",
+     "answerSource": "key",
+     "accept": [
+      "false eye spot",
+      "eye spot",
+      "eyespot",
+      "false eyespot",
+      "ocellus",
+      "false eye"
+     ],
+     "figures": [
+      {
+       "media": "image10.png"
+      }
+     ],
+     "explanation": "A dark eyespot near the tail (often with a bar hiding the real eye) confuses predators about which end is the head."
+    },
+    {
+     "id": "q39",
+     "num": "39",
+     "type": "free",
+     "prompt": "How do eggs produced by female members of organism B get released?",
+     "points": 4,
+     "topic": "h",
+     "answerSource": "key",
+     "rubric": [
+      {
+       "text": "The male swims behind and below the female and nudges her abdomen with his snout",
+       "pts": 2
+      },
+      {
+       "text": "The pair then rises into the water column (about 10-15 ft) and releases their gametes",
+       "pts": 2
+      }
+     ],
+     "modelAnswer": "The male swims behind and below the female and nudges her abdomen with his snout; the pair then rises 10-15 ft into the water column and releases eggs and sperm together.",
+     "figures": [
+      {
+       "media": "image10.png"
+      }
+     ],
+     "explanation": "Butterflyfish are pelagic spawners: eggs are fertilized in open water and drift as plankton."
+    },
+    {
+     "id": "q40",
+     "num": "40",
+     "type": "short",
+     "prompt": "What is the common name of organism C?",
+     "points": 1,
+     "topic": "h",
+     "answerSource": "key",
+     "accept": [
+      "moray eel",
+      "moray",
+      "moray eels"
+     ],
+     "figures": [
+      {
+       "media": "image5.png"
+      }
+     ],
+     "explanation": "The long, scaleless, snake-like body poking out of a crevice with an open mouth identifies a moray eel."
+    },
+    {
+     "id": "q41",
+     "num": "41",
+     "type": "mc",
+     "prompt": "Some members of organism C lack pelvic fins.",
+     "points": 1,
+     "topic": "h",
+     "answerSource": "key",
+     "choices": [
+      "True",
+      "False"
+     ],
+     "answer": 0,
+     "figures": [
+      {
+       "media": "image5.png"
+      }
+     ],
+     "explanation": "Morays have no pelvic fins (and many also lack pectoral fins), so the statement is true."
+    },
+    {
+     "id": "q42",
+     "num": "42",
+     "type": "short",
+     "prompt": "Which of the five senses is most relevant to helping members of organism C locate prey?",
+     "points": 2,
+     "topic": "h",
+     "answerSource": "key",
+     "accept": [
+      "smell",
+      "olfaction",
+      "sense of smell"
+     ],
+     "figures": [
+      {
+       "media": "image5.png"
+      }
+     ],
+     "explanation": "Moray eels have poor eyesight and hunt mainly by their keen sense of smell, often at night."
+    },
+    {
+     "id": "q43",
+     "num": "43",
+     "type": "mc",
+     "prompt": "Members of organism C typically reproduce in which month?",
+     "points": 2,
+     "topic": "h",
+     "answerSource": "key",
+     "choices": [
+      "January",
+      "April",
+      "July",
+      "September",
+      "November"
+     ],
+     "answer": 0,
+     "figures": [
+      {
+       "media": "image5.png"
+      }
+     ],
+     "explanation": "The key gives January."
+    },
+    {
+     "id": "q44",
+     "num": "44",
+     "type": "numeric",
+     "prompt": "Up to what length can members of organism C grow, in feet?",
+     "points": 2,
+     "topic": "h",
+     "answerSource": "key",
+     "value": 13,
+     "tol": 0.5,
+     "unit": "ft",
+     "figures": [
+      {
+       "media": "image5.png"
+      }
+     ],
+     "explanation": "The largest morays (e.g. the slender giant moray) can reach about 13 ft (4 m)."
+    },
+    {
+     "id": "q45",
+     "num": "45",
+     "type": "short",
+     "prompt": "What is the common name of organism D?",
+     "points": 1,
+     "topic": "h",
+     "answerSource": "key",
+     "accept": [
+      "pencil urchin",
+      "slate pencil urchin",
+      "pencil sea urchin",
+      "red pencil urchin"
+     ],
+     "figures": [
+      {
+       "media": "image7.png"
+      }
+     ],
+     "explanation": "The few thick, blunt, pencil-like spines identify a pencil urchin."
+    },
+    {
+     "id": "q46",
+     "num": "46",
+     "type": "free",
+     "prompt": "A high level of what causes \"poor\" water conditions for this organism? Under poor water conditions, what action(s) do members of organism D undertake?",
+     "points": 4,
+     "topic": "h",
+     "answerSource": "key",
+     "rubric": [
+      {
+       "text": "Nitrates",
+       "pts": 2
+      },
+      {
+       "text": "They shed their spines",
+       "pts": 2
+      }
+     ],
+     "modelAnswer": "High nitrate levels cause poor conditions; stressed pencil urchins shed their spines.",
+     "figures": [
+      {
+       "media": "image7.png"
+      }
+     ],
+     "explanation": "Spine loss is a common stress sign in urchins exposed to poor water quality such as high nitrate."
+    },
+    {
+     "id": "q47",
+     "num": "47",
+     "type": "mc",
+     "prompt": "Members of organism D are primarily omnivorous scavengers.",
+     "points": 1,
+     "topic": "h",
+     "answerSource": "key",
+     "choices": [
+      "True",
+      "False"
+     ],
+     "answer": 0,
+     "figures": [
+      {
+       "media": "image7.png"
+      }
+     ],
+     "explanation": "Pencil urchins graze algae but also scavenge detritus and bits of animal matter."
+    },
+    {
+     "id": "q48",
+     "num": "48",
+     "type": "mc",
+     "prompt": "Members of organism D exhibit bilateral symmetry.",
+     "points": 1,
+     "topic": "h",
+     "answerSource": "corrected",
+     "choices": [
+      "True",
+      "False"
+     ],
+     "answer": 1,
+     "figures": [
+      {
+       "media": "image7.png"
+      }
+     ],
+     "explanation": "Corrected: the key says True, but adult sea urchins, including pencil urchins, have pentaradial (five-part radial) symmetry. Only their larvae are bilaterally symmetric."
+    },
+    {
+     "id": "q49",
+     "num": "49",
+     "type": "mc",
+     "prompt": "The spines of organism D are venomous.",
+     "points": 1,
+     "topic": "h",
+     "answerSource": "key",
+     "choices": [
+      "True",
+      "False"
+     ],
+     "answer": 1,
+     "figures": [
+      {
+       "media": "image7.png"
+      }
+     ],
+     "explanation": "Pencil urchin spines are thick, blunt and not venomous, which is one reason they are popular in aquariums."
+    },
+    {
+     "id": "q50",
+     "num": "50",
+     "type": "short",
+     "prompt": "What is the common name of organism E?",
+     "points": 1,
+     "topic": "h",
+     "answerSource": "key",
+     "accept": [
+      "humphead wrasse",
+      "napoleon wrasse",
+      "Maori wrasse",
+      "napoleonfish",
+      "Cheilinus undulatus"
+     ],
+     "context": "Organism E is the first picture; organism F is the second.",
+     "figures": [
+      {
+       "media": "image8.png"
+      },
+      {
+       "media": "image6.png"
+      }
+     ],
+     "explanation": "The huge blue-green fish with a bulging forehead hump and thick lips is a humphead (Napoleon) wrasse."
+    },
+    {
+     "id": "q51",
+     "num": "51",
+     "type": "short",
+     "prompt": "What is the common name of organism F?",
+     "points": 1,
+     "topic": "h",
+     "answerSource": "key",
+     "accept": [
+      "bumphead parrotfish",
+      "humphead parrotfish",
+      "Bolbometopon muricatum",
+      "green humphead parrotfish"
+     ],
+     "context": "Organism E is the first picture; organism F is the second.",
+     "figures": [
+      {
+       "media": "image8.png"
+      },
+      {
+       "media": "image6.png"
+      }
+     ],
+     "explanation": "The large green parrotfish with a bulbous forehead and beak-like fused teeth is a bumphead parrotfish."
+    },
+    {
+     "id": "q52",
+     "num": "52",
+     "type": "free",
+     "prompt": "Which organism, E or F, is more important in the sustainable development of a coral reef? Why? List the common name of this organism and what it excretes.",
+     "points": 5,
+     "topic": "g",
+     "answerSource": "key",
+     "rubric": [
+      {
+       "text": "F, the bumphead parrotfish",
+       "pts": 1
+      },
+      {
+       "text": "It eats dead coral",
+       "pts": 1
+      },
+      {
+       "text": "It cleans algae off of rocks",
+       "pts": 1
+      },
+      {
+       "text": "This makes room for new/more diverse corals to grow",
+       "pts": 1
+      },
+      {
+       "text": "It excretes sand",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "F, the bumphead parrotfish. It eats dead coral and scrapes algae off rocks, clearing space for new and more diverse corals to settle and grow, and it excretes the ground-up coral as sand.",
+     "context": "Organism E is the first picture; organism F is the second.",
+     "figures": [
+      {
+       "media": "image8.png"
+      },
+      {
+       "media": "image6.png"
+      }
+     ],
+     "explanation": "By grazing algae that would otherwise smother corals, parrotfish keep reefs coral-dominated; a single bumphead can produce tonnes of sand a year."
+    },
+    {
+     "id": "q53",
+     "num": "53",
+     "type": "free",
+     "prompt": "What other species from this event's rules do members of organism E consume? What does this other species excessively consume?",
+     "points": 4,
+     "topic": "h",
+     "answerSource": "key",
+     "rubric": [
+      {
+       "text": "Crown-of-thorns starfish",
+       "pts": 2
+      },
+      {
+       "text": "Corals / coral polyps",
+       "pts": 2
+      }
+     ],
+     "modelAnswer": "Humphead wrasses eat crown-of-thorns starfish, which can excessively consume coral polyps.",
+     "context": "Organism E is the first picture; organism F is the second.",
+     "figures": [
+      {
+       "media": "image8.png"
+      },
+      {
+       "media": "image6.png"
+      }
+     ],
+     "explanation": "Humphead wrasses are one of the few predators of the toxic crown-of-thorns starfish, whose outbreaks strip reefs of live coral."
+    },
+    {
+     "id": "q54",
+     "num": "54",
+     "type": "mc",
+     "prompt": "Which organism is more susceptible to overfishing?",
+     "points": 1,
+     "topic": "f",
+     "answerSource": "key",
+     "choices": [
+      "Organism E",
+      "Organism F"
+     ],
+     "answer": 0,
+     "context": "Organism E is the first picture; organism F is the second.",
+     "figures": [
+      {
+       "media": "image8.png"
+      },
+      {
+       "media": "image6.png"
+      }
+     ],
+     "explanation": "The humphead wrasse is endangered: it grows slowly, matures late, changes sex, and is heavily targeted by the live reef fish trade."
+    },
+    {
+     "id": "q55a",
+     "num": "55",
+     "type": "numeric",
+     "prompt": "Members of organism E grow up to weigh as much as ____ lbs. Round to the nearest 100 lbs.",
+     "points": 1,
+     "topic": "h",
+     "answerSource": "key",
+     "value": 400,
+     "tol": 0,
+     "unit": "lbs",
+     "context": "Organism E is the first picture; organism F is the second.",
+     "figures": [
+      {
+       "media": "image8.png"
+      },
+      {
+       "media": "image6.png"
+      }
+     ],
+     "explanation": "Humphead wrasses can weigh about 400 lb (190 kg)."
+    },
+    {
+     "id": "q55b",
+     "num": "55",
+     "type": "numeric",
+     "prompt": "Members of organism F grow up to weigh as much as ____ lbs. Round to the nearest 100 lbs.",
+     "points": 1,
+     "topic": "h",
+     "answerSource": "key",
+     "value": 100,
+     "tol": 0,
+     "unit": "lbs",
+     "context": "Organism E is the first picture; organism F is the second.",
+     "figures": [
+      {
+       "media": "image8.png"
+      },
+      {
+       "media": "image6.png"
+      }
+     ],
+     "explanation": "Bumphead parrotfish reach about 100 lb (46 kg)."
+    }
+   ]
+  },
+  {
+   "title": "Part III: Water Monitoring and Analysis",
+   "questions": [
+    {
+     "id": "q56",
+     "num": "56",
+     "type": "free",
+     "prompt": "Explain why you cannot determine the salinity of seawater by simply boiling the water, and provide an example to illustrate this issue.",
+     "points": 2,
+     "topic": "j",
+     "answerSource": "key",
+     "rubric": [
+      {
+       "text": "Volatile substances are given off when heated, so the residue doesn't accurately show the salt content",
+       "pts": 1
+      },
+      {
+       "text": "Example: bromide or iodide salts (volatile at high temperatures), CO₂ gas, or HCl gas",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Boiling drives off volatile components along with the water, so the dried residue does not equal the dissolved salt content. For example, bromide and iodide salts become volatile at high temperatures, and CO₂ and HCl gas are released.",
+     "explanation": "Some dissolved constituents decompose or escape as gas on heating, so weighing the residue underestimates salinity."
+    },
+    {
+     "id": "q57",
+     "num": "57",
+     "type": "short",
+     "prompt": "Write the chemical formula for aragonite.",
+     "points": 1,
+     "topic": "c",
+     "answerSource": "key",
+     "accept": [
+      "CaCO₃",
+      "CaCO3"
+     ],
+     "explanation": "Aragonite is a crystal form of calcium carbonate, CaCO₃."
+    },
+    {
+     "id": "q58",
+     "num": "58",
+     "type": "mc",
+     "prompt": "In order for adequate coral reef formation, Ω should have a value between _________, which indicates that ___________.",
+     "points": 1,
+     "topic": "c",
+     "answerSource": "key",
+     "choices": [
+      "3.0 and 3.5; the ocean water is supersaturated with aragonite",
+      "3.5 and 4.0; the pH is low",
+      "3.5 and 4.0; the ocean water is supersaturated with aragonite",
+      "4.0 and 4.5; the pH is low",
+      "4.0 and 4.5; there is low turbidity"
+     ],
+     "answer": 2,
+     "explanation": "An aragonite saturation state (Ω) of 3.5-4 is adequate for reef growth and above 4 is optimal. Any Ω above 1 means the water is supersaturated."
+    },
+    {
+     "id": "q59",
+     "num": "59",
+     "type": "free",
+     "prompt": "Using the table of Secchi disk measurements, which location will have the highest turbidity? Show your work.",
+     "points": 2,
+     "topic": "i",
+     "answerSource": "key",
+     "rubric": [
+      {
+       "text": "Calculates the Secchi depth at each site as the average of the disappear and reappear depths: 10.95 m, 11.30 m, 11.00 m",
+       "pts": 1
+      },
+      {
+       "text": "Location 1 (shallowest Secchi depth)",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Location 1: (12.50 + 9.40)/2 = 10.95 m\nLocation 2: (12.10 + 10.50)/2 = 11.30 m\nLocation 3: (11.70 + 10.30)/2 = 11.00 m\nLocation 1 has the smallest Secchi depth, so it has the highest turbidity.",
+     "context": "Location | Depth Secchi disk disappears (m) | Depth Secchi disk becomes visible again (m)\nLocation 1 | 12.50 | 9.40\nLocation 2 | 12.10 | 10.50\nLocation 3 | 11.70 | 10.30",
+     "explanation": "Secchi depth is the average of the depths where the disk disappears and reappears; murkier water gives a shallower Secchi depth."
+    },
+    {
+     "id": "q60",
+     "num": "60",
+     "type": "free",
+     "prompt": "Determine how deep photosynthesis will be able to occur at location 2. Give your answer to the nearest hundredth and show your work.",
+     "points": 2,
+     "topic": "i",
+     "answerSource": "key",
+     "rubric": [
+      {
+       "text": "Uses the Secchi depth at location 2 (11.30 m) and the rule that photosynthesis occurs to 2-3 times the Secchi depth",
+       "pts": 1
+      },
+      {
+       "text": "22.60 m to 33.90 m",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Secchi depth at location 2 = (12.10 + 10.50)/2 = 11.30 m. Photosynthesis occurs to about 2-3 times the Secchi depth: 2 × 11.30 = 22.60 m to 3 × 11.30 = 33.90 m.",
+     "context": "Location | Depth Secchi disk disappears (m) | Depth Secchi disk becomes visible again (m)\nLocation 1 | 12.50 | 9.40\nLocation 2 | 12.10 | 10.50\nLocation 3 | 11.70 | 10.30",
+     "explanation": "The euphotic zone extends roughly two to three times the Secchi depth."
+    },
+    {
+     "id": "q61",
+     "num": "61",
+     "type": "numeric",
+     "prompt": "BOD tests were conducted on a water sample over 5 days at 20 °C. 30 mL of the water sample was diluted with dilution water to form 400 mL of sample. The initial DO of the diluted sample is 7.5 mg/L, and after 5 days the DO of the diluted sample is 1.0 mg/L. The initial DO of the seeded dilution water is 9.9 mg/L, and after 5 days the DO of the seeded dilution water is 6.8 mg/L. Calculate the seeded BOD.",
+     "points": 4,
+     "topic": "i",
+     "answerSource": "key",
+     "value": 48.43,
+     "tol": 0.5,
+     "unit": "mg/L",
+     "explanation": "Seeded BOD = [(D₁ − D₂) − (B₁ − B₂)f] / P, with P = 30/400 = 0.075 and f = 1 − P = 0.925. So [(7.5 − 1.0) − (9.9 − 6.8)(0.925)] / 0.075 = (6.5 − 2.8675)/0.075 = 48.43 mg/L. (The key's work shows P = 15/400, a typo; its value 0.075 is correct.)"
+    },
+    {
+     "id": "q62",
+     "num": "62",
+     "type": "mc",
+     "prompt": "An excess of phosphate will cause a(n) _______ in plant and algae growth, leading to a(n) ________ in dissolved oxygen.",
+     "points": 1,
+     "topic": "i",
+     "answerSource": "key",
+     "choices": [
+      "decrease; decrease",
+      "decrease; increase",
+      "increase; decrease",
+      "increase; increase",
+      "A change in phosphate levels will not affect plant growth",
+      "A change in phosphate levels will not affect algae growth"
+     ],
+     "answer": 2,
+     "explanation": "Phosphate is usually the limiting nutrient, so excess phosphate fuels plant and algae growth; when they die, decomposition uses up dissolved oxygen."
+    },
+    {
+     "id": "q63",
+     "num": "63",
+     "type": "numeric",
+     "prompt": "What is the average weight percentage of salt in seawater?",
+     "points": 1,
+     "topic": "j",
+     "answerSource": "key",
+     "value": 3.5,
+     "tol": 0.1,
+     "unit": "%",
+     "explanation": "Average seawater salinity is about 35 g/kg (35 ppt), which is 3.5% by weight."
+    },
+    {
+     "id": "q64",
+     "num": "64",
+     "type": "numeric",
+     "prompt": "Increasing the salinity of seawater by 1.00 kg/m³ will cause its density to increase by how much? Give your answer in lbs/ft³. Hint: 16.0185 kg/m³ = 1 lbs/ft³.",
+     "points": 2,
+     "topic": "j",
+     "answerSource": "key",
+     "value": 0.0437,
+     "tol": 0.001,
+     "unit": "lbs/ft³",
+     "explanation": "Each 1 kg/m³ of added salt raises seawater density by about 0.70 kg/m³; 0.70 ÷ 16.0185 = 0.0437 lbs/ft³ (the key accepts 0.042-0.044)."
+    },
+    {
+     "id": "q65",
+     "num": "65",
+     "type": "free",
+     "prompt": "Using the map of changes in aragonite saturation, in which three regions (A through F) will seawater be more acidic? Explain why this conclusion can be made.",
+     "points": 4,
+     "topic": "c",
+     "answerSource": "key",
+     "rubric": [
+      {
+       "text": "B",
+       "pts": 1
+      },
+      {
+       "text": "D",
+       "pts": 1
+      },
+      {
+       "text": "E",
+       "pts": 1
+      },
+      {
+       "text": "Explains: these regions show the largest decrease in aragonite saturation; as pH drops, carbonate/aragonite is used up, so a larger negative change in Ω means more acidification",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "B, D and E. These regions show the largest negative change in aragonite saturation (about −0.6 to −0.8). As pH falls, carbonate ions are consumed and aragonite saturation drops, so the largest decreases mark the most acidified water.",
+     "figures": [
+      {
+       "media": "image9.png"
+      }
+     ],
+     "explanation": "Ocean acidification lowers carbonate ion concentration, which lowers Ω; the red and orange regions on the map changed the most."
+    },
+    {
+     "id": "q66",
+     "num": "66",
+     "type": "numeric",
+     "prompt": "An area of seawater originally had a pH of 8.25. After 132 years the pH dropped to 8.10. By how much has the concentration of H⁺ ions increased, in M?",
+     "points": 2,
+     "topic": "c",
+     "answerSource": "key",
+     "value": 2.32e-09,
+     "tol": 5e-11,
+     "unit": "M",
+     "explanation": "[H⁺] = 10^−pH: 10^−8.25 = 5.623 × 10⁻⁹ M and 10^−8.10 = 7.943 × 10⁻⁹ M. The increase is 7.943 × 10⁻⁹ − 5.623 × 10⁻⁹ = 2.320 × 10⁻⁹ M (about 41% more)."
+    },
+    {
+     "id": "q67",
+     "num": "67",
+     "type": "short",
+     "prompt": "As CO₂ dissolves in seawater it reduces its concentration of ________, causing the dissolution of organisms such as coral to occur.",
+     "points": 1,
+     "topic": "c",
+     "answerSource": "key",
+     "accept": [
+      "carbonate ions",
+      "carbonate",
+      "CO₃²⁻",
+      "CO3 2-",
+      "CO32-",
+      "carbonate ion"
+     ],
+     "explanation": "CO₂ forms carbonic acid, and the released H⁺ combines with CO₃²⁻ to form bicarbonate. Less carbonate shifts Ca²⁺ + CO₃²⁻ ⇌ CaCO₃ to the left, dissolving calcium carbonate."
+    },
+    {
+     "id": "q68",
+     "num": "68",
+     "type": "mc",
+     "prompt": "Below the seasonal thermocline in low latitude regions:",
+     "points": 1,
+     "topic": "a",
+     "answerSource": "key",
+     "choices": [
+      "There is little temperature variation with increasing depth",
+      "Temperature increases with increasing depth",
+      "There is a permanent thermocline and temperature decreases with increasing depth",
+      "a and c are correct",
+      "There is no seasonal thermocline in low latitude regions",
+      "There is a seasonal thermocline in low latitude regions, but none of the statements are correct"
+     ],
+     "answer": 4,
+     "explanation": "Low latitudes are warm year-round, so the surface layer changes little with the seasons; they have a permanent thermocline but no seasonal one."
+    },
+    {
+     "id": "q69",
+     "num": "69",
+     "type": "numeric",
+     "prompt": "You obtain 36 mg of dried residue from a sample of 175 mL. Calculate how many mg of total solids per liter are in the sample. Round your answer to the nearest whole number.",
+     "points": 3,
+     "topic": "i",
+     "answerSource": "key",
+     "value": 206,
+     "tol": 1,
+     "unit": "mg/L",
+     "explanation": "175 mL = 0.175 L; 36 mg ÷ 0.175 L = 205.7, which rounds to 206 mg/L."
+    },
+    {
+     "id": "q70",
+     "num": "70",
+     "type": "free",
+     "prompt": "Describe the relationship between turbidity and water flow. Make sure to explain your reasoning.",
+     "points": 3,
+     "topic": "i",
+     "answerSource": "key",
+     "rubric": [
+      {
+       "text": "As water flow increases, turbidity increases (low flow means lower turbidity)",
+       "pts": 1
+      },
+      {
+       "text": "Explains: faster, higher-volume flow has more energy to stir up and carry sediment",
+       "pts": 2
+      }
+     ],
+     "modelAnswer": "Turbidity increases as water flow increases. Faster, higher-volume water has more energy to erode banks, stir up bottom sediments and keep them suspended; slow water lets particles settle out.",
+     "explanation": "Flow energy controls how much sediment the water can pick up and hold in suspension."
+    },
+    {
+     "id": "q71",
+     "num": "71",
+     "type": "mc",
+     "prompt": "Escherichia coli is a type of fecal coliform.",
+     "points": 1,
+     "topic": "i",
+     "answerSource": "key",
+     "choices": [
+      "True",
+      "False"
+     ],
+     "answer": 0,
+     "explanation": "E. coli is the main fecal (thermotolerant) coliform and the standard indicator of fecal contamination."
+    },
+    {
+     "id": "q72",
+     "num": "72",
+     "type": "numeric",
+     "prompt": "Bacteria can be ____ times more concentrated within the tissue of shellfish than in the surrounding water.",
+     "points": 1,
+     "topic": "i",
+     "answerSource": "key",
+     "value": 100,
+     "tol": 0,
+     "unit": "times",
+     "explanation": "Filter-feeding shellfish concentrate bacteria from the water they pump; the key's figure is up to 100 times."
+    },
+    {
+     "id": "q73",
+     "num": "73",
+     "type": "mc",
+     "prompt": "Most types of coliform bacteria are not harmful, and they can be used as indicator organisms to determine if other biological pathogens or fecal matter is present in a water system.",
+     "points": 1,
+     "topic": "i",
+     "answerSource": "key",
+     "choices": [
+      "True",
+      "False"
+     ],
+     "answer": 0,
+     "explanation": "Coliforms are easy to culture and share sources with pathogens, so their presence signals possible fecal contamination even though most are harmless."
+    },
+    {
+     "id": "q74",
+     "num": "74",
+     "type": "mc",
+     "prompt": "Which of the following can result from the presence of pathogens in water?",
+     "points": 1,
+     "topic": "i",
+     "answerSource": "key",
+     "choices": [
+      "Ear infections",
+      "Dysentery",
+      "Typhoid fever",
+      "Gastroenteritis",
+      "Hepatitis A",
+      "All of the above"
+     ],
+     "answer": 5,
+     "explanation": "Waterborne bacteria, viruses and protozoa cause all of these, from ear infections to typhoid and hepatitis A."
+    },
+    {
+     "id": "q75",
+     "num": "75",
+     "type": "free",
+     "prompt": "What is the chemical formula of orthophosphate? What process does this form of phosphorus play a key role in?",
+     "points": 2,
+     "topic": "b",
+     "answerSource": "key",
+     "rubric": [
+      {
+       "text": "PO₄³⁻",
+       "pts": 1
+      },
+      {
+       "text": "Photosynthesis",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Orthophosphate is PO₄³⁻. It plays a key role in photosynthesis (through ATP/ADP energy transfer).",
+     "explanation": "Orthophosphate is the reactive, bioavailable form of phosphorus that plants and algae take up directly."
+    },
+    {
+     "id": "q76",
+     "num": "76",
+     "type": "multi",
+     "prompt": "Which of the following are correct statements about changing water temperatures? (Mark all correct answers.)",
+     "points": 2,
+     "topic": "i",
+     "answerSource": "key",
+     "choices": [
+      "Organisms will become more susceptible to disease as water temperatures increase",
+      "The ability of water to hold dissolved oxygen will increase as water temperatures increase",
+      "Thermal pollution can lead to the overpopulation of aquatic plants",
+      "A change in water temperature can benefit certain species",
+      "Species can quickly die as a result of sudden temperature changes"
+     ],
+     "answers": [
+      0,
+      2,
+      3,
+      4
+     ],
+     "explanation": "Warmer water holds less dissolved oxygen, so the second statement is false. The rest are true: heat stress increases disease, warm water can fuel plant growth, some species benefit, and sudden changes cause thermal shock."
+    },
+    {
+     "id": "q77",
+     "num": "77",
+     "type": "multi",
+     "prompt": "Which of the following are key elements in the manometric method of determining BOD? (Mark all correct answers.)",
+     "points": 2,
+     "topic": "i",
+     "answerSource": "key",
+     "choices": [
+      "Pressure sensor",
+      "Seeding",
+      "Sealed container with a CO₂ absorbing substance",
+      "Dilution of sample",
+      "Oxygen consumption measurement"
+     ],
+     "answers": [
+      0,
+      2,
+      4
+     ],
+     "explanation": "In manometric (respirometric) BOD, microbes in a sealed bottle use O₂ while the CO₂ they release is absorbed (e.g. by KOH), so the pressure drop read by the sensor gives oxygen consumption. Dilution and seeding belong to the standard dilution method."
+    },
+    {
+     "id": "q78",
+     "num": "78",
+     "type": "free",
+     "prompt": "Potentiometry is used to measure what data type? Briefly explain this process in a sentence or two.",
+     "points": 3,
+     "topic": "i",
+     "answerSource": "key",
+     "rubric": [
+      {
+       "text": "pH",
+       "pts": 1
+      },
+      {
+       "text": "An electronic amplifier detects the difference in electrical potential between two electrodes",
+       "pts": 1
+      },
+      {
+       "text": "and converts that potential difference to pH units",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "pH. A pH meter's electronic amplifier detects the difference in electrical potential between the measuring (glass) electrode and the reference electrode and converts that voltage to pH units.",
+     "explanation": "The voltage across the glass membrane changes about 59 mV per pH unit at 25 °C."
+    },
+    {
+     "id": "q79",
+     "num": "79",
+     "type": "short",
+     "prompt": "Provide an example of suspended solids.",
+     "points": 1,
+     "topic": "i",
+     "answerSource": "key",
+     "accept": [
+      "silt",
+      "clay",
+      "plankton",
+      "algae",
+      "fine organic debris",
+      "silt and clay particles",
+      "sediment",
+      "particulate matter",
+      "phytoplankton",
+      "detritus"
+     ],
+     "explanation": "Suspended solids are particles that stay in the water column and can be caught on a filter: silt, clay, plankton, algae and fine organic debris."
+    },
+    {
+     "id": "q80",
+     "num": "80",
+     "type": "numeric",
+     "prompt": "While walking past a pond on a sunny day, you notice a very large amount of algae has grown in the water. What would you expect the minimum pH value of the lake to be?",
+     "points": 1,
+     "topic": "c",
+     "answerSource": "key",
+     "value": 8,
+     "tol": 0.25,
+     "explanation": "Heavy photosynthesis removes CO₂ (carbonic acid) from the water and pushes pH up; a pH above about 8 is a sign of a large algae population."
+    },
+    {
+     "id": "q81",
+     "num": "81",
+     "type": "free",
+     "prompt": "What parameter would be used to determine the extent of respiration throughout the ocean? How would you calculate this parameter?",
+     "points": 2,
+     "topic": "c",
+     "answerSource": "key",
+     "rubric": [
+      {
+       "text": "Apparent oxygen utilization (AOU)",
+       "pts": 1
+      },
+      {
+       "text": "AOU = the DO the water would have in equilibrium with the atmosphere at its temperature and salinity (saturation) minus the measured DO",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Apparent oxygen utilization (AOU). AOU = saturation DO concentration (what the water would hold in equilibrium with the atmosphere at its temperature and salinity) − measured DO concentration.",
+     "explanation": "Once water leaves the surface, oxygen is used by respiration and decomposition but not replaced, so the oxygen deficit (AOU) measures how much respiration has occurred. (The key gives 1 + 2 points, but the question is worth 2.)"
+    },
+    {
+     "id": "q82",
+     "num": "82",
+     "type": "free",
+     "prompt": "A CTD instrument is capable of measuring what three data types?",
+     "points": 3,
+     "topic": "j",
+     "answerSource": "key",
+     "rubric": [
+      {
+       "text": "Temperature",
+       "pts": 1
+      },
+      {
+       "text": "Pressure (depth)",
+       "pts": 1
+      },
+      {
+       "text": "Salinity (conductivity)",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Temperature, pressure (depth) and salinity (from conductivity).",
+     "explanation": "CTD stands for conductivity, temperature and depth; conductivity is converted to salinity and pressure gives depth."
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,723 @@
+{
+  "id": "mit20",
+  "title": "MIT Invitational 2020",
+  "tournament": "MIT Invitational",
+  "year": 2020,
+  "division": "C",
+  "timeLimit": 50,
+  "officialKey": false,
+  "notes": "This file is the exam only (January 25, 2020): there is no answer key, and the separate image sheet and answer sheet (diagrams, organism photos, life table) are missing. All answers were worked out by Claude. Questions that need the missing images or tables are skipped, as is the hands-on salinometer part.",
+  "skipped": [
+    {"num": "I-8", "reason": "needs Diagram 1 (coral reef zones) from the image sheet, which isn't in the file"},
+    {"num": "I-14", "reason": "needs Diagram 2 (estuary types) from the image sheet, which isn't in the file"},
+    {"num": "I-II-3, I-II-4a, I-II-4b", "reason": "need Diagram A (submerged vegetation in Virginia over time), which isn't in the file"},
+    {"num": "I-II-5a, I-II-5b, I-II-5c", "reason": "need the blue crab life table from the answer sheet, which isn't in the file"},
+    {"num": "I-II-6a, I-II-6b, I-II-7a, I-II-7b, I-II-7c", "reason": "need the Chesapeake Bay food web (Diagram B) and the answer to 5b, which aren't in the file"},
+    {"num": "I-III-3", "reason": "needs Diagram C (wastewater treatment steps) and the answer-sheet table, which aren't in the file"},
+    {"num": "II-I-1, II-I-2, II-I-3, II-I-7 (all parts)", "reason": "organism identification from Images O, I, J and K on the image sheet, which isn't in the file; the follow-up parts depend on knowing the organism"},
+    {"num": "II-I-4a, II-I-5a, II-I-6a, II-I-6b, II-I-8a, II-I-9a", "reason": "ask which image on the missing image sheet shows the organism"},
+    {"num": "II-I-10", "reason": "identify the six unused images on the missing image sheet"},
+    {"num": "II-II-4", "reason": "needs Diagram E (crown-of-thorns outbreaks since 1998), which isn't in the file"},
+    {"num": "II-II-8", "reason": "needs Diagram F (map of sugarcane farms), which isn't in the file"},
+    {"num": "III-III-4, III-III-5, III-III-6, III-III-7", "reason": "need Diagram G (30-day BOD curves), which isn't in the file"},
+    {"num": "IV-1, IV-2", "reason": "hands-on salinometer testing"}
+  ],
+  "sections": [
+    {
+      "title": "Part I: Marine and Estuary Ecology - Multiple Choice",
+      "questions": [
+        {
+          "id": "p1q1", "num": "I-1", "type": "mc", "points": 2, "topic": "f", "answerSource": "claude", "confidence": "high",
+          "prompt": "Which of the following is not a method of preventing sediment pollution?",
+          "choices": ["Allowing soil to be rich in humus", "Allowing several different types of plants to grow together", "Allowing indigenous plants to grow along riverbanks", "Allowing cattle to overgraze, and then switching fields"],
+          "answer": 3,
+          "explanation": "Overgrazing strips vegetation and exposes bare soil, which increases erosion. Humus-rich soil, mixed plantings and native riparian plants all hold soil in place."
+        },
+        {
+          "id": "p1q2", "num": "I-2", "type": "mc", "points": 2, "topic": "f", "answerSource": "claude", "confidence": "high",
+          "prompt": "Which area has the most run-off after a storm?",
+          "choices": ["Urban", "Agricultural", "Suburban", "Forest"],
+          "answer": 0,
+          "explanation": "Urban areas are mostly impervious surfaces (roads, roofs, parking lots), so rain cannot infiltrate and nearly all of it runs off."
+        },
+        {
+          "id": "p1q3", "num": "I-3", "type": "mc", "points": 2, "topic": "b", "answerSource": "claude", "confidence": "high",
+          "prompt": "Aquifers are directly supplied water by which of the following processes?",
+          "choices": ["Infiltration", "Runoff", "Transpiration", "Condensation"],
+          "answer": 0,
+          "explanation": "Water soaks into the ground (infiltration) and percolates down to recharge groundwater aquifers."
+        },
+        {
+          "id": "p1q4", "num": "I-4", "type": "mc", "points": 2, "topic": "c", "answerSource": "claude", "confidence": "high",
+          "prompt": "What type of intermolecular forces increase surface tension in water?",
+          "choices": ["London dispersion", "Hydrogen bonding", "Dipole-dipole", "Ion-dipole"],
+          "answer": 1,
+          "explanation": "Water's high surface tension comes from hydrogen bonds pulling surface molecules toward each other and inward."
+        },
+        {
+          "id": "p1q5", "num": "I-5", "type": "mc", "points": 2, "topic": "c", "answerSource": "claude", "confidence": "high",
+          "prompt": "How many hydrogen bonds can a molecule of water participate in?",
+          "choices": ["1", "2", "3", "4"],
+          "answer": 3,
+          "explanation": "Each water molecule can donate two hydrogen bonds (through its two H atoms) and accept two (through the two lone pairs on oxygen), for four in total."
+        },
+        {
+          "id": "p1q6", "num": "I-6", "type": "mc", "points": 2, "topic": "e", "answerSource": "claude", "confidence": "high",
+          "prompt": "What percentage of energy in an organism is passed onto the next trophic level?",
+          "choices": ["5%", "10%", "20%", "50%"],
+          "answer": 1,
+          "explanation": "By the 10% rule, only about a tenth of the energy at one trophic level is stored in the next; the rest is lost as heat, used in metabolism, or not eaten."
+        },
+        {
+          "id": "p1q7", "num": "I-7", "type": "mc", "points": 2, "topic": "e", "answerSource": "claude", "confidence": "medium",
+          "prompt": "Which of the following is an example of predator partitioning in a Chesapeake Bay ecosystem?",
+          "choices": ["Bald eagles and ospreys both consume large piscivorous fish.", "If the bald eagle disappeared, ospreys would have greater access to piscivorous fish.", "Snakes only consume rats, while cranes only consume frogs.", "Frogs are more likely to survive to reproduce while rats are less likely to survive to reproduce when snakes are present."],
+          "answer": 2,
+          "explanation": "Partitioning means predators divide up the available prey so they don't compete: snakes take rats and cranes take frogs. Choice A is overlap (competition) and B describes competitive release."
+        },
+        {
+          "id": "p1q9", "num": "I-9", "type": "mc", "points": 2, "topic": "e", "answerSource": "claude", "confidence": "high",
+          "prompt": "Which of the following best describes the bottleneck effect?",
+          "choices": ["A few individuals in the population colonize a new, isolated habitat", "A catastrophe kills off most of the population at random and leaves few survivors", "The population exceeds carrying capacity and death rates begin to surpass birth rates", "The population jumps from one steady state to another, with no intermediates"],
+          "answer": 1,
+          "explanation": "A bottleneck is a sharp, random reduction in population size (e.g. a disaster) that leaves few survivors and reduced genetic diversity. Choice A is the founder effect."
+        },
+        {
+          "id": "p1q10", "num": "I-10", "type": "mc", "points": 2, "topic": "e", "answerSource": "claude", "confidence": "medium",
+          "prompt": "Some algae live on the shells of turtles. This is an example of:",
+          "choices": ["Obligate mutualism", "Facultative mutualism", "Commensalism", "Amensalism"],
+          "answer": 2,
+          "explanation": "The algae gain a place to live and access to light, while the turtle is generally neither helped nor harmed, which is commensalism."
+        },
+        {
+          "id": "p1q11", "num": "I-11", "type": "mc", "points": 2, "topic": "e", "answerSource": "claude", "confidence": "medium",
+          "prompt": "A lion catches the last remaining gazelle in the grassland, causing other lions to go without food for the day. What type of competition is this?",
+          "choices": ["Apparent", "Interference", "Intraspecific", "Interspecific"],
+          "answer": 2,
+          "explanation": "The competitors are all lions, members of the same species, so this is intraspecific competition (it works by using up the shared resource, not by direct fighting, so it is not interference)."
+        },
+        {
+          "id": "p1q12", "num": "I-12", "type": "mc", "points": 2, "topic": "b", "answerSource": "claude", "confidence": "high",
+          "prompt": "The Haber-Bosch process fixes nitrogen into what molecule?",
+          "choices": ["NO₂⁻", "NO₃⁻", "NH₃", "NH₄⁺"],
+          "answer": 2,
+          "explanation": "Haber-Bosch combines N₂ and H₂ over an iron catalyst at high pressure and temperature to make ammonia: N₂ + 3H₂ → 2NH₃."
+        },
+        {
+          "id": "p1q13", "num": "I-13", "type": "mc", "points": 2, "topic": "b", "answerSource": "claude", "confidence": "high",
+          "prompt": "In which of the following places can phosphorus be found naturally?",
+          "choices": ["Nucleic acids", "Phospholipids", "Rocks", "All of the above"],
+          "answer": 3,
+          "explanation": "Phosphorus is in the phosphate backbone of DNA/RNA, in phospholipid membranes, and in phosphate rocks, the main reservoir of the phosphorus cycle."
+        },
+        {
+          "id": "p1q15", "num": "I-15", "type": "mc", "points": 2, "topic": "a", "answerSource": "claude", "confidence": "high",
+          "prompt": "Diagram 2 (not included) shows estuaries classified as bar-built, coastal-plain, fjord and tectonic. The estuaries in this image are classified by what features? What other features can estuaries be classified by?",
+          "choices": ["Bathymetry, topography", "Topography, bathymetry", "Water circulation, geology", "Geology, water circulation"],
+          "answer": 3,
+          "explanation": "Bar-built, coastal-plain, fjord and tectonic estuaries are classified by geology (how they formed). Estuaries can also be classified by water circulation (salt-wedge, partially mixed, well-mixed, inverse)."
+        }
+      ]
+    },
+    {
+      "title": "Part I: Scenario - The Chesapeake Bay",
+      "questions": [
+        {
+          "id": "p1s2q1", "num": "I-II-1", "type": "short", "points": 1, "topic": "a", "answerSource": "claude", "confidence": "high",
+          "prompt": "What type of estuary is the Chesapeake Bay?",
+          "accept": ["coastal plain estuary", "coastal plain", "drowned river valley", "drowned river valley estuary", "coastal-plain"],
+          "explanation": "The Chesapeake Bay is the largest coastal plain (drowned river valley) estuary in the United States."
+        },
+        {
+          "id": "p1s2q2", "num": "I-II-2", "type": "free", "points": 1, "topic": "a", "answerSource": "claude", "confidence": "high",
+          "prompt": "How was the Chesapeake Bay estuary formed?",
+          "rubric": [
+            {"text": "Rising sea level after the last ice age flooded (drowned) the ancient Susquehanna River valley", "pts": 1}
+          ],
+          "modelAnswer": "As glaciers melted at the end of the last ice age (about 10,000-18,000 years ago), sea level rose and flooded the valley of the ancient Susquehanna River, forming a drowned river valley. (Its location was also influenced by a meteor impact crater about 35 million years ago.)",
+          "explanation": "Coastal plain estuaries form when post-glacial sea-level rise floods existing river valleys; the Chesapeake is the drowned lower Susquehanna valley."
+        }
+      ]
+    },
+    {
+      "title": "Part I: Scenario - Local Water Pollution",
+      "context": "You identify a group of farms that have been using fertilizer excessively and a local factory that has been dumping sewage in Virginia, near the James River, a Chesapeake Bay tributary.",
+      "questions": [
+        {
+          "id": "p1s3q1", "num": "I-III-1", "type": "mc", "points": 1, "topic": "f", "answerSource": "claude", "confidence": "high",
+          "prompt": "Is the factory considered a point source or a non-point source of pollution?",
+          "choices": ["Point source", "Non-point source"],
+          "answer": 0,
+          "explanation": "The factory discharges from a single identifiable location (a pipe or outfall), so it is a point source."
+        },
+        {
+          "id": "p1s3q2", "num": "I-III-2", "type": "mc", "points": 1, "topic": "f", "answerSource": "claude", "confidence": "high",
+          "prompt": "Is run-off from the farm fertilizers considered a point source or a non-point source of pollution?",
+          "choices": ["Point source", "Non-point source"],
+          "answer": 1,
+          "explanation": "Fertilizer runoff washes off large areas of land with no single discharge point, so it is non-point source pollution."
+        },
+        {
+          "id": "p1s3q4", "num": "I-III-4", "type": "free", "points": 10, "topic": "d", "answerSource": "claude", "confidence": "medium",
+          "prompt": "You want to make the river water potable, and begin with the first two steps of potable water treatment: coagulation and flocculation. Briefly describe the purposes and processes of coagulation and flocculation, as well as factors you would consider in selecting a coagulant and a mixing speed.",
+          "rubric": [
+            {"text": "Coagulation purpose: neutralize the (negative) charges on small suspended/colloidal particles so they stop repelling and can stick together", "pts": 2},
+            {"text": "Coagulation process: add a coagulant (alum, ferric chloride/sulfate, polymers) with rapid, intense mixing to disperse it quickly", "pts": 2},
+            {"text": "Flocculation purpose/process: slow, gentle mixing so destabilized particles collide and clump into larger, heavier flocs that can settle", "pts": 2},
+            {"text": "Coagulant selection factors (any two): water pH/alkalinity, temperature, turbidity/type of particles, cost, amount of sludge produced, dose found by jar test", "pts": 2},
+            {"text": "Mixing speed: rapid mix for coagulation; slow mixing in flocculation (too fast breaks up the flocs, too slow lets them settle in the basin or not collide)", "pts": 2}
+          ],
+          "modelAnswer": "Coagulation: suspended and colloidal particles carry negative charges that keep them apart. A coagulant such as alum (aluminum sulfate), ferric chloride or a cationic polymer is added and rapidly mixed for a short time so it disperses evenly and neutralizes those charges. Flocculation: the water is then stirred slowly and gently for a longer time so the destabilized particles collide and grow into large, heavy flocs that will settle in sedimentation. In choosing a coagulant, consider the water's pH and alkalinity (alum works best in a certain pH range and consumes alkalinity), temperature, turbidity and particle type, cost, and how much sludge it creates, usually testing doses with a jar test. Mixing speed must be rapid during coagulation but slow during flocculation, because too much shear breaks the flocs apart while too little mixing gives too few collisions.",
+          "explanation": "Coagulation is fast chemical destabilization and flocculation is slow physical aggregation. Both depend on matching the chemical and the mixing energy to the water being treated."
+        },
+        {
+          "id": "p1s3q5", "num": "I-III-5", "type": "free", "points": 6, "topic": "d", "answerSource": "claude", "confidence": "medium",
+          "prompt": "You encounter an issue during sedimentation: the particles are not settling. List and explain three reasons why this could be happening.",
+          "rubric": [
+            {"text": "Reason 1 with explanation, e.g. wrong coagulant dose or pH, so charges aren't neutralized and flocs don't form", "pts": 2},
+            {"text": "Reason 2 with explanation, e.g. flocs broken by too much mixing/turbulence, or too little flocculation time, so flocs are too small/light", "pts": 2},
+            {"text": "Reason 3 with explanation, e.g. cold water (higher viscosity slows settling), flow too fast / short-circuiting (not enough detention time), or light particles such as algae that float", "pts": 2}
+          ],
+          "modelAnswer": "1) The coagulant dose or pH is wrong, so particle charges aren't neutralized and good flocs never form. 2) Flocs were broken apart by excessive mixing or turbulence (or flocculation was too short), leaving particles too small and light to settle. 3) The water is cold, so its higher viscosity slows settling; or the flow rate through the basin is too high (short-circuiting, short detention time), so particles leave before they can settle; algae or other low-density particles may also float instead of sinking.",
+          "explanation": "Settling depends on large, dense flocs and calm water with enough time; anything that prevents floc formation or disturbs quiescent conditions stops particles from settling."
+        }
+      ]
+    },
+    {
+      "title": "Part II: Coral Reef Organisms - Short Answer",
+      "context": "The image sheet for this part isn't included; these questions name the organism they ask about.",
+      "questions": [
+        {
+          "id": "p2q4b", "num": "II-I-4b", "type": "free", "points": 3, "topic": "h", "answerSource": "claude", "confidence": "medium",
+          "prompt": "What is the impact of long-spined sea urchins on coral reef ecosystems?",
+          "rubric": [
+            {"text": "They are herbivores that graze algae (turf and macroalgae)", "pts": 1},
+            {"text": "This keeps algae from overgrowing and outcompeting corals", "pts": 1},
+            {"text": "It clears space for coral larvae to settle (or: their loss, as in the 1983 Caribbean die-off, caused shifts to algae-dominated reefs)", "pts": 1}
+          ],
+          "modelAnswer": "Long-spined sea urchins (Diadema) are key grazers that eat algae off the reef. By keeping algae in check they stop it from smothering and outcompeting corals and they open up bare surfaces where coral larvae can settle. When Diadema died off across the Caribbean in 1983-84, many reefs shifted from coral to algae dominance.",
+          "explanation": "Diadema grazing controls algae; without it, macroalgae overgrow reefs and prevent coral recovery."
+        },
+        {
+          "id": "p2q4c", "num": "II-I-4c", "type": "free", "points": 3, "topic": "h", "answerSource": "claude", "confidence": "medium",
+          "prompt": "What are three factors that impede the repopulation of long-spined sea urchins in reefs where they are scarce?",
+          "rubric": [
+            {"text": "Allee effect: at low density, broadcast-spawned eggs and sperm rarely meet, so fertilization success is low", "pts": 1},
+            {"text": "Low larval supply/recruitment (few adults to produce larvae; larvae carried away by currents)", "pts": 1},
+            {"text": "Any other valid factor: predation on juveniles, loss of reef structure/crevices for shelter, algae-covered surfaces unsuitable for settlement, disease, pollution", "pts": 1}
+          ],
+          "modelAnswer": "1) The Allee effect: they are broadcast spawners, so when urchins are sparse, eggs and sperm rarely meet and fertilization fails. 2) Low recruitment: few adults means few larvae, and larvae are spread by currents, so little settles locally. 3) High predation on juveniles combined with loss of the complex reef structure and crevices they hide in (and algae-covered surfaces that are poor settlement sites).",
+          "explanation": "Low density itself prevents recovery in broadcast spawners, and degraded reefs give juveniles little shelter from predators."
+        },
+        {
+          "id": "p2q5b", "num": "II-I-5b", "type": "free", "points": 1, "topic": "h", "answerSource": "claude", "confidence": "high",
+          "prompt": "What habitat does the Nassau grouper occupy?",
+          "rubric": [
+            {"text": "Coral reefs / rocky reef bottoms (juveniles in seagrass beds, macroalgae and mangroves)", "pts": 1}
+          ],
+          "modelAnswer": "Tropical western Atlantic and Caribbean coral reefs and rocky reef bottoms, usually near caves and crevices; juveniles live in seagrass beds, macroalgae and around mangroves.",
+          "explanation": "Nassau groupers are reef-associated fish that shelter in reef crevices and move to deeper reef edges to spawn."
+        },
+        {
+          "id": "p2q5c", "num": "II-I-5c", "type": "short", "points": 1, "topic": "h", "answerSource": "claude", "confidence": "low",
+          "prompt": "What other organism on this year's list of macroflora and fauna is commonly consumed by the Nassau grouper?",
+          "accept": ["spiny lobster", "lobster", "banded coral shrimp", "shrimp", "parrotfish", "crab", "crabs"],
+          "explanation": "Nassau groupers are ambush predators of fish and crustaceans such as crabs, lobsters and shrimp. Which answers counted depends on the 2020 organism list."
+        },
+        {
+          "id": "p2q5d", "num": "II-I-5d", "type": "short", "points": 1, "topic": "h", "answerSource": "claude", "confidence": "medium",
+          "prompt": "What is the conservation status of the Nassau grouper?",
+          "accept": ["critically endangered", "endangered", "CR"],
+          "explanation": "The IUCN listed the Nassau grouper as Critically Endangered in 2018 (it was Endangered before); it is listed as Threatened under the US Endangered Species Act."
+        },
+        {
+          "id": "p2q5e", "num": "II-I-5e", "type": "free", "points": 3, "topic": "h", "answerSource": "claude", "confidence": "high",
+          "prompt": "What reproduction habit of the Nassau grouper contributes to its conservation status?",
+          "rubric": [
+            {"text": "They form spawning aggregations", "pts": 1},
+            {"text": "Huge numbers gather at the same predictable sites and times (winter full moons)", "pts": 1},
+            {"text": "so fishers can easily catch most of the breeding adults at once, wiping out the reproductive population (worsened by slow maturity)", "pts": 1}
+          ],
+          "modelAnswer": "Nassau groupers reproduce in spawning aggregations: thousands gather at the same reef sites around the full moons of winter each year. Because the timing and location are predictable, fishers target the aggregations and can remove most of the breeding adults at once, and many aggregations have disappeared entirely. Late maturity (about 4-8 years) slows recovery further.",
+          "explanation": "Aggregation spawning makes the breeding stock extremely vulnerable to overfishing, which is the main reason the species is critically endangered."
+        },
+        {
+          "id": "p2q6c", "num": "II-I-6c", "type": "free", "points": 3, "topic": "h", "answerSource": "claude", "confidence": "high",
+          "prompt": "What anatomical feature makes the moray eel unique from all other animals? Explain the function of this feature.",
+          "rubric": [
+            {"text": "A second set of jaws in the throat (pharyngeal jaws)", "pts": 1},
+            {"text": "These jaws shoot forward into the mouth to grab prey", "pts": 1},
+            {"text": "and pull it back into the throat/esophagus, making up for morays' weak suction feeding", "pts": 1}
+          ],
+          "modelAnswer": "Moray eels have movable pharyngeal jaws, a second set of toothed jaws in the throat. After the main jaws bite prey, the pharyngeal jaws launch forward into the mouth, grab the prey and drag it back into the esophagus. This lets morays swallow large prey without the strong suction feeding most fish use, which suits life in narrow crevices.",
+          "explanation": "Morays are the only animals known to use pharyngeal jaws that move forward into the mouth to capture and transport prey."
+        },
+        {
+          "id": "p2q6d", "num": "II-I-6d", "type": "free", "points": 1, "topic": "h", "answerSource": "claude", "confidence": "high",
+          "prompt": "Why does consuming a moray eel lead to food poisoning?",
+          "rubric": [
+            {"text": "As top predators they bioaccumulate ciguatoxin (from Gambierdiscus dinoflagellates), causing ciguatera", "pts": 1}
+          ],
+          "modelAnswer": "Moray eels are top predators, so they bioaccumulate ciguatoxin made by the dinoflagellate Gambierdiscus and passed up the food chain. Eating them can cause ciguatera fish poisoning.",
+          "explanation": "Ciguatoxin is passed up the food chain and builds up in large predatory reef fish like morays, groupers and barracuda."
+        },
+        {
+          "id": "p2q8b", "num": "II-I-8b", "type": "free", "points": 2, "topic": "h", "answerSource": "claude", "confidence": "high",
+          "prompt": "Why is the humphead wrasse endangered?",
+          "rubric": [
+            {"text": "Overfishing, especially for the luxury live reef food fish trade (and juveniles caught for grow-out/aquariums)", "pts": 1},
+            {"text": "Slow life history: long-lived, slow growth, late maturity and low reproductive rate, so populations recover slowly", "pts": 1}
+          ],
+          "modelAnswer": "The humphead (Napoleon) wrasse is heavily overfished, mainly for the live reef food fish trade in Asia, where it is a costly delicacy, and fishers often use cyanide or target juveniles. It grows slowly, matures late and reproduces slowly, so its populations cannot recover from the fishing pressure; habitat loss adds to the problem.",
+          "explanation": "High value in the live fish trade plus a slow K-selected life history makes the species highly vulnerable."
+        },
+        {
+          "id": "p2q8c", "num": "II-I-8c", "type": "free", "points": 2, "topic": "h", "answerSource": "claude", "confidence": "high",
+          "prompt": "The humphead wrasse is considered an umbrella species. What does this mean, and what implications does this have on the species around it?",
+          "rubric": [
+            {"text": "Umbrella species: protecting it (and its large habitat range) indirectly protects many other species", "pts": 1},
+            {"text": "Implication: conservation measures for the wrasse (reef protection, fishing limits) benefit the whole reef community sharing its habitat", "pts": 1}
+          ],
+          "modelAnswer": "An umbrella species is one whose protection indirectly protects many other species, because conserving it requires protecting large areas of its habitat. Protecting humphead wrasse habitat and limiting fishing also shelters the many other reef species living there, and the wrasse itself helps the reef by eating crown-of-thorns starfish and sea urchins.",
+          "explanation": "Protecting a wide-ranging species like the humphead wrasse protects the whole reef community inside its range."
+        },
+        {
+          "id": "p2q8d", "num": "II-I-8d", "type": "free", "points": 1, "topic": "h", "answerSource": "claude", "confidence": "high",
+          "prompt": "How does the humphead wrasse reproduce?",
+          "rubric": [
+            {"text": "Protogynous hermaphrodite (some females change into males) and/or broadcast (pelagic) spawning in aggregations", "pts": 1}
+          ],
+          "modelAnswer": "Humphead wrasses are protogynous hermaphrodites: they start as females and some later change into males. They reproduce sexually by spawning in aggregations, releasing eggs and sperm into the water (pelagic spawning).",
+          "explanation": "Like many wrasses, humphead wrasses change sex from female to male, and they broadcast spawn in groups."
+        },
+        {
+          "id": "p2q9b", "num": "II-I-9b", "type": "free", "points": 2, "topic": "h", "answerSource": "claude", "confidence": "high",
+          "prompt": "How do the flamingo tongue snail's feeding habits defend it against predators?",
+          "rubric": [
+            {"text": "It feeds on toxic gorgonians (sea fans and sea whips)", "pts": 1},
+            {"text": "and stores (sequesters) their toxic chemicals in its body, making it distasteful/toxic to predators", "pts": 1}
+          ],
+          "modelAnswer": "The flamingo tongue eats gorgonian soft corals such as sea fans, which contain toxic defensive chemicals. It stores these toxins in its own tissues, so it tastes bad or is toxic to predators.",
+          "explanation": "Taking up chemical defenses from food makes the snail unpalatable."
+        },
+        {
+          "id": "p2q9c", "num": "II-I-9c", "type": "short", "points": 1, "topic": "h", "answerSource": "claude", "confidence": "high",
+          "prompt": "The flamingo tongue snail also uses its bright colors to warn its predators. What is this process called?",
+          "accept": ["aposematism", "aposematic coloration", "warning coloration", "aposematic"],
+          "explanation": "Bright warning colors that advertise toxicity or bad taste are called aposematism."
+        },
+        {
+          "id": "p2q9d", "num": "II-I-9d", "type": "free", "points": 2, "topic": "h", "answerSource": "claude", "confidence": "high",
+          "prompt": "The bright colors of the flamingo tongue snail have proven to be detrimental to its conservation status. How so?",
+          "rubric": [
+            {"text": "Snorkelers, divers and shell collectors take them because of their attractive colors", "pts": 1},
+            {"text": "The colors are in the living mantle, so once collected (dead) the shell is dull; collection depletes populations for nothing", "pts": 1}
+          ],
+          "modelAnswer": "Their striking spotted colors make them a favorite for divers, snorkelers and shell/aquarium collectors to pick up. But the color is in the living mantle tissue covering the shell, so once the snail dies the shell is plain and dull. Collecting removes many snails from reefs without even getting the pretty shell.",
+          "explanation": "Over-collection because of their looks has reduced flamingo tongue populations in popular dive areas."
+        },
+        {
+          "id": "p2q9e", "num": "II-I-9e", "type": "free", "points": 2, "topic": "h", "answerSource": "claude", "confidence": "medium",
+          "prompt": "What is the relationship between the flamingo tongue snail and coral reefs?",
+          "rubric": [
+            {"text": "It is a predator/parasite of gorgonian soft corals (sea fans, sea whips), eating their polyps and tissue", "pts": 1},
+            {"text": "It usually moves on before killing the colony, so damage is limited (the coral can regrow); it is part of the reef food web", "pts": 1}
+          ],
+          "modelAnswer": "The flamingo tongue lives on and feeds on gorgonian soft corals such as sea fans and sea whips, a parasitic/predatory relationship. It eats the polyps and tissue but usually moves to another colony before killing the one it is on, so the coral can regrow, and in normal numbers it does little lasting harm.",
+          "explanation": "The flamingo tongue depends on gorgonians for food (and its defensive toxins), acting like a grazer or parasite that the coral usually survives."
+        }
+      ]
+    },
+    {
+      "title": "Part II: Scenario - The Great Barrier Reef",
+      "context": "Diagram D (not included) showed mass coral bleaching on the Great Barrier Reef in 2016 and 2017. Before 2017, mass bleaching had only occurred four times in the reef's history. Sugarcane farms near the reef use large amounts of fertilizer.",
+      "questions": [
+        {
+          "id": "p2s2q1", "num": "II-II-1", "type": "free", "points": 3, "topic": "g", "answerSource": "claude", "confidence": "high",
+          "prompt": "In your own words, describe what coral bleaching is.",
+          "rubric": [
+            {"text": "Stress (mainly high water temperature; also light, pollution, low salinity) causes corals to expel their symbiotic zooxanthellae", "pts": 1},
+            {"text": "The coral loses its color, so the white calcium carbonate skeleton shows through the clear tissue", "pts": 1},
+            {"text": "Without the algae's photosynthetic food the coral starves; it can die if the stress lasts too long", "pts": 1}
+          ],
+          "modelAnswer": "Coral bleaching happens when stress, mainly unusually warm water, causes corals to expel the symbiotic zooxanthellae living in their tissues. The algae give corals most of their color and food, so the coral turns white as its skeleton shows through the transparent tissue. Bleached corals are starving and weakened; if conditions return to normal quickly they can regain their algae, but prolonged bleaching kills them.",
+          "explanation": "Bleaching is the breakdown of the coral-zooxanthellae symbiosis under stress."
+        },
+        {
+          "id": "p2s2q2", "num": "II-II-2", "type": "free", "points": 1, "topic": "g", "answerSource": "claude", "confidence": "high",
+          "prompt": "What is the significance of the two mass bleachings occurring in back-to-back years (2016 and 2017)?",
+          "rubric": [
+            {"text": "Corals had no time to recover between events (recovery takes about a decade), so damage compounds; shows bleaching is becoming more frequent", "pts": 1}
+          ],
+          "modelAnswer": "It left no time for recovery: reefs need roughly 10 years or more to recover from a mass bleaching, so a second event a year later hit already weakened corals and killed many of them. It also shows mass bleaching is becoming much more frequent as the oceans warm.",
+          "explanation": "Back-to-back events eliminate the recovery window corals need, compounding mortality."
+        },
+        {
+          "id": "p2s2q3", "num": "II-II-3", "type": "free", "points": 2, "topic": "g", "answerSource": "claude", "confidence": "high",
+          "prompt": "The mass bleaching in 2017 occurred even in the absence of an El Niño event. What is an El Niño event, and why is this significant?",
+          "rubric": [
+            {"text": "El Niño: a periodic warming of surface waters in the central/eastern tropical Pacific (weakened trade winds) that changes global weather and usually brings marine heat waves", "pts": 1},
+            {"text": "Significance: past mass bleachings were tied to El Niño; bleaching without one shows background ocean warming from climate change is now enough to cause it", "pts": 1}
+          ],
+          "modelAnswer": "El Niño is the warm phase of the El Niño-Southern Oscillation: trade winds weaken and warm surface water spreads across the central and eastern tropical Pacific, shifting weather patterns and causing marine heat waves. Earlier mass bleachings (such as 1998 and 2016) coincided with El Niño, so bleaching in 2017 without one shows that baseline ocean temperatures from climate change are now high enough to cause mass bleaching on their own.",
+          "explanation": "Bleaching without El Niño's extra heat points to long-term warming as the driver."
+        },
+        {
+          "id": "p2s2q5a", "num": "II-II-5a", "type": "free", "points": 2, "topic": "g", "answerSource": "claude", "confidence": "high",
+          "prompt": "Is increased runoff from nearby farms a valid cause of crown-of-thorns starfish outbreaks? Explain why or why not.",
+          "rubric": [
+            {"text": "Valid", "pts": 1},
+            {"text": "Nutrients in runoff fuel phytoplankton blooms, which feed COTS larvae, so more larvae survive", "pts": 1}
+          ],
+          "modelAnswer": "Valid. Fertilizer runoff adds nitrogen and phosphorus that cause phytoplankton blooms; crown-of-thorns larvae feed on phytoplankton, so many more of them survive to settle on the reef, triggering an outbreak.",
+          "explanation": "The nutrient-enrichment (larval starvation) hypothesis links agricultural runoff to COTS outbreaks."
+        },
+        {
+          "id": "p2s2q5b", "num": "II-II-5b", "type": "free", "points": 2, "topic": "g", "answerSource": "claude", "confidence": "high",
+          "prompt": "Is overfishing of tritons a valid cause of crown-of-thorns starfish outbreaks? Explain why or why not.",
+          "rubric": [
+            {"text": "Valid", "pts": 1},
+            {"text": "Giant triton snails are natural predators of COTS; removing them (shell collecting) reduces predation control", "pts": 1}
+          ],
+          "modelAnswer": "Valid. The giant triton snail is one of the few predators of adult crown-of-thorns starfish. Heavy collection of tritons for their shells removed this predator and reduced natural control of starfish numbers.",
+          "explanation": "The predator-removal hypothesis says losing COTS predators (tritons, some fish) allows outbreaks."
+        },
+        {
+          "id": "p2s2q5c", "num": "II-II-5c", "type": "free", "points": 2, "topic": "g", "answerSource": "claude", "confidence": "medium",
+          "prompt": "Is decreased water temperature a valid cause of crown-of-thorns starfish outbreaks? Explain why or why not.",
+          "rubric": [
+            {"text": "Not valid", "pts": 1},
+            {"text": "COTS larvae develop and survive better in warmer water; cooler water slows development, so it would not cause an outbreak", "pts": 1}
+          ],
+          "modelAnswer": "Not valid. Crown-of-thorns larvae grow and survive better in warmer water, so a decrease in water temperature would slow their development and reduce, not cause, outbreaks.",
+          "explanation": "Warmer, nutrient-rich water favors COTS larvae; cooling does the opposite."
+        },
+        {
+          "id": "p2s2q5d", "num": "II-II-5d", "type": "free", "points": 2, "topic": "g", "answerSource": "claude", "confidence": "high",
+          "prompt": "Is an increased phytoplankton population a valid cause of crown-of-thorns starfish outbreaks? Explain why or why not.",
+          "rubric": [
+            {"text": "Valid", "pts": 1},
+            {"text": "Phytoplankton is the food of COTS larvae; more food means higher larval survival and more settling starfish", "pts": 1}
+          ],
+          "modelAnswer": "Valid. Crown-of-thorns larvae feed on phytoplankton, and their survival is usually food-limited. More phytoplankton means far more larvae survive to settle, leading to an outbreak a few years later.",
+          "explanation": "Larval food supply is a key control on COTS recruitment."
+        },
+        {
+          "id": "p2s2q6", "num": "II-II-6", "type": "free", "points": 1, "topic": "g", "answerSource": "claude", "confidence": "high",
+          "prompt": "What is the impact of crown-of-thorns starfish on coral reef health?",
+          "rubric": [
+            {"text": "They eat coral polyps, killing large areas of coral during outbreaks (a major cause of coral cover loss)", "pts": 1}
+          ],
+          "modelAnswer": "Crown-of-thorns starfish eat live coral polyps by everting their stomachs over the coral. During outbreaks they kill huge areas of coral, and they are one of the main causes of declining coral cover on the Great Barrier Reef.",
+          "explanation": "Outbreak densities of COTS can strip reefs of most of their living coral."
+        },
+        {
+          "id": "p2s2q7", "num": "II-II-7", "type": "free", "points": 4, "topic": "g", "answerSource": "claude", "confidence": "medium",
+          "prompt": "Why is it difficult to control the crown-of-thorns starfish population? What is currently being done to control the population, and is it effective? Why or why not?",
+          "rubric": [
+            {"text": "Difficult because: very high fecundity (millions of eggs), larvae spread widely, outbreaks cover huge areas, starfish hide in the reef/are venomous", "pts": 1},
+            {"text": "Current control: divers cull starfish by injecting them with bile salts or vinegar (single-shot injection); also improving water quality to reduce nutrient runoff", "pts": 1},
+            {"text": "Effectiveness: works locally to protect high-value reefs", "pts": 1},
+            {"text": "but is labor-intensive and can't cover the whole reef, and doesn't fix the underlying cause (nutrients), so outbreaks return", "pts": 1}
+          ],
+          "modelAnswer": "COTS are hard to control because a single female can release tens of millions of eggs, larvae drift over large distances, outbreaks span hundreds of reefs, and the starfish hide in crevices and have venomous spines. Today divers cull them one by one with a single injection of bile salts or vinegar, and programs aim to cut nutrient runoff from farms. Culling is effective at protecting specific high-value reefs, but it is expensive and labor-intensive, can't reach the whole 2,300 km reef, and doesn't address the nutrient runoff that drives outbreaks, so overall it is only partly effective.",
+          "explanation": "Targeted culling saves individual reefs, but the scale of outbreaks and their root causes limit what it can do."
+        },
+        {
+          "id": "p2s2q9", "num": "II-II-9", "type": "free", "points": 1, "topic": "f", "answerSource": "claude", "confidence": "high",
+          "prompt": "What is the impact of fertilizers on water quality, in general?",
+          "rubric": [
+            {"text": "Excess nutrients (N, P) cause eutrophication: algal blooms, then low dissolved oxygen when the algae decompose", "pts": 1}
+          ],
+          "modelAnswer": "Fertilizers add excess nitrogen and phosphorus, causing eutrophication: algal blooms that block light, and then low dissolved oxygen (hypoxia) when the algae die and decompose.",
+          "explanation": "Nutrient loading is the main driver of eutrophication and dead zones."
+        },
+        {
+          "id": "p2s2q10a", "num": "II-II-10a", "type": "short", "points": 1, "topic": "f", "answerSource": "claude", "confidence": "high",
+          "prompt": "Sugarcane farms also contain a large amount of loose sediment. How does increased sediment pollution impact water temperature?",
+          "accept": ["increases it", "increases", "raises it", "higher temperature", "warmer", "increase"],
+          "explanation": "Suspended particles absorb sunlight and transfer the heat to the water, so turbid water warms up (which also lowers its dissolved oxygen)."
+        },
+        {
+          "id": "p2s2q10b", "num": "II-II-10b", "type": "free", "points": 2, "topic": "f", "answerSource": "claude", "confidence": "high",
+          "prompt": "What are two effects that sediment pollution has on fish?",
+          "rubric": [
+            {"text": "Effect 1, e.g. clogs or damages gills, making breathing harder", "pts": 1},
+            {"text": "Effect 2, e.g. reduces visibility for finding food/avoiding predators, smothers eggs and spawning habitat, lowers growth and disease resistance", "pts": 1}
+          ],
+          "modelAnswer": "Suspended sediment clogs and abrades fish gills, reducing oxygen uptake, and it lowers visibility so fish have trouble finding prey and avoiding predators. Settling sediment also smothers eggs and spawning habitat.",
+          "explanation": "Sediment harms fish physically (gills, eggs) and ecologically (feeding, habitat)."
+        },
+        {
+          "id": "p2s2q11", "num": "II-II-11", "type": "free", "points": 4, "topic": "g", "answerSource": "claude", "confidence": "medium",
+          "prompt": "How does the presence of sugarcane farms impact the crown-of-thorns starfish population AND coral reef health? Explain.",
+          "rubric": [
+            {"text": "Fertilizer runoff adds nutrients that cause phytoplankton blooms", "pts": 1},
+            {"text": "which feed COTS larvae, increasing survival and causing outbreaks that eat the coral", "pts": 1},
+            {"text": "Sediment runoff increases turbidity: less light for zooxanthellae, smothering of corals, warmer water", "pts": 1},
+            {"text": "Nutrients favor macroalgae that compete with coral (and herbicides harm zooxanthellae), so coral health declines overall", "pts": 1}
+          ],
+          "modelAnswer": "Sugarcane farms along the coast send fertilizer, sediment and pesticides into rivers that flow onto the reef. The nutrients trigger phytoplankton blooms, the food of crown-of-thorns larvae, so more larvae survive and starfish outbreaks eat large areas of coral. At the same time, sediment makes the water murky and warmer, cuts the light available to the corals' zooxanthellae and can smother corals; extra nutrients also help macroalgae outcompete corals, and herbicides harm the zooxanthellae. Together these weaken the reef and slow its recovery.",
+          "explanation": "Agricultural runoff harms reefs directly (sediment, nutrients, herbicides) and indirectly by fueling COTS outbreaks."
+        }
+      ]
+    },
+    {
+      "title": "Part III: Water Monitoring and Analysis - Multiple Choice",
+      "questions": [
+        {
+          "id": "p3q1", "num": "III-1", "type": "mc", "points": 2, "topic": "i", "answerSource": "claude", "confidence": "medium",
+          "prompt": "Suppose you have a sample of water. As the total dissolved solids of the sample increase, what happens to the temperature and turbidity of the sample, respectively?",
+          "choices": ["Increase, increase", "Decrease, decrease", "Increase, decrease", "No change, increase"],
+          "answer": 0,
+          "explanation": "Water with more solids absorbs more solar heat, so it warms, and the standard monitoring guides link higher solids with higher turbidity. Strictly, only suspended solids raise turbidity."
+        },
+        {
+          "id": "p3q2", "num": "III-2", "type": "mc", "points": 2, "topic": "i", "answerSource": "claude", "confidence": "high",
+          "prompt": "Above what concentration of E. coli is a water sample considered unsafe to drink?",
+          "choices": ["0 colonies/100 mL", "50 colonies/100 mL", "100 colonies/100 mL", "200 colonies/100 mL"],
+          "answer": 0,
+          "explanation": "Drinking water standards allow zero E. coli (or fecal coliform) per 100 mL; any detection makes it unsafe to drink. Higher limits such as 126 or 200 per 100 mL apply to swimming water."
+        },
+        {
+          "id": "p3q3", "num": "III-3", "type": "mc", "points": 2, "topic": "i", "answerSource": "claude", "confidence": "high",
+          "prompt": "As temperature increases, what happens to dissolved oxygen in a water sample?",
+          "choices": ["Increases", "Decreases", "No change", "Can't predict dissolved oxygen levels from temperature changes"],
+          "answer": 1,
+          "explanation": "Gases are less soluble in warmer water, so DO decreases as temperature rises."
+        },
+        {
+          "id": "p3q4", "num": "III-4", "type": "mc", "points": 2, "topic": "i", "answerSource": "claude", "confidence": "medium",
+          "prompt": "The Winkler Method uses what chemical practice to determine what quality of water?",
+          "choices": ["Redox reaction, biological oxygen demand", "Redox reaction, dissolved oxygen", "Titration, biological oxygen demand", "Titration, dissolved oxygen"],
+          "answer": 3,
+          "explanation": "The Winkler method is a titration (iodometric, with sodium thiosulfate) that measures dissolved oxygen. The titration does rely on redox reactions, but titration is the practice usually named."
+        },
+        {
+          "id": "p3q5", "num": "III-5", "type": "mc", "points": 2, "topic": "i", "answerSource": "claude", "confidence": "medium",
+          "prompt": "Which of the following is not a cause of turbidity variation in a lake?",
+          "choices": ["Natural color of the water changes", "Nearby mining contributes colloids to the sample", "pH of the sample increases due to dissolved OH⁻", "Seasonal variations cause nutrients to be released from the bottom"],
+          "answer": 2,
+          "explanation": "Dissolved hydroxide ions change pH but do not scatter light, so they don't change turbidity. Colloids, color and nutrient-driven algae growth all affect cloudiness."
+        },
+        {
+          "id": "p3q6", "num": "III-6", "type": "mc", "points": 2, "topic": "i", "answerSource": "claude", "confidence": "high",
+          "prompt": "Which of the following is not an effect of increasing the turbidity of water on organisms?",
+          "choices": ["Reduction of efficiency of fish gills and respiration", "Fewer nutrients and particulate matter for consumption", "Decreased primary productivity and photosynthesis", "Increased temperature"],
+          "answer": 1,
+          "explanation": "Turbid water carries more particles and attached nutrients, not fewer. The other choices are real effects: clogged gills, less light for photosynthesis and warmer water."
+        },
+        {
+          "id": "p3q7", "num": "III-7", "type": "mc", "points": 2, "topic": "c", "answerSource": "claude", "confidence": "high",
+          "prompt": "Which of the following processes decreases the pH of water?",
+          "choices": ["Fossil fuel emissions", "Volcano emissions", "Dissolving limestone", "Both A and B"],
+          "answer": 3,
+          "explanation": "Fossil fuel burning and volcanoes both release CO₂ and SO₂ (and fossil fuels release NOₓ), which form acids in water. Dissolving limestone raises pH."
+        },
+        {
+          "id": "p3q8", "num": "III-8", "type": "mc", "points": 2, "topic": "j", "answerSource": "claude", "confidence": "medium",
+          "prompt": "Which of the following will occur when the salinity of a water sample increases?",
+          "choices": ["Density decreases", "Heat capacity decreases", "Conductivity decreases", "None of the above"],
+          "answer": 1,
+          "explanation": "The specific heat of seawater (about 3.99 J/g·°C) is lower than that of fresh water (4.18 J/g·°C) and falls further as salinity rises. Density and conductivity both increase with salinity."
+        },
+        {
+          "id": "p3q9", "num": "III-9", "type": "mc", "points": 2, "topic": "i", "answerSource": "claude", "confidence": "medium",
+          "prompt": "Which of the following is not a source of nitrates in water?",
+          "choices": ["Acid rain", "Sewage", "Fertilizer", "Erosion"],
+          "answer": 3,
+          "explanation": "Acid rain contains nitric acid, and sewage and fertilizer are major nitrate sources. Nitrate dissolves and leaches rather than sticking to soil, so erosion is mainly a source of phosphate and sediment, not nitrate."
+        },
+        {
+          "id": "p3q10", "num": "III-10", "type": "mc", "points": 2, "topic": "i", "answerSource": "claude", "confidence": "high",
+          "prompt": "Which of the following situations will not increase dissolved oxygen content in a river?",
+          "choices": ["High altitude", "Dam removal", "More riparian vegetation", "All of the above"],
+          "answer": 0,
+          "explanation": "At high altitude the air pressure is lower, so water holds less oxygen. Removing dams restores flowing, aerated water, and riparian vegetation shades and cools the stream, both raising DO."
+        },
+        {
+          "id": "p3q11", "num": "III-11", "type": "mc", "points": 2, "topic": "i", "answerSource": "claude", "confidence": "high",
+          "prompt": "Which of the following characteristics are true of nitrates?",
+          "choices": ["Insoluble in water", "Blue in color", "Produce a rotten egg smell", "None of the above"],
+          "answer": 3,
+          "explanation": "Nitrates are highly soluble, colorless and odorless. The rotten egg smell is hydrogen sulfide."
+        },
+        {
+          "id": "p3q12", "num": "III-12", "type": "mc", "points": 2, "topic": "i", "answerSource": "claude", "confidence": "high",
+          "prompt": "All of the following are sources of fecal coliform except:",
+          "choices": ["Wastewater discharge", "Livestock runoff", "Organic plant debris", "Septic tank overflow"],
+          "answer": 2,
+          "explanation": "Fecal coliforms come from the intestines of warm-blooded animals, so plant debris is not a source; the others all carry human or animal waste."
+        },
+        {
+          "id": "p3q13", "num": "III-13", "type": "mc", "points": 2, "topic": "b", "answerSource": "claude", "confidence": "high",
+          "prompt": "Which form of phosphorus is readily available for biological processes without further breakdown in aquatic organisms?",
+          "choices": ["Phosphates", "Orthophosphates", "Polyphosphates", "Biphosphorus"],
+          "answer": 1,
+          "explanation": "Orthophosphate (PO₄³⁻, reactive phosphorus) can be taken up directly by plants and algae. Polyphosphates and organic phosphates must first be broken down."
+        },
+        {
+          "id": "p3q14", "num": "III-14", "type": "mc", "points": 2, "topic": "i", "answerSource": "claude", "confidence": "high",
+          "prompt": "What unit is turbidity usually measured in?",
+          "choices": ["NTU", "mg/L", "M", "ft"],
+          "answer": 0,
+          "explanation": "Turbidity is measured with a nephelometer in Nephelometric Turbidity Units (NTU)."
+        },
+        {
+          "id": "p3q15", "num": "III-15", "type": "mc", "points": 2, "topic": "i", "answerSource": "claude", "confidence": "high",
+          "prompt": "If most people in a town are suffering from an upset stomach, diarrhea, ear infections, and/or rashes, which water quality test should be performed?",
+          "choices": ["Phosphates", "Total solids", "Nitrates", "Fecal coliform"],
+          "answer": 3,
+          "explanation": "These symptoms point to waterborne pathogens from sewage, which the fecal coliform test indicates."
+        }
+      ]
+    },
+    {
+      "title": "Part III: Scenario - Aragonite in Coral Reefs",
+      "context": "For calculation questions, round answers to 2 decimal places.",
+      "questions": [
+        {
+          "id": "p3s2q1", "num": "III-II-1", "type": "free", "points": 5, "topic": "c", "answerSource": "claude", "confidence": "medium",
+          "prompt": "Our oceans contain a natural buffer system using the carbonate and bicarbonate ions. Write the equation for this buffer system.",
+          "rubric": [
+            {"text": "CO₂ + H₂O ⇌ H₂CO₃", "pts": 1},
+            {"text": "H₂CO₃ ⇌ H⁺ + HCO₃⁻", "pts": 2},
+            {"text": "HCO₃⁻ ⇌ H⁺ + CO₃²⁻", "pts": 2}
+          ],
+          "modelAnswer": "CO₂(aq) + H₂O ⇌ H₂CO₃ ⇌ H⁺ + HCO₃⁻ ⇌ 2H⁺ + CO₃²⁻",
+          "explanation": "Dissolved CO₂ forms carbonic acid, which dissociates into bicarbonate and then carbonate. The reversible bicarbonate/carbonate steps soak up or release H⁺, which is what buffers ocean pH."
+        },
+        {
+          "id": "p3s2q2", "num": "III-II-2", "type": "free", "points": 4, "topic": "c", "answerSource": "claude", "confidence": "high",
+          "prompt": "Describe what happens to the equilibrium of this system when excess carbon dioxide dissolves in the ocean as a result of burning fossil fuels. What happens to the pH of the ocean? How does the buffer compensate?",
+          "rubric": [
+            {"text": "Extra CO₂ shifts the equilibrium to the right (Le Chatelier), making more H₂CO₃", "pts": 1},
+            {"text": "which releases more H⁺", "pts": 1},
+            {"text": "so the ocean's pH decreases (ocean acidification)", "pts": 1},
+            {"text": "Buffer: carbonate ions combine with the extra H⁺ to form bicarbonate (CO₃²⁻ + H⁺ → HCO₃⁻), limiting the pH drop but using up carbonate", "pts": 1}
+          ],
+          "modelAnswer": "Adding CO₂ pushes the equilibrium to the right, forming more carbonic acid, which dissociates and releases H⁺, so ocean pH falls. The buffer partly compensates because carbonate ions react with the extra H⁺ to form bicarbonate (CO₃²⁻ + H⁺ → HCO₃⁻). This limits the pH change, but it uses up carbonate ions that calcifying organisms need.",
+          "explanation": "The carbonate buffer resists pH change by consuming H⁺, at the cost of lowering the carbonate concentration."
+        },
+        {
+          "id": "p3s2q3", "num": "III-II-3", "type": "numeric", "points": 4, "topic": "c", "answerSource": "claude", "confidence": "high",
+          "prompt": "The average ocean pH is about 8.1. Suppose a sample of ocean water has an H⁺ concentration of 8.0 × 10⁻⁷ M. How many times more acidic is this sample compared to the average ocean pH? (Round to 2 decimal places.)",
+          "value": 100.71, "tol": 1.0, "unit": "times",
+          "explanation": "Average ocean water has [H⁺] = 10^(-8.1) = 7.94 × 10⁻⁹ M. The ratio is 8.0 × 10⁻⁷ / 7.94 × 10⁻⁹ ≈ 100.7, so the sample (pH ≈ 6.10) is about 100 times more acidic."
+        },
+        {
+          "id": "p3s2q4", "num": "III-II-4", "type": "free", "points": 2, "topic": "c", "answerSource": "claude", "confidence": "high",
+          "prompt": "Calcifying organisms use dissolved carbonate and calcium to produce calcium carbonate: Ca²⁺ + CO₃²⁻ ⇌ CaCO₃. When excess fossil fuels are burned, what is the effect on CaCO₃ concentration?",
+          "rubric": [
+            {"text": "CaCO₃ decreases (less forms, or it dissolves)", "pts": 1},
+            {"text": "because extra CO₂/H⁺ uses up carbonate ions (to form bicarbonate), shifting the equilibrium to the left", "pts": 1}
+          ],
+          "modelAnswer": "CaCO₃ decreases. Burning fossil fuels adds CO₂ to the ocean, and the extra H⁺ combines with carbonate ions to make bicarbonate. With less CO₃²⁻ available, the equilibrium shifts left, so less calcium carbonate forms and existing CaCO₃ tends to dissolve.",
+          "explanation": "Removing a reactant (CO₃²⁻) shifts the equilibrium toward the reactants, by Le Chatelier's principle."
+        },
+        {
+          "id": "p3s2q5", "num": "III-II-5", "type": "free", "points": 2, "topic": "c", "answerSource": "claude", "confidence": "high",
+          "prompt": "There are different forms of calcium carbonate, one notably being aragonite. What is aragonite?",
+          "rubric": [
+            {"text": "A crystal form (polymorph) of calcium carbonate, CaCO₃ (orthorhombic; more soluble than calcite)", "pts": 1},
+            {"text": "used by corals (and many mollusks/pteropods) to build their skeletons and shells", "pts": 1}
+          ],
+          "modelAnswer": "Aragonite is a crystalline form (polymorph) of calcium carbonate, CaCO₃, with an orthorhombic crystal structure. It is more soluble than calcite and is the mineral that corals, pteropods and many mollusks use to build their skeletons and shells.",
+          "explanation": "Aragonite and calcite are both CaCO₃ but have different crystal structures; aragonite's higher solubility makes it sensitive to acidification."
+        },
+        {
+          "id": "p3s2q6", "num": "III-II-6", "type": "numeric", "points": 3, "topic": "c", "answerSource": "claude", "confidence": "high",
+          "prompt": "Given a Ca²⁺ concentration of 1.0 × 10⁻⁴ M, a lower-than-average CO₃²⁻ concentration of 1.0 × 10⁻⁴ M and a solubility product of 1.4 × 10⁻⁸, calculate the aragonite saturation state Ωa. (Round to 2 decimal places.)",
+          "value": 0.71, "tol": 0.01,
+          "explanation": "Ωa = [Ca²⁺][CO₃²⁻] / Ksp = (1.0 × 10⁻⁴)(1.0 × 10⁻⁴) / 1.4 × 10⁻⁸ = 1.0 × 10⁻⁸ / 1.4 × 10⁻⁸ ≈ 0.71."
+        },
+        {
+          "id": "p3s2q7", "num": "III-II-7", "type": "free", "points": 3, "topic": "c", "answerSource": "claude", "confidence": "high",
+          "prompt": "Is the sample of water from the previous question (Ωa ≈ 0.71) oversaturated or undersaturated with aragonite, and why? What does this mean for mineral formation?",
+          "rubric": [
+            {"text": "Undersaturated", "pts": 1},
+            {"text": "because Ω is less than 1 (ion product smaller than Ksp)", "pts": 1},
+            {"text": "Aragonite won't form spontaneously and existing aragonite tends to dissolve; calcifiers struggle to build shells/skeletons", "pts": 1}
+          ],
+          "modelAnswer": "Undersaturated, because Ωa = 0.71 is less than 1: the product of the calcium and carbonate concentrations is smaller than the solubility product. Aragonite will not precipitate; instead exposed aragonite tends to dissolve, so corals and other calcifiers have to spend much more energy to build or even keep their skeletons.",
+          "explanation": "Ω > 1 favors precipitation, Ω = 1 is equilibrium, and Ω < 1 favors dissolution."
+        },
+        {
+          "id": "p3s2q8", "num": "III-II-8", "type": "free", "points": 2, "topic": "c", "answerSource": "claude", "confidence": "high",
+          "prompt": "The saturation horizon is the depth at which water changes from oversaturated to undersaturated. If surface waters contain more H⁺ and less carbonate, as in ocean acidification, what happens to the saturation horizon and why?",
+          "rubric": [
+            {"text": "The saturation horizon becomes shallower (moves up toward the surface)", "pts": 1},
+            {"text": "because lower carbonate lowers Ω everywhere, so Ω drops below 1 at a shallower depth", "pts": 1}
+          ],
+          "modelAnswer": "The saturation horizon rises (gets shallower). With less carbonate, the saturation state is lower throughout the water column, so the point where Ω falls below 1 is reached at a shallower depth, exposing more organisms to corrosive, undersaturated water.",
+          "explanation": "Acidification shrinks the layer of oversaturated surface water by pulling the undersaturated zone upward."
+        },
+        {
+          "id": "p3s2q9", "num": "III-II-9", "type": "free", "points": 5, "topic": "g", "answerSource": "claude", "confidence": "medium",
+          "prompt": "Knowing what you know now about the chemistry behind ocean acidification, what is the overall impact of ocean acidification on coral reefs?",
+          "rubric": [
+            {"text": "Less carbonate / lower aragonite saturation makes calcification harder", "pts": 1},
+            {"text": "Slower coral growth and weaker, less dense skeletons", "pts": 1},
+            {"text": "Reef framework dissolves/erodes faster than it is built (net erosion), and reefs lose structure", "pts": 1},
+            {"text": "Reduced recruitment and slower recovery from other stresses (bleaching, storms); combined effect with warming", "pts": 1},
+            {"text": "Loss of habitat and biodiversity for reef organisms and of ecosystem services (fisheries, coastal protection)", "pts": 1}
+          ],
+          "modelAnswer": "Acidification lowers carbonate ion concentration and aragonite saturation, so corals must spend more energy to calcify. They grow more slowly and build weaker, more porous skeletons, while bioerosion and dissolution of the reef framework speed up, so reefs can shift from net growth to net erosion and lose their three-dimensional structure. Coral larvae settle and survive less well, and reefs recover more slowly from bleaching and storms, especially combined with warming. The loss of reef structure removes habitat for thousands of species and reduces fisheries and coastal protection.",
+          "explanation": "Lower Ω attacks the reef's calcium carbonate foundation, which weakens the whole ecosystem."
+        }
+      ]
+    },
+    {
+      "title": "Part III: Scenario - Dissolved Oxygen and BOD Testing",
+      "context": "A lab has a sample of wastewater with bacteria in it and asks you to perform a 5-day BOD test. You measure dissolved oxygen before and after the five-day incubation by the Winkler method, titrating the sample in acidic solution with standardized sodium thiosulfate, Na₂S₂O₃. The equations are:\n(1) 2Mn²⁺(aq) + 4OH⁻(aq) + O₂(aq) → 2MnO₂(s) + 2H₂O(l)\n(2) MnO₂(s) + 4H⁺(aq) + 2I⁻(aq) → Mn²⁺(aq) + I₂(aq) + 2H₂O(l)\n(3) I₂(aq) + 2S₂O₃²⁻(aq) → S₄O₆²⁻(aq) + 2I⁻(aq)\nYou titrated 10.00 mL samples of the water, one before and one after the five-day incubation. This required 10.00 mL and 2.00 mL, respectively, of 0.00100 M Na₂S₂O₃. (O₂ = 32.00 g/mol)",
+      "questions": [
+        {
+          "id": "p3s3q1", "num": "III-III-1", "type": "free", "points": 5, "topic": "i", "answerSource": "claude", "confidence": "high",
+          "prompt": "Combine the three Winkler equations and balance the overall equation.",
+          "rubric": [
+            {"text": "Multiplies equations (2) and (3) by 2 to match the 2 MnO₂ from equation (1)", "pts": 1},
+            {"text": "Cancels the intermediates (Mn²⁺, MnO₂, I₂, I⁻)", "pts": 1},
+            {"text": "Combines 4OH⁻ with 4H⁺ into water", "pts": 1},
+            {"text": "Final: O₂ + 4H⁺ + 4S₂O₃²⁻ → 2S₄O₆²⁻ + 2H₂O", "pts": 2}
+          ],
+          "modelAnswer": "(1) + 2×(2) + 2×(3): 2Mn²⁺ + 4OH⁻ + O₂ + 2MnO₂ + 8H⁺ + 4I⁻ + 2I₂ + 4S₂O₃²⁻ → 2MnO₂ + 2H₂O + 2Mn²⁺ + 2I₂ + 4H₂O + 2S₄O₆²⁻ + 4I⁻. Cancelling Mn²⁺, MnO₂, I₂ and I⁻, and combining 4OH⁻ + 4H⁺ → 4H₂O, gives: O₂ + 4H⁺ + 4S₂O₃²⁻ → 2S₄O₆²⁻ + 2H₂O.",
+          "explanation": "The net reaction shows 1 mol O₂ consumes 4 mol thiosulfate, the ratio used to calculate DO. Atoms and charge (−4 on each side) balance."
+        },
+        {
+          "id": "p3s3q2a", "num": "III-III-2 (before)", "type": "numeric", "points": 3, "topic": "i", "answerSource": "claude", "confidence": "high",
+          "prompt": "Calculate the dissolved oxygen concentration in the water sample BEFORE incubation, in mg/L (10.00 mL sample, 10.00 mL of 0.00100 M Na₂S₂O₃).",
+          "value": 8.00, "tol": 0.05, "unit": "mg/L",
+          "explanation": "Thiosulfate: 0.01000 L × 0.00100 M = 1.00 × 10⁻⁵ mol. O₂ = 1.00 × 10⁻⁵ / 4 = 2.50 × 10⁻⁶ mol × 32.00 g/mol = 8.00 × 10⁻⁵ g = 0.0800 mg in 0.01000 L, which is 8.00 mg/L."
+        },
+        {
+          "id": "p3s3q2b", "num": "III-III-2 (after)", "type": "numeric", "points": 3, "topic": "i", "answerSource": "claude", "confidence": "high",
+          "prompt": "Calculate the dissolved oxygen concentration in the water sample AFTER the 5-day incubation, in mg/L (10.00 mL sample, 2.00 mL of 0.00100 M Na₂S₂O₃).",
+          "value": 1.60, "tol": 0.02, "unit": "mg/L",
+          "explanation": "Thiosulfate: 0.00200 L × 0.00100 M = 2.00 × 10⁻⁶ mol. O₂ = 5.00 × 10⁻⁷ mol × 32.00 g/mol = 1.60 × 10⁻⁵ g = 0.0160 mg in 0.01000 L, which is 1.60 mg/L."
+        },
+        {
+          "id": "p3s3q3", "num": "III-III-3", "type": "numeric", "points": 4, "topic": "i", "answerSource": "claude", "confidence": "medium",
+          "prompt": "Using your two DO values (8.00 mg/L before and 1.60 mg/L after the 5-day period), calculate the BOD-5. The dilution was performed using 100 mL of the original sample in a 400 mL BOD bottle.",
+          "value": 25.6, "tol": 0.3, "unit": "mg/L",
+          "explanation": "BOD₅ = (DOi − DOf) / P, where P = 100/400 = 0.25 is the fraction of sample in the bottle. (8.00 − 1.60) / 0.25 = 6.40 / 0.25 = 25.60 mg/L. The test says 'of diluted sample', so some graders may have accepted the undiluted drop of 6.40 mg/L."
+        },
+        {
+          "id": "p3s3q8", "num": "III-III-8", "type": "free", "points": 10, "topic": "i", "answerSource": "claude", "confidence": "medium",
+          "prompt": "A coworker measured DO and BOD at four sites moving downstream from a sewage treatment plant's pollution zone. Describe (or sketch) what the DO and BOD curves look like as distance from the pollution zone increases, plotting both on the same graph, and label the four zones: clean water, pollution zone, active decomposition zone, recovery zone.",
+          "rubric": [
+            {"text": "Zones in order: clean water (upstream), pollution zone (at the outfall), active decomposition zone, recovery zone; curves labeled DO and BOD", "pts": 1},
+            {"text": "DO is high (near saturation) in the clean water zone", "pts": 1},
+            {"text": "DO starts falling at the pollution zone", "pts": 1},
+            {"text": "DO reaches its minimum in the active decomposition zone (the oxygen sag)", "pts": 2},
+            {"text": "DO rises back toward clean-water levels in the recovery zone", "pts": 1},
+            {"text": "BOD is low in the clean water zone", "pts": 1},
+            {"text": "BOD spikes to its maximum at the pollution zone, where the sewage enters", "pts": 2},
+            {"text": "BOD gradually decreases through the decomposition and recovery zones", "pts": 1}
+          ],
+          "modelAnswer": "Clean water zone: DO high, BOD low. Pollution zone: sewage enters, BOD jumps to its maximum and DO starts to fall. Active decomposition zone: bacteria decompose the organic matter, so DO drops to its lowest point (the oxygen sag) while BOD declines from its peak. Recovery zone: with most organic matter used up, BOD keeps falling toward background levels and reaeration brings DO back up toward clean-water levels. Drawn together, the DO curve forms a 'sag' (a dip with its low point in the decomposition zone) and the BOD curve is roughly its mirror image, peaking at the outfall.",
+          "explanation": "This is the classic dissolved oxygen sag curve: decomposition of sewage consumes oxygen faster than reaeration replaces it until the organic load is used up."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,446 @@
+{
+  "id": "duso21",
+  "title": "Duke Invitational 2021",
+  "tournament": "Duke University Science Olympiad Invitational",
+  "year": 2021,
+  "division": "C",
+  "timeLimit": 50,
+  "officialKey": false,
+  "notes": "This file is the exam only, with no answer key, so every answer was worked out by Claude; check the low-confidence ones against your notes. Questions 3, 12 and 32 were the test's tiebreakers.",
+  "skipped": [{"num": "cover", "reason": "rules and honor statement page, no questions"}],
+  "sections": [
+    {
+      "title": "Part I: Marine and Estuary Ecology",
+      "context": "You are a toxicologist, and you get called to a small town in eastern North Carolina where some residents have fallen ill after drinking the municipal water. Upon arrival, you learn that the town gets its water from the Cape Fear River watershed, which is contaminated with GenX and other forms of per- and polyfluoroalkyl substances (PFAS). These chemicals are present in the drinking water of an estimated 1 million North Carolinians.",
+      "questions": [
+        {
+          "id": "q1", "num": "1", "type": "free", "points": 3, "topic": "f",
+          "prompt": "Based on what you know about PFAS, list three symptoms the residents might exhibit.",
+          "rubric": [
+            {"text": "Any one of: liver damage / elevated liver enzymes; high cholesterol; thyroid disease", "pts": 1},
+            {"text": "A second from: weakened immune system (poorer vaccine response); kidney or testicular cancer; ulcerative colitis", "pts": 1},
+            {"text": "A third from: pregnancy-induced hypertension/preeclampsia; low birth weight; hormone (endocrine) disruption; or any not already given above", "pts": 1}
+          ],
+          "modelAnswer": "Liver damage (elevated liver enzymes), increased cholesterol, and thyroid disease. Others: weakened immune response, kidney or testicular cancer, pregnancy-induced high blood pressure.",
+          "answerSource": "claude", "confidence": "medium",
+          "explanation": "PFAS exposure is linked (by EPA and the C8 Science Panel) to high cholesterol, liver and thyroid effects, immune suppression, some cancers and pregnancy problems. Acute illness from drinking water is unusual; these are mostly long-term effects."
+        },
+        {
+          "id": "q2", "num": "2", "type": "free", "points": 2, "topic": "f",
+          "prompt": "Some pregnant people exposed to GenX were concerned about it harming their unborn children. How might unborn babies be exposed to these chemicals?",
+          "rubric": [
+            {"text": "The mother takes in GenX (drinking water, food) and it circulates in her blood", "pts": 1},
+            {"text": "It crosses the placenta into the fetus (umbilical cord blood / amniotic fluid)", "pts": 1}
+          ],
+          "modelAnswer": "The mother absorbs GenX from contaminated drinking water into her bloodstream, and the chemical crosses the placenta into the baby's blood through the umbilical cord (it has also been found in amniotic fluid).",
+          "answerSource": "claude", "confidence": "high",
+          "explanation": "PFAS are water-soluble and bind blood proteins, so they move from the mother's blood across the placenta; PFAS are routinely detected in cord blood."
+        },
+        {
+          "id": "q3", "num": "3", "type": "free", "points": 4, "topic": "f",
+          "prompt": "A study conducted by NC State University found that GenX does not stay in the bloodstream for an extended period of time. Despite this, GenX was shown to have detrimental effects on the offspring of pregnant mice. Come up with an explanation for how this occurs. (Tiebreaker)",
+          "rubric": [
+            {"text": "GenX crosses the placenta while it is in the mother's blood, so the fetus is exposed even if only briefly", "pts": 1},
+            {"text": "It accumulates in tissues such as the placenta and liver rather than staying in the blood", "pts": 1},
+            {"text": "It damages the placenta (lesions), reducing nutrient/oxygen flow to the fetus, or disrupts hormones (endocrine disruption)", "pts": 1},
+            {"text": "Exposure during critical developmental windows causes lasting harm (e.g., low birth weight), and repeated daily exposure keeps re-dosing", "pts": 1}
+          ],
+          "modelAnswer": "Even though GenX is cleared from the blood quickly, it doesn't need to stay there to do harm. While it circulates it crosses the placenta and accumulates in the placenta and the maternal liver. In the NC State mouse study, GenX caused placental lesions and maternal liver changes; a damaged placenta delivers less oxygen and nutrients, so pups were born smaller. It may also act as an endocrine disruptor. Because fetal development has critical windows, a short exposure at the wrong time causes permanent effects, and people drinking contaminated water are re-exposed every day.",
+          "answerSource": "claude", "confidence": "medium",
+          "explanation": "The 2019 NC State/EPA study of pregnant mice found GenX caused placental abnormalities, higher maternal liver weight and lower pup birth weight. Harm comes from tissue accumulation and damage during development, not long blood half-life."
+        },
+        {
+          "id": "q4", "num": "4", "type": "mc", "points": 1, "topic": "f",
+          "prompt": "Which bond prevents PFAS chemicals from degrading in the environment?",
+          "choices": ["Carbon-fluorine", "Carbon-hydrogen", "Carbon-carbon", "Carbon-chlorine"],
+          "answer": 0, "answerSource": "claude", "confidence": "high",
+          "explanation": "The carbon-fluorine bond is one of the strongest single bonds in organic chemistry, which is why PFAS are called forever chemicals."
+        },
+        {
+          "id": "q5", "num": "5", "type": "multi", "points": 3, "topic": "f",
+          "prompt": "Which of the following are PFAS chemicals?",
+          "choices": ["Pentafluoroethane", "Chloropentafluoroethane", "1,2-Dibromotetrafluoroethane", "1-Butene", "1,4-Dichloropentane", "Ethanol"],
+          "answers": [0, 1, 2], "answerSource": "claude", "confidence": "medium",
+          "explanation": "PFAS contain fully fluorinated carbons (–CF₃ or –CF₂–). The first three are fluorinated ethanes; 1-butene, 1,4-dichloropentane and ethanol contain no fluorine. (Under the strict OECD definition, 1,2-dibromotetrafluoroethane is borderline because each carbon also carries a bromine, but the test almost certainly counts all three fluorinated compounds.)"
+        },
+        {
+          "id": "q6", "num": "6", "type": "free", "points": 2, "topic": "a",
+          "prompt": "Aside from providing drinking water, watersheds have other functions. List two of them.",
+          "rubric": [
+            {"text": "One function: habitat for plants and wildlife; flood control / water storage; filtering sediment and pollutants; groundwater recharge; nutrient cycling; recreation; irrigation/industry", "pts": 1},
+            {"text": "A second, different function from that list", "pts": 1}
+          ],
+          "modelAnswer": "Watersheds provide habitat for plants and animals, and their wetlands and soils store and filter water, reducing floods and removing sediment and pollutants.",
+          "answerSource": "claude", "confidence": "high",
+          "explanation": "Watersheds collect, store, filter and release water; the land and streams within them support ecosystems, recharge aquifers and provide recreation and agriculture."
+        },
+        {
+          "id": "q7", "num": "7", "type": "free", "points": 2, "topic": "f",
+          "prompt": "How does nonpoint-source pollution occur?",
+          "rubric": [
+            {"text": "Rain or snowmelt runoff moves over and through the ground, picking up pollutants (fertilizer, oil, sediment, pet waste, pesticides)", "pts": 1},
+            {"text": "The pollutants come from many diffuse sources (not one pipe) and are carried into lakes, rivers, estuaries, oceans or groundwater", "pts": 1}
+          ],
+          "modelAnswer": "Rainfall or snowmelt runs off over land, picking up pollutants such as fertilizers, oil, sediment and animal waste from many scattered sources, and carries them into streams, lakes, estuaries and groundwater.",
+          "answerSource": "claude", "confidence": "high",
+          "explanation": "Unlike point-source pollution from a single identifiable outlet, nonpoint-source pollution is diffuse and comes from land runoff across a whole watershed."
+        }
+      ]
+    },
+    {
+      "title": "Part II: Coral Reef Macroflora and Fauna",
+      "questions": [
+        {
+          "id": "q8", "num": "8", "type": "mc", "points": 1, "topic": "g",
+          "context": "This is an image of Neva Shoals, a coral reef near Lisianski Island in Hawai'i. It covers 241,916 acres, nearly the size of O'ahu. (For comparison, the Great Barrier Reef is about 800,000 acres long.)",
+          "figures": [{"page": 3, "imgs": ["p3i1"]}],
+          "prompt": "Which type of coral forms reefs?",
+          "choices": ["Hermatypic", "Ahermatypic"],
+          "answer": 0, "answerSource": "claude", "confidence": "high",
+          "explanation": "Hermatypic (reef-building) corals are stony corals with zooxanthellae that lay down calcium carbonate fast enough to build reefs; ahermatypic corals don't build reefs."
+        },
+        {
+          "id": "q9", "num": "9", "type": "free", "points": 4, "topic": "g",
+          "context": "This is an image of Neva Shoals, a coral reef near Lisianski Island in Hawai'i. It covers 241,916 acres, nearly the size of O'ahu.",
+          "figures": [{"page": 3, "imgs": ["p3i1"]}],
+          "prompt": "According to data compiled by the University of Hawaii, macroalgal overgrowth was the most prevalent disease that impacted Neva Shoals in 2012. What causes this condition, what are some indicators of it, and what are the consequences?",
+          "rubric": [
+            {"text": "Cause: excess nutrients (eutrophication from runoff/sewage) feeding algae growth", "pts": 1},
+            {"text": "Cause: loss of herbivores (overfishing of parrotfish/surgeonfish, urchin die-off) so algae aren't grazed", "pts": 1},
+            {"text": "Indicators: fleshy algae growing over or against live coral tissue, with tissue loss or discoloration where algae touch the coral", "pts": 1},
+            {"text": "Consequences: algae shade and smother coral, compete for space and block larval settlement, leading to coral death and a phase shift to an algae-dominated reef", "pts": 1}
+          ],
+          "modelAnswer": "Macroalgal overgrowth happens when algae outgrow the coral, usually because of extra nutrients (runoff, sewage) and too few herbivores to graze it down. Signs are algae draping over or pressing against live coral, with dead or discolored tissue at the contact. The algae shade and smother the coral, release harmful compounds, take the space coral larvae need to settle, and can kill colonies, shifting the reef from coral to algae.",
+          "answerSource": "claude", "confidence": "medium",
+          "explanation": "Coral and algae compete for space; nutrients tip the balance toward algae and herbivores keep it in check, so either nutrient pollution or overfishing can lead to overgrowth."
+        },
+        {
+          "id": "q10", "num": "10", "type": "free", "points": 4, "topic": "g",
+          "prompt": "Although macroalgal overgrowth was more prevalent, bleaching was more severe. What causes bleaching, what are the indicators, and what are the consequences?",
+          "rubric": [
+            {"text": "Cause: stress, mainly high water temperature (also intense light, pollution, low salinity, disease)", "pts": 1},
+            {"text": "The stressed coral expels its zooxanthellae (or they lose pigment)", "pts": 1},
+            {"text": "Indicators: coral turns pale or white, with the white skeleton showing through clear tissue", "pts": 1},
+            {"text": "Consequences: coral loses its main food source and starves; weaker growth and reproduction, more disease; death if prolonged, leading to reef loss", "pts": 1}
+          ],
+          "modelAnswer": "Bleaching is caused by stress, mostly unusually warm water, but also strong light, pollution or freshwater. The coral expels its zooxanthellae, so its tissue becomes transparent and the coral looks pale or white. Without the algae it loses most of its food, grows and reproduces less, catches diseases more easily, and dies if the stress lasts too long, degrading the reef.",
+          "answerSource": "claude", "confidence": "high",
+          "explanation": "Zooxanthellae supply most of a coral's energy and its color, so losing them both whitens and starves the coral. Corals can recover if conditions return to normal quickly."
+        },
+        {
+          "id": "q11", "num": "11", "type": "numeric", "points": 2, "topic": "g",
+          "prompt": "What percentage of marine life do coral reefs provide a habitat for?",
+          "value": 25, "tol": 5, "unit": "%",
+          "answerSource": "claude", "confidence": "medium",
+          "explanation": "Coral reefs cover less than 1% of the ocean floor but support about 25% (a quarter) of all marine species, the figure NOAA and most references give."
+        },
+        {
+          "id": "q12", "num": "12", "type": "free", "points": 10, "topic": "g",
+          "prompt": "Explain the life cycle and reproductive process of coral reefs. Remember to explain what each step of reproduction entails. (Tiebreaker)",
+          "rubric": [
+            {"text": "Corals reproduce both sexually and asexually", "pts": 1},
+            {"text": "Corals can be hermaphroditic (both gametes) or gonochoric (separate sexes)", "pts": 1},
+            {"text": "Broadcast spawning: many colonies release eggs and sperm (often bundles) into the water at once", "pts": 1},
+            {"text": "Spawning is synchronized by cues such as water temperature, the lunar cycle and day length, often once a year", "pts": 1},
+            {"text": "Fertilization is external in the water column for broadcast spawners", "pts": 1},
+            {"text": "Brooding: some corals fertilize eggs internally and release developed larvae", "pts": 1},
+            {"text": "The embryo becomes a free-swimming ciliated planula larva that drifts in the plankton (days to weeks)", "pts": 1},
+            {"text": "The planula settles on hard substrate and metamorphoses into a founding polyp", "pts": 1},
+            {"text": "The polyp secretes a calcium carbonate skeleton and grows the colony by asexual budding", "pts": 1},
+            {"text": "Asexual fragmentation: broken pieces regrow into new colonies; colonies over time build the reef", "pts": 1}
+          ],
+          "modelAnswer": "Corals reproduce sexually and asexually. Species are either hermaphroditic or have separate sexes. Most reef corals are broadcast spawners: triggered by water temperature, the moon and day length, colonies release eggs and sperm (often in bundles) in a mass spawning, usually once a year, and fertilization happens in the water. Brooders instead fertilize eggs internally and release larvae. A fertilized egg develops into a ciliated planula larva that drifts in the plankton for days to weeks, then settles on a hard surface and metamorphoses into a polyp. The polyp secretes a calcium carbonate skeleton and divides by budding to form a colony of genetically identical polyps. Colonies can also spread by fragmentation, where broken pieces regrow. Over many generations the skeletons build up the reef.",
+          "answerSource": "claude", "confidence": "high",
+          "explanation": "Sexual reproduction creates genetic diversity and lets larvae colonize new areas; asexual budding and fragmentation grow and spread a colony locally."
+        },
+        {
+          "id": "q13", "num": "13", "type": "free", "points": 5, "topic": "g",
+          "prompt": "You're traveling in the Indo-Pacific region and come across a reef that has turned partially white. You see some sea cucumber mulling about, but you also notice that there are no butterflyfish to be found. What does this indicate?",
+          "rubric": [
+            {"text": "The white areas mean the coral is bleaching (or has died)", "pts": 1},
+            {"text": "Bleaching is caused by stress such as high temperature, with zooxanthellae expelled", "pts": 1},
+            {"text": "Butterflyfish are indicator species that feed on live coral polyps", "pts": 1},
+            {"text": "Their absence indicates loss of live, healthy coral (or overcollecting for the aquarium trade); the reef is unhealthy", "pts": 1},
+            {"text": "Sea cucumbers are detritivores that don't depend on live coral, so they remain; their presence suggests they're not being overharvested", "pts": 1}
+          ],
+          "modelAnswer": "The white patches mean the coral is bleaching from stress, likely high temperatures, so it has expelled its zooxanthellae. Butterflyfish are Reef Check indicator species that eat live coral polyps, so their absence means there is little healthy live coral left for them (or they have been overcollected). Sea cucumbers feed on detritus in the sediment and don't need live coral, so they can persist. Overall the reef is degraded and unhealthy.",
+          "answerSource": "claude", "confidence": "medium",
+          "explanation": "Reef Check uses butterflyfish as indicators of coral health and aquarium collecting, and sea cucumbers as indicators of overharvesting; reading the two together shows coral loss rather than fishing pressure on sea cucumbers."
+        },
+        {
+          "id": "q14", "num": "14", "type": "short", "points": 1, "topic": "h",
+          "context": "Above is an image of an organism found primarily in the Atlantic region of the world. In recent years, this organism has come to be recognized as part of an important foundational species of deep-sea benthic ecosystems. Refer to this as organism A.",
+          "figures": [{"page": 4, "imgs": ["p4i1"]}],
+          "prompt": "What is the common name of organism A?",
+          "accept": ["sea fan", "common sea fan", "Venus sea fan", "gorgonian", "Gorgonia", "Gorgonia ventalina", "purple sea fan"],
+          "answerSource": "claude", "confidence": "high",
+          "explanation": "The flat, net-like purple fan is a gorgonian sea fan; the common sea fan (Gorgonia ventalina) is the Atlantic/Caribbean species on the list."
+        },
+        {
+          "id": "q15", "num": "15", "type": "short", "points": 1, "topic": "h",
+          "context": "Organism A (pictured) is the Atlantic sea fan.",
+          "figures": [{"page": 4, "imgs": ["p4i1"]}],
+          "prompt": "Which color does organism A not naturally appear in?",
+          "accept": ["blue", "green"],
+          "answerSource": "claude", "confidence": "low",
+          "explanation": "Common sea fans are naturally purple (lavender), yellow or brown/tan. The intended answer isn't known; blue or green are colors they don't occur in."
+        },
+        {
+          "id": "q16", "num": "16", "type": "short", "points": 1, "topic": "h",
+          "context": "Organism A (pictured) is the Atlantic sea fan.",
+          "prompt": "Because organism A is a filter-feeder, it thrives in environments where the water flow is ________.",
+          "accept": ["strong", "high", "fast", "constant", "swift", "steady", "strong currents"],
+          "answerSource": "claude", "confidence": "medium",
+          "explanation": "Sea fans grow flat and perpendicular to the current so that a strong, steady flow carries plankton through their mesh to the polyps."
+        },
+        {
+          "id": "q17", "num": "17", "type": "mc", "points": 1, "topic": "g",
+          "context": "Organism A (pictured) is the Atlantic sea fan.",
+          "prompt": "True or false: greater than 1 million zooxanthellae are located in a single square millimeter of organism A's tissue.",
+          "choices": ["True", "False"],
+          "answer": 1, "answerSource": "claude", "confidence": "medium",
+          "explanation": "Zooxanthellae densities are about 1 million per square centimeter of coral tissue, not per square millimeter (100 times smaller area), so the statement is false."
+        },
+        {
+          "id": "q18", "num": "18", "type": "free", "points": 4, "topic": "h",
+          "context": "Organism A (pictured) is the Atlantic sea fan.",
+          "prompt": "Briefly describe the sexual reproductive method(s) of organism A.",
+          "rubric": [
+            {"text": "Colonies have separate sexes (gonochoric: male and female colonies)", "pts": 1},
+            {"text": "Broadcast spawning: eggs and sperm released into the water", "pts": 1},
+            {"text": "External fertilization in the water column", "pts": 1},
+            {"text": "Develops into a planula larva that settles on hard substrate and grows into a new colony", "pts": 1}
+          ],
+          "modelAnswer": "Common sea fans have separate male and female colonies. They broadcast spawn, releasing eggs and sperm into the water where fertilization is external. The zygote becomes a planula larva that drifts, settles on hard substrate and grows into a new colony.",
+          "answerSource": "claude", "confidence": "medium",
+          "explanation": "Gorgonia ventalina is a gonochoric broadcast spawner; like other cnidarians it passes through a planula larva stage before settling."
+        },
+        {
+          "id": "q19", "num": "19", "type": "free", "points": 2, "topic": "h",
+          "context": "Organism A (pictured) is the Atlantic sea fan.",
+          "prompt": "When does organism A use sexual reproduction vs. when does it use asexual reproduction?",
+          "rubric": [
+            {"text": "Sexual: during seasonal spawning events (cued by temperature/lunar cycle), producing larvae that disperse and start new colonies", "pts": 1},
+            {"text": "Asexual: budding to grow the existing colony, or fragmentation when a piece breaks off (e.g., in storms) and reattaches", "pts": 1}
+          ],
+          "modelAnswer": "It reproduces sexually during seasonal spawning events, making larvae that disperse to found new colonies in new places. It reproduces asexually by budding new polyps to enlarge the colony and by fragmentation, when storm-broken pieces reattach and grow.",
+          "answerSource": "claude", "confidence": "low",
+          "explanation": "Sexual reproduction is used for dispersal and genetic diversity at spawning time; asexual growth and fragmentation spread the colony locally. The test-writer's exact expected answer is unknown."
+        },
+        {
+          "id": "q20", "num": "20", "type": "short", "points": 1, "topic": "h",
+          "context": "Above is an image of an organism found primarily in the Indo-Pacific region of the world, often called \"the king of the reef\". As of 2004, this organism is listed as endangered on the IUCN Red List. Refer to this as organism B.",
+          "figures": [{"page": 5, "imgs": ["p5i1"]}],
+          "prompt": "What is the common name of organism B?",
+          "accept": ["humphead wrasse", "Napoleon wrasse", "Maori wrasse", "Napoleonfish", "Cheilinus undulatus", "humphead", "giant wrasse"],
+          "answerSource": "claude", "confidence": "high",
+          "explanation": "The huge green fish with thick lips and a bulging forehead is the humphead (Napoleon) wrasse, Cheilinus undulatus, listed as Endangered by the IUCN in 2004."
+        },
+        {
+          "id": "q21", "num": "21", "type": "free", "points": 2, "topic": "h",
+          "context": "Organism B (pictured) is the humphead wrasse.",
+          "prompt": "What specific type of hermaphrodite is organism B classified as? Explain what this means.",
+          "rubric": [
+            {"text": "Protogynous hermaphrodite", "pts": 1},
+            {"text": "Starts life as a female and some individuals later change into males", "pts": 1}
+          ],
+          "modelAnswer": "A protogynous hermaphrodite: it matures first as a female, and some females later change sex to become males.",
+          "answerSource": "claude", "confidence": "high",
+          "explanation": "Humphead wrasse mature as females around 5 years old and some switch to males at about 9 years; \"proto-gyn\" means female first."
+        },
+        {
+          "id": "q22", "num": "22", "type": "free", "points": 4, "topic": "e",
+          "prompt": "Briefly describe what hermaphroditism is. Name and describe another type.",
+          "rubric": [
+            {"text": "Hermaphroditism: one organism has both male and female reproductive organs or can produce both kinds of gametes", "pts": 1},
+            {"text": "Either at the same time or at different points in its life", "pts": 1},
+            {"text": "Names another type: protandrous (sequential) or simultaneous (synchronous)", "pts": 1},
+            {"text": "Correct description: protandrous = male first, then female (e.g., clownfish); simultaneous = both sexes at once (e.g., many corals, giant clams, sea slugs)", "pts": 1}
+          ],
+          "modelAnswer": "Hermaphroditism is when a single organism has both male and female reproductive organs, either at the same time or at different stages of life. Another type is protandry: the animal starts as a male and later becomes a female, as in clownfish.",
+          "answerSource": "claude", "confidence": "high",
+          "explanation": "Sequential hermaphrodites change sex (protogynous female-first or protandrous male-first); simultaneous hermaphrodites have functional male and female organs together."
+        },
+        {
+          "id": "q23", "num": "23", "type": "mc", "points": 1, "topic": "h",
+          "context": "Organism B (pictured) is the humphead wrasse.",
+          "prompt": "True or false: Organism B consumes both mollusks and sea urchins.",
+          "choices": ["True", "False"],
+          "answer": 0, "answerSource": "claude", "confidence": "high",
+          "explanation": "Humphead wrasse eat hard-shelled prey including mollusks, sea urchins, crustaceans and even crown-of-thorns starfish, crushing them with strong pharyngeal teeth."
+        },
+        {
+          "id": "q24", "num": "24", "type": "numeric", "points": 1, "topic": "h",
+          "context": "Organism B (pictured) is the humphead wrasse.",
+          "prompt": "How long can organism B grow, in feet?",
+          "value": 6, "tol": 1.5, "unit": "ft",
+          "answerSource": "claude", "confidence": "medium",
+          "explanation": "Humphead wrasse reach about 2 m (roughly 6 feet; up to 2.3 m or 7.5 ft reported), making them the largest wrasse."
+        },
+        {
+          "id": "q25", "num": "25", "type": "free", "points": 2, "topic": "h",
+          "context": "Organism B (pictured) is the humphead wrasse.",
+          "prompt": "How can you tell a juvenile of organism B apart from an adult appearance-wise?",
+          "rubric": [
+            {"text": "Juveniles lack the adult's prominent hump on the forehead and thick lips", "pts": 1},
+            {"text": "Juveniles are paler (whitish/light green) with dark spots and two dark lines running back from the eye, while adults are blue-green with intricate wavy markings", "pts": 1}
+          ],
+          "modelAnswer": "Juveniles are pale whitish-green with dark spots and two dark lines behind the eye, and they have no forehead hump. Adults are larger, blue-green with fine wavy markings on the face, thick lips and a big hump on the head.",
+          "answerSource": "claude", "confidence": "medium",
+          "explanation": "The forehead hump that gives the species its name develops with age, and the color pattern changes from pale and spotted to deep blue-green."
+        },
+        {
+          "id": "q26", "num": "26", "type": "mc", "points": 1, "topic": "h",
+          "prompt": "True or false: Groupers reproduce in spawning aggregations.",
+          "choices": ["True", "False"],
+          "answer": 0, "answerSource": "claude", "confidence": "high",
+          "explanation": "Groupers such as the Nassau grouper gather in large numbers at traditional sites around the full moon to spawn, which makes them easy to overfish."
+        },
+        {
+          "id": "q27", "num": "27", "type": "mc", "points": 1, "topic": "h",
+          "prompt": "True or false: Butterfly fish thrive in basic water.",
+          "choices": ["True", "False"],
+          "answer": 0, "answerSource": "claude", "confidence": "medium",
+          "explanation": "Seawater on reefs is slightly basic (pH about 8.1-8.4), and butterflyfish do best in that range, so the statement is true."
+        },
+        {
+          "id": "q28", "num": "28", "type": "mc", "points": 1, "topic": "h",
+          "prompt": "True or false: Lobsters typically eat the skin they have shed from molting.",
+          "choices": ["True", "False"],
+          "answer": 0, "answerSource": "claude", "confidence": "high",
+          "explanation": "After molting, lobsters often eat their old exoskeleton to recover calcium and minerals that help harden the new shell."
+        },
+        {
+          "id": "q29", "num": "29", "type": "mc", "points": 1, "topic": "h",
+          "prompt": "True or false: Male banded coral shrimp are typically larger than females.",
+          "choices": ["True", "False"],
+          "answer": 1, "answerSource": "claude", "confidence": "medium",
+          "explanation": "In banded coral shrimp (Stenopus hispidus), which live in mated pairs, the female is usually the larger of the two, so the statement is false."
+        },
+        {
+          "id": "q30", "num": "30", "type": "mc", "points": 1, "topic": "h",
+          "prompt": "True or false: Fleshy algae typically have a canopy height of greater than 1 cm.",
+          "choices": ["True", "False"],
+          "answer": 0, "answerSource": "claude", "confidence": "medium",
+          "explanation": "Reef surveys (e.g., AGRRA) separate turf algae (canopy under about 1 cm) from fleshy macroalgae, which stand taller than 1 cm."
+        }
+      ]
+    },
+    {
+      "title": "Part III: Water Monitoring and Analysis",
+      "questions": [
+        {
+          "id": "q31", "num": "31", "type": "free", "points": 3, "topic": "i",
+          "prompt": "You are starting your day at the wastewater treatment plant where you work. You take a glance at the readings and see that this sample of water has a high biochemical oxygen demand index. What does this indicate?",
+          "rubric": [
+            {"text": "The water contains a lot of organic matter (biodegradable waste)", "pts": 1},
+            {"text": "Microorganisms decomposing it use up a lot of dissolved oxygen", "pts": 1},
+            {"text": "So the water is heavily polluted / not yet well treated and, if discharged, would deplete oxygen for aquatic life", "pts": 1}
+          ],
+          "modelAnswer": "A high BOD means the water has a lot of organic matter that bacteria will decompose, using up a large amount of dissolved oxygen. The water is heavily polluted and needs more treatment; released as is, it would lower the oxygen in the receiving water and could kill fish.",
+          "answerSource": "claude", "confidence": "high",
+          "explanation": "BOD measures the oxygen consumed by microbes breaking down organic material (usually over 5 days at 20 °C), so it is a direct gauge of organic pollution."
+        },
+        {
+          "id": "q32", "num": "32", "type": "free", "points": 5, "topic": "d",
+          "figures": [{"page": 6, "imgs": ["p6i1"]}],
+          "prompt": "Explain the process depicted in the diagram above. (Tiebreaker)",
+          "rubric": [
+            {"text": "It is the activated sludge process, a secondary (biological) wastewater treatment step", "pts": 1},
+            {"text": "Wastewater enters aeration tanks where agitators/aerators mix it and supply oxygen", "pts": 1},
+            {"text": "Aerobic microorganisms (activated sludge) consume the organic matter, forming flocs and lowering BOD", "pts": 1},
+            {"text": "The mixture flows to a clarifier where the sludge settles and the clear treated effluent flows out", "pts": 1},
+            {"text": "Part of the settled sludge is returned to the aeration tank (return activated sludge) to keep the microbes going; the excess is removed as waste activated sludge", "pts": 1}
+          ],
+          "modelAnswer": "This is the activated sludge process used in secondary treatment. Wastewater flows into an aeration tank where agitators mix it and add oxygen. Aerobic bacteria and other microbes (the activated sludge) eat the dissolved and suspended organic matter and clump into flocs. The mixed liquor then goes to a clarifier, where the flocs settle to the bottom and clear treated effluent overflows out. Some settled sludge is pumped back to the aeration tank as return activated sludge to keep a large microbial population, and the extra is removed as waste activated sludge for further processing.",
+          "answerSource": "claude", "confidence": "high",
+          "explanation": "The labels (aeration tank, agitators, clarifier, return and waste activated sludge) match the standard activated sludge diagram."
+        },
+        {
+          "id": "q33", "num": "33", "type": "free", "points": 4, "topic": "i",
+          "context": "Image: a USGS hydrographer collecting a suspended-sediment water sample from the Little Colorado River, Grand Canyon, Arizona.",
+          "figures": [{"page": 6, "imgs": ["p6i2"]}],
+          "prompt": "What is/are the difference(s) between the transmission light and scattering light methods of detecting turbidity?",
+          "rubric": [
+            {"text": "Transmission (turbidimetry): detector is in line with the light source (180°) and measures how much light passes straight through", "pts": 1},
+            {"text": "Turbidity is read from the loss (attenuation) of transmitted light; works better for high turbidity", "pts": 1},
+            {"text": "Scattering (nephelometry): detector at an angle, usually 90°, measures light scattered off suspended particles", "pts": 1},
+            {"text": "More scattered light = more turbidity; more sensitive at low turbidity; reported in NTU", "pts": 1}
+          ],
+          "modelAnswer": "In the transmission (turbidimetric) method, the detector sits directly across from the light source and measures how much light makes it through the sample; the more turbid the water, the less light is transmitted. It works best for very turbid samples. In the scattering (nephelometric) method, the detector is at an angle (usually 90°) and measures light scattered by suspended particles; more scattered light means higher turbidity. It is more sensitive at low turbidity and is the standard method, reported in NTU.",
+          "answerSource": "claude", "confidence": "high",
+          "explanation": "Both methods shine light through water, but one measures light lost along the beam and the other measures light bounced sideways by particles."
+        },
+        {
+          "id": "q34", "num": "34", "type": "free", "points": 3, "topic": "i",
+          "context": "Image: a USGS hydrographer collecting a suspended-sediment water sample from the Little Colorado River.",
+          "prompt": "True or false: Is turbidity a direct indicator of health risk? Explain.",
+          "rubric": [
+            {"text": "False", "pts": 1},
+            {"text": "Turbidity measures cloudiness from suspended particles, which aren't harmful in themselves", "pts": 1},
+            {"text": "It is an indirect indicator: particles can carry pathogens and pollutants and shield microbes from disinfection, so high turbidity signals possible risk", "pts": 1}
+          ],
+          "modelAnswer": "False. Turbidity only measures how cloudy water is from suspended particles, which aren't necessarily harmful. It is an indirect indicator: high turbidity can mean pathogens or pollutants are attached to particles and that particles may shield microbes from disinfection, so it signals possible contamination rather than measuring the health risk directly.",
+          "answerSource": "claude", "confidence": "medium",
+          "explanation": "Drinking water rules use turbidity as a treatment-performance indicator because it correlates with pathogen risk, not because cloudiness itself causes illness."
+        },
+        {
+          "id": "q35", "num": "35", "type": "numeric", "points": 1, "topic": "i",
+          "context": "Image: a USGS hydrographer collecting a suspended-sediment water sample from the Little Colorado River.",
+          "figures": [{"page": 6, "imgs": ["p6i2"]}],
+          "prompt": "The water in this image is visibly cloudy, so it must be at a level greater than __ NTU.",
+          "value": 5, "tol": 0, "unit": "NTU",
+          "answerSource": "claude", "confidence": "medium",
+          "explanation": "Turbidity above about 5 NTU is visible to the naked eye; clear drinking water is usually under 1 NTU."
+        },
+        {
+          "id": "q36", "num": "36", "type": "free", "points": 3, "topic": "i",
+          "prompt": "What is the relationship between turbidity and water temperature? Why?",
+          "rubric": [
+            {"text": "Direct (positive) relationship: higher turbidity raises water temperature", "pts": 1},
+            {"text": "Suspended particles absorb heat from sunlight and transfer it to the water", "pts": 1},
+            {"text": "Warmer water holds less dissolved oxygen (and particles block light from deeper water)", "pts": 1}
+          ],
+          "modelAnswer": "They have a direct relationship: more turbid water gets warmer. Suspended particles absorb sunlight and release it as heat to the surrounding water, and warmer water in turn holds less dissolved oxygen.",
+          "answerSource": "claude", "confidence": "high",
+          "explanation": "Particles absorb solar radiation more than clear water does, so turbid water heats up, which also lowers oxygen solubility."
+        },
+        {
+          "id": "q37", "num": "37", "type": "mc", "points": 1, "topic": "i",
+          "prompt": "True or false: If the Secchi depth measured is 7 meters, the range of approximate depth that light can penetrate into the body of water is also 7 meters.",
+          "choices": ["True", "False"],
+          "answer": 1, "answerSource": "claude", "confidence": "medium",
+          "explanation": "Light reaches deeper than the Secchi depth; the photic zone is roughly 2-3 times the Secchi depth (about 14-21 m here)."
+        },
+        {
+          "id": "q38", "num": "38", "type": "mc", "points": 1, "topic": "i",
+          "prompt": "True or false: A Water Quality Index (WQI) value of 12 represents excellent water quality.",
+          "choices": ["True", "False"],
+          "answer": 1, "answerSource": "claude", "confidence": "medium",
+          "explanation": "On the common NSF Water Quality Index (0-100), 0-25 is very bad and 91-100 is excellent, so 12 is very poor. (A few other indices run the other way, but the NSF scale is the standard one in this event.)"
+        },
+        {
+          "id": "q39", "num": "39", "type": "mc", "points": 1, "topic": "i",
+          "prompt": "True or false: There is an inverse relationship between temperature & biological oxygen demand.",
+          "choices": ["True", "False"],
+          "answer": 1, "answerSource": "claude", "confidence": "medium",
+          "explanation": "Warmer water speeds up microbial decomposition, so BOD increases with temperature (a direct relationship). It's dissolved oxygen that has an inverse relationship with temperature."
+        },
+        {
+          "id": "q40", "num": "40", "type": "mc", "points": 1, "topic": "d",
+          "prompt": "True or false: Oxidation reduces the biological oxygen demand of wastewater.",
+          "choices": ["True", "False"],
+          "answer": 0, "answerSource": "claude", "confidence": "medium",
+          "explanation": "Oxidizing the organic matter (biologically in aeration tanks or oxidation ponds, or chemically) breaks it down to CO₂ and water, leaving less for microbes to consume, so BOD drops."
+        },
+        {
+          "id": "q41", "num": "41", "type": "short", "points": 2, "topic": "b",
+          "prompt": "What is the major limiting nutrient in marine habitats?",
+          "accept": ["nitrogen", "N", "nitrate", "fixed nitrogen", "NO₃⁻"],
+          "answerSource": "claude", "confidence": "high",
+          "explanation": "Nitrogen generally limits productivity in marine waters, while phosphorus usually limits fresh water. (Iron limits some open-ocean regions.)"
+        }
+      ]
+    }
+  ]
+}

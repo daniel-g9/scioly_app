@@ -44,7 +44,11 @@ def manifest_rects(page):
         out[k] = pymupdf.Rect(info["bbox"])
     return out
 
+MAX_W = 1400  # figures wider than this are scaled down (photos from .docx files can be huge)
+
 def save_webp(img, out_path):
+    if img.width > MAX_W:
+        img = img.resize((MAX_W, round(img.height * MAX_W / img.width)), Image.LANCZOS)
     if img.mode not in ("RGB", "RGBA"):
         img = img.convert("RGBA" if "transparency" in img.info or img.mode in ("LA", "P") else "RGB")
     if img.mode == "RGBA":  # figures sit on white cards; flatten so dark mode doesn't show black holes
@@ -84,6 +88,11 @@ def crop(raw_dir, files, fig, out_path):
     save_webp(Image.open(io.BytesIO(pix.tobytes("png"))), out_path)
     return True
 
+def prep_slug(file_rel):
+    """Same folder name tools/prep.py uses for a raw file."""
+    s = re.sub(r"\.[^.]+$", "", file_rel.replace("/", "-"))
+    return re.sub(r"[^a-z0-9]+", "-", s.lower()).strip("-")[:60] or "file"
+
 def build_event(ev, clean):
     edir = os.path.join(CONTENT, ev)
     src_dir, raw_dir = os.path.join(edir, "source"), os.path.join(edir, "raw")
@@ -113,7 +122,9 @@ def build_event(ev, clean):
                     os.makedirs(out_dir, exist_ok=True)
                     try:
                         if "media" in fig:
-                            mp = os.path.join(src_dir, f"{tid}_media", fig["media"])
+                            # pictures from a .docx: source/<test>_media/, else the file's prep folder (tools/prep.py)
+                            cands = [os.path.join(src_dir, f"{tid}_media", fig["media"])] +                                     [os.path.join(edir, "prep", prep_slug(f), "media", fig["media"]) for f in files]
+                            mp = next((c for c in cands if os.path.exists(c)), cands[0])
                             if not os.path.exists(mp):
                                 problems.append(f"{tid} {q['id']}: missing media {fig['media']}"); continue
                             save_webp(Image.open(mp), out); ok = True

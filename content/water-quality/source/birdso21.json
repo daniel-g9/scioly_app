@@ -1,0 +1,3714 @@
+{
+ "id": "birdso21",
+ "title": "BirdSO Invitational 2021",
+ "tournament": "BirdSO Invitational",
+ "year": 2021,
+ "division": "C",
+ "timeLimit": null,
+ "officialKey": true,
+ "notes": "Answers come from the official key (300 points, including bonus points built into some free-response questions). Part 2 goes well beyond the usual topics (Titan, Holling curves, the silica cycle, springs). Three key answers were corrected (49, 62, 86), and question 15 was thrown out at the tournament.",
+ "skipped": [
+  {
+   "num": "cover",
+   "reason": "name/team fields and cover image"
+  }
+ ],
+ "sections": [
+  {
+   "title": "Part 1: Cycles, Treatment, Pollution, Reef Organisms and Monitoring",
+   "questions": [
+    {
+     "id": "q1",
+     "num": "1",
+     "type": "mc",
+     "prompt": "A black-box hydrological model can be standardized to globally model a forecast with respect to the water cycle.",
+     "points": 1,
+     "topic": "b",
+     "answerSource": "key",
+     "choices": [
+      "True",
+      "False"
+     ],
+     "answer": 1,
+     "explanation": "Black-box (empirical) hydrological models are fit to the input-output data of one particular catchment, so they cannot simply be standardized to forecast the water cycle globally."
+    },
+    {
+     "id": "q2",
+     "num": "2",
+     "type": "mc",
+     "prompt": "An antecedent precipitation index (API) model is a contributing element to a black-box hydrological model.",
+     "points": 1,
+     "topic": "b",
+     "answerSource": "key",
+     "choices": [
+      "True",
+      "False"
+     ],
+     "answer": 0,
+     "explanation": "The antecedent precipitation index summarizes how wet a catchment already is from past rainfall; it is a common empirical input to black-box rainfall-runoff models."
+    },
+    {
+     "id": "q3",
+     "num": "3",
+     "type": "mc",
+     "prompt": "Which of the following is the largest source of phosphorus on Earth?",
+     "points": 1,
+     "topic": "b",
+     "answerSource": "key",
+     "choices": [
+      "Soil",
+      "Rock",
+      "Plants",
+      "Animals",
+      "Laboratories"
+     ],
+     "answer": 1,
+     "explanation": "Phosphorus has no significant atmospheric reservoir; nearly all of it is stored in phosphate rock and is released slowly by weathering."
+    },
+    {
+     "id": "q4",
+     "num": "4",
+     "type": "mc",
+     "prompt": "Nitrification changes ammonia into nitrates that are primarily not usable by plants.",
+     "points": 1,
+     "topic": "b",
+     "answerSource": "key",
+     "choices": [
+      "True",
+      "False"
+     ],
+     "answer": 1,
+     "explanation": "Nitrification does convert ammonia to nitrite and then nitrate, but nitrate is the main form of nitrogen that plants absorb, so the statement is false."
+    },
+    {
+     "id": "q5",
+     "num": "5",
+     "type": "mc",
+     "prompt": "\"Dead zones\" can develop over time in a body of water if excessive phosphorus and nitrogen continue seeping into the environment.",
+     "points": 1,
+     "topic": "f",
+     "answerSource": "key",
+     "choices": [
+      "True",
+      "False"
+     ],
+     "answer": 0,
+     "explanation": "Excess N and P fuel algal blooms; when the algae die, bacterial decomposition uses up dissolved oxygen and produces hypoxic dead zones."
+    },
+    {
+     "id": "q6",
+     "num": "6",
+     "type": "short",
+     "prompt": "The Clean Water Act requires that municipal wastewater treatment plant discharges meet a minimum of _________ treatment.",
+     "points": 1,
+     "topic": "d",
+     "answerSource": "key",
+     "accept": [
+      "secondary",
+      "secondary treatment"
+     ],
+     "explanation": "Under the Clean Water Act, publicly owned treatment works must provide at least secondary (biological) treatment before discharging."
+    },
+    {
+     "id": "q7",
+     "num": "7",
+     "type": "mc",
+     "prompt": "Which stage of wastewater treatment is depicted by the diagram?",
+     "points": 1,
+     "topic": "d",
+     "answerSource": "key",
+     "choices": [
+      "Primary",
+      "Secondary",
+      "Tertiary"
+     ],
+     "answer": 0,
+     "explanation": "A grit chamber followed by a sedimentation tank removes solids physically by screening and settling, which is primary treatment.",
+     "figures": [
+      {
+       "page": 2,
+       "imgs": [
+        "p2i1"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "q8",
+     "num": "8",
+     "type": "free",
+     "prompt": "Using the diagram below, which color (red or blue) represents the influent and which color (red or blue) represents the effluent? In ONE sentence, explain how you came to this conclusion. What's the significance of the trend in orange dots?",
+     "points": 5,
+     "topic": "d",
+     "answerSource": "key",
+     "rubric": [
+      {
+       "text": "Red = influent",
+       "pts": 1
+      },
+      {
+       "text": "Blue = effluent",
+       "pts": 1
+      },
+      {
+       "text": "Reason: effluent must have lower BOD than influent, otherwise treatment would be pointless",
+       "pts": 1
+      },
+      {
+       "text": "Orange dots: BOD removal efficiency has increased over time",
+       "pts": 1
+      },
+      {
+       "text": "Bonus point for earning all four points above",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Red is the influent and blue is the effluent, because treated effluent should carry less BOD than the raw influent or there would be no reason to treat it. The orange dots (BOD5 removal efficiency) rise over time, showing treatment has become more efficient even as the BOD load entering plants grew.",
+     "explanation": "The red bars are always higher than the blue bars, so red is the untreated incoming load; the right axis shows the orange dots rising from about 45% to over 80% removal.",
+     "figures": [
+      {
+       "page": 3,
+       "imgs": [
+        "p3i1"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "q9",
+     "num": "9",
+     "type": "mc",
+     "prompt": "A septic tank is a tank buried in the ground used to treat sewage without the presence of which element?",
+     "points": 1,
+     "topic": "d",
+     "answerSource": "key",
+     "choices": [
+      "Fluorine",
+      "Carbon",
+      "Oxygen",
+      "Nitrogen",
+      "Phosphorous",
+      "Sulfur"
+     ],
+     "answer": 2,
+     "explanation": "Septic tanks are anaerobic: solids settle and are broken down by bacteria in the absence of oxygen."
+    },
+    {
+     "id": "q10",
+     "num": "10",
+     "type": "mc",
+     "prompt": "When added to wastewater, lime can help reduce the concentration of phosphorus by approximately __ %.",
+     "points": 1,
+     "topic": "d",
+     "answerSource": "key",
+     "choices": [
+      "15",
+      "30",
+      "45",
+      "60",
+      "75",
+      "90"
+     ],
+     "answer": 5,
+     "explanation": "Lime raises the pH and supplies calcium, which precipitates phosphate as calcium phosphate (hydroxyapatite); chemical precipitation with lime can remove roughly 90% of phosphorus."
+    },
+    {
+     "id": "q11",
+     "num": "11",
+     "type": "multi",
+     "prompt": "Which of the following water contaminants are correctly paired with a stable treatment option? Select ALL that apply.",
+     "points": 4,
+     "topic": "d",
+     "answerSource": "key",
+     "choices": [
+      "Arsenic - Adsorption",
+      "Iron - Oxidation",
+      "Manganese - Adsorption",
+      "Arsenic - Reverse Osmosis",
+      "Manganese - Oxidation",
+      "Iron - Reverse Osmosis"
+     ],
+     "answers": [
+      0,
+      1,
+      2,
+      4
+     ],
+     "explanation": "Arsenic and manganese can be removed by adsorption media, and iron and manganese are commonly removed by oxidizing them to insoluble forms that are filtered out. The key did not count the reverse osmosis pairings as stable options (iron fouls RO membranes)."
+    },
+    {
+     "id": "q12",
+     "num": "12",
+     "type": "mc",
+     "prompt": "Watershed management accomplishes which of the following?",
+     "points": 1,
+     "topic": "f",
+     "answerSource": "key",
+     "choices": [
+      "Revives greenery",
+      "Reduces floods",
+      "Improves soil moisture",
+      "A & B only",
+      "B & C only",
+      "A, B, & C"
+     ],
+     "answer": 5,
+     "explanation": "Watershed management (revegetation, check dams, contour trenches) restores vegetation, slows runoff so floods are reduced, and lets more water soak in, improving soil moisture."
+    },
+    {
+     "id": "q13",
+     "num": "13",
+     "type": "multi",
+     "prompt": "Which of the following are true regarding gully plugs, which assist in watershed management? Select ALL that apply.",
+     "points": 3,
+     "topic": "f",
+     "answerSource": "key",
+     "choices": [
+      "Slows water speed",
+      "Are synonymously referred to as \"check dams\"",
+      "Provide easier passage for fish",
+      "Can increase groundwater salinity",
+      "Can clog up with silt",
+      "Are typically not cost effective"
+     ],
+     "answers": [
+      0,
+      1,
+      4
+     ],
+     "explanation": "Gully plugs (check dams) are small, cheap barriers across gullies that slow runoff and trap sediment, which means they eventually fill with silt; they block rather than help fish passage."
+    },
+    {
+     "id": "q14",
+     "num": "14",
+     "type": "mc",
+     "prompt": "Natural erosion produces approximately __ % of the total sediment in the United States, whereas accelerated erosion accounts for the other __ %.",
+     "points": 1,
+     "topic": "f",
+     "answerSource": "key",
+     "choices": [
+      "40, 60",
+      "20, 80",
+      "30, 70",
+      "70, 30",
+      "80, 20",
+      "60, 40"
+     ],
+     "answer": 2,
+     "explanation": "About 30% of U.S. sediment comes from natural (geologic) erosion; the remaining ~70% comes from erosion accelerated by human land use such as agriculture, construction and logging."
+    },
+    {
+     "id": "q15",
+     "num": "15",
+     "type": "short",
+     "prompt": "Over __ % of the world's coral reefs have died in the past 30 years.",
+     "points": 1,
+     "topic": "g",
+     "answerSource": "key",
+     "accept": [
+      "50",
+      "50%"
+     ],
+     "explanation": "Roughly half of the world's coral reefs have been lost over the past 30 years. At the tournament this question was thrown out and everyone received the point."
+    },
+    {
+     "id": "q16",
+     "num": "16",
+     "type": "multi",
+     "prompt": "Degree heating weeks (DHWs) are used to represent the accumulation of thermal stress for corals. Which of the following statements are true? Select ALL that apply.",
+     "points": 4,
+     "topic": "g",
+     "answerSource": "key",
+     "choices": [
+      "Three DHWs are equivalent to three weeks at one degree above the expected summertime maximum temperature.",
+      "Three DHWs are equivalent to one week at three degrees above the expected summertime maximum temperature.",
+      "Coral bleaching becomes likely at 2 DHWs.",
+      "Coral bleaching becomes likely at 4 DHWs.",
+      "Complete coral mortality becomes likely at 8 DHWs.",
+      "Complete coral mortality becomes likely at 10 DHWs."
+     ],
+     "answers": [
+      0,
+      1,
+      3,
+      4
+     ],
+     "explanation": "DHW = degrees above the summer maximum times weeks, so 3 weeks at +1 °C and 1 week at +3 °C both give 3 DHW. NOAA Coral Reef Watch says significant bleaching is likely at 4 DHW and widespread bleaching with significant mortality at 8 DHW."
+    },
+    {
+     "id": "q17",
+     "num": "17",
+     "type": "mc",
+     "prompt": "Harmful algal blooms are more likely to occur in slow-moving water than rapid-moving water, disregarding the other factors necessary for one to occur.",
+     "points": 1,
+     "topic": "f",
+     "answerSource": "key",
+     "choices": [
+      "True",
+      "False"
+     ],
+     "answer": 0,
+     "explanation": "Slow or stagnant water stratifies, warms and lets cells stay in the sunlit surface, all of which favor blooms; fast water mixes and flushes algae away."
+    },
+    {
+     "id": "q18",
+     "num": "18",
+     "type": "mc",
+     "prompt": "Which bond prevents per- and polyfluorinated alkyl (PFAS) chemicals from degrading in the environment?",
+     "points": 1,
+     "topic": "f",
+     "answerSource": "key",
+     "choices": [
+      "Carbon-hydrogen",
+      "Carbon-fluorine",
+      "Carbon-carbon",
+      "Carbon-chlorine"
+     ],
+     "answer": 1,
+     "explanation": "The carbon-fluorine bond is one of the strongest single bonds in chemistry, which is why PFAS are called \"forever chemicals.\""
+    },
+    {
+     "id": "q19",
+     "num": "19",
+     "type": "multi",
+     "prompt": "Based on their chemical structure as pictured below, which of the following are categorized as PFAS chemicals? Select ALL that apply.",
+     "points": 3,
+     "topic": "f",
+     "answerSource": "key",
+     "choices": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F"
+     ],
+     "answers": [
+      0,
+      3,
+      5
+     ],
+     "explanation": "PFAS contain fully fluorinated carbons (a CF2 or CF3 group). Structures A, D and F each have carbons bearing multiple fluorine atoms; B, C and E contain no fluorine at all.",
+     "figures": [
+      {
+       "page": 6,
+       "imgs": [
+        "p6i1"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "q20",
+     "num": "20",
+     "type": "mc",
+     "prompt": "The five ocean garbage patches are constantly moving and changing with the currents.",
+     "points": 1,
+     "topic": "f",
+     "answerSource": "key",
+     "choices": [
+      "True",
+      "False"
+     ],
+     "answer": 0,
+     "explanation": "Garbage patches are diffuse areas of debris held in ocean gyres; their size and position shift with winds and currents."
+    },
+    {
+     "id": "q21",
+     "num": "21",
+     "type": "numeric",
+     "prompt": "Out of the five major ocean garbage patches, how many are near (or a part of) US waters?",
+     "points": 1,
+     "topic": "f",
+     "answerSource": "key",
+     "value": 2,
+     "tol": 0,
+     "explanation": "The five gyre patches are the North Pacific, South Pacific, North Atlantic, South Atlantic and Indian Ocean; the North Pacific (Great Pacific Garbage Patch, near Hawaii/California) and North Atlantic patches are near US waters."
+    },
+    {
+     "id": "q22",
+     "num": "22",
+     "type": "mc",
+     "prompt": "What is the common name of organism A?",
+     "points": 1,
+     "topic": "h",
+     "answerSource": "key",
+     "choices": [
+      "Triton",
+      "Barramundi Cod",
+      "Flamingo Tongue Snail",
+      "Banded Coral Shrimp"
+     ],
+     "answer": 2,
+     "explanation": "The cream-colored shell covered by a mantle with orange-and-black spots is the flamingo tongue snail (Cyphoma gibbosum).",
+     "context": "Use the image of Organism A for questions 22-26.",
+     "figures": [
+      {
+       "page": 7,
+       "imgs": [
+        "p7i1"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "q23",
+     "num": "23",
+     "type": "multi",
+     "prompt": "Which of the following are true regarding organism A? Select ALL that apply.",
+     "points": 4,
+     "topic": "h",
+     "answerSource": "key",
+     "choices": [
+      "Organism A consumes gorgonia",
+      "Organism A consumes soft coral",
+      "Organism A typically digests toxins consumed from its prey",
+      "Organism A typically stores toxins consumed from its prey",
+      "Organism A displays aposematic coloration",
+      "Organism A typically reaches a size of 2-3 inches during adulthood"
+     ],
+     "answers": [
+      0,
+      1,
+      3,
+      4
+     ],
+     "explanation": "Flamingo tongues feed on gorgonians (soft corals such as sea fans), sequester the gorgonians' defensive chemicals, and advertise their distastefulness with bright warning (aposematic) colors. Adults are only about 1 inch (2.5 cm) long.",
+     "context": "Use the image of Organism A for questions 22-26.",
+     "figures": [
+      {
+       "page": 7,
+       "imgs": [
+        "p7i1"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "q24",
+     "num": "24",
+     "type": "mc",
+     "prompt": "After it dies, what color is the shell of organism A?",
+     "points": 1,
+     "topic": "h",
+     "answerSource": "key",
+     "choices": [
+      "Black",
+      "Orange-Yellow",
+      "Brown",
+      "White"
+     ],
+     "answer": 3,
+     "explanation": "The bright pattern belongs to the living mantle that covers the shell; the shell itself is plain white to cream once the animal dies.",
+     "context": "Use the image of Organism A for questions 22-26.",
+     "figures": [
+      {
+       "page": 7,
+       "imgs": [
+        "p7i1"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "q25",
+     "num": "25",
+     "type": "free",
+     "prompt": "What causes organism A to experience bilateral symmetry throughout its life?",
+     "points": 2,
+     "topic": "h",
+     "answerSource": "key",
+     "rubric": [
+      {
+       "text": "A twisting motion (torsion)",
+       "pts": 1
+      },
+      {
+       "text": "that happens during the larval stage",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Torsion: during the larval (veliger) stage the visceral mass twists, which sets up the snail's body plan for the rest of its life.",
+     "explanation": "Gastropods undergo torsion, a twisting of the body during larval development; the key credits the twisting motion and its larval timing.",
+     "context": "Use the image of Organism A for questions 22-26.",
+     "figures": [
+      {
+       "page": 7,
+       "imgs": [
+        "p7i1"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "q26",
+     "num": "26",
+     "type": "free",
+     "prompt": "Explain the method of sexual reproduction members of organism A use. Additionally, explain the reasoning behind the location where eggs are laid by females of organism A.",
+     "points": 8,
+     "topic": "h",
+     "answerSource": "key",
+     "rubric": [
+      {
+       "text": "Male approaches the female and crawls onto the right side of her shell",
+       "pts": 1
+      },
+      {
+       "text": "Male extends a white tube under the edge of the female's shell and mating begins (internal fertilization)",
+       "pts": 1
+      },
+      {
+       "text": "After up to 4 hours of mating and about four days, the female lays encapsulated white translucent eggs on bare gorgonian axis exposed by the snails' feeding",
+       "pts": 1
+      },
+      {
+       "text": "Those bare areas are chosen because they lack the gorgonian's tissue toxins",
+       "pts": 1
+      },
+      {
+       "text": "Each egg capsule holds up to 300 embryos, giving a speckled appearance",
+       "pts": 1
+      },
+      {
+       "text": "After about ten days the capsules hatch and free-swimming larvae disperse",
+       "pts": 1
+      },
+      {
+       "text": "Bonus for earning all six points above",
+       "pts": 2
+      }
+     ],
+     "modelAnswer": "Flamingo tongues reproduce sexually with internal fertilization. The male climbs onto the right side of the female's shell and extends a white tube (penis) under her shell edge; mating can last up to 4 hours. About four days later the female lays white, translucent egg capsules on the bare skeletal axis of a gorgonian where the snails have grazed off the tissue, because the bare axis lacks the gorgonian's toxic, defended tissue. Each capsule holds up to 300 embryos, giving a speckled look, and after about ten days free-swimming larvae hatch and disperse.",
+     "explanation": "Eggs are laid where feeding has stripped away the gorgonian's living tissue, so the embryos are not exposed to its chemical defenses.",
+     "context": "Use the image of Organism A for questions 22-26.",
+     "figures": [
+      {
+       "page": 7,
+       "imgs": [
+        "p7i1"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "q27",
+     "num": "27",
+     "type": "short",
+     "prompt": "What is the common name of organism B?",
+     "points": 1,
+     "topic": "h",
+     "answerSource": "key",
+     "accept": [
+      "snapper",
+      "red snapper",
+      "snappers"
+     ],
+     "explanation": "These pinkish-red, deep-bodied fish with a pointed snout and forked tail are snappers (family Lutjanidae).",
+     "context": "Use the image of Organism B for questions 27-30.",
+     "figures": [
+      {
+       "page": 8,
+       "imgs": [
+        "p8i1"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "q28",
+     "num": "28",
+     "type": "mc",
+     "prompt": "Members of organism B found in deeper waters tend to be \"redder\" than those found in shallower waters.",
+     "points": 1,
+     "topic": "h",
+     "answerSource": "key",
+     "choices": [
+      "True",
+      "False"
+     ],
+     "answer": 0,
+     "explanation": "Snappers from deeper water are typically a more intense red; red light is absorbed quickly with depth, so red coloration acts as camouflage there.",
+     "context": "Use the image of Organism B for questions 27-30.",
+     "figures": [
+      {
+       "page": 8,
+       "imgs": [
+        "p8i1"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "q29",
+     "num": "29",
+     "type": "numeric",
+     "prompt": "Females of organism B reach sexual maturity by __ years old.",
+     "points": 1,
+     "topic": "h",
+     "answerSource": "key",
+     "value": 2,
+     "tol": 0,
+     "unit": "years",
+     "explanation": "Female red snapper can begin reproducing at about 2 years of age.",
+     "context": "Use the image of Organism B for questions 27-30.",
+     "figures": [
+      {
+       "page": 8,
+       "imgs": [
+        "p8i1"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "q30",
+     "num": "30",
+     "type": "mc",
+     "prompt": "Organism B is listed as endangered on the IUCN Red List of Threatened Species.",
+     "points": 1,
+     "topic": "h",
+     "answerSource": "key",
+     "choices": [
+      "True",
+      "False"
+     ],
+     "answer": 1,
+     "explanation": "Red snapper is not listed as endangered on the IUCN Red List (it has been listed as Vulnerable/Least Concern depending on species and assessment), though it is managed for overfishing.",
+     "context": "Use the image of Organism B for questions 27-30.",
+     "figures": [
+      {
+       "page": 8,
+       "imgs": [
+        "p8i1"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "q31",
+     "num": "31",
+     "type": "short",
+     "prompt": "What is the common name of organism C?",
+     "points": 1,
+     "topic": "h",
+     "answerSource": "key",
+     "accept": [
+      "parrotfish",
+      "parrot fish",
+      "parrotfishes"
+     ],
+     "explanation": "The fused, beak-like teeth and bright green-blue scales mark this as a parrotfish.",
+     "context": "Use the image of Organism C for questions 31-36.",
+     "figures": [
+      {
+       "page": 8,
+       "imgs": [
+        "p8i2"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "q32",
+     "num": "32",
+     "type": "mc",
+     "prompt": "Organism C spends about 40% of its day eating algae off of coral reefs.",
+     "points": 1,
+     "topic": "h",
+     "answerSource": "key",
+     "choices": [
+      "True",
+      "False"
+     ],
+     "answer": 1,
+     "explanation": "Parrotfish spend most of the day feeding, close to 90% of daylight hours by many estimates, not about 40%.",
+     "context": "Use the image of Organism C for questions 31-36.",
+     "figures": [
+      {
+       "page": 8,
+       "imgs": [
+        "p8i2"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "q33",
+     "num": "33",
+     "type": "free",
+     "prompt": "Members of Organism C have a second set of teeth located in the back of their throat. What are these teeth specifically called and what other organism from the list for this event also has the same second set of teeth?",
+     "points": 3,
+     "topic": "h",
+     "answerSource": "key",
+     "rubric": [
+      {
+       "text": "Pharyngeal teeth",
+       "pts": 1
+      },
+      {
+       "text": "Moray eel",
+       "pts": 1
+      },
+      {
+       "text": "Bonus for getting both correct",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "They are pharyngeal teeth (a pharyngeal mill used to grind coral and algae). The moray eel also has pharyngeal jaws with teeth.",
+     "explanation": "Parrotfish grind food with pharyngeal teeth; moray eels have a second, protrusible set of pharyngeal jaws that pull prey into the throat.",
+     "context": "Use the image of Organism C for questions 31-36.",
+     "figures": [
+      {
+       "page": 8,
+       "imgs": [
+        "p8i2"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "q34",
+     "num": "34",
+     "type": "mc",
+     "prompt": "Organism C is nocturnal.",
+     "points": 1,
+     "topic": "h",
+     "answerSource": "key",
+     "choices": [
+      "True",
+      "False"
+     ],
+     "answer": 1,
+     "explanation": "Parrotfish are diurnal: they feed by day and rest at night, some species inside a mucus cocoon.",
+     "context": "Use the image of Organism C for questions 31-36.",
+     "figures": [
+      {
+       "page": 8,
+       "imgs": [
+        "p8i2"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "q35",
+     "num": "35",
+     "type": "short",
+     "prompt": "Organism C swims exclusively using its ________ fins.",
+     "points": 1,
+     "topic": "h",
+     "answerSource": "key",
+     "accept": [
+      "pectoral",
+      "pectoral fins"
+     ],
+     "explanation": "Parrotfish swim by flapping their pectoral fins (labriform swimming), using the tail mainly for bursts.",
+     "context": "Use the image of Organism C for questions 31-36.",
+     "figures": [
+      {
+       "page": 8,
+       "imgs": [
+        "p8i2"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "q36",
+     "num": "36",
+     "type": "mc",
+     "prompt": "What does organism C excrete ground-up coral as?",
+     "points": 1,
+     "topic": "h",
+     "answerSource": "key",
+     "choices": [
+      "Dirt",
+      "Leaves",
+      "Sand"
+     ],
+     "answer": 2,
+     "explanation": "Parrotfish grind up coral rock while scraping algae and excrete it as fine sand, producing much of the white sand on reef beaches.",
+     "context": "Use the image of Organism C for questions 31-36.",
+     "figures": [
+      {
+       "page": 8,
+       "imgs": [
+        "p8i2"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "q37",
+     "num": "37",
+     "type": "mc",
+     "prompt": "Organism D is fleshy algae.",
+     "points": 1,
+     "topic": "h",
+     "answerSource": "key",
+     "choices": [
+      "True",
+      "False"
+     ],
+     "answer": 1,
+     "explanation": "The branching, rock-like colonies are hard (staghorn-type) coral, not algae.",
+     "context": "Use the image of Organism D for questions 37-39.",
+     "figures": [
+      {
+       "page": 9,
+       "imgs": [
+        "p9i1"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "q38",
+     "num": "38",
+     "type": "mc",
+     "prompt": "Organism D is a(n) _______.",
+     "points": 1,
+     "topic": "h",
+     "answerSource": "key",
+     "choices": [
+      "Plant",
+      "Animal"
+     ],
+     "answer": 1,
+     "explanation": "Corals are animals (cnidarians); their color comes from symbiotic algae living in their tissues.",
+     "context": "Use the image of Organism D for questions 37-39.",
+     "figures": [
+      {
+       "page": 9,
+       "imgs": [
+        "p9i1"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "q39",
+     "num": "39",
+     "type": "short",
+     "prompt": "Members of organism D have tentacles that can be used to sting prey; these tentacles are specifically called ____________. (Use plural form)",
+     "points": 1,
+     "topic": "h",
+     "answerSource": "key",
+     "accept": [
+      "nematocysts",
+      "cnidocytes",
+      "nematocyst"
+     ],
+     "explanation": "Coral polyp tentacles carry stinging cells (cnidocytes) that fire harpoon-like nematocysts at prey; the key accepts \"nematocysts.\"",
+     "context": "Use the image of Organism D for questions 37-39.",
+     "figures": [
+      {
+       "page": 9,
+       "imgs": [
+        "p9i1"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "q40",
+     "num": "40",
+     "type": "mc",
+     "prompt": "What is the common name of organism Z?",
+     "points": 1,
+     "topic": "h",
+     "answerSource": "key",
+     "choices": [
+      "Fleshy Algae",
+      "Hard Coral",
+      "Giant Clam",
+      "Sea Cucumber",
+      "Sponge"
+     ],
+     "answer": 4,
+     "explanation": "The lumpy purple-blue tubes with large openings (oscula) are a sponge.",
+     "context": "Use the image of Organism Z for questions 40-42.",
+     "figures": [
+      {
+       "page": 9,
+       "imgs": [
+        "p9i2"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "q41",
+     "num": "41",
+     "type": "mc",
+     "prompt": "Organism Z prefers living in areas with strong currents.",
+     "points": 1,
+     "topic": "h",
+     "answerSource": "key",
+     "choices": [
+      "True",
+      "False"
+     ],
+     "answer": 1,
+     "explanation": "The key marks this false; reef sponges are commonly found in calmer water where they pump water through their own bodies to filter-feed.",
+     "context": "Use the image of Organism Z for questions 40-42.",
+     "figures": [
+      {
+       "page": 9,
+       "imgs": [
+        "p9i2"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "q42",
+     "num": "42",
+     "type": "mc",
+     "prompt": "After finding a location to live, organism Z remains completely sessile for the remainder of its life.",
+     "points": 1,
+     "topic": "h",
+     "answerSource": "key",
+     "choices": [
+      "True",
+      "False"
+     ],
+     "answer": 0,
+     "explanation": "Sponge larvae swim, but once they settle the adults are sessile and stay attached for life.",
+     "context": "Use the image of Organism Z for questions 40-42.",
+     "figures": [
+      {
+       "page": 9,
+       "imgs": [
+        "p9i2"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "q43",
+     "num": "43",
+     "type": "free",
+     "prompt": "For EACH organism from the 2020-2021 Water Quality species list pictured below (photos E through P), identify the organism and its common name (example format: \"M - Lobster\"). If an organism is NOT part of the 2020-2021 Water Quality species list, do NOT name it, as negative points ARE possible for this question (-1 for each incorrect answer).",
+     "points": 10,
+     "topic": "h",
+     "answerSource": "key",
+     "rubric": [
+      {
+       "text": "E - butterflyfish",
+       "pts": 1
+      },
+      {
+       "text": "F - butterflyfish",
+       "pts": 1
+      },
+      {
+       "text": "H - sweetlips",
+       "pts": 1
+      },
+      {
+       "text": "I - sweetlips",
+       "pts": 1
+      },
+      {
+       "text": "J - bumphead parrotfish",
+       "pts": 1
+      },
+      {
+       "text": "K - humphead wrasse",
+       "pts": 1
+      },
+      {
+       "text": "O - Nassau grouper",
+       "pts": 1
+      },
+      {
+       "text": "P - grouper",
+       "pts": 1
+      },
+      {
+       "text": "Bonus for getting all correct (and naming none of G, L, M, N, which are not on the list)",
+       "pts": 2
+      }
+     ],
+     "modelAnswer": "E - butterflyfish; F - butterflyfish; H - sweetlips; I - sweetlips; J - bumphead parrotfish; K - humphead wrasse; O - Nassau grouper; P - grouper. G (largemouth bass), L (trout), M (a freshwater rudd-type fish) and N (a cichlid) are not on the list and should be left blank.",
+     "explanation": "Only the reef species on the event list count; the freshwater fish are distractors that cost a point if named.",
+     "figures": [
+      {
+       "page": 10,
+       "imgs": [
+        "p10i1"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "q44",
+     "num": "44",
+     "type": "mc",
+     "prompt": "Temperature & nitrates have a direct correlation with each other.",
+     "points": 1,
+     "topic": "i",
+     "answerSource": "key",
+     "choices": [
+      "True",
+      "False"
+     ],
+     "answer": 0,
+     "explanation": "The key treats nitrate as rising with temperature, since warmer water speeds decomposition and nitrification that release nitrate."
+    },
+    {
+     "id": "q45",
+     "num": "45",
+     "type": "mc",
+     "prompt": "Temperature & phosphates have a direct correlation with each other.",
+     "points": 1,
+     "topic": "i",
+     "answerSource": "key",
+     "choices": [
+      "True",
+      "False"
+     ],
+     "answer": 0,
+     "explanation": "The key treats phosphate as rising with temperature: warmer water speeds decomposition and release of phosphate from sediments."
+    },
+    {
+     "id": "q46",
+     "num": "46",
+     "type": "mc",
+     "prompt": "Temperature & biological oxygen demand (BOD) have an indirect correlation with each other.",
+     "points": 1,
+     "topic": "i",
+     "answerSource": "key",
+     "choices": [
+      "True",
+      "False"
+     ],
+     "answer": 1,
+     "explanation": "Higher temperatures speed up microbial respiration, so BOD rises with temperature; the relationship is direct, not inverse."
+    },
+    {
+     "id": "q47",
+     "num": "47",
+     "type": "mc",
+     "prompt": "If the Secchi depth measured is 1 meter, the range of approximate depth that light can penetrate into the body of water is also 1 meter.",
+     "points": 1,
+     "topic": "i",
+     "answerSource": "key",
+     "choices": [
+      "True",
+      "False"
+     ],
+     "answer": 1,
+     "explanation": "Light penetrates well below the Secchi depth; the photic zone is usually estimated at about 2 to 3 times the Secchi depth."
+    },
+    {
+     "id": "q48",
+     "num": "48",
+     "type": "mc",
+     "prompt": "The transmission light method of detecting turbidity is used for samples of water with an apparent high turbidity.",
+     "points": 1,
+     "topic": "i",
+     "answerSource": "key",
+     "choices": [
+      "True",
+      "False"
+     ],
+     "answer": 0,
+     "explanation": "Transmitted-light (attenuation) methods measure how much light is lost passing straight through the sample, which works best when turbidity is high; scattered-light (nephelometric) methods are better for low turbidity."
+    },
+    {
+     "id": "q49",
+     "num": "49",
+     "type": "free",
+     "prompt": "If a sample of water is NOT diluted, how can its biological oxygen demand (BOD) be calculated from its dissolved oxygen (DO) levels?",
+     "points": 2,
+     "topic": "i",
+     "answerSource": "corrected",
+     "rubric": [
+      {
+       "text": "BOD = initial DO minus final DO (after the 5-day dark incubation)",
+       "pts": 2
+      }
+     ],
+     "modelAnswer": "Measure DO at the start, incubate the sample in the dark at 20 °C for 5 days, measure DO again, and subtract: BOD5 = initial DO - final DO.",
+     "explanation": "The key said to subtract the initial DO from the final DO, which is backwards: DO is consumed during incubation, so BOD = initial DO - final DO."
+    },
+    {
+     "id": "q50",
+     "num": "50",
+     "type": "mc",
+     "prompt": "Using the diagram below, will seawater be less acidic in the blue regions of the map or the red regions in the map?",
+     "points": 1,
+     "topic": "c",
+     "answerSource": "key",
+     "choices": [
+      "Blue",
+      "Red"
+     ],
+     "answer": 0,
+     "explanation": "The map shows the change in aragonite saturation; blue areas have changed least (close to 0), meaning less acidification, while red areas have lost the most saturation and become more acidic.",
+     "figures": [
+      {
+       "page": 11,
+       "imgs": [
+        "p11i1"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "q51",
+     "num": "51",
+     "type": "mc",
+     "prompt": "When Ω < 1, seawater is said to be ____________ with respect to aragonite.",
+     "points": 1,
+     "topic": "i",
+     "answerSource": "key",
+     "choices": [
+      "Undersaturated",
+      "Saturated",
+      "Supersaturated"
+     ],
+     "answer": 0,
+     "explanation": "Ω is the ratio of the ion product [Ca²⁺][CO₃²⁻] to the solubility product; below 1 the water is undersaturated and aragonite tends to dissolve."
+    },
+    {
+     "id": "q52",
+     "num": "52",
+     "type": "free",
+     "prompt": "Using the diagram below, can you conclude the relationship between dissolved carbon dioxide and acidity is direct or inverse? Briefly explain why.",
+     "points": 2,
+     "topic": "c",
+     "answerSource": "key",
+     "rubric": [
+      {
+       "text": "Direct",
+       "pts": 1
+      },
+      {
+       "text": "pH and acidity are inversely related, and the graphs show dissolved CO₂ rising while pH falls",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Direct. At Bermuda, the Canary Islands and Hawaii, dissolved CO₂ rises over time while pH falls; since lower pH means higher acidity, more dissolved CO₂ means more acidity.",
+     "explanation": "CO₂ dissolves to form carbonic acid, which releases H⁺; the graphs show the inverse CO₂-pH relationship, which is a direct CO₂-acidity relationship.",
+     "figures": [
+      {
+       "page": 12,
+       "imgs": [
+        "p12i1"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "q53",
+     "num": "53",
+     "type": "numeric",
+     "prompt": "Suspended solids are classified as particles that will not pass through a __ micron filter.",
+     "points": 1,
+     "topic": "i",
+     "answerSource": "key",
+     "value": 2,
+     "tol": 0,
+     "unit": "μm",
+     "explanation": "Total suspended solids are defined as the material retained on a filter of about 2 μm pore size; what passes through counts as dissolved solids."
+    },
+    {
+     "id": "q54",
+     "num": "54",
+     "type": "numeric",
+     "prompt": "Given the initial dissolved oxygen (DO) level is 10 mg/L, if 10 mL of wastewater is added to a 300 mL incubation flask and the final DO level after 5 days is 20 mg/L, calculate the biological oxygen demand (BOD) of the sample in mg/L. Assume no seed has been added to the sample.",
+     "points": 3,
+     "topic": "i",
+     "answerSource": "key",
+     "value": 300,
+     "tol": 3,
+     "unit": "mg/L",
+     "explanation": "The dilution fraction is P = 10/300, so BOD = (difference in DO)/P = 10 mg/L × 30 = 300 mg/L. (The test swapped the DO values: DO can only fall during incubation, and the usual formula is (initial - final)/P; the key's answer is the magnitude, 300 mg/L.)"
+    },
+    {
+     "id": "q55",
+     "num": "55",
+     "type": "mc",
+     "prompt": "In the ratio method of detecting turbidity, a single detector is used.",
+     "points": 1,
+     "topic": "i",
+     "answerSource": "key",
+     "choices": [
+      "True",
+      "False"
+     ],
+     "answer": 1,
+     "explanation": "Ratio turbidimeters use several detectors (a 90° scatter detector plus transmitted and forward-scatter detectors) and take a ratio of their signals to correct for color and lamp drift."
+    },
+    {
+     "id": "q56",
+     "num": "56",
+     "type": "mc",
+     "prompt": "For the scattering light method of detecting turbidity, the angle between the photodetector and incident light is 180°.",
+     "points": 1,
+     "topic": "i",
+     "answerSource": "key",
+     "choices": [
+      "True",
+      "False"
+     ],
+     "answer": 1,
+     "explanation": "Nephelometric (scattered-light) turbidimeters place the detector at 90° to the incident beam."
+    },
+    {
+     "id": "q57",
+     "num": "57",
+     "type": "mc",
+     "prompt": "A visual turbidimeter has poor accuracy.",
+     "points": 1,
+     "topic": "i",
+     "answerSource": "key",
+     "choices": [
+      "True",
+      "False"
+     ],
+     "answer": 0,
+     "explanation": "Visual methods (such as turbidity tubes or comparing against standards by eye) depend on the observer and lighting, so they are much less accurate than instrument readings."
+    },
+    {
+     "id": "q58",
+     "num": "58",
+     "type": "multi",
+     "prompt": "Which of the following are true regarding tests for phosphorus? Select ALL that apply.",
+     "points": 4,
+     "topic": "i",
+     "answerSource": "key",
+     "choices": [
+      "As a part of the Acid Hydrolyzable Phosphate test, condensed phosphates are hydrolyzed into orthophosphate.",
+      "Orthophosphate is one phosphorus atom bonded to two oxygen atoms.",
+      "To measure all of the particulate orthophosphate, it's necessary to use a total phosphorus test.",
+      "In a sample, total phosphorus concentrations will always be smaller than orthophosphate concentrations.",
+      "The 3 main ways to test for phosphorus in water are via the orthophosphate test, the acid hydrolyzable phosphate test, and the total phosphorus test.",
+      "Total phosphorus is typically displayed as a \"P.\""
+     ],
+     "answers": [
+      0,
+      2,
+      4,
+      5
+     ],
+     "explanation": "Orthophosphate is PO₄³⁻ (one P, four O), and total phosphorus includes orthophosphate plus all other forms, so it can never be smaller. Acid hydrolysis converts condensed phosphates to orthophosphate, and digestion for total P captures particulate forms."
+    },
+    {
+     "id": "q59",
+     "num": "59",
+     "type": "multi",
+     "prompt": "Which of the following are true regarding pH? Select ALL that apply.",
+     "points": 3,
+     "topic": "c",
+     "answerSource": "key",
+     "choices": [
+      "Acid rain that accumulates in a body of water can affect the water's pH",
+      "A pH of 5.0 is ten times more acidic than a pH of 6.0",
+      "A pH of 5.0 is ten times less acidic than a pH of 6.0",
+      "Most marine organisms can survive in environments with wide ranges of pH values.",
+      "Temperature and pH have an inverse relationship with each other.",
+      "Temperature and pH have a direct relationship with each other."
+     ],
+     "answers": [
+      0,
+      1,
+      4
+     ],
+     "explanation": "pH is logarithmic, so each unit lower is ten times more acidic; acid rain lowers pH; and warmer water ionizes more, lowering the measured pH. Most marine organisms tolerate only a narrow pH range."
+    },
+    {
+     "id": "q60",
+     "num": "60",
+     "type": "multi",
+     "prompt": "On average, which states have \"harder\" water than Pennsylvania? Select ALL that apply.",
+     "points": 2,
+     "topic": "i",
+     "answerSource": "key",
+     "choices": [
+      "Mississippi",
+      "North Carolina",
+      "Wyoming",
+      "Oregon",
+      "New Hampshire",
+      "Colorado"
+     ],
+     "answers": [
+      2,
+      5
+     ],
+     "explanation": "Western interior states with carbonate-rich geology such as Wyoming and Colorado have harder water on average; the southeastern coastal plain, the Pacific Northwest and New England tend to have soft water."
+    }
+   ]
+  },
+  {
+   "title": "Part 2: Astrobiology?",
+   "context": "Titan is the largest moon of Saturn. Unlike Earth, it has a lot of methane/ethane lakes instead of water. The bottom left of the diagram shows methane hydrates. The lakes on Titan also have a lot of nitrogen dissolved within them.",
+   "questions": [
+    {
+     "id": "q61",
+     "num": "61",
+     "type": "short",
+     "prompt": "What anesthetic effect would you have on this moon, especially when diving?",
+     "points": 1,
+     "topic": "c",
+     "answerSource": "key",
+     "accept": [
+      "nitrogen narcosis",
+      "narcosis",
+      "rapture of the deep",
+      "hypoxia"
+     ],
+     "explanation": "Breathing gas with a high nitrogen partial pressure (as when diving into nitrogen-rich lakes) causes nitrogen narcosis; the key also accepted symptoms of low oxygen.",
+     "figures": [
+      {
+       "page": 15,
+       "imgs": [
+        "p15i1"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "q62",
+     "num": "62",
+     "type": "mc",
+     "prompt": "There are many parallels of methane hydrates on Titan to those on Earth. On Earth, the frequency and concentration of methane hydrates closer to the surface increases with _______ (lowering/increasing) temperatures.",
+     "points": 1,
+     "topic": "c",
+     "answerSource": "corrected",
+     "choices": [
+      "Increasing",
+      "Decreasing"
+     ],
+     "answer": 1,
+     "explanation": "Methane hydrates are stable only at low temperature and high pressure, so near the surface (low pressure) they become more common as temperatures drop, as in permafrost and polar sediments. The key gave \"Increasing,\" which contradicts hydrate stability, so it was corrected.",
+     "figures": [
+      {
+       "page": 15,
+       "imgs": [
+        "p15i1"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "q63",
+     "num": "63",
+     "type": "short",
+     "prompt": "Methane-based life forms can be possible to exist. Azotosomes, a microscopic sphere, are the proposed alternative to cell membranes here on Earth. They are made up of acrylonitrile (vinyl cyanide) which is found on Titan. Unfortunately, more studies showed that this would not work. With the extreme cold and little sunlight that Titan gets, why might azotosomes be unable to form?",
+     "points": 1,
+     "topic": "c",
+     "answerSource": "key",
+     "accept": [
+      "thermodynamically unfavorable",
+      "not thermodynamically favorable",
+      "unfavorable thermodynamics",
+      "not enough energy to form"
+     ],
+     "explanation": "Simulations found that acrylonitrile membranes would not self-assemble under Titan's conditions: forming them is thermodynamically unfavorable, and there is too little energy available to drive it.",
+     "figures": [
+      {
+       "page": 15,
+       "imgs": [
+        "p15i1"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "q64",
+     "num": "64",
+     "type": "free",
+     "prompt": "Based on what you know about the polarity of acrylonitrile and methane, describe the structure of an azotosome.",
+     "points": 1,
+     "topic": "c",
+     "answerSource": "key",
+     "rubric": [
+      {
+       "text": "Inverted membrane: polar (nitrile) heads point inward and the nonpolar hydrocarbon groups face outward toward the nonpolar methane solvent",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "An azotosome is like an inside-out lipid bilayer: the polar nitrile (C≡N) groups of acrylonitrile cluster together in the middle of the membrane, while the nonpolar hydrocarbon ends face outward into the nonpolar liquid methane.",
+     "explanation": "In a nonpolar solvent like methane, the nonpolar (hydrophobic) parts face the solvent, the reverse of Earth membranes in water.",
+     "figures": [
+      {
+       "page": 15,
+       "imgs": [
+        "p15i1"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Part 2: Biomagnification",
+   "context": "Mercury is an incredibly toxic element to many organisms, mainly entering systems through anthropogenic sources. Gold mining and coal combustion are the leading sources of this.",
+   "questions": [
+    {
+     "id": "q65",
+     "num": "65",
+     "type": "mc",
+     "prompt": "Under anoxic conditions, bacteria transform mercury to methylmercury (MeHg).",
+     "points": 1,
+     "topic": "f",
+     "answerSource": "key",
+     "choices": [
+      "True",
+      "False"
+     ],
+     "answer": 0,
+     "explanation": "Sulfate- and iron-reducing bacteria in anoxic sediments and water methylate inorganic mercury to MeHg, the form that biomagnifies."
+    },
+    {
+     "id": "q66",
+     "num": "66",
+     "type": "multi",
+     "prompt": "Which of the following is true of MeHg in marine organisms? Select ALL that apply.",
+     "points": 1,
+     "topic": "f",
+     "answerSource": "key",
+     "choices": [
+      "Binds to sulfhydryl groups of amino acids",
+      "Readily absorbed from the gastrointestinal tract",
+      "Crosses blood-brain barrier"
+     ],
+     "answers": [
+      0,
+      1,
+      2
+     ],
+     "explanation": "MeHg binds tightly to sulfhydryl (–SH) groups such as cysteine, is absorbed very efficiently from food, and crosses the blood-brain barrier, which makes it a potent neurotoxin."
+    },
+    {
+     "id": "q67",
+     "num": "67",
+     "type": "mc",
+     "prompt": "There is a correlation between selenium (Se) levels and MeHg in many organisms. Which of the following are possible explanations of this?",
+     "points": 1,
+     "topic": "f",
+     "answerSource": "key",
+     "choices": [
+      "Se related to metal binding proteins",
+      "Binding of Hg as insoluble Se compounds",
+      "All of the above",
+      "None of the above"
+     ],
+     "answer": 2,
+     "explanation": "Selenium is involved in metal-binding proteins and also binds mercury into insoluble mercury selenide, so both explain why Se and Hg levels covary."
+    },
+    {
+     "id": "q68",
+     "num": "68",
+     "type": "free",
+     "prompt": "Isotope analysis can be used to determine trophic positions in ecosystems. One model, shown below, calculates the trophic position relative to a copepod (C. finmarchicus), a primary consumer with a trophic level of 2: TP_consumer = 2 + (δ¹⁵N_consumer - δ¹⁵N_C.finmarchicus)/3.8. Piscivorous birds seem to have a lesser isotopic fractionation than was assumed for this equation. For a bird, if the fractionation factor of 2.4‰ is appropriate, derive a new equation for a piscivorous bird.",
+     "points": 4,
+     "topic": "e",
+     "answerSource": "key",
+     "rubric": [
+      {
+       "text": "Uses 3 as the starting trophic position (one level above the original reference)",
+       "pts": 1
+      },
+      {
+       "text": "Subtracts a baseline from δ¹⁵N_bird",
+       "pts": 1
+      },
+      {
+       "text": "Baseline is δ¹⁵N_C.finmarchicus + 2.4 (bird-specific fractionation)",
+       "pts": 1
+      },
+      {
+       "text": "Divides by 3.8",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "TP_bird = 3 + [δ¹⁵N_bird - (δ¹⁵N_C.finmarchicus + 2.4)]/3.8. The bird's first trophic step uses the 2.4‰ fractionation, which moves the reference up one level to 3; further levels use the original 3.8‰ per level.",
+     "explanation": "Taking the bird's own smaller fractionation (2.4‰) for its feeding step shifts the reference to trophic level 3 with a baseline of δ¹⁵N_C.finmarchicus + 2.4.",
+     "figures": [
+      {
+       "page": 16,
+       "imgs": [
+        "p16i1"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "q69a",
+     "num": "69a",
+     "type": "mc",
+     "prompt": "Match this organism with its letter on the diagram: Zooplankton",
+     "points": 0.5,
+     "topic": "e",
+     "answerSource": "key",
+     "choices": [
+      "a",
+      "b",
+      "c",
+      "d",
+      "e",
+      "f"
+     ],
+     "answer": 0,
+     "explanation": "Zooplankton sit at the lowest trophic level (about 1.5-2) with the lowest MeHg, cluster a.",
+     "context": "The graph shows trophic level (estimated from isotopes) versus log₁₀-transformed MeHg concentrations (adapted from Ruus et al. 2015). The highest Hg and MeHg concentrations are expected in birds and the lowest in zooplankton. Organisms: krill, kittiwake (bird), capelin (fish), little auk (bird), zooplankton, polar cod (fish).",
+     "figures": [
+      {
+       "page": 17,
+       "imgs": [
+        "p17i1"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "q69b",
+     "num": "69b",
+     "type": "mc",
+     "prompt": "Match this organism with its letter on the diagram: Krill",
+     "points": 0.5,
+     "topic": "e",
+     "answerSource": "key",
+     "choices": [
+      "a",
+      "b",
+      "c",
+      "d",
+      "e",
+      "f"
+     ],
+     "answer": 1,
+     "explanation": "Krill are low-trophic-level invertebrates; cluster b sits around trophic level 2-3 with low MeHg.",
+     "context": "The graph shows trophic level (estimated from isotopes) versus log₁₀-transformed MeHg concentrations (adapted from Ruus et al. 2015). The highest Hg and MeHg concentrations are expected in birds and the lowest in zooplankton. Organisms: krill, kittiwake (bird), capelin (fish), little auk (bird), zooplankton, polar cod (fish).",
+     "figures": [
+      {
+       "page": 17,
+       "imgs": [
+        "p17i1"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "q69c",
+     "num": "69c",
+     "type": "mc",
+     "prompt": "Match this organism with its letter on the diagram: Capelin (fish)",
+     "points": 0.5,
+     "topic": "e",
+     "answerSource": "key",
+     "choices": [
+      "a",
+      "b",
+      "c",
+      "d",
+      "e",
+      "f"
+     ],
+     "answer": 2,
+     "explanation": "Capelin are planktivorous fish just above the invertebrates, cluster c at about trophic level 2.2.",
+     "context": "The graph shows trophic level (estimated from isotopes) versus log₁₀-transformed MeHg concentrations (adapted from Ruus et al. 2015). The highest Hg and MeHg concentrations are expected in birds and the lowest in zooplankton. Organisms: krill, kittiwake (bird), capelin (fish), little auk (bird), zooplankton, polar cod (fish).",
+     "figures": [
+      {
+       "page": 17,
+       "imgs": [
+        "p17i1"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "q69d",
+     "num": "69d",
+     "type": "mc",
+     "prompt": "Match this organism with its letter on the diagram: Polar cod (fish)",
+     "points": 0.5,
+     "topic": "e",
+     "answerSource": "key",
+     "choices": [
+      "a",
+      "b",
+      "c",
+      "d",
+      "e",
+      "f"
+     ],
+     "answer": 3,
+     "explanation": "Polar cod are fish slightly higher than capelin, cluster d around trophic level 2.5.",
+     "context": "The graph shows trophic level (estimated from isotopes) versus log₁₀-transformed MeHg concentrations (adapted from Ruus et al. 2015). The highest Hg and MeHg concentrations are expected in birds and the lowest in zooplankton. Organisms: krill, kittiwake (bird), capelin (fish), little auk (bird), zooplankton, polar cod (fish).",
+     "figures": [
+      {
+       "page": 17,
+       "imgs": [
+        "p17i1"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "q69e",
+     "num": "69e",
+     "type": "mc",
+     "prompt": "Match this organism with its letter on the diagram: Little auk (bird)",
+     "points": 0.5,
+     "topic": "e",
+     "answerSource": "key",
+     "choices": [
+      "a",
+      "b",
+      "c",
+      "d",
+      "e",
+      "f"
+     ],
+     "answer": 4,
+     "explanation": "The little auk is a plankton-eating seabird; its clusters e are high in MeHg but at a lower trophic level than the kittiwake.",
+     "context": "The graph shows trophic level (estimated from isotopes) versus log₁₀-transformed MeHg concentrations (adapted from Ruus et al. 2015). The highest Hg and MeHg concentrations are expected in birds and the lowest in zooplankton. Organisms: krill, kittiwake (bird), capelin (fish), little auk (bird), zooplankton, polar cod (fish).",
+     "figures": [
+      {
+       "page": 17,
+       "imgs": [
+        "p17i1"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "q69f",
+     "num": "69f",
+     "type": "mc",
+     "prompt": "Match this organism with its letter on the diagram: Kittiwake (bird)",
+     "points": 0.5,
+     "topic": "e",
+     "answerSource": "key",
+     "choices": [
+      "a",
+      "b",
+      "c",
+      "d",
+      "e",
+      "f"
+     ],
+     "answer": 5,
+     "explanation": "The kittiwake is a fish-eating seabird at the highest trophic level, clusters f.",
+     "context": "The graph shows trophic level (estimated from isotopes) versus log₁₀-transformed MeHg concentrations (adapted from Ruus et al. 2015). The highest Hg and MeHg concentrations are expected in birds and the lowest in zooplankton. Organisms: krill, kittiwake (bird), capelin (fish), little auk (bird), zooplankton, polar cod (fish).",
+     "figures": [
+      {
+       "page": 17,
+       "imgs": [
+        "p17i1"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "q70",
+     "num": "70",
+     "type": "short",
+     "prompt": "There are two regression lines on this diagram. Removal of which species will result in a shift from the bold to the dashed line? (Looking for the letter.)",
+     "points": 1,
+     "topic": "e",
+     "answerSource": "key",
+     "accept": [
+      "b",
+      "krill",
+      "b (krill)"
+     ],
+     "explanation": "Krill (b) plot well below the trend, pulling the bold regression line down; removing them raises the fit to the dashed line.",
+     "context": "The graph shows trophic level (estimated from isotopes) versus log₁₀-transformed MeHg concentrations (adapted from Ruus et al. 2015). The highest Hg and MeHg concentrations are expected in birds and the lowest in zooplankton. Organisms: krill, kittiwake (bird), capelin (fish), little auk (bird), zooplankton, polar cod (fish).",
+     "figures": [
+      {
+       "page": 17,
+       "imgs": [
+        "p17i1"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "q71",
+     "num": "71",
+     "type": "multi",
+     "prompt": "There are lower concentrations of Hg in birds as the months pass. Which of the following are plausible reasons for this? Select ALL that apply.",
+     "points": 4,
+     "topic": "f",
+     "answerSource": "key",
+     "choices": [
+      "Increased elimination of Hg, bound to feather keratin, through molting.",
+      "Female birds may also excrete Hg via their eggs.",
+      "Diet transition from fish to invertebrates.",
+      "Decrease in the δ¹⁵N baseline."
+     ],
+     "answers": [
+      0,
+      1,
+      2
+     ],
+     "explanation": "Birds shed Hg bound in feathers when they molt, females deposit Hg in eggs, and switching to lower-trophic invertebrate prey lowers intake. A baseline δ¹⁵N change affects isotope values, not the Hg in the birds."
+    },
+    {
+     "id": "q72",
+     "num": "72",
+     "type": "mc",
+     "prompt": "Hg accumulation depends on latitude, where there is higher biomagnification at higher latitude.",
+     "points": 1,
+     "topic": "f",
+     "answerSource": "key",
+     "choices": [
+      "True",
+      "False"
+     ],
+     "answer": 0,
+     "explanation": "Studies find steeper mercury biomagnification in polar and high-latitude food webs, partly due to cold, slow-growing organisms and long food chains."
+    }
+   ]
+  },
+  {
+   "title": "Part 2: Eurypterida",
+   "context": "Eurypterids are sea scorpions within the phylum Arthropoda. They were large, fearsome predators.",
+   "questions": [
+    {
+     "id": "q73",
+     "num": "73",
+     "type": "mc",
+     "prompt": "Based on what you know about Arthropods and \"scorpions\", do you predict them to be benthic?",
+     "points": 1,
+     "topic": "a",
+     "answerSource": "key",
+     "choices": [
+      "Yes",
+      "No"
+     ],
+     "answer": 0,
+     "explanation": "Like living scorpions, horseshoe crabs and most large arthropods, eurypterids walked and hunted on the bottom, so they are interpreted as benthic."
+    },
+    {
+     "id": "q74",
+     "num": "74",
+     "type": "free",
+     "prompt": "The 'mass-moult-mate' hypothesis explains some of the behavior of Eurypterids: \"The mass-moult-mate hypothesis has been proposed to explain such occurrences, whereby eurypterids undertook mass migrations into near shore settings and lagoons to moult, mate and spawn, similar to the behaviour of living horseshoe crabs.\" (Vrazo & Braddy, 2011). Some fish exhibit a similar behavior, such as barracuda, but instead adults will breed in mangrove swamps even though they normally are found in the open ocean. Explain why it is beneficial for breeding to occur at mangrove swamps.",
+     "points": 2,
+     "topic": "e",
+     "answerSource": "key",
+     "rubric": [
+      {
+       "text": "Juveniles find shelter among mangrove roots (protection from predators), moving to seagrass beds and then the open ocean as they grow, which increases survival",
+       "pts": 2
+      }
+     ],
+     "modelAnswer": "Mangrove prop roots form a nursery: juveniles hide from predators among the roots and find abundant food, then move out to forage in seagrass beds as they grow and finally into the open ocean as adults. This raises juvenile survival.",
+     "explanation": "Mangroves act as nursery habitat, so breeding there gives young fish shelter and food during their most vulnerable stage."
+    }
+   ]
+  },
+  {
+   "title": "Part 2: Stressed Ecosystems",
+   "context": "At severe levels of eutrophication, HABs can occur, leading to hypoxia.",
+   "questions": [
+    {
+     "id": "q75",
+     "num": "75",
+     "type": "multi",
+     "prompt": "HAB species include which of the following? Select ALL that apply.",
+     "points": 1,
+     "topic": "f",
+     "answerSource": "key",
+     "choices": [
+      "Dinoflagellates",
+      "Diatoms",
+      "Raphidophytes",
+      "Cyanobacterium"
+     ],
+     "answers": [
+      0,
+      1,
+      2,
+      3
+     ],
+     "explanation": "Harmful algal blooms can be formed by dinoflagellates (red tides), diatoms (Pseudo-nitzschia), raphidophytes (Heterosigma, Chattonella) and cyanobacteria."
+    },
+    {
+     "id": "q76",
+     "num": "76",
+     "type": "mc",
+     "prompt": "Which of the following is not a toxin resulting from HABs?",
+     "points": 1,
+     "topic": "f",
+     "answerSource": "key",
+     "choices": [
+      "Anatoxin",
+      "Microcystins",
+      "Nodularin",
+      "None of the above"
+     ],
+     "answer": 3,
+     "explanation": "Anatoxin, microcystins and nodularin are all cyanobacterial toxins produced in harmful blooms, so none of them is the exception."
+    },
+    {
+     "id": "q77",
+     "num": "77",
+     "type": "mc",
+     "prompt": "HABs can be resilient for a variety of reasons, but one reason is that of rejection as food by zooplankton. This means zooplankton will exhibit ____ top-down control.",
+     "points": 1,
+     "topic": "e",
+     "answerSource": "key",
+     "choices": [
+      "High",
+      "Little"
+     ],
+     "answer": 1,
+     "explanation": "If grazers reject the bloom species as food, they cannot keep its population in check, so top-down control is weak."
+    }
+   ]
+  },
+  {
+   "title": "Part 2: Gotta Love our Holling Curves",
+   "context": "The functional response is a core feature in any trophodynamic model and describes the consumption rate of a given prey by a given predator, in other words, the number of prey successfully attacked per predator as a function of prey density (Solomon, 1949; Holling, 1959b). There are three different responses (I, II, III). The Holling Type III curve is described as \"[The] number of prey caught per predator per unit time increases slowly at low prey densities, but fast at intermediate densities before leveling off at high densities, producing an S-shaped curve.\" When making food web models, the functional response is important in determining a proper model, especially in a zooplankton system, as its functional response greatly affects model output.",
+   "questions": [
+    {
+     "id": "q78",
+     "num": "78",
+     "type": "free",
+     "prompt": "Interpret/Define the zooplankton functional response (with a Type III curve).",
+     "points": 2,
+     "topic": "e",
+     "answerSource": "key",
+     "rubric": [
+      {
+       "text": "Specific food intake rate (per zooplankton biomass, per unit time) as a function of ambient food density (1 point for a decent interpretation in context)",
+       "pts": 2
+      }
+     ],
+     "modelAnswer": "The zooplankton functional response is the specific food intake rate (food eaten per unit zooplankton biomass per unit time) as a function of ambient food (phytoplankton) density. With a Type III curve, intake rises slowly at low food density, quickly at intermediate density, and levels off at high density.",
+     "explanation": "A functional response links how much a consumer eats to how much food is available; Type III adds the slow start at low prey densities.",
+     "figures": [
+      {
+       "page": 19,
+       "imgs": [
+        "p19i1"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "q79",
+     "num": "79",
+     "type": "free",
+     "prompt": "What is P-bar and Z-bar?",
+     "points": 2,
+     "topic": "e",
+     "answerSource": "key",
+     "rubric": [
+      {
+       "text": "P-bar = average (over the water column) density of phytoplankton",
+       "pts": 1
+      },
+      {
+       "text": "Z-bar = average (over the water column) density of zooplankton",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "P̄ and Z̄ are the column-averaged densities of phytoplankton and zooplankton, respectively.",
+     "explanation": "The bar means an average over the depth of the water column, consistent with the assumption of homogeneous plankton density.",
+     "context": "The Holling Type III curve is sigmoidal, and replacing it with a non-sigmoidal curve would alter model parameters greatly. Many laboratory experiments suggested zooplankton follow Type I and/or II, but when revisited, Type III behavior is observed. Plankton populations show vertical stratification. A model for the grazing rate of zooplankton in the column (per unit volume) that assumes close to homogeneous density of plankton across the vertical column is: E = f(P̄)Z̄",
+     "figures": [
+      {
+       "page": 19,
+       "imgs": [
+        "p19i2"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "q80",
+     "num": "80",
+     "type": "free",
+     "prompt": "We know that plankton density is not homogeneous throughout the vertical column. Let's say that a phytoplankton bloom occurred. What is the response of the zooplankton to this?",
+     "points": 2,
+     "topic": "e",
+     "answerSource": "key",
+     "rubric": [
+      {
+       "text": "Zooplankton adjust their vertical position and feed at the depths with high food concentration",
+       "pts": 2
+      }
+     ],
+     "modelAnswer": "Zooplankton move vertically and concentrate their feeding at the depths where phytoplankton (food) concentration is highest.",
+     "explanation": "Because plankton are stratified, grazers aggregate at food-rich layers, so column-averaged models underestimate their feeding."
+    },
+    {
+     "id": "q81",
+     "num": "81",
+     "type": "free",
+     "prompt": "It is important to note that this was taken from March to April, from the pre-bloom period to the beginning of the bloom period. Why must the time period be restricted? Hint: Think about bloom dynamics and succession.",
+     "points": 5,
+     "topic": "e",
+     "answerSource": "key",
+     "rubric": [
+      {
+       "text": "There is a succession among different algal groups at the peak of the bloom and during the post-bloom period",
+       "pts": 2
+      },
+      {
+       "text": "Different algal groups have different nutritional properties, so a functional response built on total chlorophyll would not make sense",
+       "pts": 3
+      }
+     ],
+     "modelAnswer": "At the bloom peak and afterward, the phytoplankton community changes through succession to different algal groups, which differ in nutritional value and edibility. A functional response expressed simply in terms of total chlorophyll only makes sense while the food is roughly the same kind, so the data must be limited to the pre-bloom to early-bloom period.",
+     "explanation": "Total chlorophyll treats all algae as equal food; once succession changes which algae dominate, that assumption fails.",
+     "context": "Because of this, the grazing-rate model is changed to E = (F / HZ̄)Z̄ = g[P(h), Z(h)]Z̄, where F is the consumption of food in the entire water column, H is the depth of the column, and P(h) and Z(h) are vertical distributions; g is now the functional response. Field data from Bautista and Harris (1992), central Barents Sea, are modeled: graph A shows the overall functional response g of a copepod (C. helgolandicus) versus average chlorophyll density P̄ in the water column, and graph B shows the clearance rate q. In graph A, (1) is the linear fit, (2) the parabolic fit and (3) the cubic fit. In graph B, (1) is the constant, (2) the linear fit and (3) the parabolic fit. The data were taken from March to April, from the pre-bloom period to the beginning of the bloom.",
+     "figures": [
+      {
+       "page": 20,
+       "imgs": [
+        "p20i1"
+       ]
+      },
+      {
+       "page": 20,
+       "imgs": [
+        "p20i2"
+       ]
+      },
+      {
+       "page": 21,
+       "imgs": [
+        "p21i1"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "q82",
+     "num": "82",
+     "type": "free",
+     "prompt": "Graphs A and B show different quantities, but B is derived from A. In graph B, q is the clearance rate. Using the given variables of g, P-bar, Z-bar, P(h), Z(h), q, derive an equation for clearance rate.",
+     "points": 5,
+     "topic": "e",
+     "answerSource": "key",
+     "rubric": [
+      {
+       "text": "q = g / P̄ (graph A's y-axis divided by its x-axis)",
+       "pts": 5
+      }
+     ],
+     "modelAnswer": "q = g / P̄. Clearance rate is the food intake rate divided by the food concentration, so dividing graph A's y-values (g) by its x-values (P̄) gives graph B.",
+     "explanation": "Clearance rate is the volume of water cleared of food per individual per time, which equals ingestion rate divided by food concentration.",
+     "context": "Because of this, the grazing-rate model is changed to E = (F / HZ̄)Z̄ = g[P(h), Z(h)]Z̄, where F is the consumption of food in the entire water column, H is the depth of the column, and P(h) and Z(h) are vertical distributions; g is now the functional response. Field data from Bautista and Harris (1992), central Barents Sea, are modeled: graph A shows the overall functional response g of a copepod (C. helgolandicus) versus average chlorophyll density P̄ in the water column, and graph B shows the clearance rate q. In graph A, (1) is the linear fit, (2) the parabolic fit and (3) the cubic fit. In graph B, (1) is the constant, (2) the linear fit and (3) the parabolic fit. The data were taken from March to April, from the pre-bloom period to the beginning of the bloom.",
+     "figures": [
+      {
+       "page": 20,
+       "imgs": [
+        "p20i1"
+       ]
+      },
+      {
+       "page": 20,
+       "imgs": [
+        "p20i2"
+       ]
+      },
+      {
+       "page": 21,
+       "imgs": [
+        "p21i1"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "q83",
+     "num": "83",
+     "type": "mc",
+     "prompt": "The graphs do show the actual functional response! Specifically in regards to graph A, with the best curve fit, which Holling Type Curve does it best represent?",
+     "points": 2,
+     "topic": "e",
+     "answerSource": "key",
+     "choices": [
+      "Type I",
+      "Type II",
+      "Type III"
+     ],
+     "answer": 2,
+     "explanation": "The best fits in graph A curve upward (parabolic/cubic) at low food density, the accelerating start that defines a sigmoidal Type III response.",
+     "context": "Because of this, the grazing-rate model is changed to E = (F / HZ̄)Z̄ = g[P(h), Z(h)]Z̄, where F is the consumption of food in the entire water column, H is the depth of the column, and P(h) and Z(h) are vertical distributions; g is now the functional response. Field data from Bautista and Harris (1992), central Barents Sea, are modeled: graph A shows the overall functional response g of a copepod (C. helgolandicus) versus average chlorophyll density P̄ in the water column, and graph B shows the clearance rate q. In graph A, (1) is the linear fit, (2) the parabolic fit and (3) the cubic fit. In graph B, (1) is the constant, (2) the linear fit and (3) the parabolic fit. The data were taken from March to April, from the pre-bloom period to the beginning of the bloom.",
+     "figures": [
+      {
+       "page": 20,
+       "imgs": [
+        "p20i1"
+       ]
+      },
+      {
+       "page": 20,
+       "imgs": [
+        "p20i2"
+       ]
+      },
+      {
+       "page": 21,
+       "imgs": [
+        "p21i1"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "q84",
+     "num": "84",
+     "type": "free",
+     "prompt": "Graph B supports the type of that curve. Describe the clearance rate of each Holling type curve (I, II, III).",
+     "points": 6,
+     "topic": "e",
+     "answerSource": "key",
+     "rubric": [
+      {
+       "text": "Type I: clearance rate remains constant",
+       "pts": 2
+      },
+      {
+       "text": "Type II: clearance rate always decreases as food density increases",
+       "pts": 2
+      },
+      {
+       "text": "Type III: clearance rate increases with food density at low food densities",
+       "pts": 2
+      }
+     ],
+     "modelAnswer": "Type I: intake is proportional to food, so clearance rate (intake/food) is constant. Type II: intake rises but saturates from the start, so clearance rate always decreases with food density. Type III: intake accelerates at low food density, so clearance rate increases with food density at low densities (before declining at high densities).",
+     "explanation": "Clearance rate is the slope from the origin to the functional response curve; that slope is constant for Type I, always falling for Type II, and rising at first for Type III.",
+     "context": "Because of this, the grazing-rate model is changed to E = (F / HZ̄)Z̄ = g[P(h), Z(h)]Z̄, where F is the consumption of food in the entire water column, H is the depth of the column, and P(h) and Z(h) are vertical distributions; g is now the functional response. Field data from Bautista and Harris (1992), central Barents Sea, are modeled: graph A shows the overall functional response g of a copepod (C. helgolandicus) versus average chlorophyll density P̄ in the water column, and graph B shows the clearance rate q. In graph A, (1) is the linear fit, (2) the parabolic fit and (3) the cubic fit. In graph B, (1) is the constant, (2) the linear fit and (3) the parabolic fit. The data were taken from March to April, from the pre-bloom period to the beginning of the bloom.",
+     "figures": [
+      {
+       "page": 20,
+       "imgs": [
+        "p20i1"
+       ]
+      },
+      {
+       "page": 20,
+       "imgs": [
+        "p20i2"
+       ]
+      },
+      {
+       "page": 21,
+       "imgs": [
+        "p21i1"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "q85",
+     "num": "85",
+     "type": "free",
+     "prompt": "Identify which Holling type functional responses correspond to X, Y, and Z. Justify your identification of the type I curve.",
+     "points": 8,
+     "topic": "e",
+     "answerSource": "key",
+     "rubric": [
+      {
+       "text": "X: Type I",
+       "pts": 2
+      },
+      {
+       "text": "Y: Type II",
+       "pts": 2
+      },
+      {
+       "text": "Z: Type III",
+       "pts": 2
+      },
+      {
+       "text": "Type I justification: consumption rate increases in proportion to the amount of food (so the ratio falls on the 1:1 line)",
+       "pts": 2
+      }
+     ],
+     "modelAnswer": "X is Type I, Y is Type II and Z is Type III. For Type I the consumption rate increases in direct proportion to food, so g(P₂)/g(P₁) = P₂/P₁ and points fall on the dashed 1:1 line (X). Type II saturates, so the response ratio changes less than the food ratio (Y, the side nearer 1); Type III accelerates, so the response ratio changes more than the food ratio (Z).",
+     "explanation": "Proportional (Type I) responses lie on the diagonal; decelerating (II) and accelerating (III) responses fall on opposite sides of it.",
+     "context": "Graph C is another attempt to prove the curve. It plots the ratio of two functional responses, g(P₂)/g(P₁), against the ratio of plankton P₂/P₁ at any two stations with similar environmental conditions.",
+     "figures": [
+      {
+       "page": 22,
+       "imgs": [
+        "p22i1"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Part 2: Marine Silica Cycle",
+   "context": "Silicate is a very important nutrient in our oceans. Although important, it is not needed by every marine organism, but is typically utilized most by diatoms, radiolaria, etc. Dissolved silicate in the ocean gets converted to particulate silica, which is a structural material.",
+   "questions": [
+    {
+     "id": "q86",
+     "num": "86",
+     "type": "free",
+     "prompt": "What is the chemical formula of silicate and silica, respectively?",
+     "points": 1,
+     "topic": "b",
+     "answerSource": "corrected",
+     "rubric": [
+      {
+       "text": "Silicate: SiO₄⁴⁻ (orthosilicate; dissolved in seawater mainly as silicic acid, Si(OH)₄)",
+       "pts": 0.5
+      },
+      {
+       "text": "Silica: SiO₂",
+       "pts": 0.5
+      }
+     ],
+     "modelAnswer": "Silicate is SiO₄⁴⁻ (in seawater it is present mostly as silicic acid, Si(OH)₄); silica is SiO₂.",
+     "explanation": "The key wrote silicate as SiO₄²⁻; the orthosilicate ion carries a 4- charge (Si is +4, four O are -8). Silica is silicon dioxide, SiO₂."
+    },
+    {
+     "id": "q87",
+     "num": "87",
+     "type": "free",
+     "prompt": "In the context of silicate cycling, the mean oceanic residence time is important. It is defined as (amount of dissolved material in a reservoir) / (steady-state flux into or out of the reservoir). Statement: \"Dividing the amount of dissolved silicate in the ocean by the supply/removal rate yields a mean oceanic residence time of approximately 10,000 years.\" Interpret this statement as you would explain it to someone new to this field.",
+     "points": 2,
+     "topic": "b",
+     "answerSource": "key",
+     "rubric": [
+      {
+       "text": "An atom of dissolved silicon supplied to the ocean stays in the ocean (water column/surface seabed), cycling between dissolved and particulate forms, for about 10,000 years on average",
+       "pts": 1
+      },
+      {
+       "text": "before it is permanently removed by long-term burial in the seabed",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "On average, a silicon atom that enters the ocean stays in the water column or surface seabed for about 10,000 years, being taken up by organisms and redissolved many times, before it is finally buried for good in seafloor sediments.",
+     "explanation": "Residence time = reservoir size / flux: how long, on average, material stays before it leaves the reservoir."
+    },
+    {
+     "id": "q88",
+     "num": "88",
+     "type": "free",
+     "prompt": "The figure shows the vertical distribution of dissolved silicate in the Atlantic and Pacific oceans. Deeper waters have much more silicate than surface water in tropical regions. Why is this so? (Do not explain thermohaline circulation.)",
+     "points": 1,
+     "topic": "b",
+     "answerSource": "key",
+     "rubric": [
+      {
+       "text": "When siliceous organisms die, their skeletons sink through the water column and dissolve, enriching deep water in silicate (while surface organisms strip silicate from surface water)",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Diatoms and other siliceous plankton take up silicate at the surface; when they die, their silica skeletons sink and dissolve at depth, so silicate accumulates in deep water.",
+     "explanation": "This is the biological pump: uptake at the surface and remineralization at depth.",
+     "figures": [
+      {
+       "page": 23,
+       "imgs": [
+        "p23i1"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "q89",
+     "num": "89",
+     "type": "mc",
+     "prompt": "Chemical equilibria of biogenic silica is incredibly important for many marine species. Biogenic silica is _____ in oceanic waters.",
+     "points": 1,
+     "topic": "c",
+     "answerSource": "key",
+     "choices": [
+      "Undersaturated",
+      "Supersaturated",
+      "Saturated"
+     ],
+     "answer": 0,
+     "explanation": "Seawater everywhere is undersaturated with respect to amorphous (biogenic) silica, so silica tends to dissolve once organisms die."
+    },
+    {
+     "id": "q90",
+     "num": "90",
+     "type": "free",
+     "prompt": "The saturation state of silica in the ocean forces biota to do what for the formation of their structure?",
+     "points": 2,
+     "topic": "b",
+     "answerSource": "key",
+     "rubric": [
+      {
+       "text": "Expend a lot of energy to concentrate silicate inside their cells before precipitation can occur",
+       "pts": 2
+      }
+     ],
+     "modelAnswer": "Because seawater is undersaturated in silica, organisms must spend energy actively concentrating silicate inside their cells (in silica deposition vesicles) until it is concentrated enough to precipitate.",
+     "explanation": "Silica won't precipitate from undersaturated water on its own, so organisms pay an energy cost to concentrate it."
+    },
+    {
+     "id": "q91",
+     "num": "91",
+     "type": "short",
+     "prompt": "Using the diagram of the global silicate cycle, what is the main source of external silicate to the oceans?",
+     "points": 1,
+     "topic": "b",
+     "answerSource": "key",
+     "accept": [
+      "rivers",
+      "riverine supply",
+      "river input",
+      "river runoff",
+      "rivers/riverine supply"
+     ],
+     "explanation": "Riverine supply (about 5.7 units in the diagram) is far larger than the atmospheric (0.5) or hydrothermal (0.7) inputs.",
+     "figures": [
+      {
+       "page": 24,
+       "imgs": [
+        "p24i1"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "q92",
+     "num": "92",
+     "type": "short",
+     "prompt": "A lot of these factors are external, but there are internal ones as well. Ocean upwelling and turbulence are those internal factors. How does the quantity of these internal processes compare with external processes?",
+     "points": 1,
+     "topic": "b",
+     "answerSource": "key",
+     "accept": [
+      "internal is much greater",
+      "internal processes are much greater",
+      "much greater",
+      "internal is much larger",
+      "internal is much much greater"
+     ],
+     "explanation": "Upwelling supplies about 197 units and particle flux about 200, versus single-digit external inputs, so internal recycling is far larger than external supply.",
+     "figures": [
+      {
+       "page": 24,
+       "imgs": [
+        "p24i1"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "q93",
+     "num": "93",
+     "type": "mc",
+     "prompt": "The sediments where there is the highest rate of silica accumulation is beneath coastal upwelling zones.",
+     "points": 1,
+     "topic": "b",
+     "answerSource": "key",
+     "choices": [
+      "True",
+      "False"
+     ],
+     "answer": 0,
+     "explanation": "Upwelling brings nutrients that fuel intense diatom production, so siliceous debris accumulates fastest in sediments beneath coastal upwelling zones."
+    },
+    {
+     "id": "q94",
+     "num": "94",
+     "type": "free",
+     "prompt": "Explain why there is a higher rate of silica burial in higher latitudes.",
+     "points": 3,
+     "topic": "b",
+     "answerSource": "key",
+     "rubric": [
+      {
+       "text": "Cold surface and deep water slows the rate of silica dissolution",
+       "pts": 1.5
+      },
+      {
+       "text": "Many high-latitude diatom species have more robust (heavily silicified) skeletons than lower-latitude species",
+       "pts": 1.5
+      }
+     ],
+     "modelAnswer": "Cold water at the surface and at depth slows silica dissolution, so more of it reaches the seabed, and many high-latitude diatoms build thicker, more robust frustules than their low-latitude counterparts.",
+     "explanation": "Burial depends on how much silica survives dissolution, which is helped by cold water and sturdier skeletons."
+    },
+    {
+     "id": "q95",
+     "num": "95",
+     "type": "free",
+     "prompt": "Estuaries typically have high nutrient flux and rapid sediment burial, as well as high diatom production in surface waters. But there is not much biogenic silica burial. Why is this so?",
+     "points": 2,
+     "topic": "b",
+     "answerSource": "key",
+     "rubric": [
+      {
+       "text": "Extensive dissolution of the silica in the water column (and sediments) before burial",
+       "pts": 2
+      }
+     ],
+     "modelAnswer": "Most of the biogenic silica dissolves in the water column (and at the sediment surface) before it can be buried.",
+     "explanation": "Even with high production, silica is undersaturated and dissolves quickly in warm, well-mixed estuarine water."
+    },
+    {
+     "id": "q96",
+     "num": "96",
+     "type": "mc",
+     "prompt": "Which of the following is incorrectly matched with its description?",
+     "points": 1,
+     "topic": "b",
+     "answerSource": "key",
+     "choices": [
+      "Diatoms - 20-40% of primary production in the ocean",
+      "Radiolaria - Better preservation in sediments than diatoms",
+      "Silicoflagellates - Used as a paleo-indicator of upwelling intensity",
+      "Siliceous Sponge - Do not exist"
+     ],
+     "answer": 3,
+     "explanation": "Siliceous sponges (glass sponges) certainly exist and contribute silica spicules to sediments, so that pairing is wrong; the others are accepted descriptions."
+    },
+    {
+     "id": "q97",
+     "num": "97",
+     "type": "short",
+     "prompt": "Identify this marine organism.",
+     "points": 1,
+     "topic": "b",
+     "answerSource": "key",
+     "accept": [
+      "diatom",
+      "diatoms"
+     ],
+     "explanation": "The glassy, rod-shaped cells in chains under the microscope are diatoms, which build silica frustules.",
+     "figures": [
+      {
+       "page": 25,
+       "imgs": [
+        "p25i1"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Part 2: Lovely Chemistry",
+   "context": "Carbon dioxide has come under much discussion due to the world's increase in carbon emissions; one consequence is ocean acidification. Henry's Law states that the solubility of a gas is directly proportional to its partial pressure, by a constant known as Henry's constant. The Henry's constants of CO₂ and N₂ are 2.3×10⁻² mol/(L·atm) and 7.0×10⁻⁴ mol/(L·atm), respectively. CO₂ makes up 0.04% of the earth's atmosphere by volume, and the abundance of a gas is proportional to its partial pressure.",
+   "questions": [
+    {
+     "id": "q98",
+     "num": "98",
+     "type": "numeric",
+     "prompt": "Calculate the partial pressure of CO₂ (in atm) in the atmosphere, assuming that the atmospheric pressure is 1 atm.",
+     "points": 2,
+     "topic": "c",
+     "answerSource": "key",
+     "value": 0.0004,
+     "tol": 1e-05,
+     "unit": "atm",
+     "explanation": "Partial pressure = mole fraction × total pressure = 0.0004 × 1 atm = 4.0×10⁻⁴ atm."
+    },
+    {
+     "id": "q99",
+     "num": "99",
+     "type": "numeric",
+     "prompt": "Calculate the solubility (in mol/L) of CO₂ in the ocean using Henry's Law.",
+     "points": 4,
+     "topic": "c",
+     "answerSource": "key",
+     "value": 9.2e-06,
+     "tol": 2e-07,
+     "unit": "mol/L",
+     "explanation": "S = kH × P = (2.3×10⁻² mol/(L·atm))(4.0×10⁻⁴ atm) = 9.2×10⁻⁶ mol/L."
+    },
+    {
+     "id": "q100",
+     "num": "100",
+     "type": "numeric",
+     "prompt": "Using your value from the previous question, calculate the pH of the ocean water assuming that no other species besides CO₂ affects the acidity of the ocean. The Ka of carbonic acid is 4.3×10⁻⁷. Assume that all of the dissolved CO₂ is converted into H₂CO₃, and that the second deprotonation of carbonic acid is negligible.",
+     "points": 4,
+     "topic": "c",
+     "answerSource": "key",
+     "value": 5.72,
+     "tol": 0.04,
+     "explanation": "[H⁺] ≈ √(Ka·C) = √(4.3×10⁻⁷ × 9.2×10⁻⁶) = 2.0×10⁻⁶ M, so pH ≈ 5.70; solving the quadratic without the approximation gives 5.75. The key accepts either."
+    },
+    {
+     "id": "q101",
+     "num": "101",
+     "type": "free",
+     "prompt": "Would you expect the concentration of dissolved CO₂ in a body of cold water to be greater than, less than, or equal to the concentration of dissolved CO₂ in a body of warm water, assuming that partial pressures of CO₂ are the same?",
+     "points": 3,
+     "topic": "c",
+     "answerSource": "key",
+     "rubric": [
+      {
+       "text": "Greater than",
+       "pts": 1.5
+      },
+      {
+       "text": "Because gases are more soluble in colder water",
+       "pts": 1.5
+      }
+     ],
+     "modelAnswer": "Greater than: gas solubility increases as temperature decreases, so cold water holds more dissolved CO₂ at the same partial pressure.",
+     "explanation": "Henry's constant for gases increases at lower temperature, so cold water dissolves more CO₂."
+    },
+    {
+     "id": "q102",
+     "num": "102",
+     "type": "numeric",
+     "prompt": "N₂ is the most abundant gas in earth's atmosphere, occupying 78% of the atmosphere's volume. Calculate the solubility of N₂ at standard atmospheric pressure using Henry's Law.",
+     "points": 2,
+     "topic": "c",
+     "answerSource": "key",
+     "value": 0.000546,
+     "tol": 1e-05,
+     "unit": "mol/L",
+     "explanation": "S = kH × P = (7.0×10⁻⁴ mol/(L·atm))(0.78 atm) = 5.46×10⁻⁴ mol/L."
+    },
+    {
+     "id": "q103",
+     "num": "103",
+     "type": "free",
+     "prompt": "Write the equilibrium expression for this reaction.",
+     "points": 2,
+     "topic": "b",
+     "answerSource": "key",
+     "rubric": [
+      {
+       "text": "Numerator: [NH₄⁺]²",
+       "pts": 1
+      },
+      {
+       "text": "Denominator: [N₂][H⁺]⁸",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "K = [NH₄⁺]² / ([N₂][H⁺]⁸)",
+     "explanation": "Products over reactants, each raised to its stoichiometric coefficient (electrons ignored).",
+     "context": "Nitrogen fixation done by organisms converts dissolved nitrogen into ammonium ions: N₂(aq) + 8H⁺(aq) + 6e⁻ → 2NH₄⁺(aq). Do not be concerned about the electrons in the reaction. The equilibrium constant for this reaction is K = 2.4×10²⁶."
+    },
+    {
+     "id": "q104",
+     "num": "104",
+     "type": "numeric",
+     "prompt": "Assuming there are no other sources of ammonium ions and using the N₂ solubility and ocean pH found above, calculate the concentration of ammonium ions in the ocean. To make calculations easier, assume that the concentrations of N₂ and H⁺ do not change.",
+     "points": 8,
+     "topic": "b",
+     "answerSource": "key",
+     "value": 5.74e-12,
+     "tol": 2e-13,
+     "unit": "M",
+     "explanation": "[NH₄⁺] = √(K[N₂][H⁺]⁸) = √(2.4×10²⁶ × 5.46×10⁻⁴ × (10⁻⁵·⁷)⁸) = √(3.3×10⁻²³) ≈ 5.74×10⁻¹² M (using pH 5.70).",
+     "context": "Nitrogen fixation done by organisms converts dissolved nitrogen into ammonium ions: N₂(aq) + 8H⁺(aq) + 6e⁻ → 2NH₄⁺(aq). Do not be concerned about the electrons in the reaction. The equilibrium constant for this reaction is K = 2.4×10²⁶."
+    }
+   ]
+  },
+  {
+   "title": "Part 2: Scallops our Saviors",
+   "questions": [
+    {
+     "id": "q105",
+     "num": "105",
+     "type": "mc",
+     "prompt": "Acanthaster planci feed selectively upon certain elements of hard corals. Which of the following does not provide a basis for their selection?",
+     "points": 2,
+     "topic": "g",
+     "answerSource": "key",
+     "choices": [
+      "Palatability",
+      "Accessibility",
+      "Prey Defenses",
+      "Camouflage"
+     ],
+     "answer": 3,
+     "explanation": "Crown-of-thorns starfish choose corals based on palatability, how accessible they are, and their defenses (such as symbiotic crabs); camouflage is not a factor."
+    },
+    {
+     "id": "q106",
+     "num": "106",
+     "type": "mc",
+     "prompt": "During outbreaks, a form of selection is occurring for heritable traits that enhance host survivorship. This is called predator-induced selection and is associated with the evolution of mutualistic associations. True or false: Decapod crustaceans, Trapezia & Alpheus, obligate commensals, secrete aggressive chemical cues.",
+     "points": 1,
+     "topic": "g",
+     "answerSource": "key",
+     "choices": [
+      "True",
+      "False"
+     ],
+     "answer": 0,
+     "explanation": "Trapezia crabs and Alpheus snapping shrimp living in branching corals defend their hosts from crown-of-thorns starfish, and the key counts their aggressive chemical cues as part of this defense."
+    },
+    {
+     "id": "q107",
+     "num": "107",
+     "type": "short",
+     "prompt": "There is a positive association between the pectinid scallop, Pedum spondyloideum, and coral of the genus Porites. Only under high predation pressure is there an aid in defense. When starfish contact the scallops, the defense reaction is activated. What is this defense mechanism?",
+     "points": 2,
+     "topic": "g",
+     "answerSource": "key",
+     "accept": [
+      "repeated powerful water jets",
+      "water jets",
+      "jetting water",
+      "squirting jets of water",
+      "shooting water at the starfish"
+     ],
+     "explanation": "The scallops repeatedly clap their valves to generate powerful water jets that drive the crown-of-thorns starfish's tube feet away from the coral."
+    },
+    {
+     "id": "q108",
+     "num": "108",
+     "type": "short",
+     "prompt": "What phylum are scallops in?",
+     "points": 0.5,
+     "topic": "h",
+     "answerSource": "key",
+     "accept": [
+      "Mollusca",
+      "mollusks",
+      "molluscs"
+     ],
+     "explanation": "Scallops are bivalve mollusks, phylum Mollusca."
+    },
+    {
+     "id": "q109",
+     "num": "109",
+     "type": "mc",
+     "prompt": "The Giant Clam is in the same class as scallops.",
+     "points": 0.5,
+     "topic": "h",
+     "answerSource": "key",
+     "choices": [
+      "True",
+      "False"
+     ],
+     "answer": 0,
+     "explanation": "Giant clams and scallops are both in class Bivalvia."
+    },
+    {
+     "id": "q110",
+     "num": "110",
+     "type": "multi",
+     "prompt": "Which of the following is false regarding veligers (of the Giant Clam)? Select ALL that apply.",
+     "points": 3,
+     "topic": "h",
+     "answerSource": "key",
+     "choices": [
+      "Uses velum for swimming",
+      "Exhibit \"fright\" reaction",
+      "Planktotrophic",
+      "Wide range of anti-predation responses",
+      "Mixotrophic"
+     ],
+     "answers": [
+      3,
+      4
+     ],
+     "explanation": "Giant clam veligers swim with a ciliated velum, feed on plankton and show a simple \"fright\" reaction (retracting the velum); they have only a limited range of anti-predator responses and the key does not consider them mixotrophic."
+    }
+   ]
+  },
+  {
+   "title": "Part 2: Population Monitoring",
+   "context": "Monitoring populations of aquatic systems is not an easy task. Most of it is based on visual observation, but what happens to nocturnal species? Moray eels are nocturnal, and our estimates of their influence in aquatic systems are likely undercounted and biased.",
+   "questions": [
+    {
+     "id": "q111",
+     "num": "111",
+     "type": "mc",
+     "prompt": "Nocturnal species are mainly composed of what?",
+     "points": 1,
+     "topic": "e",
+     "answerSource": "key",
+     "choices": [
+      "Mostly predatory",
+      "Half predatory and half herbivory",
+      "Mostly herbivory"
+     ],
+     "answer": 0,
+     "explanation": "Most nocturnal reef fish (morays, snappers, squirrelfish, cardinalfish) are predators that hunt invertebrates and fish at night; herbivores feed mostly by day."
+    },
+    {
+     "id": "q112",
+     "num": "112",
+     "type": "multi",
+     "prompt": "Which of the following are part of the Moray Eel diet? Select ALL that apply.",
+     "points": 1,
+     "topic": "h",
+     "answerSource": "key",
+     "choices": [
+      "Fish",
+      "Crustacean",
+      "Octopi"
+     ],
+     "answers": [
+      0,
+      1,
+      2
+     ],
+     "explanation": "Moray eels are carnivores that eat fish, crustaceans such as crabs and shrimp, and cephalopods such as octopus."
+    },
+    {
+     "id": "q113",
+     "num": "113",
+     "type": "free",
+     "prompt": "Moray eels can be mobile and nonmobile, based on how far they travel from their holes. The graph shows eel density among 4 sites (from left to right: bank, reverse fringing, non-reverse fringing, patch reefs) in Barbados (adapted from Gilbert et al. 2005). G, S, V, Ct and Cn are the goldentail, spotted, viper, chestnut and chain morays. Almost all species were found in all four reefs. Which species was absent, and at which reef?",
+     "points": 3,
+     "topic": "e",
+     "answerSource": "key",
+     "rubric": [
+      {
+       "text": "Chain moray",
+       "pts": 1.5
+      },
+      {
+       "text": "Bank reef",
+       "pts": 1.5
+      }
+     ],
+     "modelAnswer": "The chain moray (Cn) was absent from the bank reef (the first group of bars has no Cn bar).",
+     "explanation": "Every group has five bars except the first (bank reef), which is missing the chain moray.",
+     "figures": [
+      {
+       "page": 28,
+       "imgs": [
+        "p28i1"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Part 2: Causes of Coral Bleaching",
+   "context": "Coral bleaching is a stress response to elevated heat and light levels, in which corals lose their algal symbionts (Symbiodiniaceae). Most of the corals' energy comes from their symbionts' photosynthetic products.",
+   "questions": [
+    {
+     "id": "q114",
+     "num": "114",
+     "type": "short",
+     "prompt": "The most understood cause of coral bleaching is one triggered by temperature and light-induced photodamage. This produces what types of molecules that further damage the system?",
+     "points": 1,
+     "topic": "g",
+     "answerSource": "key",
+     "accept": [
+      "reactive oxygen species",
+      "ROS",
+      "reactive oxidative species",
+      "free radicals"
+     ],
+     "explanation": "Heat and light damage the symbionts' photosynthetic machinery, which then produces reactive oxygen species that harm both partners and trigger expulsion."
+    },
+    {
+     "id": "q115",
+     "num": "115",
+     "type": "free",
+     "prompt": "There are of course other mechanisms of coral bleaching, independent of photo-oxidation. Name another cause of coral bleaching.",
+     "points": 1,
+     "topic": "g",
+     "answerSource": "key",
+     "rubric": [
+      {
+       "text": "A valid cause such as thermal stress or disruption of coral nutrient metabolism (0.5 for pollution, 0.75 for acidification)",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Disruption of the coral holobiont's nutrient metabolism (for example nutrient imbalance from excess nitrate or phosphate limitation), or thermal stress acting on the host itself.",
+     "explanation": "Bleaching can also come from nutrient imbalance, host cell processes and other stressors, not only photodamage."
+    },
+    {
+     "id": "q116",
+     "num": "116",
+     "type": "free",
+     "prompt": "Ammonium ions are the preferred nitrogen source for uptake rather than nitrate. Why is this so?",
+     "points": 2,
+     "topic": "g",
+     "answerSource": "key",
+     "rubric": [
+      {
+       "text": "Nitrate must be reduced before use, which diverts electrons away from photosynthesis and costs energy",
+       "pts": 2
+      }
+     ],
+     "modelAnswer": "Nitrate has to be reduced to ammonium before it can be assimilated, which costs energy and diverts electrons (reducing power) away from photosynthesis; ammonium can be used directly.",
+     "explanation": "Reducing NO₃⁻ to NH₄⁺ takes 8 electrons per N, a significant cost compared with taking up ammonium."
+    },
+    {
+     "id": "q117",
+     "num": "117",
+     "type": "mc",
+     "prompt": "Particulate food and moderate levels of ammonium and phosphate tend to benefit coral holobiont health.",
+     "points": 1,
+     "topic": "g",
+     "answerSource": "key",
+     "choices": [
+      "True",
+      "False"
+     ],
+     "answer": 0,
+     "explanation": "Moderate inorganic nutrients and heterotrophic feeding support balanced growth of host and symbionts and can increase resistance to bleaching."
+    },
+    {
+     "id": "q118",
+     "num": "118",
+     "type": "mc",
+     "prompt": "Nitrate negatively impacts the coral holobiont all the time.",
+     "points": 1,
+     "topic": "g",
+     "answerSource": "key",
+     "choices": [
+      "True",
+      "False"
+     ],
+     "answer": 1,
+     "explanation": "Nitrate is harmful mainly when it is in excess relative to phosphate; at low levels it is a usable nitrogen source."
+    },
+    {
+     "id": "q119",
+     "num": "119",
+     "type": "mc",
+     "prompt": "Phosphate limitation limits synthesis and maintenance of important molecules necessary for cell growth. Which of the following molecules require phosphorus?",
+     "points": 1,
+     "topic": "b",
+     "answerSource": "key",
+     "choices": [
+      "DNA",
+      "Phospholipids",
+      "All of the above"
+     ],
+     "answer": 2,
+     "explanation": "Phosphorus is part of the sugar-phosphate backbone of DNA and the head groups of phospholipids."
+    },
+    {
+     "id": "q120",
+     "num": "120",
+     "type": "free",
+     "prompt": "Low phosphate conditions can substitute phospholipids for what kind of lipid? Why is this bad?",
+     "points": 2,
+     "topic": "g",
+     "answerSource": "key",
+     "rubric": [
+      {
+       "text": "Sulfolipids",
+       "pts": 1
+      },
+      {
+       "text": "Compromises the stability of the symbionts' photosynthetic (thylakoid) membranes, making them susceptible to heat and light stress",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Sulfolipids replace phospholipids, which destabilizes the algal symbionts' photosynthetic membranes and makes them more susceptible to heat and light stress (bleaching).",
+     "explanation": "Lipid substitution saves phosphorus but weakens membrane stability under thermal stress."
+    },
+    {
+     "id": "q121",
+     "num": "121",
+     "type": "free",
+     "prompt": "Why is heterotrophic feeding by corals bad under stressful inorganic nutrient conditions?",
+     "points": 2,
+     "topic": "g",
+     "answerSource": "key",
+     "rubric": [
+      {
+       "text": "It exacerbates the nutrient imbalance (or: heterotrophic nutrient assimilation decreases); one reason needed",
+       "pts": 2
+      }
+     ],
+     "modelAnswer": "Under an inorganic nutrient imbalance (for example high N relative to P), feeding adds more nutrients in the wrong ratio and further exacerbates the imbalance, and stressed corals also assimilate heterotrophic nutrients less efficiently.",
+     "explanation": "Extra food cannot fix an imbalance in nutrient ratios and can make it worse."
+    }
+   ]
+  },
+  {
+   "title": "Part 2: Coral Diseases",
+   "context": "Coral diseases are a cause of decline worldwide. Transmission is relatively understudied. There are three hypothesized modes of coral disease transmission: direct contact, water-borne and vector-borne.",
+   "questions": [
+    {
+     "id": "q1221",
+     "num": "122-1",
+     "type": "multi",
+     "prompt": "Determine which mode(s) of transmission this laboratory method tests for: A healthy coral fragment and a coral fragment with an actively progressing disease lesion are placed in an aquarium either in direct contact with each other or placed some distance apart, and then the healthy fragment is monitored for disease development.",
+     "points": 2,
+     "topic": "g",
+     "answerSource": "key",
+     "choices": [
+      "Direct contact",
+      "Water-borne",
+      "Vector-borne"
+     ],
+     "answers": [
+      0,
+      1
+     ],
+     "explanation": "Fragments in contact test direct transmission; fragments placed apart in the same water test water-borne transmission."
+    },
+    {
+     "id": "q1222",
+     "num": "122-2",
+     "type": "mc",
+     "prompt": "Determine which mode(s) of transmission this laboratory method tests for: A healthy fragment and a diseased fragment are placed apart in an aquarium with a potential vector that is able to move freely between the coral fragments.",
+     "points": 2,
+     "topic": "g",
+     "answerSource": "key",
+     "choices": [
+      "Direct contact",
+      "Water-borne",
+      "Vector-borne"
+     ],
+     "answer": 2,
+     "explanation": "The fragments are separated and a mobile organism can carry pathogens between them, so this tests vector-borne transmission."
+    },
+    {
+     "id": "q1223",
+     "num": "122-3",
+     "type": "mc",
+     "prompt": "Determine which mode(s) of transmission this laboratory method tests for: Disease fragments are physically attached to healthy colonies or to healthy fragments that have been reattached to artificial substrate.",
+     "points": 2,
+     "topic": "g",
+     "answerSource": "key",
+     "choices": [
+      "Direct contact",
+      "Water-borne",
+      "Vector-borne"
+     ],
+     "answer": 0,
+     "explanation": "Attaching diseased tissue directly to healthy colonies tests direct-contact transmission."
+    },
+    {
+     "id": "q1224",
+     "num": "122-4",
+     "type": "mc",
+     "prompt": "Determine which mode(s) of transmission this laboratory method tests for: Snails that are observed interacting with diseased colonies are brought into contact with healthy colonies and/or fragments.",
+     "points": 2,
+     "topic": "g",
+     "answerSource": "key",
+     "choices": [
+      "Direct contact",
+      "Water-borne",
+      "Vector-borne"
+     ],
+     "answer": 2,
+     "explanation": "The snails act as potential vectors carrying pathogens from diseased to healthy coral."
+    },
+    {
+     "id": "q123",
+     "num": "123",
+     "type": "free",
+     "prompt": "Corals have evolved methods to reduce direct transmission. Explain \"contact avoidance\" with respect to coral growth.",
+     "points": 1,
+     "topic": "g",
+     "answerSource": "key",
+     "rubric": [
+      {
+       "text": "Growth stops near neighboring colonies and is diverted to other areas",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Corals stop growing toward neighboring colonies and redirect growth elsewhere, leaving a gap so tissues don't touch.",
+     "explanation": "Avoiding tissue contact prevents direct transfer of pathogens."
+    },
+    {
+     "id": "q124",
+     "num": "124",
+     "type": "free",
+     "prompt": "Corals also have chemical and physical attacks against neighboring colonies. Explain a mechanism of physical attack that corals may use.",
+     "points": 2,
+     "topic": "g",
+     "answerSource": "key",
+     "rubric": [
+      {
+       "text": "Extending mesenterial filaments (or sweeper tentacles) that sting, injure and digest the neighbor's tissue",
+       "pts": 2
+      }
+     ],
+     "modelAnswer": "Corals extrude mesenterial filaments onto neighboring colonies that sting, injure and digest their tissues (sweeper tentacles are another physical mechanism).",
+     "explanation": "The answer must be a physical mechanism, not a chemical one."
+    },
+    {
+     "id": "q125",
+     "num": "125",
+     "type": "short",
+     "prompt": "Some colonies are closely related to each other genetically. These colonies can fuse with each other, mediating direct transmission. What is this fusion called?",
+     "points": 2,
+     "topic": "g",
+     "answerSource": "key",
+     "accept": [
+      "isogeneic fusion",
+      "isogenic fusion",
+      "allogeneic fusion",
+      "allogenic fusion"
+     ],
+     "explanation": "Fusion between genetically identical or closely related colonies is isogeneic fusion; the key also accepted allogeneic fusion (1.5 points) because the question was ambiguous."
+    },
+    {
+     "id": "q126",
+     "num": "126",
+     "type": "free",
+     "prompt": "Gorgonians' support skeletons are relatively flexible. Why may this aid in direct transmission?",
+     "points": 1,
+     "topic": "g",
+     "answerSource": "key",
+     "rubric": [
+      {
+       "text": "The colony bends with water motion, so it can touch neighboring colonies",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Flexible gorgonians sway and bend in the current, so with enough water motion they brush against neighboring colonies, allowing direct contact transmission.",
+     "explanation": "Bending brings tissues of neighboring colonies into contact."
+    },
+    {
+     "id": "q127",
+     "num": "127",
+     "type": "mc",
+     "prompt": "Plastic marine debris is also another factor that mediates disease transmission. Does Vibrio spp. colonize plastic marine debris?",
+     "points": 1,
+     "topic": "f",
+     "answerSource": "key",
+     "choices": [
+      "Yes",
+      "No"
+     ],
+     "answer": 0,
+     "explanation": "Vibrio bacteria, which include coral pathogens, are commonly found in the biofilms (the \"plastisphere\") on marine plastic."
+    },
+    {
+     "id": "q128",
+     "num": "128",
+     "type": "short",
+     "prompt": "Terrestrial runoff, although seemingly unrelated, contributes to risk of disease. What anthropogenic terrestrial source is most likely to contribute this way?",
+     "points": 1,
+     "topic": "f",
+     "answerSource": "key",
+     "accept": [
+      "human sewage",
+      "sewage",
+      "wastewater",
+      "sewage runoff"
+     ],
+     "explanation": "Human sewage carries pathogens and nutrients; for example, white pox disease in elkhorn coral has been linked to a bacterium from human sewage."
+    },
+    {
+     "id": "q129",
+     "num": "129",
+     "type": "multi",
+     "prompt": "Transportation of pathogens over large distances can be mediated by which of the following? Select ALL that apply.",
+     "points": 2,
+     "topic": "g",
+     "answerSource": "key",
+     "choices": [
+      "Upwelling",
+      "Eddies",
+      "Persistent fronts",
+      "Internal tides"
+     ],
+     "answers": [
+      0,
+      1,
+      2,
+      3
+     ],
+     "explanation": "All of these physical oceanographic features move water masses and can carry pathogens long distances."
+    },
+    {
+     "id": "q130",
+     "num": "130",
+     "type": "free",
+     "prompt": "Coral morphology affects disease transmission. Explain how morphology can increase disease transmission.",
+     "points": 4,
+     "topic": "g",
+     "answerSource": "key",
+     "rubric": [
+      {
+       "text": "Branching or foliose colonies have greater surface area exposed to water-borne pathogens than mounding/encrusting colonies",
+       "pts": 1
+      },
+      {
+       "text": "Branches create turbulent water flow near the coral surface",
+       "pts": 1
+      },
+      {
+       "text": "Turbulence enhances particle/prey capture",
+       "pts": 1
+      },
+      {
+       "text": "These processes may increase pathogen exposure or aid pathogen attachment",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Branching or foliose corals expose more surface area to water-borne pathogens than mounding or encrusting forms. Their branches also create turbulent flow near the coral surface, which enhances prey (particle) capture, and the same processes can increase pathogen exposure and help pathogens attach.",
+     "explanation": "Shape controls both how much tissue is exposed and how water carrying pathogens moves past it."
+    },
+    {
+     "id": "q131",
+     "num": "131",
+     "type": "free",
+     "prompt": "In non-corallivores, disease transmission is relatively common. Take a blue-spotted goby that was just interacting with a diseased coral. Is there a guarantee that it is able to transmit the disease to another coral? If not, what is the goby called instead of a vector?",
+     "points": 1,
+     "topic": "g",
+     "answerSource": "key",
+     "rubric": [
+      {
+       "text": "Not guaranteed",
+       "pts": 0.5
+      },
+      {
+       "text": "It is called a reservoir or carrier",
+       "pts": 0.5
+      }
+     ],
+     "modelAnswer": "No, it is not guaranteed; an organism that holds the pathogen without being shown to transmit it is a reservoir (or carrier), not a vector.",
+     "explanation": "A vector must be shown to transmit the pathogen; otherwise the organism is only a reservoir or carrier."
+    },
+    {
+     "id": "q132",
+     "num": "132",
+     "type": "free",
+     "prompt": "Why is it hard to determine the exact cause of a lot of coral lesions?",
+     "points": 2,
+     "topic": "g",
+     "answerSource": "key",
+     "rubric": [
+      {
+       "text": "Corals have only a few immune responses, so diseases with different causes produce visually similar lesions",
+       "pts": 2
+      }
+     ],
+     "modelAnswer": "Corals have only a limited set of immune responses to infection, so diseases with different causes (etiologies) produce lesions that look similar.",
+     "explanation": "Similar-looking lesions can have different pathogens behind them."
+    },
+    {
+     "id": "q133",
+     "num": "133",
+     "type": "mc",
+     "prompt": "Which of the following diseases have polymicrobial etiology?",
+     "points": 1,
+     "topic": "g",
+     "answerSource": "key",
+     "choices": [
+      "BBD",
+      "Caribbean YBD",
+      "Pacific YBD",
+      "All of the above"
+     ],
+     "answer": 3,
+     "explanation": "Black band disease is a consortium of cyanobacteria, sulfide-oxidizing and sulfate-reducing bacteria, and yellow band disease in both the Caribbean and Pacific is linked to a group of Vibrio species."
+    },
+    {
+     "id": "q134",
+     "num": "134",
+     "type": "multi",
+     "prompt": "Which of the following are detection methods for coral pathogens? Select ALL that apply.",
+     "points": 1,
+     "topic": "g",
+     "answerSource": "key",
+     "choices": [
+      "PCR",
+      "Dipstick Assay",
+      "Fluorescence Microscopy"
+     ],
+     "answers": [
+      0,
+      1,
+      2
+     ],
+     "explanation": "PCR detects pathogen DNA, dipstick (immunological) assays detect pathogen antigens, and fluorescence microscopy (such as FISH) visualizes labeled microbes."
+    }
+   ]
+  },
+  {
+   "title": "Part 2: Situation 1: Buton Tengah Regency",
+   "context": "The Buton Tengah Regency area is located in Indonesia and is characterized by a large abundance of karst areas. There are a lot of freshwater and brackish water springs in this region as well.",
+   "questions": [
+    {
+     "id": "q135",
+     "num": "135",
+     "type": "multi",
+     "prompt": "Spring occurrence is dependent on which of the following characteristics of rock recharge? Select ALL that apply.",
+     "points": 1,
+     "topic": "a",
+     "answerSource": "key",
+     "choices": [
+      "Topsoil permeability",
+      "Bedrock abundance",
+      "Porosity"
+     ],
+     "answers": [
+      0,
+      2
+     ],
+     "explanation": "Springs depend on how well water can infiltrate (permeability) and be stored and transmitted through rock (porosity), not on how much bedrock there is."
+    },
+    {
+     "id": "q136",
+     "num": "136",
+     "type": "free",
+     "prompt": "The water from springs is generally good for consumption. But the quality of that water is dependent on the mineral layer and the contents of the soil that it goes through. There are three main perspectives involved with the quality of water: physical, chemical, and biological. Give one characteristic for each of those three perspectives.",
+     "points": 3,
+     "topic": "i",
+     "answerSource": "key",
+     "rubric": [
+      {
+       "text": "Physical: e.g. smell, taste, color, turbidity, temperature",
+       "pts": 1
+      },
+      {
+       "text": "Chemical: e.g. hardness, pH, ion content, TDS",
+       "pts": 1
+      },
+      {
+       "text": "Biological: e.g. presence/absence of disease-causing microorganisms (coliforms)",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Physical: color, smell, taste or turbidity. Chemical: hardness, pH or dissolved ion content. Biological: presence of disease-causing microorganisms such as coliform bacteria.",
+     "explanation": "Water quality standards group parameters into physical, chemical and biological categories."
+    },
+    {
+     "id": "q137",
+     "num": "137",
+     "type": "mc",
+     "prompt": "A study was conducted in this area for 30 freshwater springs and 24 brackish water springs. Which of the following parameters is NOT correctly matched with a plausible method of analysis?",
+     "points": 1,
+     "topic": "i",
+     "answerSource": "key",
+     "choices": [
+      "Total Dissolved Solids - Gravimetry",
+      "Hardness - Titrimetry",
+      "Nitrate - Spectrophotometry",
+      "Dissolved Oxygen - Mass Spectrometry"
+     ],
+     "answer": 3,
+     "explanation": "DO is measured by Winkler titration or a DO probe, not mass spectrometry. TDS is measured by evaporating and weighing (gravimetry), hardness by EDTA titration, and nitrate by spectrophotometry."
+    },
+    {
+     "id": "q138",
+     "num": "138",
+     "type": "mc",
+     "prompt": "Which of the following is a biological parameter that is correctly matched with its method of analysis?",
+     "points": 1,
+     "topic": "i",
+     "answerSource": "key",
+     "choices": [
+      "Biochemical Oxygen Demand - BOD meter",
+      "Total Coliform - Most Probable Number",
+      "None of the above"
+     ],
+     "answer": 1,
+     "explanation": "Total coliform is counted by the Most Probable Number (multiple-tube fermentation) method; BOD is determined by measuring DO before and after a 5-day incubation, not with a single \"BOD meter.\""
+    },
+    {
+     "id": "q139",
+     "num": "139",
+     "type": "free",
+     "prompt": "Which freshwater spring seems to have a chemical parameter that exceeds the water quality standards? Which chemical parameter is it exceeding?",
+     "points": 1,
+     "topic": "i",
+     "answerSource": "key",
+     "rubric": [
+      {
+       "text": "Freshwater 3",
+       "pts": 0.5
+      },
+      {
+       "text": "Hardness (571.2 mg/L vs. a 500 mg/L standard)",
+       "pts": 0.5
+      }
+     ],
+     "modelAnswer": "Freshwater spring 3, whose hardness (571.2 mg/L as CaCO₃) exceeds the 500 mg/L standard. (Freshwater 2 with pH 6.20, below 6.5, was also accepted.)",
+     "explanation": "Hardness in spring 3 is the value marked with an asterisk; the key also accepted spring 2's low pH.",
+     "context": "Raw data for 13 freshwater springs (adapted from Sudia et al. 2021); standards in the last column:\nParameter | FW1 | FW2 | FW3 | FW4 | FW5 | FW6 | FW7 | Standard\nTDS (mg/L) | 530 | 300 | 450 | 510 | 600 | 790 | 590 | 1500\npH | 6.53 | 6.20 | 6.04 | 6.84 | 6.87 | 6.77 | 6.97 | 6.5-9.0\nHardness (CaCO₃, mg/L) | 204 | 275.4 | 571.2* | 193.8 | 197.8 | 332.3 | 220.3 | 500\nChloride (mg/L) | 229.5 | 25.80 | 25.80 | 227.6 | 509.6 | 553.2 | 259.9 | 600\nSulfate (mg/L) | 37 | 23 | 28 | 33 | 45 | 66 | 41 | 400\nNitrate (mg/L) | 2.10 | 1.92 | 1.45 | 2.9 | 1.78 | 2.01 | 1.02 | 10\nNitrite (mg/L) | 0.10 | 0.02 | 0.02 | 0.09 | 0.10 | 0.02 | 0.02 | 1\nIron (mg/L) | 0.02 | 0.01 | <0.01 | 0.01 | 0.02 | <0.01 | 0.01 | 1.0\nDO (mg/L) | 3.03 | 3.85 | 3.15 | 3.59 | 4.00 | 3.11 | 3.52 | -\nBOD (mg/L) | 6.20 | 5.50 | 6.11 | 6.18 | 5.70 | 4.99 | 6.01 | -\nSprings 8-13 are all within the standards (pH 6.77-7.32, hardness 150-249 mg/L, TDS 270-440 mg/L).",
+     "figures": [
+      {
+       "page": 33,
+       "imgs": [
+        "p33i1",
+        "p33i2"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "q140",
+     "num": "140",
+     "type": "free",
+     "prompt": "Which brackish water spring has the most chemical parameters exceeded? If the maximum number of exceeded parameters is equal among different springs, indicate that. Which parameter(s) are being exceeded?",
+     "points": 2,
+     "topic": "i",
+     "answerSource": "key",
+     "rubric": [
+      {
+       "text": "Brackish 2, 3 and 4 are tied (all three needed)",
+       "pts": 1
+      },
+      {
+       "text": "TDS",
+       "pts": 0.5
+      },
+      {
+       "text": "Chloride",
+       "pts": 0.5
+      }
+     ],
+     "modelAnswer": "Brackish springs 2, 3 and 4 tie, each exceeding two standards: TDS (12,000-13,600 vs. 1500 mg/L) and chloride (691-4562 vs. 600 mg/L).",
+     "explanation": "Springs 2-4 each have exactly two asterisked values, TDS and chloride, consistent with seawater influence.",
+     "context": "Raw data for 5 brackish water springs; standards in the last column (* = exceeds standard):\nParameter | BW1 | BW2 | BW3 | BW4 | BW5 | Standard\nTDS (mg/L) | 940 | 13,000* | 12,000* | 13,600* | 850 | 1500\npH | 7.05 | 6.99 | 7.17 | 7.15 | 7.30 | 6.5-9.0\nHardness (CaCO₃, mg/L) | 303.9 | 461 | 410 | 493 | 338.6 | 500\nChloride (mg/L) | 414 | 691* | 4562* | 1059* | 599 | 600\nSulfate (mg/L) | 72 | 97 | 95 | 99 | 64 | 400\nNitrate (mg/L) | 3.81 | 3.41 | 3.80 | 3.66 | 2.02 | 10\nNitrite (mg/L) | 0.11 | 0.10 | 0.04 | 0.11 | 0.02 | 1\nIron (mg/L) | 0.02 | 0.03 | 0.02 | 0.01 | 0.02 | 1.0\nDO (mg/L) | 3.61 | 2.65 | 2.65 | 3.81 | 3.96 | -\nBOD (mg/L) | 5.66 | 5.70 | 5.70 | 6.11 | 6.03 | -",
+     "figures": [
+      {
+       "page": 33,
+       "imgs": [
+        "p33i3"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "q141",
+     "num": "141",
+     "type": "free",
+     "prompt": "High hardness is related to which two atoms/ions of salts dissolved in water?",
+     "points": 1,
+     "topic": "i",
+     "answerSource": "key",
+     "rubric": [
+      {
+       "text": "Calcium (Ca²⁺)",
+       "pts": 0.5
+      },
+      {
+       "text": "Magnesium (Mg²⁺)",
+       "pts": 0.5
+      }
+     ],
+     "modelAnswer": "Calcium (Ca²⁺) and magnesium (Mg²⁺).",
+     "explanation": "Hardness is the total concentration of divalent cations, mainly calcium and magnesium."
+    },
+    {
+     "id": "q142",
+     "num": "142",
+     "type": "free",
+     "prompt": "Bicarbonate ions complexed with the previous two cations instead of carbonate is called what kind of hard water? Why is it called this?",
+     "points": 3,
+     "topic": "i",
+     "answerSource": "key",
+     "rubric": [
+      {
+       "text": "Temporary hardness",
+       "pts": 1
+      },
+      {
+       "text": "Heating converts bicarbonate to carbonate, which precipitates Ca²⁺ and Mg²⁺ as deposits, so the hardness is removed",
+       "pts": 2
+      }
+     ],
+     "modelAnswer": "Temporary hardness: when the water is heated (boiled), bicarbonate breaks down to carbonate, which precipitates calcium and magnesium as carbonate deposits (scale), so the hardness can be removed.",
+     "explanation": "Ca(HCO₃)₂ → CaCO₃ + H₂O + CO₂ on heating; permanent hardness (sulfates, chlorides) does not precipitate this way."
+    },
+    {
+     "id": "q143",
+     "num": "143",
+     "type": "multi",
+     "prompt": "Water hardness has multiple classifications. Which of the following concentrations is not accurately classified with its qualitative definition? Select ALL that apply.",
+     "points": 1,
+     "topic": "i",
+     "answerSource": "key",
+     "choices": [
+      "30 mg/L - soft",
+      "80 mg/L - soft",
+      "100 mg/L - moderately hard",
+      "125 mg/L - moderately hard",
+      "200 mg/L - hard/very hard"
+     ],
+     "answers": [
+      1,
+      3
+     ],
+     "explanation": "On the USGS scale, 0-60 mg/L is soft, 61-120 moderately hard, 121-180 hard and over 180 very hard, so 80 mg/L is moderately hard (not soft) and 125 mg/L is hard (not moderately hard)."
+    },
+    {
+     "id": "q144",
+     "num": "144",
+     "type": "free",
+     "prompt": "With the levels of hardness in the brackish springs that you identified, explain why high levels are/can be detrimental in the context of (1) soap and (2) pipes/boilers.",
+     "points": 5,
+     "topic": "i",
+     "answerSource": "key",
+     "rubric": [
+      {
+       "text": "Soap: hardness ions deposit/precipitate soap anions",
+       "pts": 1
+      },
+      {
+       "text": "which reduces washing effectiveness and wastes soap",
+       "pts": 0.5
+      },
+      {
+       "text": "the ions destroy the soap's surfactant effect",
+       "pts": 0.5
+      },
+      {
+       "text": "forming a solid deposit (soap scum)",
+       "pts": 1
+      },
+      {
+       "text": "Pipes/boilers: forms calcium and magnesium salts (e.g. CaCO₃, MgCO₃) that are hard to dissolve",
+       "pts": 0.5
+      },
+      {
+       "text": "which settle as scale in the pipe or boiler",
+       "pts": 1
+      },
+      {
+       "text": "and over time cause blockage and damage",
+       "pts": 0.5
+      }
+     ],
+     "modelAnswer": "(1) Ca²⁺ and Mg²⁺ combine with soap anions and precipitate them, destroying the soap's surfactant action, so washing is less effective, more soap is wasted, and solid soap scum forms. (2) Hard water forms poorly soluble calcium and magnesium salts such as CaCO₃ and MgCO₃ that settle as scale inside pipes and boilers, which over time causes blockage and damage.",
+     "explanation": "Hardness ions react with soap (scum) and precipitate as scale when water is heated."
+    },
+    {
+     "id": "q145",
+     "num": "145",
+     "type": "free",
+     "prompt": "When there is water with high hardness, there must be solutions to lower these levels. Explain in detail how the addition of lime and soda ash can lower hardness.",
+     "points": 4,
+     "topic": "d",
+     "answerSource": "key",
+     "rubric": [
+      {
+       "text": "Lime and soda ash raise the pH",
+       "pts": 0.5
+      },
+      {
+       "text": "and supply CO₃²⁻ ions",
+       "pts": 0.5
+      },
+      {
+       "text": "which precipitate Ca²⁺ as calcium carbonate (CaCO₃)",
+       "pts": 1
+      },
+      {
+       "text": "The high pH",
+       "pts": 0.5
+      },
+      {
+       "text": "causes Mg²⁺ to precipitate as Mg(OH)₂",
+       "pts": 1
+      },
+      {
+       "text": "and the precipitates are separated from the water",
+       "pts": 0.5
+      }
+     ],
+     "modelAnswer": "Adding lime (CaO/Ca(OH)₂) and soda ash (Na₂CO₃) raises the pH and supplies carbonate ions. Carbonate precipitates calcium as CaCO₃, and the high pH precipitates magnesium as Mg(OH)₂. The solids are then settled or filtered out, lowering hardness.",
+     "explanation": "Lime-soda softening removes hardness by turning dissolved Ca²⁺ and Mg²⁺ into insoluble precipitates."
+    },
+    {
+     "id": "q146",
+     "num": "146",
+     "type": "free",
+     "prompt": "Explain how to perform a dilution technique to lower hardness.",
+     "points": 1,
+     "topic": "d",
+     "answerSource": "key",
+     "rubric": [
+      {
+       "text": "Mix pure (soft, non-hard) water with the hard water, lowering the Ca²⁺ and Mg²⁺ concentration",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Blend the hard water with pure or soft water; this dilutes the Ca²⁺ and Mg²⁺ concentrations and so lowers hardness.",
+     "explanation": "Dilution lowers concentration without removing any ions."
+    },
+    {
+     "id": "q147",
+     "num": "147",
+     "type": "mc",
+     "prompt": "Zeolite crystals are used in many treatment plants to reduce hardness. They are effective due to their high ion exchange capacity. Is the charge of zeolites typically negative or positive?",
+     "points": 1,
+     "topic": "d",
+     "answerSource": "key",
+     "choices": [
+      "Negative",
+      "Positive"
+     ],
+     "answer": 0,
+     "explanation": "Zeolite frameworks carry a negative charge balanced by exchangeable cations (Na⁺), which they swap for Ca²⁺ and Mg²⁺."
+    },
+    {
+     "id": "q148",
+     "num": "148",
+     "type": "multi",
+     "prompt": "TDS refers to any minerals, salts, metals, cations, or anions dissolved in water. Which of the following are considered part of TDS? Select ALL that apply.",
+     "points": 1,
+     "topic": "i",
+     "answerSource": "key",
+     "choices": [
+      "Woodgrain",
+      "Nitrate",
+      "Sodium",
+      "Pesticides"
+     ],
+     "answers": [
+      1,
+      2,
+      3
+     ],
+     "explanation": "Dissolved ions such as nitrate and sodium, and dissolved substances such as pesticides, count toward TDS; wood particles are suspended, not dissolved."
+    },
+    {
+     "id": "q149",
+     "num": "149",
+     "type": "free",
+     "prompt": "Why is the quality of groundwater very dependent on rainfall in coastal regions? Which ion is most likely to increase in dry seasons?",
+     "points": 2,
+     "topic": "a",
+     "answerSource": "key",
+     "rubric": [
+      {
+       "text": "In the dry season there is less fresh rainwater recharge, so seawater intrudes into the groundwater (saltwater intrusion)",
+       "pts": 1
+      },
+      {
+       "text": "Chloride (along with TDS) increases",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Rainfall recharges coastal aquifers with fresh water that holds back seawater. In the dry season that recharge stops, so seawater intrudes and the groundwater becomes brackish, with high chloride and TDS.",
+     "explanation": "Saltwater intrusion is the main dry-season threat to coastal groundwater, and chloride is its signature ion."
+    }
+   ]
+  },
+  {
+   "title": "Part 2: Situation 2: Kashmir",
+   "context": "Another study was conducted in Kashmir (near the Himalayas) with 30 different springs (adapted from Bhat et al. 2020). The valley of Kashmir is of tectonic origin. The mountains surrounding the valley are snow-covered year-round.",
+   "questions": [
+    {
+     "id": "q150",
+     "num": "150",
+     "type": "mc",
+     "prompt": "Which of the following is false about springs?",
+     "points": 1,
+     "topic": "a",
+     "answerSource": "key",
+     "choices": [
+      "They act as an interface between the aquatic and terrestrial habitat.",
+      "They are an ecotone providing their own characteristic environment for the organisms living in and around springs.",
+      "They have a transitory character as they behave simultaneously as ground and surface water systems",
+      "None of the above are false"
+     ],
+     "answer": 3,
+     "explanation": "All three statements are accepted descriptions of springs: they are aquatic-terrestrial interfaces, ecotones, and transitional between groundwater and surface water.",
+     "figures": [
+      {
+       "page": 36,
+       "imgs": [
+        "p36i1"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "q151",
+     "num": "151",
+     "type": "free",
+     "prompt": "The map shows the WQI (calculated by a weighted index method) and its geographical distribution in the Kashmir region. Rank the geographical areas of the WQI levels (excellent, very good, poor water, very poor water, unsuitable for drinking) by area from least to greatest.",
+     "points": 2,
+     "topic": "i",
+     "answerSource": "key",
+     "rubric": [
+      {
+       "text": "Unsuitable, Excellent, Very Poor Water, Very Good, Poor Water (all or nothing)",
+       "pts": 2
+      }
+     ],
+     "modelAnswer": "Unsuitable for drinking < Excellent < Very Poor Water < Very Good < Poor Water.",
+     "explanation": "On the map, poor water (light blue) covers most of the area, very good (magenta) the next most, then the blue very-poor patch in the southeast, small green excellent patches, and almost no red unsuitable area.",
+     "figures": [
+      {
+       "page": 37,
+       "imgs": [
+        "p37i1"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "q152",
+     "num": "152",
+     "type": "short",
+     "prompt": "Using the graph of temperature and pH at each site, what is the range of the water temperature across all of the sites?",
+     "points": 1,
+     "topic": "i",
+     "answerSource": "key",
+     "accept": [
+      "11-17 °C",
+      "10-17 °C",
+      "6 °C",
+      "7 °C",
+      "11 to 17",
+      "6",
+      "7"
+     ],
+     "explanation": "Temperatures run from about 11 °C (sites 12-14, 16, 20, 22) to 17 °C (site 1), a range of about 6 °C.",
+     "figures": [
+      {
+       "page": 37,
+       "imgs": [
+        "p37i2"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "q153",
+     "num": "153",
+     "type": "mc",
+     "prompt": "The pH of these springs follows the regulations set by the WHO for drinking water.",
+     "points": 1,
+     "topic": "i",
+     "answerSource": "key",
+     "choices": [
+      "True",
+      "False"
+     ],
+     "answer": 0,
+     "explanation": "All sites have pH between about 6.5 and 7.6, inside the WHO drinking-water guideline of 6.5-8.5.",
+     "figures": [
+      {
+       "page": 37,
+       "imgs": [
+        "p37i2"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "q154",
+     "num": "154",
+     "type": "short",
+     "prompt": "In a graph showing TDS and EC (electrical conductivity), would you expect a positive correlation, negative correlation, or no relationship between the two?",
+     "points": 1,
+     "topic": "i",
+     "answerSource": "key",
+     "accept": [
+      "positive correlation",
+      "positive",
+      "direct"
+     ],
+     "explanation": "Dissolved ions carry electric current, so more dissolved solids means higher conductivity; TDS is often estimated as about 0.5-0.7 × EC."
+    },
+    {
+     "id": "q155",
+     "num": "155",
+     "type": "free",
+     "prompt": "NO₂-N was ranging from 10 to 25 μg/L. Why is the concentration of this typically low?",
+     "points": 1,
+     "topic": "b",
+     "answerSource": "key",
+     "rubric": [
+      {
+       "text": "Nitrite is unstable and is quickly converted to nitrate (NO₃-N)",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Nitrite is an unstable intermediate in nitrification and is rapidly oxidized to nitrate, so it rarely accumulates.",
+     "explanation": "In oxygenated water, Nitrobacter quickly oxidizes NO₂⁻ to NO₃⁻."
+    },
+    {
+     "id": "q156",
+     "num": "156",
+     "type": "mc",
+     "prompt": "The high affinity of soils for the retention of phosphorus coupled with high solubility of phosphate minerals tends to keep phosphorus concentration low.",
+     "points": 1,
+     "topic": "b",
+     "answerSource": "key",
+     "choices": [
+      "True",
+      "False"
+     ],
+     "answer": 1,
+     "explanation": "Phosphorus stays low because soils retain it strongly and phosphate minerals have LOW solubility; high solubility would raise P concentrations."
+    },
+    {
+     "id": "q157",
+     "num": "157",
+     "type": "mc",
+     "prompt": "The region has very low industrial development. Where are these fluctuating iron levels coming from?",
+     "points": 1,
+     "topic": "i",
+     "answerSource": "key",
+     "choices": [
+      "Lithogenic source",
+      "Anthropogenic source",
+      "None of the above"
+     ],
+     "answer": 0,
+     "explanation": "With little industry, iron in the springs must come from weathering of the rocks and soils the water passes through, a lithogenic (geologic) source.",
+     "figures": [
+      {
+       "page": 38,
+       "imgs": [
+        "p38i1"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "q158",
+     "num": "158",
+     "type": "short",
+     "prompt": "What is the name of this diagram?",
+     "points": 3,
+     "topic": "i",
+     "answerSource": "key",
+     "accept": [
+      "Piper trilinear diagram",
+      "Piper diagram",
+      "trilinear diagram",
+      "Piper plot"
+     ],
+     "explanation": "Two ternary plots (cations and anions) projected onto a central diamond is a Piper trilinear diagram, used to classify water chemistry.",
+     "figures": [
+      {
+       "page": 39,
+       "imgs": [
+        "p39i1"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "q159",
+     "num": "159",
+     "type": "free",
+     "prompt": "You can see how ions got concentrated on the left quadrant of the diamond plot of this diagram. This indicates that the composition of the water is mainly influenced by what?",
+     "points": 2,
+     "topic": "i",
+     "answerSource": "key",
+     "rubric": [
+      {
+       "text": "The lithology (rock weathering) of the catchment area, i.e. Ca/Mg-dominated water",
+       "pts": 2
+      }
+     ],
+     "modelAnswer": "The water chemistry is controlled mainly by the lithology of the catchment (weathering of carbonate rock), giving Ca-Mg-HCO₃ type water.",
+     "explanation": "Points in the left part of the diamond indicate calcium/magnesium bicarbonate water derived from rock weathering.",
+     "figures": [
+      {
+       "page": 39,
+       "imgs": [
+        "p39i1"
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

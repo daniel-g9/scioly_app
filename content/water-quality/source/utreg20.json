@@ -1,0 +1,907 @@
+{
+ "id": "utreg20",
+ "title": "UT Austin Regional 2020",
+ "tournament": "UT Austin Science Olympiad Regional Tournament",
+ "year": 2020,
+ "division": "C",
+ "timeLimit": 50,
+ "officialKey": false,
+ "notes": "This was a B/C test with no answer key, so every answer was worked out by Claude. The color sheet for the Identification section is missing, so that section is skipped. The tiebreaker multiple-choice questions are included at 1 point each. The Q8 matching answers are uncertain.",
+ "skipped": [
+  {
+   "num": "B-1 to B-6",
+   "reason": "Identification section: all 6 organisms (with every sub-part) are shown only on the Color Sheet, which isn't in the file"
+  },
+  {
+   "num": "Water Monitoring 1",
+   "reason": "salinometer reading (hands-on device test, tiebreaker)"
+  }
+ ],
+ "sections": [
+  {
+   "title": "A. Free Response",
+   "questions": [
+    {
+     "id": "q1",
+     "num": "1",
+     "type": "free",
+     "prompt": "Explain what occurred at Joint Base Water Treatment Facility in Cape Cod, Massachusetts, due to effluent release",
+     "points": 3,
+     "topic": "f",
+     "answerSource": "claude",
+     "confidence": "low",
+     "rubric": [
+      {
+       "text": "For about 60 years (1936-1995), the base's wastewater treatment plant released treated sewage effluent onto sand infiltration beds, so it soaked into the groundwater",
+       "pts": 1
+      },
+      {
+       "text": "This created a large plume of contaminated groundwater (several km long) moving through the sandy aquifer toward ponds and wells",
+       "pts": 1
+      },
+      {
+       "text": "The plume carried contaminants such as nitrate/phosphate, detergents (boron, surfactants) and emerging contaminants like PFAS and pharmaceuticals, polluting water supplies and nearby ponds (e.g. Ashumet Pond eutrophication); it became a Superfund/USGS study site",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "At Joint Base Cape Cod (formerly the Massachusetts Military Reservation), the wastewater treatment plant released secondary-treated sewage onto rapid-infiltration sand beds from the 1930s until 1995. The effluent soaked through the sandy soil into the sole-source aquifer and formed a groundwater plume several kilometers long. The plume carried nutrients (nitrate, phosphate), detergent compounds and boron, and emerging contaminants such as PFAS and pharmaceuticals. It discharged into nearby ponds (Ashumet Pond suffered phosphorus-driven eutrophication) and threatened drinking-water wells. The base was listed as a Superfund site and the plume became a long-term USGS research site.",
+     "explanation": "The point is that 'treated' effluent released to the ground can still contaminate groundwater for decades and kilometers downgradient."
+    },
+    {
+     "id": "q2",
+     "num": "2",
+     "type": "mc",
+     "prompt": "(T/F) A lentic body of water will have a higher productivity than a lotic body of water?",
+     "points": 1,
+     "topic": "a",
+     "answerSource": "claude",
+     "confidence": "low",
+     "choices": [
+      "True",
+      "False"
+     ],
+     "answer": 0,
+     "explanation": "Standing water lets phytoplankton build up and gives more time for nutrients to cycle, so lakes and ponds generally have higher primary productivity than flowing streams. In streams, the current washes plankton away and much of the energy comes from material washed in from land. Exceptions exist, so this is a generalization."
+    },
+    {
+     "id": "q3",
+     "num": "3",
+     "type": "short",
+     "prompt": "The EPA creates a Contaminant Candidate List every _________ years",
+     "points": 1,
+     "topic": "f",
+     "answerSource": "claude",
+     "confidence": "high",
+     "accept": [
+      "5",
+      "five"
+     ],
+     "explanation": "Under the Safe Drinking Water Act, the EPA must publish a new Contaminant Candidate List (unregulated contaminants that may need regulation) every five years."
+    },
+    {
+     "id": "q4a",
+     "num": "4a",
+     "type": "numeric",
+     "prompt": "If the initial concentration of permethrin in a water column is 0.60 μg/mL, what will the concentration be after two days?",
+     "points": 3,
+     "topic": "f",
+     "answerSource": "claude",
+     "confidence": "high",
+     "context": "The rate constant of the pesticide permethrin in a water column is approximately 0.025 hour⁻¹. (Division C)",
+     "value": 0.18,
+     "tol": 0.005,
+     "unit": "μg/mL",
+     "explanation": "First-order decay: C = C₀e^(−kt) = 0.60 × e^(−0.025 × 48) = 0.60 × e^(−1.2) ≈ 0.60 × 0.301 = 0.18 μg/mL. (Remember to convert 2 days to 48 hours.)"
+    },
+    {
+     "id": "q4b",
+     "num": "4b",
+     "type": "free",
+     "prompt": "Would you expect the rate constant for permethrin to be lower or higher in soil? Why?",
+     "points": 3,
+     "topic": "f",
+     "answerSource": "claude",
+     "confidence": "medium",
+     "context": "The rate constant of the pesticide permethrin in a water column is approximately 0.025 hour⁻¹. (Division C)",
+     "rubric": [
+      {
+       "text": "Lower (it persists longer in soil; soil half-life is weeks, about 40 days, vs. about a day in the water column)",
+       "pts": 1
+      },
+      {
+       "text": "Permethrin is hydrophobic and adsorbs strongly to soil particles/organic matter (high Koc)",
+       "pts": 1
+      },
+      {
+       "text": "Bound up in soil, it is shielded from sunlight (photolysis) and less available to microbes and hydrolysis, so it breaks down more slowly",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Lower. Permethrin is very hydrophobic and binds tightly to soil organic matter and clay. Once bound, it is protected from sunlight (photolysis) and less available to the microbes and reactions that break it down, so it lasts weeks in soil (half-life about 40 days). In the water column it disappears in about a day (k = 0.025 h⁻¹ gives a half-life of about 28 h) as it photodegrades and sorbs to sediment.",
+     "explanation": "A smaller rate constant means slower loss and a longer half-life (t½ = 0.693/k)."
+    },
+    {
+     "id": "q4c",
+     "num": "4c",
+     "type": "short",
+     "prompt": "Permethrin is not teratogenic but is highly toxic to aquatic organisms. What type of pesticide would the EPA classify permethrin as?",
+     "points": 2,
+     "topic": "f",
+     "answerSource": "claude",
+     "confidence": "medium",
+     "context": "The rate constant of the pesticide permethrin in a water column is approximately 0.025 hour⁻¹. (Division C)",
+     "accept": [
+      "restricted use pesticide",
+      "restricted use",
+      "RUP",
+      "restricted-use pesticide"
+     ],
+     "explanation": "The EPA classifies permethrin as a Restricted Use Pesticide for most agricultural uses because it is highly toxic to fish and aquatic invertebrates, so only certified applicators may use it. (Chemically it is a pyrethroid insecticide.)"
+    },
+    {
+     "id": "q5a",
+     "num": "5a",
+     "type": "short",
+     "prompt": "Which nutrient, nitrogen or phosphorus is the limiting nutrient in the pond?",
+     "points": 2,
+     "topic": "b",
+     "answerSource": "claude",
+     "confidence": "high",
+     "context": "In a theoretical experiment, four water samples are taken from a pond and their productivity is measured over one week. No nutrients are added to the control. Only phosphorus is added to the sample labeled \"P\", only nitrogen to the sample labeled \"N\", and both nitrogen and phosphorus to the sample labeled \"N+P\". The graph shows the results.",
+     "figures": [
+      {
+       "page": 3,
+       "box": [
+        0.113,
+        0.097,
+        0.887,
+        0.387
+       ]
+      }
+     ],
+     "accept": [
+      "nitrogen",
+      "N"
+     ],
+     "explanation": "Adding nitrogen alone raises production about as much as adding N+P, while adding phosphorus alone barely changes it. So nitrogen is limiting in this pond."
+    },
+    {
+     "id": "q5b",
+     "num": "5b",
+     "type": "free",
+     "prompt": "Why is the identity of a limiting nutrient important information for water resource managers?",
+     "points": 3,
+     "topic": "b",
+     "answerSource": "claude",
+     "confidence": "high",
+     "context": "In a theoretical experiment, four water samples are taken from a pond and their productivity is measured over one week. No nutrients are added to the control. Only phosphorus is added to the sample labeled \"P\", only nitrogen to the sample labeled \"N\", and both nitrogen and phosphorus to the sample labeled \"N+P\". The graph shows the results.",
+     "figures": [
+      {
+       "page": 3,
+       "box": [
+        0.113,
+        0.097,
+        0.887,
+        0.387
+       ]
+      }
+     ],
+     "rubric": [
+      {
+       "text": "The limiting nutrient controls how much algae/plants can grow (productivity)",
+       "pts": 1
+      },
+      {
+       "text": "Adding more of the limiting nutrient (e.g. in runoff or sewage) causes algal blooms/eutrophication",
+       "pts": 1
+      },
+      {
+       "text": "Managers can target reductions of that specific nutrient (fertilizer rules, wastewater treatment), since cutting a non-limiting nutrient won't help",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "The limiting nutrient sets the ceiling on algal and plant growth. Extra amounts of it are what trigger algal blooms and eutrophication, while adding the non-limiting nutrient has little effect. Knowing which one is limiting lets managers focus effort and money on controlling that nutrient's sources, such as fertilizer runoff or wastewater discharges.",
+     "explanation": "By Liebig's law of the minimum, growth is controlled by the scarcest resource, so controlling that one is the most effective management."
+    },
+    {
+     "id": "q6",
+     "num": "6",
+     "type": "multi",
+     "prompt": "Which of the following is/are NOT effective in desalinating water?",
+     "points": 2,
+     "topic": "d",
+     "answerSource": "claude",
+     "confidence": "high",
+     "choices": [
+      "Membrane separation",
+      "Reverse osmosis",
+      "Multi-stage flash distillation",
+      "Thermal desorption",
+      "Electrodialysis reversal"
+     ],
+     "answers": [
+      3
+     ],
+     "explanation": "Thermal desorption is a soil-cleanup technique that heats contaminated soil to drive off organic pollutants. It doesn't remove salt. The other four are real desalination methods."
+    },
+    {
+     "id": "q7a",
+     "num": "7a",
+     "type": "free",
+     "prompt": "Why do lakes have a natural buffering capacity? Write the relevant chemical equation.",
+     "points": 2,
+     "topic": "c",
+     "answerSource": "claude",
+     "confidence": "high",
+     "context": "The following questions are related to acid rain.",
+     "rubric": [
+      {
+       "text": "Lakes contain carbonate/bicarbonate (alkalinity) from dissolved CO₂ and from weathering of carbonate rock such as limestone in the watershed",
+       "pts": 1
+      },
+      {
+       "text": "Equation, e.g. CO₂ + H₂O ⇌ H₂CO₃ ⇌ H⁺ + HCO₃⁻ ⇌ 2H⁺ + CO₃²⁻, or CaCO₃ + H₂CO₃ → Ca²⁺ + 2HCO₃⁻",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Lakes contain the carbonate buffer system. CO₂ dissolves from the air, and limestone and other carbonate rocks in the watershed weather into the water, supplying bicarbonate and carbonate: CO₂ + H₂O ⇌ H₂CO₃ ⇌ H⁺ + HCO₃⁻ ⇌ 2H⁺ + CO₃²⁻ (and CaCO₃ + H₂CO₃ → Ca²⁺ + 2HCO₃⁻). These ions can absorb added H⁺, so the pH changes little. Lakes on granite bedrock have little alkalinity and are the most sensitive to acid rain.",
+     "explanation": "Buffering capacity (alkalinity) comes from the carbonate/bicarbonate system, which is fed by dissolved CO₂ and carbonate minerals."
+    },
+    {
+     "id": "q7b",
+     "num": "7b",
+     "type": "free",
+     "prompt": "Write the relevant chemical reaction(s) when a strong acid reacts with the buffer.",
+     "points": 1,
+     "topic": "c",
+     "answerSource": "claude",
+     "confidence": "high",
+     "context": "The following questions are related to acid rain.",
+     "rubric": [
+      {
+       "text": "H⁺ + HCO₃⁻ → H₂CO₃ (→ CO₂ + H₂O) and/or H⁺ + CO₃²⁻ → HCO₃⁻ (e.g. 2HNO₃ + CaCO₃ → Ca(NO₃)₂ + H₂CO₃)",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "H⁺ + CO₃²⁻ → HCO₃⁻ and H⁺ + HCO₃⁻ → H₂CO₃ → CO₂ + H₂O. For example, H₂SO₄ + CaCO₃ → CaSO₄ + H₂O + CO₂.",
+     "explanation": "The strong acid's H⁺ is used up by carbonate and bicarbonate, turning into weak carbonic acid, so the pH barely changes."
+    },
+    {
+     "id": "q7c",
+     "num": "7c",
+     "type": "free",
+     "prompt": "Write the chemical reaction for the production of carbonic acid in water.",
+     "points": 1,
+     "topic": "c",
+     "answerSource": "claude",
+     "confidence": "high",
+     "context": "The following questions are related to acid rain.",
+     "rubric": [
+      {
+       "text": "CO₂ + H₂O → H₂CO₃ (reversible arrow also fine)",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "CO₂ + H₂O ⇌ H₂CO₃",
+     "explanation": "Dissolved carbon dioxide combines with water to form carbonic acid, which can then release H⁺ and HCO₃⁻."
+    },
+    {
+     "id": "q8a",
+     "num": "8a",
+     "type": "mc",
+     "prompt": "Lowest pH",
+     "points": 1,
+     "topic": "d",
+     "answerSource": "claude",
+     "confidence": "medium",
+     "context": "In order to minimize issues that occur during operations in a potable water treatment facility, a manager has to balance a variety of factors. Match the factor (answer choices) with the problem that arises from it. Answers can be used once, more than once, or not at all.",
+     "choices": [
+      "Poor primary clarification",
+      "Hydraulic overload",
+      "Nitrification",
+      "Organic overload",
+      "Organic underload",
+      "Nutrient shortage",
+      "Cold weather"
+     ],
+     "answer": 2,
+     "explanation": "Nitrification (NH₄⁺ + 2O₂ → NO₃⁻ + 2H⁺ + H₂O) releases acid and uses up about 7 mg of alkalinity per mg of ammonia, so it causes the lowest pH."
+    },
+    {
+     "id": "q8b",
+     "num": "8b",
+     "type": "mc",
+     "prompt": "Rising Sludge",
+     "points": 1,
+     "topic": "d",
+     "answerSource": "claude",
+     "confidence": "medium",
+     "context": "In order to minimize issues that occur during operations in a potable water treatment facility, a manager has to balance a variety of factors. Match the factor (answer choices) with the problem that arises from it. Answers can be used once, more than once, or not at all.",
+     "choices": [
+      "Poor primary clarification",
+      "Hydraulic overload",
+      "Nitrification",
+      "Organic overload",
+      "Organic underload",
+      "Nutrient shortage",
+      "Cold weather"
+     ],
+     "answer": 2,
+     "explanation": "Rising sludge in the secondary clarifier happens when nitrate made by nitrification is denitrified in the settled sludge. The N₂ bubbles float sludge clumps to the surface."
+    },
+    {
+     "id": "q8c",
+     "num": "8c",
+     "type": "mc",
+     "prompt": "Highest Energy use",
+     "points": 1,
+     "topic": "d",
+     "answerSource": "claude",
+     "confidence": "low",
+     "context": "In order to minimize issues that occur during operations in a potable water treatment facility, a manager has to balance a variety of factors. Match the factor (answer choices) with the problem that arises from it. Answers can be used once, more than once, or not at all.",
+     "choices": [
+      "Poor primary clarification",
+      "Hydraulic overload",
+      "Nitrification",
+      "Organic overload",
+      "Organic underload",
+      "Nutrient shortage",
+      "Cold weather"
+     ],
+     "answer": 2,
+     "explanation": "Nitrification needs a lot of oxygen (about 4.6 g O₂ per g of ammonia-N), so aeration, the biggest energy cost in a plant, is highest when the plant is nitrifying. (Organic overload also raises aeration demand, so this match is uncertain.)"
+    },
+    {
+     "id": "q8d",
+     "num": "8d",
+     "type": "mc",
+     "prompt": "Lowest DO levels",
+     "points": 1,
+     "topic": "d",
+     "answerSource": "claude",
+     "confidence": "medium",
+     "context": "In order to minimize issues that occur during operations in a potable water treatment facility, a manager has to balance a variety of factors. Match the factor (answer choices) with the problem that arises from it. Answers can be used once, more than once, or not at all.",
+     "choices": [
+      "Poor primary clarification",
+      "Hydraulic overload",
+      "Nitrification",
+      "Organic overload",
+      "Organic underload",
+      "Nutrient shortage",
+      "Cold weather"
+     ],
+     "answer": 3,
+     "explanation": "An organic overload gives microbes far more food than usual, and their respiration uses up dissolved oxygen faster than the aerators can supply it."
+    },
+    {
+     "id": "q8e",
+     "num": "8e",
+     "type": "mc",
+     "prompt": "Standing water",
+     "points": 1,
+     "topic": "d",
+     "answerSource": "claude",
+     "confidence": "low",
+     "context": "In order to minimize issues that occur during operations in a potable water treatment facility, a manager has to balance a variety of factors. Match the factor (answer choices) with the problem that arises from it. Answers can be used once, more than once, or not at all.",
+     "choices": [
+      "Poor primary clarification",
+      "Hydraulic overload",
+      "Nitrification",
+      "Organic overload",
+      "Organic underload",
+      "Nutrient shortage",
+      "Cold weather"
+     ],
+     "answer": 3,
+     "explanation": "Standing water (ponding) on a trickling filter happens when heavy organic loading causes too much biofilm growth, filling the spaces in the media. (Poor primary clarification can contribute too.)"
+    },
+    {
+     "id": "q8f",
+     "num": "8f",
+     "type": "mc",
+     "prompt": "Poorest effluent quality",
+     "points": 1,
+     "topic": "d",
+     "answerSource": "claude",
+     "confidence": "low",
+     "context": "In order to minimize issues that occur during operations in a potable water treatment facility, a manager has to balance a variety of factors. Match the factor (answer choices) with the problem that arises from it. Answers can be used once, more than once, or not at all.",
+     "choices": [
+      "Poor primary clarification",
+      "Hydraulic overload",
+      "Nitrification",
+      "Organic overload",
+      "Organic underload",
+      "Nutrient shortage",
+      "Cold weather"
+     ],
+     "answer": 1,
+     "explanation": "A hydraulic overload pushes water through too fast. Treatment time is cut short and solids and biomass wash out of the clarifiers, giving the worst effluent. (Cold weather also lowers treatment efficiency, so this is a judgment call.)"
+    },
+    {
+     "id": "q8g",
+     "num": "8g",
+     "type": "mc",
+     "prompt": "Plugging",
+     "points": 1,
+     "topic": "d",
+     "answerSource": "claude",
+     "confidence": "low",
+     "context": "In order to minimize issues that occur during operations in a potable water treatment facility, a manager has to balance a variety of factors. Match the factor (answer choices) with the problem that arises from it. Answers can be used once, more than once, or not at all.",
+     "choices": [
+      "Poor primary clarification",
+      "Hydraulic overload",
+      "Nitrification",
+      "Organic overload",
+      "Organic underload",
+      "Nutrient shortage",
+      "Cold weather"
+     ],
+     "answer": 0,
+     "explanation": "When primary clarification is poor, extra solids carry over and plug distributor nozzles, filter media and pumps."
+    },
+    {
+     "id": "q9",
+     "num": "9",
+     "type": "free",
+     "prompt": "When Nitrogen is removed in the process of air stripping, _____________ is converted to _____________ by raising the pH of the water to ____________.",
+     "points": 3,
+     "topic": "d",
+     "answerSource": "claude",
+     "confidence": "high",
+     "rubric": [
+      {
+       "text": "ammonium (NH₄⁺)",
+       "pts": 1
+      },
+      {
+       "text": "ammonia gas (NH₃)",
+       "pts": 1
+      },
+      {
+       "text": "a pH of about 10.5-11.5 (around 11)",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Ammonium (NH₄⁺) is converted to ammonia gas (NH₃) by raising the pH to about 11 (10.5-11.5), usually with lime. The ammonia is then stripped out by blowing air through the water.",
+     "explanation": "NH₄⁺ ⇌ NH₃ + H⁺ has a pKa of about 9.3, so at a pH near 11 almost all of it is volatile NH₃ that air can carry off."
+    },
+    {
+     "id": "q10a",
+     "num": "10a",
+     "type": "mc",
+     "prompt": "Label (a), the cusk eel.",
+     "points": 1,
+     "topic": "a",
+     "answerSource": "claude",
+     "confidence": "high",
+     "context": "Observe a section of the abyssal plain. Here you can see a cusk eel (a), a marine isopod (b), an abyssal sponge (c) and a xenophyophore (d). Label each as demersal, infaunal, mobile epifaunal or fixed epifaunal.",
+     "figures": [
+      {
+       "page": 4,
+       "box": [
+        0.19,
+        0.545,
+        0.419,
+        0.747
+       ]
+      }
+     ],
+     "choices": [
+      "demersal",
+      "infaunal",
+      "mobile epifaunal",
+      "fixed epifaunal"
+     ],
+     "answer": 0,
+     "explanation": "Cusk eels swim just above the seafloor and feed there. Animals that live near but not on or in the bottom are demersal."
+    },
+    {
+     "id": "q10b",
+     "num": "10b",
+     "type": "mc",
+     "prompt": "Label (b), the marine isopod.",
+     "points": 1,
+     "topic": "a",
+     "answerSource": "claude",
+     "confidence": "high",
+     "context": "Observe a section of the abyssal plain. Here you can see a cusk eel (a), a marine isopod (b), an abyssal sponge (c) and a xenophyophore (d). Label each as demersal, infaunal, mobile epifaunal or fixed epifaunal.",
+     "figures": [
+      {
+       "page": 4,
+       "box": [
+        0.19,
+        0.545,
+        0.419,
+        0.747
+       ]
+      }
+     ],
+     "choices": [
+      "demersal",
+      "infaunal",
+      "mobile epifaunal",
+      "fixed epifaunal"
+     ],
+     "answer": 2,
+     "explanation": "The isopod crawls around on the sediment surface, so it is mobile epifauna."
+    },
+    {
+     "id": "q10c",
+     "num": "10c",
+     "type": "mc",
+     "prompt": "Label (c), the abyssal sponge.",
+     "points": 1,
+     "topic": "a",
+     "answerSource": "claude",
+     "confidence": "high",
+     "context": "Observe a section of the abyssal plain. Here you can see a cusk eel (a), a marine isopod (b), an abyssal sponge (c) and a xenophyophore (d). Label each as demersal, infaunal, mobile epifaunal or fixed epifaunal.",
+     "figures": [
+      {
+       "page": 4,
+       "box": [
+        0.19,
+        0.545,
+        0.419,
+        0.747
+       ]
+      }
+     ],
+     "choices": [
+      "demersal",
+      "infaunal",
+      "mobile epifaunal",
+      "fixed epifaunal"
+     ],
+     "answer": 3,
+     "explanation": "Sponges are sessile, attached to the seafloor surface, so they are fixed (sessile) epifauna."
+    },
+    {
+     "id": "q10d",
+     "num": "10d",
+     "type": "mc",
+     "prompt": "Label (d), the xenophyophore.",
+     "points": 1,
+     "topic": "a",
+     "answerSource": "claude",
+     "confidence": "medium",
+     "context": "Observe a section of the abyssal plain. Here you can see a cusk eel (a), a marine isopod (b), an abyssal sponge (c) and a xenophyophore (d). Label each as demersal, infaunal, mobile epifaunal or fixed epifaunal.",
+     "figures": [
+      {
+       "page": 4,
+       "box": [
+        0.19,
+        0.545,
+        0.419,
+        0.747
+       ]
+      }
+     ],
+     "choices": [
+      "demersal",
+      "infaunal",
+      "mobile epifaunal",
+      "fixed epifaunal"
+     ],
+     "answer": 1,
+     "explanation": "In the figure, (d) marks the burrows and tubes that extend down into the sediment, so it lives within the bottom: infauna. (Each category is used once.)"
+    },
+    {
+     "id": "q11",
+     "num": "11",
+     "type": "free",
+     "prompt": "Describe the effects of coccolithophorids (a type of phytoplankton) on the global sulfur cycle and the reduction of global warming?",
+     "points": 3,
+     "topic": "b",
+     "answerSource": "claude",
+     "confidence": "high",
+     "rubric": [
+      {
+       "text": "Coccolithophores produce DMSP, which breaks down to dimethyl sulfide (DMS) gas released to the atmosphere, moving sulfur from ocean to air",
+       "pts": 1
+      },
+      {
+       "text": "DMS oxidizes to sulfate aerosols that act as cloud condensation nuclei, forming more clouds",
+       "pts": 1
+      },
+      {
+       "text": "The clouds (and the reflective calcite coccoliths in blooms) raise albedo and reflect sunlight, cooling Earth; coccoliths also sink, removing carbon (CLAW hypothesis)",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Coccolithophores make large amounts of dimethylsulfoniopropionate (DMSP), which breaks down to dimethyl sulfide (DMS). DMS escapes to the atmosphere, which is the main way sulfur returns from the ocean to the air. There it oxidizes to sulfate aerosols that act as cloud condensation nuclei, so more and brighter clouds form. The clouds reflect sunlight back to space, which counters global warming (the CLAW hypothesis). Their white calcite plates also make blooms reflective, and when the plates sink they carry carbon to the deep ocean.",
+     "explanation": "Through DMS → sulfate aerosols → clouds, plankton can affect climate by increasing Earth's albedo."
+    },
+    {
+     "id": "q12",
+     "num": "12",
+     "type": "free",
+     "prompt": "How does the presence of limestone rock (CaCO₃) in and around a body of water affect the water's pH?",
+     "points": 3,
+     "topic": "c",
+     "answerSource": "claude",
+     "confidence": "high",
+     "rubric": [
+      {
+       "text": "It raises the pH (makes the water more basic/alkaline) or neutralizes acidity",
+       "pts": 1
+      },
+      {
+       "text": "Because CaCO₃ dissolves, releasing carbonate/bicarbonate that react with H⁺ (CaCO₃ + H⁺ → Ca²⁺ + HCO₃⁻)",
+       "pts": 1
+      },
+      {
+       "text": "It increases alkalinity/buffering capacity, so the water resists pH drops (e.g. from acid rain)",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Limestone raises the pH. Calcium carbonate dissolves (CaCO₃ + H₂CO₃ → Ca²⁺ + 2HCO₃⁻), and the carbonate and bicarbonate ions neutralize H⁺, making the water more alkaline. The bicarbonate also buffers the water against acid rain and other acid inputs, so its pH stays stable.",
+     "explanation": "Carbonate minerals are natural antacids for water bodies."
+    },
+    {
+     "id": "q13a",
+     "num": "13a",
+     "type": "short",
+     "prompt": "What instrument gave this reading?",
+     "points": 3,
+     "topic": "j",
+     "answerSource": "claude",
+     "confidence": "high",
+     "context": "The picture shows a salinity reading through an instrument (scales: specific gravity d²⁰₂₀ from 1.000 to 1.070, and salinity in ‰ from 0 to 100).",
+     "figures": [
+      {
+       "page": 5,
+       "box": [
+        0.145,
+        0.21,
+        0.385,
+        0.397
+       ]
+      }
+     ],
+     "accept": [
+      "refractometer",
+      "salinity refractometer",
+      "hand refractometer",
+      "handheld refractometer"
+     ],
+     "explanation": "This view, with a blue/white boundary line read against scales for specific gravity and parts per thousand, is what you see through a handheld refractometer. It measures salinity from how much the sample bends light."
+    },
+    {
+     "id": "q13b",
+     "num": "13b",
+     "type": "numeric",
+     "prompt": "Using the instrument, give the specific density of water?",
+     "points": 1,
+     "topic": "j",
+     "answerSource": "claude",
+     "confidence": "medium",
+     "context": "The picture shows a salinity reading through an instrument (scales: specific gravity d²⁰₂₀ from 1.000 to 1.070, and salinity in ‰ from 0 to 100).",
+     "figures": [
+      {
+       "page": 5,
+       "box": [
+        0.145,
+        0.21,
+        0.385,
+        0.397
+       ]
+      }
+     ],
+     "value": 1.021,
+     "tol": 0.002,
+     "explanation": "The blue/white boundary crosses the left scale just above 1.020, at about 1.021 (about 27-28‰ on the right scale)."
+    },
+    {
+     "id": "q13c",
+     "num": "13c",
+     "type": "mc",
+     "prompt": "Would this water be classified as Hyperhaline, Metahaline, Euhaline, Polyhaline, Mesohaline, or Oligohaline?",
+     "points": 2,
+     "topic": "j",
+     "answerSource": "claude",
+     "confidence": "medium",
+     "context": "The picture shows a salinity reading through an instrument (scales: specific gravity d²⁰₂₀ from 1.000 to 1.070, and salinity in ‰ from 0 to 100).",
+     "figures": [
+      {
+       "page": 5,
+       "box": [
+        0.145,
+        0.21,
+        0.385,
+        0.397
+       ]
+      }
+     ],
+     "choices": [
+      "Hyperhaline",
+      "Metahaline",
+      "Euhaline",
+      "Polyhaline",
+      "Mesohaline",
+      "Oligohaline"
+     ],
+     "answer": 3,
+     "explanation": "A salinity of about 27-28‰ falls in the polyhaline range (18-30‰) of the Venice system. Euhaline is 30-40‰ and mesohaline is 5-18‰."
+    },
+    {
+     "id": "q14a",
+     "num": "14a",
+     "type": "short",
+     "prompt": "Based on its position in this chain, a pike is a ___________________________ order consumer",
+     "points": 2,
+     "topic": "e",
+     "answerSource": "claude",
+     "confidence": "high",
+     "context": "Consider the food chain shown: Diatom → Water flea → Hawker dragonfly → Pike → Heron.",
+     "figures": [
+      {
+       "page": 5,
+       "box": [
+        0.055,
+        0.448,
+        0.982,
+        0.614
+       ]
+      }
+     ],
+     "accept": [
+      "third",
+      "tertiary",
+      "3rd",
+      "third order",
+      "third-order"
+     ],
+     "explanation": "Diatoms are producers, water fleas are primary (first-order) consumers, dragonflies are secondary, and pike are tertiary (third-order) consumers."
+    },
+    {
+     "id": "q14b",
+     "num": "14b",
+     "type": "numeric",
+     "prompt": "A heron has a mass of 3 kilograms. Approximately how much biomass of diatoms is required to sustain one heron?",
+     "points": 3,
+     "topic": "e",
+     "answerSource": "claude",
+     "confidence": "medium",
+     "context": "Consider the food chain shown: Diatom → Water flea → Hawker dragonfly → Pike → Heron.",
+     "figures": [
+      {
+       "page": 5,
+       "box": [
+        0.055,
+        0.448,
+        0.982,
+        0.614
+       ]
+      }
+     ],
+     "value": 30000,
+     "tol": 600,
+     "unit": "kg",
+     "explanation": "With about 10% of energy passed from each trophic level to the next, there are four transfers from diatoms to heron: 3 kg × 10⁴ = 30,000 kg of diatoms."
+    },
+    {
+     "id": "q15",
+     "num": "15",
+     "type": "free",
+     "prompt": "Order the steps for sludge digestion: dewatering, methanogenesis, acetogenesis, acidogenesis, hydrolysis",
+     "points": 3,
+     "topic": "d",
+     "answerSource": "claude",
+     "confidence": "high",
+     "rubric": [
+      {
+       "text": "Hydrolysis first",
+       "pts": 1
+      },
+      {
+       "text": "Then acidogenesis, then acetogenesis",
+       "pts": 1
+      },
+      {
+       "text": "Then methanogenesis, with dewatering last",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Hydrolysis → acidogenesis → acetogenesis → methanogenesis → dewatering.",
+     "explanation": "In anaerobic digestion, hydrolysis breaks large polymers into monomers, acidogenesis turns them into volatile fatty acids, acetogenesis turns those into acetate, H₂ and CO₂, and methanogenesis makes CH₄. The digested sludge is then dewatered."
+    }
+   ]
+  },
+  {
+   "title": "C. Tiebreaker",
+   "context": "These multiple-choice questions were the test's tiebreakers.",
+   "questions": [
+    {
+     "id": "qC1",
+     "num": "C1",
+     "type": "mc",
+     "prompt": "Red mangroves grow on the _______ side of a mangrove swamp and are salt ______. While white mangroves grow on the _______ side of a mangrove swamp and are salt _____.",
+     "points": 1,
+     "topic": "a",
+     "answerSource": "claude",
+     "confidence": "high",
+     "choices": [
+      "seaward, excluder, landward, extruder",
+      "landward, excluder, seaward, extruder",
+      "seaward, extruder, landward, excluder",
+      "landward, extruder, seaward, extruder"
+     ],
+     "answer": 0,
+     "explanation": "Red mangroves grow at the water's edge on prop roots and keep salt out at their roots (salt excluders). White mangroves grow farther inland and get rid of salt through glands on their leaves (salt extruders/secretors)."
+    },
+    {
+     "id": "qC2",
+     "num": "C2",
+     "type": "mc",
+     "prompt": "To keep the highest ratio of the most effective form of chloramine, aka ________, a pH of ______ should be kept.",
+     "points": 1,
+     "topic": "d",
+     "answerSource": "claude",
+     "confidence": "medium",
+     "choices": [
+      "NHCl₂, 6",
+      "NH₂Cl, 7",
+      "NH₂Cl, 6",
+      "NHCl₂, 7"
+     ],
+     "answer": 1,
+     "explanation": "Monochloramine (NH₂Cl) is the form utilities want for disinfection. It dominates at neutral-to-slightly-basic pH (about 7-9), while dichloramine and trichloramine form at lower pH and cause taste and odor problems."
+    },
+    {
+     "id": "qC3",
+     "num": "C3",
+     "type": "mc",
+     "prompt": "Eutrophication of upstream rivers tends to decrease the availability of ____",
+     "points": 1,
+     "topic": "b",
+     "answerSource": "claude",
+     "confidence": "medium",
+     "choices": [
+      "N",
+      "O",
+      "S",
+      "Si"
+     ],
+     "answer": 3,
+     "explanation": "Nutrient-fed diatom blooms upstream take up dissolved silica and bury it in sediments (and dams trap it), so less silicon reaches downstream and coastal waters. This silica depletion can shift phytoplankton from diatoms toward harmful non-siliceous algae."
+    },
+    {
+     "id": "qC4",
+     "num": "C4",
+     "type": "mc",
+     "prompt": "Under a pH of 6, ________ is inhibited",
+     "points": 1,
+     "topic": "b",
+     "answerSource": "claude",
+     "confidence": "high",
+     "choices": [
+      "Denitrification",
+      "Ammonification",
+      "Mineralization",
+      "Nitrification"
+     ],
+     "answer": 3,
+     "explanation": "Nitrifying bacteria (Nitrosomonas, Nitrobacter) work best around pH 7.5-8.5, and nitrification slows sharply below about pH 6."
+    },
+    {
+     "id": "qC5",
+     "num": "C5",
+     "type": "mc",
+     "prompt": "Most aquatic organisms are ____",
+     "points": 1,
+     "topic": "a",
+     "answerSource": "claude",
+     "confidence": "low",
+     "choices": [
+      "Eurytherms",
+      "Stenotherms",
+      "Homeotherm",
+      "Poikilotherms"
+     ],
+     "answer": 3,
+     "explanation": "Most aquatic organisms (fish, invertebrates, algae) are poikilotherms (ectotherms): their body temperature follows the water's temperature. Many are also stenothermal, so this is a judgment call between B and D."
+    }
+   ]
+  }
+ ]
+}

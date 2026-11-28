@@ -1,0 +1,1233 @@
+{
+ "id": "ggso20",
+ "title": "Golden Gate Invitational 2020",
+ "tournament": "Golden Gate Science Olympiad Invitational",
+ "year": 2020,
+ "division": "C",
+ "timeLimit": 50,
+ "officialKey": false,
+ "notes": "This exam packet has no answer key, so every answer was worked out by Claude; check the confidence shown on each. The separate image sheet (images 1-16) is not in the file, so the organism identification questions (36-55) and the other questions that need those images are skipped; questions 16-18 can still be answered from the text. The salinometer section is hands-on and left out.",
+ "skipped": [
+  {
+   "num": "36-39",
+   "reason": "need image 4 (organism photo), which is not in the file"
+  },
+  {
+   "num": "40-43",
+   "reason": "need image 5 (organism photo), which is not in the file"
+  },
+  {
+   "num": "44-46",
+   "reason": "need image 6 (organism photo), which is not in the file"
+  },
+  {
+   "num": "47-49",
+   "reason": "need image 7 (organism photo), which is not in the file"
+  },
+  {
+   "num": "50-52",
+   "reason": "need image 8 (organism photo), which is not in the file"
+  },
+  {
+   "num": "53-55",
+   "reason": "need image 9 (organism photo), which is not in the file"
+  },
+  {
+   "num": "57",
+   "reason": "needs the image 10 graph, which is not in the file"
+  },
+  {
+   "num": "67",
+   "reason": "needs images 12-15 (aragonite saturation maps), which are not in the file"
+  },
+  {
+   "num": "68",
+   "reason": "needs image 16 (diagram of a testing device), which is not in the file"
+  },
+  {
+   "num": "74",
+   "reason": "Part IV salinometer measurement (hands-on device testing)"
+  }
+ ],
+ "sections": [
+  {
+   "title": "Part I: Marine and Estuary Ecology",
+   "questions": [
+    {
+     "id": "q1",
+     "num": "1",
+     "type": "mc",
+     "prompt": "At which oceanic depth would you be least likely to find algal blooms?",
+     "choices": [
+      "At the surface",
+      "25 m",
+      "100 m",
+      "250 m",
+      "Algae does not grow in the ocean"
+     ],
+     "answer": 3,
+     "points": 1,
+     "topic": "a",
+     "answerSource": "claude",
+     "confidence": "high",
+     "explanation": "Algae need light, and 250 m is below the photic zone (about 200 m at most), so blooms are least likely there. Algae certainly do grow in the ocean."
+    },
+    {
+     "id": "q2",
+     "num": "2",
+     "type": "multi",
+     "prompt": "Which of the following is a valid reason for the importance of the phosphorus cycle? Select all that apply.",
+     "choices": [
+      "Phosphates are a component of DNA",
+      "Phosphates are a component of RNA",
+      "Phosphates help filter some harmful pathogens through fish gills",
+      "Phosphates help regulate the pH of water because they are strong bases",
+      "None of the above"
+     ],
+     "answers": [
+      0,
+      1
+     ],
+     "points": 1,
+     "topic": "b",
+     "answerSource": "claude",
+     "confidence": "high",
+     "explanation": "Phosphate forms the sugar-phosphate backbone of DNA and RNA (and is in ATP and phospholipids). Phosphates don't filter pathogens and aren't strong bases."
+    },
+    {
+     "id": "q3",
+     "num": "3",
+     "type": "mc",
+     "prompt": "Which of the following describes species richness?",
+     "choices": [
+      "The total population of a given species in a given community or region",
+      "The number of different species in a given community or region",
+      "The ratio of the number of species in a region to the area of that region",
+      "The ratio of the population of a species to the biomass of a region",
+      "None of the above"
+     ],
+     "answer": 1,
+     "points": 1,
+     "topic": "e",
+     "answerSource": "claude",
+     "confidence": "high",
+     "explanation": "Species richness is simply a count of how many different species are present; it ignores how many individuals each has (that's evenness)."
+    },
+    {
+     "id": "q4",
+     "num": "4",
+     "type": "multi",
+     "prompt": "Which of the following can be used to disinfect wastewater during tertiary treatment? Select all that apply.",
+     "choices": [
+      "Ozone",
+      "Chlorine",
+      "Ultraviolet light",
+      "Monochloramine",
+      "Sodium hypochlorite"
+     ],
+     "answers": [
+      0,
+      1,
+      2,
+      3,
+      4
+     ],
+     "points": 1,
+     "topic": "d",
+     "answerSource": "claude",
+     "confidence": "medium",
+     "explanation": "All five are used: chlorine gas, sodium hypochlorite (liquid bleach) and monochloramine are chlorine-based disinfectants, and ozone and UV light are non-chlorine options."
+    },
+    {
+     "id": "q5",
+     "num": "5",
+     "type": "mc",
+     "prompt": "Which of the following filter cloth fibers can operate above 325°F (163°C) and would be most effective for handling wastewater with a high concentration of acids?",
+     "choices": [
+      "Glass",
+      "Asbestos",
+      "Teflon",
+      "Cotton",
+      "Dynel"
+     ],
+     "answer": 2,
+     "points": 1,
+     "topic": "d",
+     "answerSource": "claude",
+     "confidence": "medium",
+     "explanation": "Teflon (PTFE) works up to about 500°F and has excellent resistance to acids. Cotton and Dynel fail at much lower temperatures; glass handles heat but is only fair to good against acids, and asbestos is poor against acids."
+    },
+    {
+     "id": "q6",
+     "num": "6",
+     "type": "multi",
+     "prompt": "Which of the following statements about slow sand filters is false? Select all that apply.",
+     "choices": [
+      "Slow sand filters use a biofilm which adsorbs organic material",
+      "Slow sand filters are especially effective in treating high turbidity water",
+      "Slow sand filters do not require electricity to operate",
+      "Slow sand filters do not require chemicals to operate",
+      "Slow sand filters work at a constant flow rate"
+     ],
+     "answers": [
+      1
+     ],
+     "points": 1,
+     "topic": "d",
+     "answerSource": "claude",
+     "confidence": "medium",
+     "explanation": "High-turbidity water quickly clogs the biological layer (schmutzdecke) of a slow sand filter, so it needs low-turbidity water or pretreatment. The other statements are true: the biofilm traps and adsorbs organics, and slow sand filters run by gravity without chemicals at a slow steady rate."
+    },
+    {
+     "id": "q7",
+     "num": "7",
+     "type": "mc",
+     "prompt": "Consider a community consisting of predatory reef fish, crown-of-thorns starfish, coral, and algae in the Pacific Ocean. Suppose an increase in the fishing of predatory reef fish causes the population of predatory reef fish to decline significantly. What is the most likely effect of this change?",
+     "choices": [
+      "An increase of the local concentration of phosphates",
+      "A decrease of the algae population",
+      "A decrease of the coral population",
+      "A decrease in the crown-of-thorns starfish population",
+      "The predatory reef fish population will recover too quickly for any effects to take place"
+     ],
+     "answer": 2,
+     "points": 1,
+     "topic": "e",
+     "answerSource": "claude",
+     "confidence": "high",
+     "explanation": "Fewer predatory fish means fewer crown-of-thorns starfish are eaten, so the starfish increase and eat more coral, decreasing the coral population."
+    },
+    {
+     "id": "q8",
+     "num": "8",
+     "type": "mc",
+     "prompt": "Which of the following terms best describes the phenomenon occurring in question 7?",
+     "choices": [
+      "Biomagnification",
+      "Trophic cascade",
+      "Succession",
+      "Turnover",
+      "Bioaccumulation"
+     ],
+     "answer": 1,
+     "points": 1,
+     "topic": "e",
+     "answerSource": "claude",
+     "confidence": "high",
+     "explanation": "Removing a top predator causes effects that ripple down through lower trophic levels (starfish up, coral down): a trophic cascade."
+    },
+    {
+     "id": "q9",
+     "num": "9",
+     "type": "mc",
+     "prompt": "Approximately what percent of the total global primary production is contributed by phytoplankton?",
+     "choices": [
+      "0.01%",
+      "0.1%",
+      "1%",
+      "50%",
+      "80%"
+     ],
+     "answer": 3,
+     "points": 1,
+     "topic": "e",
+     "answerSource": "claude",
+     "confidence": "high",
+     "explanation": "Phytoplankton make up less than 1% of Earth's plant biomass but do about half of global photosynthesis (roughly 50% of net primary production)."
+    },
+    {
+     "id": "q10",
+     "num": "10",
+     "type": "mc",
+     "prompt": "Which of the following is the best definition of compensation depth?",
+     "choices": [
+      "The depth at which light intensity reaches a level at which oxygen evolved from a photosynthesizing organism equals that consumed by its respiration",
+      "The depth at which the ocean's temperature decreases at the greatest rate",
+      "The depth at which predator and prey species are balanced such that there is no net change in their populations over time",
+      "The depth at which the amount of subducting tectonic matter equals the formation of new tectonic matter",
+      "The depth at which no light is able to reach"
+     ],
+     "answer": 0,
+     "points": 1,
+     "topic": "a",
+     "answerSource": "claude",
+     "confidence": "high",
+     "explanation": "At the compensation depth, photosynthesis exactly balances respiration (net production is zero). Option B describes the thermocline."
+    },
+    {
+     "id": "q11",
+     "num": "11",
+     "type": "mc",
+     "prompt": "The diagram below best illustrates which ecological concept?",
+     "choices": [
+      "Bioaccumulation",
+      "Biomagnification",
+      "Bioconcentration",
+      "Density dependent growth",
+      "Competitive exclusion"
+     ],
+     "answer": 1,
+     "points": 1,
+     "topic": "e",
+     "answerSource": "claude",
+     "confidence": "high",
+     "explanation": "DDT concentration rises at each trophic level (water 0.003 ppm, zooplankton 0.04, small fish 0.5, large fish 2, birds 5 ppm): that increase up the food chain is biomagnification.",
+     "figures": [
+      {
+       "page": 4,
+       "imgs": [
+        "p4i1"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "q12",
+     "num": "12",
+     "type": "mc",
+     "prompt": "Classify the pictured estuary.",
+     "choices": [
+      "Coastal plain/drowned river valley",
+      "Bar-built",
+      "Fjord",
+      "Tectonic",
+      "None of the above"
+     ],
+     "answer": 0,
+     "points": 1,
+     "topic": "a",
+     "answerSource": "claude",
+     "confidence": "medium",
+     "explanation": "The drawing shows a broad, shallow, branching river valley flooded by the sea, with no barrier island, no deep glacial trough and no fault: a coastal plain (drowned river valley) estuary.",
+     "figures": [
+      {
+       "page": 5,
+       "imgs": [
+        "p5i1"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "q13",
+     "num": "13",
+     "type": "mc",
+     "prompt": "How would decreasing the volume of an estuary affect the residence time of water?",
+     "choices": [
+      "Increase",
+      "Decrease",
+      "No effect",
+      "Indeterminate"
+     ],
+     "answer": 1,
+     "points": 1,
+     "topic": "a",
+     "answerSource": "claude",
+     "confidence": "high",
+     "explanation": "Residence time = volume / flow rate. With the same inflow, a smaller volume is flushed faster, so residence time decreases."
+    },
+    {
+     "id": "q14",
+     "num": "14",
+     "type": "mc",
+     "prompt": "Which of the following organisms would you be least likely to find in the abyssopelagic zone?",
+     "choices": [
+      "Bluefin tuna",
+      "Anglerfish",
+      "Gulper eel",
+      "Tripod fish"
+     ],
+     "answer": 0,
+     "points": 1,
+     "topic": "a",
+     "answerSource": "claude",
+     "confidence": "high",
+     "explanation": "Bluefin tuna live in the upper, sunlit (epipelagic) ocean. Anglerfish, gulper eels and tripod fish are deep-sea fish found at 4000+ m."
+    },
+    {
+     "id": "q15",
+     "num": "15",
+     "type": "mc",
+     "prompt": "Suppose development of residential areas near the Chesapeake Bay has increased soil erosion in the area. What effect would this most likely have on the local filter feeders?",
+     "choices": [
+      "It would increase their food supply, increasing their population exponentially",
+      "It would decrease their food supply",
+      "It would reduce filtration rates",
+      "They would be forced to resort to predation to survive",
+      "It would have no effect"
+     ],
+     "answer": 2,
+     "points": 1,
+     "topic": "f",
+     "answerSource": "claude",
+     "confidence": "medium",
+     "explanation": "Eroded sediment raises suspended solids; filter feeders like oysters clog their gills and spend energy rejecting inedible particles, so their filtration rates drop."
+    },
+    {
+     "id": "q16",
+     "num": "16",
+     "type": "mc",
+     "prompt": "The habitat suitability maps for sperm whales, pilot whales and Risso's dolphins (all of which prey mainly on cephalopods) best illustrate which of the following concepts?",
+     "choices": [
+      "Density-dependent growth",
+      "Fundamental niche",
+      "Competitive exclusion",
+      "Intraspecific competition",
+      "Resource partitioning"
+     ],
+     "answer": 4,
+     "points": 1,
+     "topic": "e",
+     "answerSource": "claude",
+     "confidence": "high",
+     "explanation": "Three predators of the same prey use different parts of the habitat, dividing the resource so they can coexist: resource partitioning.",
+     "context": "Images 1-3 (not included in the file) were habitat suitability maps for sperm whales, pilot whales and Risso's dolphins in the northwestern Mediterranean, based on ecological niche factor analysis (100 = most suitable, 0 = least). Each species preys exclusively or preferentially on cephalopods, and the three maps show different preferred areas."
+    },
+    {
+     "id": "q17",
+     "num": "17",
+     "type": "short",
+     "prompt": "Fill in the blank (2 words): Resource partitioning reduces ______ ______, allowing the three species to coexist.",
+     "accept": [
+      "interspecific competition",
+      "interspecies competition",
+      "inter-specific competition"
+     ],
+     "points": 1,
+     "topic": "e",
+     "answerSource": "claude",
+     "confidence": "high",
+     "explanation": "Dividing resources lessens competition between different species (interspecific competition).",
+     "context": "Images 1-3 (not included in the file) were habitat suitability maps for sperm whales, pilot whales and Risso's dolphins in the northwestern Mediterranean, based on ecological niche factor analysis (100 = most suitable, 0 = least). Each species preys exclusively or preferentially on cephalopods, and the three maps show different preferred areas."
+    },
+    {
+     "id": "q18",
+     "num": "18",
+     "type": "short",
+     "prompt": "Fill in the blank (2 words): Each map represents the given species' ______ ______, which is the reduced breadth of its resources in the presence of another competing species.",
+     "accept": [
+      "realized niche",
+      "realised niche"
+     ],
+     "points": 1,
+     "topic": "e",
+     "answerSource": "claude",
+     "confidence": "high",
+     "explanation": "The realized niche is the part of the fundamental niche a species actually uses when competitors are present.",
+     "context": "Images 1-3 (not included in the file) were habitat suitability maps for sperm whales, pilot whales and Risso's dolphins in the northwestern Mediterranean, based on ecological niche factor analysis (100 = most suitable, 0 = least). Each species preys exclusively or preferentially on cephalopods, and the three maps show different preferred areas."
+    },
+    {
+     "id": "q19a",
+     "num": "19a",
+     "type": "mc",
+     "prompt": "Three graphs of thermoclines at different latitudes are shown. Which graph matches LOW latitudes?",
+     "choices": [
+      "Graph (a): nearly constant cold temperature with depth",
+      "Graph (b): warm surface with a strong, permanent thermocline",
+      "Graph (c): moderate surface temperature with a seasonal (dashed) thermocline"
+     ],
+     "answer": 1,
+     "points": 1,
+     "topic": "a",
+     "answerSource": "claude",
+     "confidence": "high",
+     "explanation": "Tropical waters have a warm surface layer (about 25 °C) sitting on cold deep water all year, giving a sharp, permanent thermocline.",
+     "figures": [
+      {
+       "page": 6,
+       "imgs": [
+        "p6i1"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "q19b",
+     "num": "19b",
+     "type": "mc",
+     "prompt": "Which thermocline graph matches MID-latitudes?",
+     "choices": [
+      "Graph (a): nearly constant cold temperature with depth",
+      "Graph (b): warm surface with a strong, permanent thermocline",
+      "Graph (c): moderate surface temperature with a seasonal (dashed) thermocline"
+     ],
+     "answer": 2,
+     "points": 1,
+     "topic": "a",
+     "answerSource": "claude",
+     "confidence": "high",
+     "explanation": "Mid-latitude waters have a permanent thermocline plus a shallow seasonal thermocline that forms in summer (the dashed line).",
+     "figures": [
+      {
+       "page": 6,
+       "imgs": [
+        "p6i1"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "q19c",
+     "num": "19c",
+     "type": "mc",
+     "prompt": "Which thermocline graph matches HIGH latitudes?",
+     "choices": [
+      "Graph (a): nearly constant cold temperature with depth",
+      "Graph (b): warm surface with a strong, permanent thermocline",
+      "Graph (c): moderate surface temperature with a seasonal (dashed) thermocline"
+     ],
+     "answer": 0,
+     "points": 1,
+     "topic": "a",
+     "answerSource": "claude",
+     "confidence": "high",
+     "explanation": "Polar water is cold from top to bottom, so temperature hardly changes with depth and there is essentially no thermocline.",
+     "figures": [
+      {
+       "page": 6,
+       "imgs": [
+        "p6i1"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "q20",
+     "num": "20",
+     "type": "free",
+     "prompt": "Give one reason why the freezing point of seawater is below 0 °C.",
+     "rubric": [
+      {
+       "text": "Dissolved salts lower the freezing point (freezing point depression): ions get in the way of water molecules forming the ice crystal lattice",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Dissolved salt ions interfere with water molecules hydrogen-bonding into an ice lattice, so the water must be colder before it freezes (freezing point depression). Seawater at 35 ppt freezes at about -1.9 °C.",
+     "points": 1,
+     "topic": "c",
+     "answerSource": "claude",
+     "confidence": "high",
+     "explanation": "Freezing point depression is a colligative property: it depends on the number of dissolved particles."
+    },
+    {
+     "id": "q21",
+     "num": "21",
+     "type": "numeric",
+     "prompt": "Suppose the current population of blue crabs in the Chesapeake Bay is 300 million and the carrying capacity is 650 million. Using the logistic growth model with r = 0.089, determine the population of blue crabs in the Chesapeake Bay in 3 years.",
+     "value": 343,
+     "tol": 2,
+     "unit": "million",
+     "points": 2,
+     "topic": "e",
+     "answerSource": "claude",
+     "confidence": "high",
+     "explanation": "Logistic: N(t) = K / (1 + ((K - N0)/N0)e^(-rt)) = 650 / (1 + (350/300)e^(-0.267)) = 650 / (1 + 1.167 x 0.766) ≈ 343 million. Stepping the discrete equation dN = rN(1 - N/K) year by year also gives about 343 million."
+    },
+    {
+     "id": "q22",
+     "num": "22",
+     "type": "numeric",
+     "prompt": "Determine the maximum sustainable yield of blue crabs using the information in question 21 (r = 0.089, K = 650 million).",
+     "value": 14.5,
+     "tol": 0.3,
+     "unit": "million per year",
+     "points": 1,
+     "topic": "e",
+     "answerSource": "claude",
+     "confidence": "high",
+     "explanation": "In the logistic model, maximum sustainable yield = rK/4 (harvesting at N = K/2). 0.089 x 650 / 4 ≈ 14.5 million crabs per year."
+    },
+    {
+     "id": "q23",
+     "num": "23",
+     "type": "free",
+     "prompt": "Briefly describe the process by which activated carbon filters drinking water.",
+     "rubric": [
+      {
+       "text": "Adsorption: contaminants (organic chemicals, chlorine, taste/odor compounds) stick to the huge porous surface area of the carbon",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Activated carbon works by adsorption. It is extremely porous, so it has an enormous surface area, and organic compounds, chlorine and taste- and odor-causing chemicals stick to that surface as water passes through.",
+     "points": 1,
+     "topic": "d",
+     "answerSource": "claude",
+     "confidence": "high",
+     "explanation": "Adsorption (sticking to a surface) is different from absorption (soaking in)."
+    },
+    {
+     "id": "q24",
+     "num": "24",
+     "type": "free",
+     "prompt": "(Tiebreaker 1) Iron fertilization involves dumping large amounts of soluble iron onto the surface of the ocean. Explain how iron fertilization can help slow climate change.",
+     "rubric": [
+      {
+       "text": "Iron is a limiting nutrient in many ocean regions (HNLC areas), so adding it triggers phytoplankton blooms that take up CO₂ by photosynthesis",
+       "pts": 1
+      },
+      {
+       "text": "When the phytoplankton die and sink, the carbon is carried to the deep ocean (biological pump), removing CO₂ from the atmosphere",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "In high-nutrient, low-chlorophyll regions like the Southern Ocean, iron is the limiting nutrient. Adding iron causes phytoplankton blooms that absorb CO₂ through photosynthesis. When the plankton die or are eaten, part of that carbon sinks to the deep ocean and sediments (the biological pump), so atmospheric CO₂ goes down.",
+     "points": 2,
+     "topic": "b",
+     "answerSource": "claude",
+     "confidence": "high",
+     "explanation": "This is the 'iron hypothesis' (John Martin): 'Give me half a tanker of iron and I will give you an ice age.'"
+    },
+    {
+     "id": "q25",
+     "num": "25",
+     "type": "free",
+     "prompt": "(Tiebreaker 2) Explain why phytoplankton have a self-imposed upper bound on their population size (hint: think about turbidity).",
+     "rubric": [
+      {
+       "text": "As phytoplankton increase, the water becomes more turbid",
+       "pts": 1
+      },
+      {
+       "text": "The phytoplankton themselves block/absorb light, so light penetrates less deep (self-shading)",
+       "pts": 1
+      },
+      {
+       "text": "Less light means less photosynthesis and growth, so the population levels off",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Phytoplankton make the water turbid. As their population grows, they absorb and scatter more light, so light doesn't penetrate as deep (self-shading). Cells lower down receive too little light to photosynthesize, so growth slows and the population is capped by its own shading.",
+     "points": 3,
+     "topic": "e",
+     "answerSource": "claude",
+     "confidence": "high",
+     "explanation": "Self-shading is a density-dependent limit on phytoplankton growth."
+    },
+    {
+     "id": "q26",
+     "num": "26",
+     "type": "free",
+     "prompt": "What does the residence time of water measure?",
+     "rubric": [
+      {
+       "text": "The average length of time water (or a substance) stays in a body of water such as an estuary before leaving (volume / flow rate)",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Residence time is the average amount of time a parcel of water (or a dissolved substance) spends in a water body before it is flushed out; it equals volume divided by flow rate.",
+     "points": 1,
+     "topic": "a",
+     "answerSource": "claude",
+     "confidence": "high",
+     "explanation": "Long residence times let pollutants and nutrients build up."
+    },
+    {
+     "id": "q27",
+     "num": "27",
+     "type": "short",
+     "prompt": "Many marine vertebrates cope with their saline environments by passing water from high to low concentration across permeable membranes and excreting excess salt through their skin and gills. They take in water through drinking to maintain the water balance. What is the name for this process?",
+     "accept": [
+      "osmoregulation",
+      "osmosis"
+     ],
+     "points": 1,
+     "topic": "e",
+     "answerSource": "claude",
+     "confidence": "medium",
+     "explanation": "Controlling internal water and salt balance is osmoregulation; marine bony fish lose water by osmosis, drink seawater and excrete salt through their gills."
+    },
+    {
+     "id": "q28a",
+     "num": "28a",
+     "type": "short",
+     "prompt": "(Tiebreaker 3) What type of functional response is exhibited between blue crabs and clams?",
+     "accept": [
+      "Type III",
+      "type 3",
+      "sigmoidal",
+      "type III functional response"
+     ],
+     "points": 1,
+     "topic": "e",
+     "answerSource": "claude",
+     "confidence": "medium",
+     "explanation": "Hidden clams are hard to find at low density, so crabs eat few of them until clams become common, then consumption rises steeply before leveling off: a sigmoid Type III response.",
+     "context": "Blue crabs feed on several types of bivalve mollusks, each with different defenses. Mussels attach themselves to rocks in open view but are heavily armored and can close their shell valves completely. Clams bury themselves in sand and mud and rely on hiding; they are harder to find but, compared to mussels, easier for blue crabs to eat."
+    },
+    {
+     "id": "q28b",
+     "num": "28b",
+     "type": "short",
+     "prompt": "What is the main factor that determines the type of functional response between blue crabs and clams?",
+     "accept": [
+      "search time",
+      "prey density",
+      "encounter rate",
+      "ability to find the prey",
+      "searching",
+      "refuge"
+     ],
+     "points": 1,
+     "topic": "e",
+     "answerSource": "claude",
+     "confidence": "medium",
+     "explanation": "For buried clams, how hard they are to find (search time / encounter rate at low density) controls the response.",
+     "context": "Blue crabs feed on several types of bivalve mollusks, each with different defenses. Mussels attach themselves to rocks in open view but are heavily armored and can close their shell valves completely. Clams bury themselves in sand and mud and rely on hiding; they are harder to find but, compared to mussels, easier for blue crabs to eat."
+    },
+    {
+     "id": "q28c",
+     "num": "28c",
+     "type": "short",
+     "prompt": "What type of functional response is exhibited between blue crabs and mussels?",
+     "accept": [
+      "Type II",
+      "type 2",
+      "type II functional response",
+      "hyperbolic"
+     ],
+     "points": 1,
+     "topic": "e",
+     "answerSource": "claude",
+     "confidence": "medium",
+     "explanation": "Mussels are easy to find but slow to crack open, so consumption rises then levels off as crabs are limited by handling time: a Type II response.",
+     "context": "Blue crabs feed on several types of bivalve mollusks, each with different defenses. Mussels attach themselves to rocks in open view but are heavily armored and can close their shell valves completely. Clams bury themselves in sand and mud and rely on hiding; they are harder to find but, compared to mussels, easier for blue crabs to eat."
+    },
+    {
+     "id": "q28d",
+     "num": "28d",
+     "type": "short",
+     "prompt": "What is the main factor that determines the type of functional response between blue crabs and mussels?",
+     "accept": [
+      "handling time",
+      "handling",
+      "time to open the shell"
+     ],
+     "points": 1,
+     "topic": "e",
+     "answerSource": "claude",
+     "confidence": "medium",
+     "explanation": "Heavy armor means each mussel takes a long time to open and eat, so handling time limits the crab's feeding rate.",
+     "context": "Blue crabs feed on several types of bivalve mollusks, each with different defenses. Mussels attach themselves to rocks in open view but are heavily armored and can close their shell valves completely. Clams bury themselves in sand and mud and rely on hiding; they are harder to find but, compared to mussels, easier for blue crabs to eat."
+    }
+   ]
+  },
+  {
+   "title": "Part II: Coral Reef Macroflora and Fauna",
+   "questions": [
+    {
+     "id": "q29",
+     "num": "29",
+     "type": "multi",
+     "prompt": "Which of the following are characteristics of a fringing reef? Select all that apply.",
+     "choices": [
+      "Circular",
+      "Separated from shore by deep lagoon",
+      "Shallow/no backreef zone",
+      "Located far from the shore",
+      "Can be found within atolls"
+     ],
+     "answers": [
+      2
+     ],
+     "points": 1,
+     "topic": "g",
+     "answerSource": "claude",
+     "confidence": "medium",
+     "explanation": "Fringing reefs grow right next to the shore with little or no lagoon, so the back reef is shallow or missing. Circular reefs are atolls, and reefs separated by a deep lagoon and far from shore are barrier reefs."
+    },
+    {
+     "id": "q30",
+     "num": "30",
+     "type": "mc",
+     "prompt": "Which of the following statements best describes the relationship between coral polyps and zooxanthellae?",
+     "choices": [
+      "Zooxanthellae contain toxins which serve as a defense mechanism for coral against predators while the coral shelters the zooxanthellae",
+      "Zooxanthellae provide camouflage for coral while the coral shelters the zooxanthellae",
+      "Zooxanthellae consume the coral for nutrients",
+      "Coral takes in inorganic nitrogen from the water and fixes it into organic nitrogen for zooxanthellae",
+      "Coral shelters zooxanthellae and provides it with CO₂ while zooxanthellae provides organic nutrients to the coral"
+     ],
+     "answer": 4,
+     "points": 1,
+     "topic": "g",
+     "answerSource": "claude",
+     "confidence": "high",
+     "explanation": "It's a mutualism: the coral provides shelter, CO₂ and nutrients from its wastes, and the zooxanthellae provide sugars and other organic compounds from photosynthesis."
+    },
+    {
+     "id": "q31",
+     "num": "31",
+     "type": "multi",
+     "prompt": "Which of the following pose threats to the health of the Great Barrier Reef? Select all that apply.",
+     "choices": [
+      "Climate change",
+      "Crown-of-thorns starfish",
+      "Overfishing",
+      "Eutrophication",
+      "Storms"
+     ],
+     "answers": [
+      0,
+      1,
+      2,
+      3,
+      4
+     ],
+     "points": 1,
+     "topic": "g",
+     "answerSource": "claude",
+     "confidence": "high",
+     "explanation": "All are recognized threats: warming causes bleaching, crown-of-thorns outbreaks eat coral, overfishing disrupts food webs, nutrient runoff causes eutrophication, and cyclones physically break reefs."
+    },
+    {
+     "id": "q32",
+     "num": "32",
+     "type": "free",
+     "prompt": "Describe how the removal of urchins and herbivorous fish from a reef system would affect the health of the reef.",
+     "rubric": [
+      {
+       "text": "Without grazers, algae (macroalgae) grow unchecked",
+       "pts": 1
+      },
+      {
+       "text": "Algae overgrow/smother coral and outcompete it for space and light, so coral declines (phase shift to an algae-dominated reef)",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Urchins and herbivorous fish graze algae. Removing them lets macroalgae grow unchecked, smothering corals, blocking light and taking the space coral larvae need to settle, so the reef shifts from coral-dominated to algae-dominated.",
+     "points": 2,
+     "topic": "g",
+     "answerSource": "claude",
+     "confidence": "high",
+     "explanation": "This happened in the Caribbean after overfishing and the 1983 Diadema urchin die-off."
+    },
+    {
+     "id": "q33",
+     "num": "33",
+     "type": "free",
+     "prompt": "(Tiebreaker 4) The graph shows the number of coral species vs. depth in the Chagos Atoll. Despite the fact that coral species need significant amounts of light to thrive, the maximum number of coral species occurs between a depth of 10 and 20 m rather than 1 and 10 m. Give one likely reason for this trend.",
+     "rubric": [
+      {
+       "text": "Names a stress that is strongest in very shallow water: wave action/physical disturbance, too much light/UV, large temperature swings, or exposure at low tide",
+       "pts": 1
+      },
+      {
+       "text": "Explains that few species can tolerate that stress, while 10-20 m still has enough light but less disturbance",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Very shallow water is a harsh environment: strong wave action and storms break corals, UV and excess light cause stress, temperatures swing widely, and corals can be exposed at low tide. Only a few tough species survive there. At 10-20 m there is still plenty of light for zooxanthellae but much less physical and thermal stress, so more species can live there.",
+     "points": 2,
+     "topic": "g",
+     "answerSource": "claude",
+     "confidence": "high",
+     "explanation": "Diversity peaks where conditions are good enough for many species but not dominated by disturbance.",
+     "figures": [
+      {
+       "page": 11,
+       "imgs": [
+        "p11i1"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "q34",
+     "num": "34",
+     "type": "free",
+     "prompt": "How does a coral become bleached?",
+     "rubric": [
+      {
+       "text": "Stress (usually high temperature) makes the coral expel its zooxanthellae, so it loses its color and the white skeleton shows",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "When stressed, especially by unusually warm water, the coral expels its zooxanthellae (or they lose their pigment). Without the colored algae, the white calcium carbonate skeleton shows through the transparent tissue.",
+     "points": 1,
+     "topic": "g",
+     "answerSource": "claude",
+     "confidence": "high",
+     "explanation": "Bleached corals are still alive but starving; they can recover if conditions improve."
+    },
+    {
+     "id": "q35",
+     "num": "35",
+     "type": "free",
+     "prompt": "How do branching corals outcompete other coral species?",
+     "rubric": [
+      {
+       "text": "They grow quickly upward/outward, overtopping and shading slower-growing corals (competing for light and space)",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Branching corals (like Acropora) grow very fast and spread up and over their neighbors, shading them and taking space and light.",
+     "points": 1,
+     "topic": "g",
+     "answerSource": "claude",
+     "confidence": "medium",
+     "explanation": "Fast growth is their main competitive strategy; massive corals instead use sweeper tentacles and digestive filaments."
+    }
+   ]
+  },
+  {
+   "title": "Part III: Water Monitoring and Analysis",
+   "questions": [
+    {
+     "id": "q56",
+     "num": "56",
+     "type": "mc",
+     "prompt": "A hydrometer can measure salinity based on which of the following concepts?",
+     "choices": [
+      "Conductivity",
+      "Resistance",
+      "Capacitance",
+      "Buoyancy",
+      "Temperature"
+     ],
+     "answer": 3,
+     "points": 1,
+     "topic": "j",
+     "answerSource": "claude",
+     "confidence": "high",
+     "explanation": "A hydrometer floats higher in denser (saltier) water; it measures density through buoyancy (Archimedes' principle)."
+    },
+    {
+     "id": "q58",
+     "num": "58",
+     "type": "mc",
+     "prompt": "If the temperature of a body of water increases and its pH decreases, how would you expect the unionized ammonia concentration to change?",
+     "choices": [
+      "Increase",
+      "Decrease",
+      "Indeterminate"
+     ],
+     "answer": 2,
+     "points": 1,
+     "topic": "i",
+     "answerSource": "claude",
+     "confidence": "high",
+     "explanation": "Unionized ammonia (NH₃) rises with higher temperature but falls with lower pH (more NH₃ is converted to NH₄⁺). The two changes push in opposite directions, so the net change can't be determined without numbers."
+    },
+    {
+     "id": "q59",
+     "num": "59",
+     "type": "mc",
+     "prompt": "A sample of water has a pH of 3.0. A doubling of the pH from 3.0 to 6.0 would change the acidity by a factor of:",
+     "choices": [
+      "2",
+      "0.5",
+      "1000",
+      "0.01",
+      "0.001"
+     ],
+     "answer": 4,
+     "points": 1,
+     "topic": "c",
+     "answerSource": "claude",
+     "confidence": "high",
+     "explanation": "[H⁺] goes from 10⁻³ to 10⁻⁶ mol/L, which is 1/1000 as much, so acidity changes by a factor of 0.001."
+    },
+    {
+     "id": "q60",
+     "num": "60",
+     "type": "mc",
+     "prompt": "Which of the following best describes the relationship between the depth of the aragonite saturation horizon and the age of water?",
+     "choices": [
+      "Direct",
+      "Inverse",
+      "No relationship"
+     ],
+     "answer": 1,
+     "points": 1,
+     "topic": "c",
+     "answerSource": "claude",
+     "confidence": "medium",
+     "explanation": "Older deep water has collected more CO₂ from respiration and decomposition, making it more corrosive, so the saturation horizon is shallower. Older water = shallower horizon: an inverse relationship (e.g., the old North Pacific has a much shallower horizon than the North Atlantic)."
+    },
+    {
+     "id": "q61a",
+     "num": "61a",
+     "type": "numeric",
+     "prompt": "Determine the concentration of total suspended solids in g/L.",
+     "value": 1.1,
+     "tol": 0.02,
+     "unit": "g/L",
+     "points": 2,
+     "topic": "i",
+     "answerSource": "claude",
+     "confidence": "high",
+     "explanation": "Suspended solids = 650.0 - 100.0 = 550.0 mg = 0.5500 g, caught on the filter. TSS = 0.5500 g / 0.50 L = 1.1 g/L.",
+     "context": "A scientist passes a 0.50 L sample of water through a filter. The combined mass of the solids and the filter paper is 650.0 mg. Next, the scientist boils off the water in the remaining filtrate; the mass of the solids from the filtrate plus the container is 30.12 g. The filter paper's mass is 100.0 mg and the container holding the filtrate is 30.00 g."
+    },
+    {
+     "id": "q61b",
+     "num": "61b",
+     "type": "numeric",
+     "prompt": "Determine the concentration of total dissolved solids in g/L.",
+     "value": 0.24,
+     "tol": 0.005,
+     "unit": "g/L",
+     "points": 2,
+     "topic": "i",
+     "answerSource": "claude",
+     "confidence": "high",
+     "explanation": "Dissolved solids = 30.12 - 30.00 = 0.12 g, left in the filtrate after evaporation. TDS = 0.12 g / 0.50 L = 0.24 g/L.",
+     "context": "A scientist passes a 0.50 L sample of water through a filter. The combined mass of the solids and the filter paper is 650.0 mg. Next, the scientist boils off the water in the remaining filtrate; the mass of the solids from the filtrate plus the container is 30.12 g. The filter paper's mass is 100.0 mg and the container holding the filtrate is 30.00 g."
+    },
+    {
+     "id": "q62",
+     "num": "62",
+     "type": "numeric",
+     "prompt": "Suppose the attenuation coefficient of the San Francisco Bay at a particular point in time is 0.40 m⁻¹. Determine the Secchi depth in meters of the San Francisco Bay.",
+     "value": 4.3,
+     "tol": 0.2,
+     "unit": "m",
+     "points": 2,
+     "topic": "i",
+     "answerSource": "claude",
+     "confidence": "medium",
+     "explanation": "Using the Poole-Atkins relation k = 1.7 / Secchi depth: SD = 1.7 / 0.40 ≈ 4.3 m. (Some sources use 1.44 instead of 1.7, giving 3.6 m.)"
+    },
+    {
+     "id": "q63",
+     "num": "63",
+     "type": "short",
+     "prompt": "Considering your result in question 62 (Secchi depth about 4.3 m), use Carlson's Trophic State Index to classify the San Francisco Bay as oligotrophic, mesotrophic, eutrophic, or hypereutrophic.",
+     "accept": [
+      "oligotrophic"
+     ],
+     "points": 1,
+     "topic": "i",
+     "answerSource": "claude",
+     "confidence": "low",
+     "explanation": "TSI(SD) = 60 - 14.41 ln(SD) = 60 - 14.41 ln(4.25) ≈ 39, just under 40, which is oligotrophic. It's borderline: a Secchi depth of 3.6 m gives TSI ≈ 42 (mesotrophic)."
+    },
+    {
+     "id": "q64",
+     "num": "64",
+     "type": "free",
+     "prompt": "Image 11 (not included in the file) is a graph of chlorophyll in South San Francisco Bay over several years, with a spike each year. What is the most likely cause of the annual spikes?",
+     "rubric": [
+      {
+       "text": "Annual spring phytoplankton bloom",
+       "pts": 1
+      },
+      {
+       "text": "Caused by spring conditions: more sunlight/longer days, nutrients from winter runoff, and stratification (calmer, fresher surface layer)",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "The spikes are the annual spring phytoplankton bloom. In spring, longer days bring more light, winter rains have delivered nutrients, and freshwater runoff and weak tidal mixing stratify the bay, keeping phytoplankton in the sunlit surface where they multiply rapidly.",
+     "points": 2,
+     "topic": "i",
+     "answerSource": "claude",
+     "confidence": "medium",
+     "explanation": "South San Francisco Bay is known for a spring bloom nearly every year (usually March-April)."
+    },
+    {
+     "id": "q65",
+     "num": "65",
+     "type": "free",
+     "prompt": "Describe the conventional laboratory procedure for determining BOD₅ (biochemical oxygen demand).",
+     "rubric": [
+      {
+       "text": "Fill BOD bottles with the sample (diluted with aerated dilution water and seeded if needed) and measure the initial DO",
+       "pts": 1
+      },
+      {
+       "text": "Seal the bottle (no air) and incubate in the dark at 20 °C for 5 days",
+       "pts": 1
+      },
+      {
+       "text": "Measure the final DO; BOD₅ = (initial DO - final DO) / dilution fraction",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Fill a 300 mL BOD bottle with sample, diluting with oxygen-saturated dilution water (and adding seed microbes if needed). Measure the initial DO. Seal the bottle with no air bubbles and incubate it in the dark at 20 °C for 5 days, so no photosynthesis can add oxygen. Measure the final DO. BOD₅ = (DO initial - DO final) / P, where P is the fraction of the bottle that is sample.",
+     "points": 3,
+     "topic": "i",
+     "answerSource": "claude",
+     "confidence": "high",
+     "explanation": "Darkness prevents photosynthesis, and 20 °C standardizes microbial activity so results can be compared."
+    },
+    {
+     "id": "q66",
+     "num": "66",
+     "type": "free",
+     "prompt": "Suppose a particular body of water has an aragonite saturation state of 0.86. How would you expect the pH of this water to change in the immediate future?",
+     "rubric": [
+      {
+       "text": "Ω < 1 means the water is undersaturated, so aragonite (CaCO₃) will dissolve; dissolving carbonate consumes H⁺ / buffers, so pH should rise slightly (not fall)",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "With Ω = 0.86 (below 1), the water is undersaturated with respect to aragonite, so aragonite shells and sediments start to dissolve. Dissolving CaCO₃ releases carbonate that reacts with H⁺ (CaCO₃ + H⁺ → Ca²⁺ + HCO₃⁻), which buffers the water, so pH should increase slightly.",
+     "points": 1,
+     "topic": "c",
+     "answerSource": "claude",
+     "confidence": "low",
+     "explanation": "This is the carbonate buffer at work. The question's intended answer is uncertain; some graders may have expected 'pH keeps falling' because low Ω goes with acidified water."
+    },
+    {
+     "id": "q69",
+     "num": "69",
+     "type": "free",
+     "prompt": "The table shows various measurements taken from a body of water. Is this body of water suitable for supporting diverse aquatic life? Justify your answer.",
+     "rubric": [
+      {
+       "text": "No, not suitable",
+       "pts": 1
+      },
+      {
+       "text": "Justification: pH 4.5 is far too acidic and/or DO of 23.3% saturation (about 1.5 mg/L) is hypoxic",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "No. A pH of 4.5 is far too acidic for most aquatic life (and for shell-builders in seawater), and 23.3% oxygen saturation is only about 1.5 mg/L at 28 °C and 35 ppt, which is hypoxic. Temperature, salinity, turbidity and phosphate are acceptable, but the pH and DO alone make it unsuitable.",
+     "points": 2,
+     "topic": "i",
+     "answerSource": "claude",
+     "confidence": "high",
+     "explanation": "Most organisms need pH around 6.5-8.5 and DO above about 5 mg/L.",
+     "context": "Parameter | Measurement\nTemperature | 28 °C\nSalinity | 35 ppt\npH | 4.5\nDissolved oxygen | 23.3%\nTurbidity | 19 NTU\nPhosphates | 0.01 mg/L"
+    },
+    {
+     "id": "q70a",
+     "num": "70a",
+     "type": "free",
+     "prompt": "Briefly describe how an increase of surface temperature of a body of water would affect the rate of evaporation of the water.",
+     "rubric": [
+      {
+       "text": "Evaporation increases (more molecules have enough energy to escape)",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Evaporation increases because more water molecules have enough kinetic energy to escape the surface.",
+     "points": 1,
+     "topic": "b",
+     "answerSource": "claude",
+     "confidence": "high",
+     "explanation": "Warmer water has a higher vapor pressure."
+    },
+    {
+     "id": "q70b",
+     "num": "70b",
+     "type": "free",
+     "prompt": "Briefly describe how an increase of surface temperature of a body of water would affect the concentration of dissolved solids and nutrients.",
+     "rubric": [
+      {
+       "text": "Concentration increases, because evaporation removes water and leaves the solids/nutrients behind",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Concentrations increase: evaporation removes water but leaves dissolved salts and nutrients behind, so they become more concentrated (warmer water can also dissolve more minerals).",
+     "points": 1,
+     "topic": "i",
+     "answerSource": "claude",
+     "confidence": "medium",
+     "explanation": "This is why salinity is higher in warm, high-evaporation seas."
+    },
+    {
+     "id": "q70c",
+     "num": "70c",
+     "type": "free",
+     "prompt": "Briefly describe how an increase of surface temperature of a body of water would affect turbidity.",
+     "rubric": [
+      {
+       "text": "Turbidity increases, mainly because warm water (with concentrated nutrients) promotes algae growth",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Turbidity tends to increase: warmer water and more concentrated nutrients promote algae and plankton growth, which clouds the water.",
+     "points": 1,
+     "topic": "i",
+     "answerSource": "claude",
+     "confidence": "low",
+     "explanation": "There's an opposite effect too (warmer water is less viscous, so particles settle a bit faster), but the biological effect usually dominates, so 'increases' is the expected answer."
+    },
+    {
+     "id": "q71a",
+     "num": "71a",
+     "type": "numeric",
+     "prompt": "What is the BOD₅ of the water sample in mg/L?",
+     "value": 128,
+     "tol": 1,
+     "unit": "mg/L",
+     "points": 2,
+     "topic": "i",
+     "answerSource": "claude",
+     "confidence": "high",
+     "explanation": "BOD₅ = (DO initial - DO final) / P, with P = 20.0/300 = 0.0667. (9.70 - 1.20) / 0.0667 = 8.50 x 15 = 127.5 ≈ 128 mg/L.",
+     "context": "A 20.0 mL sample of wastewater is placed into a 300 mL BOD bottle. The rest of the bottle is filled with aerated dilution water. The initial dissolved oxygen was 9.70 mg/L and after 5 days the dissolved oxygen was 1.20 mg/L."
+    },
+    {
+     "id": "q71b",
+     "num": "71b",
+     "type": "free",
+     "prompt": "Would this water be safe to discharge to a nearby river? Justify your answer by interpreting your result in part (a).",
+     "rubric": [
+      {
+       "text": "No",
+       "pts": 1
+      },
+      {
+       "text": "A BOD of about 128 mg/L is far above discharge standards (about 30 mg/L for secondary treatment) / typical of untreated sewage, so it would deplete the river's DO",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "No. A BOD₅ of about 128 mg/L is typical of untreated or partly treated sewage and far above the US secondary-treatment limit of 30 mg/L. Microbes breaking down that much organic matter would use up the river's dissolved oxygen, harming fish.",
+     "points": 2,
+     "topic": "i",
+     "answerSource": "claude",
+     "confidence": "high",
+     "explanation": "Clean rivers have BOD under about 2-5 mg/L.",
+     "context": "A 20.0 mL sample of wastewater is placed into a 300 mL BOD bottle. The rest of the bottle is filled with aerated dilution water. The initial dissolved oxygen was 9.70 mg/L and after 5 days the dissolved oxygen was 1.20 mg/L."
+    },
+    {
+     "id": "q72",
+     "num": "72",
+     "type": "free",
+     "prompt": "Warm water holds (less / more) oxygen than cold water. Why is this?",
+     "rubric": [
+      {
+       "text": "Less",
+       "pts": 1
+      },
+      {
+       "text": "Gas solubility decreases with temperature: warmer water molecules have more kinetic energy, so dissolved O₂ escapes more easily (dissolving gas is exothermic)",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Less. As water warms, its molecules (and the dissolved O₂ molecules) have more kinetic energy, so gas molecules escape from solution more easily; dissolving a gas releases heat, so heating shifts the equilibrium toward the gas leaving.",
+     "points": 2,
+     "topic": "c",
+     "answerSource": "claude",
+     "confidence": "high",
+     "explanation": "For example, fresh water holds about 14.6 mg/L O₂ at 0 °C but only about 7.6 mg/L at 30 °C."
+    },
+    {
+     "id": "q73",
+     "num": "73",
+     "type": "free",
+     "prompt": "Why does seawater tend to have lower turbidity than freshwater?",
+     "rubric": [
+      {
+       "text": "Salt ions neutralize the charges on fine clay/silt particles so they clump (flocculate)",
+       "pts": 1
+      },
+      {
+       "text": "The larger flocs settle out, leaving clearer water (also: open ocean is far from sediment-laden runoff)",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Fine clay and silt particles carry negative charges that keep them apart in fresh water. In seawater, the dissolved salt ions neutralize those charges, so the particles clump together (flocculate) and sink. Open seawater is also far from rivers and runoff that carry sediment.",
+     "points": 2,
+     "topic": "i",
+     "answerSource": "claude",
+     "confidence": "medium",
+     "explanation": "This flocculation is why sediment drops out where rivers meet the sea, building deltas and estuary mud flats."
+    }
+   ]
+  }
+ ]
+}

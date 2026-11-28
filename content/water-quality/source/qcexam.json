@@ -1,0 +1,1845 @@
+{
+ "id": "qcexam",
+ "title": "Cornell Invitational",
+ "tournament": "Science Olympiad at Cornell Invitational",
+ "year": null,
+ "division": "C",
+ "timeLimit": 50,
+ "officialKey": false,
+ "notes": "Science Olympiad at Cornell Water Quality C exam with no answer key; every answer was worked out by Claude, so check the low-confidence ones. Question 46's species (snapper) is a best guess from the photo.",
+ "skipped": [
+  {
+   "num": "cover",
+   "reason": "team number, names, score and tiebreaker fields"
+  }
+ ],
+ "sections": [
+  {
+   "title": "Multiple Choice",
+   "context": "Select the single best answer unless otherwise indicated (1 point each).",
+   "questions": [
+    {
+     "id": "q1",
+     "num": "1",
+     "type": "mc",
+     "prompt": "Which of these species are examples of marine phytoplankton?",
+     "points": 1,
+     "topic": "e",
+     "answerSource": "claude",
+     "choices": [
+      "Dinoflagellates",
+      "Diatoms",
+      "Green algae",
+      "Some cyanobacteria",
+      "All of the above"
+     ],
+     "answer": 4,
+     "explanation": "Dinoflagellates, diatoms, green algae and some cyanobacteria (e.g. Prochlorococcus, Trichodesmium) are all photosynthetic plankton in the sea.",
+     "confidence": "high"
+    },
+    {
+     "id": "q2",
+     "num": "2",
+     "type": "multi",
+     "prompt": "Which three of these are methods of transportation of new nutrients into coastal ecosystems?",
+     "points": 1,
+     "topic": "b",
+     "answerSource": "claude",
+     "choices": [
+      "Nitrogen fixation",
+      "Regeneration",
+      "Dry deposition",
+      "Bioaccumulation",
+      "Freshwater transport"
+     ],
+     "answers": [
+      0,
+      2,
+      4
+     ],
+     "explanation": "\"New\" nutrients come from outside the system: fixation of atmospheric N₂, atmospheric (dry) deposition and river/freshwater inputs. Regeneration recycles nutrients already there, and bioaccumulation isn't a nutrient input.",
+     "confidence": "medium"
+    },
+    {
+     "id": "q3",
+     "num": "3",
+     "type": "multi",
+     "prompt": "The chief builders of coral reefs are which two of the following?",
+     "points": 1,
+     "topic": "g",
+     "answerSource": "claude",
+     "choices": [
+      "Symbiotic fish",
+      "Algae",
+      "Nutrients",
+      "Old shells",
+      "Stony corals"
+     ],
+     "answers": [
+      1,
+      4
+     ],
+     "explanation": "Stony (hermatypic) corals and calcareous (coralline) algae deposit the calcium carbonate that builds and cements reefs.",
+     "confidence": "high"
+    },
+    {
+     "id": "q4",
+     "num": "4",
+     "type": "multi",
+     "prompt": "Fish living in the epipelagic zone are likely to have which three of these characteristics?",
+     "points": 1,
+     "topic": "a",
+     "answerSource": "claude",
+     "choices": [
+      "Streamlined or fusiform bodies",
+      "Lunate tail",
+      "Narrow caudal peduncle",
+      "Low muscle mass",
+      "Silvery top, dark underside"
+     ],
+     "answers": [
+      0,
+      1,
+      2
+     ],
+     "explanation": "Fast open-water swimmers like tuna have fusiform bodies, lunate tails and narrow caudal peduncles. They have high muscle mass, and their countershading is dark on top and silvery below, the reverse of choice E.",
+     "confidence": "medium"
+    },
+    {
+     "id": "q5",
+     "num": "5",
+     "type": "mc",
+     "prompt": "If the phosphate level is too high, what might you expect to see?",
+     "points": 1,
+     "topic": "i",
+     "answerSource": "claude",
+     "choices": [
+      "Biomagnification",
+      "Eutrophication",
+      "Stagnation",
+      "Trophic flagellation",
+      "Acid rain"
+     ],
+     "answer": 1,
+     "explanation": "Phosphate is often the limiting nutrient, so excess phosphate fuels algal blooms and eutrophication.",
+     "confidence": "high"
+    },
+    {
+     "id": "q6",
+     "num": "6",
+     "type": "multi",
+     "prompt": "Which of the following two tend to happen as a population approaches its carrying capacity?",
+     "points": 1,
+     "topic": "e",
+     "answerSource": "claude",
+     "choices": [
+      "Increased competition for food",
+      "Decreased competition for shelter",
+      "Decreased competition for mating sites",
+      "Increased competition for light",
+      "All of the above"
+     ],
+     "answers": [
+      0,
+      3
+     ],
+     "explanation": "Near carrying capacity resources become scarce, so competition for all resources, such as food and light, increases, never decreases.",
+     "confidence": "high"
+    },
+    {
+     "id": "q7",
+     "num": "7",
+     "type": "mc",
+     "prompt": "Coral bleaching is caused directly by:",
+     "points": 1,
+     "topic": "g",
+     "answerSource": "claude",
+     "choices": [
+      "Global warming.",
+      "The greenhouse effect.",
+      "Coral losing their symbiotic algae.",
+      "Coral living in older water.",
+      "Tourists pouring bleach on the coral."
+     ],
+     "answer": 2,
+     "explanation": "Bleaching is the loss of zooxanthellae, which exposes the white skeleton. Warming is an indirect cause that triggers the expulsion.",
+     "confidence": "high"
+    },
+    {
+     "id": "q8",
+     "num": "8",
+     "type": "multi",
+     "prompt": "Which of the following three are adaptations seen in estuarine species?",
+     "points": 1,
+     "topic": "a",
+     "answerSource": "claude",
+     "choices": [
+      "Increasing respiratory water flow",
+      "Digging burrows",
+      "Increased metabolic efficiency",
+      "Shutting up shells",
+      "None of the above"
+     ],
+     "answers": [
+      0,
+      1,
+      3
+     ],
+     "explanation": "Estuarine animals cope with changing salinity and low oxygen by burrowing, closing their shells and increasing respiratory water flow (pumping more water over gills). \"Increased metabolic efficiency\" is vague and not a standard listed adaptation.",
+     "confidence": "low"
+    },
+    {
+     "id": "q9",
+     "num": "9",
+     "type": "mc",
+     "prompt": "What are the three major ocean basins where most of the world's coral reefs are found?",
+     "points": 1,
+     "topic": "g",
+     "answerSource": "claude",
+     "choices": [
+      "Atlantic, Southern, Pacific",
+      "Indian, Pacific, Atlantic",
+      "Southern, Atlantic, Indian",
+      "Pacific, Arctic, Atlantic",
+      "None of the above"
+     ],
+     "answer": 1,
+     "explanation": "Reef-building corals need warm tropical water, found in the Indian, Pacific and Atlantic (Caribbean) oceans, not the polar Southern or Arctic oceans.",
+     "confidence": "high"
+    },
+    {
+     "id": "q10",
+     "num": "10",
+     "type": "mc",
+     "prompt": "To which of the following do corals belong?",
+     "points": 1,
+     "topic": "h",
+     "answerSource": "claude",
+     "choices": [
+      "Echinodermata",
+      "Ctenophora",
+      "Hemichordata",
+      "Cnidaria",
+      "All of the above"
+     ],
+     "answer": 3,
+     "explanation": "Corals are cnidarians (class Anthozoa), like sea anemones and jellyfish, with stinging cells (nematocysts).",
+     "confidence": "high"
+    },
+    {
+     "id": "q11",
+     "num": "11",
+     "type": "mc",
+     "prompt": "Ahermatypic corals typically:",
+     "points": 1,
+     "topic": "g",
+     "answerSource": "claude",
+     "choices": [
+      "Have a symbiotic relationship with zooxanthellae",
+      "Form small colonies",
+      "Build reefs",
+      "Reproduce sexually",
+      "All of the above"
+     ],
+     "answer": 1,
+     "explanation": "Ahermatypic corals are non-reef-building, usually lack zooxanthellae, and are solitary or form small colonies.",
+     "confidence": "medium"
+    },
+    {
+     "id": "q12",
+     "num": "12",
+     "type": "mc",
+     "prompt": "Which of the following are correct?",
+     "points": 1,
+     "topic": "j",
+     "answerSource": "claude",
+     "choices": [
+      "Water density is controlled more by temperature than salinity",
+      "Water density is controlled more by salinity than temperature",
+      "Water density is equally controlled by temperature and salinity",
+      "Water density is not affected by temperature and salinity",
+      "Water density is always constant"
+     ],
+     "answer": 0,
+     "explanation": "In most of the open ocean, temperature changes cause larger density differences than the relatively small salinity variations, so temperature is the main control (salinity dominates only in places like polar or estuarine waters).",
+     "confidence": "medium"
+    },
+    {
+     "id": "q13",
+     "num": "13",
+     "type": "multi",
+     "prompt": "Temperature affects which three of the following?",
+     "points": 1,
+     "topic": "i",
+     "answerSource": "claude",
+     "choices": [
+      "Phosphate levels",
+      "Dissolved oxygen levels",
+      "The rate of photosynthesis by aquatic plants",
+      "The sensitivity of organisms to toxic wastes, parasites and diseases",
+      "The salinity of an aquatic environment"
+     ],
+     "answers": [
+      1,
+      2,
+      3
+     ],
+     "explanation": "Warmer water holds less oxygen, speeds photosynthesis and metabolism, and makes organisms more sensitive to toxins, parasites and disease.",
+     "confidence": "high"
+    },
+    {
+     "id": "q14",
+     "num": "14",
+     "type": "mc",
+     "prompt": "Unpolluted waters usually have a nitrate level below what ppm?",
+     "points": 1,
+     "topic": "i",
+     "answerSource": "claude",
+     "choices": [
+      "4 ppm",
+      "3 ppm",
+      "2 ppm",
+      "1 ppm",
+      "All of the above"
+     ],
+     "answer": 3,
+     "explanation": "Unpolluted natural waters generally have nitrate(-nitrogen) levels below 1 ppm; higher levels suggest fertilizer, sewage or other pollution.",
+     "confidence": "medium"
+    },
+    {
+     "id": "q15",
+     "num": "15",
+     "type": "multi",
+     "prompt": "Nitrogen occurs in water in which three of the following forms?",
+     "points": 1,
+     "topic": "b",
+     "answerSource": "claude",
+     "choices": [
+      "Nitrate (NO₃⁻)",
+      "Nitrite (NO₂⁻)",
+      "Ammonia (NH₃)",
+      "Ammonium (NH₄⁺)",
+      "Dinitrogen (N₂)"
+     ],
+     "answers": [
+      0,
+      1,
+      2
+     ],
+     "explanation": "Water-quality references list nitrogen in water as nitrate, nitrite and ammonia (ammonium is ammonia's ionized form, and dissolved N₂ isn't usually counted as a nutrient form).",
+     "confidence": "low"
+    },
+    {
+     "id": "q16",
+     "num": "16",
+     "type": "mc",
+     "prompt": "Turbid water may be the result of what factors?",
+     "points": 1,
+     "topic": "i",
+     "answerSource": "claude",
+     "choices": [
+      "Soil erosion",
+      "Urban run-off",
+      "Algal blooms",
+      "Bottom sediment disturbances which can be caused by boat traffic and abundant bottom feeders",
+      "All of the above"
+     ],
+     "answer": 4,
+     "explanation": "All of these add suspended particles (sediment or algae) that make water cloudy.",
+     "confidence": "high"
+    }
+   ]
+  },
+  {
+   "title": "True or False",
+   "questions": [
+    {
+     "id": "q17",
+     "num": "17",
+     "type": "mc",
+     "prompt": "True or false: Lotic ecosystems are mainly flowing water.",
+     "points": 1,
+     "topic": "a",
+     "answerSource": "claude",
+     "choices": [
+      "True",
+      "False"
+     ],
+     "answer": 0,
+     "explanation": "Lotic = flowing water (rivers, streams); lentic = still water (lakes, ponds).",
+     "confidence": "high"
+    },
+    {
+     "id": "q18",
+     "num": "18",
+     "type": "mc",
+     "prompt": "True or false: Although untreated wastewater contains many billions of bacteria per gallon, most of these are not harmful to humans and some are even helpful in wastewater treatment.",
+     "points": 1,
+     "topic": "d",
+     "answerSource": "claude",
+     "choices": [
+      "True",
+      "False"
+     ],
+     "answer": 0,
+     "explanation": "Most wastewater bacteria are harmless, and many are used in secondary (biological) treatment to break down organic matter.",
+     "confidence": "high"
+    },
+    {
+     "id": "q19",
+     "num": "19",
+     "type": "mc",
+     "prompt": "True or false: Both nutrient cycles and energy flow are cyclic processes.",
+     "points": 1,
+     "topic": "e",
+     "answerSource": "claude",
+     "choices": [
+      "True",
+      "False"
+     ],
+     "answer": 1,
+     "explanation": "Nutrients cycle, but energy flows one way through ecosystems and is lost as heat.",
+     "confidence": "high"
+    },
+    {
+     "id": "q20",
+     "num": "20",
+     "type": "mc",
+     "prompt": "True or false: The total solids in wastewater are a combination of fixed solids and settleable solids.",
+     "points": 1,
+     "topic": "i",
+     "answerSource": "claude",
+     "choices": [
+      "True",
+      "False"
+     ],
+     "answer": 1,
+     "explanation": "Total solids = total dissolved solids + total suspended solids (or fixed + volatile solids); settleable solids are only part of the suspended solids.",
+     "confidence": "medium"
+    },
+    {
+     "id": "q21",
+     "num": "21",
+     "type": "mc",
+     "prompt": "True or false: Two types of autotrophs are photoautotrophs and bioautotrophs.",
+     "points": 1,
+     "topic": "e",
+     "answerSource": "claude",
+     "choices": [
+      "True",
+      "False"
+     ],
+     "answer": 1,
+     "explanation": "The two types are photoautotrophs and chemoautotrophs; \"bioautotroph\" isn't a real category.",
+     "confidence": "high"
+    },
+    {
+     "id": "q22",
+     "num": "22",
+     "type": "mc",
+     "prompt": "True or false: Excessive plant and algae growth create water quality problems.",
+     "points": 1,
+     "topic": "f",
+     "answerSource": "claude",
+     "choices": [
+      "True",
+      "False"
+     ],
+     "answer": 0,
+     "explanation": "Excess growth leads to eutrophication: decay depletes oxygen, and blooms can be toxic and block light.",
+     "confidence": "high"
+    },
+    {
+     "id": "q23",
+     "num": "23",
+     "type": "mc",
+     "prompt": "True or false: Thermal pollution, the discharge of heated water from industrial operations, for example, can cause temperature changes that threaten the balance of aquatic systems.",
+     "points": 1,
+     "topic": "f",
+     "answerSource": "claude",
+     "choices": [
+      "True",
+      "False"
+     ],
+     "answer": 0,
+     "explanation": "Heated discharges lower dissolved oxygen and stress organisms adapted to normal temperatures.",
+     "confidence": "high"
+    }
+   ]
+  },
+  {
+   "title": "Matching",
+   "questions": [
+    {
+     "id": "q24",
+     "num": "24",
+     "type": "mc",
+     "prompt": "Match the term to its description (nutrients): Decomposition",
+     "points": 1,
+     "topic": "b",
+     "answerSource": "claude",
+     "choices": [
+      "The quantity of nutrients entering an ecosystem in a given period of time.",
+      "The transfer of specific nutrient species from sediments to the overlying water (or from water to the sediments).",
+      "Releases carbon dioxide in the atmosphere from \"once living\" organisms.",
+      "Plants taking up nitrates in the soil and using it as a nutrient to build plant proteins.",
+      "Process of carbon dioxide gas moving from air to water, or from water back to the air."
+     ],
+     "answer": 2,
+     "explanation": "Decomposers break down dead organisms, releasing their carbon as CO₂.",
+     "confidence": "high"
+    },
+    {
+     "id": "q25",
+     "num": "25",
+     "type": "mc",
+     "prompt": "Match the term to its description (nutrients): Nutrient Flux",
+     "points": 1,
+     "topic": "b",
+     "answerSource": "claude",
+     "choices": [
+      "The quantity of nutrients entering an ecosystem in a given period of time.",
+      "The transfer of specific nutrient species from sediments to the overlying water (or from water to the sediments).",
+      "Releases carbon dioxide in the atmosphere from \"once living\" organisms.",
+      "Plants taking up nitrates in the soil and using it as a nutrient to build plant proteins.",
+      "Process of carbon dioxide gas moving from air to water, or from water back to the air."
+     ],
+     "answer": 1,
+     "explanation": "A flux is a rate of transfer between compartments, here between sediment and water.",
+     "confidence": "medium"
+    },
+    {
+     "id": "q26",
+     "num": "26",
+     "type": "mc",
+     "prompt": "Match the term to its description (nutrients): Diffusion",
+     "points": 1,
+     "topic": "b",
+     "answerSource": "claude",
+     "choices": [
+      "The quantity of nutrients entering an ecosystem in a given period of time.",
+      "The transfer of specific nutrient species from sediments to the overlying water (or from water to the sediments).",
+      "Releases carbon dioxide in the atmosphere from \"once living\" organisms.",
+      "Plants taking up nitrates in the soil and using it as a nutrient to build plant proteins.",
+      "Process of carbon dioxide gas moving from air to water, or from water back to the air."
+     ],
+     "answer": 4,
+     "explanation": "CO₂ diffuses across the air-water boundary in either direction, from higher to lower concentration.",
+     "confidence": "high"
+    },
+    {
+     "id": "q27",
+     "num": "27",
+     "type": "mc",
+     "prompt": "Match the term to its description (nutrients): Assimilation",
+     "points": 1,
+     "topic": "b",
+     "answerSource": "claude",
+     "choices": [
+      "The quantity of nutrients entering an ecosystem in a given period of time.",
+      "The transfer of specific nutrient species from sediments to the overlying water (or from water to the sediments).",
+      "Releases carbon dioxide in the atmosphere from \"once living\" organisms.",
+      "Plants taking up nitrates in the soil and using it as a nutrient to build plant proteins.",
+      "Process of carbon dioxide gas moving from air to water, or from water back to the air."
+     ],
+     "answer": 3,
+     "explanation": "Assimilation is plants incorporating nitrate (or ammonium) into their own proteins.",
+     "confidence": "high"
+    },
+    {
+     "id": "q28",
+     "num": "28",
+     "type": "mc",
+     "prompt": "Match the term to its description (nutrients): Nutrient Loading",
+     "points": 1,
+     "topic": "b",
+     "answerSource": "claude",
+     "choices": [
+      "The quantity of nutrients entering an ecosystem in a given period of time.",
+      "The transfer of specific nutrient species from sediments to the overlying water (or from water to the sediments).",
+      "Releases carbon dioxide in the atmosphere from \"once living\" organisms.",
+      "Plants taking up nitrates in the soil and using it as a nutrient to build plant proteins.",
+      "Process of carbon dioxide gas moving from air to water, or from water back to the air."
+     ],
+     "answer": 0,
+     "explanation": "Loading is the amount of nutrients entering a system per unit time.",
+     "confidence": "high"
+    },
+    {
+     "id": "q29",
+     "num": "29",
+     "type": "mc",
+     "prompt": "Match the term to its description (relationship interactions): Parasitism",
+     "points": 1,
+     "topic": "e",
+     "answerSource": "claude",
+     "choices": [
+      "One species is killed, and the other benefits.",
+      "Interaction between two different organisms living in close physical association, typically to the advantage of both.",
+      "Both species benefit.",
+      "One species benefits and the other is neutral.",
+      "One species is harmed but not killed, and the other benefits."
+     ],
+     "answer": 4,
+     "explanation": "A parasite benefits while harming, but usually not killing, its host.",
+     "confidence": "high"
+    },
+    {
+     "id": "q30",
+     "num": "30",
+     "type": "mc",
+     "prompt": "Match the term to its description (relationship interactions): Commensalism",
+     "points": 1,
+     "topic": "e",
+     "answerSource": "claude",
+     "choices": [
+      "One species is killed, and the other benefits.",
+      "Interaction between two different organisms living in close physical association, typically to the advantage of both.",
+      "Both species benefit.",
+      "One species benefits and the other is neutral.",
+      "One species is harmed but not killed, and the other benefits."
+     ],
+     "answer": 3,
+     "explanation": "In commensalism one species benefits and the other is unaffected.",
+     "confidence": "high"
+    },
+    {
+     "id": "q31",
+     "num": "31",
+     "type": "mc",
+     "prompt": "Match the term to its description (relationship interactions): Predation",
+     "points": 1,
+     "topic": "e",
+     "answerSource": "claude",
+     "choices": [
+      "One species is killed, and the other benefits.",
+      "Interaction between two different organisms living in close physical association, typically to the advantage of both.",
+      "Both species benefit.",
+      "One species benefits and the other is neutral.",
+      "One species is harmed but not killed, and the other benefits."
+     ],
+     "answer": 0,
+     "explanation": "A predator kills and eats its prey.",
+     "confidence": "high"
+    },
+    {
+     "id": "q32",
+     "num": "32",
+     "type": "mc",
+     "prompt": "Match the term to its description (relationship interactions): Mutualism",
+     "points": 1,
+     "topic": "e",
+     "answerSource": "claude",
+     "choices": [
+      "One species is killed, and the other benefits.",
+      "Interaction between two different organisms living in close physical association, typically to the advantage of both.",
+      "Both species benefit.",
+      "One species benefits and the other is neutral.",
+      "One species is harmed but not killed, and the other benefits."
+     ],
+     "answer": 2,
+     "explanation": "In mutualism both partners benefit.",
+     "confidence": "high"
+    },
+    {
+     "id": "q33",
+     "num": "33",
+     "type": "mc",
+     "prompt": "Match the term to its description (relationship interactions): Symbiosis",
+     "points": 1,
+     "topic": "e",
+     "answerSource": "claude",
+     "choices": [
+      "One species is killed, and the other benefits.",
+      "Interaction between two different organisms living in close physical association, typically to the advantage of both.",
+      "Both species benefit.",
+      "One species benefits and the other is neutral.",
+      "One species is harmed but not killed, and the other benefits."
+     ],
+     "answer": 1,
+     "explanation": "Symbiosis is any close, long-term association between two species; the given definition is the one that's left.",
+     "confidence": "high"
+    },
+    {
+     "id": "q34",
+     "num": "34",
+     "type": "mc",
+     "prompt": "Match the ocean zone to its description: Abyssopelagic",
+     "points": 1,
+     "topic": "a",
+     "answerSource": "claude",
+     "choices": [
+      "The illuminated zone at the surface of the sea where there is enough light for photosynthesis. Nearly all primary production in the ocean occurs here.",
+      "Comprises the water column that is near to (and is significantly affected by) the seabed and the benthos. Just above the benthic zone and forms a layer of the larger profundal zone.",
+      "1000-4000 meters down. Pitch black, no plant life. Most animals here survive by consuming the detritus falling from the zones above.",
+      "4000 meters to the ocean floor. Very few creatures live in the cold temperatures, high pressures and complete darkness of this depth.",
+      "Waters below 6000 meters, often including trenches and hydrothermal vents."
+     ],
+     "answer": 3,
+     "explanation": "The abyssopelagic zone runs from 4,000 m to the abyssal floor (about 6,000 m).",
+     "confidence": "high"
+    },
+    {
+     "id": "q35",
+     "num": "35",
+     "type": "mc",
+     "prompt": "Match the ocean zone to its description: Bathypelagic",
+     "points": 1,
+     "topic": "a",
+     "answerSource": "claude",
+     "choices": [
+      "The illuminated zone at the surface of the sea where there is enough light for photosynthesis. Nearly all primary production in the ocean occurs here.",
+      "Comprises the water column that is near to (and is significantly affected by) the seabed and the benthos. Just above the benthic zone and forms a layer of the larger profundal zone.",
+      "1000-4000 meters down. Pitch black, no plant life. Most animals here survive by consuming the detritus falling from the zones above.",
+      "4000 meters to the ocean floor. Very few creatures live in the cold temperatures, high pressures and complete darkness of this depth.",
+      "Waters below 6000 meters, often including trenches and hydrothermal vents."
+     ],
+     "answer": 2,
+     "explanation": "The bathypelagic (midnight) zone is 1,000-4,000 m, completely dark.",
+     "confidence": "high"
+    },
+    {
+     "id": "q36",
+     "num": "36",
+     "type": "mc",
+     "prompt": "Match the ocean zone to its description: Demersal",
+     "points": 1,
+     "topic": "a",
+     "answerSource": "claude",
+     "choices": [
+      "The illuminated zone at the surface of the sea where there is enough light for photosynthesis. Nearly all primary production in the ocean occurs here.",
+      "Comprises the water column that is near to (and is significantly affected by) the seabed and the benthos. Just above the benthic zone and forms a layer of the larger profundal zone.",
+      "1000-4000 meters down. Pitch black, no plant life. Most animals here survive by consuming the detritus falling from the zones above.",
+      "4000 meters to the ocean floor. Very few creatures live in the cold temperatures, high pressures and complete darkness of this depth.",
+      "Waters below 6000 meters, often including trenches and hydrothermal vents."
+     ],
+     "answer": 1,
+     "explanation": "The demersal zone is the water just above the sea floor, affected by the bottom.",
+     "confidence": "high"
+    },
+    {
+     "id": "q37",
+     "num": "37",
+     "type": "mc",
+     "prompt": "Match the ocean zone to its description: Epipelagic",
+     "points": 1,
+     "topic": "a",
+     "answerSource": "claude",
+     "choices": [
+      "The illuminated zone at the surface of the sea where there is enough light for photosynthesis. Nearly all primary production in the ocean occurs here.",
+      "Comprises the water column that is near to (and is significantly affected by) the seabed and the benthos. Just above the benthic zone and forms a layer of the larger profundal zone.",
+      "1000-4000 meters down. Pitch black, no plant life. Most animals here survive by consuming the detritus falling from the zones above.",
+      "4000 meters to the ocean floor. Very few creatures live in the cold temperatures, high pressures and complete darkness of this depth.",
+      "Waters below 6000 meters, often including trenches and hydrothermal vents."
+     ],
+     "answer": 0,
+     "explanation": "The epipelagic (sunlight) zone is the top ~200 m where photosynthesis happens.",
+     "confidence": "high"
+    },
+    {
+     "id": "q38",
+     "num": "38",
+     "type": "mc",
+     "prompt": "Match the ocean zone to its description: Hadopelagic",
+     "points": 1,
+     "topic": "a",
+     "answerSource": "claude",
+     "choices": [
+      "The illuminated zone at the surface of the sea where there is enough light for photosynthesis. Nearly all primary production in the ocean occurs here.",
+      "Comprises the water column that is near to (and is significantly affected by) the seabed and the benthos. Just above the benthic zone and forms a layer of the larger profundal zone.",
+      "1000-4000 meters down. Pitch black, no plant life. Most animals here survive by consuming the detritus falling from the zones above.",
+      "4000 meters to the ocean floor. Very few creatures live in the cold temperatures, high pressures and complete darkness of this depth.",
+      "Waters below 6000 meters, often including trenches and hydrothermal vents."
+     ],
+     "answer": 4,
+     "explanation": "The hadopelagic zone is the water in the deep trenches below about 6,000 m.",
+     "confidence": "high"
+    }
+   ]
+  },
+  {
+   "title": "Image Identification",
+   "questions": [
+    {
+     "id": "q39a",
+     "num": "39a",
+     "type": "short",
+     "prompt": "Name species A.",
+     "points": 1,
+     "topic": "h",
+     "answerSource": "claude",
+     "accept": [
+      "sweetlips",
+      "ribbon sweetlips",
+      "oriental sweetlips",
+      "sweetlip",
+      "grunt"
+     ],
+     "explanation": "The yellow body with dark lengthwise stripes and thick lips identifies a sweetlips (ribbon/oriental sweetlips, family Haemulidae).",
+     "confidence": "medium",
+     "figures": [
+      {
+       "page": 7,
+       "imgs": [
+        "p7i1"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "q39b",
+     "num": "39b",
+     "type": "short",
+     "prompt": "Species A: During what time of the day are they the most active predators?",
+     "points": 1,
+     "topic": "h",
+     "answerSource": "claude",
+     "accept": [
+      "night",
+      "at night",
+      "nighttime",
+      "nocturnal",
+      "dusk"
+     ],
+     "explanation": "Sweetlips shelter under ledges by day and come out to feed on invertebrates at night.",
+     "confidence": "high",
+     "figures": [
+      {
+       "page": 7,
+       "imgs": [
+        "p7i1"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "q40a",
+     "num": "40a",
+     "type": "short",
+     "prompt": "Name species B.",
+     "points": 1,
+     "topic": "h",
+     "answerSource": "claude",
+     "accept": [
+      "pencil urchin",
+      "slate pencil urchin",
+      "red pencil urchin",
+      "pencil sea urchin"
+     ],
+     "explanation": "The thick, blunt, red pencil-like spines identify a slate pencil urchin (Heterocentrotus).",
+     "confidence": "high",
+     "figures": [
+      {
+       "page": 7,
+       "imgs": [
+        "p7i2"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "q40b",
+     "num": "40b",
+     "type": "free",
+     "prompt": "Species B: How do corals benefit from this species?",
+     "points": 1,
+     "topic": "h",
+     "answerSource": "claude",
+     "rubric": [
+      {
+       "text": "It grazes on algae, keeping algae from overgrowing and smothering coral (freeing space for coral larvae to settle)",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Pencil urchins graze algae; by keeping algae in check they prevent it from overgrowing and outcompeting the coral.",
+     "explanation": "Pencil urchins graze algae; by keeping algae in check they prevent it from overgrowing and outcompeting the coral.",
+     "confidence": "medium",
+     "figures": [
+      {
+       "page": 7,
+       "imgs": [
+        "p7i2"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "q41a",
+     "num": "41a",
+     "type": "short",
+     "prompt": "Name species C.",
+     "points": 1,
+     "topic": "h",
+     "answerSource": "claude",
+     "accept": [
+      "butterflyfish",
+      "butterfly fish",
+      "copperband butterflyfish",
+      "copperband butterfly fish"
+     ],
+     "explanation": "The flat disc-shaped body, long snout and orange-and-white bands identify a copperband butterflyfish.",
+     "confidence": "high",
+     "figures": [
+      {
+       "page": 7,
+       "imgs": [
+        "p7i3"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "q41b",
+     "num": "41b",
+     "type": "free",
+     "prompt": "Species C: Name the diet of this species.",
+     "points": 1,
+     "topic": "h",
+     "answerSource": "claude",
+     "rubric": [
+      {
+       "text": "Coral polyps and small invertebrates (e.g. tube worms, small crustaceans)",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Butterflyfish feed mainly on coral polyps and small invertebrates; the copperband uses its long snout to pick tube worms and small crustaceans from crevices.",
+     "explanation": "Butterflyfish feed mainly on coral polyps and small invertebrates; the copperband uses its long snout to pick tube worms and small crustaceans from crevices.",
+     "confidence": "medium",
+     "figures": [
+      {
+       "page": 7,
+       "imgs": [
+        "p7i3"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "q42a",
+     "num": "42a",
+     "type": "short",
+     "prompt": "Name species D.",
+     "points": 1,
+     "topic": "h",
+     "answerSource": "claude",
+     "accept": [
+      "barramundi cod",
+      "humpback grouper",
+      "panther grouper",
+      "grouper",
+      "high-finned grouper"
+     ],
+     "explanation": "The pale body with round black spots, small head and humped back identify the barramundi cod (humpback grouper, Cromileptes altivelis).",
+     "confidence": "medium",
+     "figures": [
+      {
+       "page": 7,
+       "imgs": [
+        "p7i4"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "q42b",
+     "num": "42b",
+     "type": "free",
+     "prompt": "Species D: What happens if a male dies in a group?",
+     "points": 1,
+     "topic": "h",
+     "answerSource": "claude",
+     "rubric": [
+      {
+       "text": "The largest/dominant female changes sex to become the male (they are protogynous hermaphrodites)",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Groupers are protogynous hermaphrodites: they start as females, and if the male dies the dominant female changes sex to replace him.",
+     "explanation": "Groupers are protogynous hermaphrodites: they start as females, and if the male dies the dominant female changes sex to replace him.",
+     "confidence": "medium",
+     "figures": [
+      {
+       "page": 7,
+       "imgs": [
+        "p7i4"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "q43a",
+     "num": "43a",
+     "type": "short",
+     "prompt": "Name species E.",
+     "points": 1,
+     "topic": "h",
+     "answerSource": "claude",
+     "accept": [
+      "parrotfish",
+      "parrot fish",
+      "parrotfishes"
+     ],
+     "explanation": "The beak-like fused teeth and bright blue-green color identify a parrotfish.",
+     "confidence": "high",
+     "figures": [
+      {
+       "page": 7,
+       "imgs": [
+        "p7i5"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "q43b",
+     "num": "43b",
+     "type": "free",
+     "prompt": "Species E: Describe how this organism contributes to bioerosion and the consequences.",
+     "points": 1.0,
+     "topic": "h",
+     "answerSource": "claude",
+     "rubric": [
+      {
+       "text": "It bites/scrapes coral and rock with its beak to eat algae, grinding up the carbonate",
+       "pts": 0.5
+      },
+      {
+       "text": "It excretes the ground material as sand: this erodes reef structure but produces much of the sand on reefs and beaches (and grazing keeps algae down)",
+       "pts": 0.5
+      }
+     ],
+     "modelAnswer": "Parrotfish scrape and bite algae off coral and rock with their beaks, ingesting the calcium carbonate and grinding it up. They excrete it as fine sand, eroding the reef framework but producing much of the white sand on tropical beaches.",
+     "explanation": "Parrotfish scrape and bite algae off coral and rock with their beaks, ingesting the calcium carbonate and grinding it up. They excrete it as fine sand, eroding the reef framework but producing much of the white sand on tropical beaches.",
+     "confidence": "high",
+     "figures": [
+      {
+       "page": 7,
+       "imgs": [
+        "p7i5"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "q44a",
+     "num": "44a",
+     "type": "short",
+     "prompt": "Name species F.",
+     "points": 1,
+     "topic": "h",
+     "answerSource": "claude",
+     "accept": [
+      "humphead wrasse",
+      "napoleon wrasse",
+      "maori wrasse",
+      "napoleonfish",
+      "humphead maori wrasse",
+      "wrasse"
+     ],
+     "explanation": "The very large body, thick lips and hump on the forehead identify the humphead (Napoleon/Maori) wrasse.",
+     "confidence": "high",
+     "figures": [
+      {
+       "page": 7,
+       "imgs": [
+        "p7i6"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "q44b",
+     "num": "44b",
+     "type": "free",
+     "prompt": "Species F: What adaptation do these fish have that allows them to consume hard-shelled species?",
+     "points": 1,
+     "topic": "h",
+     "answerSource": "claude",
+     "rubric": [
+      {
+       "text": "Powerful jaws with strong (pharyngeal) crushing teeth and thick lips to crush shells",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Humphead wrasses have strong jaws and pharyngeal teeth in the throat that crush the shells of molluscs, crustaceans and sea urchins (thick lips also protect against spines).",
+     "explanation": "Humphead wrasses have strong jaws and pharyngeal teeth in the throat that crush the shells of molluscs, crustaceans and sea urchins (thick lips also protect against spines).",
+     "confidence": "medium",
+     "figures": [
+      {
+       "page": 7,
+       "imgs": [
+        "p7i6"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "q45a",
+     "num": "45a",
+     "type": "short",
+     "prompt": "Name species G.",
+     "points": 1,
+     "topic": "h",
+     "answerSource": "claude",
+     "accept": [
+      "crown of thorns starfish",
+      "crown-of-thorns starfish",
+      "crown of thorns",
+      "COTS",
+      "crown of thorns sea star"
+     ],
+     "explanation": "The many arms covered in long venomous spines identify a crown of thorns starfish.",
+     "confidence": "high",
+     "figures": [
+      {
+       "page": 7,
+       "imgs": [
+        "p7i7"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "q45b",
+     "num": "45b",
+     "type": "free",
+     "prompt": "Species G: Name the effect of these species in coral reefs.",
+     "points": 1,
+     "topic": "h",
+     "answerSource": "claude",
+     "rubric": [
+      {
+       "text": "They eat coral polyps; outbreaks can kill large areas of coral (major cause of coral loss)",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Crown of thorns starfish eat coral polyps; population outbreaks can strip large areas of reef of living coral.",
+     "explanation": "Crown of thorns starfish eat coral polyps; population outbreaks can strip large areas of reef of living coral.",
+     "confidence": "high",
+     "figures": [
+      {
+       "page": 7,
+       "imgs": [
+        "p7i7"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "q46a",
+     "num": "46a",
+     "type": "short",
+     "prompt": "Name species H.",
+     "points": 1,
+     "topic": "h",
+     "answerSource": "claude",
+     "accept": [
+      "snapper",
+      "red snapper",
+      "snappers"
+     ],
+     "explanation": "The red body, pointed head and forked tail look like a snapper (family Lutjanidae), one of the Reef Check indicator fish.",
+     "confidence": "low",
+     "figures": [
+      {
+       "page": 7,
+       "imgs": [
+        "p7i8"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "q46b",
+     "num": "46b",
+     "type": "free",
+     "prompt": "Species H: Why is this organism a reef health indicator?",
+     "points": 1,
+     "topic": "h",
+     "answerSource": "claude",
+     "rubric": [
+      {
+       "text": "It is a heavily fished food fish, so its abundance shows how much fishing pressure (overfishing) the reef is under",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Snappers are a prized food fish, so their abundance indicates fishing pressure; low numbers suggest overfishing.",
+     "explanation": "Snappers are a prized food fish, so their abundance indicates fishing pressure; low numbers suggest overfishing.",
+     "confidence": "medium",
+     "figures": [
+      {
+       "page": 7,
+       "imgs": [
+        "p7i8"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "q47",
+     "num": "47",
+     "type": "free",
+     "prompt": "Which of the species above (A-H), if any, are indicators of overfishing?",
+     "points": 1,
+     "topic": "h",
+     "answerSource": "claude",
+     "rubric": [
+      {
+       "text": "A sweetlips, D barramundi cod/grouper, F humphead wrasse, H snapper (E parrotfish also counts as a Reef Check fishing indicator)",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "A (sweetlips), D (barramundi cod), F (humphead wrasse), H (snapper), and E (parrotfish).",
+     "explanation": "Reef Check uses large food fish (sweetlips, snapper, grouper/barramundi cod, humphead wrasse, bumphead parrotfish and other parrotfish) as indicators of fishing pressure.",
+     "confidence": "medium",
+     "figures": [
+      {
+       "page": 7,
+       "box": [
+        0.1,
+        0.09,
+        0.92,
+        0.82
+       ]
+      }
+     ]
+    },
+    {
+     "id": "q48",
+     "num": "48",
+     "type": "free",
+     "prompt": "Which of the species above (A-H), if any, are indicators of aquarium fish collection?",
+     "points": 1,
+     "topic": "h",
+     "answerSource": "claude",
+     "rubric": [
+      {
+       "text": "C butterflyfish (B pencil urchin is an indicator of curio collection)",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "C (butterflyfish). (B, the pencil urchin, indicates collection for the curio trade.)",
+     "explanation": "Butterflyfish are collected for the aquarium trade, so Reef Check uses them as an aquarium collection indicator; pencil urchins are counted as curio collection indicators.",
+     "confidence": "medium",
+     "figures": [
+      {
+       "page": 7,
+       "box": [
+        0.1,
+        0.09,
+        0.92,
+        0.82
+       ]
+      }
+     ]
+    },
+    {
+     "id": "q49",
+     "num": "49",
+     "type": "free",
+     "prompt": "Which of the species above (A-H), if any, are indicators of nutrient pollution?",
+     "points": 1,
+     "topic": "h",
+     "answerSource": "claude",
+     "rubric": [
+      {
+       "text": "G crown of thorns starfish (outbreaks are linked to nutrient runoff)",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "G (crown of thorns starfish).",
+     "explanation": "Crown of thorns outbreaks are linked to nutrient runoff, which boosts the plankton their larvae feed on, so high numbers can signal nutrient pollution.",
+     "confidence": "low",
+     "figures": [
+      {
+       "page": 7,
+       "box": [
+        0.1,
+        0.09,
+        0.92,
+        0.82
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Fill in the Blank",
+   "questions": [
+    {
+     "id": "q50",
+     "num": "50",
+     "type": "short",
+     "prompt": "Fill in blank (50).",
+     "points": 1,
+     "topic": "c",
+     "answerSource": "claude",
+     "accept": [
+      "carbonic acid",
+      "H2CO3"
+     ],
+     "explanation": "CO₂ + H₂O → H₂CO₃ (carbonic acid).",
+     "confidence": "high",
+     "context": "Word bank: carbonic acid, carbonate ions, hydrogen ions, bicarbonate, carbon dioxide, carboxylic acid, hydrogen carbonate, calcium carbonate, calcium bicarbonate, hydroxide\n\nOcean acidification occurs when CO₂ dissolves in seawater, it forms (50), which releases (51). These ions then combine with (52) in the water to form (53). Increasing the concentration of (54) in the atmosphere causes absorption in ocean water. Acidification decreases the availability of (55), making it harder for corals and other organisms to form their shells."
+    },
+    {
+     "id": "q51",
+     "num": "51",
+     "type": "short",
+     "prompt": "Fill in blank (51).",
+     "points": 1,
+     "topic": "c",
+     "answerSource": "claude",
+     "accept": [
+      "hydrogen ions",
+      "H+",
+      "hydrogen ion",
+      "protons"
+     ],
+     "explanation": "Carbonic acid dissociates, releasing hydrogen ions (H⁺) and lowering pH.",
+     "confidence": "high",
+     "context": "Word bank: carbonic acid, carbonate ions, hydrogen ions, bicarbonate, carbon dioxide, carboxylic acid, hydrogen carbonate, calcium carbonate, calcium bicarbonate, hydroxide\n\nOcean acidification occurs when CO₂ dissolves in seawater, it forms (50), which releases (51). These ions then combine with (52) in the water to form (53). Increasing the concentration of (54) in the atmosphere causes absorption in ocean water. Acidification decreases the availability of (55), making it harder for corals and other organisms to form their shells."
+    },
+    {
+     "id": "q52",
+     "num": "52",
+     "type": "short",
+     "prompt": "Fill in blank (52).",
+     "points": 1,
+     "topic": "c",
+     "answerSource": "claude",
+     "accept": [
+      "carbonate ions",
+      "carbonate",
+      "CO3 2-"
+     ],
+     "explanation": "The H⁺ ions combine with carbonate ions (CO₃²⁻) already in seawater.",
+     "confidence": "high",
+     "context": "Word bank: carbonic acid, carbonate ions, hydrogen ions, bicarbonate, carbon dioxide, carboxylic acid, hydrogen carbonate, calcium carbonate, calcium bicarbonate, hydroxide\n\nOcean acidification occurs when CO₂ dissolves in seawater, it forms (50), which releases (51). These ions then combine with (52) in the water to form (53). Increasing the concentration of (54) in the atmosphere causes absorption in ocean water. Acidification decreases the availability of (55), making it harder for corals and other organisms to form their shells."
+    },
+    {
+     "id": "q53",
+     "num": "53",
+     "type": "short",
+     "prompt": "Fill in blank (53).",
+     "points": 1,
+     "topic": "c",
+     "answerSource": "claude",
+     "accept": [
+      "bicarbonate",
+      "hydrogen carbonate",
+      "bicarbonate ions",
+      "HCO3-"
+     ],
+     "explanation": "H⁺ + CO₃²⁻ → HCO₃⁻ (bicarbonate, also called hydrogen carbonate; both are in the word bank).",
+     "confidence": "high",
+     "context": "Word bank: carbonic acid, carbonate ions, hydrogen ions, bicarbonate, carbon dioxide, carboxylic acid, hydrogen carbonate, calcium carbonate, calcium bicarbonate, hydroxide\n\nOcean acidification occurs when CO₂ dissolves in seawater, it forms (50), which releases (51). These ions then combine with (52) in the water to form (53). Increasing the concentration of (54) in the atmosphere causes absorption in ocean water. Acidification decreases the availability of (55), making it harder for corals and other organisms to form their shells."
+    },
+    {
+     "id": "q54",
+     "num": "54",
+     "type": "short",
+     "prompt": "Fill in blank (54).",
+     "points": 1,
+     "topic": "c",
+     "answerSource": "claude",
+     "accept": [
+      "carbon dioxide",
+      "CO2"
+     ],
+     "explanation": "More atmospheric CO₂ means more CO₂ dissolves into the ocean.",
+     "confidence": "high",
+     "context": "Word bank: carbonic acid, carbonate ions, hydrogen ions, bicarbonate, carbon dioxide, carboxylic acid, hydrogen carbonate, calcium carbonate, calcium bicarbonate, hydroxide\n\nOcean acidification occurs when CO₂ dissolves in seawater, it forms (50), which releases (51). These ions then combine with (52) in the water to form (53). Increasing the concentration of (54) in the atmosphere causes absorption in ocean water. Acidification decreases the availability of (55), making it harder for corals and other organisms to form their shells."
+    },
+    {
+     "id": "q55",
+     "num": "55",
+     "type": "short",
+     "prompt": "Fill in blank (55).",
+     "points": 1,
+     "topic": "c",
+     "answerSource": "claude",
+     "accept": [
+      "carbonate ions",
+      "carbonate",
+      "CO3 2-",
+      "calcium carbonate"
+     ],
+     "explanation": "Because H⁺ ties up carbonate ions, fewer are available for organisms to build CaCO₃ shells and skeletons.",
+     "confidence": "medium",
+     "context": "Word bank: carbonic acid, carbonate ions, hydrogen ions, bicarbonate, carbon dioxide, carboxylic acid, hydrogen carbonate, calcium carbonate, calcium bicarbonate, hydroxide\n\nOcean acidification occurs when CO₂ dissolves in seawater, it forms (50), which releases (51). These ions then combine with (52) in the water to form (53). Increasing the concentration of (54) in the atmosphere causes absorption in ocean water. Acidification decreases the availability of (55), making it harder for corals and other organisms to form their shells."
+    },
+    {
+     "id": "q56",
+     "num": "56",
+     "type": "mc",
+     "prompt": "Cause of pollution for: Biodegradable waste",
+     "points": 1,
+     "topic": "f",
+     "answerSource": "claude",
+     "choices": [
+      "Suspended particles",
+      "Increased water temperature",
+      "Humans and animals",
+      "Nitrates and phosphate"
+     ],
+     "answer": 2,
+     "explanation": "Biodegradable waste is organic waste from humans and animals (sewage, manure).",
+     "confidence": "high",
+     "context": "Type of Water Pollution | Cause of Pollution | Effect of Pollution | Source of Pollution\nBiodegradable waste | 56 | 60 | 64\nNutrients | 57 | 61 | 65\nHeat | 58 | 62 | 66\nSedimentation | 59 | 63 | 67"
+    },
+    {
+     "id": "q57",
+     "num": "57",
+     "type": "mc",
+     "prompt": "Cause of pollution for: Nutrients",
+     "points": 1,
+     "topic": "f",
+     "answerSource": "claude",
+     "choices": [
+      "Suspended particles",
+      "Increased water temperature",
+      "Humans and animals",
+      "Nitrates and phosphate"
+     ],
+     "answer": 3,
+     "explanation": "Nutrient pollution is excess nitrates and phosphates.",
+     "confidence": "high",
+     "context": "Type of Water Pollution | Cause of Pollution | Effect of Pollution | Source of Pollution\nBiodegradable waste | 56 | 60 | 64\nNutrients | 57 | 61 | 65\nHeat | 58 | 62 | 66\nSedimentation | 59 | 63 | 67"
+    },
+    {
+     "id": "q58",
+     "num": "58",
+     "type": "mc",
+     "prompt": "Cause of pollution for: Heat",
+     "points": 1,
+     "topic": "f",
+     "answerSource": "claude",
+     "choices": [
+      "Suspended particles",
+      "Increased water temperature",
+      "Humans and animals",
+      "Nitrates and phosphate"
+     ],
+     "answer": 1,
+     "explanation": "Heat pollution raises water temperature.",
+     "confidence": "high",
+     "context": "Type of Water Pollution | Cause of Pollution | Effect of Pollution | Source of Pollution\nBiodegradable waste | 56 | 60 | 64\nNutrients | 57 | 61 | 65\nHeat | 58 | 62 | 66\nSedimentation | 59 | 63 | 67"
+    },
+    {
+     "id": "q59",
+     "num": "59",
+     "type": "mc",
+     "prompt": "Cause of pollution for: Sedimentation",
+     "points": 1,
+     "topic": "f",
+     "answerSource": "claude",
+     "choices": [
+      "Suspended particles",
+      "Increased water temperature",
+      "Humans and animals",
+      "Nitrates and phosphate"
+     ],
+     "answer": 0,
+     "explanation": "Sediment pollution is suspended particles.",
+     "confidence": "high",
+     "context": "Type of Water Pollution | Cause of Pollution | Effect of Pollution | Source of Pollution\nBiodegradable waste | 56 | 60 | 64\nNutrients | 57 | 61 | 65\nHeat | 58 | 62 | 66\nSedimentation | 59 | 63 | 67"
+    },
+    {
+     "id": "q60",
+     "num": "60",
+     "type": "mc",
+     "prompt": "Effect (symptom) of pollution for: Biodegradable waste",
+     "points": 1,
+     "topic": "f",
+     "answerSource": "claude",
+     "choices": [
+      "Decrease in oxygen, death of aquatic life",
+      "Increased temperature and turbidity",
+      "Eutrophication, algae blooms",
+      "Increased bacteria, decreased oxygen, death of aquatic life"
+     ],
+     "answer": 3,
+     "explanation": "Decomposing organic waste feeds bacteria, which use up oxygen and kill aquatic life.",
+     "confidence": "medium",
+     "context": "Type of Water Pollution | Cause of Pollution | Effect of Pollution | Source of Pollution\nBiodegradable waste | 56 | 60 | 64\nNutrients | 57 | 61 | 65\nHeat | 58 | 62 | 66\nSedimentation | 59 | 63 | 67"
+    },
+    {
+     "id": "q61",
+     "num": "61",
+     "type": "mc",
+     "prompt": "Effect (symptom) of pollution for: Nutrients",
+     "points": 1,
+     "topic": "f",
+     "answerSource": "claude",
+     "choices": [
+      "Decrease in oxygen, death of aquatic life",
+      "Increased temperature and turbidity",
+      "Eutrophication, algae blooms",
+      "Increased bacteria, decreased oxygen, death of aquatic life"
+     ],
+     "answer": 2,
+     "explanation": "Excess nutrients cause eutrophication and algal blooms.",
+     "confidence": "medium",
+     "context": "Type of Water Pollution | Cause of Pollution | Effect of Pollution | Source of Pollution\nBiodegradable waste | 56 | 60 | 64\nNutrients | 57 | 61 | 65\nHeat | 58 | 62 | 66\nSedimentation | 59 | 63 | 67"
+    },
+    {
+     "id": "q62",
+     "num": "62",
+     "type": "mc",
+     "prompt": "Effect (symptom) of pollution for: Heat",
+     "points": 1,
+     "topic": "f",
+     "answerSource": "claude",
+     "choices": [
+      "Decrease in oxygen, death of aquatic life",
+      "Increased temperature and turbidity",
+      "Eutrophication, algae blooms",
+      "Increased bacteria, decreased oxygen, death of aquatic life"
+     ],
+     "answer": 0,
+     "explanation": "Warm water holds less oxygen, causing oxygen loss and deaths.",
+     "confidence": "medium",
+     "context": "Type of Water Pollution | Cause of Pollution | Effect of Pollution | Source of Pollution\nBiodegradable waste | 56 | 60 | 64\nNutrients | 57 | 61 | 65\nHeat | 58 | 62 | 66\nSedimentation | 59 | 63 | 67"
+    },
+    {
+     "id": "q63",
+     "num": "63",
+     "type": "mc",
+     "prompt": "Effect (symptom) of pollution for: Sedimentation",
+     "points": 1,
+     "topic": "f",
+     "answerSource": "claude",
+     "choices": [
+      "Decrease in oxygen, death of aquatic life",
+      "Increased temperature and turbidity",
+      "Eutrophication, algae blooms",
+      "Increased bacteria, decreased oxygen, death of aquatic life"
+     ],
+     "answer": 1,
+     "explanation": "Suspended sediment raises turbidity, and the darker particles absorb heat and warm the water.",
+     "confidence": "medium",
+     "context": "Type of Water Pollution | Cause of Pollution | Effect of Pollution | Source of Pollution\nBiodegradable waste | 56 | 60 | 64\nNutrients | 57 | 61 | 65\nHeat | 58 | 62 | 66\nSedimentation | 59 | 63 | 67"
+    },
+    {
+     "id": "q64",
+     "num": "64",
+     "type": "mc",
+     "prompt": "Source of pollution for: Biodegradable waste",
+     "points": 1,
+     "topic": "f",
+     "answerSource": "claude",
+     "choices": [
+      "General runoff, effluent",
+      "Industrial runoff, wastewater treatment",
+      "Construction, farming, city runoff",
+      "Fertilizers"
+     ],
+     "answer": 0,
+     "explanation": "Organic waste comes from general runoff and effluent (sewage discharge).",
+     "confidence": "medium",
+     "context": "Type of Water Pollution | Cause of Pollution | Effect of Pollution | Source of Pollution\nBiodegradable waste | 56 | 60 | 64\nNutrients | 57 | 61 | 65\nHeat | 58 | 62 | 66\nSedimentation | 59 | 63 | 67"
+    },
+    {
+     "id": "q65",
+     "num": "65",
+     "type": "mc",
+     "prompt": "Source of pollution for: Nutrients",
+     "points": 1,
+     "topic": "f",
+     "answerSource": "claude",
+     "choices": [
+      "General runoff, effluent",
+      "Industrial runoff, wastewater treatment",
+      "Construction, farming, city runoff",
+      "Fertilizers"
+     ],
+     "answer": 3,
+     "explanation": "Nutrients come largely from fertilizers.",
+     "confidence": "medium",
+     "context": "Type of Water Pollution | Cause of Pollution | Effect of Pollution | Source of Pollution\nBiodegradable waste | 56 | 60 | 64\nNutrients | 57 | 61 | 65\nHeat | 58 | 62 | 66\nSedimentation | 59 | 63 | 67"
+    },
+    {
+     "id": "q66",
+     "num": "66",
+     "type": "mc",
+     "prompt": "Source of pollution for: Heat",
+     "points": 1,
+     "topic": "f",
+     "answerSource": "claude",
+     "choices": [
+      "General runoff, effluent",
+      "Industrial runoff, wastewater treatment",
+      "Construction, farming, city runoff",
+      "Fertilizers"
+     ],
+     "answer": 1,
+     "explanation": "Heated water comes from industrial discharge (e.g. power plant cooling water) and treatment plant effluent.",
+     "confidence": "medium",
+     "context": "Type of Water Pollution | Cause of Pollution | Effect of Pollution | Source of Pollution\nBiodegradable waste | 56 | 60 | 64\nNutrients | 57 | 61 | 65\nHeat | 58 | 62 | 66\nSedimentation | 59 | 63 | 67"
+    },
+    {
+     "id": "q67",
+     "num": "67",
+     "type": "mc",
+     "prompt": "Source of pollution for: Sedimentation",
+     "points": 1,
+     "topic": "f",
+     "answerSource": "claude",
+     "choices": [
+      "General runoff, effluent",
+      "Industrial runoff, wastewater treatment",
+      "Construction, farming, city runoff",
+      "Fertilizers"
+     ],
+     "answer": 2,
+     "explanation": "Sediment comes from construction, farming and city runoff that erode soil.",
+     "confidence": "medium",
+     "context": "Type of Water Pollution | Cause of Pollution | Effect of Pollution | Source of Pollution\nBiodegradable waste | 56 | 60 | 64\nNutrients | 57 | 61 | 65\nHeat | 58 | 62 | 66\nSedimentation | 59 | 63 | 67"
+    }
+   ]
+  },
+  {
+   "title": "Short Answer",
+   "questions": [
+    {
+     "id": "q68",
+     "num": "68",
+     "type": "free",
+     "prompt": "The accumulation and deposition of what two things creates coral reefs?",
+     "points": 1.0,
+     "topic": "g",
+     "answerSource": "claude",
+     "rubric": [
+      {
+       "text": "Calcium carbonate (limestone) skeletons of coral polyps",
+       "pts": 0.5
+      },
+      {
+       "text": "Calcareous (coralline) algae / other calcium carbonate-secreting organisms (also accept: sediment/shells cemented together)",
+       "pts": 0.5
+      }
+     ],
+     "modelAnswer": "The calcium carbonate skeletons of coral polyps and of calcareous (coralline) algae, which accumulate and cement together over time.",
+     "explanation": "Reefs are built by layer upon layer of calcium carbonate laid down by corals, with coralline algae cementing the framework.",
+     "confidence": "low"
+    },
+    {
+     "id": "q69",
+     "num": "69",
+     "type": "short",
+     "prompt": "The first stage of the coral's life cycle is called the _____, which is free swimming.",
+     "points": 1,
+     "topic": "h",
+     "answerSource": "claude",
+     "accept": [
+      "planula",
+      "planula larva",
+      "planulae",
+      "larva",
+      "larvae"
+     ],
+     "explanation": "Coral larvae are free-swimming planulae that drift before settling.",
+     "confidence": "high"
+    },
+    {
+     "id": "q70",
+     "num": "70",
+     "type": "short",
+     "prompt": "The second stage of the life cycle of coral is the _____, when the coral is sedentary.",
+     "points": 1,
+     "topic": "h",
+     "answerSource": "claude",
+     "accept": [
+      "polyp",
+      "polyps",
+      "coral polyp"
+     ],
+     "explanation": "A planula settles on hard substrate and becomes a sessile polyp.",
+     "confidence": "high"
+    },
+    {
+     "id": "q70a",
+     "num": "70a",
+     "type": "mc",
+     "prompt": "True or false: In the polyp stage, the coral is able to reproduce.",
+     "points": 1,
+     "topic": "h",
+     "answerSource": "claude",
+     "choices": [
+      "True",
+      "False"
+     ],
+     "answer": 0,
+     "explanation": "Polyps reproduce asexually by budding (cloning) and sexually by spawning gametes.",
+     "confidence": "high"
+    },
+    {
+     "id": "q71",
+     "num": "71",
+     "type": "free",
+     "prompt": "Provide the correct order of the following events in sexual reproduction of corals: larvae settlement, spawning, fertilizing, cloning.",
+     "points": 1,
+     "topic": "h",
+     "answerSource": "claude",
+     "rubric": [
+      {
+       "text": "Spawning → fertilizing → larvae settlement → cloning",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Spawning, fertilizing, larvae settlement, cloning.",
+     "explanation": "Corals release gametes (spawning), eggs are fertilized and develop into planula larvae that settle, and the settled polyp then clones itself by budding to build a colony.",
+     "confidence": "high"
+    },
+    {
+     "id": "q72",
+     "num": "72",
+     "type": "free",
+     "prompt": "Name five major requirements for reef formation (1 point each; only the first 5 count).",
+     "points": 5,
+     "topic": "g",
+     "answerSource": "claude",
+     "rubric": [
+      {
+       "text": "Warm water (about 20-28 °C)",
+       "pts": 1
+      },
+      {
+       "text": "Clear, sunlit, shallow water (high light)",
+       "pts": 1
+      },
+      {
+       "text": "Normal marine salinity (~32-42 ppt)",
+       "pts": 1
+      },
+      {
+       "text": "Hard substrate for attachment",
+       "pts": 1
+      },
+      {
+       "text": "Low nutrients / good water circulation (also accept low sediment, clean water)",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Warm water, clear shallow sunlit water, normal ocean salinity, a hard substrate for attachment, and low-nutrient water with good circulation.",
+     "explanation": "Reef corals depend on their photosynthetic zooxanthellae and on calcifying in stable conditions, so they need warm, bright, clear, salty, nutrient-poor water and a hard surface.",
+     "confidence": "high"
+    },
+    {
+     "id": "q73",
+     "num": "73",
+     "type": "free",
+     "prompt": "Name five major coral reef threats (1 point each; only the first 5 count).",
+     "points": 5,
+     "topic": "g",
+     "answerSource": "claude",
+     "rubric": [
+      {
+       "text": "Rising sea temperatures / bleaching (climate change)",
+       "pts": 1
+      },
+      {
+       "text": "Ocean acidification",
+       "pts": 1
+      },
+      {
+       "text": "Pollution / nutrient and sediment runoff",
+       "pts": 1
+      },
+      {
+       "text": "Overfishing and destructive fishing (dynamite, cyanide)",
+       "pts": 1
+      },
+      {
+       "text": "Physical damage (anchors, tourism, coastal development), disease, or crown of thorns outbreaks",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Warming and bleaching, ocean acidification, pollution and runoff (nutrients, sediment), overfishing and destructive fishing, and physical damage from anchors, tourists and coastal development (also disease and crown of thorns outbreaks).",
+     "explanation": "Reefs face both global threats (warming, acidification) and local ones (pollution, overfishing, physical damage).",
+     "confidence": "high"
+    },
+    {
+     "id": "q74",
+     "num": "74",
+     "type": "free",
+     "prompt": "List three examples of biogeochemical cycles (1 point each; only the first 3 count).",
+     "points": 3,
+     "topic": "b",
+     "answerSource": "claude",
+     "rubric": [
+      {
+       "text": "Water (hydrologic) cycle",
+       "pts": 1
+      },
+      {
+       "text": "Carbon cycle",
+       "pts": 1
+      },
+      {
+       "text": "Nitrogen cycle (also accept phosphorus, sulfur, oxygen cycles)",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "The water cycle, carbon cycle and nitrogen cycle (also phosphorus, sulfur, oxygen).",
+     "explanation": "Biogeochemical cycles move elements and water between living things, the atmosphere, water and rocks.",
+     "confidence": "high"
+    },
+    {
+     "id": "q75",
+     "num": "75",
+     "type": "free",
+     "prompt": "List three watershed resource management issues (1 point each; only the first 3 count).",
+     "points": 3,
+     "topic": "f",
+     "answerSource": "claude",
+     "rubric": [
+      {
+       "text": "Nonpoint-source pollution / runoff (agricultural fertilizer, urban stormwater)",
+       "pts": 1
+      },
+      {
+       "text": "Erosion and sedimentation",
+       "pts": 1
+      },
+      {
+       "text": "Water supply / allocation and overuse (also accept: flood control, habitat loss, wetland loss, dams, development/impervious surfaces, point-source discharges)",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Nonpoint-source pollution from farm and urban runoff, erosion and sedimentation, and water supply/overuse (others: flooding, loss of wetlands and riparian habitat, dams, impervious surfaces from development).",
+     "explanation": "Everything that happens on land in a watershed affects the water quality and quantity downstream, so managers must balance use, pollution and habitat.",
+     "confidence": "medium"
+    },
+    {
+     "id": "q76",
+     "num": "76",
+     "type": "free",
+     "prompt": "List three effects of thermal pollution (1 point each; only the first 3 count).",
+     "points": 3,
+     "topic": "f",
+     "answerSource": "claude",
+     "rubric": [
+      {
+       "text": "Lower dissolved oxygen (warm water holds less O₂)",
+       "pts": 1
+      },
+      {
+       "text": "Increased metabolic rates / stress, death or migration of temperature-sensitive organisms",
+       "pts": 1
+      },
+      {
+       "text": "Other: algal blooms, greater sensitivity to toxins and disease, disrupted reproduction, coral bleaching, loss of biodiversity",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Lower dissolved oxygen, stress or death (thermal shock) of temperature-sensitive species with increased metabolic rates, and increased algal blooms and susceptibility to disease and toxins.",
+     "explanation": "Raising water temperature reduces oxygen solubility while increasing organisms' oxygen demand, stressing aquatic life.",
+     "confidence": "high"
+    }
+   ]
+  }
+ ]
+}

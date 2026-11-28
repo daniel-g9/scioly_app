@@ -1,0 +1,1518 @@
+{
+ "id": "ufso20",
+ "title": "UFSO Northern Regional 2020",
+ "tournament": "UFSO Northern Regional",
+ "year": 2020,
+ "division": "C",
+ "timeLimit": null,
+ "officialKey": false,
+ "notes": "There is no answer key in this file; every answer was worked out by Claude and some are uncertain (marked low confidence). Part IV (salinometer) and the ungraded tiebreakers are left out.",
+ "skipped": [
+  {
+   "num": "cover",
+   "reason": "name/team fields"
+  },
+  {
+   "num": "IV-1",
+   "reason": "hands-on salinometer test (10 pts)"
+  },
+  {
+   "num": "TB1-TB3",
+   "reason": "ungraded tiebreaker questions (open-ended lists and an organism photo)"
+  }
+ ],
+ "sections": [
+  {
+   "title": "Part I: Marine and Estuary Ecology",
+   "questions": [
+    {
+     "id": "q1",
+     "num": "1",
+     "type": "short",
+     "prompt": "What is the term for an excess of nutrients in a freshwater ecosystem?",
+     "points": 1,
+     "topic": "f",
+     "answerSource": "claude",
+     "confidence": "high",
+     "accept": [
+      "eutrophication",
+      "nutrient pollution",
+      "nutrient loading"
+     ],
+     "explanation": "Eutrophication is the over-enrichment of a water body with nutrients (mainly nitrogen and phosphorus), which leads to algal blooms and oxygen depletion."
+    },
+    {
+     "id": "q2",
+     "num": "2",
+     "type": "free",
+     "prompt": "List four things that stormwater runoff transports that can be harmful in freshwater ecosystems.",
+     "points": 4,
+     "topic": "f",
+     "answerSource": "claude",
+     "confidence": "high",
+     "rubric": [
+      {
+       "text": "Item 1: e.g. sediment/soil",
+       "pts": 1
+      },
+      {
+       "text": "Item 2: e.g. nutrients from fertilizers or pet waste",
+       "pts": 1
+      },
+      {
+       "text": "Item 3: e.g. pesticides/herbicides",
+       "pts": 1
+      },
+      {
+       "text": "Item 4: e.g. oil, grease, heavy metals, bacteria/pathogens, trash, road salt (any distinct harmful item)",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Sediment, fertilizer nutrients (nitrogen and phosphorus), pesticides, oil and grease from roads, heavy metals, bacteria from animal waste, trash and road salt.",
+     "explanation": "Runoff picks up whatever lies on roofs, lawns, farms and streets and carries it untreated into streams and lakes."
+    },
+    {
+     "id": "q3",
+     "num": "3",
+     "type": "mc",
+     "prompt": "Freshwater biomes supply how much of the world's freshwater?",
+     "points": 1,
+     "topic": "a",
+     "answerSource": "claude",
+     "confidence": "low",
+     "choices": [
+      "10%",
+      "33%",
+      "50%",
+      "25%",
+      "90%"
+     ],
+     "answer": 4,
+     "explanation": "Best guess: the question seems to come from a fact sheet stating that lakes, rivers and other freshwater biomes supply most (about 90%) of the fresh water people use. The intended source is unclear, so treat this answer with caution."
+    },
+    {
+     "id": "q4a",
+     "num": "4a",
+     "type": "short",
+     "prompt": "Refer to the graph. What type of reproduction is modeled by the graph?",
+     "points": 1,
+     "topic": "e",
+     "answerSource": "claude",
+     "confidence": "medium",
+     "accept": [
+      "iteroparity",
+      "iteroparous",
+      "iteroparous reproduction",
+      "repeated reproduction"
+     ],
+     "explanation": "The optimal reproductive effort is below 100%: the organism holds back to survive and breed again, because spending more now costs future offspring. That trade-off describes iteroparity (reproducing multiple times).",
+     "context": "The graph plots offspring produced (green) and offspring forgone (red) against reproductive effort (0% to 100%), with the \"optimal RE\" marked where the gap between the curves is greatest.",
+     "figures": [
+      {
+       "page": 2,
+       "imgs": [
+        "p2i1"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "q4b",
+     "num": "4b",
+     "type": "free",
+     "prompt": "Refer to the graph. What determines the \"optimal RE\"?",
+     "points": 1,
+     "topic": "e",
+     "answerSource": "claude",
+     "confidence": "medium",
+     "rubric": [
+      {
+       "text": "The trade-off between offspring produced now and future offspring forgone: the optimum is where the difference (offspring produced minus offspring forgone) is greatest",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "The optimal reproductive effort is the point where offspring produced now minus offspring forgone in the future (from lower survival and future reproduction) is greatest, which maximizes lifetime reproductive success.",
+     "explanation": "Reproductive effort trades current against future reproduction; the optimum maximizes the net gain.",
+     "context": "The graph plots offspring produced (green) and offspring forgone (red) against reproductive effort (0% to 100%), with the \"optimal RE\" marked where the gap between the curves is greatest.",
+     "figures": [
+      {
+       "page": 2,
+       "imgs": [
+        "p2i1"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "q4c",
+     "num": "4c",
+     "type": "mc",
+     "prompt": "Refer to the graph. True or False: This type of reproduction is consistent with that of a salmon.",
+     "points": 1,
+     "topic": "e",
+     "answerSource": "claude",
+     "confidence": "medium",
+     "choices": [
+      "True",
+      "False"
+     ],
+     "answer": 1,
+     "explanation": "Pacific salmon are semelparous: they put 100% effort into a single spawning event and then die, unlike the partial (iteroparous) effort modeled here.",
+     "context": "The graph plots offspring produced (green) and offspring forgone (red) against reproductive effort (0% to 100%), with the \"optimal RE\" marked where the gap between the curves is greatest.",
+     "figures": [
+      {
+       "page": 2,
+       "imgs": [
+        "p2i1"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "q4d",
+     "num": "4d",
+     "type": "mc",
+     "prompt": "Refer to the graph. Is this type of reproduction consistent with R or K selection?",
+     "points": 1,
+     "topic": "e",
+     "answerSource": "claude",
+     "confidence": "medium",
+     "choices": [
+      "r-selection",
+      "K-selection"
+     ],
+     "answer": 1,
+     "explanation": "Holding back reproductive effort to survive and reproduce repeatedly over a long life is typical of K-selected species.",
+     "context": "The graph plots offspring produced (green) and offspring forgone (red) against reproductive effort (0% to 100%), with the \"optimal RE\" marked where the gap between the curves is greatest.",
+     "figures": [
+      {
+       "page": 2,
+       "imgs": [
+        "p2i1"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "q5",
+     "num": "5",
+     "type": "free",
+     "prompt": "Define an invasive species (3 points) and give an example of a marine invasive species (common name is fine) (1 point).",
+     "points": 4,
+     "topic": "f",
+     "answerSource": "claude",
+     "confidence": "high",
+     "rubric": [
+      {
+       "text": "Non-native (not originally from that ecosystem)",
+       "pts": 1
+      },
+      {
+       "text": "Introduced, usually by human activity",
+       "pts": 1
+      },
+      {
+       "text": "Causes harm: spreads and damages the environment, economy or human health",
+       "pts": 1
+      },
+      {
+       "text": "Valid marine example, e.g. lionfish, European green crab, Caulerpa taxifolia, Asian tiger shrimp, Chinese mitten crab",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "An invasive species is a non-native organism, introduced to an ecosystem (usually by humans), that spreads and causes environmental, economic or human-health harm. Example: the red lionfish in the Atlantic and Caribbean.",
+     "explanation": "Being non-native is not enough; a species is invasive when it spreads and causes harm."
+    },
+    {
+     "id": "q6",
+     "num": "6",
+     "type": "mc",
+     "prompt": "What is a diatom's skeleton called?",
+     "points": 1,
+     "topic": "a",
+     "answerSource": "claude",
+     "confidence": "high",
+     "choices": [
+      "shell",
+      "frustule",
+      "cover",
+      "exoscutum"
+     ],
+     "answer": 1,
+     "explanation": "Diatoms are enclosed in a two-part cell wall of silica called a frustule.",
+     "context": "Questions 6-8 refer to the picture of diatoms, a major group of algae.",
+     "figures": [
+      {
+       "page": 3,
+       "imgs": [
+        "p3i1"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "q7",
+     "num": "7",
+     "type": "mc",
+     "prompt": "How would you most likely see diatoms with the naked eye?",
+     "points": 1,
+     "topic": "a",
+     "answerSource": "claude",
+     "confidence": "medium",
+     "choices": [
+      "coating a rock or hard surface",
+      "swimming in schools",
+      "colonies on the seabed",
+      "they are microscopic and cannot be seen with the naked eye"
+     ],
+     "answer": 0,
+     "explanation": "Single diatoms are microscopic, but in large numbers they form a visible brown, slippery film coating rocks and other hard surfaces.",
+     "context": "Questions 6-8 refer to the picture of diatoms, a major group of algae.",
+     "figures": [
+      {
+       "page": 3,
+       "imgs": [
+        "p3i1"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "q8",
+     "num": "8",
+     "type": "mc",
+     "prompt": "What is the main feature of diatom's shape?",
+     "points": 1,
+     "topic": "a",
+     "answerSource": "claude",
+     "confidence": "high",
+     "choices": [
+      "branching",
+      "symmetry",
+      "diamond",
+      "tubular"
+     ],
+     "answer": 1,
+     "explanation": "Diatoms are classified by their symmetry: centric diatoms are radially symmetric and pennate diatoms are bilaterally symmetric.",
+     "context": "Questions 6-8 refer to the picture of diatoms, a major group of algae.",
+     "figures": [
+      {
+       "page": 3,
+       "imgs": [
+        "p3i1"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "q9",
+     "num": "9",
+     "type": "multi",
+     "prompt": "Which of these are NOT a habitat commonly found in estuaries?",
+     "points": 1,
+     "topic": "a",
+     "answerSource": "claude",
+     "confidence": "medium",
+     "choices": [
+      "mangrove swamp",
+      "oyster reef",
+      "kelp forest",
+      "seagrass bed",
+      "coral reef"
+     ],
+     "answers": [
+      2,
+      4
+     ],
+     "explanation": "Mangroves, oyster reefs and seagrass beds are classic estuarine habitats. Kelp forests grow on rocky open coasts in cold, full-salinity water, and coral reefs need clear, full-salinity water, so neither is typical of estuaries."
+    },
+    {
+     "id": "q10",
+     "num": "10",
+     "type": "mc",
+     "prompt": "Which of the following invertebrates is NOT primarily benthic?",
+     "points": 1,
+     "topic": "a",
+     "answerSource": "claude",
+     "confidence": "high",
+     "choices": [
+      "sponges",
+      "mussels",
+      "bryozoans",
+      "copepods",
+      "polychaetes"
+     ],
+     "answer": 3,
+     "explanation": "Most copepods are planktonic, drifting in the water column; sponges, mussels, bryozoans and polychaete worms live on or in the bottom."
+    },
+    {
+     "id": "q11",
+     "num": "11",
+     "type": "mc",
+     "prompt": "Which of the following is NOT a key abiotic factor in marine ecosystems?",
+     "points": 1,
+     "topic": "a",
+     "answerSource": "claude",
+     "confidence": "high",
+     "choices": [
+      "water temperature",
+      "water depth",
+      "sunlight availability",
+      "plankton availability"
+     ],
+     "answer": 3,
+     "explanation": "Plankton are living organisms, so plankton availability is a biotic factor; temperature, depth and sunlight are abiotic."
+    },
+    {
+     "id": "q12",
+     "num": "12",
+     "type": "mc",
+     "prompt": "The place where the ocean meets the land is the",
+     "points": 1,
+     "topic": "a",
+     "answerSource": "claude",
+     "confidence": "high",
+     "choices": [
+      "intertidal zone",
+      "neritic zone",
+      "benthic zone",
+      "oceanic zone"
+     ],
+     "answer": 0,
+     "explanation": "The intertidal zone is the shoreline area between high and low tide, where ocean meets land."
+    },
+    {
+     "id": "q13",
+     "num": "13",
+     "type": "mc",
+     "prompt": "Identify the term used to describe a population whose growth is now limited by various limiting factors:",
+     "points": 1,
+     "topic": "e",
+     "answerSource": "claude",
+     "confidence": "medium",
+     "choices": [
+      "exponential decline",
+      "density-dependent growth",
+      "logistic growth",
+      "immigration growth"
+     ],
+     "answer": 2,
+     "explanation": "Logistic growth slows as the population approaches carrying capacity because limiting factors take hold, giving an S-shaped curve."
+    },
+    {
+     "id": "q14",
+     "num": "14",
+     "type": "mc",
+     "prompt": "What percent of all plants and animals in the ocean live around coral reefs?",
+     "points": 1,
+     "topic": "g",
+     "answerSource": "claude",
+     "confidence": "high",
+     "choices": [
+      "25",
+      "30",
+      "10",
+      "50"
+     ],
+     "answer": 0,
+     "explanation": "Coral reefs cover less than 1% of the ocean floor but support about 25% of all marine species."
+    },
+    {
+     "id": "q15a",
+     "num": "15a",
+     "type": "short",
+     "prompt": "Name the water cycle process: precipitation intercepted by foliage that is evaporated.",
+     "points": 1,
+     "topic": "b",
+     "answerSource": "claude",
+     "confidence": "medium",
+     "accept": [
+      "interception",
+      "interception loss",
+      "canopy interception",
+      "evaporation of intercepted water"
+     ],
+     "explanation": "Interception is precipitation caught by leaves and branches; much of it evaporates before reaching the ground.",
+     "context": "Name the water cycle process described."
+    },
+    {
+     "id": "q15b",
+     "num": "15b",
+     "type": "short",
+     "prompt": "Name the water cycle process: movement of water through the atmosphere.",
+     "points": 1,
+     "topic": "b",
+     "answerSource": "claude",
+     "confidence": "medium",
+     "accept": [
+      "advection",
+      "atmospheric transport",
+      "atmospheric advection"
+     ],
+     "explanation": "Advection is the horizontal transport of water vapor and clouds by wind through the atmosphere.",
+     "context": "Name the water cycle process described."
+    },
+    {
+     "id": "q15c",
+     "num": "15c",
+     "type": "short",
+     "prompt": "Name the water cycle process: flow of water in the vadose zone and aquifers.",
+     "points": 1,
+     "topic": "b",
+     "answerSource": "claude",
+     "confidence": "medium",
+     "accept": [
+      "subsurface flow",
+      "groundwater flow",
+      "subsurface runoff",
+      "percolation",
+      "throughflow"
+     ],
+     "explanation": "Subsurface flow is water moving underground through the unsaturated (vadose) zone and through aquifers.",
+     "context": "Name the water cycle process described."
+    },
+    {
+     "id": "q16",
+     "num": "16",
+     "type": "mc",
+     "prompt": "Overfishing can artificially introduce ________ into a food web.",
+     "points": 1,
+     "topic": "e",
+     "answerSource": "claude",
+     "confidence": "medium",
+     "choices": [
+      "Top-down control",
+      "Pollution",
+      "Trophic cascades",
+      "Nutrient spiraling"
+     ],
+     "answer": 2,
+     "explanation": "Removing top predators by overfishing sets off trophic cascades: their prey increase, which in turn depletes the next level down (for example, fewer sharks, more rays, fewer scallops)."
+    },
+    {
+     "id": "q17",
+     "num": "17",
+     "type": "mc",
+     "prompt": "Halocline",
+     "points": 1,
+     "topic": "a",
+     "answerSource": "claude",
+     "confidence": "high",
+     "choices": [
+      "A",
+      "B",
+      "C"
+     ],
+     "answer": 1,
+     "explanation": "A halocline is a rapid change in salinity with depth, shown on the salinity graph B.",
+     "context": "The three graphs show temperature (A), salinity (B) and density (C) against depth (0-4500 m). Match each term to the letter of the graph it refers to.",
+     "figures": [
+      {
+       "page": 6,
+       "imgs": [
+        "p6i1"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "q18",
+     "num": "18",
+     "type": "mc",
+     "prompt": "Pycnocline",
+     "points": 1,
+     "topic": "a",
+     "answerSource": "claude",
+     "confidence": "high",
+     "choices": [
+      "A",
+      "B",
+      "C"
+     ],
+     "answer": 2,
+     "explanation": "A pycnocline is a rapid change in density with depth, shown on the density graph C.",
+     "context": "The three graphs show temperature (A), salinity (B) and density (C) against depth (0-4500 m). Match each term to the letter of the graph it refers to.",
+     "figures": [
+      {
+       "page": 6,
+       "imgs": [
+        "p6i1"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "q19",
+     "num": "19",
+     "type": "mc",
+     "prompt": "Thermocline",
+     "points": 1,
+     "topic": "a",
+     "answerSource": "claude",
+     "confidence": "high",
+     "choices": [
+      "A",
+      "B",
+      "C"
+     ],
+     "answer": 0,
+     "explanation": "A thermocline is a rapid drop in temperature with depth, shown on the temperature graph A.",
+     "context": "The three graphs show temperature (A), salinity (B) and density (C) against depth (0-4500 m). Match each term to the letter of the graph it refers to.",
+     "figures": [
+      {
+       "page": 6,
+       "imgs": [
+        "p6i1"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Part II: Coral Reef Macroflora and Fauna Identification",
+   "questions": [
+    {
+     "id": "q1_2",
+     "num": "1",
+     "type": "short",
+     "prompt": "Which of these organisms is found only in the Atlantic region?",
+     "points": 1,
+     "topic": "h",
+     "answerSource": "claude",
+     "confidence": "high",
+     "accept": [
+      "D",
+      "Nassau grouper",
+      "D - Nassau grouper"
+     ],
+     "explanation": "D is the Nassau grouper (brown with pale bars), a Caribbean/western Atlantic species. The others are Indo-Pacific: crown-of-thorns (A), bumphead parrotfish (B), humphead wrasse (C), copperband butterflyfish (E) and giant clam (F).",
+     "context": "Questions 1-6 refer to the six pictures A-F. Each letter corresponds with the organism pictured below it.",
+     "figures": [
+      {
+       "page": 7,
+       "box": [
+        0.07,
+        0.08,
+        0.93,
+        0.81
+       ]
+      }
+     ]
+    },
+    {
+     "id": "q2_2",
+     "num": "2",
+     "type": "free",
+     "prompt": "Which of these organisms would be found in the Indo-Pacific region but never the Atlantic?",
+     "points": 3,
+     "topic": "h",
+     "answerSource": "claude",
+     "confidence": "low",
+     "rubric": [
+      {
+       "text": "B (bumphead parrotfish)",
+       "pts": 1
+      },
+      {
+       "text": "C (humphead wrasse)",
+       "pts": 1
+      },
+      {
+       "text": "F (giant clam)",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "B - bumphead parrotfish, C - humphead wrasse, F - giant clam. (A, the crown-of-thorns starfish, and E, the copperband butterflyfish, are also Indo-Pacific only in reality; the 3-point value suggests the writer listed starfish and butterflyfish as \"global\" organisms, as the event list did.)",
+     "explanation": "The event's organism list labels bumphead parrotfish, humphead wrasse and giant clam as Indo-Pacific; accept A and E if you know they are Indo-Pacific species.",
+     "context": "Questions 1-6 refer to the six pictures A-F. Each letter corresponds with the organism pictured below it.",
+     "figures": [
+      {
+       "page": 7,
+       "box": [
+        0.07,
+        0.08,
+        0.93,
+        0.81
+       ]
+      }
+     ]
+    },
+    {
+     "id": "q3a",
+     "num": "3a",
+     "type": "short",
+     "prompt": "Organism A: What is the common name?",
+     "points": 1,
+     "topic": "h",
+     "answerSource": "claude",
+     "confidence": "high",
+     "accept": [
+      "crown-of-thorns starfish",
+      "crown of thorns starfish",
+      "crown-of-thorns sea star",
+      "COTS",
+      "crown of thorns"
+     ],
+     "explanation": "The large, many-armed sea star covered in long venomous spines is the crown-of-thorns starfish (Acanthaster planci).",
+     "context": "Questions 1-6 refer to the six pictures A-F. Each letter corresponds with the organism pictured below it.",
+     "figures": [
+      {
+       "page": 7,
+       "box": [
+        0.07,
+        0.08,
+        0.93,
+        0.81
+       ]
+      }
+     ]
+    },
+    {
+     "id": "q3b",
+     "num": "3b",
+     "type": "short",
+     "prompt": "Organism A primarily consumes ____?",
+     "points": 1,
+     "topic": "h",
+     "answerSource": "claude",
+     "confidence": "high",
+     "accept": [
+      "coral polyps",
+      "coral",
+      "hard coral",
+      "corals",
+      "coral tissue"
+     ],
+     "explanation": "Crown-of-thorns starfish are corallivores: they evert their stomachs over hard corals and digest the living polyps.",
+     "context": "Questions 1-6 refer to the six pictures A-F. Each letter corresponds with the organism pictured below it.",
+     "figures": [
+      {
+       "page": 7,
+       "box": [
+        0.07,
+        0.08,
+        0.93,
+        0.81
+       ]
+      }
+     ]
+    },
+    {
+     "id": "q3c",
+     "num": "3c",
+     "type": "short",
+     "prompt": "What is organism A's conservation status?",
+     "points": 1,
+     "topic": "h",
+     "answerSource": "claude",
+     "confidence": "low",
+     "accept": [
+      "not evaluated",
+      "not listed",
+      "least concern",
+      "not threatened"
+     ],
+     "explanation": "The crown-of-thorns starfish has not been evaluated by the IUCN and is not threatened; it is abundant and outbreaks are a major threat to reefs. The answer the writer expected is uncertain.",
+     "context": "Questions 1-6 refer to the six pictures A-F. Each letter corresponds with the organism pictured below it.",
+     "figures": [
+      {
+       "page": 7,
+       "box": [
+        0.07,
+        0.08,
+        0.93,
+        0.81
+       ]
+      }
+     ]
+    },
+    {
+     "id": "q4",
+     "num": "4",
+     "type": "short",
+     "prompt": "Identify which fish has the longest lifespan.",
+     "points": 1,
+     "topic": "h",
+     "answerSource": "claude",
+     "confidence": "low",
+     "accept": [
+      "B",
+      "bumphead parrotfish",
+      "B - bumphead parrotfish"
+     ],
+     "explanation": "Bumphead parrotfish can live about 40 years, longer than the humphead wrasse (about 30 years), Nassau grouper (about 29 years) or butterflyfish. Lifespan estimates vary by source, so C (humphead wrasse) may have been the intended answer.",
+     "context": "Questions 1-6 refer to the six pictures A-F. Each letter corresponds with the organism pictured below it.",
+     "figures": [
+      {
+       "page": 7,
+       "box": [
+        0.07,
+        0.08,
+        0.93,
+        0.81
+       ]
+      }
+     ]
+    },
+    {
+     "id": "q5_2",
+     "num": "5",
+     "type": "short",
+     "prompt": "Identify which of these organisms has the longest lifespan (could be same answer as above).",
+     "points": 1,
+     "topic": "h",
+     "answerSource": "claude",
+     "confidence": "high",
+     "accept": [
+      "F",
+      "giant clam",
+      "F - giant clam"
+     ],
+     "explanation": "Giant clams can live 100 years or more, far longer than any of the fish or the starfish.",
+     "context": "Questions 1-6 refer to the six pictures A-F. Each letter corresponds with the organism pictured below it.",
+     "figures": [
+      {
+       "page": 7,
+       "box": [
+        0.07,
+        0.08,
+        0.93,
+        0.81
+       ]
+      }
+     ]
+    },
+    {
+     "id": "q6a",
+     "num": "6A",
+     "type": "mc",
+     "prompt": "Does organism A exhibit hermaphroditism?",
+     "points": 1,
+     "topic": "h",
+     "answerSource": "claude",
+     "confidence": "high",
+     "choices": [
+      "Yes",
+      "No"
+     ],
+     "answer": 1,
+     "explanation": "Crown-of-thorns starfish have separate sexes (gonochoristic) and spawn eggs and sperm into the water.",
+     "context": "Questions 1-6 refer to the six pictures A-F. Each letter corresponds with the organism pictured below it.",
+     "figures": [
+      {
+       "page": 7,
+       "box": [
+        0.07,
+        0.08,
+        0.93,
+        0.81
+       ]
+      }
+     ]
+    },
+    {
+     "id": "q6b",
+     "num": "6B",
+     "type": "mc",
+     "prompt": "Does organism B exhibit hermaphroditism?",
+     "points": 1,
+     "topic": "h",
+     "answerSource": "claude",
+     "confidence": "low",
+     "choices": [
+      "Yes",
+      "No"
+     ],
+     "answer": 0,
+     "explanation": "Most parrotfish are protogynous hermaphrodites (female first, then male); the bumphead parrotfish has been described both ways, so this was probably marked Yes.",
+     "context": "Questions 1-6 refer to the six pictures A-F. Each letter corresponds with the organism pictured below it.",
+     "figures": [
+      {
+       "page": 7,
+       "box": [
+        0.07,
+        0.08,
+        0.93,
+        0.81
+       ]
+      }
+     ]
+    },
+    {
+     "id": "q6c",
+     "num": "6C",
+     "type": "mc",
+     "prompt": "Does organism C exhibit hermaphroditism?",
+     "points": 1,
+     "topic": "h",
+     "answerSource": "claude",
+     "confidence": "high",
+     "choices": [
+      "Yes",
+      "No"
+     ],
+     "answer": 0,
+     "explanation": "The humphead wrasse is a protogynous hermaphrodite; some females change into males.",
+     "context": "Questions 1-6 refer to the six pictures A-F. Each letter corresponds with the organism pictured below it.",
+     "figures": [
+      {
+       "page": 7,
+       "box": [
+        0.07,
+        0.08,
+        0.93,
+        0.81
+       ]
+      }
+     ]
+    },
+    {
+     "id": "q6d",
+     "num": "6D",
+     "type": "mc",
+     "prompt": "Does organism D exhibit hermaphroditism?",
+     "points": 1,
+     "topic": "h",
+     "answerSource": "claude",
+     "confidence": "low",
+     "choices": [
+      "Yes",
+      "No"
+     ],
+     "answer": 0,
+     "explanation": "Groupers are generally protogynous hermaphrodites; the Nassau grouper is often described this way, though studies suggest it is mostly gonochoristic.",
+     "context": "Questions 1-6 refer to the six pictures A-F. Each letter corresponds with the organism pictured below it.",
+     "figures": [
+      {
+       "page": 7,
+       "box": [
+        0.07,
+        0.08,
+        0.93,
+        0.81
+       ]
+      }
+     ]
+    },
+    {
+     "id": "q6e",
+     "num": "6E",
+     "type": "mc",
+     "prompt": "Does organism E exhibit hermaphroditism?",
+     "points": 1,
+     "topic": "h",
+     "answerSource": "claude",
+     "confidence": "medium",
+     "choices": [
+      "Yes",
+      "No"
+     ],
+     "answer": 1,
+     "explanation": "Butterflyfish have separate sexes and often form pairs.",
+     "context": "Questions 1-6 refer to the six pictures A-F. Each letter corresponds with the organism pictured below it.",
+     "figures": [
+      {
+       "page": 7,
+       "box": [
+        0.07,
+        0.08,
+        0.93,
+        0.81
+       ]
+      }
+     ]
+    },
+    {
+     "id": "q6f",
+     "num": "6F",
+     "type": "mc",
+     "prompt": "Does organism F exhibit hermaphroditism?",
+     "points": 1,
+     "topic": "h",
+     "answerSource": "claude",
+     "confidence": "high",
+     "choices": [
+      "Yes",
+      "No"
+     ],
+     "answer": 0,
+     "explanation": "Giant clams are protandric hermaphrodites: they mature as males and later produce both sperm and eggs.",
+     "context": "Questions 1-6 refer to the six pictures A-F. Each letter corresponds with the organism pictured below it.",
+     "figures": [
+      {
+       "page": 7,
+       "box": [
+        0.07,
+        0.08,
+        0.93,
+        0.81
+       ]
+      }
+     ]
+    },
+    {
+     "id": "q7_2",
+     "num": "7",
+     "type": "short",
+     "prompt": "Corals are members of phylum ______.",
+     "points": 1,
+     "topic": "h",
+     "answerSource": "claude",
+     "confidence": "high",
+     "accept": [
+      "Cnidaria",
+      "cnidarians",
+      "Coelenterata"
+     ],
+     "explanation": "Corals are cnidarians (class Anthozoa), like jellyfish and sea anemones; all have stinging cells."
+    },
+    {
+     "id": "q8_2",
+     "num": "8",
+     "type": "free",
+     "prompt": "Briefly explain how coral bleaching occurs and how it damages corals.",
+     "points": 3,
+     "topic": "g",
+     "answerSource": "claude",
+     "confidence": "high",
+     "rubric": [
+      {
+       "text": "Stress, usually water temperature above normal (also light, pollution)",
+       "pts": 1
+      },
+      {
+       "text": "causes corals to expel their symbiotic zooxanthellae, so they turn white",
+       "pts": 1
+      },
+      {
+       "text": "Without the algae corals lose most of their food (photosynthetic sugars), so they starve, weaken, get diseased and may die",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "When corals are stressed, mostly by water temperatures about 1 °C above the normal summer maximum, they expel the zooxanthellae living in their tissues and turn white. The zooxanthellae supply most of the coral's energy through photosynthesis, so bleached corals starve, become prone to disease and die if the stress lasts.",
+     "explanation": "Bleaching is the breakdown of the coral-zooxanthellae symbiosis."
+    },
+    {
+     "id": "q9_2",
+     "num": "9",
+     "type": "free",
+     "prompt": "Briefly explain how ocean acidification occurs and how it damages corals.",
+     "points": 3,
+     "topic": "c",
+     "answerSource": "claude",
+     "confidence": "high",
+     "rubric": [
+      {
+       "text": "The ocean absorbs atmospheric CO₂, which forms carbonic acid and releases H⁺, lowering pH",
+       "pts": 1
+      },
+      {
+       "text": "H⁺ combines with carbonate, reducing carbonate ion availability (lower aragonite saturation)",
+       "pts": 1
+      },
+      {
+       "text": "Corals cannot build CaCO₃ skeletons as easily; growth slows and skeletons weaken or dissolve",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "The ocean absorbs CO₂ from the atmosphere; CO₂ + H₂O forms carbonic acid, which releases H⁺ and lowers pH. The extra H⁺ binds carbonate ions to form bicarbonate, so less carbonate is available. Corals then struggle to build their calcium carbonate (aragonite) skeletons, so calcification slows and existing reef structure can weaken or dissolve.",
+     "explanation": "Acidification reduces the carbonate ions corals need for calcification."
+    },
+    {
+     "id": "q10_2",
+     "num": "10",
+     "type": "short",
+     "prompt": "Hermatypic corals differ from ahermatypic corals in that hermatypic corals _____.",
+     "points": 1,
+     "topic": "g",
+     "answerSource": "claude",
+     "confidence": "high",
+     "accept": [
+      "build reefs",
+      "are reef-building",
+      "contain zooxanthellae",
+      "have zooxanthellae",
+      "build reefs and contain zooxanthellae"
+     ],
+     "explanation": "Hermatypic corals are the reef-building corals; they contain symbiotic zooxanthellae that let them calcify quickly. Ahermatypic corals do not build reefs."
+    },
+    {
+     "id": "q11_2",
+     "num": "11",
+     "type": "short",
+     "prompt": "Put the following in order from youngest to oldest: atoll, fringing reef, barrier reef.",
+     "points": 1,
+     "topic": "g",
+     "answerSource": "claude",
+     "confidence": "high",
+     "accept": [
+      "fringing reef, barrier reef, atoll",
+      "fringing, barrier, atoll"
+     ],
+     "explanation": "Darwin's model: a fringing reef forms along a volcanic island, becomes a barrier reef as the island subsides, and becomes an atoll once the island disappears beneath the surface."
+    },
+    {
+     "id": "q12_2",
+     "num": "12",
+     "type": "numeric",
+     "prompt": "What is the species richness?",
+     "points": 1,
+     "topic": "e",
+     "answerSource": "claude",
+     "confidence": "high",
+     "value": 6,
+     "tol": 0,
+     "explanation": "Species richness is the number of different species: A, B, C, D, E and F = 6.",
+     "context": "Eleven fishes were caught at the SciOly Coral Reef Research Center:\nSpecimen | Species | Biomass (g)\n1 | A | 250\n2 | B | 35\n3 | B | 42\n4 | B | 41\n5 | B | 37\n6 | C | 79\n7 | C | 82\n8 | C | 87\n9 | D | 120\n10 | E | 170\n11 | F | 100"
+    },
+    {
+     "id": "q13_2",
+     "num": "13",
+     "type": "numeric",
+     "prompt": "What is the abundance?",
+     "points": 1,
+     "topic": "e",
+     "answerSource": "claude",
+     "confidence": "high",
+     "value": 11,
+     "tol": 0,
+     "explanation": "Abundance is the total number of individuals counted: 11 fish.",
+     "context": "Eleven fishes were caught at the SciOly Coral Reef Research Center:\nSpecimen | Species | Biomass (g)\n1 | A | 250\n2 | B | 35\n3 | B | 42\n4 | B | 41\n5 | B | 37\n6 | C | 79\n7 | C | 82\n8 | C | 87\n9 | D | 120\n10 | E | 170\n11 | F | 100"
+    },
+    {
+     "id": "q14_2",
+     "num": "14",
+     "type": "short",
+     "prompt": "Which species has the greatest overall biomass?",
+     "points": 1,
+     "topic": "e",
+     "answerSource": "claude",
+     "confidence": "high",
+     "accept": [
+      "A",
+      "species A"
+     ],
+     "explanation": "Total biomass: A = 250 g, C = 79 + 82 + 87 = 248 g, E = 170 g, B = 35 + 42 + 41 + 37 = 155 g, D = 120 g, F = 100 g. A edges out C.",
+     "context": "Eleven fishes were caught at the SciOly Coral Reef Research Center:\nSpecimen | Species | Biomass (g)\n1 | A | 250\n2 | B | 35\n3 | B | 42\n4 | B | 41\n5 | B | 37\n6 | C | 79\n7 | C | 82\n8 | C | 87\n9 | D | 120\n10 | E | 170\n11 | F | 100"
+    },
+    {
+     "id": "q15",
+     "num": "15",
+     "type": "free",
+     "prompt": "Name any 3 of the 6 countries that make up the core of the Coral Triangle.",
+     "points": 3,
+     "topic": "g",
+     "answerSource": "claude",
+     "confidence": "high",
+     "rubric": [
+      {
+       "text": "Country 1",
+       "pts": 1
+      },
+      {
+       "text": "Country 2",
+       "pts": 1
+      },
+      {
+       "text": "Country 3",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Any three of: Indonesia, Malaysia, the Philippines, Papua New Guinea, Timor-Leste (East Timor) and the Solomon Islands.",
+     "explanation": "The Coral Triangle (CT6) countries are Indonesia, Malaysia, the Philippines, Papua New Guinea, Timor-Leste and the Solomon Islands."
+    }
+   ]
+  },
+  {
+   "title": "Part III: Water Monitoring Analysis",
+   "context": "Questions 1-4 test your knowledge of different chemical analysis tests for water quality.",
+   "questions": [
+    {
+     "id": "q1a",
+     "num": "1a",
+     "type": "mc",
+     "prompt": "Cold water holds (more/less) oxygen than warm water.",
+     "points": 1,
+     "topic": "i",
+     "answerSource": "claude",
+     "confidence": "high",
+     "choices": [
+      "more",
+      "less"
+     ],
+     "answer": 0,
+     "explanation": "Gas solubility increases as temperature falls, so cold water holds more dissolved oxygen.",
+     "context": "Temperature affects the amount of gases such as oxygen that can be dissolved in the water."
+    },
+    {
+     "id": "q1b",
+     "num": "1b",
+     "type": "mc",
+     "prompt": "Temperature (increases/decreases) metabolic rate of aquatic organisms.",
+     "points": 1,
+     "topic": "i",
+     "answerSource": "claude",
+     "confidence": "high",
+     "choices": [
+      "increases",
+      "decreases"
+     ],
+     "answer": 0,
+     "explanation": "Aquatic organisms are mostly ectotherms, so higher temperatures raise their metabolic rate (and oxygen demand).",
+     "context": "Temperature affects the amount of gases such as oxygen that can be dissolved in the water."
+    },
+    {
+     "id": "q1c",
+     "num": "1c",
+     "type": "mc",
+     "prompt": "Raising water temperature (increases/decreases) decomposition rate of organic matter.",
+     "points": 1,
+     "topic": "i",
+     "answerSource": "claude",
+     "confidence": "high",
+     "choices": [
+      "increases",
+      "decreases"
+     ],
+     "answer": 0,
+     "explanation": "Warmer water speeds up bacterial decomposition, which also uses more oxygen.",
+     "context": "Temperature affects the amount of gases such as oxygen that can be dissolved in the water."
+    },
+    {
+     "id": "q2a",
+     "num": "2a",
+     "type": "short",
+     "prompt": "pH is measured with a pH (tool) _____.",
+     "points": 1,
+     "topic": "i",
+     "answerSource": "claude",
+     "confidence": "high",
+     "accept": [
+      "meter",
+      "pH meter",
+      "probe",
+      "pH probe"
+     ],
+     "explanation": "pH is measured with a pH meter (electrode probe); test strips or indicator kits give rougher readings."
+    },
+    {
+     "id": "q2b",
+     "num": "2b",
+     "type": "numeric",
+     "prompt": "Normal pH of rivers in the US is between 6.5 and ____.",
+     "points": 1,
+     "topic": "i",
+     "answerSource": "claude",
+     "confidence": "high",
+     "value": 8.5,
+     "tol": 0.1,
+     "explanation": "Most U.S. rivers fall between pH 6.5 and 8.5, matching the EPA's recommended range."
+    },
+    {
+     "id": "q2c",
+     "num": "2c",
+     "type": "numeric",
+     "prompt": "Acid rain has a pH of less than ____.",
+     "points": 1,
+     "topic": "i",
+     "answerSource": "claude",
+     "confidence": "medium",
+     "value": 5.6,
+     "tol": 0.1,
+     "explanation": "Normal rain is about pH 5.6 from dissolved CO₂; rain below 5.6 is considered acid rain. (Some sources use 5.0.)"
+    },
+    {
+     "id": "q3_2",
+     "num": "3",
+     "type": "short",
+     "prompt": "_____ measures the clarity or haziness of water in a given body.",
+     "points": 1,
+     "topic": "i",
+     "answerSource": "claude",
+     "confidence": "high",
+     "accept": [
+      "turbidity",
+      "turbidity test"
+     ],
+     "explanation": "Turbidity is the cloudiness or haziness of water caused by suspended particles."
+    },
+    {
+     "id": "q4a_2",
+     "num": "4a",
+     "type": "short",
+     "prompt": "Identify the most appropriate tool to measure and analyze pesticides and organic pollutants.",
+     "points": 1,
+     "topic": "i",
+     "answerSource": "claude",
+     "confidence": "medium",
+     "accept": [
+      "gas chromatography",
+      "GC-MS",
+      "gas chromatography-mass spectrometry",
+      "GC",
+      "HPLC",
+      "liquid chromatography"
+     ],
+     "explanation": "Organic compounds such as pesticides are separated and identified with gas chromatography (usually coupled to mass spectrometry)."
+    },
+    {
+     "id": "q4b_2",
+     "num": "4b",
+     "type": "short",
+     "prompt": "Identify the most appropriate tool to measure and analyze heavy metals.",
+     "points": 1,
+     "topic": "i",
+     "answerSource": "claude",
+     "confidence": "medium",
+     "accept": [
+      "atomic absorption spectroscopy",
+      "AAS",
+      "atomic absorption spectrophotometer",
+      "ICP-MS",
+      "inductively coupled plasma mass spectrometry",
+      "ICP"
+     ],
+     "explanation": "Heavy metals are measured with atomic absorption spectroscopy or ICP (inductively coupled plasma) spectrometry."
+    },
+    {
+     "id": "q4c_2",
+     "num": "4c",
+     "type": "short",
+     "prompt": "Identify the most appropriate tool to measure and analyze total dissolved solids.",
+     "points": 1,
+     "topic": "i",
+     "answerSource": "claude",
+     "confidence": "medium",
+     "accept": [
+      "conductivity meter",
+      "TDS meter",
+      "electrical conductivity meter",
+      "gravimetric analysis",
+      "evaporating dish and balance"
+     ],
+     "explanation": "TDS is estimated with a conductivity (TDS) meter, or measured directly by evaporating filtered water and weighing the residue."
+    },
+    {
+     "id": "q5_3",
+     "num": "5",
+     "type": "mc",
+     "prompt": "Which of these common dissolved solids are not essential nutrients for life?",
+     "points": 1,
+     "topic": "i",
+     "answerSource": "claude",
+     "confidence": "low",
+     "choices": [
+      "magnesium",
+      "nitrogen",
+      "phosphorus",
+      "sulfur"
+     ],
+     "answer": 0,
+     "explanation": "Nitrogen, phosphorus and sulfur are the macronutrients usually listed as essential nutrients in water-quality materials; magnesium is likely the intended answer, although it is in fact needed for chlorophyll."
+    },
+    {
+     "id": "q6_2",
+     "num": "6",
+     "type": "mc",
+     "prompt": "Identify the aquatic life that can survive at the lowest pH levels.",
+     "points": 1,
+     "topic": "i",
+     "answerSource": "claude",
+     "confidence": "low",
+     "choices": [
+      "snails, clams",
+      "carp, catfish",
+      "algal or rooted plants",
+      "crustaceans",
+      "mayfly, dragonfly nymph"
+     ],
+     "answer": 1,
+     "explanation": "On common pH-tolerance charts, carp, suckers and catfish tolerate pH down to about 6.0 (and lower), while snails, clams and crustaceans need pH of 6.5-7 or more. Charts differ, so this is a best guess."
+    },
+    {
+     "id": "q7_3",
+     "num": "7",
+     "type": "free",
+     "prompt": "Identify natural factors that may affect dissolved oxygen levels.",
+     "points": 8,
+     "topic": "i",
+     "answerSource": "claude",
+     "confidence": "high",
+     "rubric": [
+      {
+       "text": "Water temperature",
+       "pts": 1
+      },
+      {
+       "text": "Salinity",
+       "pts": 1
+      },
+      {
+       "text": "Atmospheric pressure / altitude",
+       "pts": 1
+      },
+      {
+       "text": "Photosynthesis by aquatic plants and algae",
+       "pts": 1
+      },
+      {
+       "text": "Respiration by organisms",
+       "pts": 1
+      },
+      {
+       "text": "Decomposition of organic matter",
+       "pts": 1
+      },
+      {
+       "text": "Turbulence / aeration from waves, riffles and waterfalls",
+       "pts": 1
+      },
+      {
+       "text": "Time of day or season, depth, or flow rate",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Temperature, salinity, atmospheric pressure (altitude), photosynthesis, respiration, decomposition, turbulence/aeration from wind, waves and riffles, and also time of day, season, depth, stratification and flow rate.",
+     "explanation": "DO depends on how much oxygen water can hold (temperature, salinity, pressure) and on how fast it is added (photosynthesis, aeration) or removed (respiration, decomposition)."
+    },
+    {
+     "id": "q8_3",
+     "num": "8",
+     "type": "free",
+     "prompt": "Identify human factors that may affect dissolved oxygen levels.",
+     "points": 4,
+     "topic": "i",
+     "answerSource": "claude",
+     "confidence": "high",
+     "rubric": [
+      {
+       "text": "Thermal pollution (e.g. power plant cooling water)",
+       "pts": 1
+      },
+      {
+       "text": "Nutrient pollution / fertilizer runoff causing eutrophication",
+       "pts": 1
+      },
+      {
+       "text": "Organic waste such as sewage or manure (raises BOD)",
+       "pts": 1
+      },
+      {
+       "text": "Another, e.g. removing streamside shade trees, dams/reduced flow, sediment from construction or logging",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Thermal pollution from industrial cooling water; fertilizer runoff that causes algal blooms and later oxygen-consuming decay; sewage and other organic waste with high BOD; removal of riparian vegetation (warmer water); dams that slow flow; and erosion from construction.",
+     "explanation": "Human activities lower DO mainly by warming water or adding material that decomposers break down."
+    },
+    {
+     "id": "q9_3",
+     "num": "9",
+     "type": "numeric",
+     "prompt": "Suppose from a sample of 250 mL you obtain 120 mg of dried residue. How many mg of total solids per liter are in the sample? Show your work.",
+     "points": 2,
+     "topic": "i",
+     "answerSource": "claude",
+     "confidence": "high",
+     "value": 480,
+     "tol": 1,
+     "unit": "mg/L",
+     "explanation": "Total solids = mass of residue / volume = 120 mg / 0.250 L = 480 mg/L."
+    },
+    {
+     "id": "q10_3",
+     "num": "10",
+     "type": "mc",
+     "prompt": "Freshwater systems usually have _______ levels of phosphorus compared to estuaries.",
+     "points": 1,
+     "topic": "b",
+     "answerSource": "claude",
+     "confidence": "medium",
+     "choices": [
+      "Higher",
+      "Lower",
+      "The same"
+     ],
+     "answer": 1,
+     "explanation": "Phosphorus is usually the limiting nutrient in fresh water, so levels are low; estuaries receive nutrient loads from whole watersheds plus phosphate released from sediments, and are more often nitrogen-limited."
+    },
+    {
+     "id": "q11_3",
+     "num": "11",
+     "type": "short",
+     "prompt": "Between what depths does pH begin increasing?",
+     "points": 1,
+     "topic": "i",
+     "answerSource": "claude",
+     "confidence": "medium",
+     "accept": [
+      "500-1000 m",
+      "500 and 1000 m",
+      "between 500 and 1000 m",
+      "600-1000 m",
+      "500-800 m"
+     ],
+     "explanation": "pH drops to a minimum (about 7.65 in the Pacific and 7.85 in the Atlantic) around 500-800 m and then begins increasing below roughly 800-1000 m.",
+     "context": "The graph shows pH versus depth (0-5000 m) for the Pacific and Atlantic oceans.",
+     "figures": [
+      {
+       "page": 11,
+       "imgs": [
+        "p11i1"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "q12_3",
+     "num": "12",
+     "type": "short",
+     "prompt": "In which ocean does pH initially decrease more rapidly with depth?",
+     "points": 1,
+     "topic": "i",
+     "answerSource": "claude",
+     "confidence": "high",
+     "accept": [
+      "Pacific",
+      "Pacific Ocean"
+     ],
+     "explanation": "Pacific pH falls from about 8.1 to about 7.65 within the top few hundred meters, a much steeper drop than the Atlantic's (to about 7.85).",
+     "context": "The graph shows pH versus depth (0-5000 m) for the Pacific and Atlantic oceans.",
+     "figures": [
+      {
+       "page": 11,
+       "imgs": [
+        "p11i1"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "q13_3",
+     "num": "13",
+     "type": "short",
+     "prompt": "Which ocean would you expect to have more dissolved gases in the deepwater?",
+     "points": 1,
+     "topic": "c",
+     "answerSource": "claude",
+     "confidence": "low",
+     "accept": [
+      "Pacific",
+      "Pacific Ocean"
+     ],
+     "explanation": "The deep Pacific has lower pH, which reflects more dissolved CO₂ built up from respiration and decomposition in old deep water; so the Pacific, at least for CO₂. (Its deep water actually holds less oxygen, so the intended answer is uncertain.)",
+     "context": "The graph shows pH versus depth (0-5000 m) for the Pacific and Atlantic oceans.",
+     "figures": [
+      {
+       "page": 11,
+       "imgs": [
+        "p11i1"
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,636 @@
+{
+ "id": "utinv19",
+ "title": "UT Austin Invitational 2019",
+ "tournament": "University of Texas at Austin Invitational",
+ "year": 2019,
+ "division": "C",
+ "timeLimit": 50,
+ "officialKey": false,
+ "notes": "This was a B/C test given October 26, 2019 (the 2019-20 season), and the file has no answer key, so every answer was worked out by Claude. The color image sheet is missing, so the Identification section and two image-based questions are skipped. The food chain for Q12 comes from the identical question on the 2020 UT Regional test. The tiebreaker multiple-choice questions are included at 1 point each.",
+ "skipped": [
+  {
+   "num": "A-2",
+   "reason": "needs pictures from the Image Sheet, which isn't in the file"
+  },
+  {
+   "num": "A-11a",
+   "reason": "lake diagram (A, B, C) to label isn't in the file"
+  },
+  {
+   "num": "B-1 to B-6",
+   "reason": "Identification section: all 6 organisms (with every sub-part) are shown only on the missing Image Sheet"
+  },
+  {
+   "num": "Water Monitoring 1",
+   "reason": "salinometer reading (hands-on device test, tiebreaker)"
+  }
+ ],
+ "sections": [
+  {
+   "title": "A. Free Response",
+   "questions": [
+    {
+     "id": "q1",
+     "num": "1",
+     "type": "mc",
+     "prompt": "Circle the correct answer: Ponds and lakes are (lotic/lentic) ecosystems, while rivers and streams are (lotic/lentic) ecosystems.",
+     "points": 1,
+     "topic": "a",
+     "answerSource": "claude",
+     "confidence": "high",
+     "choices": [
+      "lentic; lotic",
+      "lotic; lentic"
+     ],
+     "answer": 0,
+     "explanation": "Lentic (from Latin lentus, slow) means still or standing water such as ponds and lakes. Lotic (lotus, washed) means flowing water such as rivers and streams."
+    },
+    {
+     "id": "q1a",
+     "num": "1a",
+     "type": "free",
+     "prompt": "What are the differences between lentic and lotic ecosystems?",
+     "points": 2,
+     "topic": "a",
+     "answerSource": "claude",
+     "confidence": "high",
+     "rubric": [
+      {
+       "text": "Water movement: lentic water is still/standing, lotic water flows in one direction with a current",
+       "pts": 1
+      },
+      {
+       "text": "One other real difference, e.g. lentic waters stratify and have zones (littoral, limnetic, profundal) while lotic waters are well mixed and usually higher in DO; lotic food webs rely more on material washed in from land, lentic ones on plankton",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Lentic ecosystems (lakes, ponds) have still water. They can stratify by temperature and have littoral, limnetic and profundal zones, and plankton are important producers. Lotic ecosystems (rivers, streams) have one-way flowing water that keeps them mixed and well oxygenated. Their organisms are adapted to cling against the current, and much of their energy comes from leaves and debris washed in from land.",
+     "explanation": "The key difference is flowing versus standing water, which affects mixing, oxygen, stratification and the kinds of organisms present."
+    },
+    {
+     "id": "q3",
+     "num": "3",
+     "type": "free",
+     "prompt": "San Antonio, just an hour and a half drive south of Austin, gets most of its water from the Edwards Aquifer artesian zone. San Antonio is a city, and has a large amount of impervious cover which produces runoff, a potential pollutant to the water source. Why then is the recharge zone of the Edwards Aquifer, an area far north of San Antonio, more heavily regulated in terms of impervious cover?",
+     "points": 2,
+     "topic": "f",
+     "answerSource": "claude",
+     "confidence": "high",
+     "rubric": [
+      {
+       "text": "The recharge zone is where surface water enters the aquifer (through exposed, fractured/cavernous limestone), so runoff pollution there goes straight into the drinking-water supply with little filtering",
+       "pts": 1
+      },
+      {
+       "text": "Impervious cover in the recharge zone also reduces the amount of water recharging the aquifer, while in the artesian zone the aquifer is confined beneath impermeable layers, so surface runoff there doesn't reach it",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "In the recharge zone, the aquifer's limestone is exposed at the surface, full of faults, sinkholes and caves, so rain and runoff flow almost directly into the aquifer with little filtering. Pollutants from roads and parking lots there would go straight into San Antonio's water supply, and paving also reduces how much water recharges the aquifer. In the artesian zone under San Antonio, the aquifer is confined below impermeable rock layers, so city runoff can't easily get into it.",
+     "explanation": "What matters is where water enters the aquifer, not where it is pumped out."
+    },
+    {
+     "id": "q4a",
+     "num": "4a",
+     "type": "short",
+     "prompt": "Which biogeochemical cycle does not involve the atmosphere?",
+     "points": 1,
+     "topic": "b",
+     "answerSource": "claude",
+     "confidence": "high",
+     "context": "Let's explore some biogeochemical cycles!",
+     "accept": [
+      "phosphorus cycle",
+      "phosphorus",
+      "phosphate cycle",
+      "P cycle"
+     ],
+     "explanation": "Phosphorus has no significant gas phase. It cycles through rocks, soil, water and organisms, so the atmosphere plays almost no part."
+    },
+    {
+     "id": "q4b",
+     "num": "4b",
+     "type": "free",
+     "prompt": "In addition to what other element, causes hypoxia in lakes and rivers? Describe the process in detail by which this occurs.",
+     "points": 4,
+     "topic": "b",
+     "answerSource": "claude",
+     "confidence": "medium",
+     "context": "Let's explore some biogeochemical cycles!",
+     "rubric": [
+      {
+       "text": "Names phosphorus (and nitrogen): the excess nutrients that cause eutrophication",
+       "pts": 1
+      },
+      {
+       "text": "Nutrient runoff (fertilizer, sewage) causes rapid growth of algae/phytoplankton (an algal bloom)",
+       "pts": 1
+      },
+      {
+       "text": "The algae die and sink, and bacteria decompose the large amount of dead organic matter",
+       "pts": 1
+      },
+      {
+       "text": "Decomposers' aerobic respiration uses up dissolved oxygen, producing hypoxia (worse in stratified water, and blooms also block light from submerged plants)",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Phosphorus (together with nitrogen). Excess nutrients from fertilizer runoff, sewage and detergents enter the water and fuel a bloom of algae and phytoplankton (eutrophication). When the algae die, they sink and are decomposed by bacteria. The bacteria's aerobic respiration uses up dissolved oxygen faster than it can be replaced, especially in stratified bottom water, so the water becomes hypoxic (below about 2 mg/L) and fish and invertebrates suffocate. The bloom also shades out submerged plants, which then die and add to the decay.",
+     "explanation": "The question pairs the two nutrients that cause eutrophication: nitrogen and phosphorus. Hypoxia comes from decomposition of the extra algae, not from the algae themselves."
+    },
+    {
+     "id": "q4c",
+     "num": "4c",
+     "type": "mc",
+     "prompt": "(T/F) The largest reservoir of phosphorus is metamorphic rock.",
+     "points": 1,
+     "topic": "b",
+     "answerSource": "claude",
+     "confidence": "high",
+     "context": "Let's explore some biogeochemical cycles!",
+     "choices": [
+      "True",
+      "False"
+     ],
+     "answer": 1,
+     "explanation": "Most of Earth's phosphorus is stored in sedimentary rock (phosphate rock such as apatite) and ocean sediments, not metamorphic rock."
+    },
+    {
+     "id": "q4d",
+     "num": "4d",
+     "type": "mc",
+     "prompt": "(T/F) Legumes host nitrogen fixing bacteria, and thus are good crops to plant to replenish the soil",
+     "points": 1,
+     "topic": "b",
+     "answerSource": "claude",
+     "confidence": "high",
+     "context": "Let's explore some biogeochemical cycles!",
+     "choices": [
+      "True",
+      "False"
+     ],
+     "answer": 0,
+     "explanation": "Legumes (beans, peas, clover) have root nodules containing Rhizobium bacteria that fix N₂ into ammonia, adding nitrogen to the soil. That is why they are used in crop rotation."
+    },
+    {
+     "id": "q4e",
+     "num": "4e",
+     "type": "mc",
+     "prompt": "(T/F) Ammonification is the process when nitrogen containing compounds is produced from nitrogen in the soil.",
+     "points": 1,
+     "topic": "b",
+     "answerSource": "claude",
+     "confidence": "medium",
+     "context": "Let's explore some biogeochemical cycles!",
+     "choices": [
+      "True",
+      "False"
+     ],
+     "answer": 1,
+     "explanation": "Ammonification is when decomposers convert organic nitrogen (from dead organisms and wastes) into ammonia/ammonium. It breaks nitrogen compounds down rather than producing them from soil nitrogen. The statement is worded vaguely, so this answer is a judgment call."
+    },
+    {
+     "id": "q5a",
+     "num": "5a",
+     "type": "short",
+     "prompt": "Which nutrient, nitrogen or phosphorus is the limiting nutrient in the pond?",
+     "points": 2,
+     "topic": "b",
+     "answerSource": "claude",
+     "confidence": "high",
+     "context": "In a theoretical experiment, four water samples are taken from a pond and their productivity is measured over one week. No nutrients are added to the control. Only phosphorus is added to the sample labeled \"P\", only nitrogen to the sample labeled \"N\", and both nitrogen and phosphorus to the sample labeled \"N+P\". The graph shows the results.",
+     "figures": [
+      {
+       "page": 3,
+       "box": [
+        0.113,
+        0.353,
+        0.887,
+        0.642
+       ]
+      }
+     ],
+     "accept": [
+      "nitrogen",
+      "N"
+     ],
+     "explanation": "Adding nitrogen alone raises production about as much as adding N+P, while adding phosphorus alone barely changes it. So nitrogen is limiting in this pond."
+    },
+    {
+     "id": "q5b",
+     "num": "5b",
+     "type": "free",
+     "prompt": "Why is the identity of a limiting nutrient important information for water resource managers?",
+     "points": 3,
+     "topic": "b",
+     "answerSource": "claude",
+     "confidence": "high",
+     "context": "In a theoretical experiment, four water samples are taken from a pond and their productivity is measured over one week. No nutrients are added to the control. Only phosphorus is added to the sample labeled \"P\", only nitrogen to the sample labeled \"N\", and both nitrogen and phosphorus to the sample labeled \"N+P\". The graph shows the results.",
+     "figures": [
+      {
+       "page": 3,
+       "box": [
+        0.113,
+        0.353,
+        0.887,
+        0.642
+       ]
+      }
+     ],
+     "rubric": [
+      {
+       "text": "The limiting nutrient controls how much algae/plants can grow (productivity)",
+       "pts": 1
+      },
+      {
+       "text": "Adding more of the limiting nutrient (e.g. in runoff or sewage) causes algal blooms/eutrophication",
+       "pts": 1
+      },
+      {
+       "text": "Managers can target reductions of that specific nutrient (fertilizer rules, wastewater treatment), since cutting a non-limiting nutrient won't help",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "The limiting nutrient sets the ceiling on algal and plant growth. Extra amounts of it are what trigger algal blooms and eutrophication, while adding the non-limiting nutrient has little effect. Knowing which one is limiting lets managers focus effort and money on controlling that nutrient's sources, such as fertilizer runoff or wastewater discharges.",
+     "explanation": "By Liebig's law of the minimum, growth is controlled by the scarcest resource, so controlling that one is the most effective management."
+    },
+    {
+     "id": "q6",
+     "num": "6",
+     "type": "free",
+     "prompt": "Name 3 things that are caused by water movement in estuaries",
+     "points": 4,
+     "topic": "a",
+     "answerSource": "claude",
+     "confidence": "medium",
+     "rubric": [
+      {
+       "text": "First effect, e.g. mixing of fresh and salt water, creating salinity gradients/zones (or stratification/salt wedge)",
+       "pts": 1
+      },
+      {
+       "text": "Second effect, e.g. transport and deposition of sediment (mudflats, turbidity maximum, deltas) or erosion",
+       "pts": 1
+      },
+      {
+       "text": "Third effect, e.g. distribution of nutrients and oxygen / flushing of pollutants and dispersal of larvae and plankton",
+       "pts": 1
+      },
+      {
+       "text": "Effects are correctly tied to water movement (tides, river flow, currents/waves)",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Tides, river flow and waves (1) mix fresh and salt water, creating salinity gradients and sometimes a salt wedge or stratification; (2) carry, deposit and resuspend sediment, building mudflats and marshes and creating turbidity; (3) circulate nutrients and oxygen, flush out pollutants and spread larvae and plankton. They also produce the regular flooding and draining of intertidal habitats.",
+     "explanation": "Many answers are acceptable. Estuary water movement mainly affects salinity, sediment, and the movement of nutrients, oxygen, pollutants and organisms."
+    },
+    {
+     "id": "q7",
+     "num": "7",
+     "type": "short",
+     "prompt": "_______________________ are natural polyphenol compounds that are found in plants, which protect them from predation. This bitter compounds has found its way into waterways, thereby increasing the cloudiness of water.",
+     "points": 3,
+     "topic": "i",
+     "answerSource": "claude",
+     "confidence": "high",
+     "accept": [
+      "tannins",
+      "tannin",
+      "tannic acid"
+     ],
+     "explanation": "Tannins are bitter polyphenols that deter herbivores. Leached from leaves and bark, they stain water tea-colored and reduce clarity."
+    },
+    {
+     "id": "q8a",
+     "num": "8a",
+     "type": "free",
+     "prompt": "Draw a graph showcasing how the populations will change over time.",
+     "points": 5,
+     "topic": "e",
+     "answerSource": "claude",
+     "confidence": "high",
+     "context": "Suppose there are two different populations of African cichlids in different sections of a river. Resource scarcity has caused the carrying capacity in Section I to fall to 650, the same as in Section II. In Section I the population at the start of the resource scarcity is 1000 cichlids, while in Section II the population has recently been reduced to 50 cichlids by a disease that no longer affects the population.",
+     "rubric": [
+      {
+       "text": "Axes labeled: population size vs. time, with the carrying capacity K = 650 marked",
+       "pts": 1
+      },
+      {
+       "text": "Section I starts at 1000, above K",
+       "pts": 1
+      },
+      {
+       "text": "Section I declines toward 650 and levels off at K",
+       "pts": 1
+      },
+      {
+       "text": "Section II starts at 50 and grows in an S-shaped (logistic) curve: slow, then fast, then slowing",
+       "pts": 1
+      },
+      {
+       "text": "Section II levels off at K = 650, so both populations end at the same size",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Graph of population (y) vs. time (x) with a dashed line at K = 650. Section I starts at 1000 and drops (fast at first, then more slowly) until it levels off at 650; it may dip slightly below and oscillate before settling. Section II starts at 50 and follows a logistic S-curve: slow growth at first, fastest growth near K/2 (325), then slowing as it approaches and levels off at 650.",
+     "explanation": "Both populations move toward the same carrying capacity. One overshoots K and declines; the other grows logistically from a low starting size."
+    },
+    {
+     "id": "q8b",
+     "num": "8b",
+     "type": "free",
+     "prompt": "Compare the level of intraspecific competition between members of Section II's population when the population is between 50 and 100 members and when it is near 650 members.",
+     "points": 2,
+     "topic": "e",
+     "answerSource": "claude",
+     "confidence": "high",
+     "context": "Suppose there are two different populations of African cichlids in different sections of a river. Resource scarcity has caused the carrying capacity in Section I to fall to 650, the same as in Section II. In Section I the population at the start of the resource scarcity is 1000 cichlids, while in Section II the population has recently been reduced to 50 cichlids by a disease that no longer affects the population.",
+     "rubric": [
+      {
+       "text": "At 50-100 members intraspecific competition is low because resources per individual are plentiful",
+       "pts": 1
+      },
+      {
+       "text": "Near 650 (carrying capacity) intraspecific competition is high, which slows growth to near zero",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "When the population is small (50-100), there are plenty of resources for each fish, so competition among cichlids is low and the population grows quickly. Near 650, the carrying capacity, individuals compete strongly for limited food and space, and that competition slows population growth to about zero.",
+     "explanation": "Intraspecific competition is density-dependent: it gets stronger as the population approaches carrying capacity."
+    },
+    {
+     "id": "q8c",
+     "num": "8c",
+     "type": "free",
+     "prompt": "African cichlids prefer aqueous environments that are basic. Why would they love any body of water with banks consisting of limestone? Describe the process that makes this environment a good fit for cichlids.",
+     "points": 3,
+     "topic": "c",
+     "answerSource": "claude",
+     "confidence": "high",
+     "context": "Suppose there are two different populations of African cichlids in different sections of a river. Resource scarcity has caused the carrying capacity in Section I to fall to 650, the same as in Section II. In Section I the population at the start of the resource scarcity is 1000 cichlids, while in Section II the population has recently been reduced to 50 cichlids by a disease that no longer affects the population.",
+     "rubric": [
+      {
+       "text": "Limestone (CaCO₃) dissolves/weathers into the water, especially with carbonic acid from dissolved CO₂",
+       "pts": 1
+      },
+      {
+       "text": "This releases carbonate/bicarbonate ions that neutralize H⁺, raising the pH (e.g. CaCO₃ + H₂CO₃ → Ca²⁺ + 2HCO₃⁻)",
+       "pts": 1
+      },
+      {
+       "text": "The added alkalinity buffers the water, keeping it basic and stable against acid inputs (and it is hard water rich in Ca²⁺)",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Limestone is calcium carbonate. Water containing carbonic acid slowly dissolves it: CaCO₃ + H₂CO₃ → Ca²⁺ + 2HCO₃⁻. The carbonate and bicarbonate ions take up H⁺ ions, so the pH rises (often to about 8) and the water becomes hard and alkaline. The bicarbonate also buffers the water, so its pH stays high and stable even when acids are added, which suits cichlids that need basic water.",
+     "explanation": "Carbonate rock both raises pH and adds buffering capacity (alkalinity)."
+    },
+    {
+     "id": "q8d",
+     "num": "8d",
+     "type": "free",
+     "prompt": "Suppose that some sort of pollution suddenly introduces sulfur dioxide gas and carbon dioxide gas into the river, affecting both Sections I and II. How would this affect the populations of African cichlids?",
+     "points": 1,
+     "topic": "c",
+     "answerSource": "claude",
+     "confidence": "high",
+     "context": "Suppose there are two different populations of African cichlids in different sections of a river. Resource scarcity has caused the carrying capacity in Section I to fall to 650, the same as in Section II. In Section I the population at the start of the resource scarcity is 1000 cichlids, while in Section II the population has recently been reduced to 50 cichlids by a disease that no longer affects the population.",
+     "rubric": [
+      {
+       "text": "The gases dissolve to form acids (sulfurous/sulfuric and carbonic acid), lowering pH, so the cichlid populations would decline (carrying capacity drops)",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "SO₂ and CO₂ dissolve in water to form sulfurous/sulfuric acid and carbonic acid, lowering the pH. Cichlids need basic water, so the more acidic river would stress them and both populations would decline. (Limestone buffering could soften the effect for a while.)",
+     "explanation": "Both gases are acid-forming, which works against these fish's preference for basic water."
+    },
+    {
+     "id": "q9",
+     "num": "9",
+     "type": "short",
+     "prompt": "The qualitative method of testing for phosphates in a solution depends on the fact that after a sample that contains phosphate ions is acidified with nitric acid and ammonium molybdate is added, it will produce a noticeable ______________.",
+     "points": 3,
+     "topic": "i",
+     "answerSource": "claude",
+     "confidence": "high",
+     "accept": [
+      "yellow precipitate",
+      "precipitate",
+      "yellow color",
+      "yellow"
+     ],
+     "explanation": "Phosphate reacts with ammonium molybdate in nitric acid to form a yellow precipitate of ammonium phosphomolybdate."
+    },
+    {
+     "id": "q10",
+     "num": "10",
+     "type": "free",
+     "prompt": "How does the presence of limestone rock (CaCO₃) in and around a body of water affect the water's pH?",
+     "points": 3,
+     "topic": "c",
+     "answerSource": "claude",
+     "confidence": "high",
+     "rubric": [
+      {
+       "text": "It raises the pH (makes the water more basic/alkaline) or neutralizes acidity",
+       "pts": 1
+      },
+      {
+       "text": "Because CaCO₃ dissolves, releasing carbonate/bicarbonate that react with H⁺ (CaCO₃ + H⁺ → Ca²⁺ + HCO₃⁻)",
+       "pts": 1
+      },
+      {
+       "text": "It increases alkalinity/buffering capacity, so the water resists pH drops (e.g. from acid rain)",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Limestone raises the pH. Calcium carbonate dissolves (CaCO₃ + H₂CO₃ → Ca²⁺ + 2HCO₃⁻), and the carbonate and bicarbonate ions neutralize H⁺, making the water more alkaline. The bicarbonate also buffers the water against acid rain and other acid inputs, so its pH stays stable.",
+     "explanation": "Carbonate minerals are natural antacids for water bodies."
+    },
+    {
+     "id": "q11b",
+     "num": "11b",
+     "type": "free",
+     "prompt": "True/False. If False, correct the statement: Algal blooms and increased plant growth results in more detritus and can lead to oxygen saturation due to increased decomposition.",
+     "points": 2,
+     "topic": "f",
+     "answerSource": "claude",
+     "confidence": "high",
+     "rubric": [
+      {
+       "text": "False",
+       "pts": 1
+      },
+      {
+       "text": "Correction: increased decomposition leads to oxygen depletion (hypoxia/anoxia), not saturation",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "False. Algal blooms and extra plant growth do produce more detritus, but its decomposition by bacteria uses up dissolved oxygen, causing oxygen depletion (hypoxia), not oxygen saturation.",
+     "explanation": "Decomposers consume oxygen, so more decomposition means less dissolved oxygen."
+    },
+    {
+     "id": "q12a",
+     "num": "12a",
+     "type": "short",
+     "prompt": "Based on its position in this chain, a pike is a ___________________________ order consumer",
+     "points": 2,
+     "topic": "e",
+     "answerSource": "claude",
+     "confidence": "high",
+     "context": "Food chain: Diatom → Water flea → Hawker dragonfly → Pike → Heron\n(The original image sheet is missing from the file. This is the food chain from the identical question on the 2020 UT Austin Regional test.)",
+     "accept": [
+      "third",
+      "tertiary",
+      "3rd",
+      "third order",
+      "third-order"
+     ],
+     "explanation": "Diatoms are producers, water fleas are primary (first-order) consumers, dragonflies are secondary, and pike are tertiary (third-order) consumers."
+    },
+    {
+     "id": "q12b",
+     "num": "12b",
+     "type": "numeric",
+     "prompt": "A heron has a mass of 3 kilograms. Approximately how much biomass of diatoms is required to sustain one heron?",
+     "points": 3,
+     "topic": "e",
+     "answerSource": "claude",
+     "confidence": "medium",
+     "context": "Food chain: Diatom → Water flea → Hawker dragonfly → Pike → Heron\n(The original image sheet is missing from the file. This is the food chain from the identical question on the 2020 UT Austin Regional test.)",
+     "value": 30000,
+     "tol": 600,
+     "unit": "kg",
+     "explanation": "With about 10% of energy passed from each trophic level to the next, there are four transfers from diatoms to heron: 3 kg × 10⁴ = 30,000 kg of diatoms."
+    },
+    {
+     "id": "q13",
+     "num": "13",
+     "type": "free",
+     "prompt": "Place the following steps of drinking water treatment in order: fluoridation/chlorination, filtration, flocculation/coagulation",
+     "points": 3,
+     "topic": "d",
+     "answerSource": "claude",
+     "confidence": "high",
+     "rubric": [
+      {
+       "text": "First: flocculation/coagulation",
+       "pts": 1
+      },
+      {
+       "text": "Second: filtration",
+       "pts": 1
+      },
+      {
+       "text": "Third: fluoridation/chlorination",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Flocculation/coagulation → filtration → fluoridation/chlorination.",
+     "explanation": "Coagulants clump particles into floc that settles out, filters then remove the remaining particles, and disinfection and fluoridation come last so the chemicals act on clean water."
+    }
+   ]
+  },
+  {
+   "title": "C. Tiebreaker",
+   "context": "These multiple-choice questions were the test's tiebreakers.",
+   "questions": [
+    {
+     "id": "qC1",
+     "num": "C1",
+     "type": "mc",
+     "prompt": "Fecal coliform levels are monitored because:",
+     "points": 1,
+     "topic": "i",
+     "answerSource": "claude",
+     "confidence": "medium",
+     "choices": [
+      "They are disease causing agents",
+      "There is a correlation between fecal coliform counts and the probability of contracting a disease from water",
+      "There is a correlation between fecal coliform counts and the level of nitrites in the water",
+      "Pathogens are relatively scarce in water, making them difficult to monitor directly"
+     ],
+     "answer": 1,
+     "explanation": "Most fecal coliforms are harmless themselves. They are indicator organisms: high counts mean fecal contamination and a higher chance that pathogens are present. (Choice D is part of why indicators are used, but B is the reason the counts are meaningful.)"
+    },
+    {
+     "id": "qC2",
+     "num": "C2",
+     "type": "multi",
+     "prompt": "Which of the following are concerns with the presence of nitrates in surface waters? (Select all that apply)",
+     "points": 1,
+     "topic": "i",
+     "answerSource": "claude",
+     "confidence": "high",
+     "choices": [
+      "Nitrates are toxic for young humans and livestock",
+      "Nitrates react reality with oxygen, lowering dissolved oxygen levels",
+      "Nitrates contribute to the process of eutrophication",
+      "Nitrates combine with suspended solids in water to produce sticky particles that clog water intake pipes."
+     ],
+     "answers": [
+      0,
+      2
+     ],
+     "explanation": "High nitrate causes methemoglobinemia (\"blue baby syndrome\") in infants and poisons livestock, and nitrate is a nutrient that fuels eutrophication. Nitrate doesn't react directly with O₂ or form sticky particles."
+    },
+    {
+     "id": "qC3",
+     "num": "C3",
+     "type": "mc",
+     "prompt": "The water quality index (WQI) is used by many to evaluate and compare waters the world over. Which of the nine tests is weighted the highest?",
+     "points": 1,
+     "topic": "i",
+     "answerSource": "claude",
+     "confidence": "high",
+     "choices": [
+      "nitrates",
+      "O2",
+      "pH",
+      "Phosphates"
+     ],
+     "answer": 1,
+     "explanation": "In the NSF Water Quality Index, dissolved oxygen has the largest weight (0.17), ahead of fecal coliform (0.16) and pH (0.11)."
+    },
+    {
+     "id": "qC4",
+     "num": "C4",
+     "type": "mc",
+     "prompt": "Ammonification is the term to describe",
+     "points": 1,
+     "topic": "b",
+     "answerSource": "claude",
+     "confidence": "low",
+     "choices": [
+      "Gaseous Nitrogen to Nitrate",
+      "Nitrate to Ammonia",
+      "Ammonia to Nitrate",
+      "Nitrate to Gaseous Nitrogen"
+     ],
+     "answer": 1,
+     "explanation": "Ammonification usually means organic nitrogen → ammonia, which isn't listed. Of the choices, nitrate → ammonia (dissimilatory nitrate reduction, sometimes called nitrate ammonification) is the only one that ends in ammonia. Ammonia → nitrate is nitrification and nitrate → N₂ is denitrification."
+    },
+    {
+     "id": "qC5",
+     "num": "C5",
+     "type": "mc",
+     "prompt": "Which of the following is not a result of cultural eutrophication of a lake?",
+     "points": 1,
+     "topic": "f",
+     "answerSource": "claude",
+     "confidence": "high",
+     "choices": [
+      "Increased algal blooms",
+      "Increased sedimentation",
+      "Both A and B",
+      "Increased transparency",
+      "Decreased species diversity",
+      "Decreased DO concentrations"
+     ],
+     "answer": 3,
+     "explanation": "Eutrophication makes water cloudier, because algae and suspended organic matter reduce transparency. The other choices are all results of it."
+    }
+   ]
+  }
+ ]
+}

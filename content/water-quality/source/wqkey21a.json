@@ -1,0 +1,952 @@
+{
+ "id": "wqkey21a",
+ "title": "CWRU Invitational 2021",
+ "tournament": "CWRU Invitational",
+ "year": 2021,
+ "division": "C",
+ "timeLimit": 50,
+ "officialKey": true,
+ "notes": "Answers come from the Scilympiad answer key (Case Western Reserve University Invitational, February 6, 2021). Several questions used pictures from a separate image document that isn't in this file, so they were skipped. Question 46's data table was rebuilt from the numbers in the key.",
+ "skipped": [
+  {
+   "num": "16",
+   "reason": "needs the river diagram from the separate image document, which isn't in the file"
+  },
+  {
+   "num": "20",
+   "reason": "exact duplicate of question 19"
+  },
+  {
+   "num": "27",
+   "reason": "needs the coral disease photo from the separate image document"
+  },
+  {
+   "num": "30",
+   "reason": "needs the organism photo from the separate image document"
+  },
+  {
+   "num": "40",
+   "reason": "needs the depth profile graph from the separate image document"
+  },
+  {
+   "num": "41",
+   "reason": "needs the aragonite saturation graph from the separate image document"
+  }
+ ],
+ "sections": [
+  {
+   "title": "Estuaries and Aquatic Ecology",
+   "questions": [
+    {
+     "id": "q1",
+     "num": "1",
+     "type": "mc",
+     "prompt": "In a partially mixed estuary salt water is mixed ________ and freshwater is mixed _______.",
+     "points": 1,
+     "topic": "a",
+     "choices": [
+      "downward, upward",
+      "upward, downward",
+      "horizontally, vertically",
+      "vertically, horizontally"
+     ],
+     "answer": 1,
+     "answerSource": "key",
+     "explanation": "In a partially mixed estuary, tides cause turbulence that mixes salty bottom water upward into the fresher surface layer and surface freshwater downward, so salinity changes gradually with depth."
+    },
+    {
+     "id": "q2",
+     "num": "2",
+     "type": "mc",
+     "prompt": "What is the freezing point of water?",
+     "points": 1,
+     "topic": "c",
+     "choices": [
+      "0 F",
+      "34 F",
+      "-18 F",
+      "32 F"
+     ],
+     "answer": 3,
+     "answerSource": "key",
+     "explanation": "Pure water freezes at 0 °C, which is 32 °F. (Seawater freezes lower, about 28.4 °F, because of its dissolved salts.)"
+    },
+    {
+     "id": "q3",
+     "num": "3",
+     "type": "multi",
+     "prompt": "What features may vary along the length of an estuary? (Circle all that apply)",
+     "points": 1,
+     "topic": "a",
+     "choices": [
+      "Salinity",
+      "Surface Tension",
+      "Light Levels",
+      "Temperature"
+     ],
+     "answers": [
+      0,
+      2,
+      3
+     ],
+     "answerSource": "key",
+     "explanation": "Salinity, temperature and light (turbidity) all change as you move from the river mouth toward the sea. Surface tension stays essentially constant."
+    },
+    {
+     "id": "q4",
+     "num": "4",
+     "type": "mc",
+     "prompt": "True or False. Kelp forests occur in warm, nutrient rich areas of shallow coastal waters.",
+     "points": 1,
+     "topic": "a",
+     "choices": [
+      "True",
+      "False"
+     ],
+     "answer": 1,
+     "answerSource": "key",
+     "explanation": "Kelp forests grow in cold, nutrient-rich shallow coastal waters (generally below about 20 °C), not warm water."
+    },
+    {
+     "id": "q5",
+     "num": "5",
+     "type": "free",
+     "prompt": "Name two ways in which human activity is or has been a threat to estuaries.",
+     "points": 1.0,
+     "topic": "a",
+     "rubric": [
+      {
+       "text": "One valid threat (e.g., coastal development, invasive species, overfishing, dams, climate change, pollution/nutrient runoff)",
+       "pts": 0.5
+      },
+      {
+       "text": "A second valid threat",
+       "pts": 0.5
+      }
+     ],
+     "modelAnswer": "Coastal development that destroys wetlands, and nutrient runoff from farms and lawns that causes eutrophication. Others: introducing invasive species, overfishing, dams that change freshwater flow, and global climate change.",
+     "answerSource": "key",
+     "explanation": "Development, pollution, invasive species, overfishing, dams and climate change all degrade estuaries."
+    },
+    {
+     "id": "q6",
+     "num": "6",
+     "type": "free",
+     "prompt": "Your teacher brings you to a nearby lake for a class field trip and explains that due to low amounts of nitrogen, organisms in the lake must compete for resources. \"What does your teacher say would be the outcome of adding a large amount of nitrogen to the lake?\"",
+     "points": 1.0,
+     "topic": "b",
+     "rubric": [
+      {
+       "text": "Adding a large amount of the limiting nutrient causes eutrophication",
+       "pts": 0.5
+      },
+      {
+       "text": "Leading to algal blooms (and effects such as tainted drinking water, disruption of the food chain)",
+       "pts": 0.5
+      }
+     ],
+     "modelAnswer": "Nitrogen is the limiting resource, so adding a lot of it would cause eutrophication: algal blooms would explode, then die and decompose, depleting oxygen, tainting drinking water and disrupting the food chain.",
+     "answerSource": "key",
+     "explanation": "Removing a limiting nutrient's limit lets algae grow unchecked, which is eutrophication."
+    },
+    {
+     "id": "q7",
+     "num": "7",
+     "type": "short",
+     "prompt": "Between point source pollutants and non-point source pollutants, which is more likely to enter an estuary?",
+     "points": 1,
+     "topic": "f",
+     "accept": [
+      "non-point source",
+      "nonpoint source",
+      "non-point",
+      "nonpoint",
+      "non point source",
+      "NPS"
+     ],
+     "answerSource": "key",
+     "explanation": "Estuaries collect runoff from their whole watershed, so diffuse nonpoint source pollution (farm, lawn and street runoff) is the larger and more likely input."
+    },
+    {
+     "id": "q8",
+     "num": "8",
+     "type": "free",
+     "prompt": "How does Carbon Dioxide regulate the pH of Seawater?",
+     "points": 1,
+     "topic": "c",
+     "rubric": [
+      {
+       "text": "The carbon dioxide - carbonic acid - bicarbonate (carbonate) system acts as a buffer, keeping seawater pH in a narrow range",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "CO₂ dissolves to form carbonic acid, which dissociates into bicarbonate and carbonate. This carbonate system acts as a buffer: it absorbs or releases H⁺ to keep seawater pH in a narrow range (about 8.1-8.2).",
+     "answerSource": "key",
+     "explanation": "The CO₂/H₂CO₃/HCO₃⁻/CO₃²⁻ equilibria absorb or release H⁺, buffering seawater pH."
+    },
+    {
+     "id": "q9",
+     "num": "9",
+     "type": "mc",
+     "prompt": "What is the rate at which pressure generally increases?",
+     "points": 1,
+     "topic": "a",
+     "choices": [
+      "1 atm/10 m water",
+      "1 atm/15 m water",
+      "1 atm/8 m water",
+      "1 atm/5 m water"
+     ],
+     "answer": 0,
+     "answerSource": "key",
+     "explanation": "Every 10 m (about 33 ft) of seawater adds roughly 1 atmosphere of pressure."
+    },
+    {
+     "id": "q10",
+     "num": "10",
+     "type": "free",
+     "prompt": "An oil spill has recently occurred in an area near you. Your area is known to be a popular tourist attraction for exotic birds. What can you expect relatively soon?",
+     "points": 1.0,
+     "topic": "f",
+     "rubric": [
+      {
+       "text": "Oil reduces the water repellency/insulation of birds' feathers, so many birds die (exposure, hypothermia, poisoning)",
+       "pts": 0.5
+      },
+      {
+       "text": "Tourism will decrease",
+       "pts": 0.5
+      }
+     ],
+     "modelAnswer": "Oil coats birds' feathers and destroys their water repellency and insulation, exposing them to cold and causing poisoning when they preen, so many birds will die. With fewer birds and oiled beaches, tourism will drop.",
+     "answerSource": "key",
+     "explanation": "Oiled feathers lose waterproofing and insulation, killing birds and hurting the bird-watching economy."
+    },
+    {
+     "id": "q11",
+     "num": "11",
+     "type": "free",
+     "prompt": "How do mangroves offer protection from natural disasters?",
+     "points": 1.0,
+     "topic": "a",
+     "rubric": [
+      {
+       "text": "They buffer coasts against catastrophic events such as tsunamis, tropical cyclones/storm surge and tidal bores",
+       "pts": 0.5
+      },
+      {
+       "text": "Their roots trap sediment and dampen shoreline erosion",
+       "pts": 0.5
+      }
+     ],
+     "modelAnswer": "Mangrove forests' dense roots and trunks absorb wave energy from tsunamis, tropical cyclones, storm surge and tidal bores, and their roots hold sediment, reducing shoreline erosion.",
+     "answerSource": "key",
+     "explanation": "Dense mangrove roots slow water and hold sediment, absorbing wave energy and limiting erosion."
+    }
+   ]
+  },
+  {
+   "title": "Populations and Treatment",
+   "questions": [
+    {
+     "id": "q12a",
+     "num": "12a",
+     "type": "mc",
+     "prompt": "Squid",
+     "points": 0.25,
+     "topic": "e",
+     "context": "Label each organism with its survivorship curve type.",
+     "choices": [
+      "Type I",
+      "Type II",
+      "Type III"
+     ],
+     "answer": 2,
+     "answerSource": "key",
+     "explanation": "Squid produce huge numbers of eggs with no parental care, so most die young: Type III."
+    },
+    {
+     "id": "q12b",
+     "num": "12b",
+     "type": "mc",
+     "prompt": "Turtle",
+     "points": 0.25,
+     "topic": "e",
+     "context": "Label each organism with its survivorship curve type.",
+     "choices": [
+      "Type I",
+      "Type II",
+      "Type III"
+     ],
+     "answer": 2,
+     "answerSource": "key",
+     "explanation": "Sea turtles lay many eggs and most hatchlings die early: Type III."
+    },
+    {
+     "id": "q12c",
+     "num": "12c",
+     "type": "mc",
+     "prompt": "Human",
+     "points": 0.25,
+     "topic": "e",
+     "context": "Label each organism with its survivorship curve type.",
+     "choices": [
+      "Type I",
+      "Type II",
+      "Type III"
+     ],
+     "answer": 0,
+     "answerSource": "key",
+     "explanation": "Humans have few offspring and high parental care, so most survive to old age: Type I."
+    },
+    {
+     "id": "q12d",
+     "num": "12d",
+     "type": "mc",
+     "prompt": "Seagull",
+     "points": 0.25,
+     "topic": "e",
+     "context": "Label each organism with its survivorship curve type.",
+     "choices": [
+      "Type I",
+      "Type II",
+      "Type III"
+     ],
+     "answer": 1,
+     "answerSource": "key",
+     "explanation": "Birds such as gulls die at a roughly constant rate throughout life: Type II."
+    },
+    {
+     "id": "q13",
+     "num": "13",
+     "type": "free",
+     "prompt": "Describe (to the best of your ability) a proper survivorship curve for a turtle.",
+     "points": 1.0,
+     "topic": "e",
+     "rubric": [
+      {
+       "text": "Starts at a high number of survivors at age 0 and drops steeply early in life",
+       "pts": 0.5
+      },
+      {
+       "text": "Then levels off, approaching the x-axis without touching it (Type III shape)",
+       "pts": 0.5
+      }
+     ],
+     "modelAnswer": "A Type III curve: survivors start high at x = 0 and drop very quickly to a small number early in life (around x = 2 on the key's scale), then the curve flattens out, approaching the x-axis without touching it.",
+     "answerSource": "key",
+     "explanation": "Turtles lose most hatchlings early, then the few survivors live long lives, giving a concave Type III curve."
+    },
+    {
+     "id": "q14",
+     "num": "14",
+     "type": "multi",
+     "prompt": "What type of filtration method is the most common in municipal wastewater treatment? (Circle all that apply)",
+     "points": 1,
+     "topic": "d",
+     "choices": [
+      "Sand",
+      "Fabric",
+      "Bacterial",
+      "Gravel"
+     ],
+     "answers": [
+      0,
+      3
+     ],
+     "answerSource": "key",
+     "explanation": "Granular media filters made of sand and gravel layers are the most common filters used in municipal treatment."
+    },
+    {
+     "id": "q15",
+     "num": "15",
+     "type": "free",
+     "prompt": "Discuss two drawbacks of using mechanical filtration systems at a wastewater treatment plant.",
+     "points": 2,
+     "topic": "d",
+     "rubric": [
+      {
+       "text": "Debris stays trapped in the filter, still exposed to the water, until it is removed manually",
+       "pts": 1
+      },
+      {
+       "text": "Trapped organic debris keeps breaking down and releases ammonia (or: few mechanical filtration options exist)",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Trapped debris remains in contact with the water until someone manually cleans or backwashes the filter, and organic matter caught in the filter keeps decomposing and releasing ammonia back into the water. Another drawback given by the key is that there is little variety in mechanical filtration options.",
+     "answerSource": "key",
+     "explanation": "Mechanical filters only hold solids; they need manual cleaning, and decaying trapped material adds nutrients like ammonia back."
+    },
+    {
+     "id": "q17",
+     "num": "17",
+     "type": "free",
+     "prompt": "What are some drawbacks of the River Continuum Concept?",
+     "points": 1,
+     "topic": "a",
+     "rubric": [
+      {
+       "text": "It is an idealized, even model that doesn't account for disturbances and irregularities, e.g., dams or natural events like flooding",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "The River Continuum Concept describes a perfect, gradual change from headwaters to mouth. It doesn't account for disturbances and irregularities such as dams, tributaries, or natural events like floods that interrupt the continuum.",
+     "answerSource": "key",
+     "explanation": "Real rivers have dams, floods and tributaries that break the smooth gradient the model assumes."
+    },
+    {
+     "id": "q18",
+     "num": "18",
+     "type": "free",
+     "prompt": "You and your environmentalist friend are taking a walk in the neighborhood and pass a new mansion being built with a stunning lawn and a swimming pool. Your friend shakes his head. You ask him why he is disappointed. What do you think he says to you?",
+     "points": 2,
+     "topic": "f",
+     "rubric": [
+      {
+       "text": "Construction (even home projects like pools and additions) releases concentrated sediment into waterways",
+       "pts": 1
+      },
+      {
+       "text": "Explains the harm to the environment (e.g., turbidity, smothered habitat; lawn fertilizer runoff causing eutrophication)",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Construction is the source of the most concentrated sediment releases, even small home projects like additions and swimming pools. Sediment runs off into streams and estuaries, raising turbidity, blocking light and smothering habitats, and the fertilized lawn will add nutrient runoff that feeds algal blooms.",
+     "answerSource": "key",
+     "explanation": "Bare soil at construction sites erodes easily, so building projects are major sediment sources."
+    },
+    {
+     "id": "q19",
+     "num": "19",
+     "type": "free",
+     "prompt": "What is the difference between an r and k selected species? Give an example of each?",
+     "points": 2,
+     "topic": "e",
+     "rubric": [
+      {
+       "text": "r-selected: many offspring that grow rapidly, little care, often in less competitive/unstable environments; with an example (e.g., oysters, most fish, mosquitoes)",
+       "pts": 1
+      },
+      {
+       "text": "K-selected: few offspring, each with a higher probability of surviving to maturity (more parental care); with an example (e.g., whales, humans, elephants)",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "r-selected species produce many small offspring that grow rapidly with little parental care and are found in less competitive, unstable or low-quality environments; most die young (e.g., oysters, coral larvae, mosquitoes). K-selected species produce few offspring with lots of investment, so each has a higher chance of surviving to maturity; they live near carrying capacity in stable environments (e.g., whales, dolphins, humans).",
+     "answerSource": "key",
+     "explanation": "r strategists maximize the number of offspring; K strategists maximize each offspring's survival."
+    },
+    {
+     "id": "q21",
+     "num": "21",
+     "type": "free",
+     "prompt": "Tie Breaker: List and describe as many natural cycles as possible.",
+     "points": 0.1,
+     "topic": "b",
+     "rubric": [
+      {
+       "text": "Carbon cycle named and described",
+       "pts": 0.02
+      },
+      {
+       "text": "Nitrogen cycle named and described",
+       "pts": 0.02
+      },
+      {
+       "text": "Oxygen cycle named and described",
+       "pts": 0.02
+      },
+      {
+       "text": "Water cycle named and described",
+       "pts": 0.02
+      },
+      {
+       "text": "Phosphorus cycle named and described",
+       "pts": 0.02
+      }
+     ],
+     "modelAnswer": "Carbon cycle (CO₂ taken up by photosynthesis, released by respiration, decomposition and combustion); nitrogen cycle (fixation, nitrification, assimilation, ammonification, denitrification); oxygen cycle (released by photosynthesis, used in respiration); water cycle (evaporation, condensation, precipitation, runoff, infiltration); phosphorus cycle (weathering of rock, uptake, decomposition, sedimentation). Each cycle earns 0.01 for naming it and 0.01 for describing it.",
+     "answerSource": "key",
+     "explanation": "Tiebreaker: the key lists carbon, nitrogen, oxygen, water and phosphorus at 0.01 each for naming and 0.01 for describing."
+    }
+   ]
+  },
+  {
+   "title": "Coral Reefs",
+   "questions": [
+    {
+     "id": "q22",
+     "num": "22",
+     "type": "free",
+     "prompt": "What is the difference between Hermatypic Corals and Ahermatypic Corals?",
+     "points": 1.0,
+     "topic": "g",
+     "rubric": [
+      {
+       "text": "Hermatypic corals build reefs (large colonies) and have symbiotic zooxanthellae",
+       "pts": 0.5
+      },
+      {
+       "text": "Ahermatypic corals are solitary or form small colonies, often lack zooxanthellae and don't build reefs",
+       "pts": 0.5
+      }
+     ],
+     "modelAnswer": "Hermatypic corals are reef-building corals that form large colonies and have a symbiotic relationship with the dinoflagellate zooxanthellae. Ahermatypic corals are solitary or form small colonies, often lack zooxanthellae, and do not build reefs.",
+     "answerSource": "key",
+     "explanation": "'Herma' means reef: hermatypic corals build reefs with help from their zooxanthellae."
+    },
+    {
+     "id": "q23",
+     "num": "23",
+     "type": "multi",
+     "prompt": "What are some requirements for Coral Reef Formation? (Circle all that apply)",
+     "points": 1,
+     "topic": "g",
+     "choices": [
+      "Low nutrient waters",
+      "Solid base with a substance/layer for attachment",
+      "Decent water circulation",
+      "High deposits of salt in the area",
+      "All of the above"
+     ],
+     "answers": [
+      0,
+      1,
+      2
+     ],
+     "answerSource": "key",
+     "explanation": "Reefs need clear, low-nutrient water, a hard substrate for larvae to settle on, and good circulation to bring food and oxygen. Salt deposits aren't a requirement."
+    },
+    {
+     "id": "q24",
+     "num": "24",
+     "type": "free",
+     "prompt": "Please list the stages of coral reef development in order.",
+     "points": 1,
+     "topic": "g",
+     "rubric": [
+      {
+       "text": "Spawning > fertilizing > planula larvae settlement > cloning (budding), in order",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Spawning → fertilization → planula larva settlement → cloning (budding into a colony).",
+     "answerSource": "key",
+     "explanation": "Gametes are spawned and fertilized, planula larvae settle on hard substrate, then the founding polyp clones itself by budding to form a colony."
+    },
+    {
+     "id": "q25",
+     "num": "25",
+     "type": "free",
+     "prompt": "How would you discern the age of a coral reef?",
+     "points": 1,
+     "topic": "g",
+     "rubric": [
+      {
+       "text": "Count the number of coral growth layers (bands)",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Count the coral's annual growth layers (density bands), much like tree rings.",
+     "answerSource": "key",
+     "explanation": "Coral skeletons lay down yearly density bands that can be counted, like tree rings."
+    },
+    {
+     "id": "q26",
+     "num": "26",
+     "type": "free",
+     "prompt": "List 2 threats to coral reefs and how they affect the reef. (consequences)",
+     "points": 1.0,
+     "topic": "g",
+     "rubric": [
+      {
+       "text": "Two valid threats (e.g., chemical pollutants, excess nutrients, sedimentation, bleaching, disease, climate change/ocean acidification, overfishing)",
+       "pts": 0.5
+      },
+      {
+       "text": "Their consequences (e.g., loss of reef builders, reduced species richness, macroalgae dominance, lowered resilience, loss of ecosystem services)",
+       "pts": 0.5
+      }
+     ],
+     "modelAnswer": "Excess nutrients lead to dominance of macroalgae that overgrow corals; ocean warming causes bleaching, killing sensitive reef builders and reducing species richness. Other threats: chemical pollutants, sedimentation, disease, ocean acidification, overfishing. Consequences: lower reef resilience and loss of ecosystem goods and services.",
+     "answerSource": "key",
+     "explanation": "Each threat ultimately kills or weakens reef-building corals, which reduces diversity and the services reefs provide."
+    },
+    {
+     "id": "q28",
+     "num": "28",
+     "type": "free",
+     "prompt": "Coral bleaching has become a problem in many coral reefs around the globe. Please explain what causes coral bleaching as well as what happens during coral bleaching.",
+     "points": 1.0,
+     "topic": "g",
+     "rubric": [
+      {
+       "text": "Cause: stress (e.g., unusually high/low temperature, high/low salinity, sedimentation) makes coral expel its zooxanthellae",
+       "pts": 0.5
+      },
+      {
+       "text": "What happens: coral loses its color; it is weakened (poor recovery, more disease, less reproduction) and may die",
+       "pts": 0.5
+      }
+     ],
+     "modelAnswer": "Stress such as unusually high or low temperature, high or low salinity, or excessive sedimentation makes the coral release its symbiotic zooxanthellae. Without them the coral loses its color (turns white) and its main food source. Bleaching inhibits recovery from tissue damage, increases mortality, reduces reproductive success and makes the coral more susceptible to disease.",
+     "answerSource": "key",
+     "explanation": "Bleaching is the breakdown of the coral-zooxanthellae symbiosis under stress, which leaves the coral white and starving."
+    },
+    {
+     "id": "q29",
+     "num": "29",
+     "type": "free",
+     "prompt": "How might Coral bleaching affect us humans? (two ways)",
+     "points": 2,
+     "topic": "g",
+     "rubric": [
+      {
+       "text": "One way, e.g., loss of coastal protection from waves/storm surge (needing costly seawalls)",
+       "pts": 1
+      },
+      {
+       "text": "A second way, e.g., less food security/fisheries (lost spawning and nursery habitat), lost livelihoods or tourism",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Bleached, dying reefs stop absorbing wave and storm-surge energy, leaving coastal communities exposed or forced to build expensive seawalls. Losing reefs also removes fish and crustacean spawning and nursery habitat, worsening overfishing and food security, and it hurts livelihoods and tourism.",
+     "answerSource": "key",
+     "explanation": "People depend on reefs for shoreline protection, fisheries and tourism, all of which suffer when coral dies."
+    },
+    {
+     "id": "q31",
+     "num": "31",
+     "type": "free",
+     "prompt": "Explain what Zooxanthellae give to the coral and what the coral do to the materials received by the Zooxanthellae.",
+     "points": 1.0,
+     "topic": "g",
+     "rubric": [
+      {
+       "text": "Zooxanthellae supply products of photosynthesis: glucose, glycerol and amino acids",
+       "pts": 0.5
+      },
+      {
+       "text": "Coral uses them to make proteins, fats and carbohydrates and to produce calcium carbonate",
+       "pts": 0.5
+      }
+     ],
+     "modelAnswer": "Zooxanthellae give the coral products of photosynthesis: glucose, glycerol and amino acids. The coral uses these to make proteins, fats and carbohydrates and to build its calcium carbonate skeleton.",
+     "answerSource": "key",
+     "explanation": "The algae's photosynthetic products fuel the coral's metabolism and skeleton building."
+    },
+    {
+     "id": "q32",
+     "num": "32",
+     "type": "free",
+     "prompt": "Please describe a simple coral reef food web (1 example in each category, predator, producer, consumer etc).",
+     "points": 1,
+     "topic": "e",
+     "rubric": [
+      {
+       "text": "A correct example in each category (e.g., producer: coral/algae; consumer: fish; top predator: shark; decomposer/detritus)",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Producer: algae (and coral with zooxanthellae) → primary consumer: parrotfish → secondary consumer: grouper → top predator: reef shark, with detritus and decomposers recycling dead material. The key's example: shark - fish - detritus - coral.",
+     "answerSource": "key",
+     "explanation": "Any web with a correct producer, consumers and a top predator earns the point."
+    },
+    {
+     "id": "q33",
+     "num": "33",
+     "type": "free",
+     "prompt": "What do sponges do for a coral reef?",
+     "points": 1,
+     "topic": "g",
+     "rubric": [
+      {
+       "text": "Sponges filter organic material produced by corals and algae and turn it into particles/nutrients that algae and corals absorb (recycle nutrients)",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Corals and algae release dissolved organic material. Sponges filter it from the water and convert it into small particles (detritus) that other reef organisms use, and their nutrients are absorbed by algae and corals. This 'sponge loop' recycles nutrients in nutrient-poor reef water.",
+     "answerSource": "key",
+     "explanation": "The sponge loop keeps nutrients in the reef instead of letting them be lost."
+    },
+    {
+     "id": "q34",
+     "num": "34",
+     "type": "mc",
+     "prompt": "Which zone is arguably the most diverse zone of a coral reef.",
+     "points": 1,
+     "topic": "g",
+     "choices": [
+      "off reef floor",
+      "reef lagoon",
+      "the reef face",
+      "the reef flat"
+     ],
+     "answer": 2,
+     "answerSource": "key",
+     "explanation": "The reef face (fore reef) gets the most light, circulation and structural complexity, so it holds the greatest diversity of corals and fish."
+    },
+    {
+     "id": "q35",
+     "num": "35",
+     "type": "mc",
+     "prompt": "How do Corals reproduce?",
+     "points": 1,
+     "topic": "g",
+     "choices": [
+      "Sexually",
+      "Asexually",
+      "Both"
+     ],
+     "answer": 2,
+     "answerSource": "key",
+     "explanation": "Corals reproduce sexually (broadcast spawning, brooding) and asexually (budding, fragmentation)."
+    },
+    {
+     "id": "q36",
+     "num": "36",
+     "type": "free",
+     "prompt": "Overfishing is a known threat to coral reefs. What regulations have been put in place to prevent or mitigate the effects of overfishing? (Up to 5 regulations worth 0.5 each)",
+     "points": 2.5,
+     "topic": "f",
+     "rubric": [
+      {
+       "text": "Regulation 1, e.g., establishing/expanding Marine Protected Areas or Locally Managed Marine Areas",
+       "pts": 0.5
+      },
+      {
+       "text": "Regulation 2, e.g., limiting fishing gear types to reduce bycatch",
+       "pts": 0.5
+      },
+      {
+       "text": "Regulation 3, e.g., spatial or seasonal closures protecting rare species, juveniles and spawning aggregations",
+       "pts": 0.5
+      },
+      {
+       "text": "Regulation 4, e.g., law enforcement patrols / clearer governance",
+       "pts": 0.5
+      },
+      {
+       "text": "Regulation 5, e.g., promoting sustainable alternative livelihoods, or education and stewardship programs",
+       "pts": 0.5
+      }
+     ],
+     "modelAnswer": "Establish or expand Marine Protected Areas (MPAs) and Locally Managed Marine Areas (LMMAs); set sustainable fisheries policies such as gear restrictions to reduce bycatch; create spatial or seasonal closures that protect rare species, juveniles and spawning aggregations; conduct law enforcement patrols and clarify governance; promote sustainable alternative livelihoods and build stewardship through education.",
+     "answerSource": "key",
+     "explanation": "Each answer limits where, when, how or how much fishing occurs, or builds support for compliance."
+    }
+   ]
+  },
+  {
+   "title": "Water Monitoring",
+   "questions": [
+    {
+     "id": "q37",
+     "num": "37",
+     "type": "short",
+     "prompt": "What is a common way to track ocean acidification?",
+     "points": 1,
+     "topic": "c",
+     "accept": [
+      "aragonite saturation",
+      "aragonite saturation state",
+      "aragonite saturation level",
+      "omega aragonite",
+      "Ω aragonite"
+     ],
+     "answerSource": "key",
+     "explanation": "Scientists track the aragonite saturation state (Ω), which falls as more CO₂ dissolves into the ocean and carbonate ions are used up."
+    },
+    {
+     "id": "q38",
+     "num": "38",
+     "type": "free",
+     "prompt": "Tie Breaker: Chemical Equation for previous question.",
+     "points": 0.01,
+     "topic": "c",
+     "rubric": [
+      {
+       "text": "Ca²⁺ + CO₃²⁻ ⇌ CaCO₃",
+       "pts": 0.01
+      }
+     ],
+     "modelAnswer": "Ca²⁺ + CO₃²⁻ ⇌ CaCO₃ (aragonite)",
+     "answerSource": "key",
+     "explanation": "Aragonite saturation compares the product of calcium and carbonate ion concentrations to the solubility product for this equilibrium."
+    },
+    {
+     "id": "q39",
+     "num": "39",
+     "type": "free",
+     "prompt": "Describe the MPN method.",
+     "points": 1.0,
+     "topic": "i",
+     "rubric": [
+      {
+       "text": "Tubes of media with a small inverted tube that traps gas (CO₂) produced by growing coliform bacteria",
+       "pts": 0.25
+      },
+      {
+       "text": "A series of dilutions and replicates is set up",
+       "pts": 0.25
+      },
+      {
+       "text": "Tubes producing gas within 24 hours at 35 °C are counted as positive",
+       "pts": 0.25
+      },
+      {
+       "text": "A statistical analysis/table gives the most probable number of bacteria",
+       "pts": 0.25
+      }
+     ],
+     "modelAnswer": "The most probable number (MPN) method uses test tubes of growth medium, each with a smaller inverted tube (Durham tube) that captures gas released by growing coliform bacteria. A series of dilutions and replicates is set up, incubated, and the tubes producing gas in 24 hours at 35 °C are counted. A statistical analysis of the positive tubes gives the most probable number of bacteria cells present.",
+     "answerSource": "key",
+     "explanation": "MPN estimates bacterial density statistically from how many tubes at each dilution show growth (gas)."
+    },
+    {
+     "id": "q42",
+     "num": "42",
+     "type": "free",
+     "prompt": "The graph (not included in this file) shows the average distance moved by approximately 105 marine species over a 40 year period along the Northeast coast and in the eastern Bering Sea. How may this data be indicative of global warming?",
+     "points": 2,
+     "topic": "f",
+     "rubric": [
+      {
+       "text": "Warming water changes marine habitats, so species shift away from areas that have become too warm",
+       "pts": 1
+      },
+      {
+       "text": "They move northward or to deeper, cooler water (and predators follow their prey)",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "As climate change warms the oceans year-round, species shift away from areas that have become too warm toward areas that were previously cooler. Along U.S. coasts this means moving northward or into deeper water, and as prey species shift, their predators follow. Species moving farther over time is therefore a sign of warming water.",
+     "answerSource": "key",
+     "explanation": "Distribution shifts toward the poles and deeper water track the movement of preferred temperatures as oceans warm."
+    },
+    {
+     "id": "q43",
+     "num": "43",
+     "type": "numeric",
+     "prompt": "Nitrate levels above ________mg/L are, by EPA standards unsafe.",
+     "points": 1,
+     "topic": "i",
+     "value": 10,
+     "tol": 0,
+     "unit": "mg/L",
+     "answerSource": "key",
+     "explanation": "EPA's maximum contaminant level for nitrate in drinking water is 10 mg/L (as nitrogen); higher levels can cause blue baby syndrome."
+    },
+    {
+     "id": "q44a",
+     "num": "44a",
+     "type": "short",
+     "prompt": "Turbidity is measured in _____________ using a ________________. (first blank: the unit)",
+     "points": 0.5,
+     "topic": "i",
+     "accept": [
+      "NTU",
+      "nephelometric turbidity units",
+      "nephelometric turbidity unit",
+      "NTUs"
+     ],
+     "answerSource": "key",
+     "explanation": "Turbidity is reported in nephelometric turbidity units (NTU)."
+    },
+    {
+     "id": "q44b",
+     "num": "44b",
+     "type": "short",
+     "prompt": "Turbidity is measured in _____________ using a ________________. (second blank: the instrument)",
+     "points": 0.5,
+     "topic": "i",
+     "accept": [
+      "nephelometer",
+      "turbidimeter",
+      "turbidity meter"
+     ],
+     "answerSource": "key",
+     "explanation": "A nephelometer (turbidimeter) measures light scattered by suspended particles."
+    },
+    {
+     "id": "q45",
+     "num": "45",
+     "type": "free",
+     "prompt": "What is the accepted temperature range and time of incubation for the BOD test?",
+     "points": 1.0,
+     "topic": "i",
+     "rubric": [
+      {
+       "text": "20 ± 1 °C",
+       "pts": 0.5
+      },
+      {
+       "text": "5 days",
+       "pts": 0.5
+      }
+     ],
+     "modelAnswer": "The sample is incubated in the dark at 20 ± 1 °C for 5 days.",
+     "answerSource": "key",
+     "explanation": "The standard BOD₅ test incubates at 20 °C for 5 days."
+    },
+    {
+     "id": "q46",
+     "num": "46",
+     "type": "free",
+     "prompt": "Determine the BOD of each seed dilution, then calculate the average seed BOD.",
+     "points": 4,
+     "topic": "i",
+     "context": "Seed BOD data (reconstructed from the answer key; the original table was in a separate image document). Each bottle is 300 mL. BOD (mg/L) = (initial DO − final DO) × 300 / mL of seed.\nBottle | Seed volume (mL) | Initial DO (mg/L) | Final DO (mg/L)\n1 | 3 | 7.95 | 5.20\n2 | 6 | 7.95 | 3.85\n3 | 9 | 7.90 | 2.40\n4 | 12 | 7.85 | 1.35",
+     "rubric": [
+      {
+       "text": "Bottle 1: (7.95 − 5.20) × 300 / 3 = 275 mg/L",
+       "pts": 0.75
+      },
+      {
+       "text": "Bottle 2: (7.95 − 3.85) × 300 / 6 = 205 mg/L",
+       "pts": 0.75
+      },
+      {
+       "text": "Bottle 3: (7.90 − 2.40) × 300 / 9 ≈ 183 mg/L",
+       "pts": 0.75
+      },
+      {
+       "text": "Bottle 4: (7.85 − 1.35) × 300 / 12 ≈ 162 mg/L",
+       "pts": 0.75
+      },
+      {
+       "text": "Average seed BOD = (275 + 205 + 183 + 162) / 4 ≈ 206 mg/L",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Bottle 1: (2.75 × 300)/3 = 275 mg/L. Bottle 2: (4.10 × 300)/6 = 205 mg/L. Bottle 3: (5.50 × 300)/9 = 183 mg/L. Bottle 4: (6.50 × 300)/12 = 162 mg/L. Average = 825/4 ≈ 206 mg/L.",
+     "answerSource": "key",
+     "explanation": "Each bottle's DO drop is scaled up by the dilution factor (300 mL bottle ÷ mL of seed), then the four results are averaged."
+    },
+    {
+     "id": "q47",
+     "num": "47",
+     "type": "free",
+     "prompt": "What does the average seed BOD you determined in the above question tell you about the sample? (Continuation of previous problem)",
+     "points": 2,
+     "topic": "i",
+     "context": "Seed BOD data (reconstructed from the answer key; the original table was in a separate image document). Each bottle is 300 mL. BOD (mg/L) = (initial DO − final DO) × 300 / mL of seed.\nBottle | Seed volume (mL) | Initial DO (mg/L) | Final DO (mg/L)\n1 | 3 | 7.95 | 5.20\n2 | 6 | 7.95 | 3.85\n3 | 9 | 7.90 | 2.40\n4 | 12 | 7.85 | 1.35",
+     "rubric": [
+      {
+       "text": "206 mg/L is the BOD exerted by the seed material, scaled to the 300 mL bottle",
+       "pts": 1
+      },
+      {
+       "text": "i.e., undiluted seed material would use about 206 mg/L of DO if incubated at 20 °C for 5 days (assuming oxygen were available)",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "It means the seed material has a BOD of about 206 mg/L: a 300 mL sample of undiluted seed would use 206 mg/L of dissolved oxygen if incubated at 20 °C for five days, assuming enough oxygen were available.",
+     "answerSource": "key",
+     "explanation": "The dilution correction converts each small seed volume back to what the full-strength seed would demand."
+    }
+   ]
+  }
+ ]
+}

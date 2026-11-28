@@ -1,0 +1,250 @@
+{
+  "id": "uchicago21",
+  "title": "UChicago Invitational 2021",
+  "tournament": "University of Chicago Invitational",
+  "year": 2021,
+  "division": "C",
+  "timeLimit": 50,
+  "officialKey": true,
+  "notes": "Answers come from the Scilympiad key (January 16, 2021). Three key answers looked wrong and were corrected: #26 (zooxanthellae are mutualists, not neutral), #27 (aragonite saturation tracks carbonate ion, not calcium) and #30 (crown-of-thorns spines carry saponins). The salinometer part was not run.",
+  "skipped": [],
+  "sections": [
+    {
+      "title": "Part I: Marine and Estuary Ecology",
+      "questions": [
+        {
+          "id": "q1", "num": "1", "type": "free", "points": 1, "topic": "a",
+          "prompt": "What are the six aquatic ecosystems?",
+          "rubric": [{"text": "Oceans, lakes and rivers", "pts": 0.5}, {"text": "Streams, estuaries and wetlands", "pts": 0.5}],
+          "modelAnswer": "Oceans, lakes, rivers, streams, estuaries and wetlands.",
+          "answerSource": "key",
+          "explanation": "The test-writer's six aquatic ecosystems are oceans, lakes, rivers, streams, estuaries and wetlands, spanning saltwater, freshwater and the brackish zones between them."
+        },
+        {
+          "id": "q2", "num": "2", "type": "mc", "points": 1, "topic": "b",
+          "prompt": "How does water return to the ground in the water cycle?",
+          "choices": ["Evaporation", "Sublimation", "Precipitation", "Condensation"],
+          "answer": 2, "answerSource": "key",
+          "explanation": "Precipitation (rain, snow, sleet, hail) is the step that brings water from the atmosphere back to the surface. Evaporation and sublimation send water up; condensation forms clouds."
+        },
+        {
+          "id": "q3", "num": "3", "type": "mc", "points": 1, "topic": "b",
+          "prompt": "Which of the following could affect infiltration of water into the surface of the soil?\nI. Concrete sidewalks\nII. Roads\nIII. Parks and gardens",
+          "choices": ["III only", "I and II", "I only", "II and III"],
+          "answer": 1, "answerSource": "key",
+          "explanation": "Sidewalks and roads are impervious surfaces that block infiltration and increase runoff. The key treats parks and gardens as normal permeable ground that doesn't hinder infiltration."
+        },
+        {
+          "id": "q4", "num": "4", "type": "free", "points": 1, "topic": "b",
+          "prompt": "What is transpiration?",
+          "rubric": [{"text": "Plants lose (release) water vapor to the air through their leaves (stomata)", "pts": 1}],
+          "modelAnswer": "Transpiration is when plants lose water as vapor through their leaves (mainly through stomata), returning it to the atmosphere.",
+          "answerSource": "key",
+          "explanation": "Transpiration moves water absorbed by roots up through the plant and out of the stomata as vapor. It is a major part of evapotranspiration in the water cycle."
+        },
+        {
+          "id": "q5", "num": "5", "type": "free", "points": 1, "topic": "b",
+          "prompt": "Describe nutrient cycling.",
+          "rubric": [{"text": "Movement and exchange of nutrients (organic and inorganic matter) between living things and the environment, back into the production of living matter", "pts": 1}],
+          "modelAnswer": "A nutrient cycle is the movement and exchange of organic and inorganic matter (such as carbon, nitrogen and phosphorus) between the environment and living things, so the nutrients are reused to produce new living matter.",
+          "answerSource": "key",
+          "explanation": "Nutrients aren't used up; they cycle between abiotic reservoirs (air, water, rock, sediment) and organisms through uptake, consumption, decomposition and release."
+        },
+        {
+          "id": "q6", "num": "6", "type": "mc", "points": 1, "topic": "b",
+          "prompt": "What source of energy drives the water cycle?",
+          "choices": ["Magma", "The Sun", "Gravity", "Nuclear"],
+          "answer": 1, "answerSource": "key",
+          "explanation": "Solar energy evaporates water and powers atmospheric circulation. Gravity brings water back down, but the Sun is the energy source that drives the cycle."
+        },
+        {
+          "id": "q7", "num": "7", "type": "mc", "points": 1, "topic": "b",
+          "prompt": "In a nutrient cycle, nutrients are:",
+          "choices": ["Recycled constantly", "Put in long term storage occasionally in nutrient \"sinks\"", "Put in the bodies of organisms temporarily", "All of the above"],
+          "answer": 3, "answerSource": "key",
+          "explanation": "Nutrients are continually recycled, spend time inside organisms, and can be locked away for long periods in sinks such as sediments, rock or the deep ocean."
+        }
+      ]
+    },
+    {
+      "title": "Part II: Coral Reefs and Marine Organisms",
+      "questions": [
+        {
+          "id": "q8", "num": "8", "type": "mc", "points": 4, "topic": "g",
+          "prompt": "What conditions allow for the continued existence of the first reef-building organisms?",
+          "choices": ["Warm, shallow water", "Saline Lagoons", "Cool, shallow water", "Deep, anoxic water", "They went extinct"],
+          "answer": 1, "answerSource": "key",
+          "explanation": "The first reef builders were stromatolites made by cyanobacteria. Living stromatolites survive today in hypersaline lagoons (such as Shark Bay, Australia), where the salty water keeps out grazers that would eat them."
+        },
+        {
+          "id": "q9", "num": "9", "type": "mc", "points": 1, "topic": "h",
+          "prompt": "What differentiates this from its shallower relatives?",
+          "figures": [{"page": 2, "imgs": ["p2i1"]}],
+          "choices": ["Shape; relatives form denser calcareous masses", "Size; this organism is much larger than its more characteristic relatives", "Diet; this organism is carnivorous", "Reproduction; this organism reproduces sexually rather than asexually", "Lifespan; this organism only lives for a maximum 50 years"],
+          "answer": 2, "answerSource": "key",
+          "explanation": "The pictured harp sponge (Chondrocladia lyra) is a deep-sea carnivorous sponge that traps small crustaceans on its branches, unlike typical filter-feeding shallow-water sponges."
+        },
+        {
+          "id": "q10", "num": "10", "type": "short", "points": 3, "topic": "h",
+          "prompt": "Identify the specimen this came from:",
+          "figures": [{"page": 3, "imgs": ["p3i1"]}],
+          "accept": ["Tridacna", "giant clam", "Tridacna spp.", "Tridacna gigas", "giant clams", "clam"],
+          "answerSource": "key",
+          "explanation": "The large white, smooth object is a giant pearl, which comes from the giant clam (genus Tridacna)."
+        },
+        {
+          "id": "q11", "num": "11", "type": "multi", "points": 1, "topic": "h",
+          "prompt": "In what way do juvenile Sweetlips not resemble adult ones? Select all that apply.",
+          "choices": ["Eat other fish", "Live solitary lives", "Different coloration", "Different habitats", "Different swimming style"],
+          "answers": [1, 2, 4], "answerSource": "key",
+          "explanation": "Juvenile sweetlips live alone, have very different color patterns, and swim with an exaggerated wriggling motion that mimics toxic flatworms or nudibranchs. Adults school and swim normally."
+        },
+        {
+          "id": "q12", "num": "12", "type": "mc", "points": 2, "topic": "h",
+          "prompt": "Which Atlantic ocean dwellers work together (not willingly) for one's organism's reproduction?",
+          "choices": ["Gorgonia and the Flamingo Tongue Snail. The snail will burrow into the sediment near the coral's base, providing the snail young a food source as they mature", "Nassau Grouper and Gorgonia. When searching for spawning grounds, groupers have been observed to follow specific Gorgonias as cues for what direction to take", "Pencil Urchin and Moray Eel. Moray Eel young will use these urchins as temporary habitats when searching for a proper home", "Gorgonia and the Flamingo Tongue Snail. Female snails will lay their eggs in the Gorgonia's axis where feeding has previously taken place", "Nassau Grouper and Gorgonia. Gorgonias will often capture eggs that are also quickly fertilized in the coral's branches. This also increases survival rate"],
+          "answer": 3, "answerSource": "key",
+          "explanation": "Flamingo tongue snails feed on gorgonian sea fans and females attach their eggs to the bare axis of the sea fan where they have grazed off the tissue."
+        },
+        {
+          "id": "q13", "num": "13", "type": "mc", "points": 1, "topic": "e",
+          "prompt": "What survival curve do humans follow?",
+          "choices": ["Type I", "Type II", "Type III"],
+          "answer": 0, "answerSource": "key",
+          "explanation": "Humans have a Type I curve: high survival through youth and middle age, with most deaths in old age, thanks to few offspring and heavy parental care."
+        },
+        {
+          "id": "q14", "num": "14", "type": "mc", "points": 1, "topic": "e",
+          "prompt": "What survival curve do flies use?",
+          "choices": ["Type I", "Type II", "Type III"],
+          "answer": 2, "answerSource": "key",
+          "explanation": "Flies produce huge numbers of offspring with no parental care, and most die young, giving a Type III curve."
+        },
+        {
+          "id": "q15", "num": "15", "type": "multi", "points": 1, "topic": "e",
+          "prompt": "An r strategy is associated with which of the following characteristics? Please choose all that apply.",
+          "choices": ["Small size", "A lot of energy is expended in order to produce and raise each individual", "Long life expectancy", "Each member of the population reproduces a single time", "Type I survival curve", "Produces many offspring, not all of which survive"],
+          "answers": [0, 3, 5], "answerSource": "key",
+          "explanation": "r-strategists are small, short-lived, often reproduce once (semelparity) and make many offspring with little investment, so most die (Type III). Heavy parental investment, long life and Type I curves are K-traits."
+        },
+        {
+          "id": "q16", "num": "16", "type": "mc", "points": 1, "topic": "f",
+          "prompt": "What is another name for an algal bloom?",
+          "choices": ["Protozoan infection", "Red tide", "Algae invasion", "Marine invasion"],
+          "answer": 1, "answerSource": "key",
+          "explanation": "Marine harmful algal blooms are often called red tides because some dinoflagellates color the water red or brown."
+        },
+        {
+          "id": "q17", "num": "17", "type": "mc", "points": 1, "topic": "f",
+          "prompt": "Lake Erie frequently suffers from severe algal blooms. Runoff of which of the following substances is the main cause?",
+          "choices": ["Pesticides", "Food waste", "Industrial waste", "Fertilizers"],
+          "answer": 3, "answerSource": "key",
+          "explanation": "Agricultural fertilizer runoff, especially phosphorus from the Maumee River watershed, feeds Lake Erie's cyanobacteria blooms."
+        },
+        {
+          "id": "q18", "num": "18", "type": "mc", "points": 1, "topic": "e",
+          "prompt": "A volcano has erupted in the Pacific Ocean, leading to the formation of new rock. Coral begins to grow on this surface. Which term accurately describes this process?",
+          "choices": ["Primary Succession", "Secondary Succession", "Tertiary Succession", "Quaternary Succession", "Primary Colonization"],
+          "answer": 0, "answerSource": "key",
+          "explanation": "Colonization of brand-new, previously lifeless substrate such as fresh lava rock is primary succession. Secondary succession happens where a community existed before and was disturbed."
+        },
+        {
+          "id": "q19", "num": "19", "type": "mc", "points": 1, "topic": "f",
+          "prompt": "The Chinese Mitten Crab is an invasive species that has recently become a serious issue in the estuary of the Hudson River. Which reason below is not a valid reason that these crabs may spread dangerously in the ecosystem?",
+          "choices": ["Rapid spread due to lack of predators", "Ability to outcompete native species", "Lasting damage to environment due to changes in the environment", "Cross breeding with native species"],
+          "answer": 3, "answerSource": "key",
+          "explanation": "Mitten crabs have no close relatives in North America to interbreed with. Their real harms are few predators, outcompeting natives and burrowing that damages banks and levees."
+        },
+        {
+          "id": "q20", "num": "20", "type": "mc", "points": 1, "topic": "d",
+          "prompt": "Which step of the wastewater treatment process involves using filters to remove solid waste and allowing water to sit and solids to settle at the bottom (sludge)?",
+          "choices": ["Primary", "Secondary", "Tertiary", "Quaternary"],
+          "answer": 0, "answerSource": "key",
+          "explanation": "Primary treatment is physical: screening out solids and letting suspended matter settle as sludge in sedimentation tanks. Secondary treatment is biological."
+        },
+        {
+          "id": "q21", "num": "21", "type": "multi", "points": 1, "topic": "d",
+          "prompt": "Please select the levels of treatment most common in (used in pretty much all) municipal waste water treatment plants.",
+          "choices": ["Primary", "Secondary", "Tertiary", "Quaternary"],
+          "answers": [0, 1], "answerSource": "key",
+          "explanation": "Nearly all municipal plants (in the US, required by the Clean Water Act) use primary and secondary treatment. Tertiary (advanced) treatment is added only at some plants."
+        },
+        {
+          "id": "q22", "num": "22", "type": "free", "points": 4, "topic": "i",
+          "prompt": "What is a saprobic index? What information do they provide, and what are the assumptions involved when using them? What are the four zones of gradual self-purification?",
+          "rubric": [
+            {"text": "A water quality classification based on the aquatic organisms (indicator species) present", "pts": 1},
+            {"text": "Information: each species tolerates a certain level of decomposing organic matter / oxygen content (its saprobic indicator value), so the index shows the degree of organic pollution", "pts": 1},
+            {"text": "Assumptions/limits: organisms identified to species, abundance assessed, and pollution tolerances assumed known (they are subjective, from field observation, rarely tested experimentally)", "pts": 1},
+            {"text": "Four zones: polysaprobic, α-mesosaprobic, β-mesosaprobic, oligosaprobic", "pts": 1}
+          ],
+          "modelAnswer": "A saprobic index classifies water quality from the community of aquatic organisms present. Each species depends on a certain amount of decomposing organic matter and therefore oxygen content; this tolerance is its saprobic indicator value, and combining the values (weighted by abundance) gives the degree of organic pollution. It allows quick classification on a universal scale and can use several groups of organisms. It assumes organisms can be identified to species, that abundance is measured, and that each species' pollution tolerance is known, although those tolerances are fairly subjective and rarely confirmed experimentally. The four zones of self-purification, from most to least polluted, are polysaprobic, α-mesosaprobic, β-mesosaprobic and oligosaprobic.",
+          "answerSource": "key",
+          "explanation": "The saprobic system is a biotic index for organic pollution: as a stream recovers downstream of a sewage input, it passes through zones with decreasing organic load and increasing oxygen, each with characteristic organisms."
+        },
+        {
+          "id": "q23", "num": "23", "type": "free", "points": 1, "topic": "f",
+          "prompt": "Why are microplastic pollutants dangerous to marine life?",
+          "rubric": [{"text": "They are eaten and carry/accumulate toxic chemicals (e.g., endocrine disruptors) in digestive tracts and gills, which bioaccumulate up the food chain", "pts": 1}],
+          "modelAnswer": "Microplastics are ingested or taken in through gills, where they can block digestion and leach or carry toxic chemicals such as endocrine-disrupting compounds that bioaccumulate in organisms and up the food chain.",
+          "answerSource": "key",
+          "explanation": "Microplastics adsorb persistent pollutants and contain additives; once eaten they lodge in the gut and gills and pass those toxins into tissues and predators."
+        },
+        {
+          "id": "q24", "num": "24", "type": "free", "points": 1, "topic": "e",
+          "prompt": "Give 1 example of a fish species (common name) for each type of migration behavior: anadromous, catadromous.",
+          "rubric": [
+            {"text": "Anadromous: salmon, lamprey, sturgeon, herring/shad, striped bass or smelt", "pts": 0.5},
+            {"text": "Catadromous: freshwater eel (e.g., American or European eel)", "pts": 0.5}
+          ],
+          "modelAnswer": "Anadromous: salmon. Catadromous: American eel.",
+          "answerSource": "key",
+          "explanation": "Anadromous fish live in the sea and swim up rivers to spawn; catadromous fish live in fresh water and migrate to the sea to spawn, as freshwater eels do in the Sargasso Sea."
+        },
+        {
+          "id": "q25", "num": "25", "type": "mc", "points": 1, "topic": "h",
+          "prompt": "What type of locomotion does the tuna fish use?",
+          "choices": ["carangiform", "thunniform", "anguilliform", "ballistiform"],
+          "answer": 1, "answerSource": "key",
+          "explanation": "Thunniform swimming (named after Thunnus, the tuna) keeps the body stiff and drives thrust from a narrow tail stalk and crescent-shaped tail fin."
+        },
+        {
+          "id": "q26", "num": "26", "type": "mc", "points": 1, "topic": "g",
+          "prompt": "Corals and zooxanthellae have what type of interspecies interaction?",
+          "choices": ["Commensalism", "Predation", "Parasitism", "Mutualism", "Neutralism"],
+          "answer": 3, "answerSource": "corrected",
+          "explanation": "The key marked Neutralism, which is wrong. Zooxanthellae give the coral sugars from photosynthesis and the coral gives them shelter, CO₂ and nutrients, so both benefit: mutualism."
+        },
+        {
+          "id": "q27", "num": "27", "type": "mc", "points": 1, "topic": "c",
+          "prompt": "True or false: Aragonite saturation is used to track the calcium ion concentration in oceans.",
+          "choices": ["True", "False"],
+          "answer": 1, "answerSource": "corrected",
+          "explanation": "The key said True. Aragonite saturation state Ω = [Ca²⁺][CO₃²⁻]/Ksp, but calcium is nearly constant in seawater, so Ω is used to track carbonate ion availability and ocean acidification, not calcium."
+        },
+        {
+          "id": "q28", "num": "28", "type": "mc", "points": 1, "topic": "h",
+          "prompt": "True or false: Tritons (genus Charonia) are hermaphrodites and undergo self fertilization.",
+          "choices": ["True", "False"],
+          "answer": 1, "answerSource": "key",
+          "explanation": "Triton snails have separate sexes and reproduce by internal fertilization between males and females."
+        },
+        {
+          "id": "q29", "num": "29", "type": "free", "points": 1, "topic": "g",
+          "prompt": "What is the function of the coenosarc in corals?",
+          "rubric": [{"text": "Living tissue connecting the polyps over the skeleton; secretes the coenosteum and links polyps' gastrovascular canals so they share nutrients and zooxanthellae", "pts": 1}],
+          "modelAnswer": "The coenosarc is the living tissue that covers the skeleton between polyps. It secretes the coenosteum (the skeleton between corallites) and contains the gastrovascular canals that connect the polyps so they can share nutrients and symbiotic zooxanthellae.",
+          "answerSource": "key",
+          "explanation": "The coenosarc is what makes a coral colony one connected organism: it ties the polyps together and lays down skeleton between their cups."
+        },
+        {
+          "id": "q30", "num": "30", "type": "mc", "points": 1, "topic": "h",
+          "prompt": "What type of toxins are present in the spines of the crown of thorns starfish?",
+          "choices": ["Neurotoxin", "Myotoxin", "Necrotoxin", "Saponin", "Cyanotoxin"],
+          "answer": 3, "answerSource": "corrected",
+          "explanation": "The key marked Neurotoxin. Crown-of-thorns spines are coated in saponins (plus plancitoxin proteins), which cause the intense pain, swelling and nausea of a sting; saponin is the standard answer."
+        }
+      ]
+    }
+  ]
+}

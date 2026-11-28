@@ -1,0 +1,806 @@
+{
+ "id": "umso20",
+ "title": "University of Michigan Invitational 2020",
+ "tournament": "University of Michigan Science Olympiad Invitational",
+ "year": 2020,
+ "division": "C",
+ "timeLimit": 50,
+ "officialKey": true,
+ "notes": "Answers come from the official (corrected) UMSO key. Part I was a PowerPoint identification station whose slides aren't in the file, so it is skipped. A few key answers were fixed: the wastewater step order (secondary clarification comes before filtration/disinfection), the highest normal aragonite saturation, and the explanation for higher aragonite saturation in warm reef waters.",
+ "skipped": [
+  {
+   "num": "I-1 to I-20",
+   "reason": "Part I organism identification from a PowerPoint; the slides are not in the file (only the answer sheet)"
+  },
+  {
+   "num": "37",
+   "reason": "Part IV salinometer measurement (hands-on device testing)"
+  }
+ ],
+ "sections": [
+  {
+   "title": "Part II: Marine and Estuary Ecology",
+   "questions": [
+    {
+     "id": "q1a",
+     "num": "1A",
+     "type": "mc",
+     "prompt": "Fill in the appropriate step/tank in the treatment of wastewater (step A): ______: solid objects and grit are removed from raw sewage entering the facility.",
+     "choices": [
+      "Screen and Grit Tank",
+      "Primary Clarification",
+      "Aeration Basin",
+      "Secondary Clarification",
+      "Filtration/Disinfection"
+     ],
+     "answer": 0,
+     "points": 1,
+     "topic": "d",
+     "answerSource": "key",
+     "explanation": "Bar screens and grit chambers remove large objects, sand and gravel first so they don't damage equipment downstream."
+    },
+    {
+     "id": "q1b",
+     "num": "1B",
+     "type": "mc",
+     "prompt": "Fill in the appropriate step/tank in the treatment of wastewater (step B): In the ______, microbes consume organic matter in an oxygen-rich environment.",
+     "choices": [
+      "Screen and Grit Tank",
+      "Primary Clarification",
+      "Aeration Basin",
+      "Secondary Clarification",
+      "Filtration/Disinfection"
+     ],
+     "answer": 2,
+     "points": 1,
+     "topic": "d",
+     "answerSource": "key",
+     "explanation": "Air is bubbled into the aeration basin so aerobic microbes (activated sludge) can break down dissolved organic matter."
+    },
+    {
+     "id": "q1c",
+     "num": "1C",
+     "type": "mc",
+     "prompt": "Fill in the appropriate step/tank in the treatment of wastewater (step C): In ______, the water is flushed through charcoal or sand and then treated with either chlorine or UV light.",
+     "choices": [
+      "Screen and Grit Tank",
+      "Primary Clarification",
+      "Aeration Basin",
+      "Secondary Clarification",
+      "Filtration/Disinfection"
+     ],
+     "answer": 4,
+     "points": 1,
+     "topic": "d",
+     "answerSource": "key",
+     "explanation": "Filtration through sand or carbon followed by chlorine or UV disinfection is the final (tertiary) step."
+    },
+    {
+     "id": "q1d",
+     "num": "1D",
+     "type": "mc",
+     "prompt": "Fill in the appropriate step/tank in the treatment of wastewater (step D): Oils, greases, and solids are removed in ______.",
+     "choices": [
+      "Screen and Grit Tank",
+      "Primary Clarification",
+      "Aeration Basin",
+      "Secondary Clarification",
+      "Filtration/Disinfection"
+     ],
+     "answer": 1,
+     "points": 1,
+     "topic": "d",
+     "answerSource": "key",
+     "explanation": "In the primary clarifier, solids settle to the bottom and grease and oil float to be skimmed off."
+    },
+    {
+     "id": "q1e",
+     "num": "1E",
+     "type": "mc",
+     "prompt": "Fill in the appropriate step/tank in the treatment of wastewater (step E): Any remaining oils, greases, and solids are removed in ______.",
+     "choices": [
+      "Screen and Grit Tank",
+      "Primary Clarification",
+      "Aeration Basin",
+      "Secondary Clarification",
+      "Filtration/Disinfection"
+     ],
+     "answer": 3,
+     "points": 1,
+     "topic": "d",
+     "answerSource": "key",
+     "explanation": "The secondary clarifier settles out the microbial floc (sludge) produced in the aeration basin."
+    },
+    {
+     "id": "q2",
+     "num": "2",
+     "type": "free",
+     "prompt": "Place the wastewater treatment steps from question 1 in chronological order (A: screen and grit tank, B: aeration basin, C: filtration/disinfection, D: primary clarification, E: secondary clarification).",
+     "rubric": [
+      {
+       "text": "Order: A, D, B, E, C (screening, primary clarification, aeration, secondary clarification, filtration/disinfection)",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "A, D, B, E, C: screen and grit tank, primary clarification, aeration basin, secondary clarification, filtration/disinfection.",
+     "points": 1,
+     "topic": "d",
+     "answerSource": "corrected",
+     "explanation": "The key gave A D B C E, but disinfection is the last step: the secondary clarifier must settle the sludge from the aeration basin before the water is filtered and disinfected."
+    },
+    {
+     "id": "q3",
+     "num": "3",
+     "type": "mc",
+     "prompt": "Ecological threats to estuaries can include:",
+     "choices": [
+      "Coastal development",
+      "Water pollution",
+      "Overfishing",
+      "All of the above",
+      "None of the above"
+     ],
+     "answer": 3,
+     "points": 1,
+     "topic": "f",
+     "answerSource": "key",
+     "explanation": "Development destroys marsh habitat, pollution adds nutrients and toxins, and overfishing disrupts food webs; all three threaten estuaries."
+    },
+    {
+     "id": "q4",
+     "num": "4",
+     "type": "mc",
+     "prompt": "Choose the best description of a benefit of coral reefs:",
+     "choices": [
+      "Coral reefs absorb wave energy, providing protection for shorelines",
+      "Coral reefs absorb wave energy, providing protection for small fish",
+      "Coral reefs act as a foundation for kelp forest growth",
+      "Coral reefs draw in carbon dioxide, balancing the ocean's pH levels"
+     ],
+     "answer": 0,
+     "points": 1,
+     "topic": "g",
+     "answerSource": "key",
+     "explanation": "Reefs can absorb up to about 97% of wave energy, protecting coastlines from erosion and storm surge. Kelp forests grow in cold water, not on coral reefs."
+    },
+    {
+     "id": "q5",
+     "num": "5",
+     "type": "mc",
+     "prompt": "An estuary which is formed when sea levels rise and fall in an existing river valley is said to be a:",
+     "choices": [
+      "Coastal plain estuary",
+      "Tectonic estuary",
+      "Bar-built estuary",
+      "Fjord estuary"
+     ],
+     "answer": 0,
+     "points": 1,
+     "topic": "a",
+     "answerSource": "key",
+     "explanation": "Rising sea level flooding an existing river valley creates a coastal plain (drowned river valley) estuary, like Chesapeake Bay."
+    },
+    {
+     "id": "q6",
+     "num": "6",
+     "type": "mc",
+     "prompt": "An estuary which is created when glaciers carve out land and then retreat, allowing seawater to fill the depression, is called a:",
+     "choices": [
+      "Coastal plain estuary",
+      "Tectonic estuary",
+      "Bar-built estuary",
+      "Fjord estuary"
+     ],
+     "answer": 3,
+     "points": 1,
+     "topic": "a",
+     "answerSource": "key",
+     "explanation": "Fjords are glacier-carved valleys flooded by the sea."
+    },
+    {
+     "id": "q7",
+     "num": "7",
+     "type": "mc",
+     "prompt": "An estuary which is formed by tectonic activity in the Earth's crust is called a:",
+     "choices": [
+      "Coastal plain estuary",
+      "Tectonic estuary",
+      "Bar-built estuary",
+      "Fjord estuary"
+     ],
+     "answer": 1,
+     "points": 1,
+     "topic": "a",
+     "answerSource": "key",
+     "explanation": "Tectonic estuaries form where land sinks or folds along faults, like San Francisco Bay."
+    },
+    {
+     "id": "q8",
+     "num": "8",
+     "type": "short",
+     "prompt": "In the food web, the sea turtle is considered a ______ consumer.",
+     "accept": [
+      "tertiary",
+      "tertiary consumer",
+      "third-order"
+     ],
+     "points": 1,
+     "topic": "e",
+     "answerSource": "key",
+     "explanation": "Following the diagram (arrows point from eater to eaten): marine algae -> giant clam/krill -> box jellyfish -> sea turtle, so the sea turtle is a tertiary consumer.",
+     "context": "In this food web diagram, the arrows point from the predator to the organism it eats (the opposite of the usual convention).",
+     "figures": [
+      {
+       "page": 5,
+       "imgs": [
+        "p5i1"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "q9",
+     "num": "9",
+     "type": "short",
+     "prompt": "In the food web, the white-tipped reef shark is considered a ______ consumer.",
+     "accept": [
+      "quaternary",
+      "quaternary consumer",
+      "fourth-order"
+     ],
+     "points": 1,
+     "topic": "e",
+     "answerSource": "key",
+     "explanation": "The reef shark's arrow goes to the sea eagle, which eats clownfish, which eat molluscs that feed on producers; following that longest chain puts the shark at the fourth consumer level: a quaternary consumer.",
+     "context": "In this food web diagram, the arrows point from the predator to the organism it eats (the opposite of the usual convention).",
+     "figures": [
+      {
+       "page": 5,
+       "imgs": [
+        "p5i1"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "q10",
+     "num": "10",
+     "type": "mc",
+     "prompt": "If the marine algae obtains 0.5 kilojoules of energy from the sun, how many JOULES of energy would the box jellyfish obtain from eating the giant clam?",
+     "choices": [
+      "50 J",
+      "500 J",
+      "5000 J",
+      "5 J"
+     ],
+     "answer": 3,
+     "points": 1,
+     "topic": "e",
+     "answerSource": "key",
+     "explanation": "0.5 kJ = 500 J in the algae. With about 10% transferred per level: giant clam gets 50 J, box jellyfish gets 5 J.",
+     "figures": [
+      {
+       "page": 5,
+       "imgs": [
+        "p5i1"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "q11",
+     "num": "11",
+     "type": "mc",
+     "prompt": "Which acid plays a key role in the degradation of coral reefs?",
+     "choices": [
+      "Sulfuric acid",
+      "Carbonic acid",
+      "Hydrochloric acid",
+      "Formic acid"
+     ],
+     "answer": 1,
+     "points": 1,
+     "topic": "c",
+     "answerSource": "key",
+     "explanation": "CO₂ absorbed by seawater forms carbonic acid (H₂CO₃), which lowers pH and carbonate ion concentration, making it harder for corals to build skeletons (ocean acidification)."
+    },
+    {
+     "id": "q12",
+     "num": "12",
+     "type": "short",
+     "prompt": "Fill in the missing product (it is formed when carbon dioxide reacts with water and is able to break down coral structures): CO₂ + H₂O → ______",
+     "accept": [
+      "H₂CO₃",
+      "H2CO3",
+      "carbonic acid"
+     ],
+     "points": 1,
+     "topic": "c",
+     "answerSource": "key",
+     "explanation": "CO₂ + H₂O → H₂CO₃ (carbonic acid), which dissociates into H⁺ and HCO₃⁻."
+    },
+    {
+     "id": "q13",
+     "num": "13",
+     "type": "mc",
+     "prompt": "Which of the following statements accurately describe zooxanthellae?",
+     "choices": [
+      "These organisms live within corals",
+      "They are a photosynthetic algae",
+      "Zooxanthellae participate in a symbiotic relationship with corals",
+      "All of the above",
+      "None of the above"
+     ],
+     "answer": 3,
+     "points": 1,
+     "topic": "g",
+     "answerSource": "key",
+     "explanation": "Zooxanthellae are photosynthetic dinoflagellate algae living inside coral tissue in a mutualistic symbiosis."
+    },
+    {
+     "id": "q14",
+     "num": "14",
+     "type": "mc",
+     "prompt": "Which of the following does NOAA classify as the largest estuary in North America?",
+     "choices": [
+      "Chesapeake Bay, Maryland",
+      "Elkhorn Slough, California",
+      "Mission-Aransas Estuary, Texas",
+      "Jobos Bay, Puerto Rico"
+     ],
+     "answer": 0,
+     "points": 1,
+     "topic": "a",
+     "answerSource": "key",
+     "explanation": "Chesapeake Bay is the largest estuary in the United States (and North America), about 320 km long."
+    },
+    {
+     "id": "q15",
+     "num": "15",
+     "type": "free",
+     "prompt": "(Tiebreaker) True or false? If false, replace the underlined term with the correct term. The spelling of [zooxantheallae] (as used in question 13) is correct.",
+     "rubric": [
+      {
+       "text": "False; the correct spelling is zooxanthellae",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "False. It is spelled zooxanthellae.",
+     "points": 1,
+     "topic": "g",
+     "answerSource": "key",
+     "explanation": "The name comes from Greek zoon (animal) + xanthos (yellow): zoo-xanth-ellae."
+    },
+    {
+     "id": "q16",
+     "num": "16",
+     "type": "free",
+     "prompt": "True or false? If false, replace the underlined term with the correct term. [Zooplankton] are the base of the marine food chain in the ocean's pelagic zone.",
+     "rubric": [
+      {
+       "text": "False; phytoplankton",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "False. Phytoplankton are the base of the pelagic food chain.",
+     "points": 1,
+     "topic": "e",
+     "answerSource": "key",
+     "explanation": "Phytoplankton are the producers; zooplankton are primary consumers that eat them."
+    },
+    {
+     "id": "q17",
+     "num": "17",
+     "type": "free",
+     "prompt": "True or false? If false, replace the underlined term with the correct term. Coral [monochromation] is a term used for the color loss of dead/dying corals.",
+     "rubric": [
+      {
+       "text": "False; bleaching",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "False. The term is coral bleaching.",
+     "points": 1,
+     "topic": "g",
+     "answerSource": "key",
+     "explanation": "Bleaching is the loss of color when corals expel their zooxanthellae."
+    },
+    {
+     "id": "q18",
+     "num": "18",
+     "type": "mc",
+     "prompt": "True or false? If false, replace the underlined term with the correct term. Most of the ocean's primary productivity occurs in the [photic] zone.",
+     "choices": [
+      "True",
+      "False"
+     ],
+     "answer": 0,
+     "points": 1,
+     "topic": "a",
+     "answerSource": "key",
+     "explanation": "True. Photosynthesis needs sunlight, which only reaches the upper photic zone (about 200 m)."
+    },
+    {
+     "id": "q19",
+     "num": "19",
+     "type": "mc",
+     "prompt": "True or false? If false, replace the underlined term with the correct term. [El Niño] events create rainstorms and floods in typically dry areas and cause drought in typically wet areas.",
+     "choices": [
+      "True",
+      "False"
+     ],
+     "answer": 0,
+     "points": 1,
+     "topic": "a",
+     "answerSource": "key",
+     "explanation": "True. During El Niño, normally dry coastal Peru and Ecuador get heavy rain and floods, while normally wet Indonesia and Australia get drought."
+    },
+    {
+     "id": "q20",
+     "num": "20",
+     "type": "free",
+     "prompt": "True or false? If false, replace the underlined term with the correct term. [La Niña] events create rainstorms and floods in typically dry areas and cause drought in typically wet areas.",
+     "rubric": [
+      {
+       "text": "False; El Niño",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "False. That describes El Niño; La Niña intensifies the normal pattern (wet areas get wetter, dry areas drier).",
+     "points": 1,
+     "topic": "a",
+     "answerSource": "key",
+     "explanation": "La Niña is the cool phase of ENSO and strengthens normal trade winds."
+    },
+    {
+     "id": "q21",
+     "num": "21",
+     "type": "mc",
+     "prompt": "True or false? If false, replace the underlined term with the correct term. The thermohaline circulation is a global current system including a [warm] surface current and a [cold] sub-surface current.",
+     "choices": [
+      "True",
+      "False"
+     ],
+     "answer": 0,
+     "points": 1,
+     "topic": "a",
+     "answerSource": "key",
+     "explanation": "True. The 'global conveyor belt' carries warm surface water toward the poles, where it cools, sinks and returns as cold deep water."
+    },
+    {
+     "id": "q22",
+     "num": "22",
+     "type": "free",
+     "prompt": "True or false? If false, replace the underlined term with the correct term. [Downwelled] water is rich in nutrients and therefore a site of high productivity.",
+     "rubric": [
+      {
+       "text": "False; upwelled",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "False. Upwelled water is rich in nutrients and highly productive.",
+     "points": 1,
+     "topic": "a",
+     "answerSource": "key",
+     "explanation": "Upwelling brings cold, nutrient-rich deep water to the sunlit surface, fueling plankton growth."
+    },
+    {
+     "id": "q23",
+     "num": "23",
+     "type": "free",
+     "prompt": "(Tiebreaker) Briefly explain the difference between water cohesion and water adhesion, and give an example of how one of these properties is beneficial to an organism/process.",
+     "rubric": [
+      {
+       "text": "Adhesion: water molecules sticking to other surfaces/substances",
+       "pts": 1
+      },
+      {
+       "text": "Cohesion: water molecules sticking to other water molecules",
+       "pts": 1
+      },
+      {
+       "text": "A reasonable example of a benefit (e.g., surface tension lets insects skim on water; capillary action moves water from roots to leaves)",
+       "pts": 2
+      }
+     ],
+     "modelAnswer": "Adhesion is the tendency of water molecules to stick to other surfaces; cohesion is the tendency of water molecules to stick to each other (both through hydrogen bonding). Example: cohesion creates surface tension that lets water striders walk on water; cohesion and adhesion together pull water up from a tree's roots to its leaves (capillary action/transpiration).",
+     "points": 4,
+     "topic": "c",
+     "answerSource": "key",
+     "explanation": "Both come from water's polarity and hydrogen bonds."
+    },
+    {
+     "id": "q24",
+     "num": "24",
+     "type": "free",
+     "prompt": "Fill in the five nitrogen-containing molecules in this nitrogen cycle diagram: (1) the atmospheric gas that lightning and nitrogen-fixing bacteria convert and that denitrification bacteria return; (2) the product of nitrogen-fixing bacteria that goes to nitrifying bacteria; (3) the product of ammonification; (4) the intermediate made by nitrifying bacteria; (5) the end product of nitrification that plants assimilate and denitrifying bacteria use.",
+     "rubric": [
+      {
+       "text": "1: N₂ (nitrogen gas)",
+       "pts": 0.5
+      },
+      {
+       "text": "2: NH₃ (ammonia)",
+       "pts": 0.5
+      },
+      {
+       "text": "3: NH₄⁺ (ammonium)",
+       "pts": 0.5
+      },
+      {
+       "text": "4: NO₂⁻ (nitrite)",
+       "pts": 0.5
+      },
+      {
+       "text": "5: NO₃⁻ (nitrate)",
+       "pts": 0.5
+      }
+     ],
+     "modelAnswer": "1. N₂. 2. NH₃ (ammonia). 3. NH₄⁺ (ammonium). 4. NO₂⁻ (nitrite). 5. NO₃⁻ (nitrate).",
+     "points": 2.5,
+     "topic": "b",
+     "answerSource": "key",
+     "explanation": "Fixation: N₂ → NH₃; ammonification: organic N → NH₄⁺; nitrification: NH₄⁺ → NO₂⁻ → NO₃⁻; assimilation by plants; denitrification: NO₃⁻ → N₂. (The diagram in the key has the answers filled in, so it isn't shown.)"
+    }
+   ]
+  },
+  {
+   "title": "Part III: Water Monitoring and Analysis",
+   "questions": [
+    {
+     "id": "q25",
+     "num": "25",
+     "type": "mc",
+     "prompt": "What is the highest level that aragonite saturation can reach under normal marine conditions?",
+     "choices": [
+      "2 Ω",
+      "4 Ω",
+      "1 Ω",
+      "0 Ω"
+     ],
+     "answer": 1,
+     "points": 1,
+     "topic": "c",
+     "answerSource": "corrected",
+     "explanation": "The key says 1 Ω, but Ω = 1 is only the equilibrium point; surface seawater is normally supersaturated, with Ω reaching about 4 in warm tropical waters (pre-industrial values were around 4.5). Corals do best at Ω above about 3.5."
+    },
+    {
+     "id": "q26",
+     "num": "26",
+     "type": "mc",
+     "prompt": "A large section of trees which previously covered a body of water is removed in order to expand a local farm by placing a cow pen by the shore. Based only on the tree removal, which of the following is plausible?",
+     "choices": [
+      "Nitrate levels increase",
+      "Dissolved oxygen increases from new plant growth",
+      "Temperature decreases",
+      "Phosphate levels increase",
+      "Both (a) and (d)"
+     ],
+     "answer": 1,
+     "points": 1,
+     "topic": "f",
+     "answerSource": "key",
+     "explanation": "The key's answer: with the canopy gone, more sunlight reaches the water, so aquatic plants and algae grow and add oxygen. (Nutrient increases would come mostly from the cow pen, which the question says to ignore; temperature would rise, not fall.)"
+    },
+    {
+     "id": "q27",
+     "num": "27",
+     "type": "mc",
+     "prompt": "The acronym BOD stands for:",
+     "choices": [
+      "Biological Oxygen Demand",
+      "Biosolid Oxygen Demand",
+      "Biochemical Oxygen Demand",
+      "Biochemical Organism Demand"
+     ],
+     "answer": 2,
+     "points": 1,
+     "topic": "i",
+     "answerSource": "key",
+     "explanation": "BOD is biochemical oxygen demand: the oxygen microbes use to break down organic matter (it is also commonly called biological oxygen demand, but the key chose biochemical)."
+    },
+    {
+     "id": "q28",
+     "num": "28",
+     "type": "mc",
+     "prompt": "Choose the most ecologically negative impact of high turbidity as a result of loose sediments.",
+     "choices": [
+      "Decreased fish spawning",
+      "Increased aquatic plant growth",
+      "Unaesthetically cloudy water",
+      "All of the above"
+     ],
+     "answer": 0,
+     "points": 1,
+     "topic": "f",
+     "answerSource": "key",
+     "explanation": "Settling sediment smothers fish eggs and spawning gravel, reducing reproduction. Turbidity decreases plant growth (less light), and cloudy water is only an aesthetic problem."
+    },
+    {
+     "id": "q29",
+     "num": "29",
+     "type": "mc",
+     "prompt": "The average salinity of ocean water is:",
+     "choices": [
+      "4.7%",
+      "3.5%",
+      "1.6%",
+      "5.5%"
+     ],
+     "answer": 1,
+     "points": 1,
+     "topic": "j",
+     "answerSource": "key",
+     "explanation": "Average seawater salinity is about 35 ppt, or 3.5%."
+    },
+    {
+     "id": "q30",
+     "num": "30",
+     "type": "mc",
+     "prompt": "High ______ levels can lead to outbreaks of \"Blue Baby Syndrome\".",
+     "choices": [
+      "Phosphate",
+      "E. coli",
+      "Nitrate",
+      "Algae"
+     ],
+     "answer": 2,
+     "points": 1,
+     "topic": "i",
+     "answerSource": "key",
+     "explanation": "Nitrate in drinking water (above 10 mg/L as N) is converted to nitrite in infants, which binds hemoglobin (methemoglobinemia) and reduces oxygen transport, turning babies bluish."
+    },
+    {
+     "id": "q31",
+     "num": "31",
+     "type": "free",
+     "prompt": "Calculate the pH of a solution with an H⁺ concentration of roughly 10^-9.5 M (the test says '10^9.5 H+ atoms').",
+     "rubric": [
+      {
+       "text": "Uses pH = -log[H⁺]",
+       "pts": 1
+      },
+      {
+       "text": "pH = 9.5",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "pH = -log[H⁺] = -log(10^-9.5) = 9.5.",
+     "points": 2,
+     "topic": "c",
+     "answerSource": "key",
+     "explanation": "pH is the negative base-10 logarithm of hydrogen ion concentration; the exponent gives the pH directly. (The key accepted ±9.5 because the question's wording was vague.)"
+    },
+    {
+     "id": "q32",
+     "num": "32",
+     "type": "free",
+     "prompt": "The saturation of aragonite which is optimal for coral reef growth is higher than the saturation of aragonite under \"normal\" marine conditions. Provide an explanation for the ability of water to hold this higher saturation around coral reefs.",
+     "rubric": [
+      {
+       "text": "Coral reefs are in warm tropical/equatorial waters",
+       "pts": 1
+      },
+      {
+       "text": "Aragonite (CaCO₃) is LESS soluble in warm water, and warm water holds less CO₂, so carbonate ion stays high",
+       "pts": 1
+      },
+      {
+       "text": "So warm water is more supersaturated (higher Ω = [Ca²⁺][CO₃²⁻]/Ksp)",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Coral reefs are in warm, sunlit tropical waters. Unlike most solids, calcium carbonate is less soluble in warm water, and warm water holds less dissolved CO₂ (so less carbonic acid and more carbonate ion). Since Ω = [Ca²⁺][CO₃²⁻]/Ksp, a smaller Ksp and more carbonate make warm surface water strongly supersaturated with aragonite. Photosynthesis on the reef also removes CO₂, raising Ω further.",
+     "points": 3,
+     "topic": "c",
+     "answerSource": "corrected",
+     "explanation": "The key said warm water 'can dissolve more aragonite'; it's the opposite: warm water holds less dissolved CaCO₃ and CO₂, which is why it's supersaturated. The key's main point (warm equatorial water) is kept."
+    },
+    {
+     "id": "q33",
+     "num": "33",
+     "type": "free",
+     "prompt": "On graph paper, sketch a complete graph (label both axes, include a key, and provide a clear title) of the nitrate, fecal coliform, and dissolved oxygen measurements from the data table.",
+     "rubric": [
+      {
+       "text": "Points plotted accurately for all three variables (take off 1 for each wrong point)",
+       "pts": 5
+      },
+      {
+       "text": "Clear title",
+       "pts": 1
+      },
+      {
+       "text": "x-axis labeled (date)",
+       "pts": 1
+      },
+      {
+       "text": "y-axis labeled with units (or separate scales/axes for each variable)",
+       "pts": 1
+      },
+      {
+       "text": "Key/legend identifying the three lines",
+       "pts": 1
+      },
+      {
+       "text": "Lines show the trend: nitrate and fecal coliform jump in July 2016 and fall in July 2017 while DO drops then recovers",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Title: 'Nitrate, Fecal Coliform and Dissolved Oxygen in Lake Harbaugh, 2015-2017'. x-axis: sampling date. y-axis: concentration (ppm for nitrate and DO; colonies/100 mL for fecal coliform, often on a second axis). Three lines with a legend: fecal coliform about 80-110 until 6/16, jumping to 187-236 from 7/16 to 6/17, then back to about 80-95; nitrate 5-10 ppm, jumping to 67-73 ppm, then back to 9-11; DO 10-16 ppm, dropping to 2-4 ppm, then back to 13-15.",
+     "points": 10,
+     "topic": "i",
+     "answerSource": "key",
+     "explanation": "The key gave 6 points for accurate points, 1 for the title, 1 per labeled axis, 1 for the key and 1 for the trend (11 total for a 10-point question); the accuracy part is set to 5 here so the rubric adds to 10.",
+     "context": "The table shows (fictional) water quality results for Lake Harbaugh, a small lake off the Huron River. In July 2016, Farmer Dantonio expanded his dairy farm by placing a grazing pasture directly uphill from the lake. One year later (July 2017), a restoration project was carried out around the shore.\nDate | Fecal coliform (col/100 mL) | Temp (°F) | Nitrates (ppm) | DO (ppm) | TDS | Phosphates (ppm) | BOD (mg/L)\n4/1/15 | 86 | 58 | 7 | 10 | 60 | 0.02 | 3\n5/1/15 | 94 | 60 | 6 | 11 | 65 | 0.01 | 4\n6/1/15 | 102 | 65 | 9 | 15 | 71 | 0.03 | 2\n7/1/15 | 105 | 61 | 10 | 14 | 62 | 0.04 | 5\n8/1/15 | 97 | 57 | 7 | 13 | 68 | 0.03 | 4\n4/1/16 | 82 | 56 | 5 | 12 | 73 | 0.01 | 3\n5/1/16 | 97 | 59 | 8 | 16 | 69 | 0.05 | 2\n6/1/16 | 108 | 63 | 6 | 15 | 70 | 0.04 | 3\n7/1/16 | 236 | 72 | 72 | 3 | 220 | 0.25 | 9\n8/1/16 | 227 | 74 | 69 | 2 | 214 | 0.23 | 10\n4/1/17 | 187 | 73 | 67 | 4 | 222 | 0.26 | 8\n5/1/17 | 215 | 75 | 71 | 2 | 230 | 0.22 | 11\n6/1/17 | 227 | 76 | 73 | 2 | 215 | 0.23 | 12\n7/1/17 | 94 | 62 | 11 | 13 | 65 | 0.06 | 5\n8/1/17 | 81 | 61 | 9 | 15 | 72 | 0.02 | 3"
+    },
+    {
+     "id": "q34",
+     "num": "34",
+     "type": "free",
+     "prompt": "Provide an analysis of the relationship between nitrate, fecal coliform, and dissolved oxygen based on your graph (are they directly related? inversely?). Explain.",
+     "rubric": [
+      {
+       "text": "Nitrate and fecal coliform are directly related (rise and fall together)",
+       "pts": 1
+      },
+      {
+       "text": "DO is inversely related to nitrate",
+       "pts": 1
+      },
+      {
+       "text": "DO is inversely related to fecal coliform",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Nitrate and fecal coliform are directly related: both jump in July 2016 and fall in July 2017. Dissolved oxygen is inversely related to both: it drops from 10-16 ppm to 2-4 ppm when nitrate and coliform rise, and recovers when they fall. Manure supplies both nutrients and bacteria, and the extra nutrients and organic matter fuel algae growth and decomposition that use up oxygen.",
+     "points": 3,
+     "topic": "i",
+     "answerSource": "key",
+     "explanation": "Data from the same pollution source (manure runoff) move together; oxygen consumption by decomposers drives DO down.",
+     "context": "The table shows (fictional) water quality results for Lake Harbaugh, a small lake off the Huron River. In July 2016, Farmer Dantonio expanded his dairy farm by placing a grazing pasture directly uphill from the lake. One year later (July 2017), a restoration project was carried out around the shore.\nDate | Fecal coliform (col/100 mL) | Temp (°F) | Nitrates (ppm) | DO (ppm) | TDS | Phosphates (ppm) | BOD (mg/L)\n4/1/15 | 86 | 58 | 7 | 10 | 60 | 0.02 | 3\n5/1/15 | 94 | 60 | 6 | 11 | 65 | 0.01 | 4\n6/1/15 | 102 | 65 | 9 | 15 | 71 | 0.03 | 2\n7/1/15 | 105 | 61 | 10 | 14 | 62 | 0.04 | 5\n8/1/15 | 97 | 57 | 7 | 13 | 68 | 0.03 | 4\n4/1/16 | 82 | 56 | 5 | 12 | 73 | 0.01 | 3\n5/1/16 | 97 | 59 | 8 | 16 | 69 | 0.05 | 2\n6/1/16 | 108 | 63 | 6 | 15 | 70 | 0.04 | 3\n7/1/16 | 236 | 72 | 72 | 3 | 220 | 0.25 | 9\n8/1/16 | 227 | 74 | 69 | 2 | 214 | 0.23 | 10\n4/1/17 | 187 | 73 | 67 | 4 | 222 | 0.26 | 8\n5/1/17 | 215 | 75 | 71 | 2 | 230 | 0.22 | 11\n6/1/17 | 227 | 76 | 73 | 2 | 215 | 0.23 | 12\n7/1/17 | 94 | 62 | 11 | 13 | 65 | 0.06 | 5\n8/1/17 | 81 | 61 | 9 | 15 | 72 | 0.02 | 3"
+    },
+    {
+     "id": "q35",
+     "num": "35",
+     "type": "free",
+     "prompt": "What events from the scenario could explain the relationships you analyzed in the previous question? What could this relationship indicate about the state of Lake Harbaugh?",
+     "rubric": [
+      {
+       "text": "Runoff from Dantonio's dairy farm/pasture (manure) added nitrate and fecal coliform",
+       "pts": 1
+      },
+      {
+       "text": "Lake Harbaugh became eutrophic (algal growth, low DO)",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "The July 2016 pasture expansion uphill from the lake sent manure runoff into the lake, adding nitrates and fecal bacteria. The high nutrients, high BOD and very low DO show the lake became eutrophic. The July 2017 restoration project brought the values back to normal.",
+     "points": 2,
+     "topic": "f",
+     "answerSource": "key",
+     "explanation": "Dairy manure is a classic nonpoint source of both nutrients and fecal coliform.",
+     "context": "The table shows (fictional) water quality results for Lake Harbaugh, a small lake off the Huron River. In July 2016, Farmer Dantonio expanded his dairy farm by placing a grazing pasture directly uphill from the lake. One year later (July 2017), a restoration project was carried out around the shore.\nDate | Fecal coliform (col/100 mL) | Temp (°F) | Nitrates (ppm) | DO (ppm) | TDS | Phosphates (ppm) | BOD (mg/L)\n4/1/15 | 86 | 58 | 7 | 10 | 60 | 0.02 | 3\n5/1/15 | 94 | 60 | 6 | 11 | 65 | 0.01 | 4\n6/1/15 | 102 | 65 | 9 | 15 | 71 | 0.03 | 2\n7/1/15 | 105 | 61 | 10 | 14 | 62 | 0.04 | 5\n8/1/15 | 97 | 57 | 7 | 13 | 68 | 0.03 | 4\n4/1/16 | 82 | 56 | 5 | 12 | 73 | 0.01 | 3\n5/1/16 | 97 | 59 | 8 | 16 | 69 | 0.05 | 2\n6/1/16 | 108 | 63 | 6 | 15 | 70 | 0.04 | 3\n7/1/16 | 236 | 72 | 72 | 3 | 220 | 0.25 | 9\n8/1/16 | 227 | 74 | 69 | 2 | 214 | 0.23 | 10\n4/1/17 | 187 | 73 | 67 | 4 | 222 | 0.26 | 8\n5/1/17 | 215 | 75 | 71 | 2 | 230 | 0.22 | 11\n6/1/17 | 227 | 76 | 73 | 2 | 215 | 0.23 | 12\n7/1/17 | 94 | 62 | 11 | 13 | 65 | 0.06 | 5\n8/1/17 | 81 | 61 | 9 | 15 | 72 | 0.02 | 3"
+    },
+    {
+     "id": "q36",
+     "num": "36",
+     "type": "free",
+     "prompt": "Give a feasible example of a solution that the local restoration team could have implemented in July of 2017.",
+     "rubric": [
+      {
+       "text": "A reasonable, specific solution, e.g., riparian buffer strip/vegetation along the shore, runoff collection or filtration, fencing cattle away from the water, moving the pasture, manure management",
+       "pts": 2
+      }
+     ],
+     "modelAnswer": "Plant a riparian buffer of trees, shrubs and grasses along the shoreline to absorb nutrients and trap runoff; other options are runoff collection/filtration ponds, fencing cattle away from the lake, or moving the pasture.",
+     "points": 2,
+     "topic": "f",
+     "answerSource": "key",
+     "explanation": "Any measure that keeps manure-laden runoff from reaching the lake addresses the cause.",
+     "context": "The table shows (fictional) water quality results for Lake Harbaugh, a small lake off the Huron River. In July 2016, Farmer Dantonio expanded his dairy farm by placing a grazing pasture directly uphill from the lake. One year later (July 2017), a restoration project was carried out around the shore.\nDate | Fecal coliform (col/100 mL) | Temp (°F) | Nitrates (ppm) | DO (ppm) | TDS | Phosphates (ppm) | BOD (mg/L)\n4/1/15 | 86 | 58 | 7 | 10 | 60 | 0.02 | 3\n5/1/15 | 94 | 60 | 6 | 11 | 65 | 0.01 | 4\n6/1/15 | 102 | 65 | 9 | 15 | 71 | 0.03 | 2\n7/1/15 | 105 | 61 | 10 | 14 | 62 | 0.04 | 5\n8/1/15 | 97 | 57 | 7 | 13 | 68 | 0.03 | 4\n4/1/16 | 82 | 56 | 5 | 12 | 73 | 0.01 | 3\n5/1/16 | 97 | 59 | 8 | 16 | 69 | 0.05 | 2\n6/1/16 | 108 | 63 | 6 | 15 | 70 | 0.04 | 3\n7/1/16 | 236 | 72 | 72 | 3 | 220 | 0.25 | 9\n8/1/16 | 227 | 74 | 69 | 2 | 214 | 0.23 | 10\n4/1/17 | 187 | 73 | 67 | 4 | 222 | 0.26 | 8\n5/1/17 | 215 | 75 | 71 | 2 | 230 | 0.22 | 11\n6/1/17 | 227 | 76 | 73 | 2 | 215 | 0.23 | 12\n7/1/17 | 94 | 62 | 11 | 13 | 65 | 0.06 | 5\n8/1/17 | 81 | 61 | 9 | 15 | 72 | 0.02 | 3"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,1772 @@
+{
+ "id": "princeton20",
+ "title": "Princeton Invitational 2020",
+ "tournament": "Princeton University Science Olympiad Invitational",
+ "year": 2020,
+ "division": "C",
+ "timeLimit": 50,
+ "officialKey": false,
+ "notes": "This exam has no answer key, so every answer was worked out by Claude; check the confidence shown on each, especially the open-ended questions where the writers' intended answer isn't certain. The Part IV salinometer test is hands-on and left out.",
+ "skipped": [
+  {
+   "num": "IV",
+   "reason": "Part IV salinometer measurement (hands-on device testing)"
+  }
+ ],
+ "sections": [
+  {
+   "title": "Part I: Marine and Estuary Ecology",
+   "questions": [
+    {
+     "id": "q1",
+     "num": "1",
+     "type": "mc",
+     "prompt": "The ocean contains ___% sodium chloride and ___% other salts.",
+     "choices": [
+      "5; 3",
+      "3; 1",
+      "5; 0.75",
+      "3; 0.5",
+      "0.75; 3"
+     ],
+     "answer": 3,
+     "points": 1,
+     "topic": "c",
+     "answerSource": "claude",
+     "confidence": "medium",
+     "explanation": "Seawater is about 3.5% dissolved salts, most of it sodium chloride (about 3%), with roughly 0.5% other salts. Only 3 + 0.5 adds to the real total of 3.5%."
+    },
+    {
+     "id": "q2",
+     "num": "2",
+     "type": "multi",
+     "prompt": "Which of the following are components of the secondary treatment process? (Circle all that apply.)",
+     "choices": [
+      "Sand & grit removal",
+      "Aeration",
+      "Disinfection",
+      "Nutrient removal"
+     ],
+     "answers": [
+      1
+     ],
+     "points": 1,
+     "topic": "d",
+     "answerSource": "claude",
+     "confidence": "medium",
+     "explanation": "Secondary treatment is biological: aeration feeds microbes that consume organic matter. Grit removal is preliminary/primary, and nutrient removal and disinfection are usually counted as tertiary (advanced) treatment."
+    },
+    {
+     "id": "q3",
+     "num": "3",
+     "type": "free",
+     "prompt": "Name 3 potential consequences of wastewater pollutants, if not treated or removed.",
+     "rubric": [
+      {
+       "text": "First valid consequence (e.g., nutrients cause eutrophication/algal blooms)",
+       "pts": 1
+      },
+      {
+       "text": "Second (e.g., organic matter raises BOD and lowers DO, killing fish)",
+       "pts": 1
+      },
+      {
+       "text": "Third (e.g., pathogens spread disease / close beaches and shellfish beds; toxic chemicals bioaccumulate; contaminated drinking water)",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "1. Nutrients (N and P) cause eutrophication and harmful algal blooms. 2. Organic matter is decomposed by bacteria, raising BOD and depleting dissolved oxygen, which kills fish. 3. Pathogens (bacteria, viruses) cause disease and close beaches and shellfish beds. Also: toxic metals and chemicals bioaccumulate, and drinking water supplies are contaminated.",
+     "points": 3,
+     "topic": "f",
+     "answerSource": "claude",
+     "confidence": "high",
+     "explanation": "Wastewater treatment exists to remove solids, organic matter, nutrients and pathogens before water returns to the environment."
+    },
+    {
+     "id": "q4",
+     "num": "4",
+     "type": "free",
+     "prompt": "Name an organism that follows an r-type strategy and sketch a rough survival curve for that organism.",
+     "rubric": [
+      {
+       "text": "A valid r-selected organism (e.g., oyster, coral, most fish like cod, sea turtle, frog, insect)",
+       "pts": 1
+      },
+      {
+       "text": "Curve is Type III: very steep drop early in life, then a long flat tail (few survivors live long)",
+       "pts": 1
+      },
+      {
+       "text": "Axes labeled: number/log of survivors (y) vs. age or proportion of life span (x)",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Example: the eastern oyster, which releases millions of eggs. Its survivorship curve is Type III: plotted as log(number of survivors) vs. age, it drops very steeply at the start (most larvae die) and then flattens, since the few that settle and grow survive relatively well.",
+     "points": 3,
+     "topic": "e",
+     "answerSource": "claude",
+     "confidence": "high",
+     "explanation": "r-strategists produce huge numbers of offspring with no parental care, so mortality is concentrated in early life."
+    },
+    {
+     "id": "q5",
+     "num": "5",
+     "type": "mc",
+     "prompt": "Which type of strategy would you expect to be more successful during primary succession?",
+     "choices": [
+      "r strategy",
+      "K strategy"
+     ],
+     "answer": 0,
+     "points": 1,
+     "topic": "e",
+     "answerSource": "claude",
+     "confidence": "high",
+     "explanation": "Early succession is open, unstable habitat with little competition; fast-reproducing, good-dispersing r-strategists colonize first."
+    },
+    {
+     "id": "q6",
+     "num": "6",
+     "type": "free",
+     "prompt": "Explain your answer to question 5 and whether or not you would expect the success of the chosen strategy to remain stable as succession progresses.",
+     "rubric": [
+      {
+       "text": "r-strategists disperse widely and reproduce quickly, so they colonize empty, unstable habitat with little competition first",
+       "pts": 1
+      },
+      {
+       "text": "Not stable: as the community fills in and competition increases near carrying capacity, K-strategists become more successful and replace them",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Primary succession starts with bare, unstable habitat and abundant open space. r-strategists (pioneer species) spread many offspring widely and reproduce quickly, so they get there first and grow fast. Their success doesn't last: as the community develops, space and resources become limited and competition increases, favoring K-strategists that compete well near carrying capacity, so the pioneers are gradually replaced.",
+     "points": 2,
+     "topic": "e",
+     "answerSource": "claude",
+     "confidence": "high",
+     "explanation": "Succession shifts the community from r-selected pioneers toward K-selected climax species."
+    },
+    {
+     "id": "q7",
+     "num": "7",
+     "type": "mc",
+     "prompt": "Which of the following is the greatest source of viral and bacterial contamination in estuaries?",
+     "choices": [
+      "Livestock waste",
+      "Combined sewage overflows",
+      "Sewage treatment plants",
+      "Leaky septic systems"
+     ],
+     "answer": 1,
+     "points": 1,
+     "topic": "f",
+     "answerSource": "claude",
+     "confidence": "low",
+     "explanation": "Combined sewer overflows release raw, untreated sewage (full of bacteria and viruses) straight into estuaries during storms, and are often cited as the leading pathogen source in urban estuaries. Septic systems and livestock are also important, so this is uncertain."
+    },
+    {
+     "id": "q8",
+     "num": "8",
+     "type": "free",
+     "prompt": "Explain the extent to which oysters and clams are affected by pathogens in estuary ecosystems.",
+     "rubric": [
+      {
+       "text": "As filter feeders, they take in and concentrate bacteria and viruses from the water in their tissues",
+       "pts": 1
+      },
+      {
+       "text": "The pathogens often don't harm the shellfish themselves, but make them dangerous for humans to eat, closing shellfish beds (oysters also suffer their own diseases like Dermo and MSX)",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Oysters and clams filter large volumes of water and concentrate bacteria and viruses (e.g., Vibrio, norovirus, hepatitis A) in their tissues. Human pathogens usually don't harm the shellfish, but they make them unsafe to eat, especially raw, so contaminated shellfish beds are closed to harvest. Oysters are also hit by their own parasitic diseases (Dermo, MSX), which have devastated Chesapeake Bay populations.",
+     "points": 2,
+     "topic": "f",
+     "answerSource": "claude",
+     "confidence": "medium",
+     "explanation": "Fecal coliform testing in shellfish waters is used to decide whether beds can be harvested."
+    },
+    {
+     "id": "q9",
+     "num": "9",
+     "type": "free",
+     "prompt": "Name 2 types of wastewater that feed into combined sewer systems and explain where CSOs direct wastewater.",
+     "rubric": [
+      {
+       "text": "Two types (domestic/sanitary sewage, industrial wastewater, stormwater runoff) AND CSOs discharge the untreated mix directly into nearby rivers, streams or estuaries during heavy rain",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Combined sewers carry domestic sewage, industrial wastewater and stormwater runoff in the same pipe. During heavy rain, when the flow exceeds the treatment plant's capacity, combined sewer overflows (CSOs) discharge the untreated mixture directly into nearby rivers, streams, lakes or estuaries.",
+     "points": 1,
+     "topic": "d",
+     "answerSource": "claude",
+     "confidence": "high",
+     "explanation": "About 700 US cities, mostly older ones in the Northeast and Great Lakes, still have combined sewers."
+    },
+    {
+     "id": "q10",
+     "num": "10",
+     "type": "free",
+     "prompt": "Name an adaptation of an estuary organism (or taxa of estuary organisms) and explain how that adaptation responds to a particular selective pressure.",
+     "rubric": [
+      {
+       "text": "Names a real estuary organism and adaptation (e.g., salt glands in Spartina/mangroves, oysters closing their shells, euryhaline osmoregulation in fish, mangrove prop roots/pneumatophores)",
+       "pts": 1
+      },
+      {
+       "text": "Identifies the selective pressure (e.g., high or changing salinity, tidal exposure/drying, low-oxygen mud)",
+       "pts": 1
+      },
+      {
+       "text": "Explains how the adaptation helps survival under that pressure",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Smooth cordgrass (Spartina alterniflora) has salt glands on its leaves. The selective pressure is the high and changing salinity of tidal flooding: salt taken up with water would dehydrate and poison the plant's cells. The glands excrete excess salt onto the leaf surface, letting the plant live in salty marsh soils where other plants can't.",
+     "points": 3,
+     "topic": "a",
+     "answerSource": "claude",
+     "confidence": "high",
+     "explanation": "Estuary organisms must cope with constantly changing salinity, tides and low-oxygen sediments."
+    },
+    {
+     "id": "q11",
+     "num": "11",
+     "type": "short",
+     "prompt": "Give the common name of the organism pictured.",
+     "accept": [
+      "Chinese mitten crab",
+      "mitten crab",
+      "Eriocheir sinensis"
+     ],
+     "points": 1,
+     "topic": "f",
+     "answerSource": "claude",
+     "confidence": "high",
+     "explanation": "A crab with dense furry 'mittens' on its claws, described in the next questions as a catadromous invader, is the Chinese mitten crab (Eriocheir sinensis).",
+     "figures": [
+      {
+       "page": 2,
+       "imgs": [
+        "p2i1"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "q12",
+     "num": "12",
+     "type": "free",
+     "prompt": "How is this organism (Chinese mitten crab) thought to have been introduced to the United States?",
+     "rubric": [
+      {
+       "text": "In ships' ballast water (or deliberate release/live food trade)",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Most likely as larvae in the ballast water of cargo ships from Asia; deliberate release for food markets has also been suggested.",
+     "points": 1,
+     "topic": "f",
+     "answerSource": "claude",
+     "confidence": "high",
+     "explanation": "It was first found in San Francisco Bay in 1992."
+    },
+    {
+     "id": "q13",
+     "num": "13",
+     "type": "free",
+     "prompt": "The organism pictured (Chinese mitten crab) is catadromous. Explain what this means.",
+     "rubric": [
+      {
+       "text": "Lives most of its life in fresh water (rivers)",
+       "pts": 1
+      },
+      {
+       "text": "Migrates downstream to salt/brackish water (estuary or sea) to reproduce/spawn",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Catadromous species live most of their adult lives in fresh water and migrate downstream to salt water (estuaries or the sea) to breed. Mitten crabs grow up in rivers and move to brackish estuaries to mate and release larvae.",
+     "points": 2,
+     "topic": "e",
+     "answerSource": "claude",
+     "confidence": "high",
+     "explanation": "The opposite, anadromous (like salmon), means living in the sea and migrating up rivers to spawn."
+    },
+    {
+     "id": "q14",
+     "num": "14",
+     "type": "free",
+     "prompt": "Why might this species (Chinese mitten crab) cause significant ecological disruptions in estuarine areas where it is invasive? Explain briefly in terms of the type of niche it occupies.",
+     "rubric": [
+      {
+       "text": "It has a broad niche: a generalist omnivore that tolerates fresh to salt water and many conditions",
+       "pts": 1
+      },
+      {
+       "text": "So it competes with and eats native species across many habitats, and its burrowing erodes banks/levees",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "The mitten crab has a very broad (generalist) niche: it eats almost anything (plants, invertebrates, fish eggs, detritus) and tolerates everything from fresh water to the sea. It therefore competes with and preys on many native species across the whole watershed, and its dense burrows erode riverbanks and levees.",
+     "points": 2,
+     "topic": "f",
+     "answerSource": "claude",
+     "confidence": "medium",
+     "explanation": "Generalist species with wide tolerance are the most successful invaders."
+    },
+    {
+     "id": "q15",
+     "num": "15",
+     "type": "free",
+     "prompt": "How does this species (Chinese mitten crab) directly interfere with water treatment?",
+     "rubric": [
+      {
+       "text": "Large numbers clog water intake screens, pipes and pumps (e.g., at water diversion, treatment and power plants)",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "During migrations, huge numbers of mitten crabs clog the intake screens, pipes and pumps of water treatment plants, water diversion facilities and power plants.",
+     "points": 1,
+     "topic": "f",
+     "answerSource": "claude",
+     "confidence": "medium",
+     "explanation": "In 1998, millions of mitten crabs clogged the fish salvage facilities of California's state water project."
+    },
+    {
+     "id": "q16",
+     "num": "16",
+     "type": "mc",
+     "prompt": "True or false: More than half of the 32 largest cities in the world are constructed on estuaries.",
+     "choices": [
+      "True",
+      "False"
+     ],
+     "answer": 0,
+     "points": 1,
+     "topic": "a",
+     "answerSource": "claude",
+     "confidence": "high",
+     "explanation": "True. 22 of the 32 largest cities in the world are located on estuaries (e.g., New York, London, Tokyo, Shanghai)."
+    },
+    {
+     "id": "q17",
+     "num": "17",
+     "type": "short",
+     "prompt": "Salt-wedge and fjord estuaries are classified differently based on their ______.",
+     "accept": [
+      "circulation",
+      "water circulation",
+      "circulation pattern",
+      "mixing",
+      "salinity structure",
+      "salinity profile",
+      "stratification"
+     ],
+     "points": 1,
+     "topic": "a",
+     "answerSource": "claude",
+     "confidence": "medium",
+     "explanation": "Salt-wedge, fjord, partially mixed and well-mixed estuaries are the categories in the classification by water circulation (how fresh and salt water mix and stratify)."
+    },
+    {
+     "id": "q18a",
+     "num": "18a",
+     "type": "mc",
+     "prompt": "Classify estuary (a) by its circulation.",
+     "choices": [
+      "Salt wedge",
+      "Fjord",
+      "Partially mixed (slightly stratified)",
+      "Well mixed (vertically mixed)"
+     ],
+     "answer": 2,
+     "points": 1,
+     "topic": "a",
+     "answerSource": "claude",
+     "confidence": "medium",
+     "explanation": "In (a), fresh water flows out on top and salt water flows in below, but arrows show salt water being mixed upward across sloping isohalines: a partially mixed estuary.",
+     "figures": [
+      {
+       "page": 3,
+       "imgs": [
+        "p3i1",
+        "p3i2",
+        "p3i3"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "q18b",
+     "num": "18b",
+     "type": "mc",
+     "prompt": "Classify estuary (b) by its circulation.",
+     "choices": [
+      "Salt wedge",
+      "Fjord",
+      "Partially mixed (slightly stratified)",
+      "Well mixed (vertically mixed)"
+     ],
+     "answer": 1,
+     "points": 1,
+     "topic": "a",
+     "answerSource": "claude",
+     "confidence": "high",
+     "explanation": "(b) has a deep basin behind a shallow sill, with a thin freshwater layer on top of trapped salt water: a fjord.",
+     "figures": [
+      {
+       "page": 3,
+       "imgs": [
+        "p3i1",
+        "p3i2",
+        "p3i3"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "q18c",
+     "num": "18c",
+     "type": "mc",
+     "prompt": "Classify estuary (c) by its circulation.",
+     "choices": [
+      "Salt wedge",
+      "Fjord",
+      "Partially mixed (slightly stratified)",
+      "Well mixed (vertically mixed)"
+     ],
+     "answer": 3,
+     "points": 1,
+     "topic": "a",
+     "answerSource": "claude",
+     "confidence": "high",
+     "explanation": "In (c), the salinity lines are vertical, so salinity is the same from top to bottom and only changes along the estuary: well mixed (vertically mixed).",
+     "figures": [
+      {
+       "page": 3,
+       "imgs": [
+        "p3i1",
+        "p3i2",
+        "p3i3"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "q19",
+     "num": "19",
+     "type": "free",
+     "prompt": "Name an additional factor that is expected to differ between the estuaries in question 18, other than circulation.",
+     "rubric": [
+      {
+       "text": "A valid factor, e.g., river discharge vs. tidal strength, depth/shape (geomorphology), stratification/salinity profile, residence time, dissolved oxygen at depth",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "River discharge relative to tidal range (strong river flow makes salt-wedge/stratified estuaries; strong tides make well-mixed ones). Other answers: depth and shape, residence/flushing time, bottom-water oxygen.",
+     "points": 1,
+     "topic": "a",
+     "answerSource": "claude",
+     "confidence": "medium",
+     "explanation": "Circulation type is mainly controlled by the balance of river flow and tidal mixing, plus basin shape."
+    },
+    {
+     "id": "q20",
+     "num": "20",
+     "type": "mc",
+     "prompt": "Indicate which estuary habitat you expect to occur at the highest elevation relative to sea level.",
+     "choices": [
+      "Salt flat",
+      "Intertidal mudflat",
+      "Salt marsh",
+      "Mangrove zone"
+     ],
+     "answer": 0,
+     "points": 1,
+     "topic": "a",
+     "answerSource": "claude",
+     "confidence": "medium",
+     "explanation": "Salt flats (salt pans/sabkhas) form above the normal high-tide line, flooded only by the highest tides, where evaporation leaves salt. Mudflats are lowest, then marsh or mangroves."
+    },
+    {
+     "id": "q21",
+     "num": "21",
+     "type": "numeric",
+     "prompt": "The pH of surface ocean waters has decreased by 0.1 on average since the beginning of the industrial revolution. What percentage change in acidity does this represent, to the nearest tenth?",
+     "value": 25.9,
+     "tol": 0.2,
+     "unit": "%",
+     "points": 1,
+     "topic": "c",
+     "answerSource": "claude",
+     "confidence": "high",
+     "explanation": "A drop of 0.1 pH units multiplies [H⁺] by 10^0.1 = 1.259, an increase of about 25.9% (often quoted as 'about 30%')."
+    },
+    {
+     "id": "q22",
+     "num": "22",
+     "type": "free",
+     "prompt": "Explain what effect, if any, dissolved oxygen levels around 5-15 ppm would be expected to have on organisms in surface waters.",
+     "rubric": [
+      {
+       "text": "5-15 ppm is a healthy range that supports most aquatic life (no stress; fish and invertebrates thrive)",
+       "pts": 1
+      },
+      {
+       "text": "Below ~5 ppm stresses organisms; values at the very top (supersaturation) can cause gas bubble disease, so the range overall is good",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "DO of 5-15 ppm is healthy: it's above the ~5 ppm stress threshold, so fish and invertebrates can respire normally and diverse communities can live there. Only at the very top of the range, if the water is supersaturated, could fish develop gas bubble disease.",
+     "points": 2,
+     "topic": "i",
+     "answerSource": "claude",
+     "confidence": "medium",
+     "explanation": "Most aquatic life needs at least 5 mg/L; cold, well-mixed water typically holds 8-14 mg/L."
+    },
+    {
+     "id": "q23",
+     "num": "23",
+     "type": "free",
+     "prompt": "(Tiebreaker) Describe the purpose of the National Estuarine Research Reserve System, including two of the main activities it facilitates.",
+     "rubric": [
+      {
+       "text": "Purpose: a network of protected estuary sites (NOAA + coastal states) set aside for long-term research, protection and management of estuaries",
+       "pts": 1
+      },
+      {
+       "text": "First activity: research and monitoring (e.g., System-Wide Monitoring Program)",
+       "pts": 1
+      },
+      {
+       "text": "Second activity: education, stewardship, or training for coastal decision-makers (Coastal Training Program)",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "The NERRS is a network of about 30 protected estuarine reserves, run as a partnership between NOAA and coastal states, that protects representative estuaries as living laboratories. Its main activities are long-term research and water-quality monitoring (the System-Wide Monitoring Program), education and outreach, stewardship and restoration, and training coastal decision-makers.",
+     "points": 3,
+     "topic": "a",
+     "answerSource": "claude",
+     "confidence": "high",
+     "explanation": "NERRS was created by the Coastal Zone Management Act of 1972."
+    },
+    {
+     "id": "q24",
+     "num": "24",
+     "type": "free",
+     "prompt": "Name the largest reservoir of each element: (a) carbon, (b) nitrogen, (c) phosphorus, (d) oxygen.",
+     "rubric": [
+      {
+       "text": "Carbon: sedimentary rocks/lithosphere (limestone, fossil carbon); the deep ocean is the largest active reservoir",
+       "pts": 0.5
+      },
+      {
+       "text": "Nitrogen: the atmosphere (N₂)",
+       "pts": 0.5
+      },
+      {
+       "text": "Phosphorus: rocks/sediments (lithosphere)",
+       "pts": 0.5
+      },
+      {
+       "text": "Oxygen: the lithosphere (silicate and oxide minerals in rocks)",
+       "pts": 0.5
+      }
+     ],
+     "modelAnswer": "Carbon: sedimentary rocks (limestone and kerogen); the largest reservoir that exchanges actively with the atmosphere is the ocean. Nitrogen: atmosphere. Phosphorus: rocks and ocean sediments. Oxygen: lithosphere (bound in rocks/minerals; the atmosphere holds a small fraction).",
+     "points": 2,
+     "topic": "b",
+     "answerSource": "claude",
+     "confidence": "medium",
+     "explanation": "Most elements are mostly locked in rocks; nitrogen is the exception, with about 78% of the atmosphere as N₂."
+    },
+    {
+     "id": "q25",
+     "num": "25",
+     "type": "free",
+     "prompt": "Why does ice float?",
+     "rubric": [
+      {
+       "text": "Ice is less dense than liquid water because hydrogen bonds lock molecules into an open, spaced-out crystal lattice",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "When water freezes, hydrogen bonds hold the molecules in an open hexagonal lattice that takes up more space than liquid water, so ice is about 9% less dense and floats.",
+     "points": 1,
+     "topic": "c",
+     "answerSource": "claude",
+     "confidence": "high",
+     "explanation": "Floating ice insulates the water below, letting aquatic life survive winter."
+    },
+    {
+     "id": "q26",
+     "num": "26",
+     "type": "free",
+     "prompt": "What two types of microorganisms are typically present in anaerobic sludge digesters?",
+     "rubric": [
+      {
+       "text": "Acid-forming bacteria (acidogens/acetogens) that break down organic matter into volatile fatty acids",
+       "pts": 1
+      },
+      {
+       "text": "Methanogens (methane-forming archaea) that convert acids to methane and CO₂",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Acid-forming bacteria (hydrolytic, acidogenic and acetogenic bacteria) break down sludge into organic acids, and methanogens (archaea) convert those acids into methane and carbon dioxide.",
+     "points": 2,
+     "topic": "d",
+     "answerSource": "claude",
+     "confidence": "high",
+     "explanation": "The methane (biogas) produced is often burned to heat the digester or generate power."
+    }
+   ]
+  },
+  {
+   "title": "Part II: Coral Reefs",
+   "questions": [
+    {
+     "id": "qii_1",
+     "num": "II-1",
+     "type": "free",
+     "prompt": "Complete the diagram of the lifecycle of a coral polyp (labels a, b, c).",
+     "rubric": [
+      {
+       "text": "(a) Fertilization: eggs and sperm combine to form embryos/larvae (between gamete clusters breaking up and planula)",
+       "pts": 1
+      },
+      {
+       "text": "(b) Settlement: the planula settles and attaches to a hard surface (substrate)",
+       "pts": 1
+      },
+      {
+       "text": "(c) Adult colony: the polyp buds asexually and grows into a mature coral colony",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "(a) Fertilization: the gamete bundles break up at the surface and eggs are fertilized, developing into planula larvae. (b) Settlement: the free-swimming planula settles and attaches to hard substrate, then becomes a juvenile polyp. (c) Mature colony: repeated budding forms an adult colony, which eventually releases egg-sperm bundles again.",
+     "points": 3,
+     "topic": "g",
+     "answerSource": "claude",
+     "confidence": "medium",
+     "explanation": "Coral life cycle: spawning -> fertilization -> planula -> settlement -> polyp -> budding -> colony.",
+     "figures": [
+      {
+       "page": 4,
+       "imgs": [
+        "p4i1"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "qii_2",
+     "num": "II-2",
+     "type": "free",
+     "prompt": "Simply explain (in a sentence or two) what ocean acidification is and how it affects coral reefs.",
+     "rubric": [
+      {
+       "text": "The ocean absorbs atmospheric CO₂, forming carbonic acid that lowers pH (and carbonate ion concentration)",
+       "pts": 1
+      },
+      {
+       "text": "Less carbonate makes it harder for corals to build CaCO₃ skeletons: slower growth, weaker reefs, dissolution",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Ocean acidification is the drop in seawater pH as the ocean absorbs CO₂ from the atmosphere, forming carbonic acid. This uses up carbonate ions, so corals have a harder time building their calcium carbonate skeletons; they grow more slowly, and reefs become weaker and can even dissolve.",
+     "points": 2,
+     "topic": "c",
+     "answerSource": "claude",
+     "confidence": "high",
+     "explanation": "Lower aragonite saturation (Ω) means calcification costs more energy."
+    },
+    {
+     "id": "qii_3",
+     "num": "II-3",
+     "type": "free",
+     "prompt": "What is wrong with the coral in the image? What is it missing?",
+     "rubric": [
+      {
+       "text": "The coral is bleached (white)",
+       "pts": 1
+      },
+      {
+       "text": "It has lost its zooxanthellae (symbiotic algae)",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "The coral is bleached: stressed (usually by warm water), it has expelled its zooxanthellae, so its white skeleton shows through its clear tissue.",
+     "points": 2,
+     "topic": "g",
+     "answerSource": "claude",
+     "confidence": "high",
+     "explanation": "Zooxanthellae provide both the color and most of the food of reef-building corals.",
+     "figures": [
+      {
+       "page": 4,
+       "imgs": [
+        "p4i2"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "qii_4",
+     "num": "II-4",
+     "type": "free",
+     "prompt": "What is one way overfishing can damage a reef ecosystem?",
+     "rubric": [
+      {
+       "text": "Names an effect of overfishing (e.g., removing herbivorous fish, removing predators, destructive fishing methods)",
+       "pts": 1
+      },
+      {
+       "text": "Explains the damage (e.g., algae overgrow coral; crown-of-thorns or urchin outbreaks; blast/cyanide fishing destroys coral)",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Overfishing herbivores such as parrotfish and surgeonfish removes the grazers that keep algae in check, so algae overgrow and smother the coral. Removing predators can likewise trigger outbreaks of coral-eating crown-of-thorns starfish.",
+     "points": 2,
+     "topic": "g",
+     "answerSource": "claude",
+     "confidence": "high",
+     "explanation": "Healthy reefs depend on balanced food webs; removing one group cascades through the system."
+    },
+    {
+     "id": "qii_5",
+     "num": "II-5",
+     "type": "free",
+     "prompt": "A typical trophic pyramid (producers, herbivores, primary carnivores, top carnivore) is shown. Why does it make sense to represent these relations with a pyramid? In other words, what does a trophic pyramid represent?",
+     "rubric": [
+      {
+       "text": "It represents the amount of energy (or biomass/numbers) at each trophic level",
+       "pts": 1
+      },
+      {
+       "text": "Only about 10% of energy passes to the next level (lost as heat/respiration), so each level is smaller than the one below",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "A trophic pyramid shows the energy (or biomass, or number of organisms) at each feeding level. Because only about 10% of the energy at one level is passed to the next (the rest is lost as heat through respiration and waste), each higher level supports less, giving a pyramid shape.",
+     "points": 2,
+     "topic": "e",
+     "answerSource": "claude",
+     "confidence": "high",
+     "explanation": "This is the 10% rule of energy transfer.",
+     "figures": [
+      {
+       "page": 5,
+       "imgs": [
+        "p5i1"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "qii_6",
+     "num": "II-6",
+     "type": "free",
+     "prompt": "How can the structure of a trophic pyramid in a reef system differ from most trophic pyramids?",
+     "rubric": [
+      {
+       "text": "It can be inverted (top-heavy): more biomass of consumers/predators than of producers",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "A reef's biomass pyramid can be inverted: the standing biomass of consumers (and, on pristine reefs, top predators like sharks) can be larger than the biomass of producers.",
+     "points": 1,
+     "topic": "e",
+     "answerSource": "claude",
+     "confidence": "medium",
+     "explanation": "Energy pyramids can never be inverted, but biomass pyramids can."
+    },
+    {
+     "id": "qii_7",
+     "num": "II-7",
+     "type": "free",
+     "prompt": "Give two reasons for this difference (the inverted reef pyramid).",
+     "rubric": [
+      {
+       "text": "Producers (algae, phytoplankton, zooxanthellae) grow and are eaten very quickly, so their standing biomass is small even though their productivity is high",
+       "pts": 1
+      },
+      {
+       "text": "Predators are long-lived and/or feed partly outside the reef (mobile predators bring in energy from open water), so their biomass accumulates",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "1. Reef producers (turf algae, phytoplankton, zooxanthellae) have very high turnover: they reproduce fast and are grazed down quickly, so little biomass is present at any moment. 2. Top predators such as sharks and groupers live long and store biomass, and many are mobile, feeding on prey from the open ocean as well as the reef.",
+     "points": 2,
+     "topic": "e",
+     "answerSource": "claude",
+     "confidence": "medium",
+     "explanation": "Standing biomass depends on turnover rate, not just on energy flow."
+    },
+    {
+     "id": "qii_8a",
+     "num": "II-8a",
+     "type": "short",
+     "prompt": "Identify organism (a) by its common name.",
+     "accept": [
+      "sponge",
+      "yellow sponge",
+      "tube sponge",
+      "barrel sponge",
+      "Porifera"
+     ],
+     "points": 1,
+     "topic": "h",
+     "answerSource": "claude",
+     "confidence": "high",
+     "explanation": "The porous yellow body with large openings (oscula) is a sponge.",
+     "figures": [
+      {
+       "page": 5,
+       "imgs": [
+        "p5i2"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "qii_8b",
+     "num": "II-8b",
+     "type": "short",
+     "prompt": "Identify organism (b) by its common name.",
+     "accept": [
+      "sea urchin",
+      "urchin",
+      "white sea urchin",
+      "collector urchin"
+     ],
+     "points": 1,
+     "topic": "h",
+     "answerSource": "claude",
+     "confidence": "medium",
+     "explanation": "A round body covered in short spines is a sea urchin.",
+     "figures": [
+      {
+       "page": 5,
+       "imgs": [
+        "p5i3"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "qii_8c",
+     "num": "II-8c",
+     "type": "short",
+     "prompt": "Identify organism (c) by its common name.",
+     "accept": [
+      "nudibranch",
+      "sea slug",
+      "chromodoris",
+      "Goniobranchus"
+     ],
+     "points": 1,
+     "topic": "h",
+     "answerSource": "claude",
+     "confidence": "high",
+     "explanation": "A brightly colored, shell-less mollusk with a frilly mantle and a tuft of gills is a nudibranch (sea slug).",
+     "figures": [
+      {
+       "page": 6,
+       "imgs": [
+        "p6i1"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "qii_8d",
+     "num": "II-8d",
+     "type": "short",
+     "prompt": "Identify organism (d) by its common name.",
+     "accept": [
+      "spotted eagle ray",
+      "eagle ray",
+      "ray"
+     ],
+     "points": 1,
+     "topic": "h",
+     "answerSource": "claude",
+     "confidence": "medium",
+     "explanation": "A ray with pointed wings covered in white spots is a spotted eagle ray.",
+     "figures": [
+      {
+       "page": 6,
+       "imgs": [
+        "p6i2"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "qii_8e",
+     "num": "II-8e",
+     "type": "short",
+     "prompt": "Identify organism (e) by its common name.",
+     "accept": [
+      "Christmas tree worm",
+      "Spirobranchus giganteus",
+      "tube worm",
+      "featherduster worm"
+     ],
+     "points": 1,
+     "topic": "h",
+     "answerSource": "claude",
+     "confidence": "high",
+     "explanation": "The spiral, tree-shaped plumes growing out of coral belong to a Christmas tree worm.",
+     "figures": [
+      {
+       "page": 6,
+       "imgs": [
+        "p6i3"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "qii_8f",
+     "num": "II-8f",
+     "type": "short",
+     "prompt": "Identify organism (f) by its common name.",
+     "accept": [
+      "crown-of-thorns starfish",
+      "crown of thorns sea star",
+      "COTS",
+      "Acanthaster"
+     ],
+     "points": 1,
+     "topic": "h",
+     "answerSource": "claude",
+     "confidence": "high",
+     "explanation": "A many-armed starfish covered in long venomous spines is the crown-of-thorns starfish.",
+     "figures": [
+      {
+       "page": 6,
+       "imgs": [
+        "p6i4"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "qii_9",
+     "num": "II-9",
+     "type": "short",
+     "prompt": "The organism in part 8b (sea urchin) can be an indicator of reef health. It helps corals compete for limited reef space by controlling the growth of ______, feeding on it.",
+     "accept": [
+      "algae",
+      "macroalgae",
+      "seaweed",
+      "fleshy algae",
+      "turf algae"
+     ],
+     "points": 1,
+     "topic": "h",
+     "answerSource": "claude",
+     "confidence": "high",
+     "explanation": "Sea urchins graze algae, keeping it from overgrowing coral and freeing space for coral larvae to settle.",
+     "figures": [
+      {
+       "page": 5,
+       "imgs": [
+        "p5i3"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "qii_10",
+     "num": "II-10",
+     "type": "short",
+     "prompt": "On the other hand, an overabundance of sea urchins is a detriment to (carnivorous/herbivorous) species that likewise should thrive in a healthy reef.",
+     "accept": [
+      "herbivorous"
+     ],
+     "points": 1,
+     "topic": "e",
+     "answerSource": "claude",
+     "confidence": "medium",
+     "explanation": "Too many urchins out-compete herbivorous fish (like parrotfish and surgeonfish) for algae, and heavy urchin grazing can even erode the reef."
+    },
+    {
+     "id": "qii_11",
+     "num": "II-11",
+     "type": "free",
+     "prompt": "An overabundance of the species in part 8a (sponges) can be an indicator of ______.",
+     "rubric": [
+      {
+       "text": "Nutrient/organic pollution (eutrophication), or coral decline/overfishing of sponge-eating fish",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Nutrient or organic pollution (eutrophication): sponges are filter feeders that thrive on the extra plankton and organic matter, and they take over space as coral declines. Overfishing of sponge-eating fish (angelfish, parrotfish) can also cause it.",
+     "points": 1,
+     "topic": "h",
+     "answerSource": "claude",
+     "confidence": "low",
+     "explanation": "On degraded Caribbean reefs, sponges and algae often replace dying corals.",
+     "figures": [
+      {
+       "page": 5,
+       "imgs": [
+        "p5i2"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "qii_12",
+     "num": "II-12",
+     "type": "free",
+     "prompt": "The presence of sharks also indicates that the reef is healthy, as sharks are ______.",
+     "rubric": [
+      {
+       "text": "Apex (top) predators",
+       "pts": 1
+      },
+      {
+       "text": "...which need a large, healthy food web beneath them to survive (keystone species regulating lower levels)",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Apex predators (keystone species). Sharks sit at the top of the food web, so they can only be abundant if all the trophic levels below them are healthy, and they keep the populations below in balance.",
+     "points": 2,
+     "topic": "e",
+     "answerSource": "claude",
+     "confidence": "high",
+     "explanation": "Healthy reefs can support a surprising biomass of top predators."
+    }
+   ]
+  },
+  {
+   "title": "Part II: Coral Fauna",
+   "questions": [
+    {
+     "id": "qcf_1a",
+     "num": "CF-1a",
+     "type": "free",
+     "prompt": "What does the crown-of-thorns starfish feed on?",
+     "rubric": [
+      {
+       "text": "Coral polyps (live hard coral tissue)",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Live coral polyps, especially fast-growing branching and table corals like Acropora.",
+     "points": 1,
+     "topic": "h",
+     "answerSource": "claude",
+     "confidence": "high",
+     "explanation": "Outbreaks can strip whole reefs of live coral."
+    },
+    {
+     "id": "qcf_1b",
+     "num": "CF-1b",
+     "type": "free",
+     "prompt": "How does the crown-of-thorns starfish feed?",
+     "rubric": [
+      {
+       "text": "Pushes (everts) its stomach out of its mouth over the coral and digests the tissue externally",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "It climbs onto the coral, everts its stomach out through its mouth over the coral, and releases digestive enzymes, absorbing the liquefied tissue and leaving a white skeleton.",
+     "points": 1,
+     "topic": "h",
+     "answerSource": "claude",
+     "confidence": "high",
+     "explanation": "External digestion lets it feed on prey much larger than its mouth."
+    },
+    {
+     "id": "qcf_2a",
+     "num": "CF-2a",
+     "type": "free",
+     "prompt": "What is an example of a species the giant triton feeds on?",
+     "rubric": [
+      {
+       "text": "Crown-of-thorns starfish (or other starfish, sea cucumbers, sea urchins)",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "The crown-of-thorns starfish; tritons also eat other starfish, sea cucumbers and sea urchins.",
+     "points": 1,
+     "topic": "h",
+     "answerSource": "claude",
+     "confidence": "high",
+     "explanation": "Tritons are among the very few predators of adult crown-of-thorns."
+    },
+    {
+     "id": "qcf_2b",
+     "num": "CF-2b",
+     "type": "free",
+     "prompt": "How does the giant triton feed?",
+     "rubric": [
+      {
+       "text": "Grips the prey with its foot and uses its toothed radula to saw through the skin, injecting paralyzing saliva, then eats it",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "It chases down and grips its prey with its muscular foot, saws through the skin with its toothed radula, and injects a paralyzing saliva, then eats the prey (sometimes swallowing smaller prey whole).",
+     "points": 1,
+     "topic": "h",
+     "answerSource": "claude",
+     "confidence": "medium",
+     "explanation": "The triton's saliva contains a paralytic toxin."
+    },
+    {
+     "id": "qcf_3",
+     "num": "CF-3",
+     "type": "mc",
+     "prompt": "Which of the following organisms prey on moray eels?",
+     "choices": [
+      "Grouper",
+      "Parrotfish",
+      "Snapper",
+      "Triton"
+     ],
+     "answer": 0,
+     "points": 1,
+     "topic": "h",
+     "answerSource": "claude",
+     "confidence": "medium",
+     "explanation": "Large groupers (along with sharks and barracuda) are among the few predators of moray eels. Parrotfish are herbivores and tritons eat echinoderms."
+    },
+    {
+     "id": "qcf_4",
+     "num": "CF-4",
+     "type": "short",
+     "prompt": "Most species of parrotfish are ______, meaning that they may change their sex at some point during their development.",
+     "accept": [
+      "sequential hermaphrodites",
+      "protogynous hermaphrodites",
+      "hermaphrodites",
+      "protogynous",
+      "sequential hermaphroditic"
+     ],
+     "points": 1,
+     "topic": "h",
+     "answerSource": "claude",
+     "confidence": "high",
+     "explanation": "Most parrotfish are protogynous sequential hermaphrodites: they start as females and some become males later."
+    },
+    {
+     "id": "qcf_5",
+     "num": "CF-5",
+     "type": "free",
+     "prompt": "What is the difference between protandry and protogyny?",
+     "rubric": [
+      {
+       "text": "Protandry: male first, then changes to female; protogyny: female first, then changes to male",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Protandry: the organism matures first as a male and later becomes female (e.g., clownfish). Protogyny: it matures first as a female and later becomes male (e.g., parrotfish, wrasses, groupers).",
+     "points": 1,
+     "topic": "e",
+     "answerSource": "claude",
+     "confidence": "high",
+     "explanation": "'Andro' = male, 'gyn' = female; 'proto' = first."
+    },
+    {
+     "id": "qcf_6",
+     "num": "CF-6",
+     "type": "mc",
+     "prompt": "True or false: Throughout its life, the humphead wrasse changes its coloration.",
+     "choices": [
+      "True",
+      "False"
+     ],
+     "answer": 0,
+     "points": 1,
+     "topic": "h",
+     "answerSource": "claude",
+     "confidence": "high",
+     "explanation": "True. Juveniles are pale greenish-white with dark lines behind the eye; adults become bright green to blue, and large males develop the hump and vivid color."
+    },
+    {
+     "id": "qcf_7",
+     "num": "CF-7",
+     "type": "short",
+     "prompt": "Gorgonians form a symbiotic relationship with what type of species?",
+     "accept": [
+      "zooxanthellae",
+      "dinoflagellates",
+      "photosynthetic algae",
+      "algae",
+      "Symbiodinium"
+     ],
+     "points": 1,
+     "topic": "h",
+     "answerSource": "claude",
+     "confidence": "medium",
+     "explanation": "Many gorgonians (sea fans and sea whips), especially in shallow Caribbean water, host photosynthetic zooxanthellae just like reef-building corals."
+    },
+    {
+     "id": "qcf_8",
+     "num": "CF-8",
+     "type": "mc",
+     "prompt": "True or false: Like coral, the sea cucumber is a stationary species that exhibits little independent movement.",
+     "choices": [
+      "True",
+      "False"
+     ],
+     "answer": 1,
+     "points": 1,
+     "topic": "h",
+     "answerSource": "claude",
+     "confidence": "high",
+     "explanation": "False. Sea cucumbers crawl slowly along the bottom with their tube feet (some can even swim); corals are the ones that are sessile."
+    },
+    {
+     "id": "qcf_9",
+     "num": "CF-9",
+     "type": "free",
+     "prompt": "Briefly describe the ecological niche held by sea cucumbers.",
+     "rubric": [
+      {
+       "text": "Detritivores/deposit feeders: they ingest sand and sediment and digest the organic matter",
+       "pts": 1
+      },
+      {
+       "text": "They recycle nutrients and clean/turn over the sediment (bioturbation), and may buffer local acidity by releasing CaCO₃",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Sea cucumbers are detritivores (deposit feeders) on the seafloor. They swallow sand and sediment, digest the organic material and bacteria in it, and excrete clean sand. This recycles nutrients back to the water for algae and corals and turns over and oxygenates the sediment (bioturbation).",
+     "points": 2,
+     "topic": "h",
+     "answerSource": "claude",
+     "confidence": "high",
+     "explanation": "They're the 'vacuum cleaners' of the reef."
+    },
+    {
+     "id": "qcf_10",
+     "num": "CF-10",
+     "type": "free",
+     "prompt": "Briefly explain the symbiotic relationship the banded coral shrimp holds with fish and other organisms living in the coral reef.",
+     "rubric": [
+      {
+       "text": "Cleaning symbiosis: the shrimp eats parasites, dead tissue and food scraps off fish (often at cleaning stations)",
+       "pts": 1
+      },
+      {
+       "text": "Mutualism: the shrimp gets food and the fish get rid of parasites and stay healthy",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "The banded coral shrimp is a cleaner. Fish visit its cleaning station, where it picks off parasites, dead tissue and food debris, even from inside their mouths and gills. It's a mutualism: the shrimp gets a meal and the fish are cleaned of parasites.",
+     "points": 2,
+     "topic": "h",
+     "answerSource": "claude",
+     "confidence": "high",
+     "explanation": "Fish that would normally eat shrimp don't attack cleaners."
+    },
+    {
+     "id": "qcf_11",
+     "num": "CF-11",
+     "type": "free",
+     "prompt": "Does the adult banded coral shrimp have any natural predators?",
+     "rubric": [
+      {
+       "text": "Few or none: as a cleaner it is generally not eaten by the fish it serves (some sources list larger fish such as groupers/eels as occasional predators)",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Adults have few known natural predators: as cleaners they are generally left alone by reef fish, though larger fish may occasionally eat them.",
+     "points": 1,
+     "topic": "h",
+     "answerSource": "claude",
+     "confidence": "low",
+     "explanation": "The intended answer isn't certain; 'few/none because they are cleaners' is the most commonly given."
+    }
+   ]
+  },
+  {
+   "title": "Part III: Water Monitoring and Analysis",
+   "questions": [
+    {
+     "id": "qiii_1",
+     "num": "III-1",
+     "type": "free",
+     "prompt": "For what salinity is the temperature of maximum density of water greater than the freezing point?",
+     "rubric": [
+      {
+       "text": "Salinities below about 24.7 ppt (‰)",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Below a salinity of about 24.7 ppt. In fresh and brackish water, water is densest above its freezing point (4 °C for fresh water); above 24.7 ppt, seawater keeps getting denser right down to its freezing point.",
+     "points": 1,
+     "topic": "j",
+     "answerSource": "claude",
+     "confidence": "high",
+     "explanation": "That's why seawater doesn't develop a warmer, denser bottom layer the way freshwater lakes do in winter."
+    },
+    {
+     "id": "qiii_2",
+     "num": "III-2",
+     "type": "short",
+     "prompt": "Does the density of water increase or decrease with an increase of salinity?",
+     "accept": [
+      "increase",
+      "increases",
+      "it increases"
+     ],
+     "points": 1,
+     "topic": "j",
+     "answerSource": "claude",
+     "confidence": "high",
+     "explanation": "Dissolved salt adds mass without adding much volume, so density increases with salinity (about 0.8 kg/m³ per ppt)."
+    },
+    {
+     "id": "qiii_3",
+     "num": "III-3",
+     "type": "numeric",
+     "prompt": "1 gram of salt (NaCl) is dissolved in 50 grams of water. What is its salinity?",
+     "value": 19.6,
+     "tol": 0.4,
+     "unit": "ppt (g/kg)",
+     "points": 2,
+     "topic": "j",
+     "answerSource": "claude",
+     "confidence": "high",
+     "explanation": "Salinity is grams of salt per kilogram of solution: 1 g / (50 + 1) g = 0.0196 = 19.6 ppt (1.96%). Using 1/50 = 20 ppt is close and is also accepted here."
+    },
+    {
+     "id": "qiii_4a",
+     "num": "III-4a",
+     "type": "mc",
+     "prompt": "The pie chart shows the weight % of the major ions in seawater. Which ion is section A (the largest)?",
+     "choices": [
+      "Chloride (Cl⁻)",
+      "Sodium (Na⁺)",
+      "Sulfate (SO₄²⁻)",
+      "Magnesium (Mg²⁺)",
+      "Calcium (Ca²⁺)",
+      "Potassium (K⁺)"
+     ],
+     "answer": 0,
+     "points": 1,
+     "topic": "j",
+     "answerSource": "claude",
+     "confidence": "high",
+     "explanation": "Chloride is about 55% of dissolved ions by weight.",
+     "figures": [
+      {
+       "page": 9,
+       "imgs": [
+        "p9i2",
+        "p9i1"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "qiii_4b",
+     "num": "III-4b",
+     "type": "mc",
+     "prompt": "Which ion is section B (the second largest)?",
+     "choices": [
+      "Chloride (Cl⁻)",
+      "Sodium (Na⁺)",
+      "Sulfate (SO₄²⁻)",
+      "Magnesium (Mg²⁺)",
+      "Calcium (Ca²⁺)",
+      "Potassium (K⁺)"
+     ],
+     "answer": 1,
+     "points": 1,
+     "topic": "j",
+     "answerSource": "claude",
+     "confidence": "high",
+     "explanation": "Sodium is about 30.6% of dissolved ions by weight.",
+     "figures": [
+      {
+       "page": 9,
+       "imgs": [
+        "p9i2",
+        "p9i1"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "qiii_4c",
+     "num": "III-4c",
+     "type": "mc",
+     "prompt": "Which ion is section C (the third largest)?",
+     "choices": [
+      "Chloride (Cl⁻)",
+      "Sodium (Na⁺)",
+      "Sulfate (SO₄²⁻)",
+      "Magnesium (Mg²⁺)",
+      "Calcium (Ca²⁺)",
+      "Potassium (K⁺)"
+     ],
+     "answer": 2,
+     "points": 1,
+     "topic": "j",
+     "answerSource": "claude",
+     "confidence": "high",
+     "explanation": "Sulfate is about 7.7%, ahead of magnesium (3.7%).",
+     "figures": [
+      {
+       "page": 9,
+       "imgs": [
+        "p9i2",
+        "p9i1"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "qiii_5",
+     "num": "III-5",
+     "type": "short",
+     "prompt": "What is the name of the device used to measure turbidity?",
+     "accept": [
+      "turbidimeter",
+      "nephelometer",
+      "turbidity meter",
+      "Secchi disk",
+      "turbidity tube"
+     ],
+     "points": 1,
+     "topic": "i",
+     "answerSource": "claude",
+     "confidence": "medium",
+     "explanation": "A turbidimeter (nephelometer) measures light scattered by suspended particles in NTU; a Secchi disk or turbidity tube gives a visual measure."
+    },
+    {
+     "id": "qiii_6",
+     "num": "III-6",
+     "type": "free",
+     "prompt": "Is the device you named in question 5 appropriate for measuring the turbidity of a fast, shallow stream? If not, what device would be? If so, what device would NOT be?",
+     "rubric": [
+      {
+       "text": "Correct judgment for the device named: a turbidimeter/turbidity tube works (water sample taken); a Secchi disk does not",
+       "pts": 1
+      },
+      {
+       "text": "Names the appropriate alternative: if Secchi disk was named, use a turbidity tube or turbidimeter; if a turbidimeter was named, a Secchi disk would NOT work",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "A turbidimeter is appropriate, because you take a water sample and measure it, regardless of depth or current. A Secchi disk would NOT be appropriate: it must be lowered until it disappears, which needs deep, still water; in a fast, shallow stream it hits the bottom and drifts. (If you named a Secchi disk in question 5: no, use a turbidity tube or turbidimeter.)",
+     "points": 2,
+     "topic": "i",
+     "answerSource": "claude",
+     "confidence": "high",
+     "explanation": "Turbidity tubes were designed for shallow streams where Secchi disks fail."
+    },
+    {
+     "id": "qiii_7",
+     "num": "III-7",
+     "type": "free",
+     "prompt": "What are two factors that could be responsible for high turbidity in freshwater?",
+     "rubric": [
+      {
+       "text": "First factor (e.g., soil erosion/runoff from construction, farms or storms)",
+       "pts": 1
+      },
+      {
+       "text": "Second factor (e.g., algal blooms, urban runoff, wastewater discharge, bottom-feeding fish or boats stirring sediment)",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Soil erosion and runoff (from construction, farming, storms or bank erosion), algal blooms, urban stormwater, wastewater discharge, and bottom-feeders like carp or boat traffic stirring up sediment.",
+     "points": 2,
+     "topic": "i",
+     "answerSource": "claude",
+     "confidence": "high",
+     "explanation": "Turbidity comes from suspended sediment, organic matter and plankton."
+    },
+    {
+     "id": "qiii_8a",
+     "num": "III-8a",
+     "type": "mc",
+     "prompt": "Geothermal heating from the Earth's interior: does it heat deeper ocean water to a significant degree?",
+     "choices": [
+      "Yes",
+      "No"
+     ],
+     "answer": 1,
+     "points": 1,
+     "topic": "a",
+     "answerSource": "claude",
+     "confidence": "high",
+     "explanation": "Geothermal heat flow is tiny (about 0.1 W/m², versus hundreds from sunlight), so it doesn't significantly warm the deep ocean except right at hydrothermal vents.",
+     "context": "Heat exchange with the atmosphere is largely responsible for the surface temperature of the oceans. Are the following factors responsible for heating the water deeper down to a significant degree?"
+    },
+    {
+     "id": "qiii_8b",
+     "num": "III-8b",
+     "type": "mc",
+     "prompt": "Turbulent mixing by wind and waves: does it heat deeper ocean water to a significant degree?",
+     "choices": [
+      "Yes",
+      "No"
+     ],
+     "answer": 0,
+     "points": 1,
+     "topic": "a",
+     "answerSource": "claude",
+     "confidence": "high",
+     "explanation": "Wind and waves stir warm surface water downward, creating the warm mixed layer; this is the main way surface heat reaches deeper water.",
+     "context": "Heat exchange with the atmosphere is largely responsible for the surface temperature of the oceans. Are the following factors responsible for heating the water deeper down to a significant degree?"
+    },
+    {
+     "id": "qiii_8c",
+     "num": "III-8c",
+     "type": "mc",
+     "prompt": "Thermodynamic conduction within the water: does it heat deeper ocean water to a significant degree?",
+     "choices": [
+      "Yes",
+      "No"
+     ],
+     "answer": 1,
+     "points": 1,
+     "topic": "a",
+     "answerSource": "claude",
+     "confidence": "high",
+     "explanation": "Water is a poor heat conductor, so molecular conduction moves heat downward extremely slowly; mixing and currents do the real work.",
+     "context": "Heat exchange with the atmosphere is largely responsible for the surface temperature of the oceans. Are the following factors responsible for heating the water deeper down to a significant degree?"
+    },
+    {
+     "id": "qiii_9",
+     "num": "III-9",
+     "type": "free",
+     "prompt": "The graph depicts the average global sea surface temperature anomaly from 1880 to 2015 (shading shows uncertainty). What is a possible cause for the trend depicted?",
+     "rubric": [
+      {
+       "text": "Describes the trend: sea surface temperature has risen (about 1-1.5 °F), especially since ~1970",
+       "pts": 1
+      },
+      {
+       "text": "Cause: human greenhouse gas emissions (CO₂ from burning fossil fuels) enhancing the greenhouse effect / global warming",
+       "pts": 1
+      },
+      {
+       "text": "Mechanism: trapped heat warms the atmosphere and the oceans absorb most (over 90%) of the excess heat",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Sea surface temperatures have risen over the period, especially since the 1970s. The likely cause is global warming from human emissions of greenhouse gases (mainly CO₂ from burning fossil fuels, plus methane), which trap more heat in the atmosphere; the oceans absorb more than 90% of that extra heat, so the surface water warms.",
+     "points": 3,
+     "topic": "a",
+     "answerSource": "claude",
+     "confidence": "high",
+     "explanation": "Natural cycles (El Niño, volcanic eruptions) cause the wiggles, but not the long-term rise.",
+     "figures": [
+      {
+       "page": 10,
+       "imgs": [
+        "p10i1"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "qiii_10",
+     "num": "III-10",
+     "type": "mc",
+     "prompt": "Which of the following is an illness a human can contract after interaction with water with a high fecal coliform count?",
+     "choices": [
+      "Tetanus",
+      "Typhoid fever",
+      "Malaria",
+      "Tuberculosis"
+     ],
+     "answer": 1,
+     "points": 1,
+     "topic": "i",
+     "answerSource": "claude",
+     "confidence": "high",
+     "explanation": "Typhoid fever is caused by Salmonella Typhi spread through fecal contamination of water. Tetanus comes from soil, malaria from mosquitoes and tuberculosis through the air."
+    },
+    {
+     "id": "qiii_11",
+     "num": "III-11",
+     "type": "free",
+     "prompt": "Would you expect dissolved oxygen levels in a body of water to increase or decrease overnight? What biological process is the most significant contributor to this increase or decrease?",
+     "rubric": [
+      {
+       "text": "Decrease",
+       "pts": 1
+      },
+      {
+       "text": "Respiration (by plants, algae, animals and bacteria) continues while photosynthesis stops in the dark",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Decrease. At night there's no photosynthesis, but plants, algae, animals and bacteria keep respiring and using oxygen, so DO falls, reaching its lowest point just before dawn.",
+     "points": 2,
+     "topic": "i",
+     "answerSource": "claude",
+     "confidence": "high",
+     "explanation": "DO follows a daily cycle: highest in late afternoon, lowest at dawn."
+    },
+    {
+     "id": "qiii_12",
+     "num": "III-12",
+     "type": "free",
+     "prompt": "A local factory funnels hot water into a stream. How do you expect the resulting change in temperature to impact the dissolved oxygen level of the stream?",
+     "rubric": [
+      {
+       "text": "DO decreases, because warmer water holds less dissolved gas (and warmer organisms respire faster)",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "The DO decreases: warmer water holds less dissolved oxygen, and higher temperatures also speed up respiration and decomposition, which use oxygen. This is thermal pollution.",
+     "points": 1,
+     "topic": "i",
+     "answerSource": "claude",
+     "confidence": "high",
+     "explanation": "Fish face a double problem: less oxygen available and higher oxygen needs."
+    },
+    {
+     "id": "qiii_13",
+     "num": "III-13",
+     "type": "free",
+     "prompt": "Define biological oxygen demand and describe how it is measured.",
+     "rubric": [
+      {
+       "text": "Definition: the amount of dissolved oxygen microorganisms consume while decomposing organic matter in a water sample",
+       "pts": 1
+      },
+      {
+       "text": "Measurement: measure initial DO, incubate sealed sample in the dark at 20 °C for 5 days, measure final DO; BOD = difference (adjusted for dilution)",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "BOD is the amount of dissolved oxygen used by microorganisms to break down organic matter in water (mg/L). Measure the DO of a sample, seal an identical sample in a BOD bottle and keep it in the dark at 20 °C for 5 days, then measure DO again; the drop (corrected for any dilution) is the BOD₅.",
+     "points": 2,
+     "topic": "i",
+     "answerSource": "claude",
+     "confidence": "high",
+     "explanation": "Darkness prevents photosynthesis from adding oxygen during the test."
+    },
+    {
+     "id": "qiii_14",
+     "num": "III-14",
+     "type": "free",
+     "prompt": "Vaterite, ______, and ______ are the three most common calcium carbonate crystal structures. Which form is least soluble in water?",
+     "rubric": [
+      {
+       "text": "Aragonite and calcite",
+       "pts": 1
+      },
+      {
+       "text": "Calcite is the least soluble (most stable)",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Vaterite, aragonite and calcite. Calcite is the least soluble (most stable); aragonite is about 50% more soluble, and vaterite is the most soluble.",
+     "points": 2,
+     "topic": "c",
+     "answerSource": "claude",
+     "confidence": "high",
+     "explanation": "This is why aragonite-building corals and pteropods are hit harder by acidification than calcite builders."
+    },
+    {
+     "id": "qiii_15",
+     "num": "III-15",
+     "type": "multi",
+     "prompt": "Which biological structures may be constructed from aragonite or calcite? (Circle all that apply.)",
+     "choices": [
+      "Shells",
+      "Hair",
+      "Nails",
+      "Skeletons"
+     ],
+     "answers": [
+      0,
+      3
+     ],
+     "points": 2,
+     "topic": "c",
+     "answerSource": "claude",
+     "confidence": "high",
+     "explanation": "Mollusk shells and coral skeletons (and sea urchin tests) are calcium carbonate (aragonite or calcite). Hair and nails are made of the protein keratin."
+    },
+    {
+     "id": "qiii_16",
+     "num": "III-16",
+     "type": "free",
+     "prompt": "Describe situations in which it may be important to monitor total solids in a body of water.",
+     "rubric": [
+      {
+       "text": "First situation (e.g., after storms/heavy rain or snowmelt runoff)",
+       "pts": 1
+      },
+      {
+       "text": "Second (e.g., near construction, logging, mining or farmland causing erosion)",
+       "pts": 1
+      },
+      {
+       "text": "Third (e.g., below wastewater/industrial discharges, near drinking water intakes, during dredging, or in areas with road salt/irrigation return flows)",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "After storms or snowmelt when runoff carries sediment; downstream of construction sites, logging, mining or farms where erosion is high; below wastewater treatment plant or industrial discharges; near drinking water intakes; during dredging; and where road salt or irrigation return water raises dissolved solids.",
+     "points": 3,
+     "topic": "i",
+     "answerSource": "claude",
+     "confidence": "high",
+     "explanation": "Total solids include both dissolved and suspended material, so they reflect erosion and pollution."
+    },
+    {
+     "id": "qiii_17",
+     "num": "III-17",
+     "type": "free",
+     "prompt": "How would an increase in total solids impact the fitness of organisms adapted to low temperatures in a body of water, and why?",
+     "rubric": [
+      {
+       "text": "Fitness decreases",
+       "pts": 1
+      },
+      {
+       "text": "Suspended solids absorb sunlight/heat and warm the water (which also holds less DO), stressing cold-adapted organisms",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "It would lower their fitness. Suspended particles absorb heat from sunlight, so turbid water warms up, and warmer water holds less dissolved oxygen. Cold-adapted organisms (like trout or stoneflies) are stressed by the higher temperature and lower oxygen.",
+     "points": 2,
+     "topic": "i",
+     "answerSource": "claude",
+     "confidence": "medium",
+     "explanation": "Higher total solids is linked to higher water temperature and lower DO."
+    },
+    {
+     "id": "qiii_18",
+     "num": "III-18",
+     "type": "free",
+     "prompt": "What is the major advantage of nitrate isotopic analysis?",
+     "rubric": [
+      {
+       "text": "It can identify the SOURCE of nitrate pollution (e.g., fertilizer vs. manure/sewage vs. atmospheric deposition)",
+       "pts": 1
+      },
+      {
+       "text": "Because each source has a distinct isotopic signature (δ¹⁵N and δ¹⁸O); it can also reveal processes like denitrification",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "It reveals where the nitrate came from. Sources such as synthetic fertilizer, manure or sewage, and atmospheric deposition have distinct ratios of ¹⁵N/¹⁴N and ¹⁸O/¹⁶O, so measuring δ¹⁵N and δ¹⁸O of nitrate traces the pollution source (and shows whether denitrification has occurred), which a plain concentration test can't.",
+     "points": 2,
+     "topic": "i",
+     "answerSource": "claude",
+     "confidence": "high",
+     "explanation": "Knowing the source lets managers target the right fix."
+    }
+   ]
+  }
+ ]
+}

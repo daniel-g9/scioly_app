@@ -1,0 +1,1644 @@
+{
+ "id": "divc_key20",
+ "title": "UT Austin Fall Invitational 2020",
+ "tournament": "UT Austin Invitational (Fall miniSO)",
+ "year": 2020,
+ "division": "C",
+ "timeLimit": 50,
+ "officialKey": true,
+ "notes": "Scilympiad answer printout from the UT Austin Fall 2020 miniSO invitational (November 8, 2020; 2020-21 season). Answers come from the official key; five answers that looked wrong were corrected (questions 21, 52, 53, 64 and 65, each explained). The joke bonus question 69 was skipped.",
+ "skipped": [
+  {
+   "num": "69",
+   "reason": "joke bonus question (favorite brand of bottled water) with no right answer"
+  }
+ ],
+ "sections": [
+  {
+   "title": "Section 1: Ecology, Pollution and Water Treatment",
+   "questions": [
+    {
+     "id": "q1",
+     "num": "1",
+     "type": "multi",
+     "points": 2,
+     "topic": "e",
+     "answerSource": "key",
+     "prompt": "Using the food web, which organism(s), if any, are considered tertiary consumers? (Mark all correct answers.)",
+     "figures": [
+      {
+       "page": 1,
+       "imgs": [
+        "p1i2"
+       ]
+      }
+     ],
+     "choices": [
+      "Wolffish",
+      "Leopard Seal",
+      "Killer Whale",
+      "Penguin",
+      "Sunlight",
+      "Bowhead Whale"
+     ],
+     "answers": [
+      1,
+      2
+     ],
+     "explanation": "Tertiary consumers eat secondary consumers. The wolffish eats krill and zooplankton (primary consumers), so it is a secondary consumer. The leopard seal (linked to the wolffish) and the killer whale (which eats penguins, leopard seals and wolffish) feed on secondary consumers. The penguin and bowhead whale only eat krill, so they are secondary consumers."
+    },
+    {
+     "id": "q2",
+     "num": "2",
+     "type": "numeric",
+     "points": 2,
+     "topic": "e",
+     "answerSource": "key",
+     "prompt": "Using the food web, if a phytoplankton receives 76,000,000 J of energy from the sun, how much energy, in kJ, would a wolffish receive?",
+     "figures": [
+      {
+       "page": 1,
+       "imgs": [
+        "p1i2"
+       ]
+      }
+     ],
+     "value": 760,
+     "tol": 1,
+     "unit": "kJ",
+     "explanation": "With the 10% rule, energy drops tenfold at each transfer: phytoplankton (76,000,000 J) to krill or zooplankton (7,600,000 J) to wolffish (760,000 J = 760 kJ)."
+    },
+    {
+     "id": "q3",
+     "num": "3",
+     "type": "free",
+     "points": 20,
+     "topic": "f",
+     "answerSource": "key",
+     "prompt": "Identify the 5 steps of algal bloom formation. Explain what occurs during each step and how each step can be impacted by changing environmental or ecologic conditions.",
+     "rubric": [
+      {
+       "text": "Cyst (hypnozygote) formation: resting cysts form, triggered by environmental stress such as nutrient limitation",
+       "pts": 4
+      },
+      {
+       "text": "Cyst settlement / resting: cysts sit in the sediment until conditions change; adverse conditions delay the next step",
+       "pts": 4
+      },
+      {
+       "text": "Excystment: cells escape the cysts, only under favorable conditions (e.g. high nitrogen, right temperature/light)",
+       "pts": 4
+      },
+      {
+       "text": "Population multiplication: rapid growth, photoautotrophic and mixotrophic; limited by competition with other species",
+       "pts": 4
+      },
+      {
+       "text": "Biomass accumulation: cells accumulate/move in the water column; hydrodynamic processes (currents, mixing, stratification) concentrate or disperse them",
+       "pts": 4
+      }
+     ],
+     "modelAnswer": "1) Cyst (hypnozygote) formation: environmental stress such as nutrient limitation triggers cells to form resting cysts. 2) Cyst settlement: the cysts rest (in the sediment) and later return to the water where blooms begin; unfavorable conditions delay this. 3) Excystment: cells escape the cysts, which only happens under favorable conditions such as high nitrogen. 4) Population multiplication: the population grows rapidly, both photoautotrophically and mixotrophically, limited by competition with other species. 5) Biomass accumulation: cells move through and accumulate in the water column, and hydrodynamic processes (currents, mixing, stratification) concentrate or disperse the bloom.",
+     "explanation": "The key accepts a correct explanation of each step even without the exact step name. Each step depends on conditions: stress triggers cysts, good nutrient and light conditions trigger excystment and growth, and water movement controls accumulation."
+    },
+    {
+     "id": "q4",
+     "num": "4",
+     "type": "numeric",
+     "points": 2,
+     "topic": "f",
+     "answerSource": "key",
+     "prompt": "The critical density of algae is the number of harmful algae in the water that will cause an adverse environmental impact. What is the critical density, in cells/dekaliter, that will cause fish kills? There is a range, so your answer must fall within that range.",
+     "value": 17500,
+     "tol": 7500,
+     "unit": "cells/dekaliter",
+     "explanation": "The key accepts any number from 10,000 to 25,000 cells per dekaliter (10 L) as the density at which fish kills occur."
+    },
+    {
+     "id": "q5",
+     "num": "5",
+     "type": "mc",
+     "points": 3,
+     "topic": "f",
+     "answerSource": "key",
+     "prompt": "This map shows common occurrences of Karenia brevis, a harmful alga. Which type of toxin is produced by this organism and what is the name of the human health effect that goes along with it?",
+     "figures": [
+      {
+       "page": 2,
+       "imgs": [
+        "p2i1"
+       ]
+      }
+     ],
+     "choices": [
+      "Karenitoxin; Paralytic Shellfish Poisoning",
+      "Karenitoxin; Amnesic Shellfish Poisoning",
+      "Neuratoxin; Neurotoxic Shellfish Poisoning",
+      "Neuratoxin; Amnesic Shellfish Poisoning",
+      "Brevetoxin; Neurotoxic Shellfish Poisoning",
+      "Brevetoxin; Diarrhetic Shellfish Poisoning"
+     ],
+     "answer": 4,
+     "explanation": "Karenia brevis, the Florida red tide dinoflagellate, produces brevetoxins, which cause Neurotoxic Shellfish Poisoning (NSP) when people eat contaminated shellfish."
+    },
+    {
+     "id": "q6",
+     "num": "6",
+     "type": "multi",
+     "points": 2,
+     "topic": "f",
+     "answerSource": "key",
+     "prompt": "Ciguatoxin is a harmful substance produced by algae in blooms, causing Ciguatera Fish Poisoning. Some organisms are susceptible to the toxin in both the Pacific and Atlantic, while others only bioaccumulate it in one region. Which fish species, if any, accumulate ciguatoxin in both the Atlantic and Pacific? (Mark all correct answers.)",
+     "choices": [
+      "Snapper",
+      "Dolphin (also called mahi mahi)",
+      "Barramundi Cod",
+      "Grouper",
+      "Barracuda",
+      "Amberjack"
+     ],
+     "answers": [
+      0,
+      3,
+      4,
+      5
+     ],
+     "explanation": "Ciguatoxin from the dinoflagellate Gambierdiscus builds up in large predatory reef fish. Snapper, grouper, barracuda and amberjack are implicated in both oceans; barramundi cod is Indo-Pacific only and mahi mahi is a pelagic fish rarely involved."
+    },
+    {
+     "id": "q7",
+     "num": "7",
+     "type": "mc",
+     "points": 3,
+     "topic": "a",
+     "answerSource": "key",
+     "prompt": "What ecological phenomenon is depicted in the image (acoustic backscatter by depth and time of day in four oceans)?",
+     "figures": [
+      {
+       "page": 3,
+       "imgs": [
+        "p3i1"
+       ]
+      }
+     ],
+     "choices": [
+      "Open Ocean Bloom Scattering",
+      "Physiological Thermoregulation",
+      "Diurnal Migration/Mesopelagic Scattering Layer",
+      "Lamnid Shark Migrations in the Water Column"
+     ],
+     "answer": 2,
+     "explanation": "The strong scattering layer sits deep (about 400-600 m) during daylight and rises to the surface at night: diel vertical migration of the mesopelagic deep scattering layer."
+    },
+    {
+     "id": "q8",
+     "num": "8",
+     "type": "mc",
+     "points": 3,
+     "topic": "f",
+     "answerSource": "key",
+     "prompt": "Using the map, which location does NOT have one of the world's five garbage patches?",
+     "figures": [
+      {
+       "page": 3,
+       "imgs": [
+        "p3i2"
+       ]
+      }
+     ],
+     "choices": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F"
+     ],
+     "answer": 4,
+     "explanation": "The five garbage patches sit in the five subtropical gyres: North and South Pacific, North and South Atlantic, and Indian Ocean. Location E is in the Southern Ocean, in the Antarctic Circumpolar Current, where there is no gyre."
+    },
+    {
+     "id": "q9",
+     "num": "9",
+     "type": "multi",
+     "points": 3,
+     "topic": "f",
+     "answerSource": "key",
+     "prompt": "Using the image of a PFAS molecule, select all compounds that would be categorized as PFAS chemicals.",
+     "figures": [
+      {
+       "page": 4,
+       "imgs": [
+        "p4i1"
+       ]
+      }
+     ],
+     "choices": [
+      "Perfluorobutanesulfonic acid",
+      "6:2 Fluorotelomer acrylate",
+      "Ammonium perfluorononanesulfonate",
+      "Trifluoroacetate",
+      "1,3-Bis(trifluoromethyl)-5-bromo-benzene",
+      "Perfluoro-4-(perfluoroethyl)cyclohexylsulfonate"
+     ],
+     "answers": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "explanation": "Under the broad (OECD) definition, any chemical with at least one fully fluorinated methyl (-CF₃) or methylene (-CF₂-) carbon is a PFAS. Every compound listed contains such a group, so all of them count."
+    },
+    {
+     "id": "q10",
+     "num": "10",
+     "type": "multi",
+     "points": 3,
+     "topic": "a",
+     "answerSource": "key",
+     "prompt": "Mangroves are considered a keystone species in many estuarine ecosystems. Which of the following are ecosystem services provided by mangrove forests? (Mark all correct answers.)",
+     "choices": [
+      "Decrease turbidity",
+      "Used as a nursery for young fish",
+      "Increase coastline stability",
+      "Remove toxins from the water",
+      "Raise dissolved oxygen levels in the water",
+      "Reduce creep from storm surges"
+     ],
+     "answers": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "explanation": "Mangrove roots trap sediment (lower turbidity), filter pollutants, shelter juvenile fish, hold the shoreline together and buffer storm surge, and the trees add oxygen. The key counts all six."
+    },
+    {
+     "id": "q11",
+     "num": "11",
+     "type": "free",
+     "points": 6,
+     "topic": "g",
+     "answerSource": "key",
+     "prompt": "What is the name of the algae associated with corals? Also, explain the obligate nature of the algae and corals.",
+     "rubric": [
+      {
+       "text": "Zooxanthellae (Symbiodinium)",
+       "pts": 2
+      },
+      {
+       "text": "Corals get food (sugars) from the zooxanthellae's photosynthesis",
+       "pts": 2
+      },
+      {
+       "text": "Zooxanthellae get protection (a sheltered home in the coral tissue) from the coral",
+       "pts": 2
+      }
+     ],
+     "modelAnswer": "The algae are zooxanthellae (dinoflagellates such as Symbiodinium). The relationship is mutualistic: the zooxanthellae photosynthesize and pass most of the sugars they make to the coral, which needs this food to survive and grow, while the coral gives the algae a protected home safe from predators, plus CO₂ and nutrients from its wastes.",
+     "explanation": "Each partner depends on the other: the coral needs the algae's photosynthetic food and the algae need the coral's protected habitat. Losing the algae (bleaching) starves the coral."
+    },
+    {
+     "id": "q12",
+     "num": "12",
+     "type": "mc",
+     "points": 3,
+     "topic": "d",
+     "answerSource": "key",
+     "prompt": "What step in potable water treatment is most susceptible to algal blooms?",
+     "choices": [
+      "Sedimentation",
+      "Pre-treatment",
+      "Particle Aggregation",
+      "Filtration",
+      "Disinfection",
+      "Nutrient Collusion"
+     ],
+     "answer": 0,
+     "explanation": "Algal cells are light and often buoyant, so they settle poorly; during a bloom they pass through sedimentation basins and overload the later steps. The key gives sedimentation."
+    },
+    {
+     "id": "q13",
+     "num": "13",
+     "type": "free",
+     "points": 4,
+     "topic": "d",
+     "answerSource": "key",
+     "prompt": "What are the two most likely reasons a septic tank disposal system may fail?",
+     "rubric": [
+      {
+       "text": "The tank is not pumped/emptied regularly",
+       "pts": 2
+      },
+      {
+       "text": "Poor soil drainage in the drain field",
+       "pts": 2
+      }
+     ],
+     "modelAnswer": "The tank is not emptied (pumped) often enough, so solids overflow into the drain field, and the soil in the drain field drains poorly, so effluent can't soak away.",
+     "explanation": "Septic systems rely on the tank holding solids and the soil absorbing and treating the liquid; neglecting pumping or poor soil drainage breaks one of those two parts."
+    },
+    {
+     "id": "q14",
+     "num": "14",
+     "type": "short",
+     "points": 2,
+     "topic": "d",
+     "answerSource": "key",
+     "prompt": "What does the acronym 'FOG' mean in wastewater treatment?",
+     "accept": [
+      "fats, oils and grease",
+      "fats oils grease",
+      "fats, oils, and grease",
+      "fat, oil and grease",
+      "fats oil grease",
+      "fats, oil, grease"
+     ],
+     "explanation": "FOG stands for fats, oils and grease, which congeal in sewer pipes and must be removed during preliminary/primary treatment."
+    },
+    {
+     "id": "q15",
+     "num": "15",
+     "type": "free",
+     "points": 8,
+     "topic": "d",
+     "answerSource": "key",
+     "prompt": "What are the four reasons to use microscopy in wastewater treatment?",
+     "rubric": [
+      {
+       "text": "Monitor floc formation",
+       "pts": 2
+      },
+      {
+       "text": "Study non-bacterial organisms in the water (protozoa, rotifers)",
+       "pts": 2
+      },
+      {
+       "text": "Study blocking/problem bacterial species (e.g. filamentous bacteria)",
+       "pts": 2
+      },
+      {
+       "text": "Evaluate the bulk water",
+       "pts": 2
+      }
+     ],
+     "modelAnswer": "Microscopy is used to monitor floc formation, to study the non-bacterial organisms (protozoa, rotifers) that indicate process health, to study problem bacterial species such as filamentous bacteria that block settling, and to evaluate the bulk water between the flocs.",
+     "explanation": "Looking at activated sludge under a microscope shows how well flocs are forming and which organisms dominate, which tells operators how the biological treatment is working."
+    },
+    {
+     "id": "q16",
+     "num": "16",
+     "type": "short",
+     "points": 2,
+     "topic": "d",
+     "answerSource": "key",
+     "prompt": "In what step are filamentous bacteria the most influential in the wastewater treatment process?",
+     "accept": [
+      "flocculation",
+      "floc formation",
+      "flocculation step"
+     ],
+     "explanation": "Filamentous bacteria form the backbone of activated-sludge flocs; too few give weak flocs and too many cause bulking, so they matter most in flocculation."
+    },
+    {
+     "id": "q17",
+     "num": "17",
+     "type": "multi",
+     "points": 3,
+     "topic": "a",
+     "answerSource": "key",
+     "prompt": "Select each term that is synonymous with the word 'estuary'. (Mark all correct answers.)",
+     "choices": [
+      "Afterbay",
+      "Aggrade",
+      "Bay",
+      "Firth",
+      "Lagoon",
+      "Riprap"
+     ],
+     "answers": [
+      2,
+      3,
+      4
+     ],
+     "explanation": "Bays, firths and lagoons are names for semi-enclosed coastal bodies where fresh and salt water mix. An afterbay is a reservoir below a dam, aggrade means to build up sediment, and riprap is rock armoring."
+    },
+    {
+     "id": "q18",
+     "num": "18",
+     "type": "short",
+     "points": 2,
+     "topic": "a",
+     "answerSource": "key",
+     "prompt": "The inflow of lower-salinity water into an estuary that pushes more saline water out is known as _____.",
+     "accept": [
+      "anti-estuarine circulation",
+      "antiestuarine circulation",
+      "inverse estuarine circulation",
+      "negative estuarine circulation",
+      "anti-estuarine"
+     ],
+     "explanation": "In an inverse (negative) estuary, evaporation exceeds freshwater input, so the estuary becomes hypersaline. Less salty ocean water flows in at the surface and the dense, saltier water flows out along the bottom."
+    }
+   ]
+  },
+  {
+   "title": "Section 2: Coral Reef Organisms",
+   "questions": [
+    {
+     "id": "q19",
+     "num": "19",
+     "type": "short",
+     "points": 1,
+     "topic": "h",
+     "answerSource": "key",
+     "prompt": "What is the common name of organism A?",
+     "figures": [
+      {
+       "page": 6,
+       "imgs": [
+        "p6i1"
+       ]
+      }
+     ],
+     "accept": [
+      "butterflyfish",
+      "butterfly fish",
+      "Chaetodon"
+     ],
+     "explanation": "The bright yellow, disk-shaped body with a dark eye patch is a butterflyfish (Chaetodon; this one is a masked butterflyfish)."
+    },
+    {
+     "id": "q20",
+     "num": "20",
+     "type": "short",
+     "points": 1,
+     "topic": "h",
+     "answerSource": "key",
+     "prompt": "What is the common name of organism B?",
+     "figures": [
+      {
+       "page": 6,
+       "imgs": [
+        "p6i2"
+       ]
+      }
+     ],
+     "accept": [
+      "parrotfish",
+      "parrot fish"
+     ],
+     "explanation": "The fused, beak-like teeth and colorful body identify a parrotfish."
+    },
+    {
+     "id": "q21",
+     "num": "21",
+     "type": "multi",
+     "points": 4,
+     "topic": "h",
+     "answerSource": "corrected",
+     "prompt": "Which of the following statements regarding organism A (shown in question 19) are TRUE? (Mark all correct answers.)",
+     "figures": [
+      {
+       "page": 6,
+       "imgs": [
+        "p6i1"
+       ]
+      }
+     ],
+     "choices": [
+      "There are over 100 unique species of this organism",
+      "This organism is only located in the Indo-Pacific region",
+      "Upon reaching adulthood, this organism grows up to 9 inches long on average",
+      "At night, this organism's vibrant colors fade, allowing it to blend in with its surroundings",
+      "This organism currently has an endangered conservation status",
+      "This organism is diurnal, which means it rests during the day and feeds during the night"
+     ],
+     "answers": [
+      0,
+      3
+     ],
+     "explanation": "There are about 120-130 butterflyfish species, and their colors fade at night while they rest. The key also marked E, but almost all butterflyfish are listed as Least Concern, not endangered, so E was removed. They live in the Atlantic too, and diurnal means active by day."
+    },
+    {
+     "id": "q22",
+     "num": "22",
+     "type": "multi",
+     "points": 4,
+     "topic": "h",
+     "answerSource": "key",
+     "prompt": "Which of the following statements regarding organism B (shown in question 20) are FALSE? (Mark all correct answers.)",
+     "figures": [
+      {
+       "page": 6,
+       "imgs": [
+        "p6i2"
+       ]
+      }
+     ],
+     "choices": [
+      "This organism spends most of its day consuming algae from coral reefs",
+      "This organism has teeth inside its throat",
+      "This organism typically grows to a length of greater than 2 feet",
+      "There are more than 125 unique species of this organism",
+      "This organism is not vital to the health of coral reefs",
+      "The teeth of this organism are structured in a way that provides a blueprint for creating other ultra-durable synthetic materials"
+     ],
+     "answers": [
+      3,
+      4
+     ],
+     "explanation": "There are only about 90-100 parrotfish species, and parrotfish are vital to reefs because they graze algae off the coral. They do spend most of the day eating, have pharyngeal teeth in the throat, and their tooth structure inspires ultra-durable materials."
+    },
+    {
+     "id": "q23",
+     "num": "23",
+     "type": "free",
+     "points": 3,
+     "topic": "h",
+     "answerSource": "key",
+     "prompt": "Both organisms A (butterflyfish) and B (parrotfish) reside in coral reef habitats. Which organism is considered more vital to the growth and stability of coral reefs? Describe why. Then, list what this organism typically excretes from its body.",
+     "figures": [
+      {
+       "page": 6,
+       "imgs": [
+        "p6i1",
+        "p6i2"
+       ]
+      }
+     ],
+     "rubric": [
+      {
+       "text": "Organism B, the parrotfish",
+       "pts": 1
+      },
+      {
+       "text": "It cleans the reef by eating algae that compete with coral",
+       "pts": 1
+      },
+      {
+       "text": "It excretes sand",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Organism B, the parrotfish. By grazing algae off the reef it keeps algae from overgrowing and outcompeting the coral, leaving space for new coral to settle. It grinds up coral rock while feeding and excretes it as fine sand.",
+     "explanation": "Parrotfish are key herbivores whose grazing keeps reefs from shifting to algae dominance, and much of the white sand on tropical beaches is parrotfish excrement."
+    },
+    {
+     "id": "q24",
+     "num": "24",
+     "type": "mc",
+     "points": 1,
+     "topic": "h",
+     "answerSource": "key",
+     "prompt": "What is the common name of organism C?",
+     "figures": [
+      {
+       "page": 7,
+       "imgs": [
+        "p7i1"
+       ]
+      }
+     ],
+     "choices": [
+      "Hard Coral",
+      "Crown of Thorns Starfish",
+      "Pencil Urchin",
+      "Sea Cucumber",
+      "Long-spined Black Sea Urchins",
+      "None of the above"
+     ],
+     "answer": 1,
+     "explanation": "The many venomous-spined arms on a broad disk identify the crown-of-thorns starfish (Acanthaster planci)."
+    },
+    {
+     "id": "q25",
+     "num": "25",
+     "type": "mc",
+     "points": 2,
+     "topic": "h",
+     "answerSource": "key",
+     "prompt": "A single female of organism C (crown-of-thorns starfish) typically produces more than how many million eggs?",
+     "choices": [
+      "400",
+      "300",
+      "200",
+      "100"
+     ],
+     "answer": 3,
+     "explanation": "Crown-of-thorns starfish are extremely fecund. The key cites more than 100 million eggs per female in a spawning season, which lets populations explode into outbreaks."
+    },
+    {
+     "id": "q26",
+     "num": "26",
+     "type": "numeric",
+     "points": 2,
+     "topic": "h",
+     "answerSource": "key",
+     "prompt": "According to recent studies, approximately how many years of development do members of organism C (crown-of-thorns starfish) require before preying on coral? (A single whole number, one digit long.)",
+     "value": 6,
+     "tol": 0,
+     "explanation": "Recent studies found juvenile crown-of-thorns starfish can stay herbivorous, eating coralline algae, for up to about 6 years before switching to coral, so they can wait out reef damage."
+    },
+    {
+     "id": "q27",
+     "num": "27",
+     "type": "short",
+     "points": 1,
+     "topic": "h",
+     "answerSource": "key",
+     "prompt": "What is the common name of organism D?",
+     "figures": [
+      {
+       "page": 8,
+       "imgs": [
+        "p8i1"
+       ]
+      }
+     ],
+     "accept": [
+      "banded coral shrimp",
+      "bandedcoralshrimp",
+      "coral banded shrimp",
+      "Stenopus hispidus"
+     ],
+     "explanation": "The red-and-white banded body and long white antennae identify the banded coral shrimp (Stenopus hispidus), a cleaner shrimp."
+    },
+    {
+     "id": "q28",
+     "num": "28",
+     "type": "free",
+     "points": 2,
+     "topic": "h",
+     "answerSource": "key",
+     "prompt": "What's so special about the claws of organism D (banded coral shrimp)?",
+     "rubric": [
+      {
+       "text": "They can be autotomized (broken off on purpose) when the shrimp feels threatened (and regrow)",
+       "pts": 2
+      }
+     ],
+     "modelAnswer": "The banded coral shrimp can autotomize its claws: it breaks them off by natural means when threatened, escaping the predator, and later regrows them.",
+     "explanation": "Autotomy, shedding a limb to escape, is a defense the banded coral shrimp uses with its large third pair of legs (claws)."
+    },
+    {
+     "id": "q29",
+     "num": "29",
+     "type": "mc",
+     "points": 2,
+     "topic": "h",
+     "answerSource": "key",
+     "prompt": "True or false: Organism D (banded coral shrimp) is polygamous.",
+     "choices": [
+      "True",
+      "False"
+     ],
+     "answer": 1,
+     "explanation": "Banded coral shrimp are monogamous: they form long-lasting male-female pairs that share a territory."
+    },
+    {
+     "id": "q30",
+     "num": "30",
+     "type": "short",
+     "points": 2,
+     "topic": "h",
+     "answerSource": "key",
+     "prompt": "Organism D (banded coral shrimp) employs a _______ mechanism to show nearby fish that it is ready and eager to clean!",
+     "accept": [
+      "dancing",
+      "dance",
+      "swaying"
+     ],
+     "explanation": "Cleaner shrimp advertise their cleaning station by 'dancing': swaying their bodies and waving their long white antennae to attract client fish."
+    },
+    {
+     "id": "q31a",
+     "num": "31 (blank 1)",
+     "type": "mc",
+     "points": 1,
+     "topic": "h",
+     "answerSource": "key",
+     "prompt": "Do members of the species of organism D (banded coral shrimp) show sexual dimorphism?",
+     "choices": [
+      "Yes",
+      "No"
+     ],
+     "answer": 0,
+     "explanation": "Males and females differ in size, so the species is sexually dimorphic."
+    },
+    {
+     "id": "q31b",
+     "num": "31 (blank 2)",
+     "type": "mc",
+     "points": 1,
+     "topic": "h",
+     "answerSource": "key",
+     "prompt": "In the banded coral shrimp (organism D), which sex is typically larger?",
+     "choices": [
+      "Females",
+      "Males"
+     ],
+     "answer": 0,
+     "explanation": "Female banded coral shrimp are larger than males, which helps them carry eggs."
+    },
+    {
+     "id": "q32",
+     "num": "32",
+     "type": "short",
+     "points": 1,
+     "topic": "h",
+     "answerSource": "key",
+     "prompt": "What is the common name of organism E?",
+     "figures": [
+      {
+       "page": 9,
+       "imgs": [
+        "p9i1"
+       ]
+      }
+     ],
+     "accept": [
+      "Gorgonia",
+      "sea fan",
+      "gorgonian",
+      "sea fans",
+      "gorgonian sea fan"
+     ],
+     "explanation": "The flat, branching, net-like fan is a gorgonian sea fan (Gorgonia), listed in the rules as Gorgonia."
+    },
+    {
+     "id": "q33",
+     "num": "33",
+     "type": "multi",
+     "points": 2,
+     "topic": "h",
+     "answerSource": "key",
+     "prompt": "What are the possible colors of organism E (sea fan, Gorgonia)? (Mark all correct answers.)",
+     "choices": [
+      "Purple",
+      "Yellow",
+      "Brown",
+      "Green",
+      "Red",
+      "Orange"
+     ],
+     "answers": [
+      0,
+      1,
+      2,
+      4,
+      5
+     ],
+     "explanation": "Sea fans come in purple, yellow, brown, red and orange. The key does not count green."
+    },
+    {
+     "id": "q34",
+     "num": "34",
+     "type": "free",
+     "points": 3,
+     "topic": "h",
+     "answerSource": "key",
+     "prompt": "Describe the development of organism E.",
+     "rubric": [
+      {
+       "text": "A settled planula/young polyp lays down a horizontal layer of aragonite, the basal disk",
+       "pts": 1
+      },
+      {
+       "text": "As the polyp grows upward the margin turns up to form a cup (epitheca) with daily growth bands",
+       "pts": 1
+      },
+      {
+       "text": "Septa and these structures form the skeletal boundaries left behind as the polyp grows upward",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "A planula larva settles on a hard surface and becomes a polyp, which lays down a horizontal layer of aragonite called the basal disk. As the polyp grows upward, the margin of the base turns up to form a cup, the epitheca, which shows daily growth bands. The epitheca and radial plates called septa form the skeletal boundaries at the bottom of the polyps, left behind as the polyp keeps growing upward.",
+     "explanation": "The key describes general coral skeleton development from a settled planula: basal disk, then epitheca, then septa."
+    },
+    {
+     "id": "q35",
+     "num": "35",
+     "type": "mc",
+     "points": 2,
+     "topic": "h",
+     "answerSource": "key",
+     "prompt": "Which of the previous organisms (A butterflyfish, B parrotfish, C crown-of-thorns starfish, or D banded coral shrimp) has species which are known to consume organism E (sea fan)?",
+     "choices": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "answer": 0,
+     "explanation": "Some butterflyfish species pick at the polyps of soft corals and gorgonians such as sea fans."
+    },
+    {
+     "id": "q36",
+     "num": "36",
+     "type": "short",
+     "points": 1,
+     "topic": "h",
+     "answerSource": "key",
+     "prompt": "What is the common name of organism F?",
+     "figures": [
+      {
+       "page": 10,
+       "imgs": [
+        "p10i1"
+       ]
+      }
+     ],
+     "accept": [
+      "sea cucumber",
+      "seacucumber",
+      "sea cucumbers"
+     ],
+     "explanation": "The soft, elongated, leathery body lying on the sand is a sea cucumber, a holothurian echinoderm."
+    },
+    {
+     "id": "q37",
+     "num": "37",
+     "type": "short",
+     "points": 2,
+     "topic": "h",
+     "answerSource": "key",
+     "prompt": "The larvae of organism F (sea cucumber) are __________.",
+     "accept": [
+      "planktonic",
+      "plankton"
+     ],
+     "explanation": "Sea cucumber larvae drift in the water column as plankton before settling to the bottom."
+    },
+    {
+     "id": "q38",
+     "num": "38",
+     "type": "mc",
+     "points": 2,
+     "topic": "h",
+     "answerSource": "key",
+     "prompt": "What type(s) of reproduction does organism F (sea cucumber) exhibit?",
+     "choices": [
+      "Sexual",
+      "Asexual",
+      "Both of the above",
+      "Neither of the above"
+     ],
+     "answer": 2,
+     "explanation": "Sea cucumbers mostly broadcast-spawn (sexual), but some species also reproduce asexually by splitting in two (transverse fission)."
+    },
+    {
+     "id": "q39",
+     "num": "39",
+     "type": "free",
+     "points": 2,
+     "topic": "h",
+     "answerSource": "key",
+     "prompt": "What defense mechanism(s) does organism F (sea cucumber) use to protect itself from predators?",
+     "rubric": [
+      {
+       "text": "Squirts water from its rear (anus) and/or ejects its internal organs (evisceration, sticky Cuvierian tubules)",
+       "pts": 2
+      }
+     ],
+     "modelAnswer": "When disturbed, a sea cucumber squirts water out of its rear opening and may even eject its internal organs (or sticky, toxic Cuvierian tubules) to entangle or distract the predator, later regenerating them.",
+     "explanation": "Evisceration and expelling sticky tubules are classic sea cucumber defenses; the lost organs regrow."
+    },
+    {
+     "id": "q40",
+     "num": "40",
+     "type": "multi",
+     "points": 3,
+     "topic": "g",
+     "answerSource": "key",
+     "prompt": "Which organisms (A butterflyfish, B parrotfish, C crown-of-thorns starfish, D banded coral shrimp, E sea fan, F sea cucumber) are threatened by overfishing? (Mark all correct answers.)",
+     "choices": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F"
+     ],
+     "answers": [
+      0,
+      1,
+      5
+     ],
+     "explanation": "Butterflyfish are collected for the aquarium trade, parrotfish are fished for food, and sea cucumbers are heavily harvested for Asian markets (bêche-de-mer)."
+    },
+    {
+     "id": "q41",
+     "num": "41",
+     "type": "free",
+     "points": 4,
+     "topic": "h",
+     "answerSource": "key",
+     "prompt": "What is the common name of organisms G, H, and I?",
+     "figures": [
+      {
+       "page": 11,
+       "imgs": [
+        "p11i1",
+        "p11i2",
+        "p11i3"
+       ]
+      }
+     ],
+     "rubric": [
+      {
+       "text": "G: grouper",
+       "pts": 1
+      },
+      {
+       "text": "H: grouper",
+       "pts": 1
+      },
+      {
+       "text": "I: Nassau grouper",
+       "pts": 1
+      },
+      {
+       "text": "Bonus point if all three are correct",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "G: grouper. H: grouper. I: Nassau grouper.",
+     "explanation": "G and H are large groupers (heavy body, big mouth); I has the banded brown pattern and dark saddle near the tail of the Nassau grouper (Epinephelus striatus)."
+    },
+    {
+     "id": "q42",
+     "num": "42",
+     "type": "short",
+     "points": 1,
+     "topic": "h",
+     "answerSource": "key",
+     "prompt": "Of organisms J, K, and L, which are long-spined black sea urchins?",
+     "figures": [
+      {
+       "page": 11,
+       "imgs": [
+        "p11i4",
+        "p11i5",
+        "p11i6"
+       ]
+      }
+     ],
+     "accept": [
+      "J and K",
+      "J, K",
+      "J K",
+      "JK",
+      "K and J"
+     ],
+     "explanation": "J and K have very long, thin black spines (Diadema). L is a red/pink short-spined urchin, not a Diadema."
+    },
+    {
+     "id": "q43",
+     "num": "43",
+     "type": "free",
+     "points": 4,
+     "topic": "h",
+     "answerSource": "key",
+     "prompt": "There are a handful of organisms in the rules that have 'spp.' in their scientific name, for example, Chaetodon spp. What does 'spp.' mean in a scientific name? Why is it important to use spp. in scientific analysis?",
+     "rubric": [
+      {
+       "text": "spp. means several (multiple) species",
+       "pts": 2
+      },
+      {
+       "text": "It shows you mean the whole genus (any/all species in it), not one particular species",
+       "pts": 2
+      }
+     ],
+     "modelAnswer": "'spp.' is the abbreviation for 'species' plural: several species within the genus. Writing Chaetodon spp. shows you are describing the genus as a whole (any of its species), rather than claiming something about one particular species.",
+     "explanation": "spp. (plural) refers to multiple species of a genus, while sp. refers to one unidentified species; this keeps statements about a genus from being mistaken for claims about one species."
+    },
+    {
+     "id": "q44",
+     "num": "44",
+     "type": "free",
+     "points": 15,
+     "topic": "h",
+     "answerSource": "key",
+     "prompt": "Of organisms M-X, which are from this event's 2020-2021 rules (the coral reef species list)? For EACH organism from the list, identify the organism and its common name (example format: \"M - Lobster\"). On the original test, each incorrect answer cost 1 point.",
+     "figures": [
+      {
+       "page": 12,
+       "imgs": [
+        "p12i1",
+        "p12i2",
+        "p12i3",
+        "p12i4",
+        "p12i5",
+        "p12i6",
+        "p12i7",
+        "p12i8",
+        "p12i9",
+        "p12i10",
+        "p12i11",
+        "p12i12"
+       ]
+      }
+     ],
+     "rubric": [
+      {
+       "text": "M - hard coral",
+       "pts": 2
+      },
+      {
+       "text": "O - sweetlips",
+       "pts": 2
+      },
+      {
+       "text": "P - sweetlips",
+       "pts": 2
+      },
+      {
+       "text": "Q - sweetlips",
+       "pts": 2
+      },
+      {
+       "text": "U - moray eel",
+       "pts": 2
+      },
+      {
+       "text": "V - moray eel",
+       "pts": 2
+      },
+      {
+       "text": "Bonus 3 points if all six are correct with no wrong picks (lose 1 point for each wrong organism listed)",
+       "pts": 3
+      }
+     ],
+     "modelAnswer": "M - hard coral; O - sweetlips (juvenile harlequin sweetlips); P - sweetlips; Q - sweetlips (oriental sweetlips); U - moray eel; V - moray eel. The others (soft coral N, clownfish R, neon tetras S, T, and the non-moray eels W and X) are not on the list.",
+     "explanation": "Only hard coral, sweetlips and moray eel from the rules' species list appear here; the clownfish, tetras and other eels are distractors meant to look like listed organisms."
+    }
+   ]
+  },
+  {
+   "title": "Section 3: The Jetsetters (questions 45-52)",
+   "context": "It's a bright morning and a group of 15 jetsetters (not an actual organism) are having a discussion in their 35 °C ocean residence. Jetsetter 7 (a male) and jetsetter 8 (a female), together called \"EH\", disagree with the rest of the group on several topics.\nFirst (45): EH believe that corals require low oxygen levels and are excluded by high inputs of nutrients, while the rest believe that corals require high oxygen levels yet are still excluded by high inputs of nutrients.\nSecond (46): EH believe the coral calcification rate is higher at lower concentrations of carbonate ion, while the rest believe it is higher at higher concentrations of carbonate ion.\nThird (47): EH believe the reactions of dissolved inorganic carbon are accurately represented by the equations below, while the rest believe there's a missing step:\nCO₂(g) → CO₂(aq)\nCO₂(aq) + H₂O → H₂CO₃\nH₂CO₃ → HCO₃⁻ + H⁺\nThen EH leave the group and travel to a zone of 15 °C ocean water in a coastal beach zone (48). There, the enterococci level in the saltwater is 111 per 100 mL (49). Jetsetters 7 and 8 want to begin building their own coral reef in their new home (50-52).",
+   "questions": [
+    {
+     "id": "q45",
+     "num": "45",
+     "type": "mc",
+     "points": 2,
+     "topic": "g",
+     "answerSource": "key",
+     "prompt": "Which group of jetsetters is CORRECT about the topic of oxygen levels (corals require low vs. high oxygen, both agreeing corals are excluded by high nutrient inputs)?",
+     "choices": [
+      "Jetsetters 7 & 8 (\"EH\")",
+      "The rest of the jetsetters"
+     ],
+     "answer": 1,
+     "explanation": "Corals need well-oxygenated water and are excluded where nutrient inputs are high (nutrients fuel algae that smother corals and lower oxygen), so the rest of the group is right."
+    },
+    {
+     "id": "q46",
+     "num": "46",
+     "type": "mc",
+     "points": 2,
+     "topic": "g",
+     "answerSource": "key",
+     "prompt": "Which group of jetsetters is INCORRECT about the topic of coral calcification rates?",
+     "choices": [
+      "Jetsetters 7 & 8 (\"EH\")",
+      "The rest of the jetsetters"
+     ],
+     "answer": 0,
+     "explanation": "Calcification needs carbonate ion (Ca²⁺ + CO₃²⁻ → CaCO₃), so it is faster at higher carbonate concentrations. EH, who claim the opposite, are incorrect."
+    },
+    {
+     "id": "q47",
+     "num": "47",
+     "type": "free",
+     "points": 10,
+     "topic": "c",
+     "answerSource": "key",
+     "prompt": "Which group of jetsetters is CORRECT about the equations involved in the process of dissolved inorganic carbon? If you selected \"rest\", provide any equations you deem to be missing. Either way, write the balanced net equation for the process as a whole. Which ion is released in this process, and does it make seawater less acidic or more acidic?",
+     "rubric": [
+      {
+       "text": "The rest of the jetsetters are correct",
+       "pts": 2
+      },
+      {
+       "text": "Missing equation: HCO₃⁻ → CO₃²⁻ + H⁺",
+       "pts": 3
+      },
+      {
+       "text": "Balanced net equation: CO₂(g) + H₂O + CO₃²⁻ → 2HCO₃⁻",
+       "pts": 3
+      },
+      {
+       "text": "Ion released: H⁺",
+       "pts": 1
+      },
+      {
+       "text": "Makes seawater more acidic",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "The rest are correct: the second dissociation is missing, HCO₃⁻ ⇌ CO₃²⁻ + H⁺. The balanced net equation for CO₂ uptake in seawater is CO₂(g) + H₂O + CO₃²⁻ → 2HCO₃⁻. The process releases hydrogen ions (H⁺), which make seawater more acidic.",
+     "explanation": "The carbonate system has two dissociation steps (carbonic acid to bicarbonate, bicarbonate to carbonate). Overall, dissolved CO₂ uses up carbonate to make bicarbonate, and the released H⁺ lowers pH."
+    },
+    {
+     "id": "q48",
+     "num": "48",
+     "type": "mc",
+     "points": 1,
+     "topic": "c",
+     "answerSource": "key",
+     "prompt": "Since jetsetters 7 & 8 have migrated to water with a lower temperature (15 °C instead of 35 °C), is the dissolved oxygen content of this region greater or less than that of their previous habitat?",
+     "choices": [
+      "Greater",
+      "Less"
+     ],
+     "answer": 0,
+     "explanation": "Gases are more soluble in colder water, so 15 °C water holds more dissolved oxygen than 35 °C water."
+    },
+    {
+     "id": "q49",
+     "num": "49",
+     "type": "mc",
+     "points": 1,
+     "topic": "i",
+     "answerSource": "key",
+     "prompt": "Does the enterococci level of 111 per 100 mL make this patch of seawater safe for humans?",
+     "choices": [
+      "Yes",
+      "No"
+     ],
+     "answer": 1,
+     "explanation": "EPA marine recreational criteria put enterococci at a geometric mean of 35 per 100 mL and a beach action value of about 104 per 100 mL for a single sample. 111 per 100 mL exceeds it, so the water is not safe for swimming."
+    },
+    {
+     "id": "q50",
+     "num": "50",
+     "type": "free",
+     "points": 2,
+     "topic": "g",
+     "answerSource": "key",
+     "prompt": "The accumulation and deposition of what two specific things are necessary for jetsetters 7 & 8 to create their own coral reef?",
+     "rubric": [
+      {
+       "text": "Calcium carbonate",
+       "pts": 1
+      },
+      {
+       "text": "Limestone",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Calcium carbonate (secreted by corals as aragonite skeletons) and limestone (the rock that builds up from it over time).",
+     "explanation": "Reefs grow as corals deposit calcium carbonate skeletons that accumulate and cement into limestone."
+    },
+    {
+     "id": "q51",
+     "num": "51",
+     "type": "mc",
+     "points": 1,
+     "topic": "c",
+     "answerSource": "key",
+     "prompt": "Since jetsetters 7 & 8 have migrated to water with a lower temperature, does this region of water have a higher or lower pH level than their previous habitat?",
+     "choices": [
+      "Higher",
+      "Lower"
+     ],
+     "answer": 0,
+     "explanation": "The key's answer is higher: water's dissociation (and the carbonate equilibria) shift with temperature, so the same water measures a higher pH when colder. Note that cold water also absorbs more CO₂ over time, which is why polar seas are acidifying fastest."
+    },
+    {
+     "id": "q52",
+     "num": "52",
+     "type": "free",
+     "points": 3,
+     "topic": "j",
+     "answerSource": "corrected",
+     "prompt": "Since jetsetters 7 & 8 have migrated to water with a lower temperature (a 15 °C coastal beach zone instead of 35 °C water), does this region of water have a higher or lower salinity level than their previous habitat? Explain why.",
+     "rubric": [
+      {
+       "text": "Lower (or: not higher just because it is colder)",
+       "pts": 1
+      },
+      {
+       "text": "Explains that temperature alone does not change the amount of dissolved salt; cooling raises density, not salinity",
+       "pts": 1
+      },
+      {
+       "text": "Explains that the very warm water has more evaporation (concentrating salt) while the cooler coastal water has less evaporation and more freshwater input from land",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Lower. Cooling water makes it denser but does not add salt, so salinity is not raised by the lower temperature itself. The 35 °C habitat has high evaporation, which concentrates salt, while the cooler coastal beach zone has less evaporation and receives freshwater runoff from land, so its salinity is likely lower.",
+     "explanation": "The original key said 'higher', reasoning that colder water is denser and density means more salt. That is backwards: density depends on salinity and temperature, but cooling does not change how much salt is dissolved. So the answer was corrected."
+    }
+   ]
+  },
+  {
+   "title": "Section 3: Water Monitoring, Chemistry and Salinity",
+   "questions": [
+    {
+     "id": "q53",
+     "num": "53",
+     "type": "mc",
+     "points": 2,
+     "topic": "j",
+     "answerSource": "corrected",
+     "prompt": "The diagram shows a vertical section of mean salinity in the western Atlantic Ocean, with two vertical lines (left near the equator, right near 43°N) and two salinity-depth profiles, A and B. Which graph (A or B) corresponds to the right vertical line on the top diagram?",
+     "figures": [
+      {
+       "page": 14,
+       "imgs": [
+        "p14i1"
+       ]
+      }
+     ],
+     "choices": [
+      "A",
+      "B"
+     ],
+     "answer": 1,
+     "explanation": "Profile A has a low-salinity minimum near 800-1000 m, the tongue of Antarctic Intermediate Water that reaches the equator (left line). Profile B has no such minimum and a slight bump of salty Mediterranean water near 1000 m, matching the right line at about 43°N. The figure caption says profiles A and B match locations A and B from left to right. The key said A, which matches the left line."
+    },
+    {
+     "id": "q54",
+     "num": "54",
+     "type": "short",
+     "points": 2,
+     "topic": "a",
+     "answerSource": "key",
+     "prompt": "The following diagram (warm, less salty, shallow current and cold, salty, deep current looping through the world's oceans) is a depiction of what?",
+     "figures": [
+      {
+       "page": 14,
+       "imgs": [
+        "p14i2"
+       ]
+      }
+     ],
+     "accept": [
+      "thermohaline circulation",
+      "ocean conveyor belt",
+      "global conveyor belt",
+      "great ocean conveyor belt",
+      "conveyor belt",
+      "meridional overturning circulation"
+     ],
+     "explanation": "Differences in temperature (thermo) and salinity (haline) drive a global loop of deep cold, salty water and shallow warm water: the thermohaline circulation, or ocean conveyor belt."
+    },
+    {
+     "id": "q55",
+     "num": "55",
+     "type": "free",
+     "points": 4,
+     "topic": "i",
+     "answerSource": "key",
+     "prompt": "What does the diagram tell you about the variability in SPM (suspended particulate matter) values between coastal (marine) and lake (freshwater) areas? What element of the diagram communicates this to you? What does a Secchi disk measure? (The y-axis is log(SPM) and the x-axis is log(Secchi).)",
+     "figures": [
+      {
+       "page": 15,
+       "imgs": [
+        "p15i1"
+       ]
+      }
+     ],
+     "rubric": [
+      {
+       "text": "SPM variability is smaller in marine/coastal (brackish) systems than in lakes",
+       "pts": 1
+      },
+      {
+       "text": "Shown by the regression line slope: the coastal line is less steep, so a change in Secchi depth means a smaller change in SPM",
+       "pts": 1
+      },
+      {
+       "text": "A Secchi disk measures water clarity/turbidity (transparency depth)",
+       "pts": 1
+      },
+      {
+       "text": "Bonus point if all three parts are correct",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "SPM varies less in coastal marine (brackish) areas than in lakes. The coastal regression line has a smaller slope than the lake line, so a given change in Secchi depth corresponds to a smaller change in SPM. A Secchi disk measures water clarity (turbidity), as the depth at which the disk disappears from view.",
+     "explanation": "On a log-log plot, the slope of the regression line shows how strongly SPM responds to changes in Secchi depth; a shallower slope means less SPM variability."
+    },
+    {
+     "id": "q56",
+     "num": "56",
+     "type": "free",
+     "points": 5,
+     "topic": "c",
+     "answerSource": "key",
+     "prompt": "Based on the trend in the diagram (aragonite saturation state of the oceans in 2000 and 2050), what additional color do you expect to be removed from a depiction of the map in the year 2099? What can the loss of this color be attributed to? At this point (2099), the aragonite structures would begin to become what? When the aragonite saturation level falls below 1, what happens to exposed shells and skeletons?",
+     "figures": [
+      {
+       "page": 15,
+       "imgs": [
+        "p15i2"
+       ]
+      }
+     ],
+     "rubric": [
+      {
+       "text": "Blue (the high-saturation color) disappears",
+       "pts": 1
+      },
+      {
+       "text": "Due to increasing CO₂ levels / ocean acidification",
+       "pts": 1
+      },
+      {
+       "text": "Aragonite structures become stressed",
+       "pts": 1
+      },
+      {
+       "text": "Below Ω = 1, exposed shells and skeletons begin dissolving",
+       "pts": 1
+      },
+      {
+       "text": "Bonus point if all four parts are correct",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Blue, the high-saturation color, will disappear by 2099. This is caused by rising atmospheric CO₂ dissolving into the ocean (ocean acidification), which lowers carbonate ion concentrations. Aragonite-building organisms will become stressed, and when the saturation state falls below 1, exposed shells and skeletons begin to dissolve.",
+     "explanation": "Between 2000 and 2050 the high-saturation colors shrink as CO₂ uptake reduces carbonate ion. Ω < 1 means seawater is undersaturated with aragonite, so it dissolves."
+    },
+    {
+     "id": "q57",
+     "num": "57",
+     "type": "free",
+     "points": 5,
+     "topic": "i",
+     "answerSource": "key",
+     "prompt": "In the nested-circle diagram (Total Coliform on the outside, Pathogenic E. coli in the center), what label belongs in the white box? What label belongs in the green box? What property allows the label from the white box to be separated out from the \"total coliform\"? Is what is labeled in the white box directly pathogenic?",
+     "figures": [
+      {
+       "page": 16,
+       "imgs": [
+        "p16i1"
+       ]
+      }
+     ],
+     "rubric": [
+      {
+       "text": "White box: fecal coliform",
+       "pts": 1
+      },
+      {
+       "text": "Green box: E. coli",
+       "pts": 1
+      },
+      {
+       "text": "Fecal coliforms grow at a higher temperature (about 44.5 °C), which heat-shocks and suppresses non-fecal coliforms",
+       "pts": 1
+      },
+      {
+       "text": "No, fecal coliforms are not directly pathogenic (they are indicators)",
+       "pts": 1
+      },
+      {
+       "text": "Bonus point if all four parts are correct",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "White box: fecal coliform. Green box: E. coli. Fecal coliforms are separated from total coliforms because they grow at an elevated temperature (44.5 °C) that heat-shocks and suppresses non-fecal coliform bacteria. Fecal coliforms are not directly pathogenic; they indicate fecal contamination that may carry pathogens.",
+     "explanation": "Coliform groups nest: total coliforms include fecal (thermotolerant) coliforms, which include E. coli, of which only some strains are pathogenic. The fecal coliform test uses incubation at 44.5 °C."
+    },
+    {
+     "id": "q58",
+     "num": "58",
+     "type": "mc",
+     "points": 1,
+     "topic": "f",
+     "answerSource": "key",
+     "prompt": "Which of the following is a type of nonpoint source pollution?",
+     "choices": [
+      "Runoff",
+      "Factories",
+      "Sewage plants",
+      "Power plants"
+     ],
+     "answer": 0,
+     "explanation": "Runoff picks up pollutants over a wide area with no single discharge point. Factories, sewage plants and power plants discharge from pipes: point sources."
+    },
+    {
+     "id": "q59",
+     "num": "59",
+     "type": "multi",
+     "points": 2,
+     "topic": "f",
+     "answerSource": "key",
+     "prompt": "Acid rain is formed when what TWO compounds combine with water in the air? (Mark all correct answers.)",
+     "choices": [
+      "Sulfur dioxide",
+      "Nitrogen oxide",
+      "Carbon monoxide",
+      "Carbon dioxide",
+      "Oxygen",
+      "Argon"
+     ],
+     "answers": [
+      0,
+      1
+     ],
+     "explanation": "SO₂ and NOₓ from burning fossil fuels react with water to form sulfuric and nitric acids, the main causes of acid rain."
+    },
+    {
+     "id": "q60",
+     "num": "60",
+     "type": "short",
+     "points": 1,
+     "topic": "f",
+     "answerSource": "key",
+     "prompt": "The Federal Water Pollution Control Act was amended in 1972 and is now known as the _____ _____ ___. This made it unlawful to discharge any pollutant from a point source into navigable waters unless a permit is obtained.",
+     "accept": [
+      "Clean Water Act",
+      "CWA"
+     ],
+     "explanation": "The 1972 amendments became the Clean Water Act, which set up the NPDES permit program for point-source discharges."
+    },
+    {
+     "id": "q61",
+     "num": "61",
+     "type": "mc",
+     "points": 1,
+     "topic": "i",
+     "answerSource": "key",
+     "prompt": "True or false: As the concentration of nitrates increases in a body of water, the biological oxygen demand of that body of water also increases.",
+     "choices": [
+      "True",
+      "False"
+     ],
+     "answer": 0,
+     "explanation": "More nitrate fuels algal growth (eutrophication). When the algae die, decomposing bacteria consume oxygen, raising BOD."
+    },
+    {
+     "id": "q62",
+     "num": "62",
+     "type": "mc",
+     "points": 1,
+     "topic": "i",
+     "answerSource": "key",
+     "prompt": "True or false: At sunrise, the level of dissolved oxygen is lowest in a body of water.",
+     "choices": [
+      "True",
+      "False"
+     ],
+     "answer": 0,
+     "explanation": "All night, organisms respire without any photosynthesis adding oxygen, so DO bottoms out just before and around sunrise."
+    },
+    {
+     "id": "q63",
+     "num": "63",
+     "type": "free",
+     "points": 8,
+     "topic": "c",
+     "answerSource": "key",
+     "prompt": "Roche Harbor, a port in Washington State, is known for producing limestone (calcium carbonate). Suppose a significant amount of limestone is accidentally introduced into Roche Harbor. Using your knowledge of chemistry and equilibrium, describe the effect the introduced limestone will have on pH, and write a balanced chemical equation for the reaction that occurs.",
+     "rubric": [
+      {
+       "text": "The water becomes less acidic / more alkaline",
+       "pts": 1
+      },
+      {
+       "text": "Added carbonate ions shift the equilibrium",
+       "pts": 1
+      },
+      {
+       "text": "The shift moves away from the side with carbonate ions (Le Chatelier)",
+       "pts": 1
+      },
+      {
+       "text": "Hydrogen ions combine with the carbonate",
+       "pts": 1
+      },
+      {
+       "text": "forming bicarbonate",
+       "pts": 1
+      },
+      {
+       "text": "which lowers the H⁺ concentration",
+       "pts": 1
+      },
+      {
+       "text": "so pH increases",
+       "pts": 1
+      },
+      {
+       "text": "Equation: CO₃²⁻ + H⁺ ⇌ HCO₃⁻",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Limestone makes the harbor less acidic (more alkaline). Dissolving CaCO₃ adds carbonate ions, and by Le Chatelier's principle the system relieves this by combining carbonate with hydrogen ions to form bicarbonate: CO₃²⁻ + H⁺ ⇌ HCO₃⁻. This lowers the H⁺ concentration, so pH rises.",
+     "explanation": "Carbonate is a base: it consumes H⁺ to form bicarbonate, which is why limestone buffers acidic water and raises pH."
+    },
+    {
+     "id": "q64",
+     "num": "64",
+     "type": "short",
+     "points": 1,
+     "topic": "c",
+     "answerSource": "corrected",
+     "prompt": "Under normal conditions, aragonite saturation (Ω) in surface seawater does not exceed about _________.",
+     "accept": [
+      "4",
+      "4.5",
+      "5",
+      "about 4"
+     ],
+     "explanation": "The original key said 1, but Ω = 1 is the saturation threshold, not a ceiling. Healthy tropical surface water is supersaturated, with Ω(aragonite) around 3.5-4.5, and the map in question 56 tops out near 4-5. Below 1, aragonite dissolves."
+    },
+    {
+     "id": "q65",
+     "num": "65",
+     "type": "multi",
+     "points": 4,
+     "topic": "d",
+     "answerSource": "corrected",
+     "prompt": "Pipes in water and wastewater plants are often color-coded to indicate what substance is traveling through them. Select every option that matches the pipe color with the substance that passes through it.",
+     "choices": [
+      "Dark Blue; Potable Water",
+      "Pink; Ozone",
+      "Dark Brown; Sludge",
+      "Dark Grey; Sewage",
+      "Light Grey; Greywater",
+      "Red; Chlorine Gas"
+     ],
+     "answers": [
+      0,
+      2,
+      3
+     ],
+     "explanation": "The Ten States Standards color code uses dark blue for finished (potable) water, dark brown for sludge and dark gray for sewage. Chlorine is yellow and red marks fire lines. The key left out dark brown for sludge, so it was added."
+    },
+    {
+     "id": "q66",
+     "num": "66",
+     "type": "short",
+     "points": 2,
+     "topic": "i",
+     "answerSource": "key",
+     "prompt": "Which analyte mentioned in the rules has the biggest impact on the concentration of dissolved oxygen in a sample?",
+     "accept": [
+      "temperature",
+      "water temperature",
+      "temp"
+     ],
+     "explanation": "Oxygen solubility depends strongly on temperature: cold water holds far more DO than warm water, so temperature has the largest effect."
+    },
+    {
+     "id": "q67",
+     "num": "67",
+     "type": "multi",
+     "points": 2,
+     "topic": "c",
+     "answerSource": "key",
+     "prompt": "Which of the following would be classified as salts? (Mark all correct answers.)",
+     "choices": [
+      "MgSO₄",
+      "LiCl",
+      "C₆H₁₂O₆",
+      "NH₄F",
+      "Ca(OH)₂",
+      "Fe₂(HPO₄)"
+     ],
+     "answers": [
+      0,
+      1,
+      3,
+      5
+     ],
+     "explanation": "Salts are ionic compounds made of a cation and an anion other than OH⁻ or O²⁻. Glucose (C₆H₁₂O₆) is a covalent molecule, and Ca(OH)₂ is classed as a base (hydroxide) rather than a salt."
+    },
+    {
+     "id": "q68",
+     "num": "68",
+     "type": "free",
+     "points": 4,
+     "topic": "j",
+     "answerSource": "key",
+     "prompt": "What is the difference between a salinometer and a hydrometer?",
+     "rubric": [
+      {
+       "text": "A salinometer measures the salt concentration (salinity) of a solution",
+       "pts": 2
+      },
+      {
+       "text": "A hydrometer measures the specific gravity (density) of the water",
+       "pts": 2
+      }
+     ],
+     "modelAnswer": "A salinometer measures the concentration of salt in a solution (salinity), often from conductivity, while a hydrometer measures the specific gravity (relative density) of the liquid, from which salinity can be calculated.",
+     "explanation": "A hydrometer floats at a depth set by liquid density, so it gives specific gravity. A salinometer is calibrated to report salt concentration directly."
+    }
+   ]
+  }
+ ]
+}

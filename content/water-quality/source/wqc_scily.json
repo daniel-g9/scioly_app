@@ -1,0 +1,1700 @@
+{
+ "id": "wqc_scily",
+ "title": "Rickards Invitational 2021",
+ "tournament": "Rickards Invitational",
+ "year": 2021,
+ "division": "C",
+ "timeLimit": 50,
+ "officialKey": true,
+ "notes": "Answers come from the Scilympiad key for the Rickards Invitational (December 5, 2020; author Mayur Chhitu). #28 and #35 were corrected, #40 had no key answer, and #62–63 are skipped because the printout cuts off the tank depth. The right edge of the printout is cut off, so a few long prompts were completed from context (#27, #58, #73–76).",
+ "skipped": [
+  {
+   "num": "62",
+   "reason": "chlorine dosage calculation: the tank's water depth is cut off on the printout and the key only says 'Image 1'"
+  },
+  {
+   "num": "63",
+   "reason": "chlorine demand depends on the #62 dosage, which can't be worked out"
+  }
+ ],
+ "sections": [
+  {
+   "title": "Part I: Marine & Estuary Ecology",
+   "questions": [
+    {
+     "id": "q1",
+     "num": "1",
+     "type": "multi",
+     "points": 2,
+     "topic": "f",
+     "prompt": "Select all the appropriate compounds that are responsible for most HABs.",
+     "answerSource": "key",
+     "explanation": "Harmful algal blooms are mostly fueled by excess nitrogen (nitrates) and phosphorus (phosphates) from fertilizer, sewage and runoff.",
+     "choices": [
+      "Carbon dioxide",
+      "Nitrates",
+      "Sulphates",
+      "Phosphates"
+     ],
+     "answers": [
+      1,
+      3
+     ]
+    },
+    {
+     "id": "q2",
+     "num": "2",
+     "type": "mc",
+     "points": 1,
+     "topic": "e",
+     "prompt": "Which of the following symbiotic relationships describes the image of these two organisms?",
+     "figures": [
+      {
+       "page": 2,
+       "imgs": [
+        "p2i1"
+       ]
+      }
+     ],
+     "answerSource": "key",
+     "explanation": "The picture shows a Triton's trumpet snail eating a crown-of-thorns starfish, which is predation.",
+     "choices": [
+      "Commensalism",
+      "Mutualism",
+      "Parasitism",
+      "Predator-Prey"
+     ],
+     "answer": 3
+    },
+    {
+     "id": "q3",
+     "num": "3",
+     "type": "mc",
+     "points": 1,
+     "topic": "b",
+     "prompt": "Which of the following is biologically unobtainable in regards to the water cycle?",
+     "answerSource": "key",
+     "explanation": "Groundwater held deep in aquifers is out of reach of most organisms, while soil water, water in plant bodies and surface water are used directly.",
+     "choices": [
+      "Soil",
+      "Plant bodies",
+      "Ground water",
+      "Surface water"
+     ],
+     "answer": 2
+    },
+    {
+     "id": "q4",
+     "num": "4",
+     "type": "short",
+     "points": 2,
+     "topic": "c",
+     "prompt": "A 55.3 mL water sample was found to contain 0.734 mg of sodium. What is the concentration of sodium in the sample, in molarity? Use the appropriate number of significant figures (format like 2.51 x 10^-5 M).",
+     "answerSource": "key",
+     "explanation": "0.734 mg ÷ 22.99 g/mol = 3.19×10⁻⁵ mol; ÷ 0.0553 L = 5.77×10⁻⁴ M (three sig figs).",
+     "accept": [
+      "5.77 x 10^-4 M",
+      "5.77 x 10^-4",
+      "5.77×10⁻⁴ M",
+      "5.77e-4",
+      "0.000577 M"
+     ]
+    },
+    {
+     "id": "q5",
+     "num": "5",
+     "type": "mc",
+     "points": 2,
+     "topic": "c",
+     "prompt": "What is the concentration of the sample in question 4 (0.734 mg of sodium in 55.3 mL), in parts per million (ppm)? Round if necessary.",
+     "answerSource": "key",
+     "explanation": "For dilute water, 1 ppm = 1 mg/L: 0.734 mg ÷ 0.0553 L = 13.3 mg/L = 13.3 ppm.",
+     "choices": [
+      "5.77 ppm",
+      "4.71 ppm",
+      "13.3 ppm",
+      "8.75 ppm"
+     ],
+     "answer": 2
+    },
+    {
+     "id": "q6",
+     "num": "6",
+     "type": "mc",
+     "points": 1,
+     "topic": "f",
+     "prompt": "Which of the following answer choices is not a nonpoint source pollution?",
+     "answerSource": "key",
+     "explanation": "Dredging happens at one specific, identifiable site, so the key treats it as a point source. Farm runoff, scattered household dumping and many leaking boats are diffuse (nonpoint) sources.",
+     "choices": [
+      "Runoff from a farming field.",
+      "Company workers dredging a harbor.",
+      "Suburban dwellers dumping battery acid.",
+      "Bass boats leaking motor oil."
+     ],
+     "answer": 1
+    },
+    {
+     "id": "q7",
+     "num": "7",
+     "type": "mc",
+     "points": 1,
+     "topic": "f",
+     "prompt": "What type of device is a Septic Snooper?",
+     "answerSource": "key",
+     "explanation": "The Septic Snooper is a fluorometer that detects fluorescent whitening agents (from laundry detergent) leaking from failing septic systems into lakes.",
+     "choices": [
+      "Thermometer",
+      "Seepage meter",
+      "Mini-piezometer",
+      "Fluorometer"
+     ],
+     "answer": 3
+    },
+    {
+     "id": "q8",
+     "num": "8",
+     "type": "mc",
+     "points": 1,
+     "topic": "a",
+     "prompt": "Which of the following answers correctly orders the soil horizons from top down?",
+     "answerSource": "key",
+     "explanation": "O (organic litter), A (topsoil), E (leached zone), B (subsoil), C (weathered parent material), R (bedrock).",
+     "choices": [
+      "O, E, B, C, A, R",
+      "R, C, B, E, A, O",
+      "O, E, A, B, R, C",
+      "O, A, E, B, C, R"
+     ],
+     "answer": 3
+    },
+    {
+     "id": "q9",
+     "num": "9",
+     "type": "mc",
+     "points": 1,
+     "topic": "b",
+     "prompt": "True or False: Phosphates leach more readily into surface and groundwaters than nitrates.",
+     "answerSource": "key",
+     "explanation": "Phosphate binds tightly to soil particles and mostly moves with eroded sediment, while nitrate is very soluble and leaches easily into groundwater.",
+     "choices": [
+      "True",
+      "False"
+     ],
+     "answer": 1
+    },
+    {
+     "id": "q10",
+     "num": "10",
+     "type": "multi",
+     "points": 2,
+     "topic": "d",
+     "prompt": "Which of the following answers highlights the effects of high dissolved oxygen concentration in wastewater treatment?",
+     "answerSource": "key",
+     "explanation": "Over-aeration wastes blower energy and, by the key, favors filamentous organisms that don't settle. Poor BOD removal and odors come from too little oxygen.",
+     "choices": [
+      "Favors filamentous organisms that won't settle in clarifiers.",
+      "Insufficient BOD removal.",
+      "Wastes energy.",
+      "Odors."
+     ],
+     "answers": [
+      0,
+      2
+     ]
+    },
+    {
+     "id": "q11",
+     "num": "11",
+     "type": "mc",
+     "points": 1,
+     "topic": "d",
+     "prompt": "Which of the following answers highlights the effects of a low F/M (food to microorganism ratio: influent BOD per day to mass of microorganisms) in a sequencing batch reactor?",
+     "answerSource": "key",
+     "explanation": "With too little food for the biomass, filamentous organisms, which are good at scavenging scarce substrate, outcompete floc formers and cause poor settling. The other choices describe high F/M.",
+     "choices": [
+      "Microorganisms can't handle all the \"food\".",
+      "Insufficient BOD removal.",
+      "Favors filamentous microorganisms causing poor settling.",
+      "Viscous bulking causing poor settling."
+     ],
+     "answer": 2
+    },
+    {
+     "id": "q12",
+     "num": "12",
+     "type": "mc",
+     "points": 1,
+     "topic": "e",
+     "prompt": "Which of the following characteristics about K strategists is false?",
+     "answerSource": "key",
+     "explanation": "Opportunistic species are r-strategists. K-strategists are large, slow-growing, long-lived and have few, well-cared-for offspring.",
+     "choices": [
+      "Large size, slow growth.",
+      "Long life span.",
+      "Opportunistic species.",
+      "Few offspring with low mortality and care-taking of young."
+     ],
+     "answer": 2
+    },
+    {
+     "id": "q13",
+     "num": "13",
+     "type": "mc",
+     "points": 1,
+     "topic": "a",
+     "prompt": "The strongest change in salinity over a certain depth occurs in which oceanic water column layer?",
+     "answerSource": "key",
+     "explanation": "A halocline is the layer where salinity changes most rapidly with depth (thermocline = temperature, pycnocline = density).",
+     "choices": [
+      "Thermocline",
+      "Pycnocline",
+      "Halocline",
+      "Deep Layer"
+     ],
+     "answer": 2
+    },
+    {
+     "id": "q14",
+     "num": "14",
+     "type": "mc",
+     "points": 1,
+     "topic": "d",
+     "prompt": "The most common wastewater treatment disinfection process is:",
+     "answerSource": "key",
+     "explanation": "Chlorination is the most widely used because it is cheap, effective and leaves a residual.",
+     "choices": [
+      "Ultraviolet light",
+      "Ozonation",
+      "Chlorination",
+      "Sterilization"
+     ],
+     "answer": 2
+    },
+    {
+     "id": "q15",
+     "num": "15",
+     "type": "mc",
+     "points": 2,
+     "topic": "i",
+     "prompt": "Which of the following is the geometric mean of the following fecal coliform sample counts: 12, 573, 2500?",
+     "answerSource": "key",
+     "explanation": "Geometric mean = (12 × 573 × 2500)^(1/3) = (17,190,000)^(1/3) ≈ 258. Fecal coliform standards use geometric means because counts vary over orders of magnitude.",
+     "choices": [
+      "1,028",
+      "984",
+      "3,085",
+      "258"
+     ],
+     "answer": 3
+    },
+    {
+     "id": "q16",
+     "num": "16",
+     "type": "mc",
+     "points": 1,
+     "topic": "d",
+     "prompt": "What will happen to the pH of water if chlorine gas is injected into it?",
+     "answerSource": "key",
+     "explanation": "Cl₂ + H₂O → HOCl + H⁺ + Cl⁻, which releases acid and lowers pH.",
+     "choices": [
+      "Increase in pH",
+      "Decrease in pH",
+      "Fluctuates in pH",
+      "No change in pH"
+     ],
+     "answer": 1
+    },
+    {
+     "id": "q17",
+     "num": "17",
+     "type": "mc",
+     "points": 1,
+     "topic": "b",
+     "prompt": "The nitrogen cycle process that converts NO₃⁻ to N₂ is called:",
+     "answerSource": "key",
+     "explanation": "Denitrifying bacteria reduce nitrate to nitrogen gas under low-oxygen conditions.",
+     "choices": [
+      "Nitrification",
+      "Ammonification",
+      "Denitrification",
+      "Assimilation"
+     ],
+     "answer": 2
+    },
+    {
+     "id": "q18",
+     "num": "18",
+     "type": "mc",
+     "points": 1,
+     "topic": "i",
+     "prompt": "What does a Secchi disk measure?",
+     "answerSource": "key",
+     "explanation": "A Secchi disk is lowered until it disappears; that depth measures water clarity (transparency/turbidity).",
+     "choices": [
+      "Total solids",
+      "Fecal coliforms",
+      "Turbidity",
+      "Dissolved oxygen"
+     ],
+     "answer": 2
+    },
+    {
+     "id": "q19",
+     "num": "19",
+     "type": "mc",
+     "points": 2,
+     "topic": "f",
+     "prompt": "Which of the following compounds would not be categorized as PFAS chemicals?",
+     "answerSource": "key",
+     "explanation": "PFAS are per- and polyfluorinated compounds. Dichlorobiphenyl has chlorine, not fluorine; it is a PCB.",
+     "choices": [
+      "Perfluorooctanesulfonic acid",
+      "GenX",
+      "Ammonium perfluorononanesulfonate",
+      "Perfluoro-4-(perfluoroethyl)cyclohexylsulfonate",
+      "Dichlorobiphenyl"
+     ],
+     "answer": 4
+    },
+    {
+     "id": "q20",
+     "num": "20",
+     "type": "mc",
+     "points": 1,
+     "topic": "d",
+     "prompt": "What is the MCL for arsenic?",
+     "answerSource": "key",
+     "explanation": "The EPA's maximum contaminant level for arsenic is 0.010 mg/L (10 ppb).",
+     "choices": [
+      "1 mg/L",
+      "0.1 mg/L",
+      "0.01 mg/L",
+      "0.001 mg/L"
+     ],
+     "answer": 2
+    },
+    {
+     "id": "q21",
+     "num": "21",
+     "type": "mc",
+     "points": 1,
+     "topic": "b",
+     "prompt": "Under a pH of 6, which of the following processes is inhibited?",
+     "answerSource": "key",
+     "explanation": "Nitrifying bacteria work best around pH 7.5–8.5 and are strongly inhibited below about pH 6.",
+     "choices": [
+      "Nitrification",
+      "Denitrification",
+      "Ammonification",
+      "Assimilation"
+     ],
+     "answer": 0
+    },
+    {
+     "id": "q22",
+     "num": "22",
+     "type": "mc",
+     "points": 1,
+     "topic": "g",
+     "prompt": "Which of the following diseases is captured in the image?",
+     "figures": [
+      {
+       "page": 6,
+       "imgs": [
+        "p6i1"
+       ]
+      }
+     ],
+     "answerSource": "key",
+     "explanation": "The elkhorn coral has a clean band of bare white skeleton moving up from the base, the sign of white band disease, which affects Acropora.",
+     "choices": [
+      "White Plague",
+      "White Band",
+      "White Pox",
+      "Aspergillosis"
+     ],
+     "answer": 1
+    },
+    {
+     "id": "q23",
+     "num": "23",
+     "type": "mc",
+     "points": 1,
+     "topic": "a",
+     "prompt": "Many scientists categorize the distribution of estuary organisms to better understand an estuary community. Which category describes an organism that can tolerate the estuary's mouth at 20‰ salinity?",
+     "answerSource": "key",
+     "explanation": "Marine species that tolerate a wide salinity range and can move into the lower estuary (down to about 20‰ or less) are euryhaline marine organisms. Stenohaline marine species stay near full seawater.",
+     "choices": [
+      "Euryhaline marine organisms",
+      "Estuarine organisms",
+      "Oligohaline organisms",
+      "Stenohaline marine organisms"
+     ],
+     "answer": 0
+    },
+    {
+     "id": "q24",
+     "num": "24",
+     "type": "mc",
+     "points": 1,
+     "topic": "g",
+     "prompt": "Which of the following coral reef types is shown in the image?",
+     "figures": [
+      {
+       "page": 7,
+       "imgs": [
+        "p7i1"
+       ]
+      }
+     ],
+     "answerSource": "key",
+     "explanation": "A ring of reef surrounding a central lagoon with patch reefs, and no island, is an atoll.",
+     "choices": [
+      "Barrier",
+      "Atoll",
+      "Fringing",
+      "Bar-built"
+     ],
+     "answer": 1
+    },
+    {
+     "id": "q25",
+     "num": "25",
+     "type": "mc",
+     "points": 1,
+     "topic": "d",
+     "prompt": "A soil composition of 18% sand, 37% silt, and 45% clay will have which of the following textures?",
+     "context": "Soil plays an important role in septic systems for wastewater treatment: once effluent contacts the soil, microbes feed on the wastewater nutrients, and soil type affects effluent rates. Use the soil textural triangle to answer the following questions.",
+     "figures": [
+      {
+       "page": 8,
+       "imgs": [
+        "p8i1"
+       ]
+      }
+     ],
+     "answerSource": "key",
+     "explanation": "On the textural triangle, 45% clay with less than 40% silt and less than 45% sand falls in the clay region.",
+     "choices": [
+      "Clay",
+      "Clay Loam",
+      "Silty Clay",
+      "Silty Clay Loam"
+     ],
+     "answer": 0
+    },
+    {
+     "id": "q26",
+     "num": "26",
+     "type": "mc",
+     "points": 1,
+     "topic": "d",
+     "prompt": "Determine the soil texture based on the following properties:\nAeration: Medium\nWater-holding capacity: Poor\nWater-infiltration capacity: Good\nNutrient-holding capacity: Poor\nWorkability: Good",
+     "context": "Soil plays an important role in septic systems for wastewater treatment: once effluent contacts the soil, microbes feed on the wastewater nutrients, and soil type affects effluent rates. Use the soil textural triangle to answer the following questions.",
+     "figures": [
+      {
+       "page": 8,
+       "imgs": [
+        "p8i1"
+       ]
+      }
+     ],
+     "answerSource": "key",
+     "explanation": "Large sand grains drain quickly (good infiltration, easy to work) but hold little water or nutrients.",
+     "choices": [
+      "Clay",
+      "Silt",
+      "Sand",
+      "Loam"
+     ],
+     "answer": 2
+    },
+    {
+     "id": "q27",
+     "num": "27",
+     "type": "short",
+     "points": 2,
+     "topic": "j",
+     "prompt": "There are many sources of chloride ions, such as runoff from salted roads or the mixing of seawater with freshwater. An experiment measured the salinity of an estuary from its chloride concentration (from CaCl₂) using a chloride ISE, with Salinity (ppt) = 0.0018066 × Cl⁻ (mg/L). Chloride ion solution: 18740 mg/kg. Determine the salinity in ppt. Hint: 1 mL/L = 1000 mg/kg. Two sig figs.",
+     "answerSource": "key",
+     "explanation": "The key uses the hint to convert 18740 mg/kg to 18.74 mg/L, then 0.0018066 × 18.74 = 0.034 ppt. Note: in reality 18,740 mg/kg of chloride is ordinary seawater, and 0.0018066 × 18,740 = 34 ppt, so both answers are accepted here.",
+     "accept": [
+      "0.034 ppt",
+      "0.034",
+      "34 ppt",
+      "34"
+     ]
+    },
+    {
+     "id": "q28",
+     "num": "28",
+     "type": "mc",
+     "points": 1,
+     "topic": "e",
+     "prompt": "Based on the food chain image, the planktivorous fish can be classified as:",
+     "context": "The food chain concept involves the flow of energy and the recycling of nutrients. Food chain pictured: algae → zooplankton → planktivorous fish → piscivorous fish, with benthic organisms recycling nutrients.",
+     "figures": [
+      {
+       "page": 9,
+       "imgs": [
+        "p9i1"
+       ]
+      }
+     ],
+     "answerSource": "corrected",
+     "explanation": "Algae are producers, zooplankton that eat algae are primary consumers, so planktivorous fish that eat zooplankton are secondary consumers (the piscivorous fish are tertiary). The key marked tertiary consumers, so the answer was corrected.",
+     "choices": [
+      "Detritivores",
+      "Quaternary Consumers",
+      "Secondary Consumers",
+      "Producers",
+      "Tertiary Consumers"
+     ],
+     "answer": 2
+    },
+    {
+     "id": "q29",
+     "num": "29",
+     "type": "numeric",
+     "points": 2,
+     "topic": "f",
+     "prompt": "If each planktivorous fish eats 150 zooplankton in a year, how many DDT units will the fish accumulate?",
+     "context": "Imagine an aquaculture site near a farmer's field (now eroding) that was infested with DDT. Wind blows some of the pesticide into the lake, contaminating the plankton with DDT. Each zooplankton receives 1 unit of DDT. Answer the following questions about this biomagnification.",
+     "figures": [
+      {
+       "page": 9,
+       "imgs": [
+        "p9i1"
+       ]
+      }
+     ],
+     "answerSource": "key",
+     "explanation": "150 zooplankton × 1 unit each = 150 units. DDT is fat-soluble and isn't excreted, so it builds up.",
+     "value": 150,
+     "tol": 0,
+     "unit": "units of DDT"
+    },
+    {
+     "id": "q30",
+     "num": "30",
+     "type": "numeric",
+     "points": 2,
+     "topic": "f",
+     "prompt": "If each piscivorous fish eats 70 planktivorous fish in a year, how many DDT units will the piscivorous fish accumulate?",
+     "context": "Imagine an aquaculture site near a farmer's field (now eroding) that was infested with DDT. Wind blows some of the pesticide into the lake, contaminating the plankton with DDT. Each zooplankton receives 1 unit of DDT. Answer the following questions about this biomagnification.",
+     "figures": [
+      {
+       "page": 9,
+       "imgs": [
+        "p9i1"
+       ]
+      }
+     ],
+     "answerSource": "key",
+     "explanation": "70 fish × 150 units = 10,500 units: biomagnification concentrates the toxin at each step up the chain.",
+     "value": 10500,
+     "tol": 0,
+     "unit": "units of DDT"
+    },
+    {
+     "id": "q31",
+     "num": "31",
+     "type": "mc",
+     "points": 1,
+     "topic": "d",
+     "prompt": "True or False: Wastewater is 99.9% water while the 0.1% remaining contains organic matter, inorganic compounds, and microorganisms.",
+     "answerSource": "key",
+     "explanation": "Domestic wastewater is about 99.9% water; the remaining 0.1% is the dissolved and suspended material that treatment removes.",
+     "choices": [
+      "True",
+      "False"
+     ],
+     "answer": 0
+    },
+    {
+     "id": "q32",
+     "num": "32",
+     "type": "short",
+     "points": 1,
+     "topic": "b",
+     "prompt": "Finish the following equation by balancing the coefficient: NH₄⁺ + __ O₂ → NO₂⁻ + 2H⁺ + H₂O. Give a whole number or fraction, not a decimal.",
+     "answerSource": "key",
+     "explanation": "Oxygen balance: right side has 2 (NO₂⁻) + 1 (H₂O) = 3 O atoms, so 3/2 O₂ are needed. This is the first step of nitrification.",
+     "accept": [
+      "3/2"
+     ]
+    },
+    {
+     "id": "q33",
+     "num": "33",
+     "type": "mc",
+     "points": 2,
+     "topic": "d",
+     "prompt": "Which of the following compounds is the most expensive chlorine-releasing compound used for chlorination processes?",
+     "answerSource": "key",
+     "explanation": "The key's answer is sodium hypochlorite. Liquid bleach is a dilute solution, so per pound of available chlorine it costs more than chlorine gas.",
+     "choices": [
+      "NaOCl",
+      "Ca(OCl)₂",
+      "Cl₂",
+      "KOCl"
+     ],
+     "answer": 0
+    },
+    {
+     "id": "q34",
+     "num": "34",
+     "type": "mc",
+     "points": 1,
+     "topic": "e",
+     "prompt": "Which of the following correctly exemplifies a Type I, II, and III organism (survivorship curve) in that order?",
+     "answerSource": "key",
+     "explanation": "Type I (low early death, large mammals like whales), Type II (constant death rate, many birds such as warblers), Type III (huge early death, many seeds like dandelions).",
+     "choices": [
+      "Rhino, Trees, Wrasse",
+      "Hydra, Human, Oyster",
+      "Humpback Whale, Warbler, Dandelion",
+      "Tree, Squirrel, Human"
+     ],
+     "answer": 2
+    },
+    {
+     "id": "q35",
+     "num": "35",
+     "type": "mc",
+     "points": 1,
+     "topic": "c",
+     "prompt": "A sample of water has a pH of 1.0. A change in pH from 1.0 to 3.0 would change the acidity by a factor of:",
+     "answerSource": "corrected",
+     "explanation": "Two pH units = 10² = 100, so [H⁺] drops to 1/100 of its starting value (a factor of 0.01). The key marked 0.001, which would be three pH units, so the answer was corrected.",
+     "choices": [
+      "3",
+      "1/3",
+      "1,000",
+      "0.01",
+      "0.001"
+     ],
+     "answer": 3
+    },
+    {
+     "id": "q36",
+     "num": "36",
+     "type": "free",
+     "points": 2,
+     "topic": "f",
+     "prompt": "Describe why the term garbage \"patch\" is misleading when understanding its environmental impact.",
+     "answerSource": "key",
+     "explanation": "Most garbage-patch plastic is small and dispersed, which makes it hard to see, measure and clean up.",
+     "rubric": [
+      {
+       "text": "It is not an island or solid mat of trash; debris is spread thinly over a huge area of surface and through the water column down to the sea floor",
+       "pts": 1
+      },
+      {
+       "text": "Much of it is tiny microplastics that can't be seen, so you can sail through and see little debris even though the impact is large",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "'Patch' makes people picture a floating island of trash. The debris is actually spread across a vast area of ocean surface and throughout the water column to the sea floor, and much of it is microplastic smaller than 5 mm. You can sail through parts of the Great Pacific Garbage Patch and see almost nothing, even though plastic pollution there is enormous and widespread."
+    },
+    {
+     "id": "q37",
+     "num": "37",
+     "type": "free",
+     "points": 3,
+     "topic": "f",
+     "prompt": "What does GPGP stand for? Besides location, why is it unique compared to other gyres?",
+     "answerSource": "key",
+     "explanation": "The GPGP, between Hawaii and California, holds the most plastic of the five gyre garbage patches.",
+     "rubric": [
+      {
+       "text": "Great Pacific Garbage Patch",
+       "pts": 1
+      },
+      {
+       "text": "It is the largest of the garbage patches / ocean gyre accumulation zones",
+       "pts": 2
+      }
+     ],
+     "modelAnswer": "GPGP is the Great Pacific Garbage Patch. It is unique because it is the largest accumulation zone of ocean plastic (in the North Pacific Gyre, the largest gyre system)."
+    },
+    {
+     "id": "q38",
+     "num": "38",
+     "type": "mc",
+     "points": 1,
+     "topic": "c",
+     "prompt": "An increase in surface seawater CO₂ levels results in a:",
+     "answerSource": "key",
+     "explanation": "Added CO₂ forms carbonic acid, which uses up carbonate ions (CO₃²⁻ + H⁺ → HCO₃⁻), so the aragonite saturation state Ω falls.",
+     "choices": [
+      "Increase in Ω.",
+      "Decrease in Ω.",
+      "Ω equals 1.",
+      "No change to Ω."
+     ],
+     "answer": 1
+    },
+    {
+     "id": "q39",
+     "num": "39",
+     "type": "free",
+     "points": 2,
+     "topic": "e",
+     "prompt": "What can you conclude if, in the Lotka-Volterra equations, x or y equals zero?",
+     "answerSource": "key",
+     "explanation": "The interaction terms in the Lotka-Volterra equations multiply x and y, so they vanish when either is zero.",
+     "rubric": [
+      {
+       "text": "There can be no predation (no predator–prey interaction)",
+       "pts": 1
+      },
+      {
+       "text": "If prey = 0 predators decline to extinction; if predators = 0 prey grow exponentially",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "If either population is zero there is no predation. With no prey (x = 0) the predators have no food and die out; with no predators (y = 0) the prey grows exponentially without limit."
+    },
+    {
+     "id": "q40",
+     "num": "40",
+     "type": "free",
+     "points": 3,
+     "topic": "e",
+     "prompt": "What type of population pyramid is this? In which age categories are the populations the highest?",
+     "context": "Refer to the population age structure (United States Population, 2000) when answering the following questions.",
+     "figures": [
+      {
+       "page": 12,
+       "imgs": [
+        "p12i1"
+       ]
+      }
+     ],
+     "answerSource": "claude",
+     "confidence": "low",
+     "explanation": "The key left this answer blank. The sides of the 2000 US pyramid are nearly straight up to about age 55, which marks slow growth; the bulge at ages 35–44 is the baby boom.",
+     "rubric": [
+      {
+       "text": "Stationary/stable (slow-growth) pyramid; accept constrictive, since the youngest bars are narrower than the middle bulge",
+       "pts": 1
+      },
+      {
+       "text": "Highest category: 40–44",
+       "pts": 1
+      },
+      {
+       "text": "Highest category: 35–39",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "It is a roughly stationary (slow-growth) pyramid with nearly vertical sides and a slightly narrower base than its middle. The largest age groups are 35–39 and 40–44 (the baby boom generation in 2000)."
+    },
+    {
+     "id": "q41",
+     "num": "41",
+     "type": "free",
+     "points": 2,
+     "topic": "e",
+     "prompt": "In which age category is the population of males and females the most different? Why do you think that is?",
+     "context": "Refer to the population age structure (United States Population, 2000) when answering the following questions.",
+     "figures": [
+      {
+       "page": 12,
+       "imgs": [
+        "p12i1"
+       ]
+      }
+     ],
+     "answerSource": "key",
+     "explanation": "The key accepts the post-reproductive (40+) group; the gap is biggest in the 80+ bar.",
+     "rubric": [
+      {
+       "text": "Post-reproductive / oldest ages (80+ shows the largest gap)",
+       "pts": 1
+      },
+      {
+       "text": "Reason: men have shorter life expectancy (die earlier from health, jobs, risk-taking)",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "The oldest, post-reproductive ages, especially 80+, where there are far more women than men. Women live longer on average; men die earlier from heart disease, riskier jobs and behavior."
+    },
+    {
+     "id": "q42",
+     "num": "42",
+     "type": "free",
+     "points": 1,
+     "topic": "e",
+     "prompt": "How many millions of males and females are shown in your age category?",
+     "context": "Refer to the population age structure (United States Population, 2000) when answering the following questions.",
+     "figures": [
+      {
+       "page": 12,
+       "imgs": [
+        "p12i1"
+       ]
+      }
+     ],
+     "answerSource": "key",
+     "explanation": "The key accepts any valid reading from the graph, around 20–22 million combined.",
+     "rubric": [
+      {
+       "text": "A valid reading from the graph (the key gives 20–22 million)",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "About 20–22 million (for example, the 40–44 bar has about 11 million males and 11 million females)."
+    }
+   ]
+  },
+  {
+   "title": "Part II: Coral Reef Flora & Fauna Identification",
+   "questions": [
+    {
+     "id": "q43",
+     "num": "43",
+     "type": "short",
+     "points": 2,
+     "topic": "h",
+     "prompt": "Identify Figure A. Common name only.",
+     "figures": [
+      {
+       "page": 13,
+       "imgs": [
+        "p13i1"
+       ]
+      }
+     ],
+     "answerSource": "key",
+     "explanation": "The long, scaleless, fanged fish peering out from a reef crevice is a moray eel.",
+     "accept": [
+      "Moray eel",
+      "moray",
+      "green moray",
+      "fangtooth moray"
+     ]
+    },
+    {
+     "id": "q44",
+     "num": "44",
+     "type": "mc",
+     "points": 2,
+     "topic": "h",
+     "prompt": "Which of the following correlates to this organism's (Figure A) embryonic development?",
+     "answerSource": "key",
+     "explanation": "Moray eels are oviparous broadcast spawners: eggs are fertilized in the water and hatch into leptocephalus larvae.",
+     "choices": [
+      "Ovoviviparous",
+      "Viviparous",
+      "Oviparous",
+      "Matritrophous"
+     ],
+     "answer": 2
+    },
+    {
+     "id": "q45",
+     "num": "45",
+     "type": "free",
+     "points": 3,
+     "topic": "h",
+     "prompt": "Describe the process behind the organism's feeding behavior in Figure B. Why does Figure B do this?",
+     "figures": [
+      {
+       "page": 14,
+       "imgs": [
+        "p14i1"
+       ]
+      }
+     ],
+     "answerSource": "key",
+     "explanation": "Knotting gives a limbless predator leverage, like using hands to pull food apart.",
+     "rubric": [
+      {
+       "text": "Describes rotational feeding: the eel spins on its long axis to tear chunks off large prey",
+       "pts": 1
+      },
+      {
+       "text": "Describes knotting: the eel ties its body into a knot and pulls its head back through the loops to rip apart or decapitate prey",
+       "pts": 1
+      },
+      {
+       "text": "Reason: to tear large prey (e.g. octopus) into pieces it can swallow, since it can't chew",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Moray eels use rotational feeding: they grip prey and spin rapidly along their body axis to tear off pieces. They also tie themselves in knots. The tail loops under the body to make a loop, a second loop is passed back through the first, and the eel pulls its head back through the tightened loops, using them as leverage to rip apart or decapitate prey. They do this to break large prey such as octopus into swallowable pieces, because they can't chew."
+    },
+    {
+     "id": "q46",
+     "num": "46",
+     "type": "short",
+     "points": 2,
+     "topic": "h",
+     "prompt": "Identify Figure C. Common name only.",
+     "figures": [
+      {
+       "page": 15,
+       "imgs": [
+        "p15i1"
+       ]
+      }
+     ],
+     "answerSource": "key",
+     "explanation": "Figure C is a sea cucumber (holothurian) with its feeding tentacles extended.",
+     "accept": [
+      "Sea cucumber",
+      "sea cucumbers",
+      "holothurian"
+     ]
+    },
+    {
+     "id": "q47",
+     "num": "47",
+     "type": "free",
+     "points": 3,
+     "topic": "e",
+     "prompt": "What is the scientific name for the creatures on another kind of Figure C (shown in Figure D)? Describe the symbiotic relationship in Figure D.",
+     "figures": [
+      {
+       "page": 15,
+       "imgs": [
+        "p15i1",
+        "p15i2"
+       ]
+      }
+     ],
+     "answerSource": "key",
+     "explanation": "Emperor shrimp ride on sea cucumbers and nudibranchs. The shrimp benefits and the host is unaffected.",
+     "rubric": [
+      {
+       "text": "Periclimenes imperator (emperor shrimp; now Zenopontonia rex)",
+       "pts": 1
+      },
+      {
+       "text": "Commensalism",
+       "pts": 1
+      },
+      {
+       "text": "The shrimp gets protection (and a ride/food) from the sea cucumber, while the sea cucumber is unaffected",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "The shrimp are emperor shrimp, Periclimenes imperator. Their relationship with the sea cucumber is commensalism: the shrimp gets protection from predators, transport and access to food, and the sea cucumber neither benefits nor is harmed."
+    },
+    {
+     "id": "q48",
+     "num": "48",
+     "type": "free",
+     "points": 2,
+     "topic": "e",
+     "prompt": "How does this organism (Figure C) play a role in a pearlfish's life cycle?",
+     "figures": [
+      {
+       "page": 15,
+       "imgs": [
+        "p15i1"
+       ]
+      }
+     ],
+     "answerSource": "key",
+     "explanation": "Pearlfish (Carapidae) are the classic example of fish living inside sea cucumbers.",
+     "rubric": [
+      {
+       "text": "Pearlfish live inside the sea cucumber's cloaca/anus (commensalism)",
+       "pts": 1
+      },
+      {
+       "text": "Using it for protection from predators, food and as a place to develop through life stages",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Pearlfish live inside the sea cucumber's cloaca (anus), entering tail-first. The host gives them shelter from predators, a source of food (nutrients moving in and out with the water) and a safe place to develop through their life stages. This is usually commensal."
+    },
+    {
+     "id": "q49",
+     "num": "49",
+     "type": "multi",
+     "points": 2,
+     "topic": "e",
+     "prompt": "Which of the following organisms are predators of sea cucumbers (Figure C)?",
+     "figures": [
+      {
+       "page": 15,
+       "imgs": [
+        "p15i1"
+       ]
+      }
+     ],
+     "answerSource": "key",
+     "explanation": "Humans harvest sea cucumbers heavily (bêche-de-mer), and tun snails (Tonnidae) specialize in eating them. Flamingo tongues eat gorgonians, and polynoid scale worms are commensals living on sea cucumbers.",
+     "choices": [
+      "Flamingo tongue snail",
+      "Humans",
+      "Tuns (tun snails)",
+      "Polynoids"
+     ],
+     "answers": [
+      1,
+      2
+     ]
+    },
+    {
+     "id": "q50",
+     "num": "50",
+     "type": "free",
+     "points": 4,
+     "topic": "h",
+     "prompt": "The toxic chemical that Figure C releases as a defense mechanism is similar to what group of compounds? What are those white expelled contents called? Describe the purpose for them.",
+     "figures": [
+      {
+       "page": 15,
+       "imgs": [
+        "p15i1"
+       ]
+      }
+     ],
+     "answerSource": "key",
+     "explanation": "Sea cucumbers defend themselves chemically (saponins) and mechanically (Cuvierian tubules, evisceration).",
+     "rubric": [
+      {
+       "text": "Saponins (soap-like compounds, e.g. holothurin)",
+       "pts": 1
+      },
+      {
+       "text": "Cuvierian tubules",
+       "pts": 1
+      },
+      {
+       "text": "Sticky threads attached to the respiratory tree, expelled through a tear in the body wall (evisceration)",
+       "pts": 1
+      },
+      {
+       "text": "They swell and entangle/deter predators so the sea cucumber can escape",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "The toxin, holothurin, is a saponin (soap-like compound). The white threads are Cuvierian tubules: sticky tubules attached to the respiratory tree that are shot out through a tear in the cloacal wall when the animal is attacked. They lengthen and become sticky, tangling and deterring predators, and can be regrown."
+    },
+    {
+     "id": "q51",
+     "num": "51",
+     "type": "short",
+     "points": 2,
+     "topic": "h",
+     "prompt": "Identify Figure E (labeled 'Figure F' on the test). Common name only.",
+     "figures": [
+      {
+       "page": 17,
+       "imgs": [
+        "p17i1"
+       ]
+      }
+     ],
+     "answerSource": "key",
+     "explanation": "The flat, lacy, net-like colony is a gorgonian sea fan.",
+     "accept": [
+      "Sea fan",
+      "Gorgonia",
+      "common sea fan",
+      "Venus sea fan",
+      "gorgonian"
+     ]
+    },
+    {
+     "id": "q52",
+     "num": "52",
+     "type": "short",
+     "points": 2,
+     "topic": "g",
+     "prompt": "What disease does this organism (Figure E) have?",
+     "figures": [
+      {
+       "page": 17,
+       "imgs": [
+        "p17i1"
+       ]
+      }
+     ],
+     "answerSource": "key",
+     "explanation": "The purple-ringed lesions on a sea fan are typical of aspergillosis, a fungal disease caused by Aspergillus sydowii.",
+     "accept": [
+      "Aspergillosis",
+      "Aspergillus sydowii"
+     ]
+    },
+    {
+     "id": "q53",
+     "num": "53",
+     "type": "free",
+     "points": 6,
+     "topic": "g",
+     "prompt": "What structure acts as a holdfast organ as the base (of Figure E) expands? Describe the relationship between Figure E and zooxanthellae. As an adult, how does Figure E maximize food exposure?",
+     "figures": [
+      {
+       "page": 17,
+       "imgs": [
+        "p17i1"
+       ]
+      }
+     ],
+     "answerSource": "key",
+     "explanation": "Fan shape and orientation across the current is how a stationary suspension feeder maximizes food delivery.",
+     "rubric": [
+      {
+       "text": "Holdfast structure: pedal disk",
+       "pts": 2
+      },
+      {
+       "text": "Mutualism: zooxanthellae live in the polyps and photosynthesize, giving the host sugars for energy; the host gives the algae CO₂, nutrients and a protected home",
+       "pts": 2
+      },
+      {
+       "text": "Adults grow perpendicular to the current, maximizing the water (and plankton) flowing past their tentacles",
+       "pts": 2
+      }
+     ],
+     "modelAnswer": "A pedal disk at the base anchors the sea fan as a holdfast. Its zooxanthellae live inside the polyps and photosynthesize, passing sugars to the polyp, while the polyp supplies CO₂, nutrients and a protected, sunlit home: mutualism. Adult sea fans grow flat and perpendicular to the prevailing current so the most water, and food, flows past their tentacles."
+    },
+    {
+     "id": "q54",
+     "num": "54",
+     "type": "free",
+     "points": 5,
+     "topic": "h",
+     "prompt": "Identify the organism (Figure F). Identify this organism's active prey. Describe the gripping, killing, and consumption. Where in the prey does the organism begin consumption?",
+     "figures": [
+      {
+       "page": 18,
+       "imgs": [
+        "p18i1"
+       ]
+      }
+     ],
+     "answerSource": "key",
+     "explanation": "The triton is one of the few natural predators of the coral-eating crown-of-thorns starfish.",
+     "rubric": [
+      {
+       "text": "Triton's trumpet",
+       "pts": 1
+      },
+      {
+       "text": "Prey: crown-of-thorns starfish",
+       "pts": 1
+      },
+      {
+       "text": "Grips the prey with its muscular foot and uses its toothy radula to saw through the starfish's armored skin",
+       "pts": 2
+      },
+      {
+       "text": "Injects paralyzing saliva, then eats at leisure, starting with the softest parts (gonads and gut)",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Figure F is a Triton's trumpet (giant triton). It actively hunts crown-of-thorns starfish. It grips the starfish with its muscular foot and saws through the spiny, armored skin with its toothed radula, then injects paralyzing saliva. With the prey immobilized it feeds slowly, starting with the softest parts such as the gonads and gut."
+    },
+    {
+     "id": "q55",
+     "num": "55",
+     "type": "free",
+     "points": 7,
+     "topic": "h",
+     "prompt": "Identify and describe the structure that helps Figure F prevent dehydration. What is the structure made out of? Describe the other purpose that it serves. Name the alternative structure that many pulmonate species create.",
+     "figures": [
+      {
+       "page": 18,
+       "imgs": [
+        "p18i1"
+       ]
+      }
+     ],
+     "answerSource": "key",
+     "explanation": "The operculum's main jobs are keeping water in and predators out; pulmonates use an epiphragm instead.",
+     "rubric": [
+      {
+       "text": "Operculum",
+       "pts": 1
+      },
+      {
+       "text": "A 'trapdoor' that seals the shell aperture (closed by the columellar muscle) to minimize water loss",
+       "pts": 2
+      },
+      {
+       "text": "Made of conchiolin (horny protein), sometimes with calcium carbonate added",
+       "pts": 1
+      },
+      {
+       "text": "Protects the retracted snail from predators (and in conchs, a claw-shaped operculum helps with digging and movement)",
+       "pts": 2
+      },
+      {
+       "text": "Epiphragm",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "The operculum is a horny 'trapdoor' attached to the foot that seals the shell opening when the snail pulls in, using the columellar muscle, so the body doesn't dry out. It is made of conchiolin (a complex protein), sometimes stiffened with calcium carbonate. It also protects the retracted snail from predators, and in true conchs a claw-shaped operculum is used to dig and vault along the bottom. Many pulmonate snails, which lack an operculum, instead secrete a temporary mucus seal called an epiphragm."
+    },
+    {
+     "id": "q56",
+     "num": "56",
+     "type": "short",
+     "points": 2,
+     "topic": "h",
+     "prompt": "Identify Figure G by its scientific family name.",
+     "figures": [
+      {
+       "page": 19,
+       "imgs": [
+        "p19i1"
+       ]
+      }
+     ],
+     "answerSource": "key",
+     "explanation": "The fish is a snapper (it looks like a mangrove/gray snapper), family Lutjanidae.",
+     "accept": [
+      "Lutjanidae"
+     ]
+    },
+    {
+     "id": "q57",
+     "num": "57",
+     "type": "free",
+     "points": 4,
+     "topic": "h",
+     "prompt": "Identify the organism in Figure H. What is the fisherman in Figure I spraying? What type of fishing is this called? Identify one of this organism's prey from the SciOly Water Quality rules.",
+     "figures": [
+      {
+       "page": 20,
+       "imgs": [
+        "p20i1",
+        "p20i2"
+       ]
+      }
+     ],
+     "answerSource": "key",
+     "explanation": "Cyanide fishing for the live reef-fish trade targets humphead wrasse and damages coral.",
+     "rubric": [
+      {
+       "text": "Humphead wrasse",
+       "pts": 1
+      },
+      {
+       "text": "Cyanide",
+       "pts": 1
+      },
+      {
+       "text": "Cyanide fishing",
+       "pts": 1
+      },
+      {
+       "text": "Prey from the rules: crown-of-thorns starfish (or sea cucumbers, etc.)",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Figure H is a humphead (Napoleon) wrasse. The fisherman is spraying cyanide to stun fish so they can be caught alive, which is called cyanide fishing. Humphead wrasse prey on crown-of-thorns starfish (and other hard-shelled invertebrates like sea cucumbers, mollusks and sea urchins)."
+    }
+   ]
+  },
+  {
+   "title": "Part III: Water Monitoring",
+   "questions": [
+    {
+     "id": "q58",
+     "num": "58",
+     "type": "short",
+     "points": 3,
+     "topic": "i",
+     "prompt": "A baby lives in a rural region where their only source of water is an unregulated well. The baby drinks the water and presents to the village clinic lethargic, with bluish skin (the rest of the prompt is cut off on the printout). What is the name of the underlying medical condition? Three-word answer.",
+     "answerSource": "key",
+     "explanation": "High nitrate in well water (often from fertilizer or septic systems) is converted to nitrite in an infant's gut, which turns hemoglobin into methemoglobin that can't carry oxygen. This is blue baby syndrome. The key wrote 'baby blue syndrome'.",
+     "accept": [
+      "Blue baby syndrome",
+      "baby blue syndrome",
+      "methemoglobinemia"
+     ]
+    },
+    {
+     "id": "q59",
+     "num": "59",
+     "type": "short",
+     "points": 3,
+     "topic": "d",
+     "prompt": "What does WAS stand for?",
+     "answerSource": "key",
+     "explanation": "WAS is waste activated sludge: the excess biomass removed from the activated sludge system to keep the microbial population at the right level.",
+     "accept": [
+      "Waste activated sludge"
+     ]
+    },
+    {
+     "id": "q60",
+     "num": "60",
+     "type": "free",
+     "points": 2,
+     "topic": "d",
+     "prompt": "What is a temporary solution for acidification in digester operations?",
+     "answerSource": "key",
+     "explanation": "A 'sour' anaerobic digester has volatile acids building up faster than methanogens consume them; adding alkalinity is a stopgap. The key's text is partly cut off but centers on Ca(OH)₂.",
+     "rubric": [
+      {
+       "text": "Add alkalinity, e.g. lime as Ca(OH)₂ (CaO + H₂O) or sodium bicarbonate, to raise the pH (CaO alone or an incomplete answer gets 1)",
+       "pts": 2
+      }
+     ],
+     "modelAnswer": "Add an alkaline chemical, such as hydrated lime (Ca(OH)₂) or sodium bicarbonate, to neutralize the volatile acids and restore pH while the cause (overfeeding, toxic load) is fixed."
+    },
+    {
+     "id": "q61",
+     "num": "61",
+     "type": "short",
+     "points": 2,
+     "topic": "d",
+     "prompt": "What is the name of the device shown?",
+     "figures": [
+      {
+       "page": 22,
+       "imgs": [
+        "p22i1"
+       ]
+      }
+     ],
+     "answerSource": "key",
+     "explanation": "A tapered clear tube with a float that rises with flow is a rotameter, used to set chlorine gas feed rates.",
+     "accept": [
+      "Rotameter",
+      "flowmeter",
+      "variable area flowmeter"
+     ]
+    },
+    {
+     "id": "q64",
+     "num": "64",
+     "type": "free",
+     "points": 4,
+     "topic": "d",
+     "prompt": "Identify the type of water treatment plant pictured (Label A). Use that image to correctly identify B, C, and D.",
+     "figures": [
+      {
+       "page": 23,
+       "imgs": [
+        "p23i1"
+       ]
+      }
+     ],
+     "answerSource": "key",
+     "explanation": "Oxidation ditches are extended-aeration activated sludge systems in an oval loop, aerated and kept moving by surface rotors.",
+     "rubric": [
+      {
+       "text": "A: Oxidation ditch",
+       "pts": 1
+      },
+      {
+       "text": "B: Effluent weir",
+       "pts": 1
+      },
+      {
+       "text": "C: Mechanical surface aerator",
+       "pts": 1
+      },
+      {
+       "text": "D: Return activated sludge (RAS) line",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "A is an oxidation ditch (an oval racetrack channel). B is the effluent weir leading to the clarifier, C is the mechanical (brush/rotor) surface aerator, and D is the return activated sludge (RAS) line bringing settled sludge back to the inlet."
+    },
+    {
+     "id": "q65",
+     "num": "65",
+     "type": "short",
+     "points": 2,
+     "topic": "c",
+     "prompt": "Calculate the concentration of Ca²⁺ in 2 sig figs and \"M\" units (format like 2.6 x 10^-9 M).",
+     "context": "A water sample is taken from a stream that passes through soils containing gypsum (CaSO₄), some of which dissolves. The stream already carries some Ca²⁺ dissolved from other mineral sources. Laboratory analysis of the water shows SO₄²⁻ = 347 mg/L; Ca²⁺ = 562 mg/L. The solubility product is 2.4 × 10⁻⁸ (as printed).",
+     "answerSource": "key",
+     "explanation": "562 mg/L ÷ 40.08 g/mol = 0.0140 mol/L = 1.4×10⁻² M.",
+     "accept": [
+      "1.4 x 10^-2 M",
+      "1.4 x 10^-2",
+      "1.4×10⁻² M",
+      "0.014 M",
+      "1.4e-2"
+     ]
+    },
+    {
+     "id": "q66",
+     "num": "66",
+     "type": "short",
+     "points": 2,
+     "topic": "c",
+     "prompt": "Calculate the concentration of SO₄²⁻ in 2 sig figs and \"M\" units (format like 2.6 x 10^-9 M).",
+     "context": "A water sample is taken from a stream that passes through soils containing gypsum (CaSO₄), some of which dissolves. The stream already carries some Ca²⁺ dissolved from other mineral sources. Laboratory analysis of the water shows SO₄²⁻ = 347 mg/L; Ca²⁺ = 562 mg/L. The solubility product is 2.4 × 10⁻⁸ (as printed).",
+     "answerSource": "key",
+     "explanation": "347 mg/L ÷ 96.06 g/mol = 0.00361 mol/L = 3.6×10⁻³ M.",
+     "accept": [
+      "3.6 x 10^-3 M",
+      "3.6 x 10^-3",
+      "3.6×10⁻³ M",
+      "0.0036 M",
+      "3.6e-3"
+     ]
+    },
+    {
+     "id": "q67",
+     "num": "67",
+     "type": "mc",
+     "points": 2,
+     "topic": "c",
+     "prompt": "Will gypsum precipitate develop in the stream? (True = Yes, False = No)",
+     "context": "A water sample is taken from a stream that passes through soils containing gypsum (CaSO₄), some of which dissolves. The stream already carries some Ca²⁺ dissolved from other mineral sources. Laboratory analysis of the water shows SO₄²⁻ = 347 mg/L; Ca²⁺ = 562 mg/L. The solubility product is 2.4 × 10⁻⁸ (as printed).",
+     "answerSource": "key",
+     "explanation": "Ion product Q = [Ca²⁺][SO₄²⁻] = (1.4×10⁻²)(3.6×10⁻³) = 5.1×10⁻⁵, which is larger than Ksp, so the water is supersaturated and gypsum can precipitate. (This holds for either the printed Ksp of 2.4×10⁻⁸ or gypsum's real Ksp of about 2.4×10⁻⁵.)",
+     "choices": [
+      "True",
+      "False"
+     ],
+     "answer": 0
+    },
+    {
+     "id": "q68",
+     "num": "68",
+     "type": "numeric",
+     "points": 2,
+     "topic": "i",
+     "prompt": "What is the BOD₅ of the water sample in mg/L? Round to the nearest whole number.",
+     "context": "A 50.0 mL sample of wastewater from a conventional household septic tank was placed into a 300 mL BOD bottle. The rest of the bottle is filled with aerated dilution water. The initial dissolved oxygen was 7.60 mg/L and after 5 days the dissolved oxygen was 3.80 mg/L.",
+     "answerSource": "key",
+     "explanation": "BOD₅ = (DO initial − DO final) ÷ (sample volume / bottle volume) = (7.60 − 3.80) ÷ (50.0/300) = 3.80 × 6 = 22.8 ≈ 23 mg/L.",
+     "value": 23,
+     "tol": 0.5,
+     "unit": "mg/L"
+    },
+    {
+     "id": "q69",
+     "num": "69",
+     "type": "free",
+     "points": 2,
+     "topic": "i",
+     "prompt": "What is the typical BOD₅ concentration found in a conventional household septic tank? Determine whether the calculated sample concentration is more or less than found in a typical household septic tank.",
+     "context": "A 50.0 mL sample of wastewater from a conventional household septic tank was placed into a 300 mL BOD bottle. The rest of the bottle is filled with aerated dilution water. The initial dissolved oxygen was 7.60 mg/L and after 5 days the dissolved oxygen was 3.80 mg/L.",
+     "answerSource": "key",
+     "explanation": "Compare the 23 mg/L result with the typical range. (Raw septic tank effluent is often quoted higher, around 150–250 mg/L, but either way the sample is lower.)",
+     "rubric": [
+      {
+       "text": "Typical value given by the key: about 50–150 mg/L",
+       "pts": 1
+      },
+      {
+       "text": "The calculated 23 mg/L is less than typical",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "The key gives about 50–150 mg/L as typical, so the calculated 23 mg/L is less than typical (which is good)."
+    }
+   ]
+  },
+  {
+   "title": "Part IV: Free Response",
+   "questions": [
+    {
+     "id": "q70",
+     "num": "70",
+     "type": "free",
+     "points": 8,
+     "topic": "d",
+     "prompt": "Describe the physical and chemical processes behind primary and secondary wastewater treatment. Give at least four physical/chemical components of treatment.",
+     "answerSource": "key",
+     "explanation": "Primary treatment is mostly physical (settling); secondary treatment is biological, with clarifiers separating solids after each stage.",
+     "rubric": [
+      {
+       "text": "Primary: after screening/grit removal, the primary clarifier lets suspended solids settle by gravity over a detention time (flocculants such as alum may be added)",
+       "pts": 2
+      },
+      {
+       "text": "Secondary: biological treatment (e.g. aeration tank/activated sludge) where microorganisms consume dissolved and suspended organic matter, then a secondary clarifier settles the biological floc",
+       "pts": 2
+      },
+      {
+       "text": "Component 1 (e.g. bar screens)",
+       "pts": 1
+      },
+      {
+       "text": "Component 2 (e.g. grit chamber)",
+       "pts": 1
+      },
+      {
+       "text": "Component 3 (e.g. primary clarifier / coagulants)",
+       "pts": 1
+      },
+      {
+       "text": "Component 4 (e.g. aeration tank, secondary clarifier, trickling filter, disinfection)",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Raw sewage first passes bar screens and a grit chamber that remove large objects, sand and gravel. In primary treatment the water sits in a primary clarifier, where suspended solids (helped by flocculants such as alum) settle out by gravity as primary sludge and grease is skimmed off. In secondary treatment the water goes to an aeration tank (activated sludge) or trickling filter, where aerobic microorganisms break down dissolved and suspended organic matter (BOD). A secondary clarifier then settles the biological floc, part of which is returned (RAS) and part wasted (WAS), before the effluent is disinfected."
+    },
+    {
+     "id": "q71",
+     "num": "71",
+     "type": "numeric",
+     "points": 2,
+     "topic": "d",
+     "prompt": "Calculate the HRT of this bathtub if the drain was only half-opened. 1 sig fig, in minutes.",
+     "context": "Hydraulic residence time (HRT) is an important factor in restoration programs to prevent odors, fish kills, increased phosphorus and ammonia concentrations, and other undesirable effects. Bathtub: Volume = 60 gallons | Inflow = Outflow = 20 gallons/minute. The drain is fully opened.",
+     "figures": [
+      {
+       "page": 25,
+       "imgs": [
+        "p25i1"
+       ]
+      }
+     ],
+     "answerSource": "key",
+     "explanation": "HRT = volume ÷ flow. With the drain half open, outflow is about 10 gal/min, so HRT = 60 gal ÷ 10 gal/min = 6 minutes (vs. 3 minutes fully open).",
+     "value": 6,
+     "tol": 0,
+     "unit": "minutes"
+    },
+    {
+     "id": "q72",
+     "num": "72",
+     "type": "free",
+     "points": 6,
+     "topic": "f",
+     "prompt": "Pretend that the bathtub is a lake basin. Describe what would happen to an aquatic ecosystem's algal cell count, nutrient supply, and BOD if:\n• HRT was short (10 days or less)\n• HRT was long (100 days to several years)",
+     "context": "Hydraulic residence time (HRT) is an important factor in restoration programs to prevent odors, fish kills, increased phosphorus and ammonia concentrations, and other undesirable effects. Bathtub: Volume = 60 gallons | Inflow = Outflow = 20 gallons/minute. The drain is fully opened.",
+     "answerSource": "key",
+     "explanation": "Residence time controls whether algae can outgrow being flushed out, which is why long-HRT lakes are more prone to eutrophication.",
+     "rubric": [
+      {
+       "text": "Short HRT, algae: washed out faster than they can grow and accumulate, so cell counts stay low",
+       "pts": 1
+      },
+      {
+       "text": "Short HRT, nutrients: flushed through before algae can use them, so nutrients don't build up into blooms",
+       "pts": 1
+      },
+      {
+       "text": "Short HRT, BOD: not high",
+       "pts": 1
+      },
+      {
+       "text": "Long HRT, algae: cells have time to grow and accumulate (blooms)",
+       "pts": 1
+      },
+      {
+       "text": "Long HRT, nutrients: retained/recycled, building up (eutrophication)",
+       "pts": 1
+      },
+      {
+       "text": "Long HRT, BOD: high, from decaying algae and organic matter",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Short HRT (10 days or less): algae are flushed out faster than they can reproduce, so cell counts stay low; nutrients pass through without being turned into algal biomass; and BOD stays low. Long HRT (100 days to years): algae have time to grow and accumulate into blooms; nutrients are retained and recycled in the basin, building up over time; and BOD rises as the extra algae and organic matter decay."
+    },
+    {
+     "id": "q73",
+     "num": "73",
+     "type": "free",
+     "points": 4,
+     "topic": "d",
+     "prompt": "Determine the SS and BOD₅ concentrations in the primary sedimentation effluent flow (mg/L).",
+     "context": "A Minnesota community is considering a potential design of a wastewater treatment plant made by a famous engineer. The community raw sewage has an average flow of about 1.0 million gallons/day, 220 mg/L of BOD₅ and 280 mg/L of suspended solids. Assume that the primary sedimentation process removes 50% of the suspended solids (SS) and 30% of the raw sewage BOD₅.\n1 gal = 3.785 L\n1 lb = 453,592 mg = 0.4536 kg\n(Part of this paragraph is cut off on the printout; the flow and BOD₅ values were worked back from the answer key.)",
+     "answerSource": "key",
+     "explanation": "Primary settling removes the stated fraction, so multiply by what remains.",
+     "rubric": [
+      {
+       "text": "SS = 280 × (1 − 0.50) = 140 mg/L",
+       "pts": 2
+      },
+      {
+       "text": "BOD₅ = 220 × (1 − 0.30) = 154 mg/L",
+       "pts": 2
+      }
+     ],
+     "modelAnswer": "SS in the effluent = 280 mg/L × 0.50 = 140 mg/L. BOD₅ in the effluent = 220 mg/L × 0.70 = 154 mg/L."
+    },
+    {
+     "id": "q74",
+     "num": "74",
+     "type": "mc",
+     "points": 1,
+     "topic": "d",
+     "prompt": "Is the BOD₅ concentration within range of U.S. municipal influent? (True = Yes, False = No)",
+     "context": "A Minnesota community is considering a potential design of a wastewater treatment plant made by a famous engineer. The community raw sewage has an average flow of about 1.0 million gallons/day, 220 mg/L of BOD₅ and 280 mg/L of suspended solids. Assume that the primary sedimentation process removes 50% of the suspended solids (SS) and 30% of the raw sewage BOD₅.\n1 gal = 3.785 L\n1 lb = 453,592 mg = 0.4536 kg\n(Part of this paragraph is cut off on the printout; the flow and BOD₅ values were worked back from the answer key.)",
+     "answerSource": "key",
+     "explanation": "Typical US municipal raw wastewater BOD₅ is roughly 110–400 mg/L, so 220 mg/L is within range.",
+     "choices": [
+      "True",
+      "False"
+     ],
+     "answer": 0
+    },
+    {
+     "id": "q75",
+     "num": "75",
+     "type": "numeric",
+     "points": 2,
+     "topic": "d",
+     "prompt": "Determine the mass of primary sludge produced per day as dry solids (lb/day). 4 sig figs.",
+     "context": "A Minnesota community is considering a potential design of a wastewater treatment plant made by a famous engineer. The community raw sewage has an average flow of about 1.0 million gallons/day, 220 mg/L of BOD₅ and 280 mg/L of suspended solids. Assume that the primary sedimentation process removes 50% of the suspended solids (SS) and 30% of the raw sewage BOD₅.\n1 gal = 3.785 L\n1 lb = 453,592 mg = 0.4536 kg\n(Part of this paragraph is cut off on the printout; the flow and BOD₅ values were worked back from the answer key.)",
+     "answerSource": "key",
+     "explanation": "Solids removed = 280 − 140 = 140 mg/L. Mass = 140 mg/L × 1.0 MGD × 8.34 lb/(MG·mg/L) ≈ 1,168 lb/day.",
+     "value": 1168,
+     "tol": 1,
+     "unit": "lb/day"
+    },
+    {
+     "id": "q76",
+     "num": "76",
+     "type": "free",
+     "points": 3,
+     "topic": "d",
+     "prompt": "Use the dry mass flow answer to find the wet sludge flow (gallons/day). Hint: first calculate SS(wet). Sludge concentration of 6% solids; specific gravity = 1.03. Round to the nearest whole number.",
+     "context": "A Minnesota community is considering a potential design of a wastewater treatment plant made by a famous engineer. The community raw sewage has an average flow of about 1.0 million gallons/day, 220 mg/L of BOD₅ and 280 mg/L of suspended solids. Assume that the primary sedimentation process removes 50% of the suspended solids (SS) and 30% of the raw sewage BOD₅.\n1 gal = 3.785 L\n1 lb = 453,592 mg = 0.4536 kg\n(Part of this paragraph is cut off on the printout; the flow and BOD₅ values were worked back from the answer key.)",
+     "answerSource": "key",
+     "explanation": "Divide dry solids by the solids fraction to get wet mass, then by the sludge's density to get volume.",
+     "rubric": [
+      {
+       "text": "SS(wet) = 1,168 ÷ 0.06 ≈ 19,467 lb/day",
+       "pts": 1
+      },
+      {
+       "text": "Q(sludge) = 19,467 ÷ (8.34 × 1.03) ≈ 2,265 gal/day",
+       "pts": 2
+      }
+     ],
+     "modelAnswer": "Wet sludge mass = 1,168 lb/day ÷ 0.06 = 19,467 lb/day. Sludge density = 8.34 lb/gal × 1.03 = 8.59 lb/gal, so flow = 19,467 ÷ 8.59 ≈ 2,265 gal/day."
+    },
+    {
+     "id": "q77",
+     "num": "77",
+     "type": "free",
+     "points": 4,
+     "topic": "e",
+     "prompt": "Biomanipulation was first suggested by Shapiro et al. (1975), who believed that manipulating the ecosystem can greatly improve lake quality without chemicals and machines. For example, in some lakes the amount of algae is controlled by grazing zooplankton rather than the quantity of nutrients.\n• Describe what may happen to higher trophic level organisms if grazing zooplankton continued to proliferate.\n• Identify two causes of zooplankton mortality.",
+     "answerSource": "key",
+     "explanation": "Biomanipulation (e.g. stocking piscivores to reduce planktivores) works through these top-down links.",
+     "rubric": [
+      {
+       "text": "Higher-level (predator) populations would increase because more food is available",
+       "pts": 2
+      },
+      {
+       "text": "Cause 1: predation (e.g. by planktivorous fish)",
+       "pts": 1
+      },
+      {
+       "text": "Cause 2: physical stress (temperature, low oxygen, etc.)",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "With more zooplankton, the planktivorous fish and the predators above them have more food, so their populations would grow (until predation knocks zooplankton back down). Zooplankton die from predation by planktivorous fish and invertebrates, and from physical stress such as temperature extremes, low oxygen or food shortage."
+    }
+   ]
+  }
+ ]
+}

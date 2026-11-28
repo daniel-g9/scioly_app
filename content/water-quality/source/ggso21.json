@@ -1,0 +1,1065 @@
+{
+  "id": "ggso21",
+  "title": "Golden Gate Invitational 2021",
+  "tournament": "Golden Gate Invitational",
+  "year": 2021,
+  "division": "C",
+  "timeLimit": 50,
+  "officialKey": true,
+  "notes": "Answers come from the Scilympiad key (February 13, 2021). Two key answers were corrected (#48 water cycle diagram, #57 California Current). #56's key doesn't match the standard hardness calculation; see its explanation. #85 (no correct choice) and #95 (a misplaced copy of #127) were left out.",
+  "skipped": [
+    {"num": "1", "reason": "honor statement"},
+    {"num": "85", "reason": "all four choices (Tridacna, Cromileptes altivelis, Cheilinus undulatus, Acanthaster planci) live in the Indo-Pacific, so there is no correct answer; the key's choice (Acanthaster planci) is wrong"},
+    {"num": "95", "reason": "misplaced duplicate of #127 (asks about the iron hypothesis in the butterflyfish section)"}
+  ],
+  "sections": [
+    {
+      "title": "Part I: Marine & Estuary Ecology",
+      "questions": [
+        {
+          "id": "q2", "num": "2", "type": "mc", "points": 1, "topic": "a",
+          "context": "This map illustrates annual carbon uptake due to primary production by primary producers in the ocean. Primary production is dependent on nitrogen and phosphorus.",
+          "figures": [{"page": 1, "imgs": ["p1i1"]}],
+          "prompt": "According to the map, where do higher levels of primary production occur?",
+          "choices": ["Coastal Waters", "Open ocean", "Enclosed seas", "Between continents"],
+          "answer": 0, "answerSource": "key",
+          "explanation": "The red and yellow (highest production) bands hug the coastlines, while the open-ocean gyres are blue and purple (low production)."
+        },
+        {
+          "id": "q3", "num": "3", "type": "mc", "points": 1, "topic": "a",
+          "context": "This map illustrates annual carbon uptake due to primary production by primary producers in the ocean. Primary production is dependent on nitrogen and phosphorus.",
+          "figures": [{"page": 1, "imgs": ["p1i1"]}],
+          "prompt": "Based on the previous question (and figure), what is the best explanation for the higher levels of primary production?",
+          "choices": ["Coastal waters receive more sunlight than open ocean, which is necessary for high levels of primary production", "Coastal waters have higher levels of nutrient-rich runoff due to human agricultural activities than the open ocean", "The open ocean has fewer primary consumers than the enclosed seas, so less primary production occurs in the open ocean.", "The enclosed seas are warmer than the open ocean, so primary production is more likely to occur there."],
+          "answer": 1, "answerSource": "key",
+          "explanation": "Since production depends on nitrogen and phosphorus, coastal waters are more productive because they get nutrients from land runoff (and upwelling). Sunlight is about the same over the open ocean."
+        },
+        {
+          "id": "q4", "num": "4", "type": "mc", "points": 1, "topic": "e",
+          "prompt": "Which of the following statements regarding niches is true?",
+          "choices": ["Niches are dynamic and are affected by interactions between species", "Niches are dynamic and are not affected by interactions between species", "Niches are not dynamic and are affected by interactions between species", "Niches are not dynamic and are not affected by interactions between species"],
+          "answer": 0, "answerSource": "key",
+          "explanation": "A species' realized niche shifts over time and is narrowed by competition, predation and other interactions, compared with its fundamental niche."
+        },
+        {
+          "id": "q5", "num": "5", "type": "mc", "points": 1, "topic": "e",
+          "prompt": "Which of the factors contribute most to intraspecific competition?",
+          "choices": ["Mutualistic relationship", "A species' fundamental niche and abiotic surroundings", "A species' rate of reproduction and the carrying capacity of the environment", "Parasitic relationship"],
+          "answer": 2, "answerSource": "key",
+          "explanation": "Competition among members of the same species intensifies as a fast-reproducing population approaches the carrying capacity and resources run short."
+        },
+        {
+          "id": "q6", "num": "6", "type": "mc", "points": 1, "topic": "e",
+          "prompt": "In the west coast of United States and Canada, kelp can grow more than 50 m tall. Sea otters prey on sea urchins, which anchor kelp to the seafloor. When sea otters were lost as a result of overhunting, the kelp nearly disappeared. Which of the three organisms (sea otters, sea urchins, or kelp) are the keystone species in this community?",
+          "choices": ["Sea otters", "Sea urchins", "Kelp", "Sea otters and sea urchins"],
+          "answer": 0, "answerSource": "key",
+          "explanation": "Sea otters are the keystone: by eating urchins they keep urchins from grazing down kelp, so removing otters collapses the whole kelp forest."
+        },
+        {
+          "id": "q7", "num": "7", "type": "mc", "points": 1, "topic": "e",
+          "prompt": "A 1998 study found Alaskan kelp forests were in decline due to change in orca behavior. What do you think most likely drove orcas to prey upon sea otters?",
+          "choices": ["Orcas have always eaten sea otters, their populations were just growing", "Orcas evolved to hunt sea otters because they are more nutritious than fish", "Declining whale and seal populations caused a decline in preferred prey of Alaskan orcas", "Climate change has caused orcas to move south from the Arctic into Alaskan waters where they began hunting sea otters"],
+          "answer": 2, "answerSource": "key",
+          "explanation": "Estes et al. (1998) proposed that declines in seals and sea lions (after industrial whaling and fishing) led orcas to switch to eating sea otters."
+        },
+        {
+          "id": "q8", "num": "8", "type": "mc", "points": 1, "topic": "e",
+          "prompt": "The kelp forest, sea otter, and sea urchin example shows what kind of trophic cascade?",
+          "choices": ["Top-down cascade", "Bottom-up cascade", "Subsidy cascade", "Equilibrium cascade"],
+          "answer": 0, "answerSource": "key",
+          "explanation": "A predator at the top (otters, or orcas eating otters) controls the levels below it all the way down to kelp, which is a top-down cascade."
+        },
+        {
+          "id": "q9", "num": "9", "type": "mc", "points": 1, "topic": "a",
+          "prompt": "What kind of estuary occurs when the mouth of a river flows directly into salt water?",
+          "choices": ["Fjord", "Vertically stratified estuary", "Freshwater estuary", "Salt-wedge estuary"],
+          "answer": 3, "answerSource": "key",
+          "explanation": "In a salt-wedge estuary a strong river flows straight into the sea, so fresh water rides over a wedge of denser salt water along the bottom."
+        },
+        {
+          "id": "q10", "num": "10", "type": "multi", "points": 1, "topic": "e",
+          "prompt": "Diatoms and dinoflagellates are... (select all that apply)",
+          "choices": ["Phytoplankton", "Zooplankton", "Cyanobacteria", "Protosomes", "Protists"],
+          "answers": [0, 4], "answerSource": "key",
+          "explanation": "Diatoms and dinoflagellates are single-celled eukaryotic algae (protists) that photosynthesize and drift, making them phytoplankton. Cyanobacteria are prokaryotes."
+        },
+        {
+          "id": "q11", "num": "11", "type": "mc", "points": 1, "topic": "a",
+          "prompt": "What is the uppermost zone of the ocean?",
+          "choices": ["Mesopelagic", "Abyssopelagic", "Epipelagic", "Hadopelagic"],
+          "answer": 2, "answerSource": "key",
+          "explanation": "The epipelagic (sunlit) zone runs from the surface to about 200 m, above the mesopelagic, bathypelagic, abyssopelagic and hadopelagic zones."
+        },
+        {
+          "id": "q12", "num": "12", "type": "multi", "points": 1, "topic": "i",
+          "prompt": "Which of the following is NOT a measure of turbidity in fluids? (Select all that apply)",
+          "choices": ["Jackson Turbidity Units", "Nephelometric Turbidity Units", "Formazin Nephelometric Units", "Total Dissolved Solids"],
+          "answers": [3], "answerSource": "key",
+          "explanation": "JTU, NTU and FNU are all turbidity units. Total dissolved solids measures dissolved material, which doesn't scatter light, so it isn't a turbidity measure."
+        },
+        {
+          "id": "q13", "num": "13", "type": "mc", "points": 1, "topic": "c",
+          "prompt": "The dissolved oxygen in estuarine waters are generally at its lowest levels during the late summer months. Which of the following is the most likely reason for this?",
+          "choices": ["Oxygen is supplied primarily to estuarine waters via diffusion of atmospheric oxygen into the water, and the rate of mixing of surface waters and wind is lowest during the summer.", "The photosynthesis by phytoplankton is lowest in the summer because they are in lowest abundance during the summer.", "The solubility of oxygen decreases with increasing temperature, which is why the levels are the lowest during the summer.", "Oxygen is removed from the water by aerobic respiration, which is at its highest during the summer."],
+          "answer": 2, "answerSource": "key",
+          "explanation": "Warm water holds less dissolved gas, so oxygen solubility is lowest when water temperatures peak in late summer."
+        },
+        {
+          "id": "q14", "num": "14", "type": "mc", "points": 1, "topic": "a",
+          "prompt": "Which of the following is an example of nekton?",
+          "choices": ["Phytoplankton", "Copepod", "Holoplankton", "Decapod"],
+          "answer": 3, "answerSource": "key",
+          "explanation": "Nekton swim strongly enough to move against currents. Adult decapods such as shrimp swim actively, whereas phytoplankton, copepods and holoplankton drift."
+        },
+        {
+          "id": "q15", "num": "15", "type": "mc", "points": 1, "topic": "b",
+          "prompt": "What is the carbon source for marine autotrophic organisms?",
+          "choices": ["Inorganic carbon", "Phytoplankton", "Dissolved organic carbon", "Particulate organic carbon"],
+          "answer": 0, "answerSource": "key",
+          "explanation": "Autotrophs build organic matter from inorganic carbon (dissolved CO₂ and bicarbonate). Organic carbon sources are used by heterotrophs."
+        },
+        {
+          "id": "q16", "num": "16", "type": "mc", "points": 1, "topic": "d",
+          "prompt": "What are the methods of electrodialysis, reverse osmosis, and ion exchange used for?",
+          "choices": ["Determining water salinity", "Determining residence time", "Biological decontamination", "Desalination"],
+          "answer": 3, "answerSource": "key",
+          "explanation": "All three remove dissolved salts from water: electrodialysis with charged membranes, reverse osmosis by pushing water through a semipermeable membrane, ion exchange with resins."
+        },
+        {
+          "id": "q17", "num": "17", "type": "mc", "points": 1, "topic": "e",
+          "prompt": "If female lionfish don't reproduce until they are about ~12-14cm (many of the individuals remain juveniles in the population), how much slower body growth rates affect population growth?",
+          "choices": ["Population growth rates will remain low near carrying capacity", "Population growth rates will be high because when they reproduce the population will explode in size showing exponential growth", "Cannot determine the population growth based on the information given"],
+          "answer": 2, "answerSource": "key",
+          "explanation": "Knowing only the size at maturity doesn't tell you birth rates, death rates or carrying capacity, so population growth can't be determined."
+        },
+        {
+          "id": "q18", "num": "18", "type": "mc", "points": 1, "topic": "b",
+          "prompt": "How is organic matter produced in the ocean classified?",
+          "choices": ["Allochthonous", "Autochthonous", "Terrigenous", "Hydrogenous"],
+          "answer": 1, "answerSource": "key",
+          "explanation": "Autochthonous matter is produced within the system itself; allochthonous (or terrigenous) matter comes from outside, such as land runoff."
+        },
+        {
+          "id": "q19", "num": "19", "type": "mc", "points": 1, "topic": "a",
+          "prompt": "Where does primary production by marine plants occur?",
+          "choices": ["Occurs at all depths", "Is limited to the upper 200 meters of the sea", "Is limited to the aphotic zone", "Occurs below the compensation depth only"],
+          "answer": 1, "answerSource": "key",
+          "explanation": "Photosynthesis needs light, which is limited to the photic zone, roughly the upper 200 m. Below the compensation depth respiration exceeds photosynthesis."
+        },
+        {
+          "id": "q20", "num": "20", "type": "mc", "points": 1, "topic": "f",
+          "prompt": "Which of the following is the cause of red tides?",
+          "choices": ["Planktonic bloom of red-colored microorganisms", "Excess of iron compounds in the water", "Photosynthesis, combination of carbon and water", "Organic dyes emitted by nudibranches and neustonic organisms"],
+          "answer": 0, "answerSource": "key",
+          "explanation": "Red tides are blooms of pigmented phytoplankton, usually dinoflagellates such as Karenia brevis, that turn the water red or brown."
+        },
+        {
+          "id": "q21", "num": "21", "type": "mc", "points": 1, "topic": "a",
+          "prompt": "Which of the following is an example of a neritic environment?",
+          "choices": ["An estuary", "The sedimentary surface of the seafloor", "Coastal ocean waters", "The surface waters of the Great Lakes"],
+          "answer": 2, "answerSource": "key",
+          "explanation": "The neritic zone is the water over the continental shelf, from the low-tide line to the shelf break, which is coastal ocean water."
+        },
+        {
+          "id": "q22", "num": "22", "type": "multi", "points": 1, "topic": "b",
+          "prompt": "Which of the following is NOT a source of particulate organic matter in the deep sea? (Select all that apply)",
+          "choices": ["Planktonic material", "Marine macrophyte detritus", "Terrigenous matter", "Agricultural runoff"],
+          "answers": [3], "answerSource": "key",
+          "explanation": "Deep-sea particulate organic matter comes from sinking plankton, seaweed/seagrass detritus and land-derived (terrigenous) particles. Agricultural runoff mainly adds dissolved nutrients near the coast."
+        },
+        {
+          "id": "q23", "num": "23", "type": "mc", "points": 1, "topic": "a",
+          "prompt": "What does TOTO stand for (hint: in the Bahamas)?",
+          "choices": ["Total oxygen to ocean", "Tongue of the ocean", "Thermal origin terminal order", "Typhonian order templi orientis"],
+          "answer": 1, "answerSource": "key",
+          "explanation": "The Tongue of the Ocean is a deep oceanic trench cutting into the shallow Great Bahama Bank."
+        },
+        {
+          "id": "q24", "num": "24", "type": "mc", "points": 1, "topic": "a",
+          "prompt": "What is the name of the benthic organisms that live in the sediment?",
+          "choices": ["Epibenthos", "Mobile epibenthos", "Infauna", "Cladocera"],
+          "answer": 2, "answerSource": "key",
+          "explanation": "Infauna live buried within the sediment (worms, clams); epifauna or epibenthos live on its surface."
+        },
+        {
+          "id": "q25", "num": "25", "type": "mc", "points": 1, "topic": "g",
+          "prompt": "What zone of the ocean are coral reefs classified in?",
+          "choices": ["Oceanic zone", "Neritic zone", "Photic zone", "Littoral zone"],
+          "answer": 1, "answerSource": "key",
+          "explanation": "Most coral reefs grow in shallow, sunlit water over continental shelves and around islands, the neritic zone."
+        },
+        {
+          "id": "q26", "num": "26", "type": "mc", "points": 1, "topic": "e",
+          "figures": [{"page": 6, "imgs": ["p6i1"]}],
+          "prompt": "(Tie-breaker) Which of the following trophic pyramids of biomass best describes aquatic ecosystems? Note the bottommost layer represents the biomass of primary producers while the topmost represents the highest level of consumers.",
+          "choices": ["Pyramid A", "Pyramid B", "Pyramid C", "Pyramid D"],
+          "answer": 3, "answerSource": "key",
+          "explanation": "In many aquatic systems the biomass pyramid is inverted (Pyramid D): phytoplankton have small standing biomass but reproduce so fast that they support a larger biomass of consumers."
+        },
+        {
+          "id": "q27", "num": "27", "type": "mc", "points": 1, "topic": "a",
+          "prompt": "Hydrothermal vents generally expel fluids containing...",
+          "choices": ["Hydrogen, hydrogen sulfide, and methane", "Carbon dioxide, hydrogen sulfide, and oxygen", "Carbon dioxide, methane, and ammonia", "Hydrogen, oxygen, and nitrogen oxide"],
+          "answer": 0, "answerSource": "key",
+          "explanation": "Vent fluids are hot, reduced and oxygen-free, rich in H₂, H₂S and CH₄ that chemosynthetic microbes use for energy."
+        },
+        {
+          "id": "q28", "num": "28", "type": "mc", "points": 1, "topic": "c",
+          "figures": [{"page": 7, "imgs": ["p7i1"]}],
+          "prompt": "What phenomenon does the following graph illustrate?",
+          "choices": ["Bioaccumulation", "Coral bleaching", "Eutrophication", "Ocean acidification"],
+          "answer": 3, "answerSource": "key",
+          "explanation": "The graph shows atmospheric and seawater CO₂ rising while seawater pH at Station Aloha falls, which is ocean acidification."
+        },
+        {
+          "id": "q29", "num": "29", "type": "mc", "points": 1, "topic": "i",
+          "prompt": "(Tie-breaker) You are trying to determine the NTU of an original sample, but the sample's NTU is too high. In order to determine the NTU, you decide to dilute the sample. You add 10mL of turbidity-free water to 1mL of sample. The diluted sample has a turbidity of 21 units. Calculate the turbidity of the original sample.",
+          "choices": ["21 NTU", "210 NTU", "231 NTU", "207 NTU"],
+          "answer": 2, "answerSource": "key",
+          "explanation": "Total volume is 1 + 10 = 11 mL, a dilution factor of 11. Original turbidity = 21 × 11 = 231 NTU."
+        },
+        {
+          "id": "q30", "num": "30", "type": "mc", "points": 1, "topic": "a",
+          "prompt": "Which of the following is the difference in height between high and low tides?",
+          "choices": ["Tidal height", "Tidal range", "Tidal incidence", "Tidal current"],
+          "answer": 1, "answerSource": "key",
+          "explanation": "Tidal range is the vertical difference between high tide and the following low tide."
+        },
+        {
+          "id": "q31", "num": "31", "type": "mc", "points": 1, "topic": "f",
+          "prompt": "An industrial plant discharges 100 cubic ft/sec (cfs) of effluent with 10 ppt of toxic material into an estuary. The minimum tributary inflow upstream of the discharge is 1000 cfs. The salinity at the discharge point is 21 ppt and the ocean salinity is 31 ppt. Estimate the average concentration of the toxic material in the estuary at the discharge point.",
+          "choices": ["0.39 ppt", "0.31 ppt", "0.19 ppt", "0.29 ppt"],
+          "answer": 3, "answerSource": "key",
+          "explanation": "Fresh water carries the toxin at 100 × 10 / (1000 + 100) = 0.909 ppt. The fraction of fresh water at the discharge point is (31 − 21)/31 = 0.323, so the concentration is 0.909 × 0.323 ≈ 0.29 ppt."
+        },
+        {
+          "id": "q32", "num": "32", "type": "mc", "points": 1, "topic": "a",
+          "prompt": "(Tie-breaker) The water volume of an estuary is 1 × 10⁶ m³. The amount of water added from river flow is 200 m³/s and from groundwater is 1 m³/s. The amount of water that evaporates is 0.5 m³/s. Calculate the turnover time for this estuary.",
+          "choices": ["1382 seconds", "3923 seconds", "4987 seconds", "6209 seconds"],
+          "answer": 2, "answerSource": "key",
+          "explanation": "Net flow through = 200 + 1 − 0.5 = 200.5 m³/s. Turnover time = volume / flow = 1,000,000 / 200.5 ≈ 4987 s."
+        },
+        {
+          "id": "q33", "num": "33", "type": "multi", "points": 1, "topic": "a",
+          "prompt": "Which of the following does not significantly affect water circulation within an estuary? (Select all that apply)",
+          "choices": ["Tidal currents", "Wind", "Local topography", "Drainage"],
+          "answers": [3], "answerSource": "key",
+          "explanation": "Estuarine circulation is driven by tides, river inflow, wind and the shape of the basin (topography). The key treats drainage as not a significant driver."
+        },
+        {
+          "id": "q34", "num": "34", "type": "mc", "points": 1, "topic": "a",
+          "prompt": "Estuaries have also been called...",
+          "choices": ["Bays", "Lagoons", "Sloughs", "All of the above"],
+          "answer": 3, "answerSource": "key",
+          "explanation": "Estuaries go by many local names, including bays, lagoons, sounds, harbors, inlets and sloughs."
+        },
+        {
+          "id": "q35", "num": "35", "type": "mc", "points": 1, "topic": "a",
+          "prompt": "Which of the following is the biggest estuary in the United States?",
+          "choices": ["Chesapeake Bay", "Chattahoochee River", "Albemarle-Pamlico sound system", "Hudson Bay"],
+          "answer": 0, "answerSource": "key",
+          "explanation": "Chesapeake Bay is the largest estuary in the US. Albemarle-Pamlico is the second largest, and Hudson Bay is in Canada."
+        },
+        {
+          "id": "q36", "num": "36", "type": "mc", "points": 1, "topic": "a",
+          "figures": [{"page": 8, "imgs": ["p8i1"]}],
+          "prompt": "Which of the letters represents an estuary in the following diagram?",
+          "choices": ["A", "B", "C", "Combination of A and B"],
+          "answer": 1, "answerSource": "key",
+          "explanation": "A is the river, C is the open water, and B is the semi-enclosed area at the river mouth where fresh and salt water mix: the estuary."
+        },
+        {
+          "id": "q37", "num": "37", "type": "mc", "points": 1, "topic": "f",
+          "prompt": "Which of the following is/are contaminant(s) of the San Francisco Bay?",
+          "choices": ["Mercury", "Polychlorinated biphenyls", "Organochlorine pesticides", "All of the above"],
+          "answer": 3, "answerSource": "key",
+          "explanation": "San Francisco Bay is listed as impaired for mercury (from Gold Rush mining), PCBs and legacy organochlorine pesticides such as DDT."
+        },
+        {
+          "id": "q38", "num": "38", "type": "mc", "points": 1, "topic": "d",
+          "prompt": "Which of the following is included in OSTDS?",
+          "choices": ["Sewers", "Pipes", "Effluent pump", "Percolation pond"],
+          "answer": 2, "answerSource": "key",
+          "explanation": "OSTDS (onsite sewage treatment and disposal systems, such as septic systems) include the tank, drainfield and parts like effluent pumps, not municipal sewers."
+        },
+        {
+          "id": "q39", "num": "39", "type": "mc", "points": 1, "topic": "e",
+          "prompt": "A population of 10 pairs of butterfly fish colonize a new area with no predators and a number of resources which are enough to support a butterfly fish population of 2000 individuals. Each pair can have 30 offspring per year. For the first 2 years in a new area, the growth curve for this population will show:",
+          "choices": ["Exponential growth because only a few individuals will have offspring", "Logistic growth because the colonizing population will reach carrying capacity within the first two years", "Exponential growth because the colonizing population size will remain below the carrying capacity for the first two years", "Logistic growth because they will reach maximum population size immediately"],
+          "answer": 1, "answerSource": "key",
+          "explanation": "Year 1: 20 + 10 × 30 = 320 fish. Year 2: 160 pairs × 30 = 4800 more, far above the carrying capacity of 2000, so growth levels off within two years: logistic."
+        },
+        {
+          "id": "q40", "num": "40", "type": "mc", "points": 1, "topic": "e",
+          "prompt": "There are two species of fish that can mate with each other, even though they look slightly different. According to what concept are these two species the same species?",
+          "choices": ["Ecological species concept", "Phylogenetic species concept", "Morphogenesis species concept", "Biological species concept"],
+          "answer": 3, "answerSource": "key",
+          "explanation": "The biological species concept defines a species as a group that can interbreed and produce fertile offspring, regardless of appearance."
+        },
+        {
+          "id": "q41", "num": "41", "type": "mc", "points": 1, "topic": "e",
+          "figures": [{"page": 9, "imgs": ["p9i1"]}],
+          "prompt": "The figures below display 3 hypothetical populations. Each circle is an individual. Which figure depicts a situation in which individuals establish exclusive territories to secure access to resources?",
+          "choices": ["Diagram M", "Diagram H", "Diagram K", "None of the above"],
+          "answer": 0, "answerSource": "key",
+          "explanation": "Territoriality spaces individuals evenly, giving the uniform distribution in M. H is clumped and K is random."
+        },
+        {
+          "id": "q42", "num": "42", "type": "mc", "points": 1, "topic": "d",
+          "prompt": "Which of the following treatment options CANNOT be used to treat bacterial contamination?",
+          "choices": ["Chlorination", "Ultraviolet Light", "Distillation", "Oxidizing filters"],
+          "answer": 3, "answerSource": "key",
+          "explanation": "Oxidizing filters (e.g., manganese greensand) remove iron, manganese and hydrogen sulfide, not bacteria. Chlorine, UV and distillation all kill or remove microbes."
+        },
+        {
+          "id": "q43", "num": "43", "type": "mc", "points": 1, "topic": "d",
+          "prompt": "Minimum waste treatment requirements established by the Department are called…",
+          "choices": ["Technology-Based Effluent Limitation", "Water Quality-Based Effluent Limitation", "Substantial modification", "Design capacity"],
+          "answer": 0, "answerSource": "key",
+          "explanation": "Technology-based effluent limits set the minimum treatment level based on available technology; water-quality-based limits are stricter limits added when needed to protect a specific receiving water."
+        },
+        {
+          "id": "q44", "num": "44", "type": "mc", "points": 1, "topic": "b",
+          "prompt": "In deeper waters, nutrients primarily come from:",
+          "choices": ["Detritus sinking from more productive shallow waters", "Surface winds creating deep ocean currents", "Thermal vents", "Glacial ice melt"],
+          "answer": 0, "answerSource": "key",
+          "explanation": "Dead organisms and fecal pellets (marine snow) sink from the productive surface and are decomposed at depth, releasing nutrients there."
+        },
+        {
+          "id": "q45", "num": "45", "type": "mc", "points": 1, "topic": "f",
+          "prompt": "Which of the answer choices is directly responsible for depleting the supply of oxygen in bottom waters?",
+          "choices": ["Expanding fish and invertebrate populations", "Algal growth", "Bacterial growth", "Nitrification"],
+          "answer": 2, "answerSource": "key",
+          "explanation": "Algae fuel the problem, but it's the bacteria decomposing dead algae on the bottom that directly consume the oxygen and cause hypoxia."
+        },
+        {
+          "id": "q46", "num": "46", "type": "mc", "points": 1, "topic": "f",
+          "prompt": "Which of the following explanations for the global increase in harmful algal blooms is the most plausible?",
+          "choices": ["Increased scientific awareness of toxic species", "Increased utilization of coastal waters for aquaculture", "Stimulation of plankton blooms by cultural eutrophication", "All of the above"],
+          "answer": 3, "answerSource": "key",
+          "explanation": "Hallegraeff's classic review lists all of these: better detection and awareness, more aquaculture monitoring, and nutrient pollution that stimulates blooms."
+        },
+        {
+          "id": "q47", "num": "47", "type": "mc", "points": 1, "topic": "b",
+          "prompt": "Which of the following water cycle processes return water vapor directly to the atmosphere:",
+          "choices": ["Water retention and runoff", "Freezing and precipitation", "Infiltration and capillarity", "Evaporation and transpiration"],
+          "answer": 3, "answerSource": "key",
+          "explanation": "Evaporation from surfaces and transpiration from plants both release water vapor straight into the air."
+        },
+        {
+          "id": "q48", "num": "48", "type": "mc", "points": 1, "topic": "b",
+          "figures": [{"page": 11, "imgs": ["p11i1"]}],
+          "prompt": "The letters A through D in the image represent four water cycle processes. Which of the following processes correctly corresponds with its letter?",
+          "choices": ["A: Condensation | B: Precipitation | C: Evaporation | D: Transpiration", "A: Evaporation | B: Condensation | C: Precipitation | D: Transpiration", "A: Condensation | B: Precipitation | C: Transpiration | D: Evaporation", "A: Transpiration | B: Precipitation | C: Evaporation | D: Condensation"],
+          "answer": 0, "answerSource": "corrected",
+          "explanation": "The key marked the third choice, but in the diagram C's arrows rise from the lake (evaporation) and D's arrow rises from the tree (transpiration). A is the cloud (condensation) and B is the rain (precipitation)."
+        },
+        {
+          "id": "q49", "num": "49", "type": "mc", "points": 1, "topic": "d",
+          "prompt": "Why is the volatile acid/alkalinity ratio important at a wastewater treatment plant:",
+          "choices": ["It is commonly used to adjust the acidity in the chlorination facility.", "It is an important indicator of a digester problem.", "Used to control the pH of the influent in pretreatment facilities.", "Helps maintain proper operation of the primary sedimentation process."],
+          "answer": 1, "answerSource": "key",
+          "explanation": "In an anaerobic digester, a rising volatile acid to alkalinity ratio warns that acid-forming bacteria are outpacing methane formers and the digester is about to sour."
+        },
+        {
+          "id": "q50", "num": "50", "type": "mc", "points": 1, "topic": "i",
+          "prompt": "(Tie-breaker) When would you expect the lowest concentration of DO in a facultative pond:",
+          "choices": ["3 pm", "Sunrise", "Sunset", "Noon"],
+          "answer": 1, "answerSource": "key",
+          "explanation": "Overnight, algae and bacteria respire without any photosynthesis, so DO falls all night and is lowest at sunrise."
+        },
+        {
+          "id": "q51", "num": "51", "type": "mc", "points": 1, "topic": "b",
+          "prompt": "The deep ocean accounts for more than what percentage of Earth's carbon:",
+          "choices": ["5%", "20%", "50%", "65%"],
+          "answer": 3, "answerSource": "key",
+          "explanation": "The deep ocean is by far the largest active carbon reservoir, holding most of the carbon in the ocean-atmosphere-land system; the key's answer is more than 65%."
+        },
+        {
+          "id": "q52", "num": "52", "type": "mc", "points": 1, "topic": "a",
+          "prompt": "What estuary contains a sill that results in stagnant bottom waters and is usually highly-stratified:",
+          "choices": ["Salt wedge estuary", "Partially mixed estuary", "Well-mixed estuary", "Fjord estuary"],
+          "answer": 3, "answerSource": "key",
+          "explanation": "Fjords are deep glacier-carved basins with a shallow sill at the mouth that blocks exchange of bottom water, which can become stagnant and anoxic."
+        },
+        {
+          "id": "q53", "num": "53", "type": "mc", "points": 1, "topic": "a",
+          "figures": [{"page": 12, "imgs": ["p12i1"]}],
+          "prompt": "Which of the following types of circulation modes is depicted in the following image:",
+          "choices": ["Classical", "Reverse", "Three-layered", "Discharge"],
+          "answer": 1, "answerSource": "key",
+          "explanation": "In reverse (inverse) circulation, found where evaporation exceeds freshwater input, dense salty water sinks and flows seaward along the bottom while ocean water flows in at the surface: the opposite of classical estuarine flow."
+        },
+        {
+          "id": "q54", "num": "54", "type": "mc", "points": 1, "topic": "e",
+          "prompt": "Which is an example of a semelparous species:",
+          "choices": ["Many pacific salmon", "Perennial plants", "Elephants", "None of the above"],
+          "answer": 0, "answerSource": "key",
+          "explanation": "Semelparous organisms reproduce once and die, like Pacific salmon after spawning. Perennials and elephants breed repeatedly (iteroparous)."
+        },
+        {
+          "id": "q55", "num": "55", "type": "mc", "points": 1, "topic": "e",
+          "prompt": "(Tie-breaker) Bet hedging has been proposed as an advantage to:",
+          "choices": ["Semelparity", "Iteroparity", "A and B", "None of the above"],
+          "answer": 1, "answerSource": "key",
+          "explanation": "Spreading reproduction over several breeding events (iteroparity) hedges against a single bad year wiping out all of an individual's offspring."
+        },
+        {
+          "id": "q56", "num": "56", "type": "mc", "points": 1, "topic": "i",
+          "prompt": "Which is the correct total hardness as CaCO₃ of a water sample in which Ca²⁺ = 143 mg/L and Mg²⁺ = 13 mg/L:",
+          "choices": ["380 mg/L", "437 mg/L", "156 mg/L", "394 mg/L"],
+          "answer": 3, "answerSource": "key",
+          "explanation": "Hardness = Ca × 2.497 + Mg × 4.118 = 357 + 54 ≈ 411 mg/L as CaCO₃. That isn't one of the choices; the key picks 394 mg/L, the closest. Know the method, not the number."
+        },
+        {
+          "id": "q57", "num": "57", "type": "mc", "points": 1, "topic": "a",
+          "prompt": "The California Current is caused by:",
+          "choices": ["Thermohaline circulation", "Gyre circulation", "Coastal upwelling", "El Niño"],
+          "answer": 1, "answerSource": "corrected",
+          "explanation": "The key said coastal upwelling, but the California Current is the eastern boundary current of the wind-driven North Pacific Gyre. Upwelling happens along it but doesn't cause the current."
+        },
+        {
+          "id": "q58", "num": "58", "type": "mc", "points": 1, "topic": "a",
+          "context": "Gravitational circulation is induced by density and elevation differences between freshwater runoff and salt water.",
+          "figures": [{"page": 13, "imgs": ["p13i1"]}],
+          "prompt": "Which of the following types of circulation mode is this:",
+          "choices": ["Classical", "Reverse", "Discharge", "Storage"],
+          "answer": 0, "answerSource": "key",
+          "explanation": "Fresh water flows seaward at the surface while salt water flows landward along the bottom, with upward mixing between: classical (positive) estuarine circulation."
+        },
+        {
+          "id": "q59", "num": "59", "type": "mc", "points": 1, "topic": "j",
+          "context": "Gravitational circulation is induced by density and elevation differences between freshwater runoff and salt water.",
+          "figures": [{"page": 13, "imgs": ["p13i1"]}],
+          "prompt": "Using Δh = h(ρ₂ − ρ₁)/ρ₁, where ρ₁ (freshwater layer density) = 1,000 kg/m³, ρ₂ (saltwater layer density) = 1,075 kg/m³, and h (depth of equipotential surface at B) = 2 m, calculate Δh.",
+          "choices": ["0.05 m", "0.14 m", "0.15 m", "5 cm"],
+          "answer": 2, "answerSource": "key",
+          "explanation": "Δh = 2 × (1075 − 1000)/1000 = 2 × 0.075 = 0.15 m."
+        },
+        {
+          "id": "q60", "num": "60", "type": "mc", "points": 1, "topic": "i",
+          "prompt": "(Tie-breaker) A 75.0 mL wastewater sample was placed into a 400 mL BOD bottle. The rest of the bottle was filled with aerated dilution water. The initial dissolved oxygen was 5.60 mg/L and after 5 days, the dissolved oxygen was 2.40 mg/L. What is the BOD₅ of the water sample:",
+          "choices": ["0.6 mg/L", "3.20 mg/L", "17.1 mg/L", "22.8 mg/L"],
+          "answer": 2, "answerSource": "key",
+          "explanation": "BOD = (DO initial − DO final) / (sample fraction) = (5.60 − 2.40) / (75/400) = 3.20 / 0.1875 ≈ 17.1 mg/L."
+        },
+        {
+          "id": "q61", "num": "61", "type": "mc", "points": 1, "topic": "b",
+          "prompt": "The reaction N₂ + 3H₂ → 2NH₃ → organic N refers to which nitrogenous phase:",
+          "choices": ["Ammonification", "Nitrification", "Denitrification", "Fixation"],
+          "answer": 3, "answerSource": "key",
+          "explanation": "Converting atmospheric N₂ into ammonia, which is then built into organic nitrogen, is nitrogen fixation."
+        }
+      ]
+    },
+    {
+      "title": "Part II: Coral Reef Macroflora & Fauna (Multiple Choice)",
+      "questions": [
+        {
+          "id": "q62", "num": "62", "type": "mc", "points": 1, "topic": "h",
+          "prompt": "Which does not affect the spatial pattern of gorgonians?",
+          "choices": ["Water depth", "Light levels", "Frequency and severity of disturbances", "Predation by C. gibbosum"],
+          "answer": 3, "answerSource": "key",
+          "explanation": "Gorgonian distribution is shaped by depth, light, water flow and disturbance. Flamingo tongue snails (Cyphoma gibbosum) graze tissue but rarely kill colonies, so they don't shape the spatial pattern."
+        },
+        {
+          "id": "q63", "num": "63", "type": "mc", "points": 1, "topic": "h",
+          "prompt": "What is the primary role of the parrotfish species in coral reefs?",
+          "choices": ["Parrotfish act as important indicators for the health of the coral reef", "Parrotfish keep algae from overgrowing reef-building corals", "Parrotfish filter feed small prey from the water above the reef surface", "Parrotfish help recycle nutrients by breaking down detritus and other organic matter"],
+          "answer": 1, "answerSource": "key",
+          "explanation": "Parrotfish are major herbivores whose grazing keeps algae from smothering corals and clears space for coral larvae to settle."
+        },
+        {
+          "id": "q64", "num": "64", "type": "mc", "points": 1, "topic": "h",
+          "prompt": "Which answer choice is the most true about the long-spined black sea urchin?",
+          "choices": ["The species plays a key role in organizing/structuring subtidal rocky reefs", "The species creates a feedback loop encouraging the growth of disease-causing microbes", "The skeleton of the sea urchin is composed of calcite and a collagen-like substance", "The organism can mutilate its own body"],
+          "answer": 0, "answerSource": "key",
+          "explanation": "Diadema grazing controls algae and so structures reef communities; its 1983 Caribbean die-off led to widespread algal takeover."
+        },
+        {
+          "id": "q65", "num": "65", "type": "mc", "points": 1, "topic": "h",
+          "prompt": "How many larval stages do redbanded coral shrimp have?",
+          "choices": ["3", "5", "7", "9"],
+          "answer": 3, "answerSource": "key",
+          "explanation": "The key gives 9 larval stages for the banded coral shrimp (Stenopus hispidus), which has a long planktonic larval period."
+        },
+        {
+          "id": "q66", "num": "66", "type": "mc", "points": 1, "topic": "g",
+          "prompt": "What is the symbiotic relationship between zooxanthellae and coral?",
+          "choices": ["Parasitism", "Amensalism", "Commensalism", "Mutualism"],
+          "answer": 3, "answerSource": "key",
+          "explanation": "Both partners benefit: zooxanthellae give the coral photosynthetic sugars, and the coral gives them shelter, CO₂ and nutrients."
+        },
+        {
+          "id": "q67", "num": "67", "type": "mc", "points": 1, "topic": "h",
+          "prompt": "Which of the following marine organisms is an umbrella species:",
+          "choices": ["Snapper", "Humphead wrasse", "Moray eel", "Lobster"],
+          "answer": 1, "answerSource": "key",
+          "explanation": "The humphead wrasse needs large areas of healthy reef, so protecting it protects many other reef species, which is what makes an umbrella species."
+        },
+        {
+          "id": "q68", "num": "68", "type": "mc", "points": 1, "topic": "h",
+          "prompt": "What is the life expectancy of crown-of-thorns starfish:",
+          "choices": ["2-3 years", "5-8 years", "10 years", "15 years"],
+          "answer": 1, "answerSource": "key",
+          "explanation": "Crown-of-thorns starfish typically live about 5-8 years in the wild."
+        },
+        {
+          "id": "q69", "num": "69", "type": "mc", "points": 1, "topic": "h",
+          "prompt": "CCA build and cement the carbonate framework of coral reefs as they bind adjacent substrata and provide a calcified tissue barrier against erosion. CCA is:",
+          "choices": ["Carbonate constructive algae", "Crustose calcareous algae", "Corallitic calcareous algae", "Calcite conversion algae"],
+          "answer": 1, "answerSource": "key",
+          "explanation": "CCA stands for crustose coralline (calcareous) algae: red algae that lay down calcium carbonate crusts that cement reefs and cue coral larval settlement."
+        },
+        {
+          "id": "q70", "num": "70", "type": "mc", "points": 1, "topic": "h",
+          "prompt": "The false eye of Chaetodon spp. is located on which bodily region:",
+          "choices": ["Above the nostrils", "Next to the gills", "Above the pelvic fin", "Next to the dorsal fins"],
+          "answer": 3, "answerSource": "key",
+          "explanation": "Many butterflyfish have an eyespot near the rear of the dorsal fin (with the real eye hidden by a dark bar) to confuse predators about which end is the head."
+        },
+        {
+          "id": "q71", "num": "71", "type": "mc", "points": 1, "topic": "h",
+          "prompt": "(Tie-breaker) Baby butterfly fishes are known as:",
+          "choices": ["Fry", "Hake", "Sprag", "Smelt"],
+          "answer": 0, "answerSource": "key",
+          "explanation": "Young fish are called fry. Hake and smelt are kinds of fish, and a sprag is a young cod."
+        },
+        {
+          "id": "q72", "num": "72", "type": "mc", "points": 1, "topic": "h",
+          "prompt": "Which of the following is a keystone species:",
+          "choices": ["Banded coral shrimp", "Grouper", "Long-spined black sea urchin", "Sponge"],
+          "answer": 1, "answerSource": "key",
+          "explanation": "The key picks the grouper, a top predator that regulates reef fish populations. The long-spined sea urchin (Diadema) is also often called a keystone herbivore, so this question is debatable."
+        },
+        {
+          "id": "q73", "num": "73", "type": "mc", "points": 1, "topic": "h",
+          "prompt": "Which of the following marine organisms conducts cooperative hunting with another marine organism:",
+          "choices": ["Snapper", "Humphead wrasse", "Moray eel", "Lobster"],
+          "answer": 2, "answerSource": "key",
+          "explanation": "Groupers signal giant moray eels with head-shakes to hunt together; the eel flushes prey from crevices and the grouper catches prey in open water."
+        },
+        {
+          "id": "q74", "num": "74", "type": "mc", "points": 1, "topic": "e",
+          "prompt": "What is the symbiotic relationship between a sea cucumber and a common pearl fish:",
+          "choices": ["Parasitism", "Amensalism", "Commensalism", "Mutualism"],
+          "answer": 2, "answerSource": "key",
+          "explanation": "The pearlfish shelters inside the sea cucumber's body cavity (entering through the anus) and the sea cucumber is generally unaffected, so it's usually called commensalism."
+        },
+        {
+          "id": "q75", "num": "75", "type": "mc", "points": 1, "topic": "g",
+          "prompt": "What happens to coral polyps when they don't receive enough sunlight:",
+          "choices": ["The bleaching effect of the sun stops and the coral becomes colorful.", "Zooxanthellae leave the coral causing the polyps to turn white.", "Nothing since coral polyps aren't living organisms.", "Fish and other marine organisms rush to bring the coral back to life."],
+          "answer": 1, "answerSource": "key",
+          "explanation": "Without enough light, the zooxanthellae can't photosynthesize and the stressed coral loses them, turning white (bleaching)."
+        },
+        {
+          "id": "q76", "num": "76", "type": "mc", "points": 1, "topic": "h",
+          "prompt": "A fertilized clam egg floats in the sea for about 12 hours until it eventually hatches as a:",
+          "choices": ["Semaphore", "Tridophore", "Trochophore", "Echinophore"],
+          "answer": 2, "answerSource": "key",
+          "explanation": "Giant clams hatch as a ciliated trochophore larva, which then becomes a shelled veliger before settling."
+        },
+        {
+          "id": "q77", "num": "77", "type": "mc", "points": 1, "topic": "h",
+          "prompt": "How many cell division cycles do sea urchins undergo during early embryonic development:",
+          "choices": ["2", "4", "6", "10"],
+          "answer": 3, "answerSource": "key",
+          "explanation": "Sea urchin embryos go through about 10 rapid cleavage divisions to form a hollow blastula of roughly 1000 cells."
+        },
+        {
+          "id": "q78", "num": "78", "type": "mc", "points": 1, "topic": "h",
+          "prompt": "Aristotle's Lantern was once thought to be:",
+          "choices": ["The knotting technique applied by moray eels.", "The glowing chemicals that make up fleshy algae.", "A sea urchin's entire chewing organ.", "A disease exhibited by crown-of-thorns starfish after TCBS exposure."],
+          "answer": 2, "answerSource": "key",
+          "explanation": "Aristotle described the sea urchin's body as lantern-shaped; the name came to refer to its five-toothed chewing apparatus."
+        },
+        {
+          "id": "q79", "num": "79", "type": "mc", "points": 1, "topic": "h",
+          "prompt": "Which marine organism participates in aggregated spawning:",
+          "choices": ["Snapper", "Parrotfish", "Grouper", "All of the above"],
+          "answer": 3, "answerSource": "key",
+          "explanation": "Snappers, parrotfish and groupers all gather in spawning aggregations at particular sites and times."
+        },
+        {
+          "id": "q80", "num": "80", "type": "mc", "points": 1, "topic": "h",
+          "figures": [{"page": 17, "imgs": ["p17i1"]}],
+          "prompt": "Which of the following marine organisms is shown in the image below:",
+          "choices": ["Haemulidae plectorhinchus", "Epinephelus striatus", "Cyphoma gibbosum", "Bolbometopon muricatum"],
+          "answer": 2, "answerSource": "key",
+          "explanation": "The snail with orange spots outlined in black on its mantle is the flamingo tongue, Cyphoma gibbosum."
+        },
+        {
+          "id": "q81", "num": "81", "type": "mc", "points": 1, "topic": "h",
+          "prompt": "A sea cucumber exhibits what type of reproduction:",
+          "choices": ["Sexual", "Asexual", "A and B", "None of the above"],
+          "answer": 2, "answerSource": "key",
+          "explanation": "Most sea cucumbers broadcast spawn, and some species can also reproduce asexually by splitting (transverse fission)."
+        },
+        {
+          "id": "q82", "num": "82", "type": "mc", "points": 1, "topic": "h",
+          "prompt": "(Tie-breaker) The following are possible colors that Gorgonia can exhibit except:",
+          "choices": ["Purple", "Yellow", "Green", "Red"],
+          "answer": 2, "answerSource": "key",
+          "explanation": "Gorgonia sea fans come in purple, yellow and reddish/brown shades, but not green."
+        },
+        {
+          "id": "q83", "num": "83", "type": "mc", "points": 1, "topic": "h",
+          "prompt": "A sponge undergoes all of the following reproductive modes except:",
+          "choices": ["Sexual reproduction", "Spore formation", "Fission", "Fragmentation"],
+          "answer": 1, "answerSource": "key",
+          "explanation": "Sponges reproduce sexually and asexually by budding, fragmentation, fission and gemmules, but they don't form spores."
+        },
+        {
+          "id": "q84", "num": "84", "type": "mc", "points": 1, "topic": "h",
+          "figures": [{"page": 18, "imgs": ["p18i1"]}],
+          "prompt": "What is the conservation status on the following marine organism:",
+          "choices": ["Least concern", "Vulnerable", "Endangered", "Near threatened"],
+          "answer": 0, "answerSource": "key",
+          "explanation": "The pictured fish is a butterflyfish (a speckled butterflyfish, Chaetodon citrinellus); butterflyfish like this are listed as Least Concern by the IUCN."
+        },
+        {
+          "id": "q86", "num": "86", "type": "mc", "points": 1, "topic": "h",
+          "prompt": "Sea urchin micromeres form at what relative pole:",
+          "choices": ["Oral", "Aboral", "Vegetal", "Animal"],
+          "answer": 2, "answerSource": "key",
+          "explanation": "At the 16-cell stage, unequal division at the vegetal pole produces four small micromeres, which later form the larval skeleton."
+        }
+      ]
+    },
+    {
+      "title": "Part II: Coral Reef Macroflora & Fauna (Short Answer)",
+      "questions": [
+        {
+          "id": "q87", "num": "87", "type": "short", "points": 1, "topic": "h",
+          "figures": [{"page": 19, "imgs": ["p19i1"]}],
+          "prompt": "Figure A: Identify this organism by its common name.",
+          "accept": ["red pencil urchin", "slate pencil urchin", "pencil urchin", "red slate pencil urchin"],
+          "answerSource": "key",
+          "explanation": "The thick, blunt red spines mark the red (slate) pencil urchin."
+        },
+        {
+          "id": "q88", "num": "88", "type": "short", "points": 0.5, "topic": "h",
+          "figures": [{"page": 19, "imgs": ["p19i1"]}],
+          "prompt": "Figure A: Identify this organism by its scientific name.",
+          "accept": ["Heterocentrotus mamillatus", "Heterocentrotus mammillatus", "Heterocentrotus"],
+          "answerSource": "key",
+          "explanation": "The red pencil urchin is Heterocentrotus mamillatus."
+        },
+        {
+          "id": "q89", "num": "89", "type": "short", "points": 1, "topic": "h",
+          "figures": [{"page": 19, "imgs": ["p19i1"]}],
+          "prompt": "Figure A: Name the correct family classification of this organism.",
+          "accept": ["Echinometridae"],
+          "answerSource": "key",
+          "explanation": "Pencil urchins of genus Heterocentrotus belong to the family Echinometridae."
+        },
+        {
+          "id": "q90", "num": "90", "type": "free", "points": 2, "topic": "h",
+          "figures": [{"page": 19, "imgs": ["p19i1"]}],
+          "prompt": "Figure A: What environment does this organism live in and what depth are they usually found in?",
+          "rubric": [
+            {"text": "Reef-associated", "pts": 0.5},
+            {"text": "Tropical waters", "pts": 0.5},
+            {"text": "Depth range about 0-25 m (or 8-25 m)", "pts": 1}
+          ],
+          "modelAnswer": "It lives on tropical coral reefs, usually at depths of about 0-25 m.",
+          "answerSource": "key",
+          "explanation": "Red pencil urchins wedge into crevices on shallow Indo-Pacific reefs, mostly in the top 25 m."
+        },
+        {
+          "id": "q91", "num": "91", "type": "free", "points": 1, "topic": "h",
+          "figures": [{"page": 19, "imgs": ["p19i1"]}],
+          "prompt": "Figure A: State in one sentence the mating behavior of this organism.",
+          "rubric": [{"text": "Separate sexes that spawn, with external fertilization", "pts": 1}],
+          "modelAnswer": "Pencil urchins have separate sexes (gonochoric) and spawn eggs and sperm into the water, where fertilization is external.",
+          "answerSource": "key",
+          "explanation": "Like most sea urchins, they are broadcast spawners with no mating contact or parental care."
+        },
+        {
+          "id": "q92", "num": "92", "type": "short", "points": 1, "topic": "h",
+          "figures": [{"page": 20, "imgs": ["p20i1"]}],
+          "prompt": "Figure B: Identify this organism by its common name.",
+          "accept": ["butterflyfish", "butterfly fish", "raccoon butterflyfish", "raccoon butterfly fish"],
+          "answerSource": "key",
+          "explanation": "The yellow fish with a black mask and white bar behind it is the raccoon butterflyfish."
+        },
+        {
+          "id": "q93", "num": "93", "type": "short", "points": 0.5, "topic": "h",
+          "figures": [{"page": 20, "imgs": ["p20i1"]}],
+          "prompt": "Figure B: Identify the organism by its scientific name.",
+          "accept": ["Chaetodon lunula", "Chaetodon"],
+          "answerSource": "key",
+          "explanation": "The raccoon butterflyfish is Chaetodon lunula (the key gave half credit for the genus Chaetodon alone)."
+        },
+        {
+          "id": "q94", "num": "94", "type": "free", "points": 3, "topic": "h",
+          "figures": [{"page": 20, "imgs": ["p20i1"]}],
+          "prompt": "Figure B: Explain why this organism is important to coral reefs.",
+          "rubric": [
+            {"text": "Butterflyfish are (obligate) corallivores that eat live coral tissue", "pts": 1},
+            {"text": "Their food and energy needs are tied to the existence and health of live coral", "pts": 1},
+            {"text": "So they are important indicator species of coral reef health", "pts": 1}
+          ],
+          "modelAnswer": "Many butterflyfish are obligate corallivores that depend on live coral tissue for food, so their numbers track the amount and health of live coral. That makes them important indicator species: a drop in butterflyfish signals declining coral.",
+          "answerSource": "key",
+          "explanation": "Reef Check counts butterflyfish because their abundance reflects coral condition (and aquarium collecting)."
+        },
+        {
+          "id": "q96", "num": "96", "type": "free", "points": 2, "topic": "h",
+          "figures": [{"page": 20, "imgs": ["p20i1"]}],
+          "prompt": "Figure B: What type of reproductive strategy does this organism utilize?",
+          "rubric": [
+            {"text": "Broadcast spawners (no parental care)", "pts": 1},
+            {"text": "Spawn at dusk, in evenings around new and full moon", "pts": 1}
+          ],
+          "modelAnswer": "Butterflyfish form pair bonds and are broadcast spawners with no parental care; they spawn at dusk in the evenings around the new and full moons.",
+          "answerSource": "key",
+          "explanation": "Pairs rise into the water column at dusk and release eggs and sperm; the eggs drift as plankton."
+        },
+        {
+          "id": "q97", "num": "97", "type": "short", "points": 1, "topic": "h",
+          "figures": [{"page": 21, "imgs": ["p21i1"]}],
+          "prompt": "Figure C: Identify Figure C by its common name.",
+          "accept": ["bumphead parrotfish", "green humphead parrotfish", "humphead parrotfish", "bumphead parrot fish"],
+          "answerSource": "key",
+          "explanation": "The huge green parrotfish with a bulbous forehead is the bumphead parrotfish."
+        },
+        {
+          "id": "q98", "num": "98", "type": "short", "points": 0.5, "topic": "h",
+          "figures": [{"page": 21, "imgs": ["p21i1"]}],
+          "prompt": "Figure C: Identify Figure C by its scientific name.",
+          "accept": ["Bolbometopon muricatum", "Bolbometopon"],
+          "answerSource": "key",
+          "explanation": "The bumphead parrotfish is Bolbometopon muricatum, the largest parrotfish."
+        },
+        {
+          "id": "q99", "num": "99", "type": "short", "points": 1, "topic": "h",
+          "figures": [{"page": 21, "imgs": ["p21i1"]}],
+          "prompt": "Figure C: Identify Figure C by the region it's found in.",
+          "accept": ["Indo-Pacific", "Indo Pacific", "Indo-Pacific region", "Indian and Pacific Oceans"],
+          "answerSource": "key",
+          "explanation": "Bumphead parrotfish live on reefs across the Indo-Pacific, from the Red Sea to Samoa."
+        },
+        {
+          "id": "q100", "num": "100", "type": "free", "points": 2, "topic": "h",
+          "figures": [{"page": 21, "imgs": ["p21i1"]}],
+          "prompt": "Figure C: Describe how bumphead males establish dominance and access to preferred territory that is then used to advertise to females that they are available for mating.",
+          "rubric": [
+            {"text": "Males head-butt each other violently (ramming with their foreheads)", "pts": 1},
+            {"text": "The winner holds/hovers over a particular spot in the water column to await females", "pts": 1}
+          ],
+          "modelAnswer": "Males ram each other head-first with their bony foreheads; the male that wins hovers over a particular spot, holding his place in the water column while he waits for females.",
+          "answerSource": "key",
+          "explanation": "Bumphead parrotfish are the only fish known to head-butt in contests, which is one use of their forehead hump."
+        },
+        {
+          "id": "q101", "num": "101", "type": "free", "points": 2, "topic": "g",
+          "figures": [{"page": 21, "imgs": ["p21i1"]}],
+          "prompt": "Figure C: Describe how they significantly contribute to coral reef bioerosion.",
+          "rubric": [{"text": "By consumption: they bite off and eat structural reef carbonate (each adult ingests over five tons per year), grinding it into sand", "pts": 2}],
+          "modelAnswer": "They bite off and eat chunks of coral and reef rock to get at the algae and coral tissue, grinding the carbonate and excreting it as sand. Each adult ingests over five tons of structural reef carbonate per year.",
+          "answerSource": "key",
+          "explanation": "Bioerosion is the breakdown of reef framework by organisms; bumpheads are among the largest single contributors."
+        },
+        {
+          "id": "q102", "num": "102", "type": "free", "points": 2, "topic": "g",
+          "prompt": "Describe how coral reef bioerosion affects humans in a good and bad way: Provide one good way (1 pt) and one bad way (1 pt).",
+          "rubric": [
+            {"text": "Good: e.g., provides jobs and recreation for local communities (the eroded carbonate becomes sand for beaches and tourism)", "pts": 1},
+            {"text": "Bad: e.g., loss of reef structure reduces reefs as a medicine cabinet (sources of treatments for cancers, infections, viruses), or reduces coastal protection and fisheries", "pts": 1}
+          ],
+          "modelAnswer": "Good: bioerosion produces sand that builds beaches and islands, supporting jobs, tourism and recreation for local communities. Bad: breaking down the reef framework destroys habitat that provides fisheries, coastal protection and natural compounds used to develop medicines for cancers, bacterial infections and viruses.",
+          "answerSource": "key",
+          "explanation": "Moderate bioerosion recycles carbonate into sand, but when it outpaces reef growth the reef and the benefits it gives people shrink."
+        },
+        {
+          "id": "q103", "num": "103", "type": "short", "points": 1, "topic": "h",
+          "figures": [{"page": 22, "imgs": ["p22i1"]}],
+          "prompt": "Figure D: Identify Figure D by its common name.",
+          "accept": ["moray eel", "moray", "giant moray", "green moray"],
+          "answerSource": "key",
+          "explanation": "The long-bodied fish gaping from a crevice with sharp teeth is a moray eel."
+        },
+        {
+          "id": "q104", "num": "104", "type": "short", "points": 0.5, "topic": "h",
+          "figures": [{"page": 22, "imgs": ["p22i1"]}],
+          "prompt": "Figure D: Identify Figure D by its scientific name.",
+          "accept": ["Muraenidae", "Gymnothorax", "Gymnothorax javanicus"],
+          "answerSource": "key",
+          "explanation": "The key accepts the moray eel family name, Muraenidae."
+        },
+        {
+          "id": "q105", "num": "105", "type": "free", "points": 3, "topic": "e",
+          "figures": [{"page": 22, "imgs": ["p22i1"]}],
+          "prompt": "Figure D: Explain why it won't eat the shrimps that come inside of its mouth to eat the parasites living in its mouth. Are the shrimps and that organism communicating in any way? If so, describe how. What type of symbiotic relationship does this suggest?",
+          "rubric": [
+            {"text": "The eel's mouth acts as a cleaning station; the shrimp remove parasites, so the eel benefits from not eating them", "pts": 1},
+            {"text": "Yes, they communicate: the shrimp signal (perform a dance) to show they are available to clean", "pts": 1},
+            {"text": "Mutualism", "pts": 1}
+          ],
+          "modelAnswer": "The eel's mouth works as a cleaning station: the shrimp eat parasites and dead tissue, which benefits the eel, so it doesn't eat them. They do communicate: the cleaner shrimp perform a dance-like signal to show they're ready to clean, and the eel opens its mouth and stays still. This is mutualism, since the shrimp get food and the eel gets cleaned.",
+          "answerSource": "key",
+          "explanation": "Cleaning symbioses depend on signals that switch off the client's feeding response; both partners benefit."
+        },
+        {
+          "id": "q106", "num": "106", "type": "free", "points": 4, "topic": "h",
+          "figures": [{"page": 23, "imgs": ["p23i1"]}],
+          "prompt": "What is the performed technique (Figure E) called? Describe its purpose and summarize the general process using Figure E.",
+          "rubric": [
+            {"text": "Knotting", "pts": 1},
+            {"text": "Purpose: to tear apart prey too large to swallow, using rotational feeding/leverage (spinning on its long axis)", "pts": 1},
+            {"text": "Process: the eel loops its tail under its body and passes it back through the first loop, forming a knot that it tightens", "pts": 1},
+            {"text": "The eel then draws its head back through the loops, so the prey is torn, decapitated or swallowed", "pts": 1}
+          ],
+          "modelAnswer": "It's called knotting. Moray eels use it to tear chunks off prey that is too big to swallow whole, along with spinning around their long axis. The eel bites the prey, moves its tail backward under the middle of its body, then passes the tail back up through that first loop to form a second loop. It tightens the knot against the prey and pulls its head backward through the loops, ripping the prey apart (or pulling it off) so it can be swallowed.",
+          "answerSource": "key",
+          "explanation": "Morays can't cut food with their jaws, so they use the knot as leverage to pull pieces off large prey."
+        },
+        {
+          "id": "q107", "num": "107", "type": "short", "points": 1, "topic": "h",
+          "prompt": "Identify what jaws moray eels use to actively capture and restrain prey.",
+          "accept": ["pharyngeal jaws", "pharyngeal jaw", "pharyngeal"],
+          "answerSource": "key",
+          "explanation": "Morays have a second set of pharyngeal jaws that shoot forward from the throat to grab prey and pull it into the esophagus."
+        }
+      ]
+    },
+    {
+      "title": "Part III: True/False",
+      "questions": [
+        {
+          "id": "q108", "num": "108", "type": "mc", "points": 1, "topic": "a",
+          "prompt": "True or false: Photosynthesis is possible in the dysphotic zone.",
+          "choices": ["True", "False"],
+          "answer": 1, "answerSource": "key",
+          "explanation": "The dysphotic (twilight) zone gets some light, but not enough for net photosynthesis; that happens only in the euphotic zone above it."
+        },
+        {
+          "id": "q109", "num": "109", "type": "mc", "points": 1, "topic": "a",
+          "prompt": "True or false: Estuaries are generally considered ecotones.",
+          "choices": ["True", "False"],
+          "answer": 0, "answerSource": "key",
+          "explanation": "An ecotone is a transition zone between two ecosystems; estuaries are the transition between rivers and the sea."
+        },
+        {
+          "id": "q110", "num": "110", "type": "mc", "points": 1, "topic": "a",
+          "prompt": "True or false: Estuary systems with long residence times can export more nutrients to the coastal systems compared to systems with short residence times.",
+          "choices": ["True", "False"],
+          "answer": 1, "answerSource": "key",
+          "explanation": "With a long residence time, more nutrients are taken up, buried or denitrified within the estuary, so less is exported to the coast."
+        },
+        {
+          "id": "q111", "num": "111", "type": "mc", "points": 1, "topic": "a",
+          "prompt": "True or false: High oxygen demand and anoxia in estuary systems can be associated with natural processes.",
+          "choices": ["True", "False"],
+          "answer": 0, "answerSource": "key",
+          "explanation": "Natural stratification, decay of organic matter from marshes, and poor flushing can cause hypoxia even without pollution."
+        },
+        {
+          "id": "q112", "num": "112", "type": "mc", "points": 1, "topic": "a",
+          "prompt": "True or false: Mudflats are home to a wide range of organisms that tolerate changing conditions induced by tidal movements.",
+          "choices": ["True", "False"],
+          "answer": 0, "answerSource": "key",
+          "explanation": "Mudflat worms, clams, snails and crustaceans tolerate regular exposure, salinity changes and temperature swings with the tides."
+        },
+        {
+          "id": "q113", "num": "113", "type": "mc", "points": 1, "topic": "a",
+          "prompt": "True or false: Mangroves can act as either a source or a sink of organic matter.",
+          "choices": ["True", "False"],
+          "answer": 0, "answerSource": "key",
+          "explanation": "Mangroves export leaf litter and dissolved organic matter to nearby waters but also trap and bury carbon in their sediments."
+        },
+        {
+          "id": "q114", "num": "114", "type": "mc", "points": 1, "topic": "f",
+          "prompt": "True or false: Tropical cyclones and floods can lead to significant nutrient loading (increase in nutrients) for estuaries.",
+          "choices": ["True", "False"],
+          "answer": 0, "answerSource": "key",
+          "explanation": "Storm runoff washes large amounts of nutrients and sediment from the watershed into estuaries, often triggering blooms."
+        },
+        {
+          "id": "q115", "num": "115", "type": "mc", "points": 1, "topic": "f",
+          "prompt": "True or false: Conversion of natural forested lands does not affect water quality of adjacent estuaries.",
+          "choices": ["True", "False"],
+          "answer": 1, "answerSource": "key",
+          "explanation": "Clearing forests increases runoff, erosion, sediment and nutrient loads, which degrades estuary water quality."
+        },
+        {
+          "id": "q116", "num": "116", "type": "mc", "points": 1, "topic": "f",
+          "prompt": "True or false: The San Francisco Bay has large-scale eutrophic/hypoxic conditions due to significant annual nitrogen loads.",
+          "choices": ["True", "False"],
+          "answer": 1, "answerSource": "key",
+          "explanation": "Despite heavy nutrient loads, San Francisco Bay has historically resisted eutrophication because high turbidity limits light, clams graze phytoplankton and strong tides mix the water."
+        },
+        {
+          "id": "q117", "num": "117", "type": "mc", "points": 1, "topic": "f",
+          "prompt": "True or false: High levels of PCBs in the San Francisco Bay has led to high levels of PCBs in avian eggs.",
+          "choices": ["True", "False"],
+          "answer": 0, "answerSource": "key",
+          "explanation": "PCBs biomagnify up the food web, and elevated levels have been measured in the eggs of Bay birds such as terns and cormorants."
+        },
+        {
+          "id": "q118", "num": "118", "type": "mc", "points": 1, "topic": "h",
+          "prompt": "True or false: C. gibbosum is a generalist browser.",
+          "choices": ["True", "False"],
+          "answer": 0, "answerSource": "key",
+          "explanation": "The flamingo tongue snail feeds on many different gorgonian species, grazing tissue as it moves, so it's a generalist browser."
+        },
+        {
+          "id": "q119", "num": "119", "type": "mc", "points": 1, "topic": "d",
+          "prompt": "True or false: Raw sewage water contains 20 mg/L phosphate, and a secondary sewage treatment plant removed 22% of the phosphate. A secondary treatment plant would provide potable water given that 0.5 mg/L is the maximum phosphate concentration allowable in potable water.",
+          "choices": ["True", "False"],
+          "answer": 1, "answerSource": "key",
+          "explanation": "Removing 22% leaves 20 × 0.78 = 15.6 mg/L, far above the 0.5 mg/L limit."
+        }
+      ]
+    },
+    {
+      "title": "Part IV: Free Response",
+      "questions": [
+        {
+          "id": "q120", "num": "120", "type": "free", "points": 4, "topic": "i",
+          "prompt": "What is the Secchi Disk used for? Explain how the Secchi Disk is used and what its measurement means.",
+          "rubric": [
+            {"text": "Used to measure water clarity / turbidity", "pts": 1},
+            {"text": "What it is: a black-and-white disk lowered into the water until it can no longer be seen", "pts": 1},
+            {"text": "The depth where it disappears (Secchi depth) reflects turbidity from algae and suspended particles", "pts": 1},
+            {"text": "Interpretation: a deeper Secchi depth means clearer, less turbid water (and lower productivity)", "pts": 1}
+          ],
+          "modelAnswer": "A Secchi disk measures water clarity (transparency/turbidity). It is an 8-inch disk with alternating black and white quadrants that is lowered on a line until it just disappears from view; that depth is the Secchi depth. Algae and suspended particles make the water cloudier, so the disk disappears sooner. A greater Secchi depth means clearer, less turbid water, usually with lower productivity.",
+          "answerSource": "key",
+          "explanation": "Note: the key's wording that 'the lower the Secchi depth, the more transparent the water' should be read as 'the deeper the disk can be seen'; a shallow Secchi depth means turbid water."
+        },
+        {
+          "id": "q121", "num": "121", "type": "free", "points": 2, "topic": "g",
+          "prompt": "The accumulation and deposition of what creates coral reefs? What natural phenomenon is affecting the corals' ability to create these skeletons?",
+          "rubric": [
+            {"text": "Calcium carbonate (limestone / aragonite)", "pts": 1},
+            {"text": "Ocean acidification", "pts": 1}
+          ],
+          "modelAnswer": "Coral reefs are built from calcium carbonate (limestone) skeletons. Ocean acidification lowers carbonate ion availability and makes it harder for corals to build them.",
+          "answerSource": "key",
+          "explanation": "As seawater absorbs CO₂, pH and carbonate ion concentration fall, lowering the aragonite saturation state that coral calcification depends on."
+        },
+        {
+          "id": "q122", "num": "122", "type": "free", "points": 3, "topic": "d",
+          "prompt": "Describe the purpose of dissolved air flotation (DAF) and how it works.",
+          "rubric": [
+            {"text": "Purpose: water/wastewater treatment (industrial and municipal)", "pts": 0.5},
+            {"text": "Used when suspended particles (light floc, algae, oils) don't settle easily by sedimentation", "pts": 1.5},
+            {"text": "How: air dissolved under pressure is released as fine bubbles that attach to floc and float it to the surface, where it is skimmed off", "pts": 1}
+          ],
+          "modelAnswer": "DAF is a clarification step in industrial and municipal water and wastewater treatment, used when suspended particles such as algae, oils or light floc don't settle well. Water saturated with air under pressure is released into the tank, forming tiny bubbles that stick to the floc and float it to the surface, where it is skimmed off. It's especially useful for water with algae blooms, low turbidity and high color.",
+          "answerSource": "key",
+          "explanation": "Instead of waiting for particles to sink, DAF makes them rise, which works better for low-density particles."
+        },
+        {
+          "id": "q123", "num": "123", "type": "free", "points": 3, "topic": "j",
+          "prompt": "The osmotic pressure of sea water is approximately 18 atm at 15 °C. What is the approximate concentration of salt in sea water (assuming that NaCl has a van't Hoff factor of 2)? Use R = 0.082 L·atm/(mol·K). Provide the equation you used and the final answer with the correct significant figures.",
+          "rubric": [
+            {"text": "Equation: π = icRT", "pts": 1},
+            {"text": "Answer: c ≈ 0.38 M", "pts": 1.5},
+            {"text": "Correct sig figs (2)", "pts": 0.5}
+          ],
+          "modelAnswer": "π = icRT, so c = π/(iRT) = 18 / (2 × 0.082 × 288) = 0.38 M.",
+          "answerSource": "key",
+          "explanation": "Convert 15 °C to 288 K. With i = 2 for NaCl, c = 18 / 47.2 ≈ 0.38 mol/L, given to two sig figs because 18 atm has two."
+        },
+        {
+          "id": "q124", "num": "124", "type": "free", "points": 5, "topic": "g",
+          "prompt": "List five major threats to coral reefs.",
+          "rubric": [
+            {"text": "Threat 1, e.g., elevated ocean temperatures from climate change (bleaching)", "pts": 1},
+            {"text": "Threat 2, e.g., rising CO₂ / ocean acidification", "pts": 1},
+            {"text": "Threat 3, e.g., land-based pollution (sediment, nutrients, pathogens, plastics)", "pts": 1},
+            {"text": "Threat 4, e.g., overfishing or destructive fishing", "pts": 1},
+            {"text": "Threat 5, e.g., physical damage (anchors, dredging, coastal development/reclamation), coral harvesting or offshore drilling", "pts": 1}
+          ],
+          "modelAnswer": "1. Rising ocean temperatures causing bleaching. 2. Ocean acidification from rising CO₂. 3. Pollution from land: sediment, nutrients and pathogens. 4. Overfishing. 5. Physical destruction from dredging, coastal development, anchors and coral harvesting.",
+          "answerSource": "key",
+          "explanation": "Reefs face global threats (warming, acidification) and local ones (pollution, overfishing, physical damage); any five distinct threats earn full credit."
+        },
+        {
+          "id": "q125", "num": "125", "type": "free", "points": 5, "topic": "b",
+          "prompt": "(Tie-breaker) What beneficial role do viruses play in marine biomes?",
+          "rubric": [
+            {"text": "Viruses lyse (kill) phytoplankton and bacteria, about 30% of phytoplankton daily in coastal ecosystems", "pts": 2},
+            {"text": "Lysis releases large amounts of dissolved organic matter into the water", "pts": 1},
+            {"text": "This organic matter feeds bacteria and archaea, recycling carbon and nutrients and keeping them in surface waters (the viral shunt)", "pts": 2}
+          ],
+          "modelAnswer": "Marine viruses lyse about 30% of phytoplankton every day in coastal waters. Bursting the cells releases large amounts of dissolved organic matter, which supports large populations of respiring bacteria and archaea that return the carbon and nutrients to the environment. This viral shunt recycles nutrients and keeps them available in surface waters.",
+          "answerSource": "key",
+          "explanation": "By diverting organic matter away from grazers and into microbes, viruses speed up nutrient recycling in the upper ocean."
+        },
+        {
+          "id": "q126", "num": "126", "type": "free", "points": 3, "topic": "b",
+          "context": "(Tie-breaker) Photosynthetic organisms in the ocean require nitrogen and phosphorus in order to carry out photosynthesis. While the lack of either nitrogen or phosphorus can limit rates of photosynthesis, some regional areas have high concentrations of both. However, primary producers still do not reach maximum primary production, suggesting that some other factor is limiting primary production. (Fe = iron, NO₃⁻ = nitrate, PO₄³⁻ = phosphate)",
+          "prompt": "Come up with a hypothesis for what may be limiting the primary production (use the description).",
+          "rubric": [
+            {"text": "The hypothesis is logical and testable", "pts": 1},
+            {"text": "Identifies iron as the limiting factor", "pts": 2}
+          ],
+          "modelAnswer": "If iron is the limiting nutrient in these high-nitrate, high-phosphate waters, then adding iron will increase phytoplankton growth and primary production.",
+          "answerSource": "key",
+          "explanation": "These are high-nutrient, low-chlorophyll (HNLC) regions, such as the Southern Ocean, where iron limits phytoplankton growth."
+        },
+        {
+          "id": "q127", "num": "127", "type": "free", "points": 2, "topic": "b",
+          "context": "Photosynthetic organisms in the ocean require nitrogen and phosphorus, but in some areas with high concentrations of both, primary producers still don't reach maximum production.",
+          "prompt": "Explain in one sentence why the limiting factor you chose for the hypothesis makes sense.",
+          "rubric": [
+            {"text": "Reasoning is logical for the hypothesis", "pts": 1},
+            {"text": "Iron is required for enzymes critical for photosynthesis and nitrogen uptake", "pts": 1}
+          ],
+          "modelAnswer": "Iron is needed for the enzymes and electron-transport proteins critical for photosynthesis and for taking up and using nitrogen, so without it phytoplankton can't use the available nutrients.",
+          "answerSource": "key",
+          "explanation": "Iron is part of cytochromes, ferredoxin and nitrate reductase, and it is scarce in open-ocean water far from dust sources."
+        },
+        {
+          "id": "q128", "num": "128", "type": "free", "points": 6, "topic": "b",
+          "context": "The experiment that was carried out included taking samples of seawater with photosynthetic phytoplankton and adding small amounts of iron (0, 1, 5 or 10 nM). Daily measurements were taken of (a) chlorophyll, (b) nitrate and (c) phosphate.",
+          "figures": [{"page": 27, "imgs": ["p27i1"]}],
+          "prompt": "Explain in one to three sentences what conclusions you can draw from the results/graph.",
+          "rubric": [
+            {"text": "Adding iron increased photosynthesis/phytoplankton growth (chlorophyll rose, especially at higher iron)", "pts": 2},
+            {"text": "More iron led to higher uptake of nitrogen and phosphorus (nitrate and phosphate dropped)", "pts": 2},
+            {"text": "Conclusion: iron limits primary production in these waters", "pts": 2}
+          ],
+          "modelAnswer": "Adding iron raised chlorophyll, showing that photosynthesis and phytoplankton growth increased, and nitrate and phosphate fell as the larger phytoplankton population took them up, while the no-iron control barely changed. This supports the hypothesis that iron limits primary production in these waters.",
+          "answerSource": "key",
+          "explanation": "The no-iron control shows almost no change, so the differences in the treated samples can be attributed to iron."
+        },
+        {
+          "id": "q129", "num": "129", "type": "free", "points": 3, "topic": "f",
+          "prompt": "Name three different types of potent toxins/poisoning that marine species can produce which can cause gastrointestinal and neurological illnesses in humans.",
+          "rubric": [
+            {"text": "One of: paralytic shellfish poisoning (PSP), diarrhetic shellfish poisoning (DSP), amnesic shellfish poisoning (ASP), ciguatera fish poisoning (CFP), neurotoxic shellfish poisoning (NSP), cyanobacterial toxin poisoning, estuarine associated syndrome", "pts": 1},
+            {"text": "A second, different one from that list", "pts": 1},
+            {"text": "A third, different one from that list", "pts": 1}
+          ],
+          "modelAnswer": "Paralytic shellfish poisoning (PSP), amnesic shellfish poisoning (ASP) and ciguatera fish poisoning (CFP).",
+          "answerSource": "key",
+          "explanation": "These illnesses come from algal toxins (saxitoxin, domoic acid, ciguatoxin, brevetoxin, okadaic acid) that build up in shellfish and fish."
+        },
+        {
+          "id": "q130", "num": "130", "type": "numeric", "points": 2, "topic": "e",
+          "prompt": "Non-native species are often introduced to estuaries in the ballast water of ships. When ships are empty, they take in water to help keep them balanced. When cargo is loaded onto the ships, they release the ballast water. In addition to water, aquatic organisms are sucked into the ships' ballast tanks. One of these organisms are zebra mussels. In regards to population dynamics, let's say that the number of zebra mussels in a river grows at an exponential growth rate of 450% per year. How long will it take the population to double? Round your final answer to two significant figures.\n(The printed question left out what to calculate; the key's answer is the doubling time.)",
+          "value": 0.46, "tol": 0.01, "unit": "years",
+          "answerSource": "key",
+          "explanation": "The key uses P(t) = P₀ × 4.5ᵗ and sets P = 2P₀: t = ln 2 / ln 4.5 = 0.693 / 1.504 ≈ 0.46 years. (Strictly, growing by 450% means a factor of 5.5, which would give 0.41 years.)"
+        },
+        {
+          "id": "q131", "num": "131", "type": "free", "points": 2, "topic": "f",
+          "prompt": "Give two forever chemicals that bring environmental concerns to marine and human life.",
+          "rubric": [
+            {"text": "One fluorinated chemical (PFAS): PFOS, PFOA, PFNA, PFBS, PFHxA, GenX, etc.", "pts": 1},
+            {"text": "A second, different one", "pts": 1}
+          ],
+          "modelAnswer": "Perfluorooctanesulfonic acid (PFOS) and perfluorooctanoic acid (PFOA).",
+          "answerSource": "key",
+          "explanation": "PFAS are called forever chemicals because their carbon-fluorine bonds resist breakdown, so they persist and bioaccumulate."
+        }
+      ]
+    }
+  ]
+}

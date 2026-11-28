@@ -1,0 +1,2864 @@
+{
+ "id": "wqkey21b",
+ "title": "MIT Invitational 2021",
+ "tournament": "MIT Invitational",
+ "year": 2021,
+ "division": "C",
+ "timeLimit": 50,
+ "officialKey": true,
+ "notes": "Answers come from the Scilympiad answer key for the MIT Invitational (January 22, 2021). Five key answers were corrected: #1 (Jaccard's index from the table is 0.500, not 0.625), #2 (standard definitions of the Morisita and Renkonen indices), #24 (the deep scattering layer was found with sonar in WWII), #114 (brine is over 50 ppt, not 50 ppm) and #116 (ammonia is NH₃). Multi-blank items #40 and #95 were split into one question per blank.",
+ "skipped": [],
+ "sections": [
+  {
+   "title": "Ecology, Food Webs and Water Treatment",
+   "questions": [
+    {
+     "id": "q1",
+     "num": "1",
+     "type": "free",
+     "points": 5,
+     "topic": "e",
+     "prompt": "Calculate Jaccard's Index for coral reef ecosystems A and B to three decimal places. Show all of your work. Explain what the value represents and how a scientist can use the data in their research of these two locations.",
+     "context": "Species (number present)\nLocation | Banded Coral Shrimp | Pencil Urchin | Humphead Wrasse | Triton | Gorgonia | Sponge | Flamingo Tongue Snail | Nassau Grouper\nA | 340 | 98 | 69 | 839 | 0 | 121 | 0 | 0\nB | 290 | 257 | 0 | 31 | 721 | 211 | 86 | 594",
+     "figures": [
+      {
+       "page": 1,
+       "imgs": [
+        "p1i1"
+       ]
+      }
+     ],
+     "answerSource": "corrected",
+     "explanation": "Count presence/absence only: banded coral shrimp, pencil urchin, triton and sponge are at both sites, the humphead wrasse is only at A, and Gorgonia, flamingo tongue snail and Nassau grouper are only at B. The key printed 1/(1+3+5) = 0.625, which doesn't match the table (and 1/9 isn't 0.625), so the answer was corrected to 4/8 = 0.500.",
+     "rubric": [
+      {
+       "text": "Sets up Jaccard's index: species shared ÷ (shared + only in A + only in B)",
+       "pts": 1
+      },
+      {
+       "text": "Plugs in the right counts: 4 shared (shrimp, urchin, triton, sponge), 1 only in A (humphead wrasse), 3 only in B (Gorgonia, flamingo tongue, Nassau grouper)",
+       "pts": 1
+      },
+      {
+       "text": "Final answer to three decimals: 4/8 = 0.500",
+       "pts": 1
+      },
+      {
+       "text": "Explains it measures how similar the two communities' species lists are (0 = nothing shared, 1 = identical)",
+       "pts": 1
+      },
+      {
+       "text": "Gives a valid use, e.g. comparing reefs over time or before/after a disturbance, or choosing sites to protect",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "J = c/(a+b+c) = 4/(4+1+3) = 4/8 = 0.500. The two reefs share half of all the species found at either site. Jaccard's index only uses presence/absence and ranges from 0 (no shared species) to 1 (identical species lists), so a scientist can use it to compare how similar the communities are, track change at a reef over time, or judge whether a disturbed reef still resembles a healthy reference reef."
+    },
+    {
+     "id": "q2",
+     "num": "2",
+     "type": "free",
+     "points": 2,
+     "topic": "e",
+     "prompt": "Explain how each of these ecological computations can be used by a scientist to understand similarities between ecosystems:\na. Morisita's Overlap Index\nb. Renkonen Index",
+     "answerSource": "corrected",
+     "explanation": "Both are abundance-based similarity indices, unlike Jaccard's which uses presence/absence. The key's short answers (Morisita 'measures dispersion diversity within a population', Renkonen 'shows dissimilarity between two locations') mix up Morisita's overlap index with Morisita's dispersion index, so the rubric was rewritten with the standard definitions.",
+     "rubric": [
+      {
+       "text": "Morisita's overlap index: compares the relative abundances of species in two communities; 0 = no overlap, about 1 = the same species in the same proportions",
+       "pts": 1
+      },
+      {
+       "text": "Renkonen index (percent similarity): adds up, for each species, the smaller of its two percentage abundances to give how similar (or, from 100% minus it, how different) two sites are",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "a. Morisita's overlap index uses how many individuals of each species are present (not just presence/absence) to measure how much two communities overlap, from 0 (no shared species) to about 1 (identical composition), and it is not strongly biased by sample size. b. The Renkonen index, or percentage similarity, sums the minimum percentage of each species across the two sites; 100% means identical relative abundances, and 100% minus the index gives their dissimilarity."
+    },
+    {
+     "id": "q3",
+     "num": "3",
+     "type": "numeric",
+     "points": 1,
+     "topic": "e",
+     "prompt": "If phytoplankton receive 456000 J of energy from the sun, how much energy would the Great White Shark receive, in kJ?",
+     "context": "Food chain (every organism in the ecosystem): Phytoplankton → Zooplankton → Shrimp → Squid → Tuna → Great White Shark",
+     "figures": [
+      {
+       "page": 1,
+       "box": [
+        0.03,
+        0.735,
+        0.56,
+        0.787
+       ]
+      }
+     ],
+     "answerSource": "key",
+     "explanation": "Using the 10% rule, five transfers separate phytoplankton from the shark: 456,000 J × 0.1⁵ = 4.56 J = 0.00456 kJ.",
+     "value": 0.00456,
+     "tol": 0.0001,
+     "unit": "kJ"
+    },
+    {
+     "id": "q4",
+     "num": "4",
+     "type": "short",
+     "points": 1,
+     "topic": "e",
+     "prompt": "Which organism would be considered the primary producer?",
+     "context": "Food chain (every organism in the ecosystem): Phytoplankton → Zooplankton → Shrimp → Squid → Tuna → Great White Shark",
+     "figures": [
+      {
+       "page": 1,
+       "box": [
+        0.03,
+        0.735,
+        0.56,
+        0.787
+       ]
+      }
+     ],
+     "answerSource": "key",
+     "explanation": "Phytoplankton photosynthesize, turning sunlight into chemical energy at the base of the food chain.",
+     "accept": [
+      "Phytoplankton",
+      "phytoplankton"
+     ]
+    },
+    {
+     "id": "q5",
+     "num": "5",
+     "type": "short",
+     "points": 1,
+     "topic": "e",
+     "prompt": "What is the name of the law used to describe the transfer of energy within this ecosystem?",
+     "context": "Food chain (every organism in the ecosystem): Phytoplankton → Zooplankton → Shrimp → Squid → Tuna → Great White Shark",
+     "figures": [
+      {
+       "page": 1,
+       "box": [
+        0.03,
+        0.735,
+        0.56,
+        0.787
+       ]
+      }
+     ],
+     "answerSource": "key",
+     "explanation": "Only about 10% of the energy at one trophic level is passed on to the next; the rest is lost as heat, respiration and waste.",
+     "accept": [
+      "Ten Percent Law",
+      "10% law",
+      "ten percent rule",
+      "10% rule",
+      "10 percent law",
+      "Lindeman's ten percent law"
+     ]
+    },
+    {
+     "id": "q6",
+     "num": "6",
+     "type": "free",
+     "points": 2,
+     "topic": "e",
+     "prompt": "Describe why a Shrimp would assimilate a smaller proportion of energy from the Zooplankton than the Great White Shark would assimilate from the Tuna.",
+     "context": "Food chain (every organism in the ecosystem): Phytoplankton → Zooplankton → Shrimp → Squid → Tuna → Great White Shark",
+     "figures": [
+      {
+       "page": 1,
+       "box": [
+        0.03,
+        0.735,
+        0.56,
+        0.787
+       ]
+      }
+     ],
+     "answerSource": "key",
+     "explanation": "Assimilation efficiency is higher for carnivores eating similar animal tissue; the key's reasoning is similarity/relatedness between predator and prey.",
+     "rubric": [
+      {
+       "text": "Prey that is more similar in body composition / more closely related to the predator is easier to digest and assimilate",
+       "pts": 1
+      },
+      {
+       "text": "Tuna is much more closely related to the shark (both fish/vertebrates) than zooplankton is to shrimp",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Predators assimilate a larger share of energy from prey whose tissues are similar to their own, because the proteins and fats need less conversion and fewer parts are indigestible. A tuna (a fish) is much closer to a shark in body composition than zooplankton is to a shrimp, so the shark assimilates proportionally more."
+    },
+    {
+     "id": "q7",
+     "num": "7",
+     "type": "short",
+     "points": 1,
+     "topic": "e",
+     "prompt": "An additional organism is introduced into this ecosystem. It is described as a secondary consumer. Which organism will it compete with for the same prey item?",
+     "context": "Food chain (every organism in the ecosystem): Phytoplankton → Zooplankton → Shrimp → Squid → Tuna → Great White Shark",
+     "figures": [
+      {
+       "page": 1,
+       "box": [
+        0.03,
+        0.735,
+        0.56,
+        0.787
+       ]
+      }
+     ],
+     "answerSource": "key",
+     "explanation": "Secondary consumers eat primary consumers. In this chain the shrimp is the secondary consumer that eats zooplankton, so the newcomer competes with the shrimp.",
+     "accept": [
+      "Shrimp"
+     ]
+    },
+    {
+     "id": "q8",
+     "num": "8",
+     "type": "short",
+     "points": 1,
+     "topic": "e",
+     "prompt": "An additional organism is introduced into this ecosystem. It is described as a secondary consumer. Which organism will it consume?",
+     "context": "Food chain (every organism in the ecosystem): Phytoplankton → Zooplankton → Shrimp → Squid → Tuna → Great White Shark",
+     "figures": [
+      {
+       "page": 1,
+       "box": [
+        0.03,
+        0.735,
+        0.56,
+        0.787
+       ]
+      }
+     ],
+     "answerSource": "key",
+     "explanation": "A secondary consumer eats primary consumers, and zooplankton are the only primary consumers (they eat the phytoplankton).",
+     "accept": [
+      "Zooplankton"
+     ]
+    },
+    {
+     "id": "q9",
+     "num": "9",
+     "type": "mc",
+     "points": 1,
+     "topic": "d",
+     "prompt": "Lowest pH",
+     "context": "A manager of a potable water treatment facility has to balance a variety of factors to minimize problems during operations. Match the factor (answer choices) with the problem that arises from it. Answers can be used once, more than once, or not at all.",
+     "answerSource": "key",
+     "explanation": "Nitrification (NH₄⁺ → NO₂⁻ → NO₃⁻) releases H⁺ ions and uses up alkalinity, so it lowers pH.",
+     "choices": [
+      "Poor Primary Classification",
+      "Hydraulic Overload",
+      "Nitrification",
+      "Organic Overload",
+      "Organic Underload",
+      "Nutrient Shortage"
+     ],
+     "answer": 2
+    },
+    {
+     "id": "q10",
+     "num": "10",
+     "type": "mc",
+     "points": 1,
+     "topic": "d",
+     "prompt": "Rising sludge",
+     "context": "A manager of a potable water treatment facility has to balance a variety of factors to minimize problems during operations. Match the factor (answer choices) with the problem that arises from it. Answers can be used once, more than once, or not at all.",
+     "answerSource": "key",
+     "explanation": "The key links rising sludge to nutrient shortage. (Rising sludge is often blamed on denitrification gas lifting sludge in the clarifier; the test's key chose F.)",
+     "choices": [
+      "Poor Primary Classification",
+      "Hydraulic Overload",
+      "Nitrification",
+      "Organic Overload",
+      "Organic Underload",
+      "Nutrient Shortage"
+     ],
+     "answer": 5
+    },
+    {
+     "id": "q11",
+     "num": "11",
+     "type": "mc",
+     "points": 1,
+     "topic": "d",
+     "prompt": "Highest energy use",
+     "context": "A manager of a potable water treatment facility has to balance a variety of factors to minimize problems during operations. Match the factor (answer choices) with the problem that arises from it. Answers can be used once, more than once, or not at all.",
+     "answerSource": "key",
+     "explanation": "The key's answer: with organic underload the aeration system keeps running at full power for little BOD, so energy used per unit of treatment is highest.",
+     "choices": [
+      "Poor Primary Classification",
+      "Hydraulic Overload",
+      "Nitrification",
+      "Organic Overload",
+      "Organic Underload",
+      "Nutrient Shortage"
+     ],
+     "answer": 4
+    },
+    {
+     "id": "q12",
+     "num": "12",
+     "type": "mc",
+     "points": 1,
+     "topic": "d",
+     "prompt": "Filamentous bacteria",
+     "context": "A manager of a potable water treatment facility has to balance a variety of factors to minimize problems during operations. Match the factor (answer choices) with the problem that arises from it. Answers can be used once, more than once, or not at all.",
+     "answerSource": "key",
+     "explanation": "Nutrient shortage (too little N or P relative to BOD) favors filamentous bacteria, which cause bulking sludge.",
+     "choices": [
+      "Poor Primary Classification",
+      "Hydraulic Overload",
+      "Nitrification",
+      "Organic Overload",
+      "Organic Underload",
+      "Nutrient Shortage"
+     ],
+     "answer": 5
+    },
+    {
+     "id": "q13",
+     "num": "13",
+     "type": "mc",
+     "points": 1,
+     "topic": "d",
+     "prompt": "Poorest effluent quality",
+     "context": "A manager of a potable water treatment facility has to balance a variety of factors to minimize problems during operations. Match the factor (answer choices) with the problem that arises from it. Answers can be used once, more than once, or not at all.",
+     "answerSource": "key",
+     "explanation": "Organic overload gives the microbes more BOD than they can break down, so poorly treated water leaves the plant.",
+     "choices": [
+      "Poor Primary Classification",
+      "Hydraulic Overload",
+      "Nitrification",
+      "Organic Overload",
+      "Organic Underload",
+      "Nutrient Shortage"
+     ],
+     "answer": 3
+    },
+    {
+     "id": "q14",
+     "num": "14",
+     "type": "mc",
+     "points": 1,
+     "topic": "d",
+     "prompt": "Plugging",
+     "context": "A manager of a potable water treatment facility has to balance a variety of factors to minimize problems during operations. Match the factor (answer choices) with the problem that arises from it. Answers can be used once, more than once, or not at all.",
+     "answerSource": "key",
+     "explanation": "Poor primary clarification lets solids carry over, which plugs filters, media and pipes downstream.",
+     "choices": [
+      "Poor Primary Classification",
+      "Hydraulic Overload",
+      "Nitrification",
+      "Organic Overload",
+      "Organic Underload",
+      "Nutrient Shortage"
+     ],
+     "answer": 0
+    },
+    {
+     "id": "q15",
+     "num": "15",
+     "type": "mc",
+     "points": 1,
+     "topic": "d",
+     "prompt": "Highest chlorine demand",
+     "context": "A manager of a potable water treatment facility has to balance a variety of factors to minimize problems during operations. Match the factor (answer choices) with the problem that arises from it. Answers can be used once, more than once, or not at all.",
+     "answerSource": "key",
+     "explanation": "The key's answer: nitrification produces nitrite, which reacts with and uses up chlorine, raising chlorine demand.",
+     "choices": [
+      "Poor Primary Classification",
+      "Hydraulic Overload",
+      "Nitrification",
+      "Organic Overload",
+      "Organic Underload",
+      "Nutrient Shortage"
+     ],
+     "answer": 2
+    },
+    {
+     "id": "q16",
+     "num": "16",
+     "type": "mc",
+     "points": 1,
+     "topic": "d",
+     "prompt": "Lowest DO levels",
+     "context": "A manager of a potable water treatment facility has to balance a variety of factors to minimize problems during operations. Match the factor (answer choices) with the problem that arises from it. Answers can be used once, more than once, or not at all.",
+     "answerSource": "key",
+     "explanation": "Organic overload feeds so much bacterial respiration that dissolved oxygen is used up faster than it is replaced.",
+     "choices": [
+      "Poor Primary Classification",
+      "Hydraulic Overload",
+      "Nitrification",
+      "Organic Overload",
+      "Organic Underload",
+      "Nutrient Shortage"
+     ],
+     "answer": 3
+    },
+    {
+     "id": "q17",
+     "num": "17",
+     "type": "mc",
+     "points": 1,
+     "topic": "d",
+     "prompt": "Standing water",
+     "context": "A manager of a potable water treatment facility has to balance a variety of factors to minimize problems during operations. Match the factor (answer choices) with the problem that arises from it. Answers can be used once, more than once, or not at all.",
+     "answerSource": "key",
+     "explanation": "The key links standing (ponding) water to poor primary clarification: carried-over solids plug the media so water can't drain through.",
+     "choices": [
+      "Poor Primary Classification",
+      "Hydraulic Overload",
+      "Nitrification",
+      "Organic Overload",
+      "Organic Underload",
+      "Nutrient Shortage"
+     ],
+     "answer": 0
+    },
+    {
+     "id": "q18",
+     "num": "18",
+     "type": "free",
+     "points": 5,
+     "topic": "a",
+     "prompt": "Describe the process of Ekman transport and how this phenomenon relates to upwelling.",
+     "answerSource": "key",
+     "explanation": "Ekman transport is the link between wind and vertical water movement: offshore transport means upwelling, onshore transport means downwelling.",
+     "rubric": [
+      {
+       "text": "Ekman transport is caused by wind plus the Coriolis effect",
+       "pts": 1
+      },
+      {
+       "text": "It drives ocean gyre circulation",
+       "pts": 1
+      },
+      {
+       "text": "Net water transport is deflected 90° from the wind direction (right in N. Hemisphere, left in S.)",
+       "pts": 1
+      },
+      {
+       "text": "Where it pulls surface water away from shore, deep water rises: upwelling",
+       "pts": 1
+      },
+      {
+       "text": "Where it pushes water toward shore, water piles up and sinks: downwelling",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Wind drags on the sea surface, and the Coriolis effect deflects each deeper layer a little more (the Ekman spiral), so the net movement of the surface layer is about 90° to the wind: to the right in the Northern Hemisphere and to the left in the Southern. This transport drives the circulation of the ocean gyres. Along coasts, when Ekman transport moves surface water offshore, cold, nutrient-rich deep water rises to replace it (upwelling); when it moves water toward shore, the water piles up and sinks (downwelling)."
+    },
+    {
+     "id": "q19",
+     "num": "19",
+     "type": "free",
+     "points": 8,
+     "topic": "e",
+     "prompt": "Describe the term 'foraging arena' and explain how the concept of an optimal forager relates to the foraging arena.",
+     "answerSource": "key",
+     "explanation": "Foraging arena theory pairs with optimal foraging theory: feeding in exposed areas is a trade-off between energy gained and predation risk.",
+     "rubric": [
+      {
+       "text": "A foraging arena is an area where vulnerable prey is available to be eaten",
+       "pts": 1
+      },
+      {
+       "text": "Predators go there to search for prey",
+       "pts": 1
+      },
+      {
+       "text": "Lower-trophic organisms entering to feed are themselves exposed to predators higher in the food chain",
+       "pts": 1
+      },
+      {
+       "text": "Organisms leave the safety of hiding places to enter the arena to find food",
+       "pts": 1
+      },
+      {
+       "text": "An optimal forager takes advantage of the foraging arena",
+       "pts": 1
+      },
+      {
+       "text": "It weighs energy spent catching prey, energy gained from it, and how far it strays from safety",
+       "pts": 1
+      },
+      {
+       "text": "Goal: maximize feeding benefit while minimizing the risk of being eaten",
+       "pts": 1
+      },
+      {
+       "text": "Organisms may school or shoal to reduce their vulnerability",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "A foraging arena is a place where vulnerable prey is available and where predators go to hunt. When small animals come out of hiding to feed there, they are themselves exposed to larger predators. An optimal forager makes the most of the arena: it balances the energy spent finding and handling prey, the energy the prey provides, and how far it must go from its refuge. The goal is to get the most food for the least risk of being eaten, and some prey reduce that risk by schooling or shoaling."
+    },
+    {
+     "id": "q20",
+     "num": "20",
+     "type": "multi",
+     "points": 1,
+     "topic": "d",
+     "prompt": "Select all of the following which are metals with maximum contaminant levels in water as designated by the EPA.",
+     "answerSource": "key",
+     "explanation": "Barium (2 mg/L), cadmium (0.005 mg/L) and chromium (0.1 mg/L) have EPA MCLs. Copper is regulated by an action level (1.3 mg/L) under the Lead and Copper Rule, not an MCL, and cobalt and vanadium have none.",
+     "choices": [
+      "Barium",
+      "Cadmium",
+      "Cobalt",
+      "Vanadium",
+      "Copper",
+      "Chromium"
+     ],
+     "answers": [
+      0,
+      1,
+      5
+     ]
+    },
+    {
+     "id": "q21",
+     "num": "21",
+     "type": "free",
+     "points": 5,
+     "topic": "a",
+     "prompt": "Describe the 'Deserts of the Ocean.' Where are these systems located? Describe what processes contribute to the formation of these 'deserts.'",
+     "answerSource": "key",
+     "explanation": "Gyre centers have clear, blue, oligotrophic water because downwelling and stratification keep nutrients out of the photic zone.",
+     "rubric": [
+      {
+       "text": "They are located at the centers of the subtropical ocean gyres",
+       "pts": 1
+      },
+      {
+       "text": "These are high-pressure zones where water converges/moves away at the surface",
+       "pts": 1
+      },
+      {
+       "text": "Downwelling occurs there",
+       "pts": 1
+      },
+      {
+       "text": "Nutrients (and organic matter) are carried down to depths where phytoplankton can't use them",
+       "pts": 1
+      },
+      {
+       "text": "So productivity is very low",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "The 'deserts of the ocean' are the nutrient-poor centers of the subtropical gyres, such as the middle of the North Pacific gyre. They sit under high-pressure systems where Ekman transport piles surface water up so it sinks (downwelling) and the water column stays strongly stratified. Nutrients and organic matter are carried down below the sunlit zone and aren't replaced from below, so phytoplankton growth and overall productivity are very low."
+    },
+    {
+     "id": "q22",
+     "num": "22",
+     "type": "multi",
+     "points": 1,
+     "topic": "e",
+     "prompt": "Select the option(s) in which a crepuscular feeder would most likely feed (A–F mark times on the 24-hour bar in the figure).",
+     "figures": [
+      {
+       "page": 4,
+       "imgs": [
+        "p4i1"
+       ]
+      }
+     ],
+     "answerSource": "key",
+     "explanation": "Crepuscular animals are active at twilight. B is around dawn (about 5–6 a.m.) and E is around dusk (about 5–6 p.m.).",
+     "choices": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F"
+     ],
+     "answers": [
+      1,
+      4
+     ]
+    },
+    {
+     "id": "q23",
+     "num": "23",
+     "type": "multi",
+     "points": 1,
+     "topic": "e",
+     "prompt": "Select the options where the terms are correctly matched with their definitions.",
+     "answerSource": "key",
+     "explanation": "Thunniform swimming (tunas) keeps the body stiff and moves mostly the tail, so A is wrong. E describes a catadromous fish, not a browsing predator. The other four definitions match.",
+     "choices": [
+      "Thunniform swimming: a type of s-wave swimming where the s-wave starts at the base of the head",
+      "Tethys Sea: an equatorial sea, surrounded by the global ocean Panthalassa, that existed during much of the Mesozoic Era to the east of Pangea and then between the ancient continents of Gondwana and Laurasia; region of the modern Indo-Pacific",
+      "TMAO: a compound found in many elasmobranchs used to buffer kidney protein pH and keep the proteins from denaturing",
+      "Aggressive mimicry: when predators closely resemble objects to lure unsuspecting prey close so they can be ambushed by the predator",
+      "Browsing predator: organism that lives as an adult in freshwater but migrates to the ocean to consume prey",
+      "Trophic guild: a group of species that exploit the same diet resources or exploit different resources in a similar way"
+     ],
+     "answers": [
+      1,
+      2,
+      3,
+      5
+     ]
+    },
+    {
+     "id": "q24",
+     "num": "24",
+     "type": "free",
+     "points": 6,
+     "topic": "e",
+     "prompt": "What is the deep scattering layer? How was this discovered? What ecological phenomenon does the deep scattering layer show?",
+     "answerSource": "corrected",
+     "explanation": "The layer moving up at dusk and down at dawn is the signature of diel vertical migration, the largest daily animal migration on Earth. The key said it was found after WWI using radar; it was actually found with sonar in the early 1940s (WWII), so those two rubric lines were corrected.",
+     "rubric": [
+      {
+       "text": "It is a dense layer of organisms in the water column that reflects sound",
+       "pts": 1
+      },
+      {
+       "text": "Made of vertical migrants (fish, krill, squid, etc.)",
+       "pts": 1
+      },
+      {
+       "text": "They rise toward the surface at night",
+       "pts": 1
+      },
+      {
+       "text": "And sink to depth during the day",
+       "pts": 1
+      },
+      {
+       "text": "Discovered during World War II (1940s)",
+       "pts": 1
+      },
+      {
+       "text": "When navy sonar picked it up as a false 'sea floor' while searching for submarines",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "The deep scattering layer is a dense band of marine animals (lanternfish, krill, squid, other zooplankton) that scatters sonar pulses. It was discovered in the 1940s, during World War II, when navy sonar operators hunting for submarines saw a false bottom that moved up and down. It shows diel vertical migration: the animals rise toward the surface at night to feed and sink to deep, dark water by day to avoid predators."
+    },
+    {
+     "id": "q25",
+     "num": "25",
+     "type": "numeric",
+     "points": 1,
+     "topic": "d",
+     "prompt": "The EPA creates a Contaminant Candidate List every _____ years.",
+     "answerSource": "key",
+     "explanation": "Under the Safe Drinking Water Act, the EPA publishes a new Contaminant Candidate List (unregulated contaminants that may need rules) every five years.",
+     "value": 5,
+     "tol": 0,
+     "unit": "years"
+    },
+    {
+     "id": "q26",
+     "num": "26",
+     "type": "mc",
+     "points": 1,
+     "topic": "d",
+     "prompt": "Located in an area with harsh weather conditions, able to denitrify waste, and able to continue operations when shocks occur.",
+     "context": "Identify whether the potable water treatment facility should use sulfate-reducing bacteria (SRB), oxidation ditches, or extended aeration.",
+     "answerSource": "key",
+     "explanation": "Oxidation ditches are robust looped channels with long retention times that can achieve nitrification/denitrification and handle shock loads and harsh climates.",
+     "choices": [
+      "sulfate-reducing bacteria (SRB)",
+      "oxidation ditches",
+      "extended aeration"
+     ],
+     "answer": 1
+    },
+    {
+     "id": "q27",
+     "num": "27",
+     "type": "mc",
+     "points": 1,
+     "topic": "d",
+     "prompt": "Easy to operate and install, infrequent disposal of sludge, and a small ecological footprint.",
+     "context": "Identify whether the potable water treatment facility should use sulfate-reducing bacteria (SRB), oxidation ditches, or extended aeration.",
+     "answerSource": "key",
+     "explanation": "Extended aeration package plants are simple to run, and the long aeration time digests much of the sludge so little has to be removed.",
+     "choices": [
+      "sulfate-reducing bacteria (SRB)",
+      "oxidation ditches",
+      "extended aeration"
+     ],
+     "answer": 2
+    },
+    {
+     "id": "q28",
+     "num": "28",
+     "type": "mc",
+     "points": 1,
+     "topic": "d",
+     "prompt": "The owner wants to be able to operate the facility remotely and treat toxic waste streams. She also wants to deal with the removal of phosphorus.",
+     "context": "Identify whether the potable water treatment facility should use sulfate-reducing bacteria (SRB), oxidation ditches, or extended aeration.",
+     "answerSource": "key",
+     "explanation": "The key chose sulfate-reducing bacteria systems, which are used for toxic, metal-laden waste streams and can run with little on-site attention.",
+     "choices": [
+      "sulfate-reducing bacteria (SRB)",
+      "oxidation ditches",
+      "extended aeration"
+     ],
+     "answer": 0
+    },
+    {
+     "id": "q29",
+     "num": "29",
+     "type": "free",
+     "points": 2,
+     "topic": "c",
+     "prompt": "A high KH indicates a high presence of two polyatomic ions in water. What are they?",
+     "answerSource": "key",
+     "explanation": "KH (carbonate hardness) measures the carbonate and bicarbonate ions that buffer water against pH change.",
+     "rubric": [
+      {
+       "text": "Carbonate (CO₃²⁻)",
+       "pts": 1
+      },
+      {
+       "text": "Bicarbonate (HCO₃⁻)",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Carbonate (CO₃²⁻) and bicarbonate (HCO₃⁻)."
+    },
+    {
+     "id": "q30",
+     "num": "30",
+     "type": "mc",
+     "points": 1,
+     "topic": "c",
+     "prompt": "True or false: Volcanoes, geysers, and hot springs will cause the water in the surrounding area to become more alkaline.",
+     "answerSource": "key",
+     "explanation": "Volcanic and geothermal sources release CO₂, SO₂ and H₂S, which form acids, so nearby water usually becomes more acidic, not more alkaline.",
+     "choices": [
+      "True",
+      "False"
+     ],
+     "answer": 1
+    },
+    {
+     "id": "q31",
+     "num": "31",
+     "type": "mc",
+     "points": 1,
+     "topic": "e",
+     "prompt": "Which of the following options orders the steps of the predation cycle in the correct order?",
+     "answerSource": "key",
+     "explanation": "A predator searches, encounters prey, detects/recognizes it, attacks, and then eats before it can digest.",
+     "choices": [
+      "Search, encounter, detect, attack, digest, eat",
+      "Search, encounter, detect, attack, eat, digest",
+      "Encounter, search, detect, attack, digest, eat",
+      "Encounter, search, detect, attack, eat, digest",
+      "Search, detect, encounter, attack, eat, digest",
+      "Search, detect, encounter, attack, digest, eat"
+     ],
+     "answer": 1
+    },
+    {
+     "id": "q32",
+     "num": "32",
+     "type": "mc",
+     "points": 1,
+     "topic": "f",
+     "prompt": "Which location on the map does not have one of the five oceanic garbage patches?",
+     "figures": [
+      {
+       "page": 6,
+       "imgs": [
+        "p6i1"
+       ]
+      }
+     ],
+     "answerSource": "key",
+     "explanation": "The five garbage patches sit in the five subtropical gyres: North and South Pacific, North and South Atlantic, and Indian Ocean. Location F is not in one of those gyres.",
+     "choices": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F"
+     ],
+     "answer": 5
+    },
+    {
+     "id": "q33",
+     "num": "33",
+     "type": "mc",
+     "points": 1,
+     "topic": "a",
+     "prompt": "Most marine biodiversity is found in which area of the water column?",
+     "answerSource": "key",
+     "explanation": "Warm, shallow, sunlit waters (coral reefs especially) hold most marine species.",
+     "choices": [
+      "Pelagic",
+      "Benthic",
+      "Epipelagic",
+      "Cold, shallow water",
+      "Warm, shallow water"
+     ],
+     "answer": 4
+    },
+    {
+     "id": "q34",
+     "num": "34",
+     "type": "multi",
+     "points": 1,
+     "topic": "c",
+     "prompt": "Which ions are found with concentrations greater than 10⁻³ molar in seawater?",
+     "answerSource": "key",
+     "explanation": "Chloride (~0.55 M), magnesium (~0.053 M) and sulfate (~0.028 M) are major ions. Bromide (~0.0008 M), strontium (~0.00009 M) and fluoride (~0.00007 M) are all below 10⁻³ M.",
+     "choices": [
+      "Strontium",
+      "Sulfate",
+      "Magnesium",
+      "Fluoride",
+      "Chloride",
+      "Bromide"
+     ],
+     "answers": [
+      1,
+      2,
+      4
+     ]
+    },
+    {
+     "id": "q35",
+     "num": "35",
+     "type": "mc",
+     "points": 1,
+     "topic": "f",
+     "prompt": "This map shows common occurrences of Karenia brevis, a harmful alga. Which type of toxin is produced by this organism and what is the name of the human health effect that goes along with it?",
+     "figures": [
+      {
+       "page": 7,
+       "imgs": [
+        "p7i1"
+       ]
+      }
+     ],
+     "answerSource": "key",
+     "explanation": "Karenia brevis, the Florida red tide dinoflagellate, makes brevetoxins, which cause neurotoxic shellfish poisoning (and respiratory irritation from sea spray).",
+     "choices": [
+      "Brevetoxin, Diarrhetic Shellfish Poisoning",
+      "Brevetoxin, Neurotoxic Shellfish Poisoning",
+      "Neurotoxin, Amnesic Shellfish Poisoning",
+      "Neurotoxin, Neurotoxic Shellfish Poisoning",
+      "Karenitoxin, Amnesic Shellfish Poisoning",
+      "Karenitoxin, Paralytic Shellfish Poisoning"
+     ],
+     "answer": 1
+    },
+    {
+     "id": "q36",
+     "num": "36",
+     "type": "multi",
+     "points": 1,
+     "topic": "a",
+     "prompt": "Mangroves are considered a keystone species in many estuarine ecosystems. Which of the following are ecosystem services provided by mangrove forests?",
+     "answerSource": "key",
+     "explanation": "All six: mangrove roots trap sediment (less turbidity) and filter pollutants, the trees add oxygen, the roots hold the shoreline and buffer storm surge, and the root tangle shelters juvenile fish.",
+     "choices": [
+      "Decrease turbidity",
+      "Remove toxins from the water",
+      "Raise dissolved oxygen levels in the water",
+      "Increase coastline stability",
+      "Reduce creep from storm surges and king tides",
+      "Serve as a nursery for juvenile fish"
+     ],
+     "answers": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    {
+     "id": "q37",
+     "num": "37",
+     "type": "free",
+     "points": 2,
+     "topic": "d",
+     "prompt": "What are the two most likely reasons a septic tank disposal system may fail?",
+     "answerSource": "key",
+     "explanation": "Septic systems depend on the tank holding solids and the soil absorbing and treating the liquid; failure of either causes backups and surfacing sewage.",
+     "rubric": [
+      {
+       "text": "The tank is not pumped/emptied regularly",
+       "pts": 1
+      },
+      {
+       "text": "The soil in the drain field drains poorly",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "The tank isn't emptied often enough, so solids overflow into the drain field, and the drain field soil drains poorly (too much clay, a high water table), so effluent can't soak in."
+    },
+    {
+     "id": "q38",
+     "num": "38",
+     "type": "short",
+     "points": 1,
+     "topic": "g",
+     "prompt": "What is the name of the algae associated with corals?",
+     "answerSource": "key",
+     "explanation": "Zooxanthellae are symbiotic dinoflagellates (family Symbiodiniaceae) that live inside coral tissue and supply most of the coral's food through photosynthesis.",
+     "accept": [
+      "zooxanthellae",
+      "zooxanthella",
+      "Symbiodinium",
+      "Symbiodiniaceae",
+      "dinoflagellates"
+     ]
+    },
+    {
+     "id": "q39",
+     "num": "39",
+     "type": "short",
+     "points": 1,
+     "topic": "d",
+     "prompt": "Which step in potable water treatment is most vulnerable to algal blooms?",
+     "answerSource": "key",
+     "explanation": "The key's answer: algal cells are light and don't settle well, so blooms disrupt sedimentation (and then clog the filters that follow).",
+     "accept": [
+      "Sedimentation",
+      "settling",
+      "clarification"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Coral Reef Organisms and Ecology",
+   "questions": [
+    {
+     "id": "q40a",
+     "num": "40a",
+     "type": "short",
+     "points": 1,
+     "topic": "h",
+     "prompt": "Identify Organism A.",
+     "figures": [
+      {
+       "page": 8,
+       "imgs": [
+        "p8i1"
+       ]
+      }
+     ],
+     "answerSource": "key",
+     "explanation": "The large spiral snail is a Triton's trumpet, one of the few predators of crown-of-thorns starfish.",
+     "accept": [
+      "Triton",
+      "Triton's trumpet",
+      "giant triton",
+      "Charonia tritonis"
+     ]
+    },
+    {
+     "id": "q40b",
+     "num": "40b",
+     "type": "short",
+     "points": 1,
+     "topic": "h",
+     "prompt": "Identify Organism B.",
+     "figures": [
+      {
+       "page": 8,
+       "imgs": [
+        "p8i1"
+       ]
+      }
+     ],
+     "answerSource": "key",
+     "explanation": "The spiny sea star being eaten is a crown-of-thorns starfish.",
+     "accept": [
+      "Crown-of-thorns starfish",
+      "crown of thorns sea star",
+      "COTS",
+      "Acanthaster planci"
+     ]
+    },
+    {
+     "id": "q41",
+     "num": "41",
+     "type": "free",
+     "points": 2,
+     "topic": "e",
+     "prompt": "Describe the relationship between organism A and B.",
+     "figures": [
+      {
+       "page": 8,
+       "imgs": [
+        "p8i1"
+       ]
+      }
+     ],
+     "answerSource": "key",
+     "explanation": "Tritons grip crown-of-thorns starfish with their foot and saw through them with their radula; the key gives credit only for naming predation.",
+     "rubric": [
+      {
+       "text": "Predator–prey: Organism A (triton) eats Organism B (crown-of-thorns starfish)",
+       "pts": 2
+      }
+     ],
+     "modelAnswer": "It is a predator–prey relationship: the Triton's trumpet preys on the crown-of-thorns starfish."
+    },
+    {
+     "id": "q42",
+     "num": "42",
+     "type": "free",
+     "points": 1,
+     "topic": "g",
+     "prompt": "Describe how Organism B can negatively impact coral reef ecosystems.",
+     "figures": [
+      {
+       "page": 8,
+       "imgs": [
+        "p8i1"
+       ]
+      }
+     ],
+     "answerSource": "key",
+     "explanation": "Coral is the main food of crown-of-thorns starfish, so population outbreaks are a major cause of coral loss.",
+     "rubric": [
+      {
+       "text": "It eats coral polyps (coral is the main part of its diet), so outbreaks kill large areas of reef",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Crown-of-thorns starfish feed on coral polyps by everting their stomachs over the coral; during outbreaks they can strip huge areas of reef of living coral."
+    },
+    {
+     "id": "q43",
+     "num": "43",
+     "type": "short",
+     "points": 1,
+     "topic": "h",
+     "prompt": "Based on the table, is location A in the Pacific, Atlantic, or in another region around the globe?",
+     "context": "Species (number present)\nLocation | Banded Coral Shrimp | Pencil Urchin | Humphead Wrasse | Triton | Gorgonia | Sponge | Flamingo Tongue Snail | Nassau Grouper\nA | 340 | 98 | 69 | 839 | 0 | 121 | 0 | 0\nB | 290 | 257 | 0 | 31 | 721 | 211 | 86 | 594",
+     "figures": [
+      {
+       "page": 8,
+       "imgs": [
+        "p8i2"
+       ]
+      }
+     ],
+     "answerSource": "key",
+     "explanation": "Location A has humphead wrasse, which live only in the Indo-Pacific.",
+     "accept": [
+      "Pacific",
+      "Indo-Pacific"
+     ]
+    },
+    {
+     "id": "q44",
+     "num": "44",
+     "type": "free",
+     "points": 2,
+     "topic": "h",
+     "prompt": "Justify your answer to the previous question (location A).",
+     "context": "Species (number present)\nLocation | Banded Coral Shrimp | Pencil Urchin | Humphead Wrasse | Triton | Gorgonia | Sponge | Flamingo Tongue Snail | Nassau Grouper\nA | 340 | 98 | 69 | 839 | 0 | 121 | 0 | 0\nB | 290 | 257 | 0 | 31 | 721 | 211 | 86 | 594",
+     "figures": [
+      {
+       "page": 8,
+       "imgs": [
+        "p8i2"
+       ]
+      }
+     ],
+     "answerSource": "key",
+     "explanation": "The key's justification is the humphead wrasse, an Indo-Pacific species.",
+     "rubric": [
+      {
+       "text": "Location A has humphead wrasse",
+       "pts": 1
+      },
+      {
+       "text": "Humphead wrasse are found only in the Indo-Pacific",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Location A has humphead (Napoleon) wrasse, which live only on Indo-Pacific reefs, and it has none of the Atlantic-only species (Gorgonia, flamingo tongue, Nassau grouper)."
+    },
+    {
+     "id": "q45",
+     "num": "45",
+     "type": "short",
+     "points": 1,
+     "topic": "h",
+     "prompt": "Based on the table, is location B in the Pacific, Atlantic, or in another region around the globe?",
+     "context": "Species (number present)\nLocation | Banded Coral Shrimp | Pencil Urchin | Humphead Wrasse | Triton | Gorgonia | Sponge | Flamingo Tongue Snail | Nassau Grouper\nA | 340 | 98 | 69 | 839 | 0 | 121 | 0 | 0\nB | 290 | 257 | 0 | 31 | 721 | 211 | 86 | 594",
+     "figures": [
+      {
+       "page": 8,
+       "imgs": [
+        "p8i2"
+       ]
+      }
+     ],
+     "answerSource": "key",
+     "explanation": "Location B has Gorgonia, flamingo tongue snails and Nassau grouper, all Atlantic/Caribbean species.",
+     "accept": [
+      "Atlantic",
+      "Caribbean"
+     ]
+    },
+    {
+     "id": "q46",
+     "num": "46",
+     "type": "free",
+     "points": 2,
+     "topic": "h",
+     "prompt": "Justify your answer to the previous question (location B).",
+     "context": "Species (number present)\nLocation | Banded Coral Shrimp | Pencil Urchin | Humphead Wrasse | Triton | Gorgonia | Sponge | Flamingo Tongue Snail | Nassau Grouper\nA | 340 | 98 | 69 | 839 | 0 | 121 | 0 | 0\nB | 290 | 257 | 0 | 31 | 721 | 211 | 86 | 594",
+     "figures": [
+      {
+       "page": 8,
+       "imgs": [
+        "p8i2"
+       ]
+      }
+     ],
+     "answerSource": "key",
+     "explanation": "All three species are restricted to the western Atlantic and Caribbean.",
+     "rubric": [
+      {
+       "text": "Names one Atlantic indicator species present at B (Gorgonia, flamingo tongue snail or Nassau grouper)",
+       "pts": 1
+      },
+      {
+       "text": "Names the other two",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Location B has Gorgonia sea fans, flamingo tongue snails and Nassau grouper, which are all Caribbean/western Atlantic reef species."
+    },
+    {
+     "id": "q47",
+     "num": "47",
+     "type": "free",
+     "points": 1,
+     "topic": "f",
+     "prompt": "Describe how El Niño cycles can impact populations of algae, particularly algae in the Pyrodinium genus.",
+     "answerSource": "key",
+     "explanation": "Pyrodinium bahamense red tides in the Indo-Pacific are closely tied to El Niño events.",
+     "rubric": [
+      {
+       "text": "During El Niño years, algal (Pyrodinium) cell densities increase sharply compared with normal and La Niña years",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "El Niño years bring warmer water and changed rainfall and stratification, and Pyrodinium bahamense blooms (and paralytic shellfish poisoning outbreaks) become much more common, with cell densities far above normal or La Niña years."
+    },
+    {
+     "id": "q48",
+     "num": "48",
+     "type": "free",
+     "points": 1.0,
+     "topic": "h",
+     "prompt": "What are the three sexual reproductive modes of green algae?",
+     "answerSource": "key",
+     "explanation": "Green algae range from isogamy (identical gametes) to anisogamy (gametes of different sizes) to oogamy (large non-moving egg and small swimming sperm). The key gives 0.5 for one, 0.75 for two.",
+     "rubric": [
+      {
+       "text": "Isogamy",
+       "pts": 0.5
+      },
+      {
+       "text": "Anisogamy",
+       "pts": 0.25
+      },
+      {
+       "text": "Oogamy",
+       "pts": 0.25
+      }
+     ],
+     "modelAnswer": "Isogamy, anisogamy and oogamy."
+    },
+    {
+     "id": "q49",
+     "num": "49",
+     "type": "multi",
+     "points": 1,
+     "topic": "h",
+     "prompt": "Select the pigment(s), if any, that are present in high abundance in green algae.",
+     "answerSource": "key",
+     "explanation": "Green algae, like land plants, have chlorophylls a and b, and lutein is their main carotenoid. (They also contain β-carotene and neoxanthin, but the key counts only these three as abundant.)",
+     "choices": [
+      "Chlorophyll a",
+      "Chlorophyll b",
+      "alpha-carotene",
+      "β-carotene",
+      "Lutein",
+      "Neoxanthin"
+     ],
+     "answers": [
+      0,
+      1,
+      4
+     ]
+    },
+    {
+     "id": "q50",
+     "num": "50",
+     "type": "mc",
+     "points": 1,
+     "topic": "h",
+     "prompt": "Vaucheriaxanthin is unique to which fleshy algae group?",
+     "answerSource": "key",
+     "explanation": "Vaucheriaxanthin is the characteristic xanthophyll of the yellow-green algae (Xanthophyceae/Xanthophyta), named after the genus Vaucheria.",
+     "choices": [
+      "Red",
+      "Yellow",
+      "Brown",
+      "Green",
+      "Yellow-Green",
+      "Yellow-Brown"
+     ],
+     "answer": 4
+    },
+    {
+     "id": "q51",
+     "num": "51",
+     "type": "free",
+     "points": 1,
+     "topic": "h",
+     "prompt": "Describe the role of chrysolaminarin in Xanthophyta algae.",
+     "answerSource": "key",
+     "explanation": "Yellow-green algae store food as the glucose polymer chrysolaminarin rather than starch.",
+     "rubric": [
+      {
+       "text": "It is their main storage carbohydrate (food reserve)",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Chrysolaminarin is the main storage polysaccharide of yellow-green algae, used instead of starch."
+    },
+    {
+     "id": "q52",
+     "num": "52",
+     "type": "free",
+     "points": 2,
+     "topic": "h",
+     "prompt": "Describe the role of silica in Xanthophyta algae.",
+     "answerSource": "key",
+     "explanation": "Like diatoms, some yellow-green algae build silica into their walls for support.",
+     "rubric": [
+      {
+       "text": "Silica is deposited in the cell walls",
+       "pts": 1
+      },
+      {
+       "text": "It makes the walls rigid and gives the cell its shape/structure",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Silica is laid down in the cell walls of many yellow-green algae, stiffening them and keeping the cell's shape."
+    },
+    {
+     "id": "q53",
+     "num": "53",
+     "type": "multi",
+     "points": 1,
+     "topic": "g",
+     "prompt": "Which two areas are the center of marine fish biodiversity in the world?",
+     "answerSource": "key",
+     "explanation": "Tropical reef regions hold the most fish species: the Indo-Pacific is the global center, and the Caribbean is the Atlantic's center.",
+     "choices": [
+      "Mediterranean Sea",
+      "Pacific Northwest in the United States and Canada",
+      "Off the coast of South Africa",
+      "The Indo-Pacific",
+      "The Caribbean",
+      "Antarctica"
+     ],
+     "answers": [
+      3,
+      4
+     ]
+    },
+    {
+     "id": "q54",
+     "num": "54",
+     "type": "free",
+     "points": 6,
+     "topic": "g",
+     "prompt": "Explain how plate tectonics impacted the movement of aquatic organisms between these two areas (the Indo-Pacific and the Caribbean) from the period of 225 mya to today.",
+     "answerSource": "key",
+     "explanation": "The key accepts the closing of the Tethys passage and the Isthmus of Panama as the barriers. (The key says 2–4 mya; the eastern Tethys closed earlier, around 15–20 mya, while Panama closed about 3 mya.)",
+     "rubric": [
+      {
+       "text": "The Tethys Sea was the area of greatest marine biodiversity",
+       "pts": 1
+      },
+      {
+       "text": "A passage connected the Caribbean and the Tethys/Indo-Pacific until a few million years ago",
+       "pts": 1
+      },
+      {
+       "text": "That connection ran through the Mediterranean region (Tethys seaway)",
+       "pts": 1
+      },
+      {
+       "text": "Organisms could also pass through the Central American Seaway (before the Isthmus of Panama formed)",
+       "pts": 1
+      },
+      {
+       "text": "These passages closed as continents moved: the Tethys closed and the Isthmus of Panama formed about 3 mya",
+       "pts": 1
+      },
+      {
+       "text": "Once closed, exchange of species between the regions slowed, so the faunas diverged",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "When Pangea broke up, the warm Tethys Sea ran around the tropics and was the center of marine biodiversity, linking what are now the Indo-Pacific and the Caribbean. Species moved between them through the Tethys seaway (where the Mediterranean is now) and through the Central American Seaway. As Africa collided with Eurasia the Tethys closed, and about 3 million years ago the Isthmus of Panama rose and closed the Central American Seaway. With both passages shut, species exchange between the two regions slowed and their reef faunas evolved separately."
+    },
+    {
+     "id": "q55",
+     "num": "55",
+     "type": "short",
+     "points": 1,
+     "topic": "h",
+     "prompt": "What is the common name of Organism C, as stated on the rules?",
+     "figures": [
+      {
+       "page": 10,
+       "imgs": [
+        "p10i1"
+       ]
+      }
+     ],
+     "answerSource": "key",
+     "explanation": "The lacy branching fan is a Gorgonia sea fan, listed on the rules as Gorgonia.",
+     "accept": [
+      "Gorgonia",
+      "sea fan",
+      "common sea fan",
+      "Venus sea fan",
+      "gorgonian"
+     ]
+    },
+    {
+     "id": "q56",
+     "num": "56",
+     "type": "free",
+     "points": 4,
+     "topic": "h",
+     "prompt": "Describe the feeding of Organism C, as well as place them in a feeding category.",
+     "figures": [
+      {
+       "page": 10,
+       "imgs": [
+        "p10i1"
+       ]
+      }
+     ],
+     "answerSource": "key",
+     "explanation": "Sea fans grow across the current and let it bring plankton to their polyps.",
+     "rubric": [
+      {
+       "text": "They are passive (suspension) feeders, catching food from the current with their polyps",
+       "pts": 1
+      },
+      {
+       "text": "They feed on zooplankton",
+       "pts": 1
+      },
+      {
+       "text": "Mostly at night",
+       "pts": 1
+      },
+      {
+       "text": "This makes them carnivores",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Gorgonia polyps extend their tentacles, mostly at night, to passively catch zooplankton carried by the current, so they are carnivores (passive suspension feeders). Many also get some food from zooxanthellae."
+    },
+    {
+     "id": "q57",
+     "num": "57",
+     "type": "free",
+     "points": 3,
+     "topic": "h",
+     "prompt": "Explain the use of gorgonin in this organism.",
+     "figures": [
+      {
+       "page": 10,
+       "imgs": [
+        "p10i1"
+       ]
+      }
+     ],
+     "answerSource": "key",
+     "explanation": "Sea fans have no stony skeleton; gorgonin gives them support and flexibility.",
+     "rubric": [
+      {
+       "text": "Gorgonin is a scleroprotein (tough horny protein)",
+       "pts": 1
+      },
+      {
+       "text": "It forms the skeleton / used for structure",
+       "pts": 1
+      },
+      {
+       "text": "Keeps the branches upright yet flexible",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Gorgonin is a tough, flexible scleroprotein that makes up the axial skeleton of gorgonians, keeping the fan's branches upright while letting them bend in the current."
+    },
+    {
+     "id": "q58",
+     "num": "58",
+     "type": "mc",
+     "points": 1,
+     "topic": "g",
+     "prompt": "True or False: This organism would be protected under the Coral Reef Preserve Act of 1966.",
+     "figures": [
+      {
+       "page": 10,
+       "imgs": [
+        "p10i1"
+       ]
+      }
+     ],
+     "answerSource": "key",
+     "explanation": "There is no 'Coral Reef Preserve Act of 1966'. US coral protection comes from laws like the Coral Reef Conservation Act of 2000.",
+     "choices": [
+      "True",
+      "False"
+     ],
+     "answer": 1
+    },
+    {
+     "id": "q59",
+     "num": "59",
+     "type": "short",
+     "points": 1,
+     "topic": "h",
+     "prompt": "Would you find this organism in the Atlantic, Pacific, or Worldwide?",
+     "figures": [
+      {
+       "page": 10,
+       "imgs": [
+        "p10i1"
+       ]
+      }
+     ],
+     "answerSource": "key",
+     "explanation": "Gorgonia sea fans live in the Caribbean and western Atlantic.",
+     "accept": [
+      "Atlantic",
+      "Caribbean",
+      "western Atlantic"
+     ]
+    },
+    {
+     "id": "q60",
+     "num": "60",
+     "type": "free",
+     "points": 5,
+     "topic": "g",
+     "prompt": "Describe the Fleshy Macroalgal Index and how ecological conditions can impact the value the index produces, as well as how it is calculated.",
+     "answerSource": "key",
+     "explanation": "FMI is an AGRRA-style reef health measure; more algae signals a reef shifting away from coral dominance.",
+     "rubric": [
+      {
+       "text": "It measures the amount of large fleshy algae/seaweed on a reef",
+       "pts": 1
+      },
+      {
+       "text": "Calculated using the area (percent cover) of algae",
+       "pts": 1
+      },
+      {
+       "text": "Multiplied by the height of the algal canopy",
+       "pts": 1
+      },
+      {
+       "text": "A higher value generally means fewer grazers (herbivorous fish, urchins)",
+       "pts": 1
+      },
+      {
+       "text": "A higher value also means more nutrients/nutrient pollution",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "The Fleshy Macroalgal Index (FMI) estimates how much fleshy seaweed is on a reef: percent cover of fleshy macroalgae × canopy height. A high FMI usually means few herbivores (overfishing of parrotfish/surgeonfish, loss of Diadema urchins) and/or high nutrient loads, both of which let algae overgrow coral."
+    },
+    {
+     "id": "q61",
+     "num": "61",
+     "type": "short",
+     "points": 1,
+     "topic": "g",
+     "prompt": "What is the common name of the oceanic area that encapsulates the coasts of the Solomon Islands, Malaysia, Indonesia, Papua New Guinea, Timor-Leste, and the Philippines?",
+     "answerSource": "key",
+     "explanation": "These six countries make up the Coral Triangle, the most coral-diverse region on Earth.",
+     "accept": [
+      "Coral Triangle",
+      "the Coral Triangle"
+     ]
+    },
+    {
+     "id": "q62",
+     "num": "62",
+     "type": "free",
+     "points": 5,
+     "topic": "e",
+     "prompt": "What are the benefits of a secondary male in a hermaphroditic species? How do they differ from primary males?",
+     "answerSource": "key",
+     "explanation": "Secondary (terminal-phase) males arise by protogynous sex change; primary males never change sex.",
+     "rubric": [
+      {
+       "text": "Secondary males are larger and older",
+       "pts": 1
+      },
+      {
+       "text": "Shows high survivorship / good genetics",
+       "pts": 1
+      },
+      {
+       "text": "They can often mate directly with females (pair spawning) instead of group broadcast spawning",
+       "pts": 1
+      },
+      {
+       "text": "A primary male is born male and stays male his whole life",
+       "pts": 1
+      },
+      {
+       "text": "A secondary male changed from female to male later in life",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "In sex-changing fish such as wrasses and parrotfish, secondary males started as females and changed sex later. Because they are large and old, they have proven survival and good genes, and they can defend territories and spawn directly with females instead of group spawning. Primary males are born male and stay male; they are usually smaller and rely on group spawning or sneaking."
+    },
+    {
+     "id": "q63",
+     "num": "63",
+     "type": "free",
+     "points": 3,
+     "topic": "e",
+     "prompt": "Compare and contrast between a protandrous and protogynous species.",
+     "answerSource": "key",
+     "explanation": "'Andro' = male first; 'gyno' = female first.",
+     "rubric": [
+      {
+       "text": "Both are sequential hermaphrodites (change sex during life)",
+       "pts": 1
+      },
+      {
+       "text": "Protandrous: switches from male to female",
+       "pts": 1
+      },
+      {
+       "text": "Protogynous: switches from female to male",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Both are sequential hermaphrodites. Protandrous species (clownfish) start as males and become females; protogynous species (wrasses, parrotfish, many groupers) start as females and become males."
+    },
+    {
+     "id": "q64",
+     "num": "64",
+     "type": "short",
+     "points": 1,
+     "topic": "h",
+     "prompt": "What time period is commonly referred to as the 'Age of Fishes'?",
+     "answerSource": "key",
+     "explanation": "The Devonian Period (about 419–359 million years ago) is called the Age of Fishes because fish diversified so much then.",
+     "accept": [
+      "Devonian",
+      "Devonian period"
+     ]
+    },
+    {
+     "id": "q65",
+     "num": "65",
+     "type": "free",
+     "points": 4,
+     "topic": "e",
+     "prompt": "Differentiate between a 'resilient' and 'resistant' organism when it pertains to pressure from fisheries.",
+     "answerSource": "key",
+     "explanation": "Resistance is about surviving the pressure; resilience is about recovering from it.",
+     "rubric": [
+      {
+       "text": "Resistance: ability of a species to keep its numbers while it is being fished",
+       "pts": 1
+      },
+      {
+       "text": "Resistance relates to the number of eggs produced per year",
+       "pts": 1
+      },
+      {
+       "text": "Resilience: ability of a population to bounce back after it has been fished",
+       "pts": 1
+      },
+      {
+       "text": "Resilience relates to how fast organisms reach sexual maturity and reproduce",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "A resistant species can keep its numbers up while being fished, mainly because it produces many eggs each year. A resilient species recovers quickly after being fished down, mainly because it matures and reproduces quickly."
+    },
+    {
+     "id": "q66",
+     "num": "66",
+     "type": "free",
+     "points": 15,
+     "topic": "e",
+     "prompt": "Traditionally, studies separate species into r-strategists and K-strategists. However, conventional literature in aquatic sciences uses three different categories to place marine species. Name these categories and describe the life history characteristics of these groupings. Using this information, define 'resilience' and 'resistance', and evaluate whether each category would be considered resilient, resistant, both, or neither to fisheries pressure.",
+     "answerSource": "key",
+     "explanation": "The key credits periodic = resistant only, opportunistic = resilient only, and equilibrium = neither; the rubric here also gives points for naming and describing the three groups as the question asks.",
+     "rubric": [
+      {
+       "text": "Names periodic strategists",
+       "pts": 1
+      },
+      {
+       "text": "Names opportunistic strategists",
+       "pts": 1
+      },
+      {
+       "text": "Names equilibrium strategists",
+       "pts": 1
+      },
+      {
+       "text": "Periodic: late maturity, large size, very high fecundity, many batches of eggs (iteroparous batch spawners), low juvenile survival",
+       "pts": 1
+      },
+      {
+       "text": "Opportunistic: small, short-lived, mature early, reproduce quickly",
+       "pts": 1
+      },
+      {
+       "text": "Equilibrium: few, large eggs or live young with parental care, late maturity",
+       "pts": 1
+      },
+      {
+       "text": "Resistance = ability to maintain numbers while being fished",
+       "pts": 1
+      },
+      {
+       "text": "Resistance relates to the number of eggs/egg batches per year",
+       "pts": 1
+      },
+      {
+       "text": "Resilience = ability of a population to recover after being fished",
+       "pts": 1
+      },
+      {
+       "text": "Resilience relates to the rate of reaching sexual maturity",
+       "pts": 1
+      },
+      {
+       "text": "Periodic strategists are resistant: many egg classes per year spread mortality",
+       "pts": 1
+      },
+      {
+       "text": "Periodic strategists are not resilient",
+       "pts": 1
+      },
+      {
+       "text": "Opportunistic strategists are resilient: they mature fast and refill their age structure quickly",
+       "pts": 1
+      },
+      {
+       "text": "Opportunistic strategists are not resistant",
+       "pts": 1
+      },
+      {
+       "text": "Equilibrium strategists are neither resistant nor resilient",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "The three categories (Winemiller's model) are periodic, opportunistic and equilibrium strategists. Periodic strategists (cod, tuna) are large, mature late and spawn huge numbers of eggs in many batches with low juvenile survival. Opportunistic strategists (anchovies, small baitfish) are small, short-lived and mature early, reproducing quickly. Equilibrium strategists (sharks, rays) produce few, large young with high parental investment and mature late. Resistance is a population's ability to keep its numbers while being fished, linked to how many eggs it produces per year; resilience is its ability to recover after being fished down, linked to how fast it reaches maturity. Periodic strategists are resistant (many egg batches spread out mortality) but not resilient. Opportunistic strategists are resilient (fast maturity refills the age structure) but not resistant. Equilibrium strategists are neither."
+    },
+    {
+     "id": "q67",
+     "num": "67",
+     "type": "short",
+     "points": 1,
+     "topic": "h",
+     "prompt": "What is the common name of Organism D, as stated on the rules?",
+     "figures": [
+      {
+       "page": 13,
+       "imgs": [
+        "p13i1"
+       ]
+      }
+     ],
+     "answerSource": "key",
+     "explanation": "The mottled, heavy-bodied fish is a grouper.",
+     "accept": [
+      "Grouper",
+      "groupers"
+     ]
+    },
+    {
+     "id": "q68",
+     "num": "68",
+     "type": "free",
+     "points": 2,
+     "topic": "a",
+     "prompt": "Would Organism D be considered a neritic species? Why or why not?",
+     "figures": [
+      {
+       "page": 13,
+       "imgs": [
+        "p13i1"
+       ]
+      }
+     ],
+     "answerSource": "key",
+     "explanation": "The neritic zone is the shallow water over the continental shelf, where coral reefs are.",
+     "rubric": [
+      {
+       "text": "Yes",
+       "pts": 1
+      },
+      {
+       "text": "Reefs, where groupers live, are over the continental shelf / littoral zone (neritic zone)",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Yes. Groupers live on reefs and rocky bottoms over the continental shelf, which is the neritic zone."
+    },
+    {
+     "id": "q69",
+     "num": "69",
+     "type": "free",
+     "points": 3,
+     "topic": "h",
+     "prompt": "Explain the benefit of oscillatory swimming to Organism D.",
+     "figures": [
+      {
+       "page": 13,
+       "imgs": [
+        "p13i1"
+       ]
+      }
+     ],
+     "answerSource": "key",
+     "explanation": "Fin-based oscillatory swimming trades speed for fine control and stillness, which suits a sit-and-wait predator.",
+     "rubric": [
+      {
+       "text": "Groupers are ambush predators",
+       "pts": 1
+      },
+      {
+       "text": "Oscillatory (fin-based) swimming lets them hold still / hover in the water",
+       "pts": 1
+      },
+      {
+       "text": "So they can surprise and attack prey",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Groupers are ambush predators. Oscillatory swimming, sculling with the fins instead of undulating the body, lets them hover nearly motionless next to cover and then lunge at prey that comes close."
+    },
+    {
+     "id": "q70",
+     "num": "70",
+     "type": "short",
+     "points": 1,
+     "topic": "h",
+     "prompt": "Would Organism D be considered a generalist or a specialist?",
+     "figures": [
+      {
+       "page": 13,
+       "imgs": [
+        "p13i1"
+       ]
+      }
+     ],
+     "answerSource": "key",
+     "explanation": "Groupers eat a wide range of fish, crustaceans and cephalopods, so they are generalists.",
+     "accept": [
+      "Generalist"
+     ]
+    },
+    {
+     "id": "q71",
+     "num": "71",
+     "type": "free",
+     "points": 1,
+     "topic": "h",
+     "prompt": "Explain the role of seagrass beds to this species.",
+     "figures": [
+      {
+       "page": 13,
+       "imgs": [
+        "p13i1"
+       ]
+      }
+     ],
+     "answerSource": "key",
+     "explanation": "Seagrass beds are nursery habitat for many reef fish.",
+     "rubric": [
+      {
+       "text": "Juvenile groupers use seagrass beds as nursery habitat / protection from predators",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Juvenile groupers hide and feed in seagrass beds, which shelter them from predators until they are big enough to move to the reef."
+    },
+    {
+     "id": "q72",
+     "num": "72",
+     "type": "short",
+     "points": 1,
+     "topic": "h",
+     "prompt": "What is the common name of Organism E, as stated exactly on the rules?",
+     "figures": [
+      {
+       "page": 14,
+       "imgs": [
+        "p14i1"
+       ]
+      }
+     ],
+     "answerSource": "key",
+     "explanation": "The white fish with black polka dots is the barramundi cod (humpback grouper).",
+     "accept": [
+      "Barramundi Cod",
+      "barramundi",
+      "humpback grouper",
+      "panther grouper",
+      "Cromileptes altivelis"
+     ]
+    },
+    {
+     "id": "q73",
+     "num": "73",
+     "type": "free",
+     "points": 1,
+     "topic": "a",
+     "prompt": "This organism is considered a demersal species. Define the term 'demersal'.",
+     "figures": [
+      {
+       "page": 14,
+       "imgs": [
+        "p14i1"
+       ]
+      }
+     ],
+     "answerSource": "key",
+     "explanation": "Demersal species are bottom-associated, as opposed to pelagic species of the open water column. The key words it as associated with, but not living on, the ocean floor.",
+     "rubric": [
+      {
+       "text": "Lives and feeds on or near the bottom (associated with the sea floor)",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Demersal fish live and feed on or near the sea floor instead of in open water."
+    },
+    {
+     "id": "q74",
+     "num": "74",
+     "type": "mc",
+     "points": 1,
+     "topic": "h",
+     "prompt": "True or False: Organism E stumbles upon a region with lively vegetation and a seafloor full of clay and sandy sediments. This habitat is ideal for this organism.",
+     "figures": [
+      {
+       "page": 14,
+       "imgs": [
+        "p14i1"
+       ]
+      }
+     ],
+     "answerSource": "key",
+     "explanation": "Barramundi cod live in clear lagoons and on coral reefs with rocky cover and caves to hide in, not on vegetated mud and sand bottoms.",
+     "choices": [
+      "True",
+      "False"
+     ],
+     "answer": 1
+    },
+    {
+     "id": "q75",
+     "num": "75",
+     "type": "mc",
+     "points": 1,
+     "topic": "h",
+     "prompt": "True or False: Once laid, Organism E will guard their eggs until they hatch.",
+     "figures": [
+      {
+       "page": 14,
+       "imgs": [
+        "p14i1"
+       ]
+      }
+     ],
+     "answerSource": "key",
+     "explanation": "Like other groupers, barramundi cod are broadcast spawners; the eggs drift as plankton with no parental care.",
+     "choices": [
+      "True",
+      "False"
+     ],
+     "answer": 1
+    },
+    {
+     "id": "q76",
+     "num": "76",
+     "type": "free",
+     "points": 1,
+     "topic": "h",
+     "prompt": "Organism E is considered part of a monophyletic group. What is a monophyletic group?",
+     "figures": [
+      {
+       "page": 14,
+       "imgs": [
+        "p14i1"
+       ]
+      }
+     ],
+     "answerSource": "key",
+     "explanation": "The key words it as every member of the group sharing the same common ancestor.",
+     "rubric": [
+      {
+       "text": "A group that includes a common ancestor and all of its descendants",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "A monophyletic group (clade) is made up of one common ancestor and all of its descendants."
+    },
+    {
+     "id": "q77",
+     "num": "77",
+     "type": "free",
+     "points": 2,
+     "topic": "h",
+     "prompt": "What is the IUCN? What status was this species given by the IUCN?",
+     "figures": [
+      {
+       "page": 14,
+       "imgs": [
+        "p14i1"
+       ]
+      }
+     ],
+     "answerSource": "key",
+     "explanation": "The key gives Data Deficient, the barramundi cod's Red List status at the time (it had earlier been listed as Vulnerable).",
+     "rubric": [
+      {
+       "text": "International Union for the Conservation of Nature",
+       "pts": 1
+      },
+      {
+       "text": "Data Deficient",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "The IUCN is the International Union for Conservation of Nature, which keeps the Red List of threatened species. The barramundi cod is listed as Data Deficient."
+    },
+    {
+     "id": "q78",
+     "num": "78",
+     "type": "free",
+     "points": 1,
+     "topic": "h",
+     "prompt": "This organism is in the Class Actinopterygii. What does this show about its evolutionary advancedness?",
+     "figures": [
+      {
+       "page": 14,
+       "imgs": [
+        "p14i1"
+       ]
+      }
+     ],
+     "answerSource": "key",
+     "explanation": "Ray-finned fishes (especially teleosts) are the most recently diversified and species-rich fish lineage.",
+     "rubric": [
+      {
+       "text": "It belongs to the most advanced/derived and diverse class of fishes (ray-finned fishes)",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Actinopterygii, the ray-finned fishes, is the largest and most derived class of fishes, so the barramundi cod belongs to the most evolutionarily advanced fish group."
+    },
+    {
+     "id": "q79",
+     "num": "79",
+     "type": "free",
+     "points": 3,
+     "topic": "h",
+     "prompt": "Differentiate between a holotype, paratype, and neotype.",
+     "answerSource": "key",
+     "explanation": "These are type specimens that anchor a species name in taxonomy.",
+     "rubric": [
+      {
+       "text": "Holotype: the single specimen the species was originally described and named from",
+       "pts": 1
+      },
+      {
+       "text": "Paratype: other specimens from the original description that show the species' characteristics and act as reference equivalents",
+       "pts": 1
+      },
+      {
+       "text": "Neotype: a specimen chosen later to replace a lost or destroyed holotype",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "A holotype is the one specimen on which a species' name and description are based. Paratypes are the other specimens listed in the original description, used as additional references. A neotype is a specimen designated later to replace a holotype that has been lost or destroyed."
+    }
+   ]
+  },
+  {
+   "title": "Water Chemistry and Monitoring",
+   "questions": [
+    {
+     "id": "q80",
+     "num": "80",
+     "type": "numeric",
+     "points": 1,
+     "topic": "c",
+     "prompt": "What is the pH of the equivalence point?",
+     "figures": [
+      {
+       "page": 15,
+       "imgs": [
+        "p15i1"
+       ]
+      }
+     ],
+     "answerSource": "key",
+     "explanation": "The vertical drop is centered at pH 7, as expected for a strong acid–strong base titration.",
+     "value": 7,
+     "tol": 0.3
+    },
+    {
+     "id": "q81",
+     "num": "81",
+     "type": "mc",
+     "points": 1,
+     "topic": "c",
+     "prompt": "Based on the graph, a _____ is being titrated with a _____?",
+     "figures": [
+      {
+       "page": 15,
+       "imgs": [
+        "p15i1"
+       ]
+      }
+     ],
+     "answerSource": "key",
+     "explanation": "The curve starts near pH 13, drops sharply over a wide pH range and has its equivalence point at pH 7, which happens when both acid and base are strong.",
+     "choices": [
+      "Strong acid, strong base",
+      "Strong acid, weak base",
+      "Weak acid, strong base",
+      "Weak acid, weak base",
+      "Weak base, weak base",
+      "Strong acid, weak acid"
+     ],
+     "answer": 0
+    },
+    {
+     "id": "q82",
+     "num": "82",
+     "type": "numeric",
+     "points": 1,
+     "topic": "c",
+     "prompt": "What is the pH at the first equivalence point?",
+     "figures": [
+      {
+       "page": 16,
+       "imgs": [
+        "p16i1"
+       ]
+      }
+     ],
+     "answerSource": "key",
+     "explanation": "The first steep rise is centered at about pH 3.5 (the key accepts 3.2–3.8).",
+     "value": 3.5,
+     "tol": 0.3
+    },
+    {
+     "id": "q83",
+     "num": "83",
+     "type": "numeric",
+     "points": 1,
+     "topic": "c",
+     "prompt": "What is the pH of the second equivalence point?",
+     "figures": [
+      {
+       "page": 16,
+       "imgs": [
+        "p16i1"
+       ]
+      }
+     ],
+     "answerSource": "key",
+     "explanation": "The second steep rise is centered at about pH 7.5–8 (key range).",
+     "value": 7.75,
+     "tol": 0.25
+    },
+    {
+     "id": "q84",
+     "num": "84",
+     "type": "free",
+     "points": 2,
+     "topic": "c",
+     "prompt": "Explain why there are two bumps in this titration graph instead of one.",
+     "figures": [
+      {
+       "page": 16,
+       "imgs": [
+        "p16i1"
+       ]
+      }
+     ],
+     "answerSource": "key",
+     "explanation": "Each ionizable proton gives its own buffer region and equivalence point.",
+     "rubric": [
+      {
+       "text": "The acid is diprotic",
+       "pts": 1
+      },
+      {
+       "text": "It has two hydrogen ions that dissociate one after the other, each giving its own equivalence point",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "The acid is diprotic: it has two acidic hydrogens that are removed one at a time, so there are two equivalence points."
+    },
+    {
+     "id": "q85",
+     "num": "85",
+     "type": "mc",
+     "points": 1,
+     "topic": "c",
+     "prompt": "Based on the graph, a _____ is being titrated with a _____?",
+     "figures": [
+      {
+       "page": 16,
+       "imgs": [
+        "p16i1"
+       ]
+      }
+     ],
+     "answerSource": "key",
+     "explanation": "The curve starts acidic and rises through buffer regions to a basic end point (above 7) near pH 10, typical of a weak (diprotic) acid titrated with a strong base.",
+     "choices": [
+      "Strong acid, strong base",
+      "Weak acid, weak base",
+      "Strong acid, weak base",
+      "Weak acid, strong base",
+      "Weak base, strong base",
+      "Strong base, weak base"
+     ],
+     "answer": 3
+    },
+    {
+     "id": "q86",
+     "num": "86",
+     "type": "numeric",
+     "points": 1,
+     "topic": "c",
+     "prompt": "At what temperature, in Kelvin, is water most dense? Round to the nearest whole number.",
+     "answerSource": "key",
+     "explanation": "Pure water is densest at about 4 °C, which is 277 K (4 + 273.15).",
+     "value": 277,
+     "tol": 0,
+     "unit": "K"
+    },
+    {
+     "id": "q87",
+     "num": "87",
+     "type": "numeric",
+     "points": 1,
+     "topic": "c",
+     "prompt": "Under normal conditions, aragonite saturation will not exceed _____ Ω in a solution of water.",
+     "answerSource": "key",
+     "explanation": "The key's answer is 1, the point where a solution is exactly saturated with aragonite. Note that warm surface seawater is actually supersaturated, with Ω(aragonite) around 3–4, so this question is shaky.",
+     "value": 1,
+     "tol": 0,
+     "unit": "Ω"
+    },
+    {
+     "id": "q88",
+     "num": "88",
+     "type": "mc",
+     "points": 1,
+     "topic": "f",
+     "prompt": "An influx of fecal coliform into the Mississippi River is likely a _____ source of pollution.",
+     "answerSource": "key",
+     "explanation": "Fecal coliform reaching the Mississippi mostly comes from diffuse sources (livestock and farm runoff, septic systems, wildlife across the watershed), so it is nonpoint source pollution.",
+     "choices": [
+      "point",
+      "nonpoint"
+     ],
+     "answer": 1
+    },
+    {
+     "id": "q89",
+     "num": "89",
+     "type": "mc",
+     "points": 1,
+     "topic": "i",
+     "prompt": "What are the units for pH?",
+     "answerSource": "key",
+     "explanation": "pH = −log[H⁺] is a logarithm, so it has no units.",
+     "choices": [
+      "mg/L",
+      "M",
+      "mM",
+      "moles",
+      "g/L",
+      "It is a unitless quantity"
+     ],
+     "answer": 5
+    },
+    {
+     "id": "q90",
+     "num": "90",
+     "type": "mc",
+     "points": 1,
+     "topic": "c",
+     "prompt": "What location is commonly used to test the levels of dissolved carbon dioxide (and therefore pH) in the ocean by most international organizations?",
+     "answerSource": "key",
+     "explanation": "Mauna Loa Observatory runs the longest CO₂ record (the Keeling Curve), and nearby Station ALOHA off Hawaii measures ocean CO₂ and pH. Strictly, Mauna Loa itself measures atmospheric CO₂.",
+     "choices": [
+      "Nassau, Bahamas",
+      "Jakarta, Indonesia",
+      "Dublin, Ireland",
+      "Sydney, Australia",
+      "Mauna Loa, Hawaii, United States",
+      "Cape Town, South Africa"
+     ],
+     "answer": 4
+    },
+    {
+     "id": "q91",
+     "num": "91",
+     "type": "numeric",
+     "points": 1,
+     "topic": "c",
+     "prompt": "A sample of salt water has a pH of 7.4. What is its pOH? (Mind your significant figures.)",
+     "answerSource": "key",
+     "explanation": "pH + pOH = 14, so pOH = 14 − 7.4 = 6.6.",
+     "value": 6.6,
+     "tol": 0.01
+    },
+    {
+     "id": "q92",
+     "num": "92",
+     "type": "short",
+     "points": 2,
+     "topic": "c",
+     "prompt": "A sample of salt water has a [H⁺] of 5.26×10⁻⁸ M. What is the [H₃O⁺]? Ensure sig figs are accurately recorded.",
+     "answerSource": "key",
+     "explanation": "[H⁺] and [H₃O⁺] are two ways of writing the same thing (a free proton is attached to water), so [H₃O⁺] = 5.26×10⁻⁸ M.",
+     "accept": [
+      "5.26*10^-8",
+      "5.26 x 10^-8 M",
+      "5.26 x 10^-8",
+      "5.26×10⁻⁸ M",
+      "5.26e-8"
+     ]
+    },
+    {
+     "id": "q93",
+     "num": "93",
+     "type": "short",
+     "points": 2,
+     "topic": "c",
+     "prompt": "A sample of salt water has a [H⁺] of 5.26×10⁻⁸ M. What is the [OH⁻]? Ensure sig figs are accurately recorded.",
+     "answerSource": "key",
+     "explanation": "[OH⁻] = Kw/[H⁺] = 1.0×10⁻¹⁴ / 5.26×10⁻⁸ = 1.90×10⁻⁷ M (three sig figs).",
+     "accept": [
+      "1.90*10^-7",
+      "1.90 x 10^-7 M",
+      "1.90 x 10^-7",
+      "1.90×10⁻⁷ M",
+      "1.90e-7"
+     ]
+    },
+    {
+     "id": "q94",
+     "num": "94",
+     "type": "numeric",
+     "points": 2,
+     "topic": "c",
+     "prompt": "A sample of salt water has a [H⁺] of 5.26×10⁻⁸ M. What is the pOH to two decimal places?",
+     "answerSource": "key",
+     "explanation": "pH = −log(5.26×10⁻⁸) = 7.28, so pOH = 14 − 7.28 = 6.72.",
+     "value": 6.72,
+     "tol": 0.005
+    },
+    {
+     "id": "q95a",
+     "num": "95a",
+     "type": "short",
+     "points": 1,
+     "topic": "a",
+     "prompt": "In one of the 'deserts of the ocean,' would you expect high or low light penetration?",
+     "answerSource": "key",
+     "explanation": "With almost no phytoplankton or particles, gyre-center water is very clear, so light penetrates deep.",
+     "accept": [
+      "High"
+     ]
+    },
+    {
+     "id": "q95b",
+     "num": "95b",
+     "type": "short",
+     "points": 1,
+     "topic": "b",
+     "prompt": "In one of the 'deserts of the ocean,' would you expect high or low organic N?",
+     "answerSource": "key",
+     "explanation": "Downwelling and stratification keep nutrients and organic nitrogen scarce in the sunlit layer.",
+     "accept": [
+      "Low"
+     ]
+    },
+    {
+     "id": "q95c",
+     "num": "95c",
+     "type": "short",
+     "points": 1,
+     "topic": "c",
+     "prompt": "In one of the 'deserts of the ocean,' would you expect high or low dissolved oxygen?",
+     "answerSource": "key",
+     "explanation": "The key's answer is low: with little photosynthesis, oxygen production is low. (Surface water there is actually near saturation, but warm water holds less O₂.)",
+     "accept": [
+      "Low"
+     ]
+    },
+    {
+     "id": "q96",
+     "num": "96",
+     "type": "free",
+     "points": 2,
+     "topic": "j",
+     "prompt": "Homoiohaline solutions have a _____ salinity while polyhaline solutions have a _____ salinity.",
+     "answerSource": "key",
+     "explanation": "Homoiohaline waters such as the open ocean keep a stable salinity. The key uses 'polyhaline' to mean changing salinity, as in estuaries. In the Venice system it is the 18–30 ppt brackish zone, which does fluctuate.",
+     "rubric": [
+      {
+       "text": "Homoiohaline: constant (stable) salinity",
+       "pts": 1
+      },
+      {
+       "text": "Polyhaline: changing (variable) salinity",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Homoiohaline: constant salinity. Polyhaline (as the key uses it): changing salinity."
+    },
+    {
+     "id": "q97",
+     "num": "97",
+     "type": "mc",
+     "points": 2,
+     "topic": "i",
+     "prompt": "_____ is the condition where dissolved oxygen concentrations in water fall below 30% saturation, which is typically below 2 mg/L.",
+     "answerSource": "key",
+     "explanation": "Hypoxia is low (not zero) oxygen, usually below 2 mg/L; anoxia means no oxygen at all.",
+     "choices": [
+      "Hyperoxia",
+      "Meromictic",
+      "Anoxia",
+      "Hypoxia",
+      "Mortichnia",
+      "Oxocline"
+     ],
+     "answer": 3
+    },
+    {
+     "id": "q98",
+     "num": "98",
+     "type": "free",
+     "points": 9,
+     "topic": "f",
+     "prompt": "Describe the zone of hypoxia in the Gulf of Mexico. What causes this zone of hypoxia? Is it seasonal or year-round? Why might the label 'dead zone' be misleading?",
+     "answerSource": "key",
+     "explanation": "The Gulf dead zone is a textbook case of eutrophication-driven hypoxia.",
+     "rubric": [
+      {
+       "text": "The Gulf of Mexico is fed by the Mississippi River",
+       "pts": 1
+      },
+      {
+       "text": "Nutrients from agricultural runoff enter the river and flow into the Gulf",
+       "pts": 1
+      },
+      {
+       "text": "Algal blooms grow on these nutrients",
+       "pts": 1
+      },
+      {
+       "text": "Decomposition of the blooms lowers dissolved oxygen",
+       "pts": 1
+      },
+      {
+       "text": "The dead zone is seasonal",
+       "pts": 1
+      },
+      {
+       "text": "It peaks in summer",
+       "pts": 1
+      },
+      {
+       "text": "Due to farming practices (spring fertilizer) and weather (spring runoff, stratification)",
+       "pts": 1
+      },
+      {
+       "text": "It is not truly dead: many animals can survive there",
+       "pts": 1
+      },
+      {
+       "text": "But many fish cannot and must leave or die",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "The Mississippi River drains most US farmland, carrying nitrogen and phosphorus fertilizer into the Gulf of Mexico. These nutrients fuel large algal blooms; when the algae die and sink, bacteria decompose them and use up the oxygen near the bottom, especially under a layer of fresher, warmer surface water. The zone is seasonal: it forms in spring and peaks in summer after fertilizer use and spring runoff, and breaks up with fall storms. 'Dead zone' is misleading because the water isn't lifeless: microbes and some tolerant animals survive, and fish usually swim away, though bottom animals that can't leave may die."
+    },
+    {
+     "id": "q99",
+     "num": "99",
+     "type": "short",
+     "points": 1,
+     "topic": "f",
+     "prompt": "_____ _____ is the term used to describe when thermal pollution increases the overall health of an ecosystem.",
+     "answerSource": "key",
+     "explanation": "When warm discharge benefits an ecosystem (longer growing seasons, warm-water refuges for manatees), it is called thermal enrichment.",
+     "accept": [
+      "Thermal enrichment"
+     ]
+    },
+    {
+     "id": "q100",
+     "num": "100",
+     "type": "short",
+     "points": 1,
+     "topic": "c",
+     "prompt": "Hydroxyapatite is another name for _____ _____.",
+     "answerSource": "key",
+     "explanation": "Hydroxyapatite, Ca₅(PO₄)₃(OH), is a calcium phosphate mineral (the main mineral in bones and teeth).",
+     "accept": [
+      "calcium phosphate"
+     ]
+    },
+    {
+     "id": "q101",
+     "num": "101",
+     "type": "mc",
+     "points": 1,
+     "topic": "c",
+     "prompt": "What is the current pH of the ocean?",
+     "answerSource": "key",
+     "explanation": "Average surface ocean pH is about 8.1, down from about 8.2 before the Industrial Revolution.",
+     "choices": [
+      "8.1",
+      "7.5",
+      "7.0",
+      "6.7",
+      "6.3",
+      "5.8"
+     ],
+     "answer": 0
+    },
+    {
+     "id": "q102",
+     "num": "102",
+     "type": "mc",
+     "points": 1,
+     "topic": "j",
+     "prompt": "Salinity influences all of the following properties of water EXCEPT",
+     "answerSource": "key",
+     "explanation": "Salinity affects all four listed properties: it lowers heat capacity and oxygen solubility and raises conductivity and density. So 'none of the above' is the exception.",
+     "choices": [
+      "Heat capacity",
+      "Electrical conductivity",
+      "Density",
+      "Dissolved oxygen",
+      "All of the above",
+      "None of the above"
+     ],
+     "answer": 5
+    },
+    {
+     "id": "q103",
+     "num": "103",
+     "type": "mc",
+     "points": 1,
+     "topic": "f",
+     "prompt": "Which of the following is NOT a way in which sedimentation pollution can harm fish populations?",
+     "answerSource": "key",
+     "explanation": "The key's answer is lowering growth rates. (Sediment can in fact slow growth by making it harder to see prey, so this is a debatable key.)",
+     "choices": [
+      "Clogging fish gills",
+      "Reducing resistance to disease",
+      "Lowering growth rates",
+      "Affecting fish egg and larvae development",
+      "Impairing digestive system function"
+     ],
+     "answer": 2
+    },
+    {
+     "id": "q104",
+     "num": "104",
+     "type": "mc",
+     "points": 1,
+     "topic": "i",
+     "prompt": "Dissolved oxygen concentrations can be decreased by all of the following EXCEPT",
+     "answerSource": "key",
+     "explanation": "Wind mixes air into the water and raises DO. The key picks wind. (Decreased salinity also raises oxygen solubility, so the question is imperfect.)",
+     "choices": [
+      "Increased light intensity",
+      "Increased wind",
+      "Decreased salinity",
+      "Increased turbidity",
+      "None of the above",
+      "All of the above"
+     ],
+     "answer": 1
+    },
+    {
+     "id": "q105",
+     "num": "105",
+     "type": "mc",
+     "points": 1,
+     "topic": "i",
+     "prompt": "High levels of fecal coliform in water are associated with all of the following EXCEPT",
+     "answerSource": "key",
+     "explanation": "Typhoid, dysentery, gastroenteritis and hepatitis A all spread by the fecal–oral route through contaminated water. Tuberculosis is airborne.",
+     "choices": [
+      "Tuberculosis",
+      "Typhoid fever",
+      "Dysentery",
+      "Gastroenteritis",
+      "Hepatitis",
+      "All of the above are associated with typhoid fever"
+     ],
+     "answer": 0
+    },
+    {
+     "id": "q106",
+     "num": "106",
+     "type": "free",
+     "points": 2,
+     "topic": "j",
+     "prompt": "What is the difference between a hydrometer and a salinometer?",
+     "answerSource": "key",
+     "explanation": "Both are used to find salinity, but the hydrometer reads density, not salinity itself.",
+     "rubric": [
+      {
+       "text": "A hydrometer measures specific gravity (density)",
+       "pts": 1
+      },
+      {
+       "text": "A salinometer measures salinity (often from conductivity)",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "A hydrometer floats in the sample and measures specific gravity (density), which then has to be converted to salinity; a salinometer measures salinity directly, usually from electrical conductivity."
+    },
+    {
+     "id": "q107",
+     "num": "107",
+     "type": "multi",
+     "points": 1,
+     "topic": "i",
+     "prompt": "Select each option that is used to test for phosphates, if any.",
+     "answerSource": "key",
+     "explanation": "Vanadomolybdophosphoric acid and stannous chloride are standard colorimetric phosphate methods. Jackson candle is turbidity, multiple tube dilution is coliform bacteria, and PDA and UV spectrophotometry are nitrate methods.",
+     "choices": [
+      "Jackson Candle Method",
+      "Vanadomolybdophosphoric Acid Method",
+      "Stannous Chloride Method",
+      "Multiple Tube Dilution",
+      "Phenoldisulphonic Acid (PDA) Method",
+      "Ultraviolet Spectrophotometric Method"
+     ],
+     "answers": [
+      1,
+      2
+     ]
+    },
+    {
+     "id": "q108",
+     "num": "108",
+     "type": "numeric",
+     "points": 1,
+     "topic": "c",
+     "prompt": "How many times more acidic is a solution of pH 4 than a solution of pH 8?",
+     "answerSource": "key",
+     "explanation": "Each pH unit is a factor of 10, so 4 units = 10⁴ = 10,000 times more acidic.",
+     "value": 10000,
+     "tol": 0
+    },
+    {
+     "id": "q109",
+     "num": "109",
+     "type": "free",
+     "points": 3,
+     "topic": "i",
+     "prompt": "Describe the steps of the Jackson Candle Method.",
+     "answerSource": "key",
+     "explanation": "The Jackson candle turbidimeter was the original turbidity method, measuring how much water it takes to block a light source.",
+     "rubric": [
+      {
+       "text": "Look at a candle flame through a column (tube) of the water sample",
+       "pts": 1
+      },
+      {
+       "text": "Add water until the flame's image just disappears and measure the column length",
+       "pts": 1
+      },
+      {
+       "text": "The longer the column needed, the lower the turbidity",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "A standard candle is lit under a flat-bottomed glass tube. The sample is poured in (or let out) until the flame's image can no longer be seen from above, and the depth of water is read off a scale calibrated in Jackson Turbidity Units. A longer column means clearer, less turbid water."
+    },
+    {
+     "id": "q110",
+     "num": "110",
+     "type": "multi",
+     "points": 1,
+     "topic": "d",
+     "prompt": "Pipes are often color-coded to indicate what substance is traveling through them. Select every option that currently matches the pipe color with the substance that passes through it.",
+     "answerSource": "key",
+     "explanation": "In the color code the key uses, silver-grey means steam and green means water (including seawater). Brown means oils and yellow means gases in general, so those pairings were counted wrong.",
+     "choices": [
+      "Silver: Steam",
+      "Green: Seawater",
+      "Brown: Non-fuel oils",
+      "Yellow: Non-flammable gases",
+      "Red: Chlorine gas",
+      "Light grey: Greywater"
+     ],
+     "answers": [
+      0,
+      1
+     ]
+    },
+    {
+     "id": "q111",
+     "num": "111",
+     "type": "short",
+     "points": 1,
+     "topic": "f",
+     "prompt": "The Federal Water Pollution Control Act was amended in 1972 and is now known as the _____ _____ _____. This has made it unlawful to discharge any pollutant from a point source into navigable waters, unless a permit is obtained.",
+     "answerSource": "key",
+     "explanation": "The 1972 amendments created the Clean Water Act and its NPDES permit system for point-source discharges.",
+     "accept": [
+      "Clean Water Act",
+      "CWA"
+     ]
+    },
+    {
+     "id": "q112",
+     "num": "112",
+     "type": "short",
+     "points": 1,
+     "topic": "i",
+     "prompt": "Write the chemical formula for orthophosphate.",
+     "answerSource": "key",
+     "explanation": "Orthophosphate is PO₄³⁻, the simplest phosphate ion and the reactive form that phosphate tests measure.",
+     "accept": [
+      "PO₄³⁻",
+      "PO4 3-",
+      "PO4^3-",
+      "(PO4)3-",
+      "PO4"
+     ]
+    },
+    {
+     "id": "q113",
+     "num": "113",
+     "type": "short",
+     "points": 1,
+     "topic": "i",
+     "prompt": "What is the EPA-approved method to measure orthophosphate?",
+     "answerSource": "key",
+     "explanation": "The ascorbic acid method (EPA 365.2/365.3, Standard Methods 4500-P E) reacts phosphate with molybdate and ascorbic acid to make a blue color read on a spectrophotometer.",
+     "accept": [
+      "Ascorbic acid method",
+      "ascorbic acid",
+      "EPA Method 365.1",
+      "EPA 365.2"
+     ]
+    },
+    {
+     "id": "q114",
+     "num": "114",
+     "type": "multi",
+     "points": 1,
+     "topic": "i",
+     "prompt": "Select the options where the terms are correctly matched with their definitions.",
+     "answerSource": "corrected",
+     "explanation": "NTU (scattered light) and nitrification (ammonium → nitrite, the first step) are correct. A seasonal thermocline forms near the surface in spring/summer; a halocline is defined by salinity (rapid density change is a pycnocline); aragonite is a CaCO₃ mineral; and brine is over 50 ppt (50,000 ppm), not 50 ppm. The key also marked the brine option, but 50 ppm is barely brackish, so that option was removed.",
+     "choices": [
+      "Seasonal thermocline: a thermocline that develops in deeper water during the fall months due to the change from warmer to colder weather",
+      "Nephelometric Turbidity Units: a way to measure turbidity showing the tendency of particles to scatter a light beam that is focused on them",
+      "Halocline: the layer in a stratified water column in which water density increases rapidly with depth",
+      "Nitrification: the conversion of ammonium into nitrites",
+      "Aragonite: measurement of the levels of hydroxyapatite in a body of water",
+      "Brine: a solution of water with over 50 ppm of salts dissolved within it"
+     ],
+     "answers": [
+      1,
+      3
+     ]
+    },
+    {
+     "id": "q115",
+     "num": "115",
+     "type": "multi",
+     "points": 1,
+     "topic": "j",
+     "prompt": "When seawater undergoes evaporation, which is true?",
+     "answerSource": "key",
+     "explanation": "Evaporation removes only water, so salinity rises but the major ions keep the same ratios (the principle of constant proportions). The key did not mark D, though K⁺ is one of the major ions and also keeps its proportion.",
+     "choices": [
+      "The remaining water becomes more saline",
+      "The proportions of Na and other ions change",
+      "The proportion of the major ions remain the same",
+      "The proportion of K to other ions remain constant"
+     ],
+     "answers": [
+      0,
+      2
+     ]
+    },
+    {
+     "id": "q116",
+     "num": "116",
+     "type": "mc",
+     "points": 1,
+     "topic": "b",
+     "prompt": "What is the chemical formula for ammonia?",
+     "answerSource": "corrected",
+     "explanation": "Ammonia is NH₃. NH₄⁺ is the ammonium ion, which forms when ammonia picks up a proton. The key marked NH₄, which is wrong, so the answer was corrected to NH₃.",
+     "choices": [
+      "NH₃",
+      "H₂N",
+      "HCN",
+      "NH₄",
+      "NH",
+      "N₂H₄"
+     ],
+     "answer": 0
+    },
+    {
+     "id": "q117",
+     "num": "117",
+     "type": "short",
+     "points": 1,
+     "topic": "c",
+     "prompt": "Graphs A and B plot concentrations of ions (mg/L) against salinity in an estuary. What ion would be represented by graph A? State the ion's full name.",
+     "figures": [
+      {
+       "page": 21,
+       "imgs": [
+        "p21i1"
+       ]
+      }
+     ],
+     "answerSource": "key",
+     "explanation": "The key gives iron: dissolved iron from river water quickly flocculates and precipitates as it meets salty water, so its points fall far below the straight dilution (mixing) line.",
+     "accept": [
+      "Iron"
+     ]
+    },
+    {
+     "id": "q118",
+     "num": "118",
+     "type": "short",
+     "points": 1,
+     "topic": "c",
+     "prompt": "What ion would be represented by graph B? State the ion's full name.",
+     "figures": [
+      {
+       "page": 21,
+       "imgs": [
+        "p21i1"
+       ]
+      }
+     ],
+     "answerSource": "key",
+     "explanation": "The key gives manganese, whose concentration falls with salinity close to (but scattered around) the mixing line.",
+     "accept": [
+      "Manganese"
+     ]
+    },
+    {
+     "id": "q119",
+     "num": "119",
+     "type": "mc",
+     "points": 1,
+     "topic": "a",
+     "prompt": "Which region labeled with a letter is located in a zone of nutrient upwelling?",
+     "figures": [
+      {
+       "page": 22,
+       "imgs": [
+        "p22i1"
+       ]
+      }
+     ],
+     "answerSource": "key",
+     "explanation": "D sits along the Benguela Current off southwest Africa, a major eastern-boundary coastal upwelling zone.",
+     "choices": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F"
+     ],
+     "answer": 3
+    },
+    {
+     "id": "q120",
+     "num": "120",
+     "type": "mc",
+     "points": 1,
+     "topic": "a",
+     "prompt": "Which region labeled with a letter would you expect to have the lowest productivity?",
+     "figures": [
+      {
+       "page": 22,
+       "imgs": [
+        "p22i1"
+       ]
+      }
+     ],
+     "answerSource": "key",
+     "explanation": "The key chose C, in the South Atlantic off southern South America; the gyre-side, nutrient-poor waters there are low in productivity.",
+     "choices": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F"
+     ],
+     "answer": 2
+    }
+   ]
+  }
+ ]
+}

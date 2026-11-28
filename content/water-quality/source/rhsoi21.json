@@ -1,0 +1,2438 @@
+{
+ "id": "rhsoi21",
+ "title": "River Hill Invitational 2021",
+ "tournament": "River Hill Science Olympiad Invitational",
+ "year": 2021,
+ "division": "C",
+ "timeLimit": 50,
+ "officialKey": true,
+ "notes": "Answers come from the official River Hill key. Several key answers were clearly wrong and have been corrected (r vs. K selection was reversed, zooxanthellae are dinoflagellates not bacteria, two BOD values, conductivity vs. salinity, the wrasse/parrotfish Venn diagram, bioaccumulation vs. biomagnification); each corrected answer says what changed. The two tiebreakers are left out.",
+ "skipped": [
+  {
+   "num": "96",
+   "reason": "tiebreaker (how much a person pays for water per day) with no checkable answer"
+  },
+  {
+   "num": "97",
+   "reason": "tiebreaker, not scored"
+  }
+ ],
+ "sections": [
+  {
+   "title": "Part I: Marine and Estuary Ecology",
+   "questions": [
+    {
+     "id": "q1",
+     "num": "1",
+     "type": "short",
+     "prompt": "Identify the type of estuary shown (by how it was formed).",
+     "accept": [
+      "fjord",
+      "fjord estuary",
+      "glacial estuary",
+      "glacier-formed estuary"
+     ],
+     "points": 1,
+     "topic": "a",
+     "answerSource": "key",
+     "explanation": "The narrow, deep, steep-sided U-shaped basin is the signature of a fjord, a valley carved by a glacier and then flooded by the sea.",
+     "figures": [
+      {
+       "page": 2,
+       "imgs": [
+        "p2i1"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "q2",
+     "num": "2",
+     "type": "free",
+     "prompt": "Explain how this type of estuary (a fjord) is formed.",
+     "rubric": [
+      {
+       "text": "Glaciers carve out a deep, steep-sided (U-shaped) valley",
+       "pts": 1
+      },
+      {
+       "text": "The glacier retreats and the sea floods the deep valley",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Fjords are created by glaciers. A glacier carves a deep, steep valley; when it melts and retreats, the ocean rushes in and fills the narrow, deep depression.",
+     "points": 2,
+     "topic": "a",
+     "answerSource": "key",
+     "explanation": "Fjords are drowned glacial valleys: glacial erosion makes the basin, and post-glacial sea-level rise floods it.",
+     "figures": [
+      {
+       "page": 2,
+       "imgs": [
+        "p2i1"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "q3",
+     "num": "3",
+     "type": "short",
+     "prompt": "Provide a real world example of this type of estuary (a fjord).",
+     "accept": [
+      "Puget Sound",
+      "Norwegian fjords",
+      "Norway",
+      "Hood Canal",
+      "Milford Sound",
+      "Chile",
+      "Greenland",
+      "Scotland",
+      "Canada",
+      "New Zealand",
+      "Alaska",
+      "Glacier Bay"
+     ],
+     "points": 1,
+     "topic": "a",
+     "answerSource": "key",
+     "explanation": "Puget Sound in Washington is a series of fjord estuaries; fjords are also common in Norway, Chile, New Zealand, Greenland, Canada, Scotland and Alaska."
+    },
+    {
+     "id": "q4",
+     "num": "4",
+     "type": "short",
+     "prompt": "Identify the type of estuary shown (by how it was formed).",
+     "accept": [
+      "coastal plain",
+      "coastal plain estuary",
+      "drowned river valley",
+      "drowned river mouth",
+      "ria"
+     ],
+     "points": 1,
+     "topic": "a",
+     "answerSource": "key",
+     "explanation": "A broad, shallow, branching basin is a coastal plain (drowned river valley) estuary, the most common type.",
+     "figures": [
+      {
+       "page": 2,
+       "imgs": [
+        "p2i2"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "q5",
+     "num": "5",
+     "type": "free",
+     "prompt": "Explain how this type of estuary (coastal plain / drowned river valley) is formed.",
+     "rubric": [
+      {
+       "text": "Sea level rose (after the last ice age)",
+       "pts": 1
+      },
+      {
+       "text": "The rising sea flooded existing low-lying river valleys",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Coastal plain estuaries formed when sea level rose at the end of the last ice age and flooded existing low-lying river valleys.",
+     "points": 2,
+     "topic": "a",
+     "answerSource": "key",
+     "explanation": "Melting ice sheets raised sea level about 120 m, drowning river valleys on gently sloping coastal plains."
+    },
+    {
+     "id": "q6",
+     "num": "6",
+     "type": "short",
+     "prompt": "Provide a real world example of this type of estuary (coastal plain / drowned river valley).",
+     "accept": [
+      "Chesapeake Bay",
+      "Coos Estuary",
+      "Coos Bay",
+      "Delaware Bay",
+      "Narragansett Bay",
+      "Thames estuary"
+     ],
+     "points": 1,
+     "topic": "a",
+     "answerSource": "key",
+     "explanation": "Chesapeake Bay (East Coast) and the Coos Estuary (Oregon) are classic drowned river valleys."
+    },
+    {
+     "id": "q7",
+     "num": "7",
+     "type": "short",
+     "prompt": "Identify the type of estuary shown (by how it was formed).",
+     "accept": [
+      "tectonic",
+      "tectonic estuary",
+      "fault bay",
+      "tectonic or fault bay",
+      "bar-built"
+     ],
+     "points": 1,
+     "topic": "a",
+     "answerSource": "key",
+     "explanation": "The basin sits on a fault block that dropped down (note the offset rock layers), so it is a tectonic estuary.",
+     "figures": [
+      {
+       "page": 3,
+       "imgs": [
+        "p3i1"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "q8",
+     "num": "8",
+     "type": "short",
+     "prompt": "Where are tectonic estuaries found? (Give a location or example.)",
+     "accept": [
+      "along fault lines",
+      "San Francisco Bay",
+      "fault lines",
+      "Manukau Harbour",
+      "plate boundaries"
+     ],
+     "points": 1,
+     "topic": "a",
+     "answerSource": "key",
+     "explanation": "Tectonic estuaries form where the land sinks or folds along faults, for example San Francisco Bay along the San Andreas fault system."
+    },
+    {
+     "id": "q9",
+     "num": "9",
+     "type": "short",
+     "prompt": "Classify this estuary based on salinity and water circulation.",
+     "accept": [
+      "salt wedge",
+      "salt wedge estuary",
+      "highly stratified",
+      "highly stratified estuary"
+     ],
+     "points": 1,
+     "topic": "a",
+     "answerSource": "key",
+     "explanation": "Fresh river water flows out on top while a wedge of dense seawater (33) pushes in along the bottom, with a sharp halocline between them.",
+     "figures": [
+      {
+       "page": 3,
+       "imgs": [
+        "p3i2"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "q10",
+     "num": "10",
+     "type": "free",
+     "prompt": "Explain the specific difference between a well-mixed and a partially mixed estuary.",
+     "rubric": [
+      {
+       "text": "Partially mixed: tidal forcing is moderate, so river and seawater partly mix; salinity rises from head to mouth AND increases somewhat with depth",
+       "pts": 1.5
+      },
+      {
+       "text": "Well mixed: tidal mixing overwhelms river output, so the water column is the same salinity top to bottom; salinity changes only horizontally (head to mouth)",
+       "pts": 1.5
+      }
+     ],
+     "modelAnswer": "In a partially mixed estuary, tides are strong enough to mix some seawater upward, but river flow is still significant: salinity increases from head to mouth and also increases slightly with depth at any point. In a well-mixed (vertically mixed) estuary, tidal mixing forces exceed river output, so the water column is uniform in salinity from top to bottom and salinity only changes along the length of the estuary.",
+     "points": 3,
+     "topic": "a",
+     "answerSource": "key",
+     "explanation": "The difference is vertical stratification: partially mixed estuaries still have a weak halocline, well-mixed ones have none."
+    },
+    {
+     "id": "q11",
+     "num": "11",
+     "type": "mc",
+     "prompt": "Where do the majority of pollutants that enter estuaries come from?",
+     "choices": [
+      "Land based sources",
+      "Marine dumping"
+     ],
+     "answer": 0,
+     "points": 1,
+     "topic": "f",
+     "answerSource": "key",
+     "explanation": "About 80% of marine pollution comes from land, mostly runoff carrying nutrients, sediment and chemicals."
+    },
+    {
+     "id": "q12",
+     "num": "12",
+     "type": "free",
+     "prompt": "Explain why the second creek does not look like the first, and how this issue negatively impacts estuaries.",
+     "rubric": [
+      {
+       "text": "The second creek has excess nutrient pollution",
+       "pts": 1
+      },
+      {
+       "text": "With plenty of nutrients, cordgrass (Spartina) grows smaller root systems / less belowground biomass",
+       "pts": 1
+      },
+      {
+       "text": "Weaker roots can't hold the marsh peat and mud, so creek banks crack, collapse and erode into bare mud",
+       "pts": 1
+      },
+      {
+       "text": "Impact on estuaries: eutrophication/algae, loss of marsh habitat and coastal resilience (storm protection, filtering)",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "The first creek has normal nutrient levels; the second is nutrient-polluted. Salt marsh plants such as cordgrass (Spartina alterniflora) hold the peat, clay and silt of the marsh together with their roots and rhizomes. When the water is flooded with nutrients, the cordgrass doesn't need to grow extensive roots, so belowground biomass shrinks and the creek walls become weak and unstable. They crack, collapse and decompose into unvegetated mud. This leads to eutrophication and algal growth, loss of marsh habitat, and less coastal resilience.",
+     "points": 4,
+     "topic": "f",
+     "answerSource": "key",
+     "explanation": "This is from the Plum Island (Massachusetts) nutrient-enrichment study: added nitrogen made marsh creek banks collapse within a decade.",
+     "figures": [
+      {
+       "page": 4,
+       "imgs": [
+        "p4i1",
+        "p4i2"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "q13",
+     "num": "13",
+     "type": "free",
+     "prompt": "Victoria is incredibly passionate about her local estuary and has been noticing its decline in health (from nutrient pollution). She wants to propose ideas to local government members, teachers, farmers, and business owners. What ideas can she advocate for to combat this issue in her community?",
+     "rubric": [
+      {
+       "text": "One valid nutrient-reduction idea (e.g., use less fertilizer, limit phosphate use, compost instead of chemical fertilizer)",
+       "pts": 1
+      },
+      {
+       "text": "A second valid idea (e.g., rain gardens, green spaces, buffer strips, permeable surfaces, no-till planting)",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Reduce fertilizer use (improve soil quality, choose compost, limit phosphate), build rain gardens and green spaces, use permeable hard surfaces to cut runoff, plant riparian buffers, and use no-till planting on farms.",
+     "points": 2,
+     "topic": "f",
+     "answerSource": "key",
+     "explanation": "Any measure that keeps nitrogen and phosphorus out of runoff, or slows runoff so it soaks in, attacks the cause of the problem."
+    },
+    {
+     "id": "q14",
+     "num": "14",
+     "type": "free",
+     "prompt": "How does sedimentation affect estuary organisms?",
+     "rubric": [
+      {
+       "text": "Increases turbidity, so less light reaches aquatic plants for photosynthesis (and predators can't see prey)",
+       "pts": 1
+      },
+      {
+       "text": "Smothers the seabed/bottom dwellers, or clogs fish gills",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Sediment increases turbidity, so submerged plants can't photosynthesize and visual predators can't find prey. Settling sediment smothers the seabed and kills mud-dwellers that can't burrow up quickly, and suspended sediment can clog fish gills.",
+     "points": 2,
+     "topic": "f",
+     "answerSource": "key",
+     "explanation": "Sediment acts both in the water column (blocking light) and on the bottom (burying organisms)."
+    },
+    {
+     "id": "q15",
+     "num": "15",
+     "type": "multi",
+     "prompt": "Which of the following is caused by estuary water movement? (Select all that apply.)",
+     "choices": [
+      "Transport organisms",
+      "Increased dissolved oxygen",
+      "Protection of the organisms",
+      "Circulation of nutrients and oxygen",
+      "Transport sediments and wastes"
+     ],
+     "answers": [
+      0,
+      3,
+      4
+     ],
+     "points": 1,
+     "topic": "a",
+     "answerSource": "key",
+     "explanation": "Tides and currents move plankton and larvae, circulate nutrients and oxygen, and carry sediments and wastes in and out of the estuary."
+    },
+    {
+     "id": "q16",
+     "num": "16",
+     "type": "free",
+     "prompt": "Describe how water bugs are able to stand on water.",
+     "rubric": [
+      {
+       "text": "Surface tension from cohesion (hydrogen bonding) of water molecules (hydrophobic hairs on legs also accepted)",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Water has high surface tension because hydrogen bonds make water molecules cohesive; water striders also have hydrophobic hairs on their legs, so they don't break the surface.",
+     "points": 1,
+     "topic": "c",
+     "answerSource": "key",
+     "explanation": "Hydrogen bonding pulls surface molecules together into a film strong enough to support light insects."
+    },
+    {
+     "id": "q17",
+     "num": "17",
+     "type": "free",
+     "prompt": "What are some features that may vary along the length of an estuary?",
+     "rubric": [
+      {
+       "text": "Any valid feature such as salinity, temperature, light levels, turbidity, depth, dissolved oxygen",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Salinity (the biggest one), temperature, light levels/turbidity, depth, dissolved oxygen and sediment type all change from the river end to the ocean end.",
+     "points": 1,
+     "topic": "a",
+     "answerSource": "key",
+     "explanation": "An estuary is a gradient from fresh to salt water, so many abiotic factors change along its length."
+    },
+    {
+     "id": "q18",
+     "num": "18",
+     "type": "free",
+     "prompt": "What is the bottleneck effect?",
+     "rubric": [
+      {
+       "text": "A type of genetic drift",
+       "pts": 1
+      },
+      {
+       "text": "A population is sharply/suddenly reduced (e.g., by a disaster), so the survivors carry less genetic diversity",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "The bottleneck effect is a form of genetic drift that happens when a population is suddenly and drastically reduced (for example by a natural disaster), leaving survivors whose gene pool is a small, random sample of the original.",
+     "points": 2,
+     "topic": "e",
+     "answerSource": "key",
+     "explanation": "Because survivors are a random sample, allele frequencies change and genetic diversity drops."
+    },
+    {
+     "id": "q19",
+     "num": "19",
+     "type": "multi",
+     "prompt": "Which of the following can cause a bottleneck effect? (Select all that apply.)",
+     "choices": [
+      "Volcano eruption",
+      "Increase in salinity",
+      "Over-hunting",
+      "Deforestation",
+      "Geographic isolation",
+      "Interbreeding"
+     ],
+     "answers": [
+      0,
+      2,
+      3
+     ],
+     "points": 1,
+     "topic": "e",
+     "answerSource": "claude",
+     "confidence": "medium",
+     "explanation": "Bottlenecks come from events that suddenly kill most of a population: natural disasters, over-hunting and habitat destruction. Geographic isolation of a small group causes the founder effect instead, and interbreeding isn't a cause of population crashes."
+    },
+    {
+     "id": "q20",
+     "num": "20",
+     "type": "free",
+     "prompt": "Give an example of a food chain in the food web.",
+     "rubric": [
+      {
+       "text": "Starts with a producer or detritus (e.g., phytoplankton, benthic diatoms, detritus)",
+       "pts": 1
+      },
+      {
+       "text": "Each following link is connected by an arrow in the web (e.g., detritus -> amphipod -> Anguilla rostrata)",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Detritus -> amphipod (Gammarus) -> Anguilla rostrata (American eel). Another: phytoplankton -> pelagic copepod -> Alosa (herring).",
+     "points": 2,
+     "topic": "e",
+     "answerSource": "key",
+     "explanation": "A food chain follows one path of arrows from a producer or detritus up to a consumer.",
+     "figures": [
+      {
+       "page": 5,
+       "imgs": [
+        "p5i1"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "q21",
+     "num": "21",
+     "type": "free",
+     "prompt": "How do mangroves maintain water quality in an estuary? Order the types of mangroves from closest to farthest from the ocean: black mangroves, red mangroves, white mangroves.",
+     "rubric": [
+      {
+       "text": "Water quality role: roots trap sediment/pollutants, stabilize sediment against erosion, absorb nutrients from runoff",
+       "pts": 1
+      },
+      {
+       "text": "Order: red, black, white",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Mangrove roots stabilize sediments and prevent erosion, trap and filter sediment and pollutants, and absorb nutrients from runoff. From the ocean inland: red mangroves, then black mangroves, then white mangroves.",
+     "points": 2,
+     "topic": "g",
+     "answerSource": "key",
+     "explanation": "Red mangroves with prop roots tolerate the most flooding so they grow at the water's edge; black (with pneumatophores) are behind them and white are farthest inland."
+    },
+    {
+     "id": "q22",
+     "num": "22",
+     "type": "free",
+     "prompt": "Who is the apex predator in the food web?",
+     "rubric": [
+      {
+       "text": "Anguilla rostrata (American eel) or Perca flavescens (yellow perch) (Alosa pseudoharengus also accepted by the key)",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Anguilla rostrata (American eel) and Perca flavescens (yellow perch) are at the top: arrows lead into them but none lead out. The key also accepts Alosa pseudoharengus.",
+     "points": 1,
+     "topic": "e",
+     "answerSource": "key",
+     "explanation": "An apex predator is the organism that no other organism in the web eats.",
+     "figures": [
+      {
+       "page": 5,
+       "imgs": [
+        "p5i1"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "q23",
+     "num": "23",
+     "type": "free",
+     "prompt": "Order the steps of potable water treatment: filtration, coagulation and flocculation, disinfection, sedimentation.",
+     "rubric": [
+      {
+       "text": "Correct order: coagulation & flocculation, sedimentation, filtration, disinfection",
+       "pts": 2
+      }
+     ],
+     "modelAnswer": "1. Coagulation and flocculation: chemicals with a positive charge (e.g., alum) neutralize negatively charged particles, and gentle mixing makes them clump into larger flocs. 2. Sedimentation: the heavy flocs settle out. 3. Filtration: water passes through sand, gravel and charcoal to remove remaining particles. 4. Disinfection: chlorine, chloramine, ozone or UV kills remaining pathogens.",
+     "points": 2,
+     "topic": "d",
+     "answerSource": "corrected",
+     "explanation": "The order in the key is right, but its descriptions of sedimentation, filtration and disinfection were mixed up; the model answer gives the correct description of each step."
+    },
+    {
+     "id": "q24",
+     "num": "24",
+     "type": "free",
+     "prompt": "Label the missing steps (a-f) and describe what should be happening in those steps of wastewater treatment.",
+     "rubric": [
+      {
+       "text": "a: primary sedimentation (primary clarifier: solids settle out)",
+       "pts": 1
+      },
+      {
+       "text": "b: activated sludge process (microbes break down organic matter)",
+       "pts": 1
+      },
+      {
+       "text": "C: tertiary treatment step (e.g., filtration, nutrient removal, disinfection)",
+       "pts": 1
+      },
+      {
+       "text": "D: aerobic zone/aeration tank (air bubbled in for aerobic bacteria)",
+       "pts": 1
+      },
+      {
+       "text": "E: recycle (return activated sludge / nitrate recycle) back to the anoxic zone for denitrification",
+       "pts": 1
+      },
+      {
+       "text": "F: waste sludge (excess sludge removed)",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "a. Primary sedimentation: heavy solids settle out as raw sludge. b. Activated sludge process: microbes consume dissolved organic matter. C. Tertiary treatment: filtration, nutrient removal and disinfection before discharge. D. Aerobic zone (aeration tank): air is bubbled in so aerobic bacteria oxidize organics and nitrify ammonia. E. Recycle: activated sludge and nitrate-rich water go back to the anoxic zone for denitrification. F. Waste sludge: excess sludge from the secondary clarifier is removed for treatment.",
+     "points": 6,
+     "topic": "d",
+     "answerSource": "corrected",
+     "explanation": "The key labels C as 'secondary clarifier', but the secondary clarifier is already labeled in the diagram and C sits under 'Tertiary treatment', so C is the tertiary step (filtration/disinfection). The other labels follow the key.",
+     "figures": [
+      {
+       "page": 6,
+       "imgs": [
+        "p6i1"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "q25",
+     "num": "25",
+     "type": "free",
+     "prompt": "Name 2 downsides to a septic tank.",
+     "rubric": [
+      {
+       "text": "One valid downside (e.g., needs periodic pumping/maintenance)",
+       "pts": 1
+      },
+      {
+       "text": "A second valid downside (e.g., pipes can rupture, clogs easily, can leak/contaminate groundwater)",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "They need periodic maintenance and pumping; pipes can rupture; they clog easily (especially when the wrong things are flushed); a failing system can leak sewage into groundwater and streams.",
+     "points": 2,
+     "topic": "d",
+     "answerSource": "key",
+     "explanation": "Septic systems depend on the owner to maintain them, so failures are common sources of nutrients and bacteria."
+    },
+    {
+     "id": "q26",
+     "num": "26",
+     "type": "free",
+     "prompt": "How could a broken septic tank affect the nearby flora and fauna of a body of water?",
+     "rubric": [
+      {
+       "text": "Adds fecal matter/nutrients that fuel algae growth, lowering dissolved oxygen and blocking sunlight (or adds pathogens)",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Leaking sewage adds fecal matter and nutrients to nearby streams. The nutrients fertilize algae, which blocks sunlight and, when it decomposes, lowers dissolved oxygen.",
+     "points": 1,
+     "topic": "f",
+     "answerSource": "key",
+     "explanation": "Septic leaks are a nutrient and fecal coliform source that drives eutrophication."
+    },
+    {
+     "id": "q27",
+     "num": "27",
+     "type": "free",
+     "prompt": "What is the difference between an r-selected and a K-selected species?",
+     "rubric": [
+      {
+       "text": "r-selected: many small offspring, little parental care, short life, fast maturity, often density-independent boom-and-bust populations",
+       "pts": 1
+      },
+      {
+       "text": "K-selected: few large offspring, lots of parental care, long life, slow maturity, populations near carrying capacity (density-dependent)",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "r-selected species produce many small offspring with little parental care, mature quickly, have short lives and boom-and-bust populations controlled mostly by density-independent factors. K-selected species are usually larger, produce few offspring with lots of parental care, live long, and keep populations near carrying capacity (density-dependent). (This is a different idea from Type I, II and III survivorship curves.)",
+     "points": 2,
+     "topic": "e",
+     "answerSource": "corrected",
+     "explanation": "The key had r and K reversed (it called r-selected species large, long-lived and with few offspring). r stands for the maximum growth rate, K for carrying capacity."
+    },
+    {
+     "id": "q28",
+     "num": "28",
+     "type": "free",
+     "prompt": "Name two examples of r-selected species.",
+     "rubric": [
+      {
+       "text": "Two valid r-selected examples (e.g., insects, frogs, most fish, mice, algae/weeds, coral spawners, bacteria)",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Frogs, most fish (e.g., cod), mice, insects, weedy plants, algae.",
+     "points": 1,
+     "topic": "e",
+     "answerSource": "key",
+     "explanation": "These organisms produce huge numbers of offspring with little care, so most die young."
+    },
+    {
+     "id": "q29",
+     "num": "29",
+     "type": "free",
+     "prompt": "Fill in the missing blanks (A-D) of the phosphorus cycle.",
+     "rubric": [
+      {
+       "text": "A: inorganic phosphate (dissolved in lakes and streams)",
+       "pts": 0.5
+      },
+      {
+       "text": "B: phosphate, PO₄³⁻ (taken up by plants)",
+       "pts": 0.5
+      },
+      {
+       "text": "C: metabolism (phosphate built into ATP)",
+       "pts": 0.5
+      },
+      {
+       "text": "D: decomposition (returns phosphate to rocks and soil)",
+       "pts": 0.5
+      }
+     ],
+     "modelAnswer": "A. Inorganic phosphate. B. PO₄³⁻ (phosphate). C. Metabolism. D. Decomposition.",
+     "points": 2,
+     "topic": "b",
+     "answerSource": "key",
+     "explanation": "Phosphate weathers from rocks, runs off into water, is absorbed by plants, passed to animals, used in ATP, and returned to the soil by decomposition.",
+     "figures": [
+      {
+       "page": 7,
+       "imgs": [
+        "p7i1"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Part II: Coral Reef Macroflora and Macrofauna",
+   "questions": [
+    {
+     "id": "q30",
+     "num": "30",
+     "type": "short",
+     "prompt": "Identify the specimen.",
+     "accept": [
+      "sweetlips",
+      "harlequin sweetlips",
+      "many-spotted sweetlips",
+      "Plectorhinchus",
+      "Plectorhinchus chaetodonoides"
+     ],
+     "points": 1,
+     "topic": "h",
+     "answerSource": "key",
+     "explanation": "The black body with large white blotches and the wriggling swimming style mark a juvenile harlequin sweetlips (Plectorhinchus chaetodonoides).",
+     "figures": [
+      {
+       "page": 8,
+       "imgs": [
+        "p8i1"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "q31",
+     "num": "31",
+     "type": "short",
+     "prompt": "Is this (sweetlips) a juvenile or an adult?",
+     "accept": [
+      "juvenile"
+     ],
+     "points": 1,
+     "topic": "h",
+     "answerSource": "key",
+     "explanation": "Juvenile sweetlips have bold black-and-white blotches and mimic toxic flatworms; adults are spotted.",
+     "figures": [
+      {
+       "page": 8,
+       "imgs": [
+        "p8i1"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "q32",
+     "num": "32",
+     "type": "free",
+     "prompt": "What is one adaptation sweetlips have developed to help themselves eat?",
+     "rubric": [
+      {
+       "text": "A valid adaptation, e.g., thick fleshy lips for sucking invertebrates from the sand, nocturnal feeding, schooling/colonies",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Sweetlips are nocturnal feeders that use their thick fleshy lips to grab invertebrates from the sandy bottom; by day they rest in groups under ledges.",
+     "points": 1,
+     "topic": "h",
+     "answerSource": "key",
+     "explanation": "Their name comes from their big lips, used to forage for benthic invertebrates at night."
+    },
+    {
+     "id": "q33",
+     "num": "33",
+     "type": "short",
+     "prompt": "What other organism on this year's list has the same diet as sweetlips?",
+     "accept": [
+      "red snapper",
+      "snapper",
+      "humphead wrasse",
+      "Napoleon wrasse"
+     ],
+     "points": 1,
+     "topic": "h",
+     "answerSource": "key",
+     "explanation": "Sweetlips, snappers and humphead wrasse all eat invertebrates (crustaceans, mollusks) and small fish."
+    },
+    {
+     "id": "q34",
+     "num": "34",
+     "type": "short",
+     "prompt": "Identify organism A.",
+     "accept": [
+      "triton",
+      "giant triton",
+      "triton's trumpet",
+      "Charonia tritonis",
+      "triton snail"
+     ],
+     "points": 1,
+     "topic": "h",
+     "answerSource": "key",
+     "explanation": "The large conical shell is a giant triton (Charonia tritonis), one of the few predators of the crown-of-thorns starfish.",
+     "figures": [
+      {
+       "page": 8,
+       "imgs": [
+        "p8i2"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "q35",
+     "num": "35",
+     "type": "short",
+     "prompt": "Identify organism B.",
+     "accept": [
+      "crown of thorns starfish",
+      "crown-of-thorns sea star",
+      "COTS",
+      "Acanthaster planci",
+      "crown of thorns"
+     ],
+     "points": 1,
+     "topic": "h",
+     "answerSource": "key",
+     "explanation": "The many-armed, long-spined starfish is the crown-of-thorns starfish (Acanthaster).",
+     "figures": [
+      {
+       "page": 8,
+       "imgs": [
+        "p8i2"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "q36",
+     "num": "36",
+     "type": "short",
+     "prompt": "What relationship do organisms A (triton) and B (crown-of-thorns) have?",
+     "accept": [
+      "predator and prey",
+      "predation",
+      "predator-prey",
+      "predator/prey"
+     ],
+     "points": 1,
+     "topic": "e",
+     "answerSource": "key",
+     "explanation": "The giant triton eats crown-of-thorns starfish.",
+     "figures": [
+      {
+       "page": 8,
+       "imgs": [
+        "p8i2"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "q37",
+     "num": "37",
+     "type": "free",
+     "prompt": "Where does specimen B (crown-of-thorns starfish) get its name from?",
+     "rubric": [
+      {
+       "text": "Its spines resemble the biblical crown of thorns",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Its venomous spines resemble the biblical crown of thorns.",
+     "points": 1,
+     "topic": "h",
+     "answerSource": "key",
+     "explanation": "The common name refers to the crown of thorns worn by Jesus at the crucifixion."
+    },
+    {
+     "id": "q38",
+     "num": "38",
+     "type": "free",
+     "prompt": "If a human were to touch (be stung by) specimen B (crown-of-thorns), what should they do?",
+     "rubric": [
+      {
+       "text": "Remove the spines (surgically/by a doctor); spine tissue with saponins left in the wound causes pain and bleeding",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "The spines don't inject venom, but tissue containing asterosaponins is left in the wound, causing sharp stinging pain and bleeding. The spines should be removed, surgically if necessary.",
+     "points": 1,
+     "topic": "h",
+     "answerSource": "key",
+     "explanation": "Embedded spines keep releasing toxins and can cause infection, so they need to be taken out."
+    },
+    {
+     "id": "q39",
+     "num": "39",
+     "type": "free",
+     "prompt": "What is the importance of specimen A (giant triton) to coral reefs?",
+     "rubric": [
+      {
+       "text": "It eats crown-of-thorns starfish, which eat coral (keystone species / indicator of reef health)",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "The giant triton is a keystone species and indicator of reef health because it eats crown-of-thorns starfish, which otherwise devour coral.",
+     "points": 1,
+     "topic": "h",
+     "answerSource": "key",
+     "explanation": "Overharvesting tritons for their shells is one suggested cause of crown-of-thorns outbreaks."
+    },
+    {
+     "id": "q40",
+     "num": "40",
+     "type": "free",
+     "prompt": "What happens during coral asexual reproduction?",
+     "rubric": [
+      {
+       "text": "Describes one method, e.g., budding (new polyps bud off the parent)",
+       "pts": 1
+      },
+      {
+       "text": "Describes a second method, e.g., fragmentation, polyp bail-out, or parthenogenesis",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Budding: new polyps grow off a parent polyp, growing the colony. Fragmentation: broken pieces of coral grow into new colonies. Polyp bail-out: a single polyp detaches from the adult, drifts away and settles to grow a new colony. Parthenogenesis: embryos develop without fertilization.",
+     "points": 2,
+     "topic": "g",
+     "answerSource": "key",
+     "explanation": "Asexual reproduction makes genetically identical copies; it grows colonies and helps reefs recover from damage."
+    },
+    {
+     "id": "q41",
+     "num": "41",
+     "type": "free",
+     "prompt": "What is spawning?",
+     "rubric": [
+      {
+       "text": "Corals release eggs and sperm into the water column, where fertilization happens and larvae develop",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Spawning is when corals release eggs and sperm into the water column; sperm fertilize eggs and the resulting larvae (planulae) drift and develop before settling.",
+     "points": 1,
+     "topic": "g",
+     "answerSource": "key",
+     "explanation": "Broadcast spawning is the main form of coral sexual reproduction, often synchronized across a whole reef."
+    },
+    {
+     "id": "q42",
+     "num": "42",
+     "type": "short",
+     "prompt": "There is currently a new moon and the temperature of the water is around 25 degrees Celsius. Will coral spawning occur?",
+     "accept": [
+      "no"
+     ],
+     "points": 1,
+     "topic": "g",
+     "answerSource": "key",
+     "explanation": "Mass coral spawning is usually triggered a few nights after a full moon once the water has warmed, not at a new moon."
+    },
+    {
+     "id": "q43_1",
+     "num": "43.1",
+     "type": "mc",
+     "prompt": "Venn diagram: hermatypic vs. ahermatypic corals. Where does this phrase belong? \"Hard coral\"",
+     "choices": [
+      "A: hermatypic corals only",
+      "B: both hermatypic and ahermatypic",
+      "C: ahermatypic corals only"
+     ],
+     "answer": 0,
+     "points": 0.5,
+     "topic": "g",
+     "answerSource": "key",
+     "explanation": "Hermatypic (reef-building) corals are hard, stony corals.",
+     "figures": [
+      {
+       "page": 10,
+       "imgs": [
+        "p10i1"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "q43_2",
+     "num": "43.2",
+     "type": "mc",
+     "prompt": "Venn diagram: hermatypic vs. ahermatypic corals. Where does this phrase belong? \"Soft coral\"",
+     "choices": [
+      "A: hermatypic corals only",
+      "B: both hermatypic and ahermatypic",
+      "C: ahermatypic corals only"
+     ],
+     "answer": 2,
+     "points": 0.5,
+     "topic": "g",
+     "answerSource": "key",
+     "explanation": "Soft corals don't build reefs, so they are ahermatypic.",
+     "figures": [
+      {
+       "page": 10,
+       "imgs": [
+        "p10i1"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "q43_3",
+     "num": "43.3",
+     "type": "mc",
+     "prompt": "Venn diagram: hermatypic vs. ahermatypic corals. Where does this phrase belong? \"Do not require zooxanthellae\"",
+     "choices": [
+      "A: hermatypic corals only",
+      "B: both hermatypic and ahermatypic",
+      "C: ahermatypic corals only"
+     ],
+     "answer": 2,
+     "points": 0.5,
+     "topic": "g",
+     "answerSource": "key",
+     "explanation": "Ahermatypic corals generally lack zooxanthellae and don't need them.",
+     "figures": [
+      {
+       "page": 10,
+       "imgs": [
+        "p10i1"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "q43_4",
+     "num": "43.4",
+     "type": "mc",
+     "prompt": "Venn diagram: hermatypic vs. ahermatypic corals. Where does this phrase belong? \"Reef building\"",
+     "choices": [
+      "A: hermatypic corals only",
+      "B: both hermatypic and ahermatypic",
+      "C: ahermatypic corals only"
+     ],
+     "answer": 0,
+     "points": 0.5,
+     "topic": "g",
+     "answerSource": "key",
+     "explanation": "Hermatypic literally means reef-building.",
+     "figures": [
+      {
+       "page": 10,
+       "imgs": [
+        "p10i1"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "q43_5",
+     "num": "43.5",
+     "type": "mc",
+     "prompt": "Venn diagram: hermatypic vs. ahermatypic corals. Where does this phrase belong? \"Calcareous skeleton\"",
+     "choices": [
+      "A: hermatypic corals only",
+      "B: both hermatypic and ahermatypic",
+      "C: ahermatypic corals only"
+     ],
+     "answer": 0,
+     "points": 0.5,
+     "topic": "g",
+     "answerSource": "key",
+     "explanation": "Hermatypic corals secrete calcium carbonate skeletons that build the reef.",
+     "figures": [
+      {
+       "page": 10,
+       "imgs": [
+        "p10i1"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "q43_6",
+     "num": "43.6",
+     "type": "mc",
+     "prompt": "Venn diagram: hermatypic vs. ahermatypic corals. Where does this phrase belong? \"Deep water reefs\"",
+     "choices": [
+      "A: hermatypic corals only",
+      "B: both hermatypic and ahermatypic",
+      "C: ahermatypic corals only"
+     ],
+     "answer": 1,
+     "points": 0.5,
+     "topic": "g",
+     "answerSource": "key",
+     "explanation": "The key puts this in both circles (deep-water reefs can form from cold-water corals as well as reef-building species).",
+     "figures": [
+      {
+       "page": 10,
+       "imgs": [
+        "p10i1"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "q43_7",
+     "num": "43.7",
+     "type": "mc",
+     "prompt": "Venn diagram: hermatypic vs. ahermatypic corals. Where does this phrase belong? \"Have colonies\"",
+     "choices": [
+      "A: hermatypic corals only",
+      "B: both hermatypic and ahermatypic",
+      "C: ahermatypic corals only"
+     ],
+     "answer": 0,
+     "points": 0.5,
+     "topic": "g",
+     "answerSource": "key",
+     "explanation": "The key puts colonies under hermatypic corals only.",
+     "figures": [
+      {
+       "page": 10,
+       "imgs": [
+        "p10i1"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "q44",
+     "num": "44",
+     "type": "free",
+     "prompt": "Label the following diagram of coral reef formation (A, B, C).",
+     "rubric": [
+      {
+       "text": "A: fringing reef",
+       "pts": 0.5
+      },
+      {
+       "text": "B: barrier reef",
+       "pts": 0.5
+      },
+      {
+       "text": "C: atoll",
+       "pts": 0.5
+      }
+     ],
+     "modelAnswer": "A: fringing reef. B: barrier reef. C: atoll.",
+     "points": 1.5,
+     "topic": "g",
+     "answerSource": "key",
+     "explanation": "Darwin's model: a fringing reef grows around a volcanic island; as the island sinks, a lagoon forms (barrier reef), and when the island disappears a ring-shaped atoll remains.",
+     "figures": [
+      {
+       "page": 10,
+       "imgs": [
+        "p10i2"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "q45",
+     "num": "45",
+     "type": "mc",
+     "prompt": "Which of the following is required for coral reef formation?",
+     "choices": [
+      "Low nutrient waters",
+      "Solid base",
+      "High temperatures",
+      "High salinity",
+      "Water circulation",
+      "All of the above"
+     ],
+     "answer": 5,
+     "points": 2,
+     "topic": "g",
+     "answerSource": "key",
+     "explanation": "Reef-building corals need warm (about 20-28 °C), clear, low-nutrient, full-salinity water with good circulation and a hard substrate to settle on."
+    },
+    {
+     "id": "q46",
+     "num": "46",
+     "type": "free",
+     "prompt": "What is biotic potential? What are the factors that affect biotic potential?",
+     "rubric": [
+      {
+       "text": "Biotic potential: the maximum reproductive capacity of a population under ideal conditions",
+       "pts": 1
+      },
+      {
+       "text": "Factors: e.g., age at first reproduction, number of offspring per reproduction, how often it reproduces, survival; or environmental limits like space, light, food, predators, parasites",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Biotic potential is the maximum ability of an organism (or population) to reproduce under ideal conditions with unlimited resources. It depends on how early individuals reproduce, how often, how many offspring each time, and how many survive; in nature it is limited by factors such as space, light, substrate, food/chemical resources, predators and parasites.",
+     "points": 2,
+     "topic": "e",
+     "answerSource": "key",
+     "explanation": "Biotic potential is the 'r' (intrinsic growth rate) a species could reach if nothing held it back; environmental resistance keeps real populations below it."
+    },
+    {
+     "id": "q47",
+     "num": "47",
+     "type": "free",
+     "prompt": "Why do most species never reach biotic potential, and why could reaching biotic potential be bad?",
+     "rubric": [
+      {
+       "text": "Species rarely live under ideal conditions: limiting factors (environmental resistance) hold growth back",
+       "pts": 1
+      },
+      {
+       "text": "A population at biotic potential would grow unchecked, overshoot resources and harm other species (like an invasive)",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Nature isn't ideal: limited food, space, predators, disease and competition (environmental resistance) keep populations below their biotic potential. If a population did reach it, it would grow exponentially, overshoot its carrying capacity and act like an invasive species, harming the flora and fauna around it.",
+     "points": 2,
+     "topic": "e",
+     "answerSource": "key",
+     "explanation": "Exponential growth can't last; it ends in resource depletion and crash."
+    },
+    {
+     "id": "q48",
+     "num": "48",
+     "type": "free",
+     "prompt": "What are zooxanthellae? What relationship do they have with coral reefs?",
+     "rubric": [
+      {
+       "text": "Zooxanthellae are photosynthetic dinoflagellates (single-celled algae, Symbiodinium) living in coral tissue",
+       "pts": 1
+      },
+      {
+       "text": "Mutualism: they give the coral sugars/oxygen from photosynthesis (and color); the coral gives them protection, CO₂ and nutrients",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Zooxanthellae are single-celled photosynthetic dinoflagellates (family Symbiodiniaceae) that live inside coral tissue. The relationship is mutualistic: they provide the coral with most of its food (sugars) and oxygen from photosynthesis, and the coral gives them a protected, sunlit home plus CO₂ and nutrients from its wastes.",
+     "points": 2,
+     "topic": "g",
+     "answerSource": "corrected",
+     "explanation": "The key called zooxanthellae bacteria; they are actually dinoflagellate algae. The mutualism part of the key is correct."
+    },
+    {
+     "id": "q49",
+     "num": "49",
+     "type": "free",
+     "prompt": "How can overfertilizing farms negatively affect coral reefs?",
+     "rubric": [
+      {
+       "text": "Fertilizer runoff causes eutrophication / algal blooms",
+       "pts": 1
+      },
+      {
+       "text": "Algae block sunlight from zooxanthellae, overgrow coral and lower dissolved oxygen",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Fertilizer runoff causes eutrophication: algal blooms block sunlight from the zooxanthellae, macroalgae overgrow and smother corals, and decomposition of the algae lowers dissolved oxygen.",
+     "points": 2,
+     "topic": "f",
+     "answerSource": "key",
+     "explanation": "Coral reefs need low-nutrient water; added nutrients favor algae over coral."
+    },
+    {
+     "id": "q50",
+     "num": "50",
+     "type": "free",
+     "prompt": "In the past few years, there has been a drastic decrease of butterflyfish. What is the reason for their decrease and what has been done to bring back their populations?",
+     "rubric": [
+      {
+       "text": "Reason: loss of coral reef habitat/food (coral decline from warming/bleaching); butterflyfish depend on live coral",
+       "pts": 1
+      },
+      {
+       "text": "Action: reef/habitat restoration or protection (e.g., coral restoration, marine protected areas)",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Butterflyfish rely on coral reefs for feeding (many eat coral polyps or small invertebrates in coral crevices) and for reproduction. Coral has declined from rising temperatures and bleaching, so butterflyfish lost habitat and food. Scientists have worked to restore and protect reefs.",
+     "points": 2,
+     "topic": "h",
+     "answerSource": "key",
+     "explanation": "Butterflyfish are coral-reef indicator species: their numbers track live coral cover."
+    },
+    {
+     "id": "q51",
+     "num": "51",
+     "type": "short",
+     "prompt": "What disease is displayed?",
+     "accept": [
+      "black band disease",
+      "black band",
+      "BBD"
+     ],
+     "points": 1,
+     "topic": "g",
+     "answerSource": "key",
+     "explanation": "A dark band separating healthy brown tissue from bare white skeleton is black band disease.",
+     "figures": [
+      {
+       "page": 11,
+       "imgs": [
+        "p11i1"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "q52",
+     "num": "52",
+     "type": "free",
+     "prompt": "How does black band disease affect the coral?",
+     "rubric": [
+      {
+       "text": "The band of microbes destroys live coral tissue, leaving bare skeleton (low oxygen/sulfide under the mat kills tissue; can kill colonies)",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "The black microbial mat moves across the colony destroying live tissue and leaving only the white skeleton behind; it creates low-oxygen, sulfide-rich conditions that can kill whole colonies.",
+     "points": 1,
+     "topic": "g",
+     "answerSource": "key",
+     "explanation": "Black band is a cyanobacteria-dominated mat that can advance several millimeters per day."
+    },
+    {
+     "id": "q53",
+     "num": "53",
+     "type": "short",
+     "prompt": "What disease is displayed?",
+     "accept": [
+      "yellow band disease",
+      "yellow blotch disease",
+      "yellow band",
+      "yellow blotch"
+     ],
+     "points": 1,
+     "topic": "g",
+     "answerSource": "key",
+     "explanation": "A pale yellow ring spreading outward around dead tissue is yellow band (yellow blotch) disease.",
+     "figures": [
+      {
+       "page": 11,
+       "imgs": [
+        "p11i2"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "q54",
+     "num": "54",
+     "type": "free",
+     "prompt": "How does yellow band disease affect the coral?",
+     "rubric": [
+      {
+       "text": "It attacks the zooxanthellae, so the coral loses its energy supply and slowly starves/dies",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Yellow band disease (caused by Vibrio bacteria) kills or damages the zooxanthellae, so the coral loses most of its energy supply and slowly starves.",
+     "points": 1,
+     "topic": "g",
+     "answerSource": "key",
+     "explanation": "Because it targets the symbionts, the affected band turns pale yellow before the tissue dies."
+    },
+    {
+     "id": "q55",
+     "num": "55",
+     "type": "short",
+     "prompt": "Identify specimen A.",
+     "accept": [
+      "long-spined sea urchin",
+      "long-spined black sea urchin",
+      "Diadema",
+      "Diadema antillarum",
+      "black sea urchin",
+      "long spined urchin"
+     ],
+     "points": 1,
+     "topic": "h",
+     "answerSource": "key",
+     "explanation": "Very long, thin black spines identify the long-spined sea urchin (Diadema antillarum).",
+     "figures": [
+      {
+       "page": 12,
+       "imgs": [
+        "p12i1"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "q56",
+     "num": "56",
+     "type": "short",
+     "prompt": "Identify specimen B.",
+     "accept": [
+      "pencil urchin",
+      "slate pencil urchin",
+      "red pencil urchin",
+      "Heterocentrotus",
+      "Heterocentrotus mamillatus"
+     ],
+     "points": 1,
+     "topic": "h",
+     "answerSource": "key",
+     "explanation": "Thick, blunt, red pencil-shaped spines identify the slate pencil urchin (Heterocentrotus).",
+     "figures": [
+      {
+       "page": 12,
+       "imgs": [
+        "p12i2"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "q57_1",
+     "num": "57.1",
+     "type": "mc",
+     "prompt": "Venn diagram: long-spined black sea urchin (A) vs. pencil urchin (B), overlap C. Where does this term belong? \"Prevent algae overgrowth\"",
+     "choices": [
+      "A: long-spined black sea urchin only",
+      "B: pencil urchin only",
+      "C: both"
+     ],
+     "answer": 2,
+     "points": 0.5,
+     "topic": "h",
+     "answerSource": "key",
+     "explanation": "Both are grazing urchins that keep algae from overgrowing coral."
+    },
+    {
+     "id": "q57_2",
+     "num": "57.2",
+     "type": "mc",
+     "prompt": "Venn diagram: long-spined black sea urchin (A) vs. pencil urchin (B), overlap C. Where does this term belong? \"Shallow water sea urchins\"",
+     "choices": [
+      "A: long-spined black sea urchin only",
+      "B: pencil urchin only",
+      "C: both"
+     ],
+     "answer": 0,
+     "points": 0.5,
+     "topic": "h",
+     "answerSource": "key",
+     "explanation": "The key puts this under Diadema only."
+    },
+    {
+     "id": "q57_3",
+     "num": "57.3",
+     "type": "mc",
+     "prompt": "Venn diagram: long-spined black sea urchin (A) vs. pencil urchin (B), overlap C. Where does this term belong? \"Atlantic Ocean, Caribbean, Gulf of Mexico\"",
+     "choices": [
+      "A: long-spined black sea urchin only",
+      "B: pencil urchin only",
+      "C: both"
+     ],
+     "answer": 0,
+     "points": 0.5,
+     "topic": "h",
+     "answerSource": "key",
+     "explanation": "Diadema antillarum lives in the western Atlantic, Caribbean and Gulf of Mexico; the slate pencil urchin is Indo-Pacific."
+    },
+    {
+     "id": "q57_4",
+     "num": "57.4",
+     "type": "mc",
+     "prompt": "Venn diagram: long-spined black sea urchin (A) vs. pencil urchin (B), overlap C. Where does this term belong? \"Move 96 cm per day\"",
+     "choices": [
+      "A: long-spined black sea urchin only",
+      "B: pencil urchin only",
+      "C: both"
+     ],
+     "answer": 1,
+     "points": 0.5,
+     "topic": "h",
+     "answerSource": "key",
+     "explanation": "The key puts this under the pencil urchin."
+    },
+    {
+     "id": "q57_5",
+     "num": "57.5",
+     "type": "mc",
+     "prompt": "Venn diagram: long-spined black sea urchin (A) vs. pencil urchin (B), overlap C. Where does this term belong? \"Magnesium calcite spines\"",
+     "choices": [
+      "A: long-spined black sea urchin only",
+      "B: pencil urchin only",
+      "C: both"
+     ],
+     "answer": 1,
+     "points": 0.5,
+     "topic": "h",
+     "answerSource": "key",
+     "explanation": "The key puts this under the pencil urchin."
+    },
+    {
+     "id": "q57_6",
+     "num": "57.6",
+     "type": "mc",
+     "prompt": "Venn diagram: long-spined black sea urchin (A) vs. pencil urchin (B), overlap C. Where does this term belong? \"Tropical urchins\"",
+     "choices": [
+      "A: long-spined black sea urchin only",
+      "B: pencil urchin only",
+      "C: both"
+     ],
+     "answer": 1,
+     "points": 0.5,
+     "topic": "h",
+     "answerSource": "key",
+     "explanation": "The key puts this under the pencil urchin only."
+    },
+    {
+     "id": "q57_7",
+     "num": "57.7",
+     "type": "mc",
+     "prompt": "Venn diagram: long-spined black sea urchin (A) vs. pencil urchin (B), overlap C. Where does this term belong? \"Had a major die-off in the 1980s\"",
+     "choices": [
+      "A: long-spined black sea urchin only",
+      "B: pencil urchin only",
+      "C: both"
+     ],
+     "answer": 0,
+     "points": 0.5,
+     "topic": "h",
+     "answerSource": "key",
+     "explanation": "A disease killed over 90% of Diadema antillarum in the Caribbean in 1983-84, contributing to algae overgrowth of reefs."
+    },
+    {
+     "id": "q57_8",
+     "num": "57.8",
+     "type": "mc",
+     "prompt": "Venn diagram: long-spined black sea urchin (A) vs. pencil urchin (B), overlap C. Where does this term belong? \"30 cm long sea urchins\"",
+     "choices": [
+      "A: long-spined black sea urchin only",
+      "B: pencil urchin only",
+      "C: both"
+     ],
+     "answer": 0,
+     "points": 0.5,
+     "topic": "h",
+     "answerSource": "key",
+     "explanation": "Diadema spines can reach about 30 cm long."
+    },
+    {
+     "id": "q58",
+     "num": "58",
+     "type": "short",
+     "prompt": "Identify specimen A.",
+     "accept": [
+      "humphead wrasse",
+      "Napoleon wrasse",
+      "Maori wrasse",
+      "Cheilinus undulatus",
+      "Napoleonfish"
+     ],
+     "points": 1,
+     "topic": "h",
+     "answerSource": "key",
+     "explanation": "Huge green fish with thick lips, a bump on the forehead and maze-like lines around the eyes: the humphead (Napoleon) wrasse.",
+     "figures": [
+      {
+       "page": 13,
+       "imgs": [
+        "p13i1"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "q59",
+     "num": "59",
+     "type": "short",
+     "prompt": "Identify specimen B.",
+     "accept": [
+      "bumphead parrotfish",
+      "humphead parrotfish",
+      "Bolbometopon muricatum",
+      "green humphead parrotfish"
+     ],
+     "points": 1,
+     "topic": "h",
+     "answerSource": "key",
+     "explanation": "Grey-green parrotfish with a vertical bulbous forehead and beak-like teeth: the bumphead parrotfish.",
+     "figures": [
+      {
+       "page": 13,
+       "imgs": [
+        "p13i2"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "q60_1",
+     "num": "60.1",
+     "type": "mc",
+     "prompt": "Venn diagram: humphead wrasse (A) vs. bumphead parrotfish (B), overlap C. Where does this term belong? \"Indian and Pacific Oceans\"",
+     "choices": [
+      "Humphead wrasse only (A)",
+      "Bumphead parrotfish only (B)",
+      "Both (C)"
+     ],
+     "answer": 2,
+     "points": 0.5,
+     "topic": "h",
+     "answerSource": "corrected",
+     "explanation": "Both species live on Indo-Pacific reefs. (The key's A and B lists appear swapped relative to the specimens: its 'A' list describes the parrotfish. Answers here are by species.)"
+    },
+    {
+     "id": "q60_2",
+     "num": "60.2",
+     "type": "mc",
+     "prompt": "Venn diagram: humphead wrasse (A) vs. bumphead parrotfish (B), overlap C. Where does this term belong? \"Vertical head profile\"",
+     "choices": [
+      "Humphead wrasse only (A)",
+      "Bumphead parrotfish only (B)",
+      "Both (C)"
+     ],
+     "answer": 1,
+     "points": 0.5,
+     "topic": "h",
+     "answerSource": "corrected",
+     "explanation": "The bumphead parrotfish has a steep, vertical forehead bump. (The key's A and B lists appear swapped relative to the specimens: its 'A' list describes the parrotfish. Answers here are by species.)"
+    },
+    {
+     "id": "q60_3",
+     "num": "60.3",
+     "type": "mc",
+     "prompt": "Venn diagram: humphead wrasse (A) vs. bumphead parrotfish (B), overlap C. Where does this term belong? \"Uniformly covered in scales\"",
+     "choices": [
+      "Humphead wrasse only (A)",
+      "Bumphead parrotfish only (B)",
+      "Both (C)"
+     ],
+     "answer": 1,
+     "points": 0.5,
+     "topic": "h",
+     "answerSource": "corrected",
+     "explanation": "Placed with the bumphead parrotfish. (The key's A and B lists appear swapped relative to the specimens: its 'A' list describes the parrotfish. Answers here are by species.)"
+    },
+    {
+     "id": "q60_4",
+     "num": "60.4",
+     "type": "mc",
+     "prompt": "Venn diagram: humphead wrasse (A) vs. bumphead parrotfish (B), overlap C. Where does this term belong? \"Sexually monochromatic\"",
+     "choices": [
+      "Humphead wrasse only (A)",
+      "Bumphead parrotfish only (B)",
+      "Both (C)"
+     ],
+     "answer": 1,
+     "points": 0.5,
+     "topic": "h",
+     "answerSource": "corrected",
+     "explanation": "Unusually for a parrotfish, bumphead males and females look the same; humphead wrasse males and females differ. (The key's A and B lists appear swapped relative to the specimens: its 'A' list describes the parrotfish. Answers here are by species.)"
+    },
+    {
+     "id": "q60_5",
+     "num": "60.5",
+     "type": "mc",
+     "prompt": "Venn diagram: humphead wrasse (A) vs. bumphead parrotfish (B), overlap C. Where does this term belong? \"Spawns according to the lunar cycle\"",
+     "choices": [
+      "Humphead wrasse only (A)",
+      "Bumphead parrotfish only (B)",
+      "Both (C)"
+     ],
+     "answer": 1,
+     "points": 0.5,
+     "topic": "h",
+     "answerSource": "corrected",
+     "explanation": "Bumphead parrotfish gather to spawn around the new/full moon. (The key's A and B lists appear swapped relative to the specimens: its 'A' list describes the parrotfish. Answers here are by species.)"
+    },
+    {
+     "id": "q60_6",
+     "num": "60.6",
+     "type": "mc",
+     "prompt": "Venn diagram: humphead wrasse (A) vs. bumphead parrotfish (B), overlap C. Where does this term belong? \"Protogynous hermaphrodites\"",
+     "choices": [
+      "Humphead wrasse only (A)",
+      "Bumphead parrotfish only (B)",
+      "Both (C)"
+     ],
+     "answer": 0,
+     "points": 0.5,
+     "topic": "h",
+     "answerSource": "corrected",
+     "explanation": "Humphead wrasse start as females and some later become males. (The key's A and B lists appear swapped relative to the specimens: its 'A' list describes the parrotfish. Answers here are by species.)"
+    },
+    {
+     "id": "q60_7",
+     "num": "60.7",
+     "type": "mc",
+     "prompt": "Venn diagram: humphead wrasse (A) vs. bumphead parrotfish (B), overlap C. Where does this term belong? \"Endangered on the IUCN Red List\"",
+     "choices": [
+      "Humphead wrasse only (A)",
+      "Bumphead parrotfish only (B)",
+      "Both (C)"
+     ],
+     "answer": 2,
+     "points": 0.5,
+     "topic": "h",
+     "answerSource": "corrected",
+     "explanation": "Both are threatened (the wrasse is Endangered, the parrotfish Vulnerable); the key puts this in the overlap. (The key's A and B lists appear swapped relative to the specimens: its 'A' list describes the parrotfish. Answers here are by species.)"
+    },
+    {
+     "id": "q60_8",
+     "num": "60.8",
+     "type": "mc",
+     "prompt": "Venn diagram: humphead wrasse (A) vs. bumphead parrotfish (B), overlap C. Where does this term belong? \"Cooperatively hunt with groupers\"",
+     "choices": [
+      "Humphead wrasse only (A)",
+      "Bumphead parrotfish only (B)",
+      "Both (C)"
+     ],
+     "answer": 2,
+     "points": 0.5,
+     "topic": "h",
+     "answerSource": "corrected",
+     "explanation": "The key puts this in the overlap. (The key's A and B lists appear swapped relative to the specimens: its 'A' list describes the parrotfish. Answers here are by species.)"
+    },
+    {
+     "id": "q61",
+     "num": "61",
+     "type": "free",
+     "prompt": "Explain what happens during coral bleaching.",
+     "rubric": [
+      {
+       "text": "Stress (e.g., water too warm) causes coral to expel its zooxanthellae",
+       "pts": 1
+      },
+      {
+       "text": "Coral turns white (skeleton shows) and loses its main food source; it may starve/die if stress lasts, harming reef organisms",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "When stressed, usually by water that is too warm (also high light, sediment, pollution), corals expel their zooxanthellae. Without the algae they lose their color, showing the white skeleton, and lose most of their food supply. If conditions don't improve they starve and die, and the animals that depend on the reef for food and shelter must look elsewhere.",
+     "points": 2,
+     "topic": "g",
+     "answerSource": "key",
+     "explanation": "Bleaching is a breakdown of the coral-zooxanthellae mutualism."
+    },
+    {
+     "id": "q62",
+     "num": "62",
+     "type": "multi",
+     "prompt": "Which of the following are reasons coral bleaching may occur? (Select all that apply.)",
+     "choices": [
+      "Sunscreen",
+      "Rising temperatures",
+      "Too much sunlight",
+      "High tides",
+      "All of the above"
+     ],
+     "answers": [
+      0,
+      1,
+      2
+     ],
+     "points": 2,
+     "topic": "g",
+     "answerSource": "key",
+     "explanation": "Heat stress is the main cause; excess light/UV and chemicals like oxybenzone in sunscreen also cause bleaching. High tides don't (very low tides that expose corals can)."
+    },
+    {
+     "id": "q63",
+     "num": "63",
+     "type": "free",
+     "prompt": "What is El Niño?",
+     "rubric": [
+      {
+       "text": "Periodic warming of sea surface temperatures in the central/eastern equatorial Pacific, reducing upwelling of cold water off the Americas",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "El Niño is a periodic warming of sea surface temperatures across the central and east-central equatorial Pacific, caused by weakened trade winds; it reduces the upwelling of cold, nutrient-rich water off the coast of South America.",
+     "points": 1,
+     "topic": "a",
+     "answerSource": "key",
+     "explanation": "El Niño is the warm phase of the El Niño-Southern Oscillation (ENSO)."
+    },
+    {
+     "id": "q64",
+     "num": "64",
+     "type": "free",
+     "prompt": "How does El Niño correlate with coral bleaching?",
+     "rubric": [
+      {
+       "text": "El Niño raises ocean temperatures, causing corals to expel zooxanthellae (mass bleaching events)",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "El Niño raises ocean temperatures; the sudden heat stress causes corals to expel their zooxanthellae. Major global bleaching events (1998, 2010, 2015-16) lined up with strong El Niños, and the effects on reefs last long after El Niño ends.",
+     "points": 1,
+     "topic": "g",
+     "answerSource": "key",
+     "explanation": "Bleaching starts when water stays about 1 °C above the normal summer maximum for weeks."
+    },
+    {
+     "id": "q65",
+     "num": "65",
+     "type": "free",
+     "prompt": "What is an example of interference competition in coral reefs?",
+     "rubric": [
+      {
+       "text": "A valid example of organisms directly fighting/blocking each other over a resource (e.g., fish defending territory, corals stinging neighbors with sweeper tentacles; key: snapper and bumphead parrotfish)",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Interference competition is when one organism directly prevents another from using a resource. Examples: damselfish chasing other fish from their algae gardens, corals using sweeper tentacles or mesenterial filaments to kill neighboring corals for space. The key gives snapper and bumphead parrotfish.",
+     "points": 1,
+     "topic": "e",
+     "answerSource": "key",
+     "explanation": "Interference competition is direct (aggression, blocking); exploitation competition is indirect (using up the resource first)."
+    }
+   ]
+  },
+  {
+   "title": "Part III: Water Monitoring and Analysis",
+   "questions": [
+    {
+     "id": "q66",
+     "num": "66",
+     "type": "free",
+     "prompt": "Kianna is running around the beach, chasing birds and comes across some interesting seeds! Like the environmental science nerd she is, she's interested in the BOD of the seeds on the beach. What is the BOD of each seed dilution and what is the average seed BOD?",
+     "rubric": [
+      {
+       "text": "Bottle 1: 3.1 x 300/2 = 465 mg/L",
+       "pts": 1
+      },
+      {
+       "text": "Bottle 2: 3.0 x 300/4 = 225 mg/L",
+       "pts": 1
+      },
+      {
+       "text": "Bottle 3: 4.4 x 300/8 = 165 mg/L",
+       "pts": 1
+      },
+      {
+       "text": "Bottle 4: 2.9 x 300/12 = 72.5 mg/L",
+       "pts": 1
+      },
+      {
+       "text": "Average: (465 + 225 + 165 + 72.5)/4 ≈ 232 mg/L",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "BOD = DO depletion x (bottle volume / mL of sample). Bottle 1: 3.1 x 150 = 465 mg/L. Bottle 2: 3.0 x 75 = 225 mg/L. Bottle 3: 4.4 x 37.5 = 165 mg/L. Bottle 4: 2.9 x 25 = 72.5 mg/L. Average = 927.5/4 ≈ 231.9 mg/L.",
+     "points": 5,
+     "topic": "i",
+     "answerSource": "corrected",
+     "explanation": "The key's bottles 1 and 3 (465 and 165) match this formula, but its bottles 2 and 4 (285 and 260) and average (293.75) don't; recalculated with the same formula: 225, 72.5 and about 232 mg/L.",
+     "context": "Seed BOD data (300 mL BOD bottles):\nBottle | mL seed | Initial DO (mg/L) | Final DO (mg/L) | Depletion (mg/L)\n1 | 2 | 5.9 | 2.8 | 3.1\n2 | 4 | 5.8 | 2.0 | 3.0\n3 | 8 | 5.9 | 1.5 | 4.4\n4 | 12 | 5.3 | 2.7 | 2.9"
+    },
+    {
+     "id": "q67",
+     "num": "67",
+     "type": "free",
+     "prompt": "What does the average seed BOD that you calculated tell you about the sample and the water it comes from?",
+     "rubric": [
+      {
+       "text": "A seed BOD in the hundreds of mg/L is extremely high: lots of organic matter/microbes using oxygen",
+       "pts": 1
+      },
+      {
+       "text": "The water it comes from is heavily polluted/untreated (like raw sewage) and would deplete DO",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "A BOD of a few hundred mg/L means the material contains a lot of biodegradable organic matter and microbes; that's comparable to raw, untreated sewage (clean water is under 2 mg/L). Water with that load would quickly use up its dissolved oxygen.",
+     "points": 2,
+     "topic": "i",
+     "answerSource": "key",
+     "explanation": "BOD measures how much oxygen microbes consume decomposing organic matter; high BOD = heavy organic pollution.",
+     "context": "Seed BOD data (300 mL BOD bottles):\nBottle | mL seed | Initial DO (mg/L) | Final DO (mg/L) | Depletion (mg/L)\n1 | 2 | 5.9 | 2.8 | 3.1\n2 | 4 | 5.8 | 2.0 | 3.0\n3 | 8 | 5.9 | 1.5 | 4.4\n4 | 12 | 5.3 | 2.7 | 2.9"
+    },
+    {
+     "id": "q68",
+     "num": "68",
+     "type": "free",
+     "prompt": "Using the depth profile graph, what is the relationship between oxygen and pH? Explain why this might be the case from a chemistry point of view.",
+     "rubric": [
+      {
+       "text": "O₂ and pH are positively correlated: both drop to a minimum at about 1000 m and rise together",
+       "pts": 1
+      },
+      {
+       "text": "Respiration/decomposition consumes O₂ and releases CO₂ (or photosynthesis does the reverse)",
+       "pts": 1
+      },
+      {
+       "text": "CO₂ reacts with water to form carbonic acid, H₂CO₃",
+       "pts": 1
+      },
+      {
+       "text": "Carbonic acid releases H⁺ ions, lowering pH where O₂ is low",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Oxygen and pH rise and fall together; both reach a minimum around 1000 m. Below the sunlit zone, respiration and decomposition of sinking organic matter use up O₂ and release CO₂. CO₂ + H₂O → H₂CO₃ → H⁺ + HCO₃⁻, so more CO₂ means more H⁺ and a lower pH. Near the surface, photosynthesis removes CO₂ (raising pH) and adds O₂.",
+     "points": 4,
+     "topic": "c",
+     "answerSource": "corrected",
+     "explanation": "The key's relationship (O₂ increases as pH increases) is right, but its chemistry explanation was garbled; the model answer uses the respiration/CO₂ explanation.",
+     "figures": [
+      {
+       "page": 15,
+       "imgs": [
+        "p15i1"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "q69",
+     "num": "69",
+     "type": "short",
+     "prompt": "Jeff goes to talk to you, the environmental teacher. He is wondering what the aragonite saturation state is before organisms become stressed. What do you tell him?",
+     "accept": [
+      "3",
+      "Ω = 3",
+      "omega 3",
+      "below 3",
+      "3 omega",
+      "aragonite saturation of 3"
+     ],
+     "points": 1,
+     "topic": "c",
+     "answerSource": "key",
+     "explanation": "Corals and other calcifiers grow well when the aragonite saturation state Ω is above about 3; below 3 they become stressed, and below 1 aragonite dissolves."
+    },
+    {
+     "id": "q70",
+     "num": "70",
+     "type": "short",
+     "prompt": "Can you tell Jeff what the balanced chemical equation for aragonite is?",
+     "accept": [
+      "Ca²⁺ + CO₃²⁻ ⇌ CaCO₃",
+      "Ca2+ + CO3 2- -> CaCO3",
+      "Ca + CO3 -> CaCO3"
+     ],
+     "points": 1,
+     "topic": "c",
+     "answerSource": "key",
+     "explanation": "Aragonite is a crystal form of calcium carbonate: Ca²⁺ + CO₃²⁻ ⇌ CaCO₃."
+    },
+    {
+     "id": "q71",
+     "num": "71",
+     "type": "free",
+     "prompt": "Jeff proceeds to do some tests on the creek. He plans on testing pH; what is the best tool to use for testing pH?",
+     "rubric": [
+      {
+       "text": "A pH meter/probe (most accurate)",
+       "pts": 1
+      },
+      {
+       "text": "pH strips/litmus paper/indicator as a less precise option (key accepts any of these)",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "A calibrated pH meter (probe) is the most accurate; pH test strips, litmus paper or a color indicator kit also work but are less precise.",
+     "points": 2,
+     "topic": "i",
+     "answerSource": "key",
+     "explanation": "Probes give continuous decimal readings; strips only give a color range."
+    },
+    {
+     "id": "q72",
+     "num": "72",
+     "type": "free",
+     "prompt": "What could increase the pH of a stream?",
+     "rubric": [
+      {
+       "text": "A valid cause, e.g., limestone/carbonate rocks, photosynthesis/algae removing CO₂, alkaline runoff (lime, concrete)",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Limestone or other carbonate bedrock dissolving, lots of photosynthesis by algae and plants (which removes CO₂), or alkaline runoff such as agricultural lime or concrete.",
+     "points": 1,
+     "topic": "c",
+     "answerSource": "corrected",
+     "explanation": "The key also listed acid rain, but acid rain lowers pH; limestone (in the key) is a correct answer."
+    },
+    {
+     "id": "q73",
+     "num": "73",
+     "type": "free",
+     "prompt": "If the average pH of a stream is 7 and the average pH of the ocean is 8.0, how many times more acidic is the ocean? Show work.",
+     "rubric": [
+      {
+       "text": "pH is a log scale: each unit is a 10x change in [H⁺]",
+       "pts": 1
+      },
+      {
+       "text": "The ocean is 10 times LESS acidic (1/10 as acidic; the stream is 10x more acidic)",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "[H⁺] = 10^-pH. Stream: 10^-7; ocean: 10^-8. 10^-8 / 10^-7 = 1/10, so the ocean is 1/10 as acidic (the stream is 10 times more acidic). The key accepted either 1/10 or 10 with work.",
+     "points": 2,
+     "topic": "c",
+     "answerSource": "key",
+     "explanation": "A higher pH means fewer hydrogen ions, so the ocean at pH 8 is less acidic than a pH 7 stream."
+    },
+    {
+     "id": "q74",
+     "num": "74",
+     "type": "short",
+     "prompt": "As temperature increases, what happens to dissolved oxygen?",
+     "accept": [
+      "decreases",
+      "it decreases",
+      "goes down",
+      "less dissolved oxygen"
+     ],
+     "points": 1,
+     "topic": "i",
+     "answerSource": "key",
+     "explanation": "Gases are less soluble in warmer water, so DO decreases as temperature rises."
+    },
+    {
+     "id": "q75",
+     "num": "75",
+     "type": "short",
+     "prompt": "What units are used to measure dissolved oxygen?",
+     "accept": [
+      "mg/L",
+      "ppm",
+      "percent saturation",
+      "μmol/L",
+      "milligrams per liter",
+      "parts per million"
+     ],
+     "points": 1,
+     "topic": "i",
+     "answerSource": "key",
+     "explanation": "DO is usually reported in mg/L (equivalent to ppm), or as percent saturation; oceanographers also use μmol/kg."
+    },
+    {
+     "id": "q76",
+     "num": "76",
+     "type": "free",
+     "prompt": "What effect does overgrown algae have on dissolved oxygen?",
+     "rubric": [
+      {
+       "text": "Decreases DO overall",
+       "pts": 1
+      },
+      {
+       "text": "When the algae die, decomposers use more oxygen than the algae produced (also night respiration)",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Overgrown algae decrease dissolved oxygen. Although they produce oxygen during the day, they respire at night, and when they die, bacteria decomposing them use more oxygen than the algae made.",
+     "points": 2,
+     "topic": "i",
+     "answerSource": "key",
+     "explanation": "This is how algal blooms lead to hypoxic dead zones."
+    },
+    {
+     "id": "q78",
+     "num": "78",
+     "type": "free",
+     "prompt": "What amount (ppm) of dissolved oxygen can put aquatic life under stress? What amount can put large fish under stress (or kill them)?",
+     "rubric": [
+      {
+       "text": "Aquatic life stressed below about 5 mg/L (ppm)",
+       "pts": 1
+      },
+      {
+       "text": "Large fish stressed/killed below about 1-2 mg/L (ppm)",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Below about 5.0 mg/L most aquatic life is stressed; below 1-2 mg/L large fish can't survive.",
+     "points": 2,
+     "topic": "i",
+     "answerSource": "key",
+     "explanation": "Hypoxia is usually defined as below 2 mg/L."
+    },
+    {
+     "id": "q79",
+     "num": "79",
+     "type": "mc",
+     "prompt": "Which of the following will happen when there's an increased salinity?",
+     "choices": [
+      "Conductivity decreases",
+      "Seawater becomes denser",
+      "Dissolved oxygen increases",
+      "None of the above"
+     ],
+     "answer": 1,
+     "points": 2,
+     "topic": "j",
+     "answerSource": "corrected",
+     "explanation": "More dissolved salt makes seawater denser. The key also marked 'conductivity decreases', but more ions means conductivity increases (that's how salinity is measured); DO decreases with salinity."
+    },
+    {
+     "id": "q80",
+     "num": "80",
+     "type": "free",
+     "prompt": "Define the following terms: homoiohaline, poikilohaline, hyperhaline, metahaline, polyhaline, mesohaline, and oligohaline.",
+     "rubric": [
+      {
+       "text": "Homoiohaline: salinity stays constant (doesn't vary)",
+       "pts": 0.5
+      },
+      {
+       "text": "Poikilohaline: salinity varies widely (key: 0.5-300 ppt)",
+       "pts": 0.5
+      },
+      {
+       "text": "Hyperhaline: very high salinity (key: 80-300 ppt; above 40 ppt in some systems)",
+       "pts": 0.5
+      },
+      {
+       "text": "Metahaline: 40-60 ppt",
+       "pts": 0.5
+      },
+      {
+       "text": "Polyhaline: 18-30 ppt",
+       "pts": 0.5
+      },
+      {
+       "text": "Mesohaline: 5-18 ppt",
+       "pts": 0.5
+      },
+      {
+       "text": "Oligohaline: 0.5-5 ppt",
+       "pts": 0.5
+      }
+     ],
+     "modelAnswer": "Homoiohaline: salinity does not vary (constant). Poikilohaline: salinity varies (0.5-300 ppt). Hyperhaline: 80-300 ppt. Metahaline: 40-60 ppt. Polyhaline: 18-30 ppt. Mesohaline: 5-18 ppt. Oligohaline: 0.5-5 ppt.",
+     "points": 3.5,
+     "topic": "j",
+     "answerSource": "key",
+     "explanation": "These are Venice-system salinity zones used to classify estuarine and saline waters."
+    },
+    {
+     "id": "q81",
+     "num": "81",
+     "type": "free",
+     "prompt": "What is an estuary?",
+     "rubric": [
+      {
+       "text": "A partly enclosed body of water where fresh river water meets and mixes with salty ocean water",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "A partially enclosed coastal body of water where fresh water from rivers and streams meets and mixes with salt water from the ocean.",
+     "points": 1,
+     "topic": "a",
+     "answerSource": "key",
+     "explanation": "The mix of fresh and salt water (brackish water) is what defines an estuary."
+    },
+    {
+     "id": "q82",
+     "num": "82",
+     "type": "free",
+     "prompt": "To celebrate the start of RHSOI, Saketh decided to set off some fireworks over the water. How could Saketh's celebrations negatively affect the water's turbidity? What are some effects of the turbidity?",
+     "rubric": [
+      {
+       "text": "Firework debris/particles (ash, paper, casings) fall into the water and increase turbidity",
+       "pts": 1
+      },
+      {
+       "text": "Turbidity blocks light, reducing photosynthesis",
+       "pts": 1
+      },
+      {
+       "text": "Particles clog fish gills / make it hard for fish to see (or warm the water, lower DO)",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Ash, paper, casings and particles from the fireworks fall into the water and make it cloudy. Turbidity blocks light so plants and algae photosynthesize less, suspended particles can clog fish gills, visual predators can't see prey, and dark particles absorb heat, warming the water and lowering DO.",
+     "points": 3,
+     "topic": "i",
+     "answerSource": "key",
+     "explanation": "Turbidity is suspended material that scatters light."
+    },
+    {
+     "id": "q83",
+     "num": "83",
+     "type": "free",
+     "prompt": "One of the main components of fireworks is sulfur. How could sulfur affect the drinking water and piping in the area?",
+     "rubric": [
+      {
+       "text": "Pipes: sulfur compounds (sulfates/sulfuric acid, H₂S) corrode pipes, e.g., copper or iron",
+       "pts": 1
+      },
+      {
+       "text": "Drinking water: bad taste/rotten-egg odor, and high sulfate causes diarrhea/dehydration",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Sulfur forms sulfates and acids that corrode plumbing (copper, iron, steel); high sulfate in drinking water gives a bitter taste or rotten-egg smell and can cause diarrhea and dehydration.",
+     "points": 2,
+     "topic": "f",
+     "answerSource": "key",
+     "explanation": "The EPA sets a secondary standard of 250 mg/L sulfate because of taste and laxative effects."
+    },
+    {
+     "id": "q84",
+     "num": "84",
+     "type": "short",
+     "prompt": "Would the fireworks be considered a point source or nonpoint source of pollution?",
+     "accept": [
+      "point source",
+      "point"
+     ],
+     "points": 1,
+     "topic": "f",
+     "answerSource": "key",
+     "explanation": "The pollution comes from a single identifiable place and event, so the key treats it as a point source."
+    },
+    {
+     "id": "q85",
+     "num": "85",
+     "type": "free",
+     "prompt": "River Hill is surrounded by many farms: cow farms, corn mazes, pumpkin patches and more! There are also many small creeks that lead to the Middle Patuxent River. What are some consequences the farms could have on the Patuxent River? Are the farms considered a point or nonpoint source?",
+     "rubric": [
+      {
+       "text": "Farms are a nonpoint source",
+       "pts": 1
+      },
+      {
+       "text": "Fertilizer runoff causes algal blooms / low DO",
+       "pts": 1
+      },
+      {
+       "text": "Another consequence: pesticides, eroded sediment, or manure raising fecal coliform",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Farms are a nonpoint source. Fertilizer runoff causes algal blooms that lower DO and harm river life; pesticides can contaminate drinking water; erosion adds sediment; and manure raises fecal coliform.",
+     "points": 3,
+     "topic": "f",
+     "answerSource": "key",
+     "explanation": "Farm runoff comes from many diffuse places across the landscape, which makes it nonpoint source pollution."
+    },
+    {
+     "id": "q86",
+     "num": "86",
+     "type": "free",
+     "prompt": "Name two things that could increase fecal coliform in a body of water.",
+     "rubric": [
+      {
+       "text": "One valid source (e.g., manure from farms, leaking septic systems, sewage overflow, pet waste, wildlife/birds)",
+       "pts": 1
+      },
+      {
+       "text": "A second valid source",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Manure from farms, broken septic systems, sewage overflows, pet waste, and wildlife or waterfowl droppings.",
+     "points": 2,
+     "topic": "i",
+     "answerSource": "key",
+     "explanation": "Fecal coliform bacteria come from the intestines of warm-blooded animals."
+    },
+    {
+     "id": "q87",
+     "num": "87",
+     "type": "free",
+     "prompt": "Name four waterborne pathogens or diseases that could come from fecal contamination.",
+     "rubric": [
+      {
+       "text": "First valid pathogen/disease (e.g., dysentery)",
+       "pts": 0.5
+      },
+      {
+       "text": "Second (e.g., typhoid)",
+       "pts": 0.5
+      },
+      {
+       "text": "Third (e.g., gastroenteritis / E. coli)",
+       "pts": 0.5
+      },
+      {
+       "text": "Fourth (e.g., hepatitis A, cholera, ear infections, Giardia)",
+       "pts": 0.5
+      }
+     ],
+     "modelAnswer": "Dysentery, typhoid fever, gastroenteritis (e.g., pathogenic E. coli), hepatitis A, cholera, giardiasis, ear infections.",
+     "points": 2,
+     "topic": "i",
+     "answerSource": "key",
+     "explanation": "Fecal coliform itself is usually harmless; it indicates that pathogens from feces may also be present."
+    },
+    {
+     "id": "q88",
+     "num": "88",
+     "type": "free",
+     "prompt": "How is water hardness measured (what units)?",
+     "rubric": [
+      {
+       "text": "Valid units/method, e.g., mg/L (ppm) as CaCO₃ or calcium, grains per gallon, degrees of hardness (dH), or EDTA titration",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Hardness is reported as mg/L (ppm) of CaCO₃ or calcium, grains per gallon, or German degrees (dH), and is usually measured by EDTA titration or test strips.",
+     "points": 1,
+     "topic": "i",
+     "answerSource": "key",
+     "explanation": "Hardness is the concentration of calcium and magnesium ions."
+    },
+    {
+     "id": "q89",
+     "num": "89",
+     "type": "free",
+     "prompt": "What are the harmful effects of the algal blooms on the water environment?",
+     "rubric": [
+      {
+       "text": "Valid effect, e.g., toxins kill fish/wildlife, blocked sunlight, low DO / dead zones when the bloom decomposes",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Toxins kill fish, marine mammals and birds; the bloom blocks sunlight from seagrass; and decomposition of the bloom lowers DO, causing dead zones.",
+     "points": 1,
+     "topic": "f",
+     "answerSource": "key",
+     "explanation": "Red tide in Florida is caused by the dinoflagellate Karenia brevis, which makes brevetoxins.",
+     "context": "Scenario: Red Tide. Red tide is caused by algal blooms so big that they discolor coastal waters. It happens about once a year in the Gulf of Mexico. These algal blooms are known to have natural toxins."
+    },
+    {
+     "id": "q90",
+     "num": "90",
+     "type": "free",
+     "prompt": "What are the harmful effects of the algal blooms to humans?",
+     "rubric": [
+      {
+       "text": "Valid effect, e.g., toxins make shellfish/fish unsafe to eat (shellfish poisoning), breathing irritation from aerosols, beaches closed to swimming",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "The toxins make fish and shellfish dangerous to eat (neurotoxic shellfish poisoning), aerosolized toxins irritate the lungs and make breathing hard, and beaches close to swimming.",
+     "points": 1,
+     "topic": "f",
+     "answerSource": "key",
+     "explanation": "Brevetoxin gets into sea spray as well as into filter-feeding shellfish.",
+     "context": "Scenario: Red Tide. Red tide is caused by algal blooms so big that they discolor coastal waters. It happens about once a year in the Gulf of Mexico. These algal blooms are known to have natural toxins."
+    },
+    {
+     "id": "q91",
+     "num": "91",
+     "type": "free",
+     "prompt": "What type of water can red tide be found in?",
+     "rubric": [
+      {
+       "text": "Warm, salty coastal waters: oceans, bays and estuaries (e.g., Gulf of Mexico)",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Red tide occurs in warm marine and brackish coastal waters: oceans, bays and estuaries, such as the Gulf of Mexico.",
+     "points": 1,
+     "topic": "f",
+     "answerSource": "key",
+     "explanation": "Karenia brevis is a marine dinoflagellate that does best at higher salinity.",
+     "context": "Scenario: Red Tide. Red tide is caused by algal blooms so big that they discolor coastal waters. It happens about once a year in the Gulf of Mexico. These algal blooms are known to have natural toxins."
+    },
+    {
+     "id": "q92",
+     "num": "92",
+     "type": "short",
+     "prompt": "What is HAB?",
+     "accept": [
+      "harmful algal bloom",
+      "harmful algae bloom",
+      "harmful algal blooms"
+     ],
+     "points": 1,
+     "topic": "f",
+     "answerSource": "key",
+     "explanation": "HAB stands for harmful algal bloom: a bloom of algae or cyanobacteria that produces toxins or otherwise harms people and ecosystems.",
+     "context": "Scenario: Red Tide. Red tide is caused by algal blooms so big that they discolor coastal waters. It happens about once a year in the Gulf of Mexico. These algal blooms are known to have natural toxins."
+    },
+    {
+     "id": "q93",
+     "num": "93",
+     "type": "free",
+     "prompt": "Define biomagnification and bioaccumulation.",
+     "rubric": [
+      {
+       "text": "Bioaccumulation: buildup of a toxin in an individual organism over time, faster than it can be excreted",
+       "pts": 0.5
+      },
+      {
+       "text": "Biomagnification: toxin concentration increases at each higher trophic level up the food chain",
+       "pts": 0.5
+      }
+     ],
+     "modelAnswer": "Bioaccumulation is the gradual buildup of a toxin inside one organism over its lifetime because it takes the toxin in faster than it can get rid of it. Biomagnification is the increase in a toxin's concentration from one trophic level to the next, so top predators have the highest levels.",
+     "points": 1,
+     "topic": "e",
+     "answerSource": "corrected",
+     "explanation": "The key's definitions were vague and nearly swapped ('biomagnification: accumulation in organisms'); these are the standard definitions.",
+     "context": "Scenario: Red Tide. Red tide is caused by algal blooms so big that they discolor coastal waters. It happens about once a year in the Gulf of Mexico. These algal blooms are known to have natural toxins."
+    },
+    {
+     "id": "q94",
+     "num": "94",
+     "type": "free",
+     "prompt": "How could biomagnification/bioaccumulation of algal toxins be detrimental to larger organisms and the humans in the area?",
+     "rubric": [
+      {
+       "text": "Animals eating the algae accumulate the toxins, which concentrate up the food chain, so larger predators and humans who eat seafood get high doses",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Animals that feed on the toxic algae accumulate the toxins; predators eating many of them build up even higher concentrations, and humans eating fish and shellfish from the area take in these concentrated toxins.",
+     "points": 1,
+     "topic": "e",
+     "answerSource": "key",
+     "explanation": "Top consumers, including people, get the highest dose.",
+     "context": "Scenario: Red Tide. Red tide is caused by algal blooms so big that they discolor coastal waters. It happens about once a year in the Gulf of Mexico. These algal blooms are known to have natural toxins."
+    },
+    {
+     "id": "q95",
+     "num": "95",
+     "type": "free",
+     "prompt": "Large fish are immune to the toxins, however they still eat the algae (or algae-eaters). What could this mean to humans that consume the fish?",
+     "rubric": [
+      {
+       "text": "The fish store the toxins without dying, so humans who eat them ingest the toxins (poisoning)",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Since the fish don't die, they carry the accumulated toxins and look healthy, so people who eat them are poisoned (for example, ciguatera fish poisoning).",
+     "points": 1,
+     "topic": "f",
+     "answerSource": "key",
+     "explanation": "Ciguatera is the classic reef example: toxins from dinoflagellates build up in large reef fish.",
+     "context": "Scenario: Red Tide. Red tide is caused by algal blooms so big that they discolor coastal waters. It happens about once a year in the Gulf of Mexico. These algal blooms are known to have natural toxins."
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,655 @@
+{
+  "id": "princeton21",
+  "title": "Princeton Invitational 2021",
+  "tournament": "Princeton Invitational",
+  "year": 2021,
+  "division": "C",
+  "timeLimit": 50,
+  "officialKey": false,
+  "notes": "This file is the exam only, with no answer key, so all answers were worked out by Claude. The test says it is worth 116 points; questions 38-40 were given 2 points each so the parts add up to that total. Point splits for 53-56 are a best guess.",
+  "skipped": [],
+  "sections": [
+    {
+      "title": "Part 1: Estuary and Marine Ecology",
+      "questions": [
+        {
+          "id": "q1", "num": "1", "type": "free", "points": 2, "topic": "c", "answerSource": "claude", "confidence": "high",
+          "prompt": "What property of water does the water strider take advantage of to walk on water? What is the primary molecular force responsible for this property?",
+          "figures": [{"page": 2, "imgs": ["p2i1"]}],
+          "rubric": [
+            {"text": "Surface tension", "pts": 1},
+            {"text": "Hydrogen bonding (cohesion between water molecules)", "pts": 1}
+          ],
+          "modelAnswer": "Surface tension. It comes from hydrogen bonds between water molecules (cohesion), which make the surface act like a stretched elastic film.",
+          "explanation": "Water molecules at the surface are pulled together and inward by hydrogen bonds, so the surface resists the small, spread-out weight of the strider."
+        },
+        {
+          "id": "q2", "num": "2", "type": "mc", "points": 1, "topic": "e", "answerSource": "claude", "confidence": "high",
+          "prompt": "While most ecological pyramids are largest at the level of the ______, the ______ pyramids of some marine ecosystems are inverted.",
+          "choices": ["producer; biomass", "apex predator; biomass", "apex predator; numbers", "producer; numbers"],
+          "answer": 0,
+          "explanation": "Pyramids are normally widest at the producer level, but in many marine systems the standing biomass of phytoplankton is smaller than the zooplankton biomass it supports, so the biomass pyramid is inverted."
+        },
+        {
+          "id": "q3", "num": "3", "type": "free", "points": 1, "topic": "e", "answerSource": "claude", "confidence": "high",
+          "prompt": "Recalling your answer to question 2 (the biomass pyramids of some marine ecosystems are inverted), explain why some pyramid representations of marine ecosystems are inverted.",
+          "rubric": [
+            {"text": "Phytoplankton have a small standing biomass but reproduce/turn over very quickly (and are eaten quickly), so they can support a larger biomass of consumers", "pts": 1}
+          ],
+          "modelAnswer": "Phytoplankton are tiny and reproduce very quickly, but they are eaten almost as fast as they grow. At any one moment their standing biomass is small, yet their high turnover (productivity) supports a larger, longer-lived biomass of zooplankton and other consumers.",
+          "explanation": "A biomass pyramid is a snapshot of standing stock, not production; fast turnover lets a small producer biomass feed a bigger consumer biomass."
+        },
+        {
+          "id": "q4", "num": "4", "type": "short", "points": 1, "topic": "f", "answerSource": "claude", "confidence": "high",
+          "prompt": "The shape and movement of garbage patches like the Great Pacific Garbage Patch are largely controlled by systems of currents known as __________.",
+          "accept": ["gyres", "gyre", "ocean gyres", "subtropical gyres"],
+          "explanation": "Large rotating current systems called gyres trap floating debris in their calm centers, forming garbage patches."
+        },
+        {
+          "id": "q5", "num": "5", "type": "short", "points": 1, "topic": "f", "answerSource": "claude", "confidence": "high",
+          "prompt": "Marine animals that are unintentionally captured by fishing operations, such as dolphins, whales and sea turtles, are known as __________.",
+          "accept": ["bycatch", "by-catch", "by catch"],
+          "explanation": "Bycatch is the non-target catch taken accidentally in fishing gear such as nets and longlines."
+        },
+        {
+          "id": "q6", "num": "6", "type": "multi", "points": 2, "topic": "a", "answerSource": "claude", "confidence": "high",
+          "prompt": "Common estuary classification schemes are based on (choose all that apply):",
+          "choices": ["geology", "water circulation", "flora & fauna", "size"],
+          "answers": [0, 1],
+          "explanation": "Estuaries are classified by geology/geomorphology (coastal plain, bar-built, fjord, tectonic) and by water circulation (salt wedge, partially mixed, well mixed, inverse)."
+        },
+        {
+          "id": "q7", "num": "7", "type": "mc", "points": 1, "topic": "a", "answerSource": "claude", "confidence": "high",
+          "prompt": "The reproducible arrangement of estuarine species into \"zones\" primarily reflects differential adaptations to:",
+          "choices": ["Environmental gradients (e.g. salinity, light)", "Food web structure", "Successional stages (e.g. primary, secondary)", "Nutrient pollution"],
+          "answer": 0,
+          "explanation": "Estuarine zonation follows gradients in salinity, tidal flooding/exposure and light; each species lives where its tolerances match the conditions."
+        },
+        {
+          "id": "q8", "num": "8", "type": "short", "points": 1, "topic": "f", "answerSource": "claude", "confidence": "high",
+          "prompt": "The changes in global estuarine water quality in Figure 2 (relative increases in sediment, nitrogen and phosphorus loads, primary productivity, eutrophic plankton, Cocconeis decline, and hypoxia/anoxia from prehistory to the present) indicate widespread __________, a process characterized by trends including hypoxia, anoxia, and algal blooms.",
+          "figures": [{"page": 3, "imgs": ["p3i1"]}],
+          "accept": ["eutrophication", "cultural eutrophication", "nutrient enrichment"],
+          "explanation": "Rising nutrient loads followed by more primary productivity, eutrophic plankton and hypoxia/anoxia is the signature of eutrophication."
+        },
+        {
+          "id": "q9", "num": "9", "type": "free", "points": 3, "topic": "f", "answerSource": "claude", "confidence": "medium",
+          "prompt": "Diatoms of the genus Cocconeis, classified as epiphytes, are often found in seagrass meadows. How does eutrophication (question 8) drive their decline? Is this phenomenon propagated through food webs by bottom-up or top-down processes? (Tiebreaker)",
+          "figures": [{"page": 3, "imgs": ["p3i1"]}],
+          "rubric": [
+            {"text": "Nutrients fuel phytoplankton blooms, fast-growing macroalgae and turbidity that shade the seagrass", "pts": 1},
+            {"text": "The seagrass dies back, so the epiphytic Cocconeis lose the surfaces they grow on (habitat loss); hypoxia adds stress", "pts": 1},
+            {"text": "Bottom-up (driven by nutrient inputs at the base of the food web)", "pts": 1}
+          ],
+          "modelAnswer": "Excess nitrogen and phosphorus cause phytoplankton blooms, faster-growing nuisance algae and murky water that shade and smother seagrass. As the seagrass meadows die back, Cocconeis, which live attached to seagrass blades, lose their habitat (and are also outcompeted by bloom-forming algae and stressed by hypoxia). Because the change starts with nutrient supply to the producers and works up the food web, it is a bottom-up process.",
+          "explanation": "Epiphytes depend on their host plants, so nutrient-driven seagrass loss removes them. Changes that begin with nutrients and producers are bottom-up."
+        },
+        {
+          "id": "q10", "num": "10", "type": "free", "points": 3, "topic": "f", "answerSource": "claude", "confidence": "high",
+          "prompt": "Provide an example of a point and a non-point pollution source likely to directly contribute to eutrophication. Which type of pollution is more difficult to control?",
+          "rubric": [
+            {"text": "Point source example: sewage/wastewater treatment plant outfall, factory discharge pipe, CAFO discharge", "pts": 1},
+            {"text": "Non-point source example: agricultural fertilizer runoff, urban/suburban stormwater or lawn fertilizer runoff, septic seepage, atmospheric deposition", "pts": 1},
+            {"text": "Non-point pollution is harder to control (diffuse, many sources, hard to trace and regulate)", "pts": 1}
+          ],
+          "modelAnswer": "Point source: a wastewater treatment plant discharging nutrient-rich effluent from a pipe. Non-point source: fertilizer running off farm fields after rain. Non-point pollution is more difficult to control because it comes from many diffuse sources across a whole watershed and has no single outlet to monitor, permit or treat.",
+          "explanation": "Point sources can be permitted and treated at the pipe; non-point sources need land-use changes across a whole watershed."
+        },
+        {
+          "id": "q11", "num": "11", "type": "mc", "points": 1, "topic": "e", "answerSource": "claude", "confidence": "high",
+          "prompt": "__________ adaptations to environmental challenges are heritable.",
+          "choices": ["Physiological", "Evolutionary"],
+          "answer": 1,
+          "explanation": "Evolutionary (genetic) adaptations are passed to offspring. Physiological adjustments (acclimation) happen within an individual's lifetime and are not inherited."
+        },
+        {
+          "id": "q12", "num": "12", "type": "free", "points": 3, "topic": "a", "answerSource": "claude", "confidence": "high",
+          "prompt": "Provide three examples of adaptations of estuarine organisms, including the environmental challenge(s) in estuaries each adaptation responds to.",
+          "rubric": [
+            {"text": "Adaptation 1 with its challenge, e.g. salt glands that excrete salt in mangroves/cordgrass (high or changing salinity)", "pts": 1},
+            {"text": "Adaptation 2 with its challenge, e.g. pneumatophores/aerial roots in mangroves (anoxic, waterlogged sediment)", "pts": 1},
+            {"text": "Adaptation 3 with its challenge, e.g. bivalves closing shells or crabs/fish osmoregulating (salinity swings, exposure at low tide); burrowing (temperature, desiccation, predators)", "pts": 1}
+          ],
+          "modelAnswer": "1) Mangroves and salt marsh cordgrass (Spartina) have salt glands that excrete excess salt, which deals with high and fluctuating salinity. 2) Black mangroves grow pneumatophores, root extensions that stick up above the mud to take in oxygen, because the waterlogged sediment is anoxic. 3) Oysters and clams close their shells tightly during low tide or freshwater pulses to avoid drying out and sudden salinity changes, and euryhaline fish and blue crabs osmoregulate to tolerate changing salinity.",
+          "explanation": "Estuaries challenge organisms with variable salinity, tides that expose them, and low-oxygen mud; many adaptations target these stresses."
+        },
+        {
+          "id": "q13", "num": "13", "type": "mc", "points": 1, "topic": "a", "answerSource": "claude", "confidence": "high",
+          "prompt": "Some mangrove trees stock their tissues with solutes like proline and mannitol. What characteristic of estuaries does this adaptation respond to?",
+          "choices": ["anoxia", "hyperoxia", "high acidity", "high salinity"],
+          "answer": 3,
+          "explanation": "Proline and mannitol are compatible solutes (osmolytes): they lower the plant's internal water potential so it can still draw water from salty surroundings."
+        },
+        {
+          "id": "q14", "num": "14", "type": "free", "points": 2, "topic": "a", "answerSource": "claude", "confidence": "high",
+          "prompt": "Explain why high salinity would be a problem for most terrestrial tree species without similar adaptations. What process of membrane-separated aqueous solutions mediates this phenomenon?",
+          "rubric": [
+            {"text": "Salty water outside the roots has a lower water potential (higher solute concentration) than root cells, so roots can't take up water and lose water instead (dehydration/physiological drought)", "pts": 1},
+            {"text": "Osmosis", "pts": 1}
+          ],
+          "modelAnswer": "Water moves from areas of low solute concentration to high solute concentration. Around roots in salty water, the outside solution is more concentrated than the root cells, so water cannot enter and is even drawn out of the cells, and the tree dehydrates despite standing in water. The process is osmosis.",
+          "explanation": "Without osmolytes to raise internal solute levels, a plant in hypertonic water loses water by osmosis."
+        },
+        {
+          "id": "q15", "num": "15", "type": "free", "points": 3, "topic": "f", "answerSource": "claude", "confidence": "medium",
+          "prompt": "Vibrio bacteria are endemic in some marine habitats and estuaries, and can cause enteric and other life-threatening illnesses in humans. Based on this information, are outbreaks of Vibrio spp. likely to coincide with outbreaks of other pathogens like Salmonella and Campylobacter bacteria from estuary and marine environments? Why or why not?",
+          "rubric": [
+            {"text": "No, not necessarily", "pts": 1},
+            {"text": "Vibrio are naturally occurring (endemic, free-living) in brackish/marine water; their numbers rise with warm temperature and suitable salinity", "pts": 1},
+            {"text": "Salmonella and Campylobacter come from fecal contamination (sewage, animal waste runoff), so they have different sources and drivers", "pts": 1}
+          ],
+          "modelAnswer": "No, not necessarily. Vibrio species are endemic: they live naturally in estuarine and marine water, and their outbreaks follow environmental conditions such as warm water temperature and moderate salinity, not pollution. Salmonella and Campylobacter are enteric bacteria introduced by fecal contamination from sewage, septic systems or animal waste, so their outbreaks follow contamination events like storms and sewage overflows. Because the causes differ, the outbreaks would not be expected to coincide.",
+          "explanation": "Endemic environmental pathogens and fecal-borne pathogens respond to different drivers, so their outbreaks are largely independent."
+        },
+        {
+          "id": "q16", "num": "16", "type": "free", "points": 2, "topic": "f", "answerSource": "claude", "confidence": "high",
+          "prompt": "What type of estuary organism is a common reservoir of human pathogens? Why?",
+          "rubric": [
+            {"text": "Filter-feeding shellfish/bivalves (oysters, clams, mussels)", "pts": 1},
+            {"text": "They filter large volumes of water and concentrate bacteria and viruses in their tissues (and are often eaten raw)", "pts": 1}
+          ],
+          "modelAnswer": "Filter-feeding bivalve shellfish such as oysters, clams and mussels. They pump and filter large volumes of water, concentrating bacteria (like Vibrio) and viruses (like norovirus) in their tissues, and people often eat them raw or undercooked.",
+          "explanation": "Filter feeding accumulates whatever is suspended in the water, including pathogens."
+        },
+        {
+          "id": "q17", "num": "17", "type": "free", "points": 3, "topic": "b", "answerSource": "claude", "confidence": "high",
+          "prompt": "How do seabirds mediate the phosphorus cycle?",
+          "rubric": [
+            {"text": "Seabirds eat fish/marine prey, taking up phosphorus from the ocean", "pts": 1},
+            {"text": "They deposit phosphorus-rich droppings (guano) at their nesting colonies on land/islands", "pts": 1},
+            {"text": "This moves phosphorus from sea back to land (against the usual land-to-sea flow) and fertilizes nearby soils and coastal waters/reefs", "pts": 1}
+          ],
+          "modelAnswer": "Seabirds feed on fish and other marine prey, taking in phosphorus from the ocean. They excrete much of it as guano at their colonies on islands and coasts, so guano deposits become rich in phosphate (historically mined as fertilizer). This carries phosphorus from the sea back to land, a reversal of the normal one-way flow from land to the ocean, and fertilizes island soils and the surrounding coastal waters and reefs.",
+          "explanation": "The phosphorus cycle has no significant atmospheric phase, so animal transport like seabird guano is one of the few ways phosphorus returns from sea to land."
+        }
+      ]
+    },
+    {
+      "title": "Part 2: Coral Reef Macroflora and Fauna",
+      "questions": [
+        {
+          "id": "q18", "num": "18", "type": "mc", "points": 1, "topic": "g", "answerSource": "claude", "confidence": "medium",
+          "prompt": "True or false: The primary productivity of coral reefs is around twice as high as the primary productivity of the open ocean.",
+          "choices": ["True", "False"],
+          "answer": 1,
+          "explanation": "Coral reefs are among the most productive ecosystems, at about 2,500 g C/m²/yr versus roughly 125 for the open ocean. That is closer to 20 times higher, not 2 times."
+        },
+        {
+          "id": "q19", "num": "19", "type": "short", "points": 1, "topic": "g", "answerSource": "claude", "confidence": "high",
+          "prompt": "Name the largest coral reef system in the world.",
+          "accept": ["Great Barrier Reef", "the Great Barrier Reef", "GBR"],
+          "explanation": "The Great Barrier Reef off Queensland, Australia, stretches about 2,300 km and is the largest coral reef system on Earth."
+        },
+        {
+          "id": "q20", "num": "20", "type": "mc", "points": 1, "topic": "e", "answerSource": "claude", "confidence": "low",
+          "prompt": "Most corals are classified as:",
+          "choices": ["r-selected", "K-selected"],
+          "answer": 1,
+          "explanation": "Most reef-building corals are long-lived, grow slowly, mature late and dominate stable environments, which are K-selected traits. Their broadcast spawning of huge numbers of gametes is r-like, so the classification is debatable."
+        },
+        {
+          "id": "q21", "num": "21", "type": "short", "points": 1, "topic": "g", "answerSource": "claude", "confidence": "high",
+          "prompt": "Name a type of reef-building organism other than stony coral.",
+          "accept": ["coralline algae", "crustose coralline algae", "red coralline algae", "calcareous algae", "Halimeda", "fire coral", "hydrocoral", "oysters", "sponges", "bryozoans", "tube worms", "serpulid worms", "vermetid snails", "foraminifera", "giant clams"],
+          "explanation": "Crustose coralline algae are major reef builders that cement the reef together; others include calcareous green algae like Halimeda, fire coral (hydrocorals), oysters, sponges, bryozoans and serpulid worms."
+        },
+        {
+          "id": "q22", "num": "22", "type": "mc", "points": 1, "topic": "h", "answerSource": "claude", "confidence": "high",
+          "prompt": "In the coral polyp cross section (Figure 3), which structure contains nematocysts?",
+          "figures": [{"page": 4, "imgs": ["p4i1"]}],
+          "choices": ["A", "B", "C", "D", "E", "F"],
+          "answer": 0,
+          "explanation": "A labels the tentacles, which are armed with nematocysts (stinging cells) used to capture prey. The mesenterial filaments (D) have some too, but the tentacles are the classic answer."
+        },
+        {
+          "id": "q23", "num": "23", "type": "mc", "points": 1, "topic": "h", "answerSource": "claude", "confidence": "high",
+          "prompt": "In the coral polyp cross section (Figure 3), which structure expels waste products?",
+          "figures": [{"page": 4, "imgs": ["p4i1"]}],
+          "choices": ["A", "B", "C", "D", "E", "F"],
+          "answer": 1,
+          "explanation": "B labels the mouth. Corals have a single opening to the gut, so wastes leave through the same mouth that takes in food."
+        },
+        {
+          "id": "q24", "num": "24", "type": "mc", "points": 1, "topic": "h", "answerSource": "claude", "confidence": "medium",
+          "prompt": "In the coral polyp cross section (Figure 3), which structure contains gonads?",
+          "figures": [{"page": 4, "imgs": ["p4i1"]}],
+          "choices": ["A", "B", "C", "D", "E", "F"],
+          "answer": 3,
+          "explanation": "D points to the mesenteries and mesenterial filaments inside the gastrovascular cavity. Coral gonads develop along the mesenteries. C is the gastrovascular cavity, and E and F are skeleton (septa and corallite)."
+        },
+        {
+          "id": "q25", "num": "25", "type": "free", "points": 2, "topic": "h", "answerSource": "claude", "confidence": "high",
+          "prompt": "Name two purposes of structure A (the tentacles) in the coral polyp (Figure 3).",
+          "figures": [{"page": 4, "imgs": ["p4i1"]}],
+          "rubric": [
+            {"text": "Capturing food (plankton) with nematocysts and moving it to the mouth", "pts": 1},
+            {"text": "A second purpose: defense against predators, or attacking/stinging competing corals (sweeper tentacles); or extra surface area for gas exchange/light for zooxanthellae", "pts": 1}
+          ],
+          "modelAnswer": "The tentacles capture zooplankton and other food with their stinging nematocysts and move it to the mouth. They are also used for defense and for fighting neighboring corals (some corals grow long sweeper tentacles that sting competitors).",
+          "explanation": "Tentacles are the polyp's feeding and defense tools, both based on nematocysts."
+        },
+        {
+          "id": "q26", "num": "26", "type": "short", "points": 1, "topic": "h", "answerSource": "claude", "confidence": "high",
+          "prompt": "__________ spawning occurs when corals release gametes into the water column for external fertilization.",
+          "accept": ["broadcast", "broadcast spawning", "mass", "mass spawning"],
+          "explanation": "Broadcast spawners release eggs and sperm into the water, where fertilization happens externally (often in synchronized mass spawning events)."
+        },
+        {
+          "id": "q27", "num": "27", "type": "mc", "points": 1, "topic": "h", "answerSource": "claude", "confidence": "high",
+          "prompt": "Broadcast spawning is a form of __________ reproduction.",
+          "choices": ["sexual", "asexual"],
+          "answer": 0,
+          "explanation": "Broadcast spawning involves eggs and sperm (gametes) combining, which is sexual reproduction."
+        },
+        {
+          "id": "q28", "num": "28", "type": "mc", "points": 1, "topic": "h", "answerSource": "claude", "confidence": "high",
+          "prompt": "Based on Figure 4 (field spawning times of three Montastraea species), a gamete of the species M. franksi would have the greatest chance of successful fertilization at which time past sunset?",
+          "figures": [{"page": 5, "imgs": ["p5i1"]}],
+          "choices": ["1:40", "2:00", "2:20", "2:40"],
+          "answer": 1,
+          "explanation": "M. franksi spawning peaks at about 2:00 after sunset, when the most colonies release gametes, so a gamete released then is most likely to meet a partner."
+        },
+        {
+          "id": "q29", "num": "29", "type": "free", "points": 3, "topic": "h", "answerSource": "claude", "confidence": "medium",
+          "prompt": "Based on Figure 4, predict which pair of species would be least likely to have compatible gametes (i.e., gametes that can fertilize each other). Explain your prediction. (Tiebreaker)",
+          "figures": [{"page": 5, "imgs": ["p5i1"]}],
+          "rubric": [
+            {"text": "M. annularis and M. faveolata", "pts": 1},
+            {"text": "They spawn at the same time (about 3:40-4:00 after sunset), so their gametes meet in the water", "pts": 1},
+            {"text": "Since timing doesn't separate them, selection should favor gametic incompatibility to prevent hybridization (reinforcement); M. franksi is already isolated by spawning about 2 hours earlier", "pts": 1}
+          ],
+          "modelAnswer": "M. annularis and M. faveolata. Their spawning times overlap (both around 3:40-4:00 after sunset), so their gametes mix in the water and only a gametic barrier can keep the species apart. Selection would therefore favor incompatible gametes between them. M. franksi spawns about two hours earlier, so it is already isolated by timing and is under less pressure to evolve gamete incompatibility (studies of this species complex found exactly this pattern).",
+          "explanation": "When species are not separated in time, reproductive isolation must come from gamete incompatibility. A student who argued for franksi and faveolata because they are farthest apart in time is reasoning about meeting chances, not gamete compatibility."
+        },
+        {
+          "id": "q30", "num": "30", "type": "free", "points": 2, "topic": "g", "answerSource": "claude", "confidence": "medium",
+          "prompt": "Explain how ocean warming could threaten coral species that rely on broadcast spawning to reproduce.",
+          "rubric": [
+            {"text": "Warming can shift or desynchronize spawning timing (temperature is a spawning cue), so fewer gametes meet", "pts": 1},
+            {"text": "Heat stress/bleaching reduces energy for gamete production and lowers fertilization and larval survival", "pts": 1}
+          ],
+          "modelAnswer": "Water temperature is one of the cues that synchronizes spawning, so warming can shift or spread out spawning times; colonies that release gametes out of sync have far lower fertilization success. Heat stress and bleaching also starve corals of energy, so they produce fewer or no gametes, and warmer water lowers fertilization rates and larval survival.",
+          "explanation": "Broadcast spawning only works if many colonies release gametes at once, and it also depends on healthy, well-fed adults."
+        },
+        {
+          "id": "q31a", "num": "31a", "type": "short", "points": 1, "topic": "g", "answerSource": "claude", "confidence": "high",
+          "prompt": "Most stony coral pigmentation is provided by dinoflagellates known as __________.",
+          "accept": ["zooxanthellae", "zooxanthella", "Symbiodinium", "symbiodiniaceae"],
+          "explanation": "Symbiotic dinoflagellates called zooxanthellae (family Symbiodiniaceae) live in coral tissue and give corals much of their color."
+        },
+        {
+          "id": "q31b", "num": "31b", "type": "short", "points": 1, "topic": "g", "answerSource": "claude", "confidence": "high",
+          "prompt": "When zooxanthellae are lost or expelled under environmentally stressful conditions, corals lose their color in a process known as ______ ______.",
+          "accept": ["coral bleaching", "bleaching"],
+          "explanation": "Losing zooxanthellae turns the coral white, which is called coral bleaching."
+        },
+        {
+          "id": "q32", "num": "32", "type": "multi", "points": 1, "topic": "g", "answerSource": "claude", "confidence": "medium",
+          "prompt": "Choose all of the below required for coral reef formation:",
+          "choices": ["clear water", "high nitrogen content", "solid structural base for attachment", "temperatures from 20-27 °C", "low sulfur content"],
+          "answers": [0, 2, 3],
+          "explanation": "Reef-building corals need clear water so light reaches their zooxanthellae, a hard surface for larvae to settle on, and warm water (roughly 20-28 °C). They thrive in low-nutrient water, so high nitrogen harms them, and sulfur content is not a limiting factor."
+        },
+        {
+          "id": "q33", "num": "33", "type": "free", "points": 2, "topic": "h", "answerSource": "claude", "confidence": "high",
+          "prompt": "Figure 5 shows a stony (hard) coral at left and a gorgonian sea fan (soft coral) at right. Explain the basic difference between calcium carbonate storage in these two corals.",
+          "figures": [{"page": 6, "imgs": ["p6i1", "p6i2"]}],
+          "rubric": [
+            {"text": "The hard coral (left) secretes a massive external skeleton of calcium carbonate (aragonite) under its tissue", "pts": 1},
+            {"text": "The sea fan/soft coral (right) stores calcium carbonate only as small internal sclerites (spicules) in its tissue, around a flexible protein (gorgonin) axis, with no rigid limestone skeleton", "pts": 1}
+          ],
+          "modelAnswer": "The stony coral at left deposits a solid external skeleton of aragonite (CaCO₃) beneath its living tissue, building rigid reef structure. The sea fan at right is a gorgonian (octocoral): it has no massive skeleton, only tiny calcium carbonate sclerites (spicules) embedded in its tissue around a flexible protein (gorgonin) core, so it bends with the current.",
+          "explanation": "Hard corals build reefs from external aragonite skeletons, while soft corals and gorgonians keep CaCO₃ as scattered internal sclerites."
+        },
+        {
+          "id": "q34a", "num": "34a", "type": "short", "points": 1, "topic": "c", "answerSource": "claude", "confidence": "high",
+          "prompt": "The chemical formula of calcium carbonate is __________.",
+          "accept": ["CaCO3", "CaCO₃"],
+          "explanation": "Calcium carbonate is one calcium ion (Ca²⁺) and one carbonate ion (CO₃²⁻): CaCO₃."
+        },
+        {
+          "id": "q34b", "num": "34b", "type": "short", "points": 1, "topic": "g", "answerSource": "claude", "confidence": "high",
+          "prompt": "The common crystal form of calcium carbonate deposited by hard corals is known as __________.",
+          "accept": ["aragonite"],
+          "explanation": "Scleractinian corals build their skeletons from aragonite, a more soluble crystal form of CaCO₃ than calcite."
+        },
+        {
+          "id": "q35a", "num": "35a", "type": "free", "points": 1, "topic": "e", "answerSource": "claude", "confidence": "high",
+          "prompt": "Using the coral reef food web in Figure 6, give an example of a coral reef organism in category A: Predator.",
+          "figures": [{"page": 6, "imgs": ["p6i3"]}],
+          "rubric": [
+            {"text": "Any reef predator, e.g. reef shark, grouper, moray eel, barracuda, snapper, jacks", "pts": 1}
+          ],
+          "modelAnswer": "Grouper (also accept reef sharks, moray eels, barracuda, snappers, jacks).",
+          "explanation": "Predators at the top of the reef web eat the grazers, detritivores, corallivores and planktivores."
+        },
+        {
+          "id": "q35b", "num": "35b", "type": "free", "points": 1, "topic": "e", "answerSource": "claude", "confidence": "high",
+          "prompt": "Using the coral reef food web in Figure 6, give an example of a coral reef organism in category B: Grazer.",
+          "figures": [{"page": 6, "imgs": ["p6i3"]}],
+          "rubric": [
+            {"text": "Any herbivore that grazes algae, e.g. parrotfish, surgeonfish, rabbitfish, long-spined sea urchin, green sea turtle", "pts": 1}
+          ],
+          "modelAnswer": "Parrotfish (also accept surgeonfish, rabbitfish, sea urchins such as Diadema, green sea turtles).",
+          "explanation": "Grazers eat the seaweeds and algae at the base of the web."
+        },
+        {
+          "id": "q35c", "num": "35c", "type": "free", "points": 1, "topic": "e", "answerSource": "claude", "confidence": "high",
+          "prompt": "Using the coral reef food web in Figure 6, give an example of a coral reef organism in category C: Detritivore.",
+          "figures": [{"page": 6, "imgs": ["p6i3"]}],
+          "rubric": [
+            {"text": "Any detritus feeder, e.g. sea cucumber, hermit crab, brittle star, polychaete worms, some shrimp", "pts": 1}
+          ],
+          "modelAnswer": "Sea cucumber (also accept hermit crabs, brittle stars, polychaete worms).",
+          "explanation": "Detritivores feed on the detritus pool of dead organic matter and wastes."
+        },
+        {
+          "id": "q35d", "num": "35d", "type": "free", "points": 1, "topic": "e", "answerSource": "claude", "confidence": "high",
+          "prompt": "Using the coral reef food web in Figure 6, give an example of a coral reef organism in category D: Coral and coral mucus feeder.",
+          "figures": [{"page": 6, "imgs": ["p6i3"]}],
+          "rubric": [
+            {"text": "Any corallivore, e.g. butterflyfish, crown-of-thorns starfish, Drupella snails, some parrotfish, some filefish", "pts": 1}
+          ],
+          "modelAnswer": "Butterflyfish (also accept crown-of-thorns starfish, Drupella snails).",
+          "explanation": "Corallivores eat coral polyps or the mucus corals produce."
+        },
+        {
+          "id": "q35e", "num": "35e", "type": "free", "points": 1, "topic": "e", "answerSource": "claude", "confidence": "high",
+          "prompt": "Using the coral reef food web in Figure 6, give an example of a coral reef organism in category E: Plankton feeder.",
+          "figures": [{"page": 6, "imgs": ["p6i3"]}],
+          "rubric": [
+            {"text": "Any planktivore, e.g. damselfish (chromis), anthias, manta ray, whale shark, feather duster/Christmas tree worm, sea fan, giant clam, basket star", "pts": 1}
+          ],
+          "modelAnswer": "Damselfish such as blue chromis (also accept anthias, manta rays, feather duster or Christmas tree worms).",
+          "explanation": "Planktivores filter or pick plankton from the water column."
+        },
+        {
+          "id": "q36", "num": "36", "type": "free", "points": 2, "topic": "g", "answerSource": "claude", "confidence": "high",
+          "prompt": "Many coral reef restoration efforts grow new corals through methods involving a type of asexual reproduction. Briefly describe these methods.",
+          "rubric": [
+            {"text": "Fragmentation: small pieces (fragments/microfragments) are cut from healthy donor colonies", "pts": 1},
+            {"text": "The fragments are grown in nurseries (coral trees, ropes, tables) until large enough, then outplanted/attached to the reef", "pts": 1}
+          ],
+          "modelAnswer": "Restoration uses fragmentation (coral gardening). Small fragments are cut from healthy donor colonies, or massive corals are cut into microfragments, and grown in underwater or land-based nurseries on structures such as coral trees, ropes or tables. Once they reach a suitable size they are outplanted and cemented or tied onto degraded reefs.",
+          "explanation": "Each fragment is a clone that grows into a new colony, which is asexual reproduction by fragmentation."
+        },
+        {
+          "id": "q37", "num": "37", "type": "free", "points": 2, "topic": "g", "answerSource": "claude", "confidence": "high",
+          "prompt": "Explain one major advantage and one major disadvantage of restoration by fragmentation (asexual), compared to restoration projects involving sexual reproduction of corals.",
+          "rubric": [
+            {"text": "Advantage: fast, simple and reliable (quick growth, high survival, many corals from few donors, no need to wait for spawning)", "pts": 1},
+            {"text": "Disadvantage: fragments are clones, so genetic diversity is low and the restored reef is less resilient to disease/warming (also stresses donor colonies)", "pts": 1}
+          ],
+          "modelAnswer": "Advantage: fragmentation is quick and dependable. Fragments grow fast and survive well, and many corals can be produced year-round from a few donors without waiting for the once-a-year spawning event. Disadvantage: every fragment is a genetic clone of its donor, so restored populations have low genetic diversity and may all be vulnerable to the same disease or heat stress, whereas sexually produced larvae carry new gene combinations that can help adaptation.",
+          "explanation": "Asexual propagation trades genetic diversity for speed and reliability."
+        },
+        {
+          "id": "q38", "num": "38", "type": "free", "points": 2, "topic": "g", "answerSource": "claude", "confidence": "medium",
+          "prompt": "State whether the coral structure shown appears healthy or unhealthy. If unhealthy, identify and describe (in no more than 15 words) any apparent mortality or disease.",
+          "figures": [{"page": 7, "imgs": ["p7i1"]}],
+          "rubric": [
+            {"text": "Healthy", "pts": 1},
+            {"text": "Notes even color and intact live tissue, with no lesions or bare skeleton", "pts": 1}
+          ],
+          "modelAnswer": "Healthy: uniform color and intact tissue, with no visible lesions, bleaching or exposed skeleton.",
+          "explanation": "The colony is evenly pigmented all over, with no white or dark patches."
+        },
+        {
+          "id": "q39", "num": "39", "type": "free", "points": 2, "topic": "g", "answerSource": "claude", "confidence": "low",
+          "prompt": "State whether the coral structure shown appears healthy or unhealthy. If unhealthy, identify and describe (in no more than 15 words) any apparent mortality or disease.",
+          "figures": [{"page": 7, "imgs": ["p7i2"]}],
+          "rubric": [
+            {"text": "Unhealthy", "pts": 1},
+            {"text": "Recent tissue loss exposing bare white skeleton with a sharp edge, e.g. white plague disease (accept recent partial mortality)", "pts": 1}
+          ],
+          "modelAnswer": "Unhealthy: white plague (or recent mortality). Bare white skeleton spreads across the colony from a sharp edge of tissue loss.",
+          "explanation": "A large, sharply bordered patch of clean white skeleton next to normal tissue suggests rapid recent tissue loss such as white plague, rather than bleaching (bleached tissue stays on the skeleton and fades gradually)."
+        },
+        {
+          "id": "q40", "num": "40", "type": "free", "points": 2, "topic": "g", "answerSource": "claude", "confidence": "high",
+          "prompt": "State whether the coral structure shown appears healthy or unhealthy. If unhealthy, identify and describe (in no more than 15 words) any apparent mortality or disease.",
+          "figures": [{"page": 7, "imgs": ["p7i3"]}],
+          "rubric": [
+            {"text": "Unhealthy", "pts": 1},
+            {"text": "Black band disease: a dark microbial band separating healthy tissue from freshly exposed white skeleton", "pts": 1}
+          ],
+          "modelAnswer": "Unhealthy: black band disease. A dark band of cyanobacterial mat advances across the coral, leaving white skeleton behind.",
+          "explanation": "The ring of dark band with white skeleton inside and healthy tissue outside is the textbook appearance of black band disease."
+        },
+        {
+          "id": "q41", "num": "41", "type": "free", "points": 4, "topic": "g", "answerSource": "claude", "confidence": "high",
+          "prompt": "Explain the coral-algal phase shift phenomenon and its implications for the biodiversity of coral reef ecosystems.",
+          "rubric": [
+            {"text": "A phase shift is a change from a reef dominated by hard coral to one dominated by fleshy macroalgae", "pts": 1},
+            {"text": "Causes: coral death (bleaching, disease, storms, COTS) combined with nutrient enrichment and loss of herbivores (overfishing of parrotfish, Diadema die-off)", "pts": 1},
+            {"text": "Algae block coral recruitment and the shift is self-reinforcing/hard to reverse (alternative stable state)", "pts": 1},
+            {"text": "Biodiversity drops: loss of 3D coral structure and habitat means fewer fish and invertebrate species, especially coral-dependent ones", "pts": 1}
+          ],
+          "modelAnswer": "A coral-algal phase shift is a change from a reef dominated by hard corals to one dominated by fleshy macroalgae. It happens when corals die from bleaching, disease, storms or starfish outbreaks while herbivores are scarce (overfished parrotfish, the Diadema die-off) and nutrients are high, so algae take over the open space. The algae shade, smother and chemically harm corals and block coral larvae from settling, so the reef stays locked in the algal state. As the coral framework erodes, the reef loses its three-dimensional structure and the shelter it provided, so biodiversity drops sharply, especially among coral-dependent fish and invertebrates.",
+          "explanation": "Phase shifts turn diverse, structurally complex coral reefs into simpler, less diverse algal communities that are hard to reverse."
+        },
+        {
+          "id": "q42", "num": "42", "type": "free", "points": 2, "topic": "h", "answerSource": "claude", "confidence": "high",
+          "prompt": "Give the common name and genus of the fish pictured in Figure 7. How would you expect populations of this fish to react to the coral-algal phase shift phenomenon?",
+          "figures": [{"page": 8, "imgs": ["p8i1"]}],
+          "rubric": [
+            {"text": "Copperband butterflyfish, genus Chelmon (accept butterflyfish)", "pts": 1},
+            {"text": "Populations would decline, since it depends on live coral reef for food (small invertebrates in coral crevices) and shelter", "pts": 1}
+          ],
+          "modelAnswer": "It is a copperband butterflyfish, genus Chelmon (Chelmon rostratus). Its populations would likely decline after a phase shift, because butterflyfish depend on live, structurally complex coral for food (they pick small invertebrates and polyps from coral crevices with their long snouts) and for shelter.",
+          "explanation": "The long snout and copper-orange vertical bands identify the copperband butterflyfish. Butterflyfish are coral-dependent indicator species that decline when coral is lost."
+        }
+      ]
+    },
+    {
+      "title": "Part 3: Water Monitoring and Analysis",
+      "questions": [
+        {
+          "id": "q43", "num": "43", "type": "free", "points": 1, "topic": "c", "answerSource": "claude", "confidence": "medium",
+          "prompt": "Provide an aragonite saturation state value that would be considered corrosive to shells, including units.",
+          "rubric": [
+            {"text": "Any value of Ω below 1 (e.g. Ω = 0.8), noting that saturation state is unitless (dimensionless)", "pts": 1}
+          ],
+          "modelAnswer": "Ω(aragonite) = 0.8. Any value below 1 is corrosive, and the saturation state has no units because it is a ratio.",
+          "explanation": "Ω is the ratio of the ion product [Ca²⁺][CO₃²⁻] to the solubility product, so it is dimensionless. Below 1 the water is undersaturated and dissolves aragonite."
+        },
+        {
+          "id": "q44", "num": "44", "type": "mc", "points": 1, "topic": "c", "answerSource": "claude", "confidence": "high",
+          "prompt": "How does ocean acidification affect the mean aragonite saturation state value of marine environments?",
+          "choices": ["No effect", "Increases it", "Decreases it"],
+          "answer": 2,
+          "explanation": "Dissolved CO₂ releases H⁺, which converts carbonate to bicarbonate. Lower carbonate concentration means a lower aragonite saturation state."
+        },
+        {
+          "id": "q45", "num": "45", "type": "free", "points": 2, "topic": "i", "answerSource": "claude", "confidence": "high",
+          "prompt": "Explain how a Secchi disk is used, including what it measures.",
+          "rubric": [
+            {"text": "Lower the black-and-white disk on a marked line into the water (shady side) until it just disappears, then raise until it reappears; the average depth is the Secchi depth", "pts": 1},
+            {"text": "It measures water transparency/clarity, which reflects turbidity (deeper reading means clearer water)", "pts": 1}
+          ],
+          "modelAnswer": "A Secchi disk (a 20 cm disk with black and white quarters) is lowered on a marked rope from the shady side of a boat until it just disappears from view, then raised until it reappears; the average of the two depths is the Secchi depth. It measures water transparency (clarity), which reflects turbidity from suspended particles and plankton: the shallower the reading, the more turbid the water.",
+          "explanation": "Secchi depth is a simple field measure of how far light penetrates, which falls as turbidity rises."
+        },
+        {
+          "id": "q46", "num": "46", "type": "free", "points": 2, "topic": "i", "answerSource": "claude", "confidence": "high",
+          "prompt": "Compare and contrast how dissolved oxygen (DO) and biological oxygen demand (BOD) are measured.",
+          "rubric": [
+            {"text": "DO is measured once, directly, with a probe/meter or a Winkler titration (chemical test kit)", "pts": 1},
+            {"text": "BOD uses the same DO measurement twice: at the start and after incubating the sample in the dark at 20 °C for 5 days; BOD = initial DO − final DO", "pts": 1}
+          ],
+          "modelAnswer": "Both rely on measuring dissolved oxygen, with an electronic probe or a Winkler titration. DO is a single, immediate measurement of the oxygen in the water. BOD needs two DO measurements: one at the start and one after the sample has been sealed in a dark bottle at 20 °C for 5 days. The drop in DO (initial minus final, corrected for any dilution) is the BOD, the oxygen microbes used to break down organic matter.",
+          "explanation": "BOD is calculated from the change in DO over an incubation period, so it depends on the DO method."
+        },
+        {
+          "id": "q47", "num": "47", "type": "free", "points": 2, "topic": "i", "answerSource": "claude", "confidence": "medium",
+          "prompt": "Explain the relationship between turbidity and total suspended solids (TSS); what does each measure and which, if either, is more useful for determining water quality?",
+          "rubric": [
+            {"text": "Turbidity measures cloudiness (how much light is scattered, in NTU); TSS measures the dry mass of particles caught on a filter (mg/L). Higher TSS usually means higher turbidity", "pts": 1},
+            {"text": "Reasoned choice: e.g. TSS is more direct/quantitative (actual mass of solids, unaffected by color or particle size) while turbidity is quick and cheap for field monitoring; both are useful", "pts": 1}
+          ],
+          "modelAnswer": "Turbidity is an optical measure of how cloudy water is, from how much light the suspended particles scatter (NTU). TSS is the actual mass of suspended particles per volume, found by filtering a sample and drying and weighing the filter (mg/L). They are positively correlated, since more suspended solids make water more turbid, but turbidity also depends on particle size, shape and color. TSS is the more direct, quantitative measure of sediment load (useful for calculating pollutant loads), while turbidity is faster and cheaper and good for continuous monitoring, so ideally both are used.",
+          "explanation": "Turbidity is a proxy for suspended solids; TSS measures them directly by mass."
+        }
+      ]
+    },
+    {
+      "title": "Part 3: Scioly River Data (Table 1)",
+      "context": "The following average measurements were taken in the freshwater of the Scioly River in the midwestern United States during the years indicated.\nYear | Specific conductance (µS/cm) | pH\n1953 | 62 | 6.4\n1983 | 95 | 6.5\n2013 | 131 | 6.8",
+      "questions": [
+        {
+          "id": "q48", "num": "48", "type": "mc", "points": 2, "topic": "i", "answerSource": "claude", "confidence": "high",
+          "prompt": "What property of water is specific conductance often used to assess?",
+          "choices": ["Salinity", "Fecal coliform count", "Dissolved oxygen", "Temperature"],
+          "answer": 0,
+          "explanation": "Specific conductance (conductivity corrected to 25 °C) rises with the concentration of dissolved ions, so it is used to estimate salinity and total dissolved solids."
+        },
+        {
+          "id": "q49", "num": "49", "type": "free", "points": 3, "topic": "i", "answerSource": "claude", "confidence": "medium",
+          "prompt": "Are the trends in specific conductance and pH in Table 1 likely to be related? Why or why not? (Tiebreaker)",
+          "rubric": [
+            {"text": "Yes, likely related (both rise steadily together)", "pts": 1},
+            {"text": "Rising conductance means more dissolved ions are entering the river", "pts": 1},
+            {"text": "Many of these ions are basic or come with bases (bicarbonate/carbonate and base cations from road salt, lime, fertilizer, accelerated rock weathering), which raise pH too (freshwater salinization and alkalinization)", "pts": 1}
+          ],
+          "modelAnswer": "Yes, they are probably related. Specific conductance doubled because more dissolved ions are entering the river. Many human-added or weathering-derived ions are basic or come with bases: road salts and agricultural lime add base cations, and faster weathering of rock (sped up by acid rain and land disturbance) releases bicarbonate and carbonate, which also raise pH. This pairing of rising salinity and alkalinity is called freshwater salinization syndrome. Correlation alone doesn't prove it, though; other factors such as reduced acid rain since the 1990s could also raise pH.",
+          "explanation": "Inputs that raise ion concentrations often also add alkalinity, so conductivity and pH tend to rise together in salinizing rivers."
+        },
+        {
+          "id": "q50", "num": "50", "type": "free", "points": 2, "topic": "f", "answerSource": "claude", "confidence": "medium",
+          "prompt": "After observing these trends in the Scioly River, students find similar trends (rising specific conductance and pH) in five more rivers across the country. Provide a possible explanation for these trends.",
+          "rubric": [
+            {"text": "A widespread human source of dissolved ions, e.g. road deicing salt, agricultural fertilizer and lime, wastewater, mining, or human-accelerated weathering", "pts": 1},
+            {"text": "Links it to both trends: adds ions (conductance) and alkalinity/base cations (pH); i.e. freshwater salinization syndrome", "pts": 1}
+          ],
+          "modelAnswer": "A nationwide trend points to freshwater salinization syndrome. Widespread human activities, especially road salt use, agricultural fertilizer and liming, wastewater discharge, and land disturbance that speeds up rock weathering, add dissolved salts and base cations and alkalinity (bicarbonate) to rivers. This raises both specific conductance and pH.",
+          "explanation": "A pattern that repeats across many rivers suggests a common, widespread cause such as deicing salts and accelerated weathering."
+        },
+        {
+          "id": "q51", "num": "51", "type": "free", "points": 2, "topic": "f", "answerSource": "claude", "confidence": "medium",
+          "prompt": "Should the students be concerned by these trends? Why or why not?",
+          "rubric": [
+            {"text": "Yes, they should be concerned", "pts": 1},
+            {"text": "Reason, e.g. rising salt harms freshwater organisms not adapted to it, releases metals/nutrients from sediments, makes drinking water saltier and more corrosive to pipes (lead), and the steady trend signals growing human impact even though current values are still within normal ranges", "pts": 1}
+          ],
+          "modelAnswer": "Yes. The values (pH 6.8, 131 µS/cm) are still within normal freshwater ranges, but the steady long-term increase shows growing human impact. Continued salinization stresses freshwater organisms that can't tolerate salt, releases metals and nutrients from sediments, makes drinking water saltier and more corrosive to pipes (which can leach lead), and raises treatment costs.",
+          "explanation": "Even when current values are acceptable, a sustained trend in many rivers is an early warning of ecological and drinking-water problems."
+        },
+        {
+          "id": "q52", "num": "52", "type": "mc", "points": 1, "topic": "f", "answerSource": "claude", "confidence": "medium",
+          "prompt": "A dam releases cold water from the lower levels of a water reservoir. Is this considered thermal pollution?",
+          "choices": ["Yes, and it is likely to impact downstream ecosystems.", "Yes, but it is not likely to impact downstream ecosystems.", "No, and it is not likely to impact downstream ecosystems.", "No, but it may impact downstream ecosystems."],
+          "answer": 0,
+          "explanation": "Thermal pollution is any human-caused change in water temperature, including cooling. Cold, often low-oxygen releases from the bottom of a reservoir can disrupt the growth, spawning and survival of downstream fish and invertebrates."
+        },
+        {
+          "id": "q53", "num": "53", "type": "free", "points": 2, "topic": "i", "answerSource": "claude", "confidence": "high",
+          "prompt": "How is fecal coliform measured?",
+          "rubric": [
+            {"text": "Filter a measured water sample (e.g. 100 mL) through a membrane filter (0.45 µm) and place it on a selective medium (m-FC); or use multiple-tube fermentation/MPN", "pts": 1},
+            {"text": "Incubate at 44.5 °C for about 24 hours and count the colonies, reported as colonies (CFU) per 100 mL", "pts": 1}
+          ],
+          "modelAnswer": "Using membrane filtration: a measured volume of water (usually 100 mL) is passed through a sterile 0.45 µm filter, which is placed on a selective growth medium (m-FC) and incubated at 44.5 °C for 24 hours. The elevated temperature suppresses non-fecal bacteria, and the characteristic (blue) colonies are counted and reported as colonies per 100 mL. The multiple-tube fermentation (most probable number) method is an alternative.",
+          "explanation": "The fecal coliform test counts thermotolerant coliforms, grown at 44.5 °C, per 100 mL of sample."
+        },
+        {
+          "id": "q54", "num": "54", "type": "mc", "points": 1, "topic": "i", "answerSource": "claude", "confidence": "high",
+          "prompt": "True or false: Fecal coliform bacteria typically cause disease in humans.",
+          "choices": ["True", "False"],
+          "answer": 1,
+          "explanation": "Most fecal coliforms are harmless gut bacteria. They are used as indicators that fecal contamination, and therefore possible pathogens, is present."
+        },
+        {
+          "id": "q55", "num": "55", "type": "free", "points": 2, "topic": "i", "answerSource": "claude", "confidence": "medium",
+          "prompt": "You find a fecal coliform count of 97 colonies/100 mL. Should you recommend taking additional steps to disinfect the water? Justify your answer.",
+          "rubric": [
+            {"text": "Yes, if the water is for drinking (the safe limit for drinking water is 0 colonies/100 mL)", "pts": 1},
+            {"text": "Justification that compares to standards: 97 > 0 for drinking water; (it is under the common 200/100 mL recreational limit, so it could be acceptable for swimming)", "pts": 1}
+          ],
+          "modelAnswer": "Yes, for drinking water. The drinking water standard is 0 fecal coliforms per 100 mL, so 97 colonies/100 mL shows fecal contamination and the water must be disinfected (e.g. chlorination, UV, boiling) before anyone drinks it. For recreational use it is below the common 200 colonies/100 mL limit, so it would be acceptable for swimming but still worth watching.",
+          "explanation": "The answer depends on the use, but any fecal coliform in drinking water is unacceptable."
+        },
+        {
+          "id": "q56", "num": "56", "type": "mc", "points": 1, "topic": "d", "answerSource": "claude", "confidence": "high",
+          "prompt": "Which of the following CANNOT be used to lower fecal coliform counts?",
+          "choices": ["filtration", "phosphates", "UV treatment", "iodine"],
+          "answer": 1,
+          "explanation": "Filtration removes bacteria, and UV light and iodine kill them. Phosphates are nutrients that can actually help bacteria grow."
+        },
+        {
+          "id": "q57", "num": "57", "type": "mc", "points": 1, "topic": "i", "answerSource": "claude", "confidence": "high",
+          "prompt": "Excess __________ are often toxic to organisms including humans, in which these compounds can interfere with oxygen transport.",
+          "choices": ["phosphates", "nitrates"],
+          "answer": 1,
+          "explanation": "Nitrate is converted to nitrite in the body, which turns hemoglobin into methemoglobin that can't carry oxygen. This causes 'blue baby syndrome' (methemoglobinemia)."
+        },
+        {
+          "id": "q58", "num": "58", "type": "free", "points": 2, "topic": "i", "answerSource": "claude", "confidence": "high",
+          "prompt": "Why do fish die-offs often happen in the summer?",
+          "rubric": [
+            {"text": "Warm water holds less dissolved oxygen", "pts": 1},
+            {"text": "A second factor: higher metabolic oxygen demand of fish and decomposers, algal blooms dying and decomposing, thermal stratification preventing mixing, or night-time respiration driving DO very low", "pts": 1}
+          ],
+          "modelAnswer": "Warm summer water holds less dissolved oxygen, while higher temperatures raise the oxygen demand of fish and bacteria. Summer algal blooms also die and decompose, consuming oxygen, and calm, stratified water keeps oxygen from mixing down; at night respiration can drive DO low enough to suffocate fish.",
+          "explanation": "Summer combines low oxygen supply with high oxygen demand, which causes hypoxic fish kills."
+        },
+        {
+          "id": "q59", "num": "59", "type": "free", "points": 2, "topic": "c", "answerSource": "claude", "confidence": "medium",
+          "prompt": "Gases including CO₂, H₂S, and HCl constantly bubble up from magma chambers underneath Yellowstone's geysers. Why do some of the geysers have pH values above 7.0?",
+          "rubric": [
+            {"text": "The acidic gases are neutralized: hot water reacts with/dissolves rocks (silicates, carbonates/limestone), releasing bicarbonate and other bases that buffer and neutralize the acid", "pts": 1},
+            {"text": "Acid gases (CO₂, H₂S) escape (degas) as water boils and rises, and H₂S is not oxidized to sulfuric acid without oxygen, so little acid remains in the geyser water", "pts": 1}
+          ],
+          "modelAnswer": "Deep hot water reacts with the surrounding rock, dissolving minerals that neutralize the acids and adding bicarbonate and silicate buffering (in places like Mammoth Hot Springs it dissolves limestone). Acidic gases such as CO₂ and H₂S also escape as the water boils and rises, and without oxygen the H₂S isn't converted to sulfuric acid. So these alkaline-chloride geysers end up with pH above 7, while acidic hot springs form where steam and H₂S reach the surface and oxidize.",
+          "explanation": "Rock-water reactions consume acid and add alkalinity, and degassing removes acid gases, so geyser water can be neutral to basic."
+        }
+      ]
+    },
+    {
+      "title": "Part 4: Salinometer",
+      "questions": [
+        {
+          "id": "q60", "num": "60", "type": "short", "points": 1, "topic": "j", "answerSource": "claude", "confidence": "high",
+          "prompt": "The type of salinometer shown in Figure 8 (a weighted, floating tube with a scale) is also known as a __________.",
+          "figures": [{"page": 10, "imgs": ["p10i1"]}],
+          "accept": ["hydrometer", "floating hydrometer"],
+          "explanation": "A weighted float with a graduated stem that reads density from how deep it sinks is a hydrometer."
+        },
+        {
+          "id": "q61", "num": "61", "type": "free", "points": 5, "topic": "j", "answerSource": "claude", "confidence": "high",
+          "prompt": "Explain how the salinometer in Figure 8 can be used to measure salinity, including the key property of water it relies on and how it would be affected by the addition of more salt to the solution.",
+          "figures": [{"page": 10, "imgs": ["p10i1"]}],
+          "rubric": [
+            {"text": "Key property: density (specific gravity) of the water", "pts": 1},
+            {"text": "Buoyancy/Archimedes: the hydrometer sinks until it displaces a weight of water equal to its own weight", "pts": 1},
+            {"text": "Read the scale where the water surface meets the stem, then convert density/specific gravity to salinity with a calibration curve or table (correcting for temperature)", "pts": 1},
+            {"text": "Adding salt increases the water's density", "pts": 1},
+            {"text": "so the hydrometer floats higher (less of the stem is submerged), giving a higher specific gravity/salinity reading", "pts": 1}
+          ],
+          "modelAnswer": "The hydrometer relies on the density (specific gravity) of the water. It is weighted at the bottom so it floats upright and sinks until it displaces a weight of water equal to its own weight (Archimedes' principle). You read the graduation on the stem at the water line and use a calibration curve or table (adjusted for temperature) to convert that reading to salinity. Adding more salt makes the solution denser, so less volume needs to be displaced: the hydrometer rises and floats higher, and the reading shows a higher specific gravity and salinity.",
+          "explanation": "Saltier water is denser and more buoyant, so a hydrometer floats higher in it."
+        },
+        {
+          "id": "q62", "num": "62", "type": "free", "points": 2, "topic": "j", "answerSource": "claude", "confidence": "high",
+          "prompt": "Why do salinometers like the one in Figure 8 need to be calibrated before use?",
+          "rubric": [
+            {"text": "Each homemade hydrometer differs in mass, shape and scale, so its float depth must be matched to known standards (distilled water, solutions of known salinity) to make a reading-to-salinity curve", "pts": 1},
+            {"text": "Density also depends on temperature (and the scale may be nonlinear), so calibrating at the measurement conditions keeps readings accurate", "pts": 1}
+          ],
+          "modelAnswer": "How deep a hydrometer floats depends on its own mass, volume and shape, so the marks on a homemade device mean nothing until you float it in standards of known salinity (e.g. distilled water and several salt solutions) and build a calibration curve. Water density also changes with temperature, so calibrating at the same temperature as the samples keeps readings accurate.",
+          "explanation": "Calibration ties the instrument's readings to known salinities and accounts for temperature effects."
+        },
+        {
+          "id": "q63", "num": "63", "type": "free", "points": 3, "topic": "j", "answerSource": "claude", "confidence": "high",
+          "prompt": "Describe another major type of salinometer that measures salinity using a different key property of water. Explain how the key property changes with salinity and identify the key part(s) of this type of salinometer.",
+          "rubric": [
+            {"text": "Names a type: conductivity meter (or refractometer)", "pts": 1},
+            {"text": "Property change: electrical conductivity rises as salinity rises because more dissolved ions carry current (or: refractive index increases with salinity)", "pts": 1},
+            {"text": "Key parts: two electrodes/probe, a power source and a meter (ammeter/ohmmeter), often with temperature compensation (or for a refractometer: prism, daylight plate, lens/eyepiece with scale)", "pts": 1}
+          ],
+          "modelAnswer": "A conductivity salinometer. Dissolved salts split into ions that carry electric current, so the more salt, the higher the conductivity (the lower the resistance). The device has a probe with two electrodes a fixed distance apart, a power source (battery) that applies a voltage, and a meter (ammeter, voltmeter or ohmmeter) that measures the current, plus temperature compensation, since conductivity also rises with temperature. Readings are converted to salinity with a calibration curve.",
+          "explanation": "Conductivity meters, the basis of the Practical Salinity Scale, use the fact that ion concentration controls how well water conducts electricity."
+        }
+      ]
+    }
+  ]
+}

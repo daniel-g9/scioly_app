@@ -1,0 +1,678 @@
+{
+ "id": "f20",
+ "title": "Fall 2020 Invitational",
+ "tournament": "Fall 2020 Invitational",
+ "year": 2020,
+ "division": "C",
+ "timeLimit": null,
+ "officialKey": true,
+ "notes": "Answers are from the tournament's answer key, which doesn't name the tournament. Questions 20-29 (photo identification) are skipped because the photos aren't in the file, and #37's nitrate standard was corrected.",
+ "skipped": [
+  {
+   "num": "20-29",
+   "reason": "species identification photos aren't in the file (answers were lobster, triton, butterfly fish, long-spined sea urchin, barramundi cod, giant clam, pencil urchin, crown of thorns starfish, sweetlips, flamingo tongue snail)"
+  }
+ ],
+ "sections": [
+  {
+   "title": "Water Quality",
+   "questions": [
+    {
+     "id": "q1",
+     "num": "1",
+     "type": "short",
+     "prompt": "What is the term for a mineral or chemical draining away from soil by percolating rainwater?",
+     "points": 1,
+     "topic": "b",
+     "answerSource": "key",
+     "accept": [
+      "leaching",
+      "leach"
+     ],
+     "explanation": "Leaching is the loss of dissolved minerals or chemicals from soil as water percolates down through it."
+    },
+    {
+     "id": "q2",
+     "num": "2",
+     "type": "free",
+     "prompt": "List the different ways that nitrogen exists in the earth as part of the nitrogen cycle (letters a-e on the diagram). Include charges where applicable and do not list duplicates. Format example: \"a) CO3^-, b) SO4^2-, ...\"",
+     "points": 5,
+     "topic": "b",
+     "answerSource": "key",
+     "rubric": [
+      {
+       "text": "a) N₂ (atmospheric nitrogen)",
+       "pts": 1
+      },
+      {
+       "text": "b) NH₄⁺ (ammonium)",
+       "pts": 1
+      },
+      {
+       "text": "c) NH₃ (ammonia)",
+       "pts": 1
+      },
+      {
+       "text": "d) NO₂⁻ (nitrite)",
+       "pts": 1
+      },
+      {
+       "text": "e) NO₃⁻ (nitrate)",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "a) N₂, b) NH₄⁺, c) NH₃, d) NO₂⁻, e) NO₃⁻",
+     "explanation": "Nitrogen fixation turns atmospheric N₂ into ammonia/ammonium, nitrifying bacteria oxidize it to nitrite and then nitrate, plants assimilate nitrate, and denitrification returns N₂ to the air.",
+     "figures": [
+      {
+       "media": "image1.png"
+      }
+     ]
+    },
+    {
+     "id": "q3",
+     "num": "3",
+     "type": "short",
+     "prompt": "What term refers to the property of water acting as either an acid or a base?",
+     "points": 1,
+     "topic": "c",
+     "answerSource": "key",
+     "accept": [
+      "amphoteric",
+      "amphoterism",
+      "amphiprotic"
+     ],
+     "explanation": "Water is amphoteric (amphiprotic): it can donate H⁺ (acting as an acid) or accept H⁺ (acting as a base)."
+    },
+    {
+     "id": "q4",
+     "num": "4",
+     "type": "free",
+     "prompt": "Briefly explain the mechanism by which water is able to solvate polar compounds and salts via a solvation shell.",
+     "points": 4,
+     "topic": "c",
+     "answerSource": "key",
+     "rubric": [
+      {
+       "text": "Water is polar: partial negative oxygen and partial positive hydrogens",
+       "pts": 1
+      },
+      {
+       "text": "The oxygen side is attracted electrostatically to positive ions/regions (and the hydrogen side to negative ones)",
+       "pts": 1
+      },
+      {
+       "text": "Water molecules surround each ion/molecule, forming a solvation (hydration) shell",
+       "pts": 1
+      },
+      {
+       "text": "This pulls the ions apart and keeps them separated in solution (dissolving the compound)",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Water molecules are polar, so their electronegative oxygens are attracted electrostatically to the positive charges on the compound (and hydrogens to the negative charges). Water molecules surround each ion or molecule, creating a solvation shell that pulls the ions apart and keeps the charged ions separated.",
+     "explanation": "Ion-dipole attractions between water and the solute's charges outweigh the attractions holding the solid together, so the ions are pulled into solution and shielded by shells of water."
+    },
+    {
+     "id": "q5",
+     "num": "5",
+     "type": "free",
+     "prompt": "Use this density-dependent (logistic) population growth equation: dN/dt = rN((K − N)/K). List what each of the terms mean (specifically r, N, t and K).",
+     "points": 2,
+     "topic": "e",
+     "answerSource": "key",
+     "rubric": [
+      {
+       "text": "r = intrinsic rate of population increase; N = population size",
+       "pts": 1
+      },
+      {
+       "text": "t = time; K = carrying capacity",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "r = intrinsic rate of population increase, N = population size, t = time, K = carrying capacity.",
+     "explanation": "In logistic growth, (K − N)/K slows growth as N approaches the carrying capacity K."
+    },
+    {
+     "id": "q6",
+     "num": "6",
+     "type": "free",
+     "prompt": "What is a basin in the context of watersheds?",
+     "points": 1,
+     "topic": "a",
+     "answerSource": "key",
+     "rubric": [
+      {
+       "text": "The area of land drained by a river and its tributaries",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "The portion of land drained by a river and its tributaries.",
+     "explanation": "A drainage basin is all the land whose runoff flows to the same river system."
+    },
+    {
+     "id": "q7",
+     "num": "7",
+     "type": "short",
+     "prompt": "What term is used to describe the line that separates two drainage basins?",
+     "points": 1,
+     "topic": "a",
+     "answerSource": "key",
+     "accept": [
+      "drainage divide",
+      "divide",
+      "watershed divide",
+      "water divide",
+      "topographic divide"
+     ],
+     "explanation": "A drainage divide is the high ground (ridge line) separating basins; water on each side flows to a different basin."
+    },
+    {
+     "id": "q8",
+     "num": "8",
+     "type": "free",
+     "prompt": "What is an endorheic basin?",
+     "points": 2,
+     "topic": "a",
+     "answerSource": "key",
+     "rubric": [
+      {
+       "text": "A closed drainage basin with no outflow to the ocean",
+       "pts": 1
+      },
+      {
+       "text": "All water converges to a sink inside the basin (a lake, dry lake, or point where it goes underground) and leaves only by evaporation/seepage",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "A closed drainage basin where all the water converges to a single point (a sink) inside the basin, such as a permanent lake, a dry lake or a point where the water goes underground, with no outflow to the sea.",
+     "explanation": "Endorheic basins (e.g. the Great Salt Lake basin) keep their water; it leaves only by evaporation or seepage, which is why their lakes are often salty."
+    },
+    {
+     "id": "q9",
+     "num": "9",
+     "type": "free",
+     "prompt": "Explain how the ocean garbage patches in the Pacific Ocean move, how they harm marine life, and what the most common source of debris in the patch is.",
+     "points": 2.0,
+     "topic": "f",
+     "answerSource": "key",
+     "rubric": [
+      {
+       "text": "Move: carried around by ocean gyres (circulating currents)",
+       "pts": 0.5
+      },
+      {
+       "text": "Harm: animals ingest the plastic (blocking digestion / poisoning them) or become entangled",
+       "pts": 1
+      },
+      {
+       "text": "Main source: discarded fishing gear (fishing lines/nets)",
+       "pts": 0.5
+      }
+     ],
+     "modelAnswer": "The patches circulate with the ocean gyres (a vortex of plastic waste and debris). They harm marine life when animals eat the debris, which blocks their digestive system and poisons them (and by entanglement). The largest source of debris is discarded fishing gear, such as fishing lines and nets.",
+     "explanation": "Gyre currents collect floating debris in their calm centers; studies of the Great Pacific Garbage Patch found fishing nets and lines make up much of its mass."
+    },
+    {
+     "id": "q10",
+     "num": "10",
+     "type": "free",
+     "prompt": "What are the most common HAB (harmful algal bloom) species in marine and brackish waters?",
+     "points": 1,
+     "topic": "f",
+     "answerSource": "key",
+     "rubric": [
+      {
+       "text": "Dinoflagellates and diatoms (phytoplankton)",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Dinoflagellates and diatoms (types of phytoplankton).",
+     "explanation": "Marine HABs such as red tides (Karenia brevis, a dinoflagellate) and domoic-acid blooms (Pseudo-nitzschia, a diatom) come from these two groups; cyanobacteria dominate freshwater HABs."
+    },
+    {
+     "id": "q11",
+     "num": "11",
+     "type": "free",
+     "prompt": "What are some of the factors that affect how long an HAB event lasts? List at least 3.",
+     "points": 2,
+     "topic": "f",
+     "answerSource": "key",
+     "rubric": [
+      {
+       "text": "Lists at least three of: sunlight, water temperature, nutrients, salinity, speed/direction of wind and water currents",
+       "pts": 2
+      }
+     ],
+     "modelAnswer": "Sunlight, water temperature, nutrients, salinity, and the speed and direction of wind and water currents.",
+     "explanation": "Blooms persist while conditions favor algal growth (light, warmth, nutrients) and while wind and currents keep the bloom concentrated."
+    },
+    {
+     "id": "q12",
+     "num": "12",
+     "type": "free",
+     "prompt": "What are some of the most common pollutants in estuaries? Be specific with toxins.",
+     "points": 2,
+     "topic": "f",
+     "answerSource": "key",
+     "rubric": [
+      {
+       "text": "Heavy metals and PCBs (polychlorinated biphenyls)",
+       "pts": 1
+      },
+      {
+       "text": "Radionuclides and hydrocarbons (e.g. from sewage inputs)",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Heavy metals, polychlorinated biphenyls (PCBs), radionuclides, and hydrocarbons from sewage inputs.",
+     "explanation": "Estuaries trap sediment, so persistent toxins that bind to particles, like metals, PCBs and hydrocarbons, accumulate there."
+    },
+    {
+     "id": "q13",
+     "num": "13",
+     "type": "free",
+     "prompt": "What are the different classifications of estuaries (by water circulation)?",
+     "points": 2,
+     "topic": "a",
+     "answerSource": "key",
+     "rubric": [
+      {
+       "text": "Salt wedge, partially mixed, well mixed",
+       "pts": 1
+      },
+      {
+       "text": "Inverse (negative) and intermittent",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Salt wedge, partially mixed, well mixed, inverse, and intermittent.",
+     "explanation": "Estuaries are classified by how fresh and salt water mix, which depends on river flow versus tidal strength (and evaporation for inverse estuaries)."
+    },
+    {
+     "id": "q14",
+     "num": "14",
+     "type": "free",
+     "prompt": "Explain what PFAS are, list some places where they are found, and how they can adversely affect human health.",
+     "points": 4,
+     "topic": "f",
+     "answerSource": "key",
+     "rubric": [
+      {
+       "text": "PFAS are per- and polyfluoroalkyl substances, a group of man-made chemicals (PFOA, PFOS, GenX...)",
+       "pts": 1
+      },
+      {
+       "text": "They persist and accumulate in the human body for a long time",
+       "pts": 1
+      },
+      {
+       "text": "Sources: food packaging, stain/water-repellent fabrics, nonstick products (Teflon), polishes, waxes, paints, firefighting foam, industry (e.g. chrome plating)",
+       "pts": 1
+      },
+      {
+       "text": "Health effects: low infant birth weight, immune system effects, cancer (PFOA), thyroid hormone disruption (PFOS)",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "PFAS (per- and polyfluoroalkyl substances) are a group of man-made chemicals including PFOA, PFOS and GenX. Some accumulate and stay in the human body for a long time. They come from food packaging, household products (stain and water repellent fabrics, nonstick products like Teflon, polishes, waxes, paints) and workplaces/industry such as chrome plating. Health effects include low infant birth weights, immune system effects, cancer (PFOA) and thyroid hormone disruption (PFOS).",
+     "explanation": "The very strong carbon-fluorine bond makes PFAS \"forever chemicals\" that don't break down, so they build up in water, wildlife and people."
+    },
+    {
+     "id": "q15",
+     "num": "15",
+     "type": "free",
+     "prompt": "In what part of the world are banded coral shrimp generally located? List specific parts of oceans where they are found in high frequency.",
+     "points": 2,
+     "topic": "h",
+     "answerSource": "key",
+     "rubric": [
+      {
+       "text": "Pantropical (tropical and subtropical waters worldwide)",
+       "pts": 1
+      },
+      {
+       "text": "Specific areas, e.g. western Atlantic (Canada to Brazil, incl. Gulf of Mexico/Caribbean), Indo-Pacific / Australia (south to Sydney) and New Zealand",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Pantropical distribution: the western Atlantic Ocean from Canada to Brazil including the Gulf of Mexico, and the Indo-Pacific including Australia (as far south as Sydney) and around New Zealand.",
+     "explanation": "Stenopus hispidus is found on reefs in tropical waters worldwide, including the western Atlantic and the Indo-Pacific."
+    },
+    {
+     "id": "q16",
+     "num": "16",
+     "type": "free",
+     "prompt": "What is the primary diet of adult crown of thorns starfish?",
+     "points": 2,
+     "topic": "h",
+     "answerSource": "key",
+     "rubric": [
+      {
+       "text": "Coral polyps (hard/stony coral tissue)",
+       "pts": 2
+      }
+     ],
+     "modelAnswer": "Coral polyps.",
+     "explanation": "Crown of thorns starfish evert their stomachs over living coral and digest the polyps, so outbreaks can strip whole reefs."
+    },
+    {
+     "id": "q17",
+     "num": "17",
+     "type": "free",
+     "prompt": "What do long-spined sea urchins normally eat?",
+     "points": 2,
+     "topic": "h",
+     "answerSource": "key",
+     "rubric": [
+      {
+       "text": "Algae (turf algae/macroalgae)",
+       "pts": 1
+      },
+      {
+       "text": "Seagrass",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Algae and seagrass.",
+     "explanation": "Diadema are grazers; by eating algae they keep it from overgrowing corals."
+    },
+    {
+     "id": "q18",
+     "num": "18",
+     "type": "free",
+     "prompt": "How long does it take for Nassau groupers to reach sexual maturity, and how long, on average, are their life cycles?",
+     "points": 2,
+     "topic": "h",
+     "answerSource": "key",
+     "rubric": [
+      {
+       "text": "Sexual maturity at about 4-5 years",
+       "pts": 1
+      },
+      {
+       "text": "Lifespan about 29 years",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "About 4-5 years to sexual maturity and about a 29-year life span.",
+     "explanation": "Nassau groupers are slow-growing and long-lived, which (with their spawning aggregations) makes them vulnerable to overfishing."
+    },
+    {
+     "id": "q19",
+     "num": "19",
+     "type": "free",
+     "prompt": "At what depth of the ocean do snappers most often live?",
+     "points": 2,
+     "topic": "h",
+     "answerSource": "key",
+     "rubric": [
+      {
+       "text": "Up to about 100 m, around coral reefs",
+       "pts": 1
+      },
+      {
+       "text": "Can range down to about 500 m",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Up to 100 m where coral reefs are, but they can go down to 500 m.",
+     "explanation": "Most snappers live on shallow reefs within the sunlit zone, though some species range into deeper water."
+    },
+    {
+     "id": "q30",
+     "num": "30",
+     "type": "free",
+     "prompt": "What is the average salinity in ppt (parts per thousand) of each of these worldwide: fresh water, brackish water, saline water, and briny water?",
+     "points": 3.0,
+     "topic": "j",
+     "answerSource": "key",
+     "rubric": [
+      {
+       "text": "Fresh: 0-0.5 ppt",
+       "pts": 0.75
+      },
+      {
+       "text": "Brackish: 0.5-30 ppt",
+       "pts": 0.75
+      },
+      {
+       "text": "Saline: 30-50 ppt",
+       "pts": 0.75
+      },
+      {
+       "text": "Brine: above 50 ppt",
+       "pts": 0.75
+      }
+     ],
+     "modelAnswer": "Fresh: 0-0.5 ppt; brackish: 0.5-30 ppt; saline: 30-50 ppt; brine: more than 50 ppt.",
+     "explanation": "These are the standard salinity ranges; seawater averages about 35 ppt, inside the saline range."
+    },
+    {
+     "id": "q31",
+     "num": "31",
+     "type": "free",
+     "prompt": "Describe the similarities and differences between euhaline, metahaline, thalassic, and homoiohaline classifications of water bodies.",
+     "points": 4,
+     "topic": "j",
+     "answerSource": "key",
+     "rubric": [
+      {
+       "text": "Euhaline: marine waters of normal sea salinity (~30-40 ppt)",
+       "pts": 1
+      },
+      {
+       "text": "Metahaline: waters with salinity above normal seawater (key says brackish; see explanation)",
+       "pts": 1
+      },
+      {
+       "text": "Thalassic: waters derived from the ocean; includes euhaline and metahaline",
+       "pts": 1
+      },
+      {
+       "text": "Homoiohaline: waters with stable salinity; includes the thalassic waters",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Euhaline waters are marine waters; metahaline are (per the key) brackish/other ocean-derived waters; thalassic waters are those derived from the ocean (including euhaline and metahaline); homoiohaline waters have stable salinity (including the thalassic waters).",
+     "explanation": "These terms come from the Venice-system classification: thalassic (ocean-derived) waters are a subset of homoiohaline (stable-salinity) waters. Note: standard definitions put metahaline at 36-40 ppt, slightly above normal seawater, rather than brackish as the key says."
+    },
+    {
+     "id": "q32",
+     "num": "32",
+     "type": "numeric",
+     "prompt": "If the concentration of hydroxide ions in a sample of water is 7.4 × 10⁻⁹ M, what is the pH of the sample? Follow regular pH significant figure rules.",
+     "points": 2,
+     "topic": "c",
+     "answerSource": "key",
+     "value": 5.87,
+     "tol": 0.01,
+     "explanation": "pOH = −log(7.4 × 10⁻⁹) = 8.13, so pH = 14 − 8.13 = 5.87 (two significant figures in the concentration give two decimal places)."
+    },
+    {
+     "id": "q33",
+     "num": "33",
+     "type": "short",
+     "prompt": "What is the self-ionization constant of water at 298 K?",
+     "points": 1,
+     "topic": "c",
+     "answerSource": "key",
+     "accept": [
+      "1.0 × 10⁻¹⁴",
+      "1.0 x 10^-14",
+      "1 x 10^-14",
+      "1e-14",
+      "Kw = 1.0 × 10⁻¹⁴",
+      "10^-14",
+      "1.0*10^-14"
+     ],
+     "explanation": "At 25 °C (298 K), Kw = [H⁺][OH⁻] = 1.0 × 10⁻¹⁴."
+    },
+    {
+     "id": "q34",
+     "num": "34",
+     "type": "free",
+     "prompt": "Write out the reaction for carbon dioxide turning into bicarbonate ions. Use -> as your arrow and the stated standards for charges (e.g. HCO3^-).",
+     "points": 3,
+     "topic": "c",
+     "answerSource": "key",
+     "rubric": [
+      {
+       "text": "Reactants CO₂ + H₂O",
+       "pts": 1
+      },
+      {
+       "text": "Products HCO₃⁻ + H⁺",
+       "pts": 1
+      },
+      {
+       "text": "Correct charges and balanced",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "CO2 + H2O -> HCO3^- + H^+",
+     "explanation": "Dissolved CO₂ reacts with water (via carbonic acid, H₂CO₃), which releases a hydrogen ion and leaves bicarbonate."
+    },
+    {
+     "id": "q35",
+     "num": "35",
+     "type": "free",
+     "prompt": "What is a measurement device for turbidity?",
+     "points": 2,
+     "topic": "i",
+     "answerSource": "key",
+     "rubric": [
+      {
+       "text": "Nephelometer, turbidimeter, or Secchi disk (any one)",
+       "pts": 2
+      }
+     ],
+     "modelAnswer": "A nephelometer (turbidimeter), or a Secchi disk.",
+     "explanation": "Nephelometers measure light scattered by suspended particles (in NTU); a Secchi disk measures water clarity by the depth at which it disappears."
+    },
+    {
+     "id": "q36",
+     "num": "36",
+     "type": "free",
+     "prompt": "Below what DO (dissolved oxygen) level is considered concerning, and below what level is the sample considered hypoxic? Use mg/L as the unit.",
+     "points": 2,
+     "topic": "i",
+     "answerSource": "key",
+     "rubric": [
+      {
+       "text": "Concerning: below about 3 mg/L",
+       "pts": 1
+      },
+      {
+       "text": "Hypoxic: below about 1 mg/L per the key (2 mg/L is also a common definition)",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Below 3 mg/L is concerning, and below 1 mg/L (key) is hypoxic.",
+     "explanation": "Many organisms are stressed below about 3 mg/L DO. The key uses 1 mg/L for hypoxia; NOAA and EPA commonly define hypoxia as below 2 mg/L, so that answer should also be accepted."
+    },
+    {
+     "id": "q37",
+     "num": "37",
+     "type": "free",
+     "prompt": "What is the MCL (maximum contaminant level) for nitrates, and what is the standard for regulated public water systems? If a private well has current levels of nitrate at 6.5 mg/L and is increasing at a rate of 0.7 mg/L every year, in how many years will the well be considered unsafe to drink?",
+     "points": 2,
+     "topic": "i",
+     "answerSource": "corrected",
+     "rubric": [
+      {
+       "text": "MCL for nitrate is 10 mg/L (as N), which is the standard for public water systems",
+       "pts": 1
+      },
+      {
+       "text": "(10 − 6.5) / 0.7 = 5 years",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "The nitrate MCL is 10 mg/L (as nitrate-nitrogen), and that is the enforceable standard for regulated public water systems. (10 − 6.5) / 0.7 = 5 years.",
+     "explanation": "Corrected: the key gave 10 mg/L for private wells and 1 mg/L for public systems, but the EPA MCL of 10 mg/L nitrate-N applies to public systems (1 mg/L is the MCL for nitrite). The 5-year calculation is unchanged."
+    },
+    {
+     "id": "q38",
+     "num": "38",
+     "type": "free",
+     "prompt": "Write the chemical equation for the precipitation and dissolution of aragonite in seawater. Use -> as your arrow and the stated standards for charges.",
+     "points": 3.0,
+     "topic": "c",
+     "answerSource": "key",
+     "rubric": [
+      {
+       "text": "Ca²⁺ and CO₃²⁻ as the ions, with correct charges",
+       "pts": 1.5
+      },
+      {
+       "text": "CaCO₃ (aragonite) as the solid, balanced 1:1 (forward = precipitation, reverse = dissolution)",
+       "pts": 1.5
+      }
+     ],
+     "modelAnswer": "Ca^2+ + CO3^2- -> CaCO3 (precipitation; the reverse, CaCO3 -> Ca^2+ + CO3^2-, is dissolution)",
+     "explanation": "Aragonite is a crystal form of calcium carbonate; it forms from calcium and carbonate ions and dissolves back into them when seawater is undersaturated."
+    },
+    {
+     "id": "q39",
+     "num": "39",
+     "type": "free",
+     "prompt": "Explain the manometric method of measuring biochemical oxygen demand.",
+     "points": 4,
+     "topic": "i",
+     "answerSource": "key",
+     "rubric": [
+      {
+       "text": "Sample is held in a sealed container with a pressure sensor",
+       "pts": 1
+      },
+      {
+       "text": "A substance (e.g. KOH/NaOH) in the container absorbs the CO₂ produced",
+       "pts": 1
+      },
+      {
+       "text": "As microbes consume oxygen, the gas volume and pressure drop",
+       "pts": 1
+      },
+      {
+       "text": "The pressure drop is used to compute the amount of oxygen consumed (BOD)",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "The sample is in a sealed container with a pressure sensor and a substance that absorbs CO₂. As microbes consume oxygen, the CO₂ they release is absorbed, so the total amount of gas and the pressure decrease. From the drop in pressure, the sensor computes the quantity of oxygen consumed.",
+     "explanation": "Because the CO₂ produced is removed, the only net gas change is the oxygen used, so the pressure drop is a direct measure of BOD."
+    },
+    {
+     "id": "q40",
+     "num": "40",
+     "type": "free",
+     "prompt": "Explain what fecal coliform is, why it is measured, and how it affects water systems.",
+     "points": 4,
+     "topic": "i",
+     "answerSource": "key",
+     "rubric": [
+      {
+       "text": "Fecal coliforms are bacteria that come mostly from the intestines/feces of warm-blooded animals",
+       "pts": 1
+      },
+      {
+       "text": "Measured as an indicator of fecal (sewage) contamination",
+       "pts": 1
+      },
+      {
+       "text": "They are usually not harmful themselves but indicate a higher risk of pathogens",
+       "pts": 1
+      },
+      {
+       "text": "The waste that brings them adds organic matter/nutrients, which can lead to eutrophication and lower DO",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Fecal coliforms are bacteria that generally come from feces (of warm-blooded animals), though not always. They are measured as an indicator of fecal contamination. They are not necessarily harmful but indicate a higher risk of pathogens, and the sewage that carries them can cause eutrophication and reduced DO.",
+     "explanation": "Testing for every pathogen is impractical, so the easily cultured fecal coliforms are used as a stand-in for sewage contamination."
+    }
+   ]
+  }
+ ]
+}
