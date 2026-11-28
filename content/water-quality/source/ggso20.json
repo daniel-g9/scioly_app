@@ -6,44 +6,8 @@
  "division": "C",
  "timeLimit": 50,
  "officialKey": false,
- "notes": "This exam packet has no answer key, so every answer was worked out by Claude; check the confidence shown on each. The separate image sheet (images 1-16) is not in the file, so the organism identification questions (36-55) and the other questions that need those images are skipped; questions 16-18 can still be answered from the text. The salinometer section is hands-on and left out.",
+ "notes": "This exam packet has no answer key, so every answer was worked out by Claude; check the confidence shown on each. Figures come from the separate image packet (images 1-16). Several organism follow-up questions (42, 45, 48, 49, 52) are low confidence. The salinometer section is hands-on and left out.",
  "skipped": [
-  {
-   "num": "36-39",
-   "reason": "need image 4 (organism photo), which is not in the file"
-  },
-  {
-   "num": "40-43",
-   "reason": "need image 5 (organism photo), which is not in the file"
-  },
-  {
-   "num": "44-46",
-   "reason": "need image 6 (organism photo), which is not in the file"
-  },
-  {
-   "num": "47-49",
-   "reason": "need image 7 (organism photo), which is not in the file"
-  },
-  {
-   "num": "50-52",
-   "reason": "need image 8 (organism photo), which is not in the file"
-  },
-  {
-   "num": "53-55",
-   "reason": "need image 9 (organism photo), which is not in the file"
-  },
-  {
-   "num": "57",
-   "reason": "needs the image 10 graph, which is not in the file"
-  },
-  {
-   "num": "67",
-   "reason": "needs images 12-15 (aragonite saturation maps), which are not in the file"
-  },
-  {
-   "num": "68",
-   "reason": "needs image 16 (diagram of a testing device), which is not in the file"
-  },
   {
    "num": "74",
    "reason": "Part IV salinometer measurement (hands-on device testing)"
@@ -367,7 +331,7 @@
      "id": "q16",
      "num": "16",
      "type": "mc",
-     "prompt": "The habitat suitability maps for sperm whales, pilot whales and Risso's dolphins (all of which prey mainly on cephalopods) best illustrate which of the following concepts?",
+     "prompt": "The data presented in these maps best illustrates which of the following concepts?",
      "choices": [
       "Density-dependent growth",
       "Fundamental niche",
@@ -380,14 +344,25 @@
      "topic": "e",
      "answerSource": "claude",
      "confidence": "high",
-     "explanation": "Three predators of the same prey use different parts of the habitat, dividing the resource so they can coexist: resource partitioning.",
-     "context": "Images 1-3 (not included in the file) were habitat suitability maps for sperm whales, pilot whales and Risso's dolphins in the northwestern Mediterranean, based on ecological niche factor analysis (100 = most suitable, 0 = least). Each species preys exclusively or preferentially on cephalopods, and the three maps show different preferred areas."
+     "explanation": "The three cephalopod predators have their best habitat in different areas: sperm whales over the deep basin and slope, pilot whales in a band over the central deep water, and Risso's dolphins in a narrow strip along the continental slope. Dividing a shared food resource by space this way is resource partitioning.",
+     "context": "Images 1-3 are habitat suitability maps (ecological niche factor analysis) for sperm whales (1), pilot whales (2) and Risso's dolphins (3) in the northwestern Mediterranean; 100 = most suitable habitat, 0 = least. Each species preys exclusively or preferentially on cephalopods.",
+     "figures": [
+      {
+       "src": 1,
+       "page": 2,
+       "imgs": [
+        "p2i1",
+        "p2i2",
+        "p2i3"
+       ]
+      }
+     ]
     },
     {
      "id": "q17",
      "num": "17",
      "type": "short",
-     "prompt": "Fill in the blank (2 words): Resource partitioning reduces ______ ______, allowing the three species to coexist.",
+     "prompt": "Fill in the blank (2 words): The answer to question 16 (resource partitioning) reduces ______ ______, allowing the three species to coexist.",
      "accept": [
       "interspecific competition",
       "interspecies competition",
@@ -398,7 +373,18 @@
      "answerSource": "claude",
      "confidence": "high",
      "explanation": "Dividing resources lessens competition between different species (interspecific competition).",
-     "context": "Images 1-3 (not included in the file) were habitat suitability maps for sperm whales, pilot whales and Risso's dolphins in the northwestern Mediterranean, based on ecological niche factor analysis (100 = most suitable, 0 = least). Each species preys exclusively or preferentially on cephalopods, and the three maps show different preferred areas."
+     "context": "Images 1-3 are habitat suitability maps (ecological niche factor analysis) for sperm whales (1), pilot whales (2) and Risso's dolphins (3) in the northwestern Mediterranean; 100 = most suitable habitat, 0 = least. Each species preys exclusively or preferentially on cephalopods.",
+     "figures": [
+      {
+       "src": 1,
+       "page": 2,
+       "imgs": [
+        "p2i1",
+        "p2i2",
+        "p2i3"
+       ]
+      }
+     ]
     },
     {
      "id": "q18",
@@ -414,7 +400,18 @@
      "answerSource": "claude",
      "confidence": "high",
      "explanation": "The realized niche is the part of the fundamental niche a species actually uses when competitors are present.",
-     "context": "Images 1-3 (not included in the file) were habitat suitability maps for sperm whales, pilot whales and Risso's dolphins in the northwestern Mediterranean, based on ecological niche factor analysis (100 = most suitable, 0 = least). Each species preys exclusively or preferentially on cephalopods, and the three maps show different preferred areas."
+     "context": "Images 1-3 are habitat suitability maps (ecological niche factor analysis) for sperm whales (1), pilot whales (2) and Risso's dolphins (3) in the northwestern Mediterranean; 100 = most suitable habitat, 0 = least. Each species preys exclusively or preferentially on cephalopods.",
+     "figures": [
+      {
+       "src": 1,
+       "page": 2,
+       "imgs": [
+        "p2i1",
+        "p2i2",
+        "p2i3"
+       ]
+      }
+     ]
     },
     {
      "id": "q19a",
@@ -866,6 +863,584 @@
      "answerSource": "claude",
      "confidence": "medium",
      "explanation": "Fast growth is their main competitive strategy; massive corals instead use sweeper tentacles and digestive filaments."
+    },
+    {
+     "id": "q36",
+     "num": "36",
+     "type": "short",
+     "prompt": "Image 4: Give the common name of the organism shown in the image.",
+     "accept": [
+      "banded coral shrimp",
+      "coral banded shrimp",
+      "banded boxer shrimp",
+      "boxer shrimp",
+      "banded cleaner shrimp",
+      "cleaner shrimp",
+      "Stenopus hispidus"
+     ],
+     "points": 1,
+     "topic": "h",
+     "answerSource": "claude",
+     "confidence": "medium",
+     "explanation": "Long white antennae, three pairs of long legs with the third pair bearing big banded claws, and red-and-white banding mark Stenopus, the banded coral (boxer) shrimp. This individual is unusually blue on the body, so a related Stenopus species is possible, but the follow-up questions fit S. hispidus.",
+     "figures": [
+      {
+       "src": 1,
+       "page": 3,
+       "imgs": [
+        "p3i1"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "q37",
+     "num": "37",
+     "type": "mc",
+     "prompt": "Image 4: Which of the following interactions does this organism exhibit with other reef species when it is feeding?",
+     "choices": [
+      "Parasitism",
+      "Commensalism",
+      "Amensalism",
+      "Competition",
+      "Mutualism"
+     ],
+     "answer": 4,
+     "points": 1,
+     "topic": "h",
+     "answerSource": "claude",
+     "confidence": "high",
+     "explanation": "Banded coral shrimp are cleaners: they eat parasites and dead tissue off fish, so the shrimp gets food and the fish gets cleaned (both benefit).",
+     "figures": [
+      {
+       "src": 1,
+       "page": 3,
+       "imgs": [
+        "p3i1"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "q38",
+     "num": "38",
+     "type": "free",
+     "prompt": "Image 4: How does this organism signal that it is ready to feed (clean)?",
+     "rubric": [
+      {
+       "text": "It waves/whips its long white antennae (often swaying its body) at passing fish to advertise its cleaning station",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "It sits at a cleaning station and waves its long white antennae back and forth (rocking its body) to attract fish that want to be cleaned.",
+     "points": 1,
+     "topic": "h",
+     "answerSource": "claude",
+     "confidence": "medium",
+     "explanation": "The conspicuous white antennae act as an advertisement to client fish.",
+     "figures": [
+      {
+       "src": 1,
+       "page": 3,
+       "imgs": [
+        "p3i1"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "q39",
+     "num": "39",
+     "type": "free",
+     "prompt": "Image 4: Which sex is physically larger in this organism's species, male or female? What term is used to describe this difference in characteristics between sexes?",
+     "rubric": [
+      {
+       "text": "The female is larger",
+       "pts": 1
+      },
+      {
+       "text": "Sexual dimorphism",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Females are larger than males. A difference in body form between the sexes is called sexual dimorphism.",
+     "points": 2,
+     "topic": "h",
+     "answerSource": "claude",
+     "confidence": "medium",
+     "explanation": "In Stenopus hispidus the female is the bigger partner of the mated pair; any consistent male/female difference in size or form is sexual dimorphism.",
+     "figures": [
+      {
+       "src": 1,
+       "page": 3,
+       "imgs": [
+        "p3i1"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "q40",
+     "num": "40",
+     "type": "short",
+     "prompt": "Image 5: Give the common name of the organism shown in the image.",
+     "accept": [
+      "sea cucumber",
+      "holothurian",
+      "holothuroid",
+      "leopard sea cucumber",
+      "sea slug"
+     ],
+     "points": 1,
+     "topic": "h",
+     "answerSource": "claude",
+     "confidence": "high",
+     "explanation": "A soft, elongated, sausage-shaped echinoderm with warty papillae lying on sand is a sea cucumber (class Holothuroidea). The exact species is unclear from the photo.",
+     "figures": [
+      {
+       "src": 1,
+       "page": 3,
+       "imgs": [
+        "p3i2"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "q41",
+     "num": "41",
+     "type": "free",
+     "prompt": "Image 5: What role does this organism play in the bioturbation of the sea bed?",
+     "rubric": [
+      {
+       "text": "It swallows sediment (deposit feeding), digests the organic matter and bacteria, and excretes cleaned sand",
+       "pts": 1
+      },
+      {
+       "text": "This churns/mixes and oxygenates the sediment and recycles nutrients back into the water",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Sea cucumbers are deposit feeders: they ingest large amounts of sand and mud, digest the organic material in it and excrete the cleaned sediment. This reworking mixes and aerates the top layer of the sea bed, keeps it from going anoxic, and releases nutrients (ammonia, phosphate) that algae and corals can use.",
+     "points": 2,
+     "topic": "h",
+     "answerSource": "claude",
+     "confidence": "high",
+     "explanation": "Moving and processing sediment is the definition of bioturbation; a single sea cucumber can process tens of kilograms of sediment a year.",
+     "figures": [
+      {
+       "src": 1,
+       "page": 3,
+       "imgs": [
+        "p3i2"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "q42",
+     "num": "42",
+     "type": "free",
+     "prompt": "Image 5: In what way is this organism detrimental to reef health?",
+     "rubric": [
+      {
+       "text": "Any reasonable harm, e.g.: digesting carbonate sand dissolves CaCO₃ (contributes to reef carbonate loss), or its toxins (holothurin) released when stressed can harm/kill other reef animals, or its feeding stirs up sediment (turbidity)",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Sea cucumbers are mostly beneficial, but when they digest carbonate sand the acidic gut dissolves some calcium carbonate, so large populations contribute to the dissolution of reef carbonate. They also contain holothurin toxins that can poison fish and other animals when released, and their feeding can resuspend fine sediment.",
+     "points": 1,
+     "topic": "g",
+     "answerSource": "claude",
+     "confidence": "low",
+     "explanation": "The test's intended answer is not known; sea cucumbers are usually described as helpful to reefs, so graders may have had one specific harm in mind.",
+     "figures": [
+      {
+       "src": 1,
+       "page": 3,
+       "imgs": [
+        "p3i2"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "q43",
+     "num": "43",
+     "type": "multi",
+     "prompt": "Image 5: Which of the following are ways in which this organism defends itself from predators? Select all that apply.",
+     "choices": [
+      "It utilizes its high maneuverability to evade predators",
+      "It expels sticky tubules which entangle predators",
+      "It opens the ion channels within its body to create a potential difference and electrocute predators",
+      "Its body contains various toxins which are harmful to predators",
+      "None of the above"
+     ],
+     "answers": [
+      1,
+      3
+     ],
+     "points": 1,
+     "topic": "h",
+     "answerSource": "claude",
+     "confidence": "high",
+     "explanation": "Many sea cucumbers shoot out sticky Cuvierian tubules and contain toxic saponins (holothurin). They are slow-moving and cannot produce electric shocks.",
+     "figures": [
+      {
+       "src": 1,
+       "page": 3,
+       "imgs": [
+        "p3i2"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "q44",
+     "num": "44",
+     "type": "short",
+     "prompt": "Image 6: Give the common name of the organism shown in the image.",
+     "accept": [
+      "humphead wrasse",
+      "Napoleon wrasse",
+      "Napoleonfish",
+      "Maori wrasse",
+      "Napoleon fish",
+      "Cheilinus undulatus"
+     ],
+     "points": 1,
+     "topic": "h",
+     "answerSource": "claude",
+     "confidence": "high",
+     "explanation": "A very large wrasse with a bulging forehead hump, thick lips and fine wavy lines on a green-blue body is the humphead (Napoleon) wrasse.",
+     "figures": [
+      {
+       "src": 1,
+       "page": 3,
+       "imgs": [
+        "p3i3"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "q45",
+     "num": "45",
+     "type": "mc",
+     "prompt": "Image 6: How long does this organism take to reach sexual maturity?",
+     "choices": [
+      "1-3 years",
+      "4-6 years",
+      "7-9 years",
+      "10-12 years",
+      "14-16 years"
+     ],
+     "answer": 1,
+     "points": 1,
+     "topic": "h",
+     "answerSource": "claude",
+     "confidence": "low",
+     "explanation": "Humphead wrasse mature at roughly 5-7 years of age (females around 5 years), which fits 4-6 years best; some sources give up to 7, so 7-9 years is possible.",
+     "figures": [
+      {
+       "src": 1,
+       "page": 3,
+       "imgs": [
+        "p3i3"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "q46",
+     "num": "46",
+     "type": "mc",
+     "prompt": "Image 6: Which of the following conditions does this organism exhibit?",
+     "choices": [
+      "Simultaneous hermaphroditism",
+      "Pseudohermaphroditism",
+      "Protandry",
+      "Protogyny",
+      "Bidirectional Sex Changers"
+     ],
+     "answer": 3,
+     "points": 1,
+     "topic": "h",
+     "answerSource": "claude",
+     "confidence": "high",
+     "explanation": "Humphead wrasse are protogynous hermaphrodites: they start as females and some later change into males.",
+     "figures": [
+      {
+       "src": 1,
+       "page": 3,
+       "imgs": [
+        "p3i3"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "q47",
+     "num": "47",
+     "type": "short",
+     "prompt": "Image 7: Give the common name of the organism shown in the image.",
+     "accept": [
+      "double-saddle butterflyfish",
+      "Pacific double-saddle butterflyfish",
+      "saddled butterflyfish",
+      "butterflyfish",
+      "Chaetodon ulietensis",
+      "blackwedged butterflyfish",
+      "Chaetodon falcula"
+     ],
+     "points": 1,
+     "topic": "h",
+     "answerSource": "claude",
+     "confidence": "medium",
+     "explanation": "A disc-shaped fish with a pointed snout, black eye bar, white body with thin vertical lines, two black saddles on the back, a yellow rear and a black spot on the tail base matches the Pacific double-saddle butterflyfish (Chaetodon ulietensis). The very similar blackwedged butterflyfish (C. falcula) is also accepted.",
+     "figures": [
+      {
+       "src": 1,
+       "page": 3,
+       "imgs": [
+        "p3i4"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "q48",
+     "num": "48",
+     "type": "free",
+     "prompt": "Image 7: What is the planktonic larval duration of this organism?",
+     "rubric": [
+      {
+       "text": "About a month: roughly 30-50 days (several weeks) as a planktonic larva before settling on the reef",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Butterflyfish larvae (the armored 'tholichthys' stage) drift in the plankton for roughly 30-50 days, about a month, before settling on the reef.",
+     "points": 1,
+     "topic": "h",
+     "answerSource": "claude",
+     "confidence": "low",
+     "explanation": "Planktonic larval durations measured for Chaetodon species are mostly in the 3-7 week range; the exact figure the test expected is unknown.",
+     "figures": [
+      {
+       "src": 1,
+       "page": 3,
+       "imgs": [
+        "p3i4"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "q49",
+     "num": "49",
+     "type": "free",
+     "prompt": "Image 7: What does this organism's diet mostly consist of?",
+     "rubric": [
+      {
+       "text": "Omnivore: filamentous algae, coral polyps and small invertebrates (e.g. worms, small crustaceans)",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "It is an omnivore that picks at the reef, eating filamentous algae, coral polyps and small invertebrates such as polychaete worms and tiny crustaceans.",
+     "points": 1,
+     "topic": "h",
+     "answerSource": "claude",
+     "confidence": "low",
+     "explanation": "Many butterflyfish are coral-polyp specialists, but the double-saddle butterflyfish has a mixed diet; accept coral polyps, algae and small invertebrates.",
+     "figures": [
+      {
+       "src": 1,
+       "page": 3,
+       "imgs": [
+        "p3i4"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "q50",
+     "num": "50",
+     "type": "short",
+     "prompt": "Image 8: Give the common name of the organism shown in the image.",
+     "accept": [
+      "krill",
+      "euphausiid",
+      "northern krill",
+      "Antarctic krill"
+     ],
+     "points": 1,
+     "topic": "h",
+     "answerSource": "claude",
+     "confidence": "medium",
+     "explanation": "A small, transparent, shrimp-like crustacean with large black compound eyes, feathery legs and gills visible below the carapace, and a red-pigmented body is a krill (euphausiid).",
+     "figures": [
+      {
+       "src": 1,
+       "page": 4,
+       "imgs": [
+        "p4i1"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "q51",
+     "num": "51",
+     "type": "free",
+     "prompt": "Image 8: Describe the caridoid escape reaction exhibited by this organism.",
+     "rubric": [
+      {
+       "text": "It rapidly flexes/curls its abdomen and tail fan (telson and uropods) under its body",
+       "pts": 1
+      },
+      {
+       "text": "This propels it backward through the water away from the threat (called 'lobstering'), triggered by giant nerve fibers; repeated flips move it many body lengths",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "When threatened, krill quickly curl their muscular abdomen and tail fan forward under the body. The stroke shoots the animal backward through the water, away from the predator; a series of these flips (\"lobstering\") can move it more than 10 body lengths per second. The reflex is driven by giant nerve fibers, which makes it extremely fast.",
+     "points": 2,
+     "topic": "h",
+     "answerSource": "claude",
+     "confidence": "high",
+     "explanation": "The caridoid escape reaction is the tail-flip escape shared by krill, shrimp, crayfish and lobsters.",
+     "figures": [
+      {
+       "src": 1,
+       "page": 4,
+       "imgs": [
+        "p4i1"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "q52",
+     "num": "52",
+     "type": "mc",
+     "prompt": "Image 8: Which of the following is not a predator of this organism?",
+     "choices": [
+      "Cod",
+      "Flounder",
+      "Eels",
+      "Tuna",
+      "Seals"
+     ],
+     "answer": 2,
+     "points": 1,
+     "topic": "h",
+     "answerSource": "claude",
+     "confidence": "low",
+     "explanation": "Krill are eaten by many fish (cod, tuna and others) and by seals; eels are the least likely of the listed animals to feed on open-water krill swarms. The intended answer is uncertain, and flounder is a possible alternative.",
+     "figures": [
+      {
+       "src": 1,
+       "page": 4,
+       "imgs": [
+        "p4i1"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "q53",
+     "num": "53",
+     "type": "short",
+     "prompt": "Image 9: Give the common name of the organism shown in the image.",
+     "accept": [
+      "sponge",
+      "sponges",
+      "tube sponge",
+      "yellow tube sponge",
+      "barrel sponge",
+      "vase sponge",
+      "Porifera"
+     ],
+     "points": 1,
+     "topic": "h",
+     "answerSource": "claude",
+     "confidence": "high",
+     "explanation": "The orange-yellow tubes with large openings at the top (oscula) and the blue-purple vase beside them are sponges (phylum Porifera); the orange ones look like yellow tube sponges.",
+     "figures": [
+      {
+       "src": 1,
+       "page": 4,
+       "imgs": [
+        "p4i2"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "q54",
+     "num": "54",
+     "type": "free",
+     "prompt": "Image 9: Explain the difference between active and passive filter feeders. Is this organism an active or passive filter feeder?",
+     "rubric": [
+      {
+       "text": "Active filter feeders create their own water current to bring food to them (e.g. by pumping/beating cilia or flagella)",
+       "pts": 1
+      },
+      {
+       "text": "Passive filter feeders rely on existing currents to carry food past their filtering structures (e.g. sea fans, crinoids)",
+       "pts": 1
+      },
+      {
+       "text": "Sponges are active filter feeders (choanocyte flagella pump water in through pores and out the osculum)",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Active filter feeders spend energy to move water through their bodies, while passive filter feeders hold out filtering structures and let ambient currents deliver food. Sponges are active filter feeders: the flagella of their choanocytes (collar cells) pump water in through the ostia, trap bacteria and particles, and push the water out through the osculum.",
+     "points": 3,
+     "topic": "h",
+     "answerSource": "claude",
+     "confidence": "medium",
+     "explanation": "Sponges are the classic example of active filtering; some sources note that they also use passive flow driven by currents across the osculum, but the main mechanism is active pumping.",
+     "figures": [
+      {
+       "src": 1,
+       "page": 4,
+       "imgs": [
+        "p4i2"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "q55",
+     "num": "55",
+     "type": "free",
+     "prompt": "Image 9: How does this organism antagonize corals while competing for reef space?",
+     "rubric": [
+      {
+       "text": "It overgrows/smothers coral, shading it and taking its space",
+       "pts": 1
+      },
+      {
+       "text": "It releases toxic (allelopathic) chemicals that kill or damage coral tissue; boring sponges also excavate coral skeletons",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Sponges grow over neighboring corals, smothering and shading them, and many produce toxic secondary metabolites (allelochemicals) that damage or kill coral tissue where they touch. Boring sponges such as Cliona also dissolve and tunnel into coral skeletons.",
+     "points": 2,
+     "topic": "g",
+     "answerSource": "claude",
+     "confidence": "medium",
+     "explanation": "Sponge-coral competition happens through overgrowth and chemical warfare, which is why sponges can take over reefs where corals are stressed.",
+     "figures": [
+      {
+       "src": 1,
+       "page": 4,
+       "imgs": [
+        "p4i2"
+       ]
+      }
+     ]
     }
    ]
   },
@@ -890,6 +1465,37 @@
      "answerSource": "claude",
      "confidence": "high",
      "explanation": "A hydrometer floats higher in denser (saltier) water; it measures density through buoyancy (Archimedes' principle)."
+    },
+    {
+     "id": "q57",
+     "num": "57",
+     "type": "mc",
+     "prompt": "Image 10: Which two quantities do the curves on the graph most likely represent?",
+     "choices": [
+      "Dissolved oxygen and temperature",
+      "pH and chlorophyll",
+      "pH and turbidity",
+      "Total solids and turbidity",
+      "Salinity and nitrate concentration"
+     ],
+     "answer": 0,
+     "points": 1,
+     "topic": "i",
+     "answerSource": "claude",
+     "confidence": "high",
+     "explanation": "The two curves over 2017 are mirror images: one (blue) is low in winter and peaks in July-August, like water temperature, while the other (orange) is high in winter and lowest in summer, like dissolved oxygen. Warm water holds less oxygen, so DO and temperature move in opposite directions through the year.",
+     "figures": [
+      {
+       "src": 1,
+       "page": 4,
+       "box": [
+        0.05,
+        0.515,
+        0.55,
+        0.79
+       ]
+      }
+     ]
     },
     {
      "id": "q58",
@@ -1006,7 +1612,7 @@
      "id": "q64",
      "num": "64",
      "type": "free",
-     "prompt": "Image 11 (not included in the file) is a graph of chlorophyll in South San Francisco Bay over several years, with a spike each year. What is the most likely cause of the annual spikes?",
+     "prompt": "What is the most likely cause of the annual spikes in the graph?",
      "rubric": [
       {
        "text": "Annual spring phytoplankton bloom",
@@ -1021,8 +1627,21 @@
      "points": 2,
      "topic": "i",
      "answerSource": "claude",
-     "confidence": "medium",
-     "explanation": "South San Francisco Bay is known for a spring bloom nearly every year (usually March-April)."
+     "confidence": "high",
+     "explanation": "The graph shows one sharp chlorophyll peak early in nearly every year, the signature of South San Francisco Bay's spring phytoplankton bloom (usually March-April). The tallest peaks (1983, 1986) were very wet years, when strong freshwater inflow stratified the bay.",
+     "context": "Image 11: Chlorophyll in South San Francisco Bay, 1977-1997 (mg per cubic meter; year on the x-axis, chlorophyll on the y-axis).",
+     "figures": [
+      {
+       "src": 1,
+       "page": 4,
+       "box": [
+        0.548,
+        0.515,
+        0.95,
+        0.83
+       ]
+      }
+     ]
     },
     {
      "id": "q65",
@@ -1067,6 +1686,161 @@
      "answerSource": "claude",
      "confidence": "low",
      "explanation": "This is the carbonate buffer at work. The question's intended answer is uncertain; some graders may have expected 'pH keeps falling' because low Ω goes with acidified water."
+    },
+    {
+     "id": "q67a",
+     "num": "67a",
+     "type": "mc",
+     "prompt": "Which map (A-D) shows the aragonite saturation state at 50 meters?",
+     "choices": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "answer": 1,
+     "points": 0.5,
+     "topic": "c",
+     "answerSource": "claude",
+     "confidence": "medium",
+     "explanation": "Aragonite saturation falls with depth (colder, higher-CO₂, older water), so the map with the most red/orange is shallowest: B (50 m), then D (100 m), C (200 m), and the almost all-blue A (500 m).",
+     "context": "Images 12-15 are four world maps (A-D) of aragonite saturation state (color scale 0-5) at different ocean depths: 50, 100, 200 and 500 meters.",
+     "figures": [
+      {
+       "src": 1,
+       "page": 5,
+       "box": [
+        0.05,
+        0.09,
+        0.95,
+        0.52
+       ]
+      }
+     ]
+    },
+    {
+     "id": "q67b",
+     "num": "67b",
+     "type": "mc",
+     "prompt": "Which map (A-D) shows the aragonite saturation state at 100 meters?",
+     "choices": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "answer": 3,
+     "points": 0.5,
+     "topic": "c",
+     "answerSource": "claude",
+     "confidence": "medium",
+     "explanation": "Aragonite saturation falls with depth (colder, higher-CO₂, older water), so the map with the most red/orange is shallowest: B (50 m), then D (100 m), C (200 m), and the almost all-blue A (500 m).",
+     "context": "Images 12-15 are four world maps (A-D) of aragonite saturation state (color scale 0-5) at different ocean depths: 50, 100, 200 and 500 meters.",
+     "figures": [
+      {
+       "src": 1,
+       "page": 5,
+       "box": [
+        0.05,
+        0.09,
+        0.95,
+        0.52
+       ]
+      }
+     ]
+    },
+    {
+     "id": "q67c",
+     "num": "67c",
+     "type": "mc",
+     "prompt": "Which map (A-D) shows the aragonite saturation state at 200 meters?",
+     "choices": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "answer": 2,
+     "points": 0.5,
+     "topic": "c",
+     "answerSource": "claude",
+     "confidence": "medium",
+     "explanation": "Aragonite saturation falls with depth (colder, higher-CO₂, older water), so the map with the most red/orange is shallowest: B (50 m), then D (100 m), C (200 m), and the almost all-blue A (500 m).",
+     "context": "Images 12-15 are four world maps (A-D) of aragonite saturation state (color scale 0-5) at different ocean depths: 50, 100, 200 and 500 meters.",
+     "figures": [
+      {
+       "src": 1,
+       "page": 5,
+       "box": [
+        0.05,
+        0.09,
+        0.95,
+        0.52
+       ]
+      }
+     ]
+    },
+    {
+     "id": "q67d",
+     "num": "67d",
+     "type": "mc",
+     "prompt": "Which map (A-D) shows the aragonite saturation state at 500 meters?",
+     "choices": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "answer": 0,
+     "points": 0.5,
+     "topic": "c",
+     "answerSource": "claude",
+     "confidence": "medium",
+     "explanation": "Aragonite saturation falls with depth (colder, higher-CO₂, older water), so the map with the most red/orange is shallowest: B (50 m), then D (100 m), C (200 m), and the almost all-blue A (500 m).",
+     "context": "Images 12-15 are four world maps (A-D) of aragonite saturation state (color scale 0-5) at different ocean depths: 50, 100, 200 and 500 meters.",
+     "figures": [
+      {
+       "src": 1,
+       "page": 5,
+       "box": [
+        0.05,
+        0.09,
+        0.95,
+        0.52
+       ]
+      }
+     ]
+    },
+    {
+     "id": "q68",
+     "num": "68",
+     "type": "free",
+     "prompt": "(Tiebreaker 5) Image 16 shows a diagram of a water quality testing device. What is the name of this device and what does it measure?",
+     "rubric": [
+      {
+       "text": "Nephelometer (nephelometric turbidimeter)",
+       "pts": 1
+      },
+      {
+       "text": "Measures turbidity / suspended particles, by detecting light scattered at an angle from a light beam by particles in the sample",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "It is a nephelometer. A light source shines into the sample chamber; particles in the sample scatter the light, and a photomultiplier tube set off to the side (with baffles and a light trap to block direct light) measures the scattered light. The amount of scattered light gives the turbidity (concentration of suspended particles).",
+     "points": 2,
+     "topic": "i",
+     "answerSource": "claude",
+     "confidence": "medium",
+     "explanation": "Measuring scattered rather than transmitted light is what defines a nephelometer. This particular drawing (with a zero and span gas inlet) is an integrating nephelometer for air, but the principle is the same as a turbidimeter used in water.",
+     "figures": [
+      {
+       "src": 1,
+       "page": 5,
+       "imgs": [
+        "p5i6"
+       ]
+      }
+     ]
     },
     {
      "id": "q69",

@@ -34,14 +34,14 @@ def check(ev, path, topics, manifest):
     if not files:
         warns.append("no entry in tests.json (figures can't be cropped)")
     # image ids available per page, from prep text
-    imgs, media, have_prep = {}, set(), False
-    for f in files:
+    imgs, media, have_prep = {}, set(), set()   # imgs: (file index, page) -> image ids
+    for fi, f in enumerate(files):
         pd = prep_dir_for(ev, f)
         tp = os.path.join(pd, "text.txt")
         if os.path.exists(tp):
-            have_prep = True
+            have_prep.add(fi)
             for m in re.finditer(r"\[IMG (p(\d+)i\d+) ", open(tp, encoding="utf8").read()):
-                imgs.setdefault(int(m.group(2)), set()).add(m.group(1))
+                imgs.setdefault((fi, int(m.group(2))), set()).add(m.group(1))
         if os.path.isdir(os.path.join(pd, "media")):
             media |= set(os.listdir(os.path.join(pd, "media")))
     src_media = os.path.join(ROOT, "content", ev, "source", f"{tid}_media")
@@ -116,10 +116,12 @@ def check(ev, path, topics, manifest):
                     elif fg["media"].lower().endswith((".emf", ".wmf")):
                         warns.append(f"{where}: {fg['media']} is EMF/WMF: converts only when building on Windows")
                 elif "imgs" in fg:
-                    pg = fg.get("page")
+                    pg, fi = fg.get("page"), fg.get("src", 0)
+                    if files and fi >= len(files):
+                        errs.append(f"{where}: src {fi} but the test only has {len(files)} file(s)")
                     for iid in fg["imgs"]:
-                        if have_prep and iid not in imgs.get(pg, set()):
-                            errs.append(f"{where}: image {iid} isn't on page {pg}")
+                        if fi in have_prep and iid not in imgs.get((fi, pg), set()):
+                            errs.append(f"{where}: image {iid} isn't on page {pg} of file {fi}")
                 elif "box" in fg:
                     b = fg["box"]
                     if not (len(b) == 4 and all(0 <= v <= 1 for v in b) and b[0] < b[2] and b[1] < b[3]):

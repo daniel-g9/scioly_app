@@ -6,20 +6,8 @@
  "division": "C",
  "timeLimit": 50,
  "officialKey": false,
- "notes": "This was a B/C test given October 26, 2019 (the 2019-20 season), and the file has no answer key, so every answer was worked out by Claude. The color image sheet is missing, so the Identification section and two image-based questions are skipped. The food chain for Q12 comes from the identical question on the 2020 UT Regional test. The tiebreaker multiple-choice questions are included at 1 point each.",
+ "notes": "This was a B/C test given October 26, 2019 (the 2019-20 season), and the file has no answer key, so every answer was worked out by Claude. Pictures come from the separate color Image Sheet; several Identification answers (images 3 and 6 especially) are low confidence. The tiebreaker multiple-choice questions are included at 1 point each.",
  "skipped": [
-  {
-   "num": "A-2",
-   "reason": "needs pictures from the Image Sheet, which isn't in the file"
-  },
-  {
-   "num": "A-11a",
-   "reason": "lake diagram (A, B, C) to label isn't in the file"
-  },
-  {
-   "num": "B-1 to B-6",
-   "reason": "Identification section: all 6 organisms (with every sub-part) are shown only on the missing Image Sheet"
-  },
   {
    "num": "Water Monitoring 1",
    "reason": "salinometer reading (hands-on device test, tiebreaker)"
@@ -66,6 +54,32 @@
      ],
      "modelAnswer": "Lentic ecosystems (lakes, ponds) have still water. They can stratify by temperature and have littoral, limnetic and profundal zones, and plankton are important producers. Lotic ecosystems (rivers, streams) have one-way flowing water that keeps them mixed and well oxygenated. Their organisms are adapted to cling against the current, and much of their energy comes from leaves and debris washed in from land.",
      "explanation": "The key difference is flowing versus standing water, which affects mixing, oxygen, stratification and the kinds of organisms present."
+    },
+    {
+     "id": "q2",
+     "num": "2",
+     "type": "mc",
+     "prompt": "Refer to the image for Question 2 on the Image Sheet. Which of the pictures represents a lake that is truly nutrient rich from phosphorus and nitrogen?",
+     "points": 3,
+     "topic": "b",
+     "answerSource": "claude",
+     "confidence": "high",
+     "figures": [
+      {
+       "src": 1,
+       "page": 1,
+       "imgs": [
+        "p1i1"
+       ]
+      }
+     ],
+     "explanation": "A eutrophic lake is nutrient rich (high N and P): it is shallow and murky, with heavy sediment buildup and plants dominating the shoreline. Oligotrophic lakes are nutrient poor and clear; mesotrophic lakes are in between.",
+     "choices": [
+      "(a) Mesotrophic lake",
+      "(b) Oligotrophic lake",
+      "(c) Eutrophic lake"
+     ],
+     "answer": 2
     },
     {
      "id": "q3",
@@ -448,6 +462,87 @@
      "explanation": "Carbonate minerals are natural antacids for water bodies."
     },
     {
+     "id": "q11ai",
+     "num": "11a-i",
+     "type": "mc",
+     "prompt": "Label the classification of lake A, depending on the amount of organic matter produced.",
+     "points": 1,
+     "topic": "b",
+     "answerSource": "claude",
+     "confidence": "high",
+     "context": "The Image Sheet shows three lakes: A (clear water, few plants, a fish), B (some rooted plants), and C (crowded with plants, murky water, a bird on the bank).",
+     "figures": [
+      {
+       "src": 1,
+       "page": 1,
+       "imgs": [
+        "p1i2"
+       ]
+      }
+     ],
+     "explanation": "Trophic state rises with nutrients and organic matter produced: A, clear with little plant growth, is oligotrophic; B, with moderate plant growth, is mesotrophic; C, choked with plants and murky, is eutrophic.",
+     "choices": [
+      "Oligotrophic",
+      "Mesotrophic",
+      "Eutrophic"
+     ],
+     "answer": 0
+    },
+    {
+     "id": "q11aii",
+     "num": "11a-ii",
+     "type": "mc",
+     "prompt": "Label the classification of lake B, depending on the amount of organic matter produced.",
+     "points": 1,
+     "topic": "b",
+     "answerSource": "claude",
+     "confidence": "medium",
+     "context": "The Image Sheet shows three lakes: A (clear water, few plants, a fish), B (some rooted plants), and C (crowded with plants, murky water, a bird on the bank).",
+     "figures": [
+      {
+       "src": 1,
+       "page": 1,
+       "imgs": [
+        "p1i2"
+       ]
+      }
+     ],
+     "explanation": "Trophic state rises with nutrients and organic matter produced: A, clear with little plant growth, is oligotrophic; B, with moderate plant growth, is mesotrophic; C, choked with plants and murky, is eutrophic.",
+     "choices": [
+      "Oligotrophic",
+      "Mesotrophic",
+      "Eutrophic"
+     ],
+     "answer": 1
+    },
+    {
+     "id": "q11aiii",
+     "num": "11a-iii",
+     "type": "mc",
+     "prompt": "Label the classification of lake C, depending on the amount of organic matter produced.",
+     "points": 1,
+     "topic": "b",
+     "answerSource": "claude",
+     "confidence": "high",
+     "context": "The Image Sheet shows three lakes: A (clear water, few plants, a fish), B (some rooted plants), and C (crowded with plants, murky water, a bird on the bank).",
+     "figures": [
+      {
+       "src": 1,
+       "page": 1,
+       "imgs": [
+        "p1i2"
+       ]
+      }
+     ],
+     "explanation": "Trophic state rises with nutrients and organic matter produced: A, clear with little plant growth, is oligotrophic; B, with moderate plant growth, is mesotrophic; C, choked with plants and murky, is eutrophic.",
+     "choices": [
+      "Oligotrophic",
+      "Mesotrophic",
+      "Eutrophic"
+     ],
+     "answer": 2
+    },
+    {
      "id": "q11b",
      "num": "11b",
      "type": "free",
@@ -478,7 +573,7 @@
      "topic": "e",
      "answerSource": "claude",
      "confidence": "high",
-     "context": "Food chain: Diatom → Water flea → Hawker dragonfly → Pike → Heron\n(The original image sheet is missing from the file. This is the food chain from the identical question on the 2020 UT Austin Regional test.)",
+     "context": "Food chain (Image Sheet): Diatom → Water flea → Hawker dragonfly → Pike → Heron",
      "accept": [
       "third",
       "tertiary",
@@ -486,7 +581,16 @@
       "third order",
       "third-order"
      ],
-     "explanation": "Diatoms are producers, water fleas are primary (first-order) consumers, dragonflies are secondary, and pike are tertiary (third-order) consumers."
+     "explanation": "Diatoms are producers, water fleas are primary (first-order) consumers, dragonflies are secondary, and pike are tertiary (third-order) consumers.",
+     "figures": [
+      {
+       "src": 1,
+       "page": 1,
+       "imgs": [
+        "p1i3"
+       ]
+      }
+     ]
     },
     {
      "id": "q12b",
@@ -497,11 +601,20 @@
      "topic": "e",
      "answerSource": "claude",
      "confidence": "medium",
-     "context": "Food chain: Diatom → Water flea → Hawker dragonfly → Pike → Heron\n(The original image sheet is missing from the file. This is the food chain from the identical question on the 2020 UT Austin Regional test.)",
+     "context": "Food chain (Image Sheet): Diatom → Water flea → Hawker dragonfly → Pike → Heron",
      "value": 30000,
      "tol": 600,
      "unit": "kg",
-     "explanation": "With about 10% of energy passed from each trophic level to the next, there are four transfers from diatoms to heron: 3 kg × 10⁴ = 30,000 kg of diatoms."
+     "explanation": "With about 10% of energy passed from each trophic level to the next, there are four transfers from diatoms to heron: 3 kg × 10⁴ = 30,000 kg of diatoms.",
+     "figures": [
+      {
+       "src": 1,
+       "page": 1,
+       "imgs": [
+        "p1i3"
+       ]
+      }
+     ]
     },
     {
      "id": "q13",
@@ -528,6 +641,609 @@
      ],
      "modelAnswer": "Flocculation/coagulation → filtration → fluoridation/chlorination.",
      "explanation": "Coagulants clump particles into floc that settles out, filters then remove the remaining particles, and disinfection and fluoridation come last so the chemicals act on clean water."
+    }
+   ]
+  },
+  {
+   "title": "B. Identification",
+   "questions": [
+    {
+     "id": "qB1a",
+     "num": "B-1a",
+     "type": "short",
+     "prompt": "Image 1: What is the common name of this organism?",
+     "points": 1,
+     "topic": "h",
+     "answerSource": "claude",
+     "confidence": "medium",
+     "figures": [
+      {
+       "src": 1,
+       "page": 2,
+       "imgs": [
+        "p2i1"
+       ]
+      }
+     ],
+     "explanation": "A large sea snail with a tall, pointed spire, cream shell with brown crescent markings, and black-and-yellow banded tentacles is a triton's trumpet (giant triton, Charonia). The follow-up questions (egg guarding, feeding) fit this species.",
+     "accept": [
+      "triton's trumpet",
+      "giant triton",
+      "triton",
+      "trumpet triton",
+      "triton snail",
+      "triton shell",
+      "Charonia tritonis"
+     ]
+    },
+    {
+     "id": "qB1b",
+     "num": "B-1b",
+     "type": "free",
+     "prompt": "Image 1: Explain the reproduction process of this organism. What does the female do to protect her eggs?",
+     "points": 4,
+     "topic": "h",
+     "answerSource": "claude",
+     "confidence": "medium",
+     "figures": [
+      {
+       "src": 1,
+       "page": 2,
+       "imgs": [
+        "p2i1"
+       ]
+      }
+     ],
+     "explanation": "Brooding the capsules protects the eggs from predators until hatching; the long larval stage is why tritons are found across the Indo-Pacific.",
+     "rubric": [
+      {
+       "text": "Separate sexes (male and female) with internal fertilization",
+       "pts": 1
+      },
+      {
+       "text": "The female lays her eggs in clusters of capsules attached to a hard surface (rock/reef)",
+       "pts": 1
+      },
+      {
+       "text": "She guards the egg capsules, staying on/covering them with her foot until they hatch",
+       "pts": 1
+      },
+      {
+       "text": "Eggs hatch into free-swimming veliger larvae that drift in the plankton for a long time (months) before settling",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Tritons have separate sexes and fertilize internally. The female attaches clusters of egg capsules to a hard surface and then sits on or beside them, covering them with her foot to guard them from predators until they hatch. The young hatch as planktonic veliger larvae, which can drift for months (helping the species spread widely) before settling and becoming crawling snails."
+    },
+    {
+     "id": "qB1c",
+     "num": "B-1c",
+     "type": "free",
+     "prompt": "Image 1: What are the feeding habits of this organism?",
+     "points": 2,
+     "topic": "h",
+     "answerSource": "claude",
+     "confidence": "medium",
+     "figures": [
+      {
+       "src": 1,
+       "page": 2,
+       "imgs": [
+        "p2i1"
+       ]
+      }
+     ],
+     "explanation": "Because it eats crown-of-thorns starfish, overharvesting tritons for their shells is linked to starfish outbreaks on reefs.",
+     "rubric": [
+      {
+       "text": "Carnivorous predator of echinoderms, especially sea stars including the crown-of-thorns starfish",
+       "pts": 1
+      },
+      {
+       "text": "Tracks prey by smell, grips it with its foot and uses its radula and paralyzing (acidic) saliva; also eats sea cucumbers, urchins and other mollusks",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "The triton is a carnivore that hunts other invertebrates, especially sea stars such as the coral-eating crown-of-thorns starfish, along with sea cucumbers, sea urchins and other mollusks. It follows prey by scent, holds it with its foot, paralyzes it with saliva and rasps it with its radula."
+    },
+    {
+     "id": "qB2a",
+     "num": "B-2a",
+     "type": "short",
+     "prompt": "Image 2: What is the common name of this organism?",
+     "points": 1,
+     "topic": "h",
+     "answerSource": "claude",
+     "confidence": "high",
+     "figures": [
+      {
+       "src": 1,
+       "page": 2,
+       "imgs": [
+        "p2i2"
+       ]
+      }
+     ],
+     "explanation": "A soft, elongated, dark body covered in rows of pointed, orange-tipped papillae is a sea cucumber; it looks like the greenfish sea cucumber (Stichopus chloronotus).",
+     "accept": [
+      "sea cucumber",
+      "greenfish sea cucumber",
+      "holothurian",
+      "holothuroid",
+      "Stichopus chloronotus",
+      "black sea cucumber"
+     ]
+    },
+    {
+     "id": "qB2b",
+     "num": "B-2b",
+     "type": "free",
+     "prompt": "Image 2: Briefly describe and identify the two stages of development of this organism. Why?",
+     "points": 2,
+     "topic": "h",
+     "answerSource": "claude",
+     "confidence": "medium",
+     "figures": [
+      {
+       "src": 1,
+       "page": 2,
+       "imgs": [
+        "p2i2"
+       ]
+      }
+     ],
+     "explanation": "Like all echinoderms, sea cucumbers have bilateral larvae and radially symmetrical adults.",
+     "rubric": [
+      {
+       "text": "A bilaterally symmetrical, free-swimming planktonic larva (auricularia, then doliolaria/pentactula) that metamorphoses into a bottom-dwelling (benthic) adult with five-part radial symmetry",
+       "pts": 1
+      },
+      {
+       "text": "Why: the swimming larva disperses the species to new areas, while the adult is built for slow life on the sea floor (deposit/suspension feeding)",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Sea cucumbers start as bilaterally symmetrical larvae (auricularia, then doliolaria and pentactula) that drift and feed in the plankton. They then metamorphose and settle as benthic adults with pentaradial (five-part) symmetry. The planktonic larva spreads the species over long distances; the adult form suits a slow-moving life feeding on the bottom."
+    },
+    {
+     "id": "qB2c",
+     "num": "B-2c",
+     "type": "mc",
+     "prompt": "Image 2: (T/F) This organism is an ocean dweller, and only dwells in the shallow part of the ocean.",
+     "points": 1,
+     "topic": "h",
+     "answerSource": "claude",
+     "confidence": "high",
+     "figures": [
+      {
+       "src": 1,
+       "page": 2,
+       "imgs": [
+        "p2i2"
+       ]
+      }
+     ],
+     "explanation": "False. Sea cucumbers are marine, but they live from the shallow intertidal zone all the way to the deepest trenches; they are among the most abundant animals on the deep-sea floor.",
+     "choices": [
+      "True",
+      "False"
+     ],
+     "answer": 1
+    },
+    {
+     "id": "qB2d",
+     "num": "B-2d",
+     "type": "free",
+     "prompt": "Image 2: Describe the defense adaptations of this organism. Is it able to regenerate body parts? Explain briefly.",
+     "points": 3,
+     "topic": "h",
+     "answerSource": "claude",
+     "confidence": "high",
+     "figures": [
+      {
+       "src": 1,
+       "page": 2,
+       "imgs": [
+        "p2i2"
+       ]
+      }
+     ],
+     "explanation": "Evisceration only works as a defense because sea cucumbers can regenerate the lost organs.",
+     "rubric": [
+      {
+       "text": "Defense 1, e.g. expels sticky Cuvierian tubules or eviscerates (ejects internal organs) to distract/entangle predators",
+       "pts": 1
+      },
+      {
+       "text": "Defense 2, e.g. toxic chemicals in the skin (holothurin/saponins), leathery/spiky skin and camouflage, or changing body stiffness (catch connective tissue) to wedge into crevices",
+       "pts": 1
+      },
+      {
+       "text": "Yes, it can regenerate: organs lost by evisceration (gut, respiratory trees) regrow within weeks",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Sea cucumbers defend themselves by expelling sticky Cuvierian tubules or eviscerating (shooting out their internal organs) to entangle or distract predators, by having toxic saponins (holothurin) in their body wall, and by tough, spiky, camouflaged skin whose stiffness they can change to wedge into crevices. Yes, they regenerate: the organs they expel grow back in a few weeks."
+    },
+    {
+     "id": "qB3a",
+     "num": "B-3a",
+     "type": "short",
+     "prompt": "Image 3: What is the common name of this organism?",
+     "points": 1,
+     "topic": "h",
+     "answerSource": "claude",
+     "confidence": "low",
+     "figures": [
+      {
+       "src": 1,
+       "page": 3,
+       "imgs": [
+        "p3i1"
+       ]
+      }
+     ],
+     "explanation": "A pale, heavy-bodied reef fish covered in round black spots with a few larger dark blotches, a large rounded tail and fins, and a small head is a grouper. The pattern best fits the panther (humpback) grouper, Cromileptes altivelis, but the photo does not settle the species (highfin grouper is similar).",
+     "accept": [
+      "panther grouper",
+      "humpback grouper",
+      "barramundi cod",
+      "grouper",
+      "highfin grouper",
+      "Cromileptes altivelis"
+     ]
+    },
+    {
+     "id": "qB3b",
+     "num": "B-3b",
+     "type": "free",
+     "prompt": "Image 3: Describe this organism's development/reproduction process.",
+     "points": 2,
+     "topic": "h",
+     "answerSource": "claude",
+     "confidence": "medium",
+     "figures": [
+      {
+       "src": 1,
+       "page": 3,
+       "imgs": [
+        "p3i1"
+       ]
+      }
+     ],
+     "explanation": "Sex change and aggregation spawning are typical of groupers, which makes them very vulnerable to overfishing.",
+     "rubric": [
+      {
+       "text": "Protogynous hermaphrodite: matures first as a female and may later change into a male",
+       "pts": 1
+      },
+      {
+       "text": "Spawns (often in aggregations) releasing eggs and sperm into the water; pelagic eggs and planktonic larvae later settle on the reef as juveniles",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Groupers are protogynous hermaphrodites: they mature as females and some change into males later in life. They spawn by releasing eggs and sperm into the water column, often in seasonal aggregations; the fertilized eggs and larvae drift in the plankton before settling on the reef as juveniles."
+    },
+    {
+     "id": "qB3c",
+     "num": "B-3c",
+     "type": "free",
+     "prompt": "Image 3: In what conditions do these organisms prefer to live in?",
+     "points": 2,
+     "topic": "h",
+     "answerSource": "claude",
+     "confidence": "medium",
+     "figures": [
+      {
+       "src": 1,
+       "page": 3,
+       "imgs": [
+        "p3i1"
+       ]
+      }
+     ],
+     "explanation": "Groupers are ambush predators that depend on reef structure for shelter.",
+     "rubric": [
+      {
+       "text": "Coral reefs and lagoons with clear water and plenty of shelter (caves, crevices, ledges)",
+       "pts": 1
+      },
+      {
+       "text": "Warm tropical water (Indo-West Pacific), roughly 1-40 m deep",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "They live on coral reefs and in lagoons with clear, warm tropical water, usually from a few meters to about 40 m deep, and stay near caves, crevices and ledges where they can shelter and ambush prey."
+    },
+    {
+     "id": "qB3d",
+     "num": "B-3d",
+     "type": "mc",
+     "prompt": "Image 3: (T/F) This organism is extremely rare in nature and high priced in the international ornamental market.",
+     "points": 1,
+     "topic": "h",
+     "answerSource": "claude",
+     "confidence": "low",
+     "figures": [
+      {
+       "src": 1,
+       "page": 3,
+       "imgs": [
+        "p3i1"
+       ]
+      }
+     ],
+     "explanation": "Most likely False: the panther grouper is popular in the aquarium trade and valuable in the live reef food fish trade, and it has declined from overfishing, but it is widespread across the Indo-West Pacific rather than extremely rare. The intended answer is uncertain.",
+     "choices": [
+      "True",
+      "False"
+     ],
+     "answer": 1
+    },
+    {
+     "id": "qB4a",
+     "num": "B-4a",
+     "type": "short",
+     "prompt": "Image 4: What is the common name of this organism?",
+     "points": 1,
+     "topic": "h",
+     "answerSource": "claude",
+     "confidence": "high",
+     "figures": [
+      {
+       "src": 1,
+       "page": 3,
+       "imgs": [
+        "p3i2"
+       ]
+      }
+     ],
+     "explanation": "A flat, purple, lace-like fan of branches fused into a mesh, attached at a single stalk, is a sea fan (a gorgonian soft coral), likely the common/Venus sea fan Gorgonia ventalina.",
+     "accept": [
+      "sea fan",
+      "common sea fan",
+      "Venus sea fan",
+      "purple sea fan",
+      "gorgonian",
+      "Gorgonia ventalina"
+     ]
+    },
+    {
+     "id": "qB4b",
+     "num": "B-4b",
+     "type": "free",
+     "prompt": "Image 4: Describe the components of the skeleton of this organism. How does the fan-like shape of this organism aid feeding habits?",
+     "points": 4,
+     "topic": "h",
+     "answerSource": "claude",
+     "confidence": "high",
+     "figures": [
+      {
+       "src": 1,
+       "page": 3,
+       "imgs": [
+        "p3i2"
+       ]
+      }
+     ],
+     "explanation": "The flexible gorgonin lets the fan bend with surge instead of breaking, and its orientation maximizes the food carried past the polyps.",
+     "rubric": [
+      {
+       "text": "Flexible central axis made of gorgonin (a horny protein)",
+       "pts": 1
+      },
+      {
+       "text": "Tiny calcium carbonate sclerites (spicules) embedded in the living tissue around the axis",
+       "pts": 1
+      },
+      {
+       "text": "The flat fan grows perpendicular (crosswise) to the prevailing current",
+       "pts": 1
+      },
+      {
+       "text": "So water flows through the mesh and the many polyps can catch as much plankton/suspended food as possible (passive filter feeding)",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "A sea fan's skeleton has a flexible inner axis made of the protein gorgonin, surrounded by tissue packed with small calcium carbonate sclerites (spicules). The colony grows as a flat net oriented across the prevailing current, so water strains through the mesh and its thousands of polyps can capture plankton and particles from the flowing water."
+    },
+    {
+     "id": "qB4c",
+     "num": "B-4c",
+     "type": "free",
+     "prompt": "Image 4: Where do these organisms indicate unstable coral reefs? What type of conditions do these organisms prefer?",
+     "points": 2,
+     "topic": "h",
+     "answerSource": "claude",
+     "confidence": "low",
+     "figures": [
+      {
+       "src": 1,
+       "page": 3,
+       "imgs": [
+        "p3i2"
+       ]
+      }
+     ],
+     "explanation": "The first part of the question is ambiguous; it most likely refers to gorgonians increasing as reef-building corals decline.",
+     "rubric": [
+      {
+       "text": "Sea fans/gorgonians become dominant where stony (reef-building) corals have declined or been disturbed, so a fan-dominated reef signals degradation/instability",
+       "pts": 1
+      },
+      {
+       "text": "Prefer shallow, clear, well-lit water with strong, steady currents (surge) and hard substrate to attach to",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Where stony corals have been killed off (by storms, bleaching or disease), gorgonians such as sea fans often take over the space, so reefs dominated by sea fans indicate disturbed or unstable reef communities. Sea fans prefer shallow, clear water with strong, steady currents and a hard bottom to attach to."
+    },
+    {
+     "id": "qB5a",
+     "num": "B-5a",
+     "type": "short",
+     "prompt": "Image 5: What is the common name of this organism?",
+     "points": 1,
+     "topic": "h",
+     "answerSource": "claude",
+     "confidence": "medium",
+     "figures": [
+      {
+       "src": 1,
+       "page": 4,
+       "imgs": [
+        "p4i1"
+       ]
+      }
+     ],
+     "explanation": "The big, fleshy lips identify a sweetlips (family Haemulidae, grunts); the dense dark spots over a yellowish head fit the harlequin (many-spotted) sweetlips, Plectorhinchus chaetodonoides.",
+     "accept": [
+      "harlequin sweetlips",
+      "sweetlips",
+      "many-spotted sweetlips",
+      "clown sweetlips",
+      "Plectorhinchus chaetodonoides"
+     ]
+    },
+    {
+     "id": "qB5b",
+     "num": "B-5b",
+     "type": "free",
+     "prompt": "Image 5: Briefly explain this organism's defining characteristics. Where do these organisms usually cluster?",
+     "points": 2,
+     "topic": "h",
+     "answerSource": "claude",
+     "confidence": "medium",
+     "figures": [
+      {
+       "src": 1,
+       "page": 4,
+       "imgs": [
+        "p4i1"
+       ]
+      }
+     ],
+     "explanation": "Sweetlips are nocturnal grunts, so daytime divers usually find them sheltering in groups.",
+     "rubric": [
+      {
+       "text": "Thick, fleshy, rubbery lips (and a spotted or striped pattern that changes as it grows)",
+       "pts": 1
+      },
+      {
+       "text": "By day they rest in groups under ledges, overhangs or in caves on the reef, coming out at night to feed",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Sweetlips are known for their large, fleshy lips and for patterns that change completely from juvenile to adult. During the day they hover in small groups in sheltered spots under ledges, overhangs and in caves, and they feed at night on bottom invertebrates."
+    },
+    {
+     "id": "qB5c",
+     "num": "B-5c",
+     "type": "mc",
+     "prompt": "Image 5: (T/F) It is possible that one can find a spotted and banded version of this organism because this organism's colouring and patterning changes throughout their lives.",
+     "points": 2,
+     "topic": "h",
+     "answerSource": "claude",
+     "confidence": "medium",
+     "figures": [
+      {
+       "src": 1,
+       "page": 4,
+       "imgs": [
+        "p4i1"
+       ]
+      }
+     ],
+     "explanation": "True. Sweetlips change pattern dramatically with age: juveniles have large blotches or bands (and swim in a wriggling, flatworm-like way), while adults are covered in many small spots (or stripes in other species).",
+     "choices": [
+      "True",
+      "False"
+     ],
+     "answer": 0
+    },
+    {
+     "id": "qB6a",
+     "num": "B-6a",
+     "type": "short",
+     "prompt": "Image 6: What organism is shown in the picture?",
+     "points": 1,
+     "topic": "h",
+     "answerSource": "claude",
+     "confidence": "low",
+     "figures": [
+      {
+       "src": 1,
+       "page": 4,
+       "imgs": [
+        "p4i2"
+       ]
+      }
+     ],
+     "explanation": "The picture shows bright green leafy algae growing between a stony coral (left) and a sponge (right); the follow-up questions about contact with the reef and herbivores point to macroalgae.",
+     "accept": [
+      "macroalgae",
+      "algae",
+      "green algae",
+      "seaweed",
+      "green macroalgae",
+      "fleshy algae"
+     ]
+    },
+    {
+     "id": "qB6b",
+     "num": "B-6b",
+     "type": "free",
+     "prompt": "Image 6: What happens when this organism comes in contact with a reef (coral)?",
+     "points": 2,
+     "topic": "g",
+     "answerSource": "claude",
+     "confidence": "medium",
+     "figures": [
+      {
+       "src": 1,
+       "page": 4,
+       "imgs": [
+        "p4i2"
+       ]
+      }
+     ],
+     "explanation": "Coral-algae competition is a key reason herbivores such as parrotfish and urchins are vital for reef health.",
+     "rubric": [
+      {
+       "text": "Algae compete with coral: they overgrow, shade or abrade coral and can release allelopathic chemicals or harbor microbes that damage it",
+       "pts": 1
+      },
+      {
+       "text": "Result: coral tissue bleaches and dies, coral larvae can't settle, and the reef can shift to an algae-dominated state",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Macroalgae touching coral compete for space and light: they overgrow and shade the coral, rub against it, and some release toxic chemicals or encourage harmful microbes. The coral tissue in contact bleaches or dies, coral larvae cannot settle on algae-covered surfaces, and with too few herbivores a reef can shift from coral to algae dominance."
+    },
+    {
+     "id": "qB6c",
+     "num": "B-6c",
+     "type": "mc",
+     "prompt": "Image 6: (T/F) In high abundances these organisms provide food for a variety of herbivores.",
+     "points": 1,
+     "topic": "h",
+     "answerSource": "claude",
+     "confidence": "low",
+     "figures": [
+      {
+       "src": 1,
+       "page": 4,
+       "imgs": [
+        "p4i2"
+       ]
+      }
+     ],
+     "explanation": "True: macroalgae are grazed by parrotfish, surgeonfish, rabbitfish and sea urchins. (If the intended organism or reading differs, so might the answer: very dense, tough or chemically defended algae can become unpalatable.)",
+     "choices": [
+      "True",
+      "False"
+     ],
+     "answer": 0
     }
    ]
   },

@@ -6,24 +6,8 @@
  "division": "C",
  "timeLimit": null,
  "officialKey": true,
- "notes": "This file is only the answer key, without the original questions or photos. Most question wording was rebuilt from the key's answers, so it won't match the original test exactly; the answers are the key's. Items whose questions couldn't be worked out, the photo IDs and the salinometer part are left out.",
+ "notes": "Uses the original question packet and color image packet, with answers from the official key. The key numbers Part 1 #3-8 in a different order from the packet; the answers here are matched to the packet's questions. Part 1's printed point values add up to 40, not the 42 in its header. The hands-on salinometer part is left out.",
  "skipped": [
-  {
-   "num": "I-7, I-8",
-   "reason": "answer key only; the estuary-type descriptions these answers belong to can't be reconstructed"
-  },
-  {
-   "num": "I-34, I-35, I-38",
-   "reason": "answer key only; these answers depend on a missing passage about estuary habitats"
-  },
-  {
-   "num": "II-1 to II-24",
-   "reason": "organism photo IDs (name and range); the photos aren't in the file"
-  },
-  {
-   "num": "II-27 to II-30",
-   "reason": "letter answers to a question that isn't in the file"
-  },
   {
    "num": "IV",
    "reason": "hands-on salinometer test (14 pts)"
@@ -32,26 +16,25 @@
  "sections": [
   {
    "title": "Part 1: Marine and Estuary Ecology",
-   "context": "This file is an answer key only, so the question wording below was rebuilt from the key's answers.",
    "questions": [
     {
-     "id": "qi1",
+     "id": "q1-1",
      "num": "I-1",
      "type": "short",
-     "prompt": "Nonliving factors in an ecosystem, such as temperature, salinity and sunlight, are called ______ factors.",
+     "prompt": "________ factors are the non-living parts of an ecosystem.",
      "points": 1,
      "topic": "a",
      "answerSource": "key",
      "accept": [
       "abiotic"
      ],
-     "explanation": "Abiotic factors are the physical and chemical (nonliving) parts of an environment."
+     "explanation": "Abiotic factors are the physical and chemical (nonliving) parts of an environment, such as temperature, salinity and light."
     },
     {
-     "id": "qi2",
+     "id": "q1-2",
      "num": "I-2",
      "type": "short",
-     "prompt": "Living factors in an ecosystem, such as predators, prey and competitors, are called ______ factors.",
+     "prompt": "________ factors are the living parts of an ecosystem.",
      "points": 1,
      "topic": "a",
      "answerSource": "key",
@@ -61,25 +44,62 @@
      "explanation": "Biotic factors are the living organisms in an ecosystem and how they interact."
     },
     {
-     "id": "qi3",
+     "id": "q1-3",
      "num": "I-3",
      "type": "short",
-     "prompt": "What type of estuary forms where a strong river flow pushes out over denser seawater, which intrudes along the bottom as a wedge with very little mixing?",
+     "prompt": "What type of plankton are plant-like?",
+     "points": 1,
+     "topic": "e",
+     "answerSource": "key",
+     "accept": [
+      "phytoplankton"
+     ],
+     "explanation": "Phytoplankton are plant-like, photosynthetic plankton (diatoms, dinoflagellates and others). The key lists this answer as #5 because its numbering is shifted from the question packet's."
+    },
+    {
+     "id": "q1-4",
+     "num": "I-4",
+     "type": "short",
+     "prompt": "What type of plankton are animals?",
+     "points": 1,
+     "topic": "e",
+     "answerSource": "key",
+     "accept": [
+      "zooplankton"
+     ],
+     "explanation": "Zooplankton (copepods, krill, larvae) are the animal plankton that graze on phytoplankton. The key lists this answer as #6 because its numbering is shifted from the question packet's."
+    },
+    {
+     "id": "q1-5",
+     "num": "I-5",
+     "type": "short",
+     "prompt": "Identify the estuary type shown in diagram 5.",
      "points": 1,
      "topic": "a",
      "answerSource": "key",
      "accept": [
       "salt wedge",
       "salt wedge estuary",
-      "salt-wedge"
+      "salt-wedge",
+      "highly stratified"
      ],
-     "explanation": "In a salt-wedge estuary, river outflow dominates the weak tides, so fresh water flows out on top and a wedge of salt water lies along the bottom."
+     "explanation": "Fresh river water flows out over the top while dense seawater pushes in along the bottom as a sharp wedge, with little mixing. The key lists this answer as #3 (its numbering is shifted).",
+     "context": "Identify the estuary types shown in the diagrams (fresh water flows in from the right, salt water from the left).",
+     "figures": [
+      {
+       "src": 1,
+       "page": 2,
+       "imgs": [
+        "p2i1"
+       ]
+      }
+     ]
     },
     {
-     "id": "qi4",
-     "num": "I-4",
+     "id": "q1-6",
+     "num": "I-6",
      "type": "short",
-     "prompt": "What type of estuary is a deep, U-shaped valley carved by a glacier and flooded by the sea, often with a shallow sill at its mouth?",
+     "prompt": "Identify the estuary type shown in diagram 6.",
      "points": 1,
      "topic": "a",
      "answerSource": "key",
@@ -88,80 +108,152 @@
       "fjord estuary",
       "fiord"
      ],
-     "explanation": "Fjords are glacially carved valleys flooded by the sea; the sill at the mouth restricts exchange with the ocean."
+     "explanation": "The deep, U-shaped basin with a shallow sill at the mouth is a glacially carved fjord. The key lists this answer as #4 (its numbering is shifted).",
+     "context": "Identify the estuary types shown in the diagrams (fresh water flows in from the right, salt water from the left).",
+     "figures": [
+      {
+       "src": 1,
+       "page": 2,
+       "imgs": [
+        "p2i2"
+       ]
+      }
+     ]
     },
     {
-     "id": "qi5",
-     "num": "I-5",
+     "id": "q1-7",
+     "num": "I-7",
      "type": "short",
-     "prompt": "Microscopic, drifting, photosynthetic organisms that form the base of most marine food webs are called ______.",
+     "prompt": "Identify the estuary type shown in diagram 7.",
      "points": 1,
-     "topic": "e",
+     "topic": "a",
      "answerSource": "key",
      "accept": [
-      "phytoplankton"
+      "slightly stratified",
+      "partially mixed",
+      "slightly stratified estuary",
+      "partially mixed estuary",
+      "moderately stratified"
      ],
-     "explanation": "Phytoplankton are plant-like plankton (diatoms, dinoflagellates and others) that carry out much of the ocean's primary production."
+     "explanation": "Fresh water stays mostly on top, but tidal mixing carries salt upward across a sloping boundary, so the layers are only partly separated.",
+     "context": "Identify the estuary types shown in the diagrams (fresh water flows in from the right, salt water from the left).",
+     "figures": [
+      {
+       "src": 1,
+       "page": 2,
+       "imgs": [
+        "p2i3"
+       ]
+      }
+     ]
     },
     {
-     "id": "qi6",
-     "num": "I-6",
+     "id": "q1-8",
+     "num": "I-8",
      "type": "short",
-     "prompt": "Small drifting animals and animal-like organisms that feed on phytoplankton are called ______.",
+     "prompt": "Identify the estuary type shown in diagram 8.",
      "points": 1,
-     "topic": "e",
+     "topic": "a",
      "answerSource": "key",
      "accept": [
-      "zooplankton"
+      "well mixed",
+      "vertically mixed",
+      "well-mixed",
+      "well mixed estuary",
+      "vertically mixed estuary",
+      "vertically stratified"
      ],
-     "explanation": "Zooplankton (copepods, krill, larvae) are the primary consumers that graze on phytoplankton."
+     "explanation": "The salinity lines run straight up and down: strong tides mix the water from top to bottom, so salinity changes only from the mouth to the head. (The key's wording is \"vertically stratified or well mixed\"; the usual term is vertically mixed.)",
+     "context": "Identify the estuary types shown in the diagrams (fresh water flows in from the right, salt water from the left).",
+     "figures": [
+      {
+       "src": 1,
+       "page": 2,
+       "imgs": [
+        "p2i4"
+       ]
+      }
+     ]
     },
     {
-     "id": "qi9",
+     "id": "q1-9",
      "num": "I-9",
      "type": "short",
-     "prompt": "The open-ocean pelagic zone beyond the edge of the continental shelf is the ______ zone.",
+     "prompt": "Provide the label: 9. ____ zone (the open water above the deep ocean, beyond the continental shelf)",
      "points": 1,
      "topic": "a",
      "answerSource": "key",
      "accept": [
       "oceanic"
      ],
-     "explanation": "The oceanic zone is the open water beyond the continental shelf."
+     "explanation": "The oceanic zone is the open water beyond the edge of the continental shelf.",
+     "context": "Provide the labels for the ocean zone diagram (depth markers at 200 m, 4,000 m and 10,000 m).",
+     "figures": [
+      {
+       "src": 1,
+       "page": 3,
+       "imgs": [
+        "p3i1"
+       ]
+      }
+     ]
     },
     {
-     "id": "qi10",
+     "id": "q1-10",
      "num": "I-10",
      "type": "short",
-     "prompt": "The sunlit upper layer of the ocean where there is enough light for photosynthesis is the ______ zone.",
+     "prompt": "Provide the label: 10. ____ zone (the surface layer, 0-200 m)",
      "points": 1,
      "topic": "a",
      "answerSource": "key",
      "accept": [
       "photic",
       "euphotic",
-      "sunlight"
+      "sunlight",
+      "epipelagic"
      ],
-     "explanation": "The photic (euphotic) zone extends to about 200 m at most, where light is enough for photosynthesis."
+     "explanation": "The top ~200 m receives enough light for photosynthesis: the photic (euphotic) zone.",
+     "context": "Provide the labels for the ocean zone diagram (depth markers at 200 m, 4,000 m and 10,000 m).",
+     "figures": [
+      {
+       "src": 1,
+       "page": 3,
+       "imgs": [
+        "p3i1"
+       ]
+      }
+     ]
     },
     {
-     "id": "qi11",
+     "id": "q1-11",
      "num": "I-11",
      "type": "short",
-     "prompt": "The deep layer of the ocean that receives no sunlight is the ______ zone.",
+     "prompt": "Provide the label: 11. ____ zone (200 m to 4,000 m)",
      "points": 1,
      "topic": "a",
      "answerSource": "key",
      "accept": [
-      "aphotic"
+      "aphotic",
+      "bathyal",
+      "bathypelagic"
      ],
-     "explanation": "Below the photic zone, the aphotic zone is permanently dark."
+     "explanation": "Below about 200 m there is too little light for photosynthesis; the key calls this layer the aphotic zone (by depth it is also called bathyal).",
+     "context": "Provide the labels for the ocean zone diagram (depth markers at 200 m, 4,000 m and 10,000 m).",
+     "figures": [
+      {
+       "src": 1,
+       "page": 3,
+       "imgs": [
+        "p3i1"
+       ]
+      }
+     ]
     },
     {
-     "id": "qi12",
+     "id": "q1-12",
      "num": "I-12",
      "type": "short",
-     "prompt": "The zone of the deep-ocean floor (abyssal plains, roughly 4,000-6,000 m) is the ______ zone.",
+     "prompt": "Provide the label: 12. ____ zone (below 4,000 m)",
      "points": 1,
      "topic": "a",
      "answerSource": "key",
@@ -170,13 +262,23 @@
       "abyssopelagic",
       "abyss"
      ],
-     "explanation": "The abyssal zone covers the deep, cold, dark ocean floor."
+     "explanation": "Below about 4,000 m lies the cold, dark abyssal zone.",
+     "context": "Provide the labels for the ocean zone diagram (depth markers at 200 m, 4,000 m and 10,000 m).",
+     "figures": [
+      {
+       "src": 1,
+       "page": 3,
+       "imgs": [
+        "p3i1"
+       ]
+      }
+     ]
     },
     {
-     "id": "qi13",
+     "id": "q1-13",
      "num": "I-13",
      "type": "short",
-     "prompt": "The shallow water over the continental shelf, from the low-tide line to the shelf edge, is the ______ zone.",
+     "prompt": "Provide the label: 13. ____ zone (the water over the continental shelf)",
      "points": 1,
      "topic": "a",
      "answerSource": "key",
@@ -184,13 +286,23 @@
       "neritic",
       "nertic"
      ],
-     "explanation": "The neritic zone lies over the continental shelf and is rich in nutrients and life."
+     "explanation": "The neritic zone is the shallow, nutrient-rich water over the continental shelf.",
+     "context": "Provide the labels for the ocean zone diagram (depth markers at 200 m, 4,000 m and 10,000 m).",
+     "figures": [
+      {
+       "src": 1,
+       "page": 3,
+       "imgs": [
+        "p3i1"
+       ]
+      }
+     ]
     },
     {
-     "id": "qi14",
+     "id": "q1-14",
      "num": "I-14",
      "type": "short",
-     "prompt": "The shoreline area that is covered by water at high tide and exposed at low tide is the ______ zone.",
+     "prompt": "Provide the label: 14. ____ zone (the shoreline)",
      "points": 1,
      "topic": "a",
      "answerSource": "key",
@@ -198,39 +310,69 @@
       "intertidal",
       "littoral"
      ],
-     "explanation": "The intertidal (littoral) zone lies between the high and low tide lines."
+     "explanation": "The intertidal (littoral) zone is the shore between high and low tide.",
+     "context": "Provide the labels for the ocean zone diagram (depth markers at 200 m, 4,000 m and 10,000 m).",
+     "figures": [
+      {
+       "src": 1,
+       "page": 3,
+       "imgs": [
+        "p3i1"
+       ]
+      }
+     ]
     },
     {
-     "id": "qi15",
+     "id": "q1-15",
      "num": "I-15",
      "type": "short",
-     "prompt": "The open-water column (as opposed to the sea floor) is called the ______ zone.",
+     "prompt": "Provide the label: 15. ____ realm (the whole water column)",
      "points": 1,
      "topic": "a",
      "answerSource": "key",
      "accept": [
       "pelagic"
      ],
-     "explanation": "Pelagic refers to the water column, where organisms swim or drift."
+     "explanation": "The pelagic realm is the water column itself, where organisms swim or drift.",
+     "context": "Provide the labels for the ocean zone diagram (depth markers at 200 m, 4,000 m and 10,000 m).",
+     "figures": [
+      {
+       "src": 1,
+       "page": 3,
+       "imgs": [
+        "p3i1"
+       ]
+      }
+     ]
     },
     {
-     "id": "qi16",
+     "id": "q1-16",
      "num": "I-16",
      "type": "short",
-     "prompt": "The bottom of a body of water, including its sediments, is called the ______ zone.",
+     "prompt": "Provide the label: 16. ____ realm (the sea floor)",
      "points": 1,
      "topic": "a",
      "answerSource": "key",
      "accept": [
       "benthic"
      ],
-     "explanation": "The benthic zone is the sea floor and the organisms that live on or in it."
+     "explanation": "The benthic realm is the sea floor and the organisms that live on or in it.",
+     "context": "Provide the labels for the ocean zone diagram (depth markers at 200 m, 4,000 m and 10,000 m).",
+     "figures": [
+      {
+       "src": 1,
+       "page": 3,
+       "imgs": [
+        "p3i1"
+       ]
+      }
+     ]
     },
     {
-     "id": "qi17",
+     "id": "q1-17",
      "num": "I-17",
      "type": "short",
-     "prompt": "The form of nitrogen that makes up 78% of the atmosphere and is converted by nitrogen-fixing bacteria:",
+     "prompt": "Point 17 (top of the cycle, between denitrification and nitrogen fixation)",
      "points": 1,
      "topic": "b",
      "answerSource": "key",
@@ -239,14 +381,23 @@
       "N2",
       "nitrogen gas"
      ],
-     "explanation": "Atmospheric nitrogen is N₂ gas, which most organisms cannot use until it is fixed.",
-     "context": "Nitrogen cycle: give the chemical formula of each form of nitrogen."
+     "explanation": "Denitrification returns nitrogen to the atmosphere as N₂ gas, and nitrogen fixation takes it back out.",
+     "context": "Provide the chemical formula for the compound or ion found at each point of the nitrogen cycle.",
+     "figures": [
+      {
+       "src": 1,
+       "page": 3,
+       "imgs": [
+        "p3i2"
+       ]
+      }
+     ]
     },
     {
-     "id": "qi18",
+     "id": "q1-18",
      "num": "I-18",
      "type": "short",
-     "prompt": "The form produced by nitrogen fixation and ammonification (as the ion in water):",
+     "prompt": "Point 18 (produced by nitrogen fixation and decomposition)",
      "points": 1,
      "topic": "b",
      "answerSource": "key",
@@ -254,17 +405,25 @@
       "NH₄⁺",
       "NH4+",
       "ammonium",
-      "NH3",
-      "ammonia"
+      "NH4"
      ],
-     "explanation": "Fixation and decomposition produce ammonia, which exists in water mostly as the ammonium ion, NH₄⁺.",
-     "context": "Nitrogen cycle: give the chemical formula of each form of nitrogen."
+     "explanation": "Fixation and decomposition produce ammonia, present in water mostly as the ammonium ion, NH₄⁺.",
+     "context": "Provide the chemical formula for the compound or ion found at each point of the nitrogen cycle.",
+     "figures": [
+      {
+       "src": 1,
+       "page": 3,
+       "imgs": [
+        "p3i2"
+       ]
+      }
+     ]
     },
     {
-     "id": "qi19",
+     "id": "q1-19",
      "num": "I-19",
      "type": "short",
-     "prompt": "The intermediate produced in the first step of nitrification by Nitrosomonas bacteria:",
+     "prompt": "Point 19 (after the first nitrification step)",
      "points": 1,
      "topic": "b",
      "answerSource": "key",
@@ -274,14 +433,23 @@
       "nitrite",
       "NO2"
      ],
-     "explanation": "Nitrosomonas oxidize ammonium to nitrite, NO₂⁻.",
-     "context": "Nitrogen cycle: give the chemical formula of each form of nitrogen."
+     "explanation": "The first nitrification step (Nitrosomonas) oxidizes ammonium to nitrite, NO₂⁻.",
+     "context": "Provide the chemical formula for the compound or ion found at each point of the nitrogen cycle.",
+     "figures": [
+      {
+       "src": 1,
+       "page": 3,
+       "imgs": [
+        "p3i2"
+       ]
+      }
+     ]
     },
     {
-     "id": "qi20",
+     "id": "q1-20",
      "num": "I-20",
      "type": "short",
-     "prompt": "The form produced in the second step of nitrification by Nitrobacter, and the main form taken up by plants:",
+     "prompt": "Point 20 (after the second nitrification step; taken up by producers)",
      "points": 1,
      "topic": "b",
      "answerSource": "key",
@@ -291,57 +459,98 @@
       "nitrate",
       "NO3"
      ],
-     "explanation": "Nitrobacter oxidize nitrite to nitrate, NO₃⁻, which plants absorb.",
-     "context": "Nitrogen cycle: give the chemical formula of each form of nitrogen."
+     "explanation": "The second nitrification step (Nitrobacter) oxidizes nitrite to nitrate, NO₃⁻, which producers take up.",
+     "context": "Provide the chemical formula for the compound or ion found at each point of the nitrogen cycle.",
+     "figures": [
+      {
+       "src": 1,
+       "page": 3,
+       "imgs": [
+        "p3i2"
+       ]
+      }
+     ]
     },
     {
-     "id": "qi21",
+     "id": "q1-21",
      "num": "I-21",
      "type": "short",
-     "prompt": "An organism that makes its own food by photosynthesis, at the first trophic level, is a ______.",
+     "prompt": "What food web role is filled by phytoplankton?",
      "points": 1,
      "topic": "e",
      "answerSource": "key",
      "accept": [
       "producer",
-      "autotroph",
-      "primary producer"
+      "primary producer",
+      "autotroph"
      ],
-     "explanation": "Producers (autotrophs) capture energy from sunlight and form the base of the food chain."
+     "explanation": "Phytoplankton photosynthesize, so they are the producers at the base of the food web.",
+     "context": "Use the food web (Antarctic: diatoms and other phytoplankton, krill, copepods, amphipods, small fishes and squids, large fishes, petrel, skua, Adélie penguin, emperor penguin, Weddell seal, crabeater seal, leopard seal, baleen whales, killer whale) to answer the following questions.",
+     "figures": [
+      {
+       "src": 1,
+       "page": 4,
+       "imgs": [
+        "p4i1"
+       ]
+      }
+     ]
     },
     {
-     "id": "qi22",
+     "id": "q1-22",
      "num": "I-22",
      "type": "short",
-     "prompt": "An organism that eats producers is a ______.",
+     "prompt": "What food web role is filled krill and copepods?",
      "points": 1,
      "topic": "e",
      "answerSource": "key",
      "accept": [
       "primary consumer",
-      "herbivore"
+      "herbivore",
+      "primary consumers"
      ],
-     "explanation": "Primary consumers (herbivores) are at the second trophic level."
+     "explanation": "Krill and copepods eat phytoplankton, making them primary consumers.",
+     "context": "Use the food web (Antarctic: diatoms and other phytoplankton, krill, copepods, amphipods, small fishes and squids, large fishes, petrel, skua, Adélie penguin, emperor penguin, Weddell seal, crabeater seal, leopard seal, baleen whales, killer whale) to answer the following questions.",
+     "figures": [
+      {
+       "src": 1,
+       "page": 4,
+       "imgs": [
+        "p4i1"
+       ]
+      }
+     ]
     },
     {
-     "id": "qi23",
+     "id": "q1-23",
      "num": "I-23",
      "type": "short",
-     "prompt": "An organism that eats primary consumers is a ______.",
+     "prompt": "What food web role is filled by baleen whales, petrels, amphipods, and adelie penguins?",
      "points": 1,
      "topic": "e",
      "answerSource": "key",
      "accept": [
       "secondary consumer",
+      "secondary consumers",
       "carnivore"
      ],
-     "explanation": "Secondary consumers are at the third trophic level."
+     "explanation": "All of these eat krill or copepods (primary consumers), so they are secondary consumers.",
+     "context": "Use the food web (Antarctic: diatoms and other phytoplankton, krill, copepods, amphipods, small fishes and squids, large fishes, petrel, skua, Adélie penguin, emperor penguin, Weddell seal, crabeater seal, leopard seal, baleen whales, killer whale) to answer the following questions.",
+     "figures": [
+      {
+       "src": 1,
+       "page": 4,
+       "imgs": [
+        "p4i1"
+       ]
+      }
+     ]
     },
     {
-     "id": "qi24",
+     "id": "q1-24",
      "num": "I-24",
      "type": "short",
-     "prompt": "On average, about what percent of the energy at one trophic level is passed on to the next?",
+     "prompt": "What percentage of energy is transferred from one trophic level to the next?",
      "points": 1,
      "topic": "e",
      "answerSource": "key",
@@ -353,10 +562,10 @@
      "explanation": "The 10% rule: about 90% of energy is lost as heat, movement and waste at each step."
     },
     {
-     "id": "qi25",
+     "id": "q1-25",
      "num": "I-25",
      "type": "short",
-     "prompt": "What units are used for a pyramid of biomass?",
+     "prompt": "Give the units used to describe the biomass of a trophic level.",
      "points": 1,
      "topic": "e",
      "answerSource": "key",
@@ -367,13 +576,13 @@
       "kg/m²",
       "kg/m2"
      ],
-     "explanation": "A biomass pyramid shows the mass of living material per area at each level, in g/m² (or g/m³ in water)."
+     "explanation": "Biomass is the mass of living material per unit area, such as g/m²."
     },
     {
-     "id": "qi26",
+     "id": "q1-26",
      "num": "I-26",
      "type": "short",
-     "prompt": "What units are used for a pyramid of energy?",
+     "prompt": "Give the units used to describe the flow of energy through a trophic level.",
      "points": 1,
      "topic": "e",
      "answerSource": "key",
@@ -382,16 +591,17 @@
       "kcal/m2/day",
       "c/m²/day",
       "c/m2/day",
+      "cal/m²/day",
       "kilocalories per square meter per day",
       "kJ/m²/yr"
      ],
-     "explanation": "An energy pyramid shows energy flow per area per time, such as kcal/m²/day (the key wrote c/m²/day)."
+     "explanation": "Energy flow is energy per area per time, such as kcal/m²/day (the key writes c/m²/day)."
     },
     {
-     "id": "qi27",
+     "id": "q1-27",
      "num": "I-27",
      "type": "short",
-     "prompt": "What units are used to express productivity (for example net primary productivity) on a yearly basis?",
+     "prompt": "Give the units used to describe the productivity of a trophic level.",
      "points": 1,
      "topic": "e",
      "answerSource": "key",
@@ -402,14 +612,14 @@
       "g/m2/yr",
       "kilograms per square meter per year"
      ],
-     "explanation": "Productivity is a rate: biomass produced per area per year, such as kg/m²/yr."
+     "explanation": "Productivity is a rate of biomass production: mass per area per year, such as kg/m²/yr."
     },
     {
-     "id": "qi28",
+     "id": "q1-28",
      "num": "I-28",
      "type": "free",
-     "prompt": "Draw an energy pyramid that shows five trophic levels and includes the killer whale. (Antarctic food web organisms: diatoms/phytoplankton, krill, copepods, small fishes, large fishes, Adélie penguin, emperor penguin, crabeater seal, leopard seal, Weddell seal, killer whale.)",
-     "points": 3,
+     "prompt": "Draw an energy pyramid that shows five trophic levels and includes the killer whale. (0.5 for correct diagram, 0.5 for each correctly placed organism)",
+     "points": 3.0,
      "topic": "e",
      "answerSource": "key",
      "rubric": [
@@ -418,34 +628,44 @@
        "pts": 0.5
       },
       {
-       "text": "Level 5: killer whale",
+       "text": "5th level: killer whale",
        "pts": 0.5
       },
       {
-       "text": "Level 4: leopard seal or Weddell seal",
+       "text": "4th level: leopard seal or Weddell seal",
        "pts": 0.5
       },
       {
-       "text": "Level 3: Adélie penguin, emperor penguin, crabeater seal, small fishes or large fishes",
+       "text": "3rd level: Adélie penguin, small fishes, crabeater seal, emperor penguin or large fishes",
        "pts": 0.5
       },
       {
-       "text": "Level 2: krill or copepods",
+       "text": "2nd level: krill or copepods",
        "pts": 0.5
       },
       {
-       "text": "Level 1: diatoms or phytoplankton",
+       "text": "1st level: diatoms or phytoplankton",
        "pts": 0.5
       }
      ],
      "modelAnswer": "A five-level pyramid, widest at the bottom: phytoplankton (diatoms) → krill → Adélie penguin → leopard seal → killer whale.",
-     "explanation": "Energy decreases at each level, so the pyramid narrows upward, with the killer whale as the top predator on the fifth level. The original food web figure isn't in the file, so the organism list is reconstructed from the key."
+     "explanation": "Energy decreases at each level, so the pyramid narrows upward, with the killer whale as the top predator on the fifth level.",
+     "context": "Use the food web (Antarctic: diatoms and other phytoplankton, krill, copepods, amphipods, small fishes and squids, large fishes, petrel, skua, Adélie penguin, emperor penguin, Weddell seal, crabeater seal, leopard seal, baleen whales, killer whale) to answer the following questions.",
+     "figures": [
+      {
+       "src": 1,
+       "page": 4,
+       "imgs": [
+        "p4i1"
+       ]
+      }
+     ]
     },
     {
-     "id": "qi29",
+     "id": "q1-29",
      "num": "I-29",
      "type": "short",
-     "prompt": "The increasing concentration of a persistent toxin (such as mercury or DDT) in organisms at each higher trophic level is called ______.",
+     "prompt": "The tendency of toxic substance to increase in concentration at higher trophic levels is called ___.",
      "points": 1,
      "topic": "f",
      "answerSource": "key",
@@ -454,13 +674,13 @@
       "biomagnification",
       "bioamplification"
      ],
-     "explanation": "Biomagnification occurs because persistent, fat-soluble toxins are not broken down or excreted, so they pile up as predators eat many contaminated prey."
+     "explanation": "Persistent, fat-soluble toxins (mercury, DDT, PCBs) are not broken down or excreted, so they build up as predators eat many contaminated prey."
     },
     {
-     "id": "qi30",
+     "id": "q1-30",
      "num": "I-30",
      "type": "short",
-     "prompt": "Which North American estuary, where a large river from the Great Lakes meets the Atlantic, is often called the largest estuary in the world?",
+     "prompt": "What is the largest estuary in the world?",
      "points": 1,
      "topic": "a",
      "answerSource": "key",
@@ -469,12 +689,12 @@
       "St. Lawrence River",
       "Saint Lawrence",
       "Gulf of St. Lawrence",
-      "St. Lawernce"
+      "St. Lawrence estuary"
      ],
-     "explanation": "The St. Lawrence estuary is often described as the world's largest estuary."
+     "explanation": "The St. Lawrence estuary, where the Great Lakes drainage meets the Atlantic, is often called the world's largest estuary."
     },
     {
-     "id": "qi31",
+     "id": "q1-31",
      "num": "I-31",
      "type": "short",
      "prompt": "What is the largest estuary in the United States?",
@@ -488,26 +708,25 @@
      "explanation": "Chesapeake Bay, a drowned river valley fed by the Susquehanna and other rivers, is the largest U.S. estuary."
     },
     {
-     "id": "qi32",
+     "id": "q1-32",
      "num": "I-32",
      "type": "short",
-     "prompt": "Bar-built estuaries form behind what kind of coastal landforms?",
+     "prompt": "______ are strips of sandy islands that run parallel to a shore line.",
      "points": 1,
      "topic": "a",
      "answerSource": "key",
      "accept": [
       "barrier islands",
       "barrier island",
-      "sandbars",
       "barrier beaches"
      ],
-     "explanation": "Bar-built estuaries are shallow lagoons or sounds enclosed by barrier islands or sandbars built by waves and currents."
+     "explanation": "Barrier islands are long, narrow sand islands parallel to the coast; they enclose bar-built estuaries such as lagoons and sounds."
     },
     {
-     "id": "qi33",
+     "id": "q1-33",
      "num": "I-33",
      "type": "short",
-     "prompt": "The Albemarle-Pamlico Sound, a classic bar-built estuary behind the Outer Banks, is in which state?",
+     "prompt": "The Pamlico Sound is the largest lagoon along the North American East Coast. In which state is this body of water found?",
      "points": 1,
      "topic": "a",
      "answerSource": "key",
@@ -515,80 +734,1443 @@
       "North Carolina",
       "NC"
      ],
-     "explanation": "The Outer Banks barrier islands enclose the Albemarle-Pamlico Sound in North Carolina."
+     "explanation": "The Pamlico Sound lies behind the Outer Banks barrier islands of North Carolina."
     },
     {
-     "id": "qi36",
+     "id": "q1-34",
+     "num": "I-34",
+     "type": "short",
+     "prompt": "_____ are wetlands that are regularly flooded by tidal waters.",
+     "points": 1,
+     "topic": "a",
+     "answerSource": "key",
+     "accept": [
+      "salt marshes",
+      "salt marsh",
+      "tidal marshes",
+      "tidal marsh"
+     ],
+     "explanation": "Salt marshes are grassy coastal wetlands flooded and drained by the tides."
+    },
+    {
+     "id": "q1-35",
+     "num": "I-35",
+     "type": "short",
+     "prompt": "____ are part of the benthic zone exposed at low tide.",
+     "points": 1,
+     "topic": "a",
+     "answerSource": "key",
+     "accept": [
+      "mudflats",
+      "mud flats",
+      "mudflat",
+      "tidal flats",
+      "tidal flat"
+     ],
+     "explanation": "Mudflats (tidal flats) are areas of bare sediment covered at high tide and exposed at low tide."
+    },
+    {
+     "id": "q1-36",
      "num": "I-36",
      "type": "short",
-     "prompt": "In Chesapeake Bay, \"bay grasses\" are also called SAV. What does SAV stand for?",
+     "prompt": "SAV is an acronym for what?",
      "points": 1,
      "topic": "a",
      "answerSource": "key",
      "accept": [
       "submerged aquatic vegetation"
      ],
-     "explanation": "SAV, submerged aquatic vegetation, means rooted plants that grow underwater, such as eelgrass and widgeon grass."
+     "explanation": "SAV means rooted plants that grow underwater, such as eelgrass and widgeon grass (\"bay grasses\")."
     },
     {
-     "id": "qi37",
+     "id": "q1-37",
      "num": "I-37",
      "type": "short",
-     "prompt": "Where does SAV grow?",
+     "prompt": "Where can SAV be found?",
      "points": 1,
      "topic": "a",
      "answerSource": "key",
      "accept": [
       "in shallow coastal waters",
-      "shallow water",
       "shallow coastal waters",
+      "shallow water",
+      "shallow waters",
       "shallow areas where light reaches the bottom"
      ],
-     "explanation": "SAV needs sunlight to reach the bottom, so it grows only in shallow, fairly clear water."
+     "explanation": "SAV needs sunlight to reach the bottom, so it grows only in shallow, fairly clear coastal water."
+    },
+    {
+     "id": "q1-38",
+     "num": "I-38",
+     "type": "free",
+     "prompt": "What feature makes the Chesapeake Bay one of the world’s most productive bodies of water?",
+     "points": 1,
+     "topic": "a",
+     "answerSource": "key",
+     "rubric": [
+      {
+       "text": "It is very shallow, so light penetrates to the bottom and bay grasses (SAV) grow prolifically",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "The bay is very shallow, so sunlight reaches the bottom and bay grasses grow prolifically.",
+     "explanation": "Its average depth is only about 21 feet, so light reaches much of the bottom and supports abundant SAV and phytoplankton."
     }
    ]
   },
   {
    "title": "Part 2: Coral Reef Macroflora and Fauna",
-   "context": "The organism photos and the question wording are not in this file (answer key only); the questions below were rebuilt from the key's answers.",
    "questions": [
     {
-     "id": "qii25",
+     "id": "q2-1a",
+     "num": "II-1a",
+     "type": "short",
+     "prompt": "Photo 1: give the organism's common name.",
+     "points": 0.5,
+     "topic": "h",
+     "answerSource": "key",
+     "accept": [
+      "banded coral shrimp",
+      "banded cleaner shrimp",
+      "coral banded shrimp",
+      "Stenopus hispidus"
+     ],
+     "explanation": "Photo 1 shows a banded coral shrimp, one of the Reef Check indicator organisms.",
+     "context": "Questions 1-24: identify the organism in each photo from the color image packet. 0.5 pt for the common name; 0.5 pt for the location (range: Global, Indo-Pacific, or Atlantic).",
+     "figures": [
+      {
+       "src": 1,
+       "page": 8,
+       "imgs": [
+        "p8i1"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "q2-1b",
+     "num": "II-1b",
+     "type": "mc",
+     "prompt": "Photo 1: give the organism's location (range).",
+     "points": 0.5,
+     "topic": "h",
+     "answerSource": "key",
+     "choices": [
+      "Global",
+      "Indo-Pacific",
+      "Atlantic"
+     ],
+     "answer": 0,
+     "explanation": "The key gives the banded coral shrimp as found on reefs in both the Atlantic and Indo-Pacific, so its range is global.",
+     "context": "Questions 1-24: identify the organism in each photo from the color image packet. 0.5 pt for the common name; 0.5 pt for the location (range: Global, Indo-Pacific, or Atlantic).",
+     "figures": [
+      {
+       "src": 1,
+       "page": 8,
+       "imgs": [
+        "p8i1"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "q2-2a",
+     "num": "II-2a",
+     "type": "short",
+     "prompt": "Photo 2: give the organism's common name.",
+     "points": 0.5,
+     "topic": "h",
+     "answerSource": "key",
+     "accept": [
+      "humphead wrasse",
+      "Napoleon wrasse",
+      "Maori wrasse",
+      "Cheilinus undulatus"
+     ],
+     "explanation": "Photo 2 shows a humphead wrasse, one of the Reef Check indicator organisms.",
+     "context": "Questions 1-24: identify the organism in each photo from the color image packet. 0.5 pt for the common name; 0.5 pt for the location (range: Global, Indo-Pacific, or Atlantic).",
+     "figures": [
+      {
+       "src": 1,
+       "page": 8,
+       "imgs": [
+        "p8i2"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "q2-2b",
+     "num": "II-2b",
+     "type": "mc",
+     "prompt": "Photo 2: give the organism's location (range).",
+     "points": 0.5,
+     "topic": "h",
+     "answerSource": "key",
+     "choices": [
+      "Global",
+      "Indo-Pacific",
+      "Atlantic"
+     ],
+     "answer": 1,
+     "explanation": "The key gives the humphead wrasse as an Indo-Pacific indicator organism.",
+     "context": "Questions 1-24: identify the organism in each photo from the color image packet. 0.5 pt for the common name; 0.5 pt for the location (range: Global, Indo-Pacific, or Atlantic).",
+     "figures": [
+      {
+       "src": 1,
+       "page": 8,
+       "imgs": [
+        "p8i2"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "q2-3a",
+     "num": "II-3a",
+     "type": "short",
+     "prompt": "Photo 3: give the organism's common name.",
+     "points": 0.5,
+     "topic": "h",
+     "answerSource": "key",
+     "accept": [
+      "crown of thorns starfish",
+      "crown-of-thorns starfish",
+      "crown-of-thorns sea star",
+      "crown of thorns",
+      "COTS",
+      "Acanthaster planci"
+     ],
+     "explanation": "Photo 3 shows a crown of thorns starfish, one of the Reef Check indicator organisms.",
+     "context": "Questions 1-24: identify the organism in each photo from the color image packet. 0.5 pt for the common name; 0.5 pt for the location (range: Global, Indo-Pacific, or Atlantic).",
+     "figures": [
+      {
+       "src": 1,
+       "page": 8,
+       "imgs": [
+        "p8i3"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "q2-3b",
+     "num": "II-3b",
+     "type": "mc",
+     "prompt": "Photo 3: give the organism's location (range).",
+     "points": 0.5,
+     "topic": "h",
+     "answerSource": "key",
+     "choices": [
+      "Global",
+      "Indo-Pacific",
+      "Atlantic"
+     ],
+     "answer": 0,
+     "explanation": "The key gives the crown of thorns starfish as found on reefs in both the Atlantic and Indo-Pacific, so its range is global.",
+     "context": "Questions 1-24: identify the organism in each photo from the color image packet. 0.5 pt for the common name; 0.5 pt for the location (range: Global, Indo-Pacific, or Atlantic).",
+     "figures": [
+      {
+       "src": 1,
+       "page": 8,
+       "imgs": [
+        "p8i3"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "q2-4a",
+     "num": "II-4a",
+     "type": "short",
+     "prompt": "Photo 4: give the organism's common name.",
+     "points": 0.5,
+     "topic": "h",
+     "answerSource": "key",
+     "accept": [
+      "pencil urchin",
+      "slate pencil urchin",
+      "pencil sea urchin"
+     ],
+     "explanation": "Photo 4 shows a pencil urchin, one of the Reef Check indicator organisms.",
+     "context": "Questions 1-24: identify the organism in each photo from the color image packet. 0.5 pt for the common name; 0.5 pt for the location (range: Global, Indo-Pacific, or Atlantic).",
+     "figures": [
+      {
+       "src": 1,
+       "page": 8,
+       "imgs": [
+        "p8i4"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "q2-4b",
+     "num": "II-4b",
+     "type": "mc",
+     "prompt": "Photo 4: give the organism's location (range).",
+     "points": 0.5,
+     "topic": "h",
+     "answerSource": "key",
+     "choices": [
+      "Global",
+      "Indo-Pacific",
+      "Atlantic"
+     ],
+     "answer": 0,
+     "explanation": "The key gives the pencil urchin as found on reefs in both the Atlantic and Indo-Pacific, so its range is global.",
+     "context": "Questions 1-24: identify the organism in each photo from the color image packet. 0.5 pt for the common name; 0.5 pt for the location (range: Global, Indo-Pacific, or Atlantic).",
+     "figures": [
+      {
+       "src": 1,
+       "page": 8,
+       "imgs": [
+        "p8i4"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "q2-5a",
+     "num": "II-5a",
+     "type": "short",
+     "prompt": "Photo 5: give the organism's common name.",
+     "points": 0.5,
+     "topic": "h",
+     "answerSource": "key",
+     "accept": [
+      "butterflyfish",
+      "butterfly fish",
+      "copperband butterflyfish"
+     ],
+     "explanation": "Photo 5 shows a butterflyfish, one of the Reef Check indicator organisms.",
+     "context": "Questions 1-24: identify the organism in each photo from the color image packet. 0.5 pt for the common name; 0.5 pt for the location (range: Global, Indo-Pacific, or Atlantic).",
+     "figures": [
+      {
+       "src": 1,
+       "page": 8,
+       "imgs": [
+        "p8i5"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "q2-5b",
+     "num": "II-5b",
+     "type": "mc",
+     "prompt": "Photo 5: give the organism's location (range).",
+     "points": 0.5,
+     "topic": "h",
+     "answerSource": "key",
+     "choices": [
+      "Global",
+      "Indo-Pacific",
+      "Atlantic"
+     ],
+     "answer": 0,
+     "explanation": "The key gives the butterflyfish as found on reefs in both the Atlantic and Indo-Pacific, so its range is global.",
+     "context": "Questions 1-24: identify the organism in each photo from the color image packet. 0.5 pt for the common name; 0.5 pt for the location (range: Global, Indo-Pacific, or Atlantic).",
+     "figures": [
+      {
+       "src": 1,
+       "page": 8,
+       "imgs": [
+        "p8i5"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "q2-6a",
+     "num": "II-6a",
+     "type": "short",
+     "prompt": "Photo 6: give the organism's common name.",
+     "points": 0.5,
+     "topic": "h",
+     "answerSource": "key",
+     "accept": [
+      "flamingo tongue snail",
+      "flamingo tongue",
+      "Cyphoma gibbosum"
+     ],
+     "explanation": "Photo 6 shows a flamingo tongue snail, one of the Reef Check indicator organisms.",
+     "context": "Questions 1-24: identify the organism in each photo from the color image packet. 0.5 pt for the common name; 0.5 pt for the location (range: Global, Indo-Pacific, or Atlantic).",
+     "figures": [
+      {
+       "src": 1,
+       "page": 8,
+       "imgs": [
+        "p8i6"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "q2-6b",
+     "num": "II-6b",
+     "type": "mc",
+     "prompt": "Photo 6: give the organism's location (range).",
+     "points": 0.5,
+     "topic": "h",
+     "answerSource": "key",
+     "choices": [
+      "Global",
+      "Indo-Pacific",
+      "Atlantic"
+     ],
+     "answer": 2,
+     "explanation": "The key gives the flamingo tongue snail as an Atlantic (Caribbean) indicator organism.",
+     "context": "Questions 1-24: identify the organism in each photo from the color image packet. 0.5 pt for the common name; 0.5 pt for the location (range: Global, Indo-Pacific, or Atlantic).",
+     "figures": [
+      {
+       "src": 1,
+       "page": 8,
+       "imgs": [
+        "p8i6"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "q2-7a",
+     "num": "II-7a",
+     "type": "short",
+     "prompt": "Photo 7: give the organism's common name.",
+     "points": 0.5,
+     "topic": "h",
+     "answerSource": "key",
+     "accept": [
+      "barramundi cod",
+      "humpback grouper",
+      "panther grouper",
+      "Cromileptes altivelis"
+     ],
+     "explanation": "Photo 7 shows a barramundi cod, one of the Reef Check indicator organisms.",
+     "context": "Questions 1-24: identify the organism in each photo from the color image packet. 0.5 pt for the common name; 0.5 pt for the location (range: Global, Indo-Pacific, or Atlantic).",
+     "figures": [
+      {
+       "src": 1,
+       "page": 9,
+       "imgs": [
+        "p9i1"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "q2-7b",
+     "num": "II-7b",
+     "type": "mc",
+     "prompt": "Photo 7: give the organism's location (range).",
+     "points": 0.5,
+     "topic": "h",
+     "answerSource": "key",
+     "choices": [
+      "Global",
+      "Indo-Pacific",
+      "Atlantic"
+     ],
+     "answer": 1,
+     "explanation": "The key gives the barramundi cod as an Indo-Pacific indicator organism.",
+     "context": "Questions 1-24: identify the organism in each photo from the color image packet. 0.5 pt for the common name; 0.5 pt for the location (range: Global, Indo-Pacific, or Atlantic).",
+     "figures": [
+      {
+       "src": 1,
+       "page": 9,
+       "imgs": [
+        "p9i1"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "q2-8a",
+     "num": "II-8a",
+     "type": "short",
+     "prompt": "Photo 8: give the organism's common name.",
+     "points": 0.5,
+     "topic": "h",
+     "answerSource": "key",
+     "accept": [
+      "bumphead parrotfish",
+      "humphead parrotfish",
+      "Bolbometopon muricatum"
+     ],
+     "explanation": "Photo 8 shows a bumphead parrotfish, one of the Reef Check indicator organisms.",
+     "context": "Questions 1-24: identify the organism in each photo from the color image packet. 0.5 pt for the common name; 0.5 pt for the location (range: Global, Indo-Pacific, or Atlantic).",
+     "figures": [
+      {
+       "src": 1,
+       "page": 9,
+       "imgs": [
+        "p9i2"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "q2-8b",
+     "num": "II-8b",
+     "type": "mc",
+     "prompt": "Photo 8: give the organism's location (range).",
+     "points": 0.5,
+     "topic": "h",
+     "answerSource": "key",
+     "choices": [
+      "Global",
+      "Indo-Pacific",
+      "Atlantic"
+     ],
+     "answer": 1,
+     "explanation": "The key gives the bumphead parrotfish as an Indo-Pacific indicator organism.",
+     "context": "Questions 1-24: identify the organism in each photo from the color image packet. 0.5 pt for the common name; 0.5 pt for the location (range: Global, Indo-Pacific, or Atlantic).",
+     "figures": [
+      {
+       "src": 1,
+       "page": 9,
+       "imgs": [
+        "p9i2"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "q2-9a",
+     "num": "II-9a",
+     "type": "short",
+     "prompt": "Photo 9: give the organism's common name.",
+     "points": 0.5,
+     "topic": "h",
+     "answerSource": "key",
+     "accept": [
+      "hard coral",
+      "stony coral",
+      "brain coral",
+      "scleractinian coral"
+     ],
+     "explanation": "Photo 9 shows a hard coral, one of the Reef Check indicator organisms.",
+     "context": "Questions 1-24: identify the organism in each photo from the color image packet. 0.5 pt for the common name; 0.5 pt for the location (range: Global, Indo-Pacific, or Atlantic).",
+     "figures": [
+      {
+       "src": 1,
+       "page": 9,
+       "imgs": [
+        "p9i3"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "q2-9b",
+     "num": "II-9b",
+     "type": "mc",
+     "prompt": "Photo 9: give the organism's location (range).",
+     "points": 0.5,
+     "topic": "h",
+     "answerSource": "key",
+     "choices": [
+      "Global",
+      "Indo-Pacific",
+      "Atlantic"
+     ],
+     "answer": 0,
+     "explanation": "The key gives the hard coral as found on reefs in both the Atlantic and Indo-Pacific, so its range is global.",
+     "context": "Questions 1-24: identify the organism in each photo from the color image packet. 0.5 pt for the common name; 0.5 pt for the location (range: Global, Indo-Pacific, or Atlantic).",
+     "figures": [
+      {
+       "src": 1,
+       "page": 9,
+       "imgs": [
+        "p9i3"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "q2-10a",
+     "num": "II-10a",
+     "type": "short",
+     "prompt": "Photo 10: give the organism's common name.",
+     "points": 0.5,
+     "topic": "h",
+     "answerSource": "key",
+     "accept": [
+      "grouper",
+      "red hind",
+      "rock hind",
+      "hind"
+     ],
+     "explanation": "Photo 10 shows a grouper, one of the Reef Check indicator organisms.",
+     "context": "Questions 1-24: identify the organism in each photo from the color image packet. 0.5 pt for the common name; 0.5 pt for the location (range: Global, Indo-Pacific, or Atlantic).",
+     "figures": [
+      {
+       "src": 1,
+       "page": 9,
+       "imgs": [
+        "p9i4"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "q2-10b",
+     "num": "II-10b",
+     "type": "mc",
+     "prompt": "Photo 10: give the organism's location (range).",
+     "points": 0.5,
+     "topic": "h",
+     "answerSource": "key",
+     "choices": [
+      "Global",
+      "Indo-Pacific",
+      "Atlantic"
+     ],
+     "answer": 0,
+     "explanation": "The key gives the grouper as found on reefs in both the Atlantic and Indo-Pacific, so its range is global.",
+     "context": "Questions 1-24: identify the organism in each photo from the color image packet. 0.5 pt for the common name; 0.5 pt for the location (range: Global, Indo-Pacific, or Atlantic).",
+     "figures": [
+      {
+       "src": 1,
+       "page": 9,
+       "imgs": [
+        "p9i4"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "q2-11a",
+     "num": "II-11a",
+     "type": "short",
+     "prompt": "Photo 11: give the organism's common name.",
+     "points": 0.5,
+     "topic": "h",
+     "answerSource": "key",
+     "accept": [
+      "giant clam",
+      "Tridacna"
+     ],
+     "explanation": "Photo 11 shows a giant clam, one of the Reef Check indicator organisms.",
+     "context": "Questions 1-24: identify the organism in each photo from the color image packet. 0.5 pt for the common name; 0.5 pt for the location (range: Global, Indo-Pacific, or Atlantic).",
+     "figures": [
+      {
+       "src": 1,
+       "page": 9,
+       "imgs": [
+        "p9i5"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "q2-11b",
+     "num": "II-11b",
+     "type": "mc",
+     "prompt": "Photo 11: give the organism's location (range).",
+     "points": 0.5,
+     "topic": "h",
+     "answerSource": "key",
+     "choices": [
+      "Global",
+      "Indo-Pacific",
+      "Atlantic"
+     ],
+     "answer": 1,
+     "explanation": "The key gives the giant clam as an Indo-Pacific indicator organism.",
+     "context": "Questions 1-24: identify the organism in each photo from the color image packet. 0.5 pt for the common name; 0.5 pt for the location (range: Global, Indo-Pacific, or Atlantic).",
+     "figures": [
+      {
+       "src": 1,
+       "page": 9,
+       "imgs": [
+        "p9i5"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "q2-12a",
+     "num": "II-12a",
+     "type": "short",
+     "prompt": "Photo 12: give the organism's common name.",
+     "points": 0.5,
+     "topic": "h",
+     "answerSource": "key",
+     "accept": [
+      "gorgonia",
+      "gorgonian",
+      "sea fan",
+      "soft coral",
+      "common sea fan"
+     ],
+     "explanation": "Photo 12 shows a gorgonia, one of the Reef Check indicator organisms.",
+     "context": "Questions 1-24: identify the organism in each photo from the color image packet. 0.5 pt for the common name; 0.5 pt for the location (range: Global, Indo-Pacific, or Atlantic).",
+     "figures": [
+      {
+       "src": 1,
+       "page": 9,
+       "imgs": [
+        "p9i6"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "q2-12b",
+     "num": "II-12b",
+     "type": "mc",
+     "prompt": "Photo 12: give the organism's location (range).",
+     "points": 0.5,
+     "topic": "h",
+     "answerSource": "key",
+     "choices": [
+      "Global",
+      "Indo-Pacific",
+      "Atlantic"
+     ],
+     "answer": 2,
+     "explanation": "The key gives the gorgonia as an Atlantic (Caribbean) indicator organism.",
+     "context": "Questions 1-24: identify the organism in each photo from the color image packet. 0.5 pt for the common name; 0.5 pt for the location (range: Global, Indo-Pacific, or Atlantic).",
+     "figures": [
+      {
+       "src": 1,
+       "page": 9,
+       "imgs": [
+        "p9i6"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "q2-13a",
+     "num": "II-13a",
+     "type": "short",
+     "prompt": "Photo 13: give the organism's common name.",
+     "points": 0.5,
+     "topic": "h",
+     "answerSource": "key",
+     "accept": [
+      "moray eel",
+      "moray"
+     ],
+     "explanation": "Photo 13 shows a moray eel, one of the Reef Check indicator organisms.",
+     "context": "Questions 1-24: identify the organism in each photo from the color image packet. 0.5 pt for the common name; 0.5 pt for the location (range: Global, Indo-Pacific, or Atlantic).",
+     "figures": [
+      {
+       "src": 1,
+       "page": 10,
+       "imgs": [
+        "p10i1"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "q2-13b",
+     "num": "II-13b",
+     "type": "mc",
+     "prompt": "Photo 13: give the organism's location (range).",
+     "points": 0.5,
+     "topic": "h",
+     "answerSource": "key",
+     "choices": [
+      "Global",
+      "Indo-Pacific",
+      "Atlantic"
+     ],
+     "answer": 0,
+     "explanation": "The key gives the moray eel as found on reefs in both the Atlantic and Indo-Pacific, so its range is global.",
+     "context": "Questions 1-24: identify the organism in each photo from the color image packet. 0.5 pt for the common name; 0.5 pt for the location (range: Global, Indo-Pacific, or Atlantic).",
+     "figures": [
+      {
+       "src": 1,
+       "page": 10,
+       "imgs": [
+        "p10i1"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "q2-14a",
+     "num": "II-14a",
+     "type": "short",
+     "prompt": "Photo 14: give the organism's common name.",
+     "points": 0.5,
+     "topic": "h",
+     "answerSource": "key",
+     "accept": [
+      "fleshy algae",
+      "fleshy macroalgae",
+      "macroalgae",
+      "algae"
+     ],
+     "explanation": "Photo 14 shows a fleshy algae, one of the Reef Check indicator organisms.",
+     "context": "Questions 1-24: identify the organism in each photo from the color image packet. 0.5 pt for the common name; 0.5 pt for the location (range: Global, Indo-Pacific, or Atlantic).",
+     "figures": [
+      {
+       "src": 1,
+       "page": 10,
+       "imgs": [
+        "p10i2"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "q2-14b",
+     "num": "II-14b",
+     "type": "mc",
+     "prompt": "Photo 14: give the organism's location (range).",
+     "points": 0.5,
+     "topic": "h",
+     "answerSource": "key",
+     "choices": [
+      "Global",
+      "Indo-Pacific",
+      "Atlantic"
+     ],
+     "answer": 0,
+     "explanation": "The key gives the fleshy algae as found on reefs in both the Atlantic and Indo-Pacific, so its range is global.",
+     "context": "Questions 1-24: identify the organism in each photo from the color image packet. 0.5 pt for the common name; 0.5 pt for the location (range: Global, Indo-Pacific, or Atlantic).",
+     "figures": [
+      {
+       "src": 1,
+       "page": 10,
+       "imgs": [
+        "p10i2"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "q2-15a",
+     "num": "II-15a",
+     "type": "short",
+     "prompt": "Photo 15: give the organism's common name.",
+     "points": 0.5,
+     "topic": "h",
+     "answerSource": "key",
+     "accept": [
+      "long-spined black sea urchin",
+      "long-spined sea urchin",
+      "long-spined urchin",
+      "black sea urchin",
+      "Diadema",
+      "Diadema antillarum"
+     ],
+     "explanation": "Photo 15 shows a long-spined black sea urchin, one of the Reef Check indicator organisms.",
+     "context": "Questions 1-24: identify the organism in each photo from the color image packet. 0.5 pt for the common name; 0.5 pt for the location (range: Global, Indo-Pacific, or Atlantic).",
+     "figures": [
+      {
+       "src": 1,
+       "page": 10,
+       "imgs": [
+        "p10i3"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "q2-15b",
+     "num": "II-15b",
+     "type": "mc",
+     "prompt": "Photo 15: give the organism's location (range).",
+     "points": 0.5,
+     "topic": "h",
+     "answerSource": "key",
+     "choices": [
+      "Global",
+      "Indo-Pacific",
+      "Atlantic"
+     ],
+     "answer": 0,
+     "explanation": "The key gives the long-spined black sea urchin as found on reefs in both the Atlantic and Indo-Pacific, so its range is global.",
+     "context": "Questions 1-24: identify the organism in each photo from the color image packet. 0.5 pt for the common name; 0.5 pt for the location (range: Global, Indo-Pacific, or Atlantic).",
+     "figures": [
+      {
+       "src": 1,
+       "page": 10,
+       "imgs": [
+        "p10i3"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "q2-16a",
+     "num": "II-16a",
+     "type": "short",
+     "prompt": "Photo 16: give the organism's common name.",
+     "points": 0.5,
+     "topic": "h",
+     "answerSource": "key",
+     "accept": [
+      "parrotfish",
+      "parrot fish",
+      "stoplight parrotfish"
+     ],
+     "explanation": "Photo 16 shows a parrotfish, one of the Reef Check indicator organisms.",
+     "context": "Questions 1-24: identify the organism in each photo from the color image packet. 0.5 pt for the common name; 0.5 pt for the location (range: Global, Indo-Pacific, or Atlantic).",
+     "figures": [
+      {
+       "src": 1,
+       "page": 10,
+       "imgs": [
+        "p10i4"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "q2-16b",
+     "num": "II-16b",
+     "type": "mc",
+     "prompt": "Photo 16: give the organism's location (range).",
+     "points": 0.5,
+     "topic": "h",
+     "answerSource": "key",
+     "choices": [
+      "Global",
+      "Indo-Pacific",
+      "Atlantic"
+     ],
+     "answer": 0,
+     "explanation": "The key gives the parrotfish as found on reefs in both the Atlantic and Indo-Pacific, so its range is global.",
+     "context": "Questions 1-24: identify the organism in each photo from the color image packet. 0.5 pt for the common name; 0.5 pt for the location (range: Global, Indo-Pacific, or Atlantic).",
+     "figures": [
+      {
+       "src": 1,
+       "page": 10,
+       "imgs": [
+        "p10i4"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "q2-17a",
+     "num": "II-17a",
+     "type": "short",
+     "prompt": "Photo 17: give the organism's common name.",
+     "points": 0.5,
+     "topic": "h",
+     "answerSource": "key",
+     "accept": [
+      "snapper"
+     ],
+     "explanation": "Photo 17 shows a snapper, one of the Reef Check indicator organisms.",
+     "context": "Questions 1-24: identify the organism in each photo from the color image packet. 0.5 pt for the common name; 0.5 pt for the location (range: Global, Indo-Pacific, or Atlantic).",
+     "figures": [
+      {
+       "src": 1,
+       "page": 10,
+       "imgs": [
+        "p10i5"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "q2-17b",
+     "num": "II-17b",
+     "type": "mc",
+     "prompt": "Photo 17: give the organism's location (range).",
+     "points": 0.5,
+     "topic": "h",
+     "answerSource": "key",
+     "choices": [
+      "Global",
+      "Indo-Pacific",
+      "Atlantic"
+     ],
+     "answer": 0,
+     "explanation": "The key gives the snapper as found on reefs in both the Atlantic and Indo-Pacific, so its range is global.",
+     "context": "Questions 1-24: identify the organism in each photo from the color image packet. 0.5 pt for the common name; 0.5 pt for the location (range: Global, Indo-Pacific, or Atlantic).",
+     "figures": [
+      {
+       "src": 1,
+       "page": 10,
+       "imgs": [
+        "p10i5"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "q2-18a",
+     "num": "II-18a",
+     "type": "short",
+     "prompt": "Photo 18: give the organism's common name.",
+     "points": 0.5,
+     "topic": "h",
+     "answerSource": "key",
+     "accept": [
+      "sponge",
+      "orange ball sponge"
+     ],
+     "explanation": "Photo 18 shows a sponge, one of the Reef Check indicator organisms.",
+     "context": "Questions 1-24: identify the organism in each photo from the color image packet. 0.5 pt for the common name; 0.5 pt for the location (range: Global, Indo-Pacific, or Atlantic).",
+     "figures": [
+      {
+       "src": 1,
+       "page": 10,
+       "imgs": [
+        "p10i6"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "q2-18b",
+     "num": "II-18b",
+     "type": "mc",
+     "prompt": "Photo 18: give the organism's location (range).",
+     "points": 0.5,
+     "topic": "h",
+     "answerSource": "key",
+     "choices": [
+      "Global",
+      "Indo-Pacific",
+      "Atlantic"
+     ],
+     "answer": 0,
+     "explanation": "The key gives the sponge as found on reefs in both the Atlantic and Indo-Pacific, so its range is global.",
+     "context": "Questions 1-24: identify the organism in each photo from the color image packet. 0.5 pt for the common name; 0.5 pt for the location (range: Global, Indo-Pacific, or Atlantic).",
+     "figures": [
+      {
+       "src": 1,
+       "page": 10,
+       "imgs": [
+        "p10i6"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "q2-19a",
+     "num": "II-19a",
+     "type": "short",
+     "prompt": "Photo 19: give the organism's common name.",
+     "points": 0.5,
+     "topic": "h",
+     "answerSource": "key",
+     "accept": [
+      "triton",
+      "triton's trumpet",
+      "giant triton",
+      "trumpet triton"
+     ],
+     "explanation": "Photo 19 shows a triton, one of the Reef Check indicator organisms.",
+     "context": "Questions 1-24: identify the organism in each photo from the color image packet. 0.5 pt for the common name; 0.5 pt for the location (range: Global, Indo-Pacific, or Atlantic).",
+     "figures": [
+      {
+       "src": 1,
+       "page": 10,
+       "imgs": [
+        "p10i7"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "q2-19b",
+     "num": "II-19b",
+     "type": "mc",
+     "prompt": "Photo 19: give the organism's location (range).",
+     "points": 0.5,
+     "topic": "h",
+     "answerSource": "key",
+     "choices": [
+      "Global",
+      "Indo-Pacific",
+      "Atlantic"
+     ],
+     "answer": 0,
+     "explanation": "The key gives the triton as found on reefs in both the Atlantic and Indo-Pacific, so its range is global.",
+     "context": "Questions 1-24: identify the organism in each photo from the color image packet. 0.5 pt for the common name; 0.5 pt for the location (range: Global, Indo-Pacific, or Atlantic).",
+     "figures": [
+      {
+       "src": 1,
+       "page": 10,
+       "imgs": [
+        "p10i7"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "q2-20a",
+     "num": "II-20a",
+     "type": "short",
+     "prompt": "Photo 20: give the organism's common name.",
+     "points": 0.5,
+     "topic": "h",
+     "answerSource": "key",
+     "accept": [
+      "Nassau grouper",
+      "Epinephelus striatus"
+     ],
+     "explanation": "Photo 20 shows a Nassau grouper, one of the Reef Check indicator organisms.",
+     "context": "Questions 1-24: identify the organism in each photo from the color image packet. 0.5 pt for the common name; 0.5 pt for the location (range: Global, Indo-Pacific, or Atlantic).",
+     "figures": [
+      {
+       "src": 1,
+       "page": 10,
+       "imgs": [
+        "p10i8"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "q2-20b",
+     "num": "II-20b",
+     "type": "mc",
+     "prompt": "Photo 20: give the organism's location (range).",
+     "points": 0.5,
+     "topic": "h",
+     "answerSource": "key",
+     "choices": [
+      "Global",
+      "Indo-Pacific",
+      "Atlantic"
+     ],
+     "answer": 2,
+     "explanation": "The key gives the Nassau grouper as an Atlantic (Caribbean) indicator organism.",
+     "context": "Questions 1-24: identify the organism in each photo from the color image packet. 0.5 pt for the common name; 0.5 pt for the location (range: Global, Indo-Pacific, or Atlantic).",
+     "figures": [
+      {
+       "src": 1,
+       "page": 10,
+       "imgs": [
+        "p10i8"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "q2-21a",
+     "num": "II-21a",
+     "type": "short",
+     "prompt": "Photo 21: give the organism's common name.",
+     "points": 0.5,
+     "topic": "h",
+     "answerSource": "key",
+     "accept": [
+      "sea cucumber"
+     ],
+     "explanation": "Photo 21 shows a sea cucumber, one of the Reef Check indicator organisms.",
+     "context": "Questions 1-24: identify the organism in each photo from the color image packet. 0.5 pt for the common name; 0.5 pt for the location (range: Global, Indo-Pacific, or Atlantic).",
+     "figures": [
+      {
+       "src": 1,
+       "page": 11,
+       "imgs": [
+        "p11i1"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "q2-21b",
+     "num": "II-21b",
+     "type": "mc",
+     "prompt": "Photo 21: give the organism's location (range).",
+     "points": 0.5,
+     "topic": "h",
+     "answerSource": "key",
+     "choices": [
+      "Global",
+      "Indo-Pacific",
+      "Atlantic"
+     ],
+     "answer": 1,
+     "explanation": "The key gives the sea cucumber as an Indo-Pacific indicator organism.",
+     "context": "Questions 1-24: identify the organism in each photo from the color image packet. 0.5 pt for the common name; 0.5 pt for the location (range: Global, Indo-Pacific, or Atlantic).",
+     "figures": [
+      {
+       "src": 1,
+       "page": 11,
+       "imgs": [
+        "p11i1"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "q2-22a",
+     "num": "II-22a",
+     "type": "short",
+     "prompt": "Photo 22: give the organism's common name.",
+     "points": 0.5,
+     "topic": "h",
+     "answerSource": "key",
+     "accept": [
+      "butterflyfish",
+      "butterfly fish",
+      "Bennett's butterflyfish"
+     ],
+     "explanation": "Photo 22 shows a butterflyfish, one of the Reef Check indicator organisms.",
+     "context": "Questions 1-24: identify the organism in each photo from the color image packet. 0.5 pt for the common name; 0.5 pt for the location (range: Global, Indo-Pacific, or Atlantic).",
+     "figures": [
+      {
+       "src": 1,
+       "page": 11,
+       "imgs": [
+        "p11i2"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "q2-22b",
+     "num": "II-22b",
+     "type": "mc",
+     "prompt": "Photo 22: give the organism's location (range).",
+     "points": 0.5,
+     "topic": "h",
+     "answerSource": "key",
+     "choices": [
+      "Global",
+      "Indo-Pacific",
+      "Atlantic"
+     ],
+     "answer": 0,
+     "explanation": "The key gives the butterflyfish as found on reefs in both the Atlantic and Indo-Pacific, so its range is global.",
+     "context": "Questions 1-24: identify the organism in each photo from the color image packet. 0.5 pt for the common name; 0.5 pt for the location (range: Global, Indo-Pacific, or Atlantic).",
+     "figures": [
+      {
+       "src": 1,
+       "page": 11,
+       "imgs": [
+        "p11i2"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "q2-23a",
+     "num": "II-23a",
+     "type": "short",
+     "prompt": "Photo 23: give the organism's common name.",
+     "points": 0.5,
+     "topic": "h",
+     "answerSource": "key",
+     "accept": [
+      "parrotfish",
+      "parrot fish"
+     ],
+     "explanation": "Photo 23 shows a parrotfish, one of the Reef Check indicator organisms.",
+     "context": "Questions 1-24: identify the organism in each photo from the color image packet. 0.5 pt for the common name; 0.5 pt for the location (range: Global, Indo-Pacific, or Atlantic).",
+     "figures": [
+      {
+       "src": 1,
+       "page": 11,
+       "imgs": [
+        "p11i3"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "q2-23b",
+     "num": "II-23b",
+     "type": "mc",
+     "prompt": "Photo 23: give the organism's location (range).",
+     "points": 0.5,
+     "topic": "h",
+     "answerSource": "key",
+     "choices": [
+      "Global",
+      "Indo-Pacific",
+      "Atlantic"
+     ],
+     "answer": 0,
+     "explanation": "The key gives the parrotfish as found on reefs in both the Atlantic and Indo-Pacific, so its range is global.",
+     "context": "Questions 1-24: identify the organism in each photo from the color image packet. 0.5 pt for the common name; 0.5 pt for the location (range: Global, Indo-Pacific, or Atlantic).",
+     "figures": [
+      {
+       "src": 1,
+       "page": 11,
+       "imgs": [
+        "p11i3"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "q2-24a",
+     "num": "II-24a",
+     "type": "short",
+     "prompt": "Photo 24: give the organism's common name.",
+     "points": 0.5,
+     "topic": "h",
+     "answerSource": "key",
+     "accept": [
+      "lobster",
+      "reef lobster",
+      "spiny lobster"
+     ],
+     "explanation": "Photo 24 shows a lobster, one of the Reef Check indicator organisms.",
+     "context": "Questions 1-24: identify the organism in each photo from the color image packet. 0.5 pt for the common name; 0.5 pt for the location (range: Global, Indo-Pacific, or Atlantic).",
+     "figures": [
+      {
+       "src": 1,
+       "page": 11,
+       "imgs": [
+        "p11i4"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "q2-24b",
+     "num": "II-24b",
+     "type": "mc",
+     "prompt": "Photo 24: give the organism's location (range).",
+     "points": 0.5,
+     "topic": "h",
+     "answerSource": "key",
+     "choices": [
+      "Global",
+      "Indo-Pacific",
+      "Atlantic"
+     ],
+     "answer": 0,
+     "explanation": "The key gives the lobster as found on reefs in both the Atlantic and Indo-Pacific, so its range is global.",
+     "context": "Questions 1-24: identify the organism in each photo from the color image packet. 0.5 pt for the common name; 0.5 pt for the location (range: Global, Indo-Pacific, or Atlantic).",
+     "figures": [
+      {
+       "src": 1,
+       "page": 11,
+       "imgs": [
+        "p11i4"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "q2-25",
      "num": "II-25",
      "type": "short",
-     "prompt": "The relationship between reef-building corals and their zooxanthellae, in which both partners benefit, is an example of ______.",
+     "prompt": "What type of symbiotic relationship exists between a coral polyp and zooxanthellae?",
      "points": 1,
      "topic": "g",
      "answerSource": "key",
      "accept": [
       "mutualism",
-      "mutualistic symbiosis",
-      "symbiosis"
+      "mutualistic",
+      "mutualistic symbiosis"
      ],
-     "explanation": "Zooxanthellae give the coral sugars from photosynthesis, and the coral gives them shelter, CO₂ and nutrients."
+     "explanation": "Both benefit: zooxanthellae give the coral sugars from photosynthesis, and the coral gives them shelter, CO₂ and nutrients."
     },
     {
-     "id": "qii26",
+     "id": "q2-26",
      "num": "II-26",
      "type": "short",
-     "prompt": "Zooxanthellae are single-celled dinoflagellates. In older classifications, what group of organisms are they placed in?",
+     "prompt": "What type of organism is zooxanthellae?",
      "points": 1,
      "topic": "g",
      "answerSource": "key",
      "accept": [
       "protozoa",
+      "protozoan",
+      "protist",
       "protists",
-      "protista",
+      "dinoflagellate",
       "dinoflagellates",
-      "algae"
+      "algae",
+      "single-celled algae"
      ],
-     "explanation": "Zooxanthellae are dinoflagellates (genus Symbiodinium and relatives), single-celled protists that older texts call protozoa."
+     "explanation": "Zooxanthellae are single-celled dinoflagellates (protists), which the key calls protozoa."
     },
     {
-     "id": "qii31",
+     "id": "q2-27",
+     "num": "II-27",
+     "type": "mc",
+     "prompt": "Low counts of banded coral shrimp is usually attributed to…",
+     "points": 1,
+     "topic": "g",
+     "answerSource": "key",
+     "choices": [
+      "overfishing",
+      "curio sales",
+      "aquarium trade",
+      "live food fish trade",
+      "A & D",
+      "B and C",
+      "all of the above"
+     ],
+     "answer": 2,
+     "explanation": "Banded coral shrimp are collected for the aquarium trade, so low counts point to aquarium collecting."
+    },
+    {
+     "id": "q2-28",
+     "num": "II-28",
+     "type": "mc",
+     "prompt": "Low counts of lobsters is usually attributed to…",
+     "points": 1,
+     "topic": "g",
+     "answerSource": "key",
+     "choices": [
+      "overfishing",
+      "curio sales",
+      "aquarium trade",
+      "live food fish trade",
+      "A & D",
+      "B and C",
+      "all of the above"
+     ],
+     "answer": 0,
+     "explanation": "Lobsters are harvested for food, so low counts indicate overfishing."
+    },
+    {
+     "id": "q2-29",
+     "num": "II-29",
+     "type": "mc",
+     "prompt": "Low counts of pencil urchins is usually attributed to…",
+     "points": 1,
+     "topic": "g",
+     "answerSource": "key",
+     "choices": [
+      "overfishing",
+      "curio sales",
+      "aquarium trade",
+      "live food fish trade",
+      "A & D",
+      "B and C",
+      "all of the above"
+     ],
+     "answer": 1,
+     "explanation": "Pencil urchins are collected for curio sales (their spines and tests are sold as souvenirs and decorations)."
+    },
+    {
+     "id": "q2-30",
+     "num": "II-30",
+     "type": "mc",
+     "prompt": "Low counts of barramundi cod is usually attributed to…",
+     "points": 1,
+     "topic": "g",
+     "answerSource": "key",
+     "choices": [
+      "overfishing",
+      "curio sales",
+      "aquarium trade",
+      "live food fish trade",
+      "A & D",
+      "B and C",
+      "all of the above"
+     ],
+     "answer": 4,
+     "explanation": "Barramundi cod are targeted both by fishing and by the live reef food fish trade, so the answer is A & D."
+    },
+    {
+     "id": "q2-31",
      "num": "II-31",
      "type": "short",
-     "prompt": "Organisms whose presence, absence or abundance reflects the health of a reef are called ______ species.",
+     "prompt": "The organisms listed in rule in rule 3.b of this Water Quality event are ______ species.",
      "points": 1,
      "topic": "h",
      "answerSource": "key",
@@ -597,40 +2179,41 @@
       "indicator species",
       "indicator organisms"
      ],
-     "explanation": "Reef surveys count indicator species (such as butterflyfish, groupers, lobsters and long-spined urchins) because they reveal overfishing, pollution and other impacts."
+     "explanation": "The listed reef organisms are indicator species: their presence or numbers reveal overfishing, pollution and other impacts on a reef."
     },
     {
-     "id": "qii32",
+     "id": "q2-32",
      "num": "II-32",
      "type": "short",
-     "prompt": "What international program trains volunteer divers to survey coral reef health using indicator organisms?",
+     "prompt": "The effort to methodically monitor the listed organisms is organized by what non-profit organization?",
      "points": 1,
      "topic": "h",
      "answerSource": "key",
      "accept": [
       "Reef Check",
-      "ReefCheck"
+      "ReefCheck",
+      "Reef Check Foundation"
      ],
-     "explanation": "Reef Check, founded in 1996, uses trained volunteer teams to survey reef indicator organisms worldwide."
+     "explanation": "Reef Check, founded in 1996, trains volunteer teams to survey reef indicator organisms worldwide."
     },
     {
-     "id": "qii33",
+     "id": "q2-33",
      "num": "II-33",
      "type": "short",
-     "prompt": "Reef Check surveys are carried out by trained volunteer ______ scientists.",
+     "prompt": "This organization teaches volunteers how to collect and report data. This is movement to empower non-scientists to make meaningful contributions to the collection of data is called ____ science.",
      "points": 1,
      "topic": "h",
      "answerSource": "key",
      "accept": [
       "citizen"
      ],
-     "explanation": "Reef Check is a citizen science program: trained volunteers collect data alongside scientists."
+     "explanation": "Citizen science means trained volunteers collecting data alongside professional scientists."
     },
     {
-     "id": "qii34",
+     "id": "q2-34",
      "num": "II-34",
      "type": "short",
-     "prompt": "Which coral predator, a large spiny sea star, causes widespread coral loss during its population outbreaks?",
+     "prompt": "Which monitored global invertebrate indicates a disrupted ecosystem when present in large numbers?",
      "points": 1,
      "topic": "h",
      "answerSource": "key",
@@ -638,103 +2221,104 @@
       "crown of thorns starfish",
       "crown-of-thorns starfish",
       "crown-of-thorns",
+      "crown of thorns",
       "COTS",
       "Acanthaster planci"
      ],
-     "explanation": "Crown-of-thorns starfish eat coral polyps, and their outbreaks can strip large areas of reef."
+     "explanation": "Crown-of-thorns starfish eat coral polyps, and their outbreaks signal (and cause) a disrupted reef."
     },
     {
-     "id": "qii35",
+     "id": "q2-35",
      "num": "II-35",
      "type": "free",
-     "prompt": "What is the ecological role of the banded coral shrimp on a coral reef?",
+     "prompt": "How does the banded coral shrimp forage for most of its food?",
      "points": 1,
      "topic": "h",
      "answerSource": "key",
      "rubric": [
       {
-       "text": "Cleaning other organisms (removing parasites and dead tissue from fish)",
+       "text": "By cleaning other organisms (picking parasites and dead tissue off fish)",
        "pts": 1
       }
      ],
-     "modelAnswer": "Cleaning other organisms (removing parasites and dead tissue from fish).",
-     "explanation": "Banded coral shrimp run cleaning stations where they pick parasites and dead tissue off fish."
+     "modelAnswer": "By cleaning other organisms (picking parasites and dead tissue off fish).",
+     "explanation": "Banded coral shrimp run cleaning stations where they eat parasites and dead tissue from fish."
     },
     {
-     "id": "qii36",
+     "id": "q2-36",
      "num": "II-36",
      "type": "free",
-     "prompt": "What is the ecological role of the flamingo tongue snail on a coral reef?",
+     "prompt": "How does the banded flame tongue snail forage for its food?",
      "points": 1,
      "topic": "h",
      "answerSource": "key",
      "rubric": [
       {
-       "text": "Browses on soft coral (gorgonians)",
+       "text": "It browses on soft coral (gorgonians)",
        "pts": 1
       }
      ],
-     "modelAnswer": "Browses on soft coral (gorgonians).",
-     "explanation": "Flamingo tongues graze the living tissue of gorgonians (sea fans and sea whips)."
+     "modelAnswer": "It browses on soft coral (gorgonians).",
+     "explanation": "Flamingo tongue snails graze the living tissue of gorgonians (sea fans and sea whips)."
     },
     {
-     "id": "qii37",
+     "id": "q2-37",
      "num": "II-37",
      "type": "free",
-     "prompt": "What is the ecological role of the gorgonian (soft coral) on a coral reef?",
+     "prompt": "How do gorgonia differ from hard corals?",
      "points": 1,
      "topic": "h",
      "answerSource": "key",
      "rubric": [
       {
-       "text": "It does not build hard structures (no reef-building calcium carbonate skeleton)",
+       "text": "Gorgonians do not build hard (calcium carbonate) structures",
        "pts": 1
       }
      ],
-     "modelAnswer": "It does not build hard structures (no reef-building calcium carbonate skeleton).",
+     "modelAnswer": "Gorgonians do not build hard (calcium carbonate) structures.",
      "explanation": "Gorgonians have a flexible protein (gorgonin) skeleton and do not build reef framework the way hard corals do."
     },
     {
-     "id": "qii38",
+     "id": "q2-38",
      "num": "II-38",
      "type": "free",
-     "prompt": "What is the ecological role of the sponge on a coral reef?",
+     "prompt": "How do gorgonians forage for food?",
      "points": 1,
      "topic": "h",
      "answerSource": "key",
      "rubric": [
       {
-       "text": "Filter feeding (straining food particles and filtering large volumes of water)",
+       "text": "Filter feeding (polyps capture plankton and particles from the water)",
        "pts": 1
       }
      ],
-     "modelAnswer": "Filter feeding (straining food particles and filtering large volumes of water).",
-     "explanation": "Sponges pump water through their pores and filter out bacteria and organic particles."
+     "modelAnswer": "Filter feeding (polyps capture plankton and particles from the water).",
+     "explanation": "Gorgonians orient across the current so their polyps can filter food particles from passing water."
     },
     {
-     "id": "qii39",
+     "id": "q2-39",
      "num": "II-39",
      "type": "free",
-     "prompt": "What is the ecological role of the triton on a coral reef?",
+     "prompt": "How are triton beneficial to coral reefs?",
      "points": 1,
      "topic": "h",
      "answerSource": "key",
      "rubric": [
       {
-       "text": "It eats starfish, including crown-of-thorns starfish",
+       "text": "They eat starfish (including crown-of-thorns starfish)",
        "pts": 1
       }
      ],
-     "modelAnswer": "It eats starfish, including crown-of-thorns starfish.",
-     "explanation": "The giant triton is one of the few predators of crown-of-thorns starfish, helping keep their numbers in check."
+     "modelAnswer": "They eat starfish (including crown-of-thorns starfish).",
+     "explanation": "The giant triton is one of the few predators of crown-of-thorns starfish, helping keep coral-eating starfish in check."
     },
     {
-     "id": "qii40",
+     "id": "q2-40",
      "num": "II-40",
      "type": "free",
-     "prompt": "What is the ecological role of the fleshy algae on a coral reef?",
+     "prompt": "What effect does an abundance of fleshy algae have on a stressed coral reef?",
      "points": 1,
-     "topic": "h",
+     "topic": "g",
      "answerSource": "key",
      "rubric": [
       {
@@ -746,38 +2330,38 @@
      "explanation": "Fleshy algae release dissolved organic carbon that feeds microbes near corals, which can lower oxygen and spread disease."
     },
     {
-     "id": "qii41",
+     "id": "q2-41",
      "num": "II-41",
      "type": "free",
-     "prompt": "What is the ecological role of the long-spined black sea urchin on a coral reef?",
+     "prompt": "How do long-spined black sea urchins affect a coral reef?",
      "points": 1,
      "topic": "h",
      "answerSource": "key",
      "rubric": [
       {
-       "text": "It forages on the algal mat, preventing fleshy algae from overgrowing coral",
+       "text": "They graze the algal mat, preventing fleshy algae from overgrowing the coral",
        "pts": 1
       }
      ],
-     "modelAnswer": "It forages on the algal mat, preventing fleshy algae from overgrowing coral.",
+     "modelAnswer": "They graze the algal mat, preventing fleshy algae from overgrowing the coral.",
      "explanation": "Diadema urchins are major grazers; after their 1983 Caribbean die-off, algae overgrew many reefs."
     },
     {
-     "id": "qii42",
+     "id": "q2-42",
      "num": "II-42",
      "type": "free",
-     "prompt": "What is the ecological role of the sea cucumber on a coral reef?",
+     "prompt": "How do sea cucumbers promote the health of a coral reef?",
      "points": 1,
      "topic": "h",
      "answerSource": "key",
      "rubric": [
       {
-       "text": "It ingests and passes sand through its gut, dissolving CaCO₃ and making it available for reef building by hard coral polyps",
+       "text": "By ingesting and passing sand through their digestive system, they dissolve CaCO₃, making it available for reef building by hard coral polyps",
        "pts": 1
       }
      ],
-     "modelAnswer": "It ingests and passes sand through its gut, dissolving CaCO₃ and making it available for reef building by hard coral polyps.",
-     "explanation": "Sea cucumbers process sediment; their digestion dissolves some calcium carbonate and recycles nutrients."
+     "modelAnswer": "By ingesting and passing sand through their digestive system, they dissolve CaCO₃, making it available for reef building by hard coral polyps.",
+     "explanation": "Sea cucumbers process sediment; their digestion dissolves some calcium carbonate and recycles nutrients back to the reef."
     }
    ]
   },
@@ -785,10 +2369,10 @@
    "title": "Part 3: Water Monitoring and Analysis",
    "questions": [
     {
-     "id": "qiii1",
+     "id": "q3-1",
      "num": "III-1",
      "type": "short",
-     "prompt": "Average ocean salinity expressed as a percent is about ______.",
+     "prompt": "Give the average salinity of the ocean expressed as percentage.",
      "points": 1,
      "topic": "j",
      "answerSource": "key",
@@ -800,10 +2384,10 @@
      "explanation": "Seawater averages about 35 g of salt per kg of water, which is 3.5%."
     },
     {
-     "id": "qiii2",
+     "id": "q3-2",
      "num": "III-2",
      "type": "short",
-     "prompt": "Average ocean salinity in parts per thousand is about ______.",
+     "prompt": "Give the average salinity of the ocean expressed as parts per thousand.",
      "points": 1,
      "topic": "j",
      "answerSource": "key",
@@ -816,10 +2400,10 @@
      "explanation": "3.5% = 35 parts per thousand (‰)."
     },
     {
-     "id": "qiii3",
+     "id": "q3-3",
      "num": "III-3",
      "type": "short",
-     "prompt": "Average ocean salinity in grams per liter is about ______.",
+     "prompt": "Give the average salinity of the ocean expressed as g/L.",
      "points": 1,
      "topic": "j",
      "answerSource": "key",
@@ -828,75 +2412,77 @@
       "35",
       "35 grams per liter"
      ],
-     "explanation": "About 35 g of dissolved salts per liter (roughly, since a liter of seawater weighs about 1.025 kg)."
+     "explanation": "About 35 g of dissolved salts per liter of seawater."
     },
     {
-     "id": "qiii4",
+     "id": "q3-4",
      "num": "III-4",
      "type": "free",
-     "prompt": "Write the chemical equation for the formation of calcium carbonate that corals use to build their skeletons.",
+     "prompt": "Give the chemical equation for the dissolution and precipitation of aragonite.",
      "points": 1,
      "topic": "c",
      "answerSource": "key",
      "rubric": [
       {
-       "text": "Ca²⁺ + CO₃²⁻ ⇌ CaCO₃",
+       "text": "Ca²⁺ + CO₃²⁻ ⇌ CaCO₃ (reversible arrow)",
        "pts": 1
       }
      ],
      "modelAnswer": "Ca²⁺ + CO₃²⁻ ⇌ CaCO₃",
-     "explanation": "Corals combine calcium and carbonate ions from seawater to precipitate calcium carbonate (aragonite)."
+     "explanation": "Aragonite is a form of calcium carbonate; it precipitates from calcium and carbonate ions and dissolves back into them, so the reaction is reversible."
     },
     {
-     "id": "qiii5",
+     "id": "q3-5",
      "num": "III-5",
      "type": "numeric",
-     "prompt": "At what value of the aragonite saturation state (Ω) is seawater exactly saturated, so that aragonite neither forms nor dissolves?",
+     "prompt": "When aragonite is at equilibrium, Ω= ___.",
      "points": 1,
-     "topic": "i",
+     "topic": "c",
      "answerSource": "key",
      "value": 1,
      "tol": 0,
-     "explanation": "Ω = 1 is equilibrium; below 1 aragonite dissolves and above 1 it can precipitate."
+     "explanation": "Ω = [Ca²⁺][CO₃²⁻] / Ksp; at equilibrium the ion product equals Ksp, so Ω = 1. Below 1 aragonite dissolves; above 1 it can precipitate."
     },
     {
-     "id": "qiii6",
+     "id": "q3-6",
      "num": "III-6",
      "type": "short",
-     "prompt": "Where in the ocean is the aragonite saturation state highest?",
+     "prompt": "At what latitudes are Ω values the highest?",
      "points": 1,
      "topic": "c",
      "answerSource": "key",
      "accept": [
       "low latitudes, near the equator",
-      "near the equator",
       "low latitudes",
+      "near the equator",
+      "equator",
       "tropics",
-      "tropical surface waters"
+      "tropical"
      ],
      "explanation": "Warm tropical surface water holds less CO₂ and more carbonate, so Ω is highest at low latitudes, which is where reefs grow."
     },
     {
-     "id": "qiii7",
+     "id": "q3-7",
      "num": "III-7",
      "type": "short",
-     "prompt": "Coral reefs grow best when the aragonite saturation state is ______.",
+     "prompt": "What Ω value is optimal for reef formation?",
      "points": 1,
-     "topic": "i",
+     "topic": "c",
      "answerSource": "key",
      "accept": [
       "greater than 4",
       ">4",
       "above 4",
+      "more than 4",
       "4"
      ],
      "explanation": "Values above about 4 are considered optimal for coral calcification; below about 3 reef growth becomes marginal."
     },
     {
-     "id": "qiii8",
+     "id": "q3-8",
      "num": "III-8",
      "type": "numeric",
-     "prompt": "What is the approximate pH of seawater (to the nearest whole number)?",
+     "prompt": "What is the average pH of ocean water?",
      "points": 1,
      "topic": "c",
      "answerSource": "key",
@@ -905,48 +2491,49 @@
      "explanation": "Surface seawater pH is about 8.1, slightly basic."
     },
     {
-     "id": "qiii9",
+     "id": "q3-9",
      "num": "III-9",
      "type": "numeric",
-     "prompt": "What pH value is neutral?",
+     "prompt": "What is the pH of distilled water?",
      "points": 1,
      "topic": "c",
      "answerSource": "key",
      "value": 7,
      "tol": 0,
-     "explanation": "At pH 7, [H⁺] = [OH⁻]."
+     "explanation": "Pure distilled water is neutral, pH 7 (in practice it often reads lower because it absorbs CO₂ from air)."
     },
     {
-     "id": "qiii10",
+     "id": "q3-10",
      "num": "III-10",
      "type": "numeric",
-     "prompt": "A change of one pH unit represents a change in hydrogen ion concentration by a factor of ______.",
+     "prompt": "The alkalinity of ocean water is ___ times the alkalinity of distilled water.",
      "points": 1,
      "topic": "c",
      "answerSource": "key",
      "value": 10,
      "tol": 0,
-     "explanation": "pH is logarithmic (base 10), so each unit is a tenfold change in [H⁺]."
+     "explanation": "The key's reasoning: ocean pH (~8) is one unit above distilled water (7), and each pH unit is a tenfold change, so the answer is 10."
     },
     {
-     "id": "qiii11",
+     "id": "q3-11",
      "num": "III-11",
      "type": "short",
-     "prompt": "Turbidity is commonly reported in NTU. What does NTU stand for?",
+     "prompt": "Turbidity of water is measured in NTUs. For what does NTU stand?",
      "points": 1,
      "topic": "i",
      "answerSource": "key",
      "accept": [
       "nephelometric turbidity units",
-      "nephelometric turbidity unit"
+      "nephelometric turbidity unit",
+      "nephalometric turbidity units"
      ],
      "explanation": "NTU, nephelometric turbidity units, measures light scattered at 90° by suspended particles."
     },
     {
-     "id": "qiii12",
+     "id": "q3-12",
      "num": "III-12",
      "type": "short",
-     "prompt": "Most fish need dissolved oxygen levels of at least about ______.",
+     "prompt": "What is the minimum amount dissolved oxygen is necessary to support most aquatic life?",
      "points": 1,
      "topic": "i",
      "answerSource": "key",
@@ -956,13 +2543,13 @@
       "5",
       "5 parts per million"
      ],
-     "explanation": "Below about 5 mg/L (ppm), many fish become stressed; below 2-3 mg/L is hypoxic."
+     "explanation": "Below about 5 mg/L (ppm), many fish and invertebrates become stressed; below 2-3 mg/L is hypoxic."
     },
     {
-     "id": "qiii13t",
-     "num": "III-13t",
+     "id": "q3-t13",
+     "num": "III-13 (table)",
      "type": "free",
-     "prompt": "Pollution table: Biodegradable waste - Definition",
+     "prompt": "Table cell 13: Biodegradable waste, Definition.",
      "points": 1,
      "topic": "f",
      "answerSource": "key",
@@ -973,50 +2560,50 @@
       }
      ],
      "modelAnswer": "Sewage and animal waste.",
-     "explanation": "This is the key's entry for the definition of biodegradable waste.",
-     "context": "Complete the table of water pollution types. Columns: Definition, Symptoms, Effect, Source."
+     "explanation": "This is the key's entry for what this type of pollution is.",
+     "context": "Questions 13 through 28: complete the table (1 pt per cell). Rows: Biodegradable waste, Nutrient pollution, Thermal pollution, Sedimentation.\nType of pollution | Definition | Symptoms | Effect | Source\nBiodegradable waste | 13 | 17 | 21 | 25\nNutrient pollution | 14 | 18 | 22 | 26\nThermal pollution | 15 | 19 | 23 | 27\nSedimentation | 16 | 20 | 24 | 28"
     },
     {
-     "id": "qiii14t",
-     "num": "III-14t",
+     "id": "q3-t14",
+     "num": "III-14 (table)",
      "type": "free",
-     "prompt": "Pollution table: Nutrient pollution - Definition",
+     "prompt": "Table cell 14: Nutrient pollution, Definition.",
      "points": 1,
      "topic": "f",
      "answerSource": "key",
      "rubric": [
       {
-       "text": "Excess nitrates and phosphates",
+       "text": "Nitrates and phosphates",
        "pts": 1
       }
      ],
-     "modelAnswer": "Excess nitrates and phosphates.",
-     "explanation": "This is the key's entry for the definition of nutrient pollution.",
-     "context": "Complete the table of water pollution types. Columns: Definition, Symptoms, Effect, Source."
+     "modelAnswer": "Nitrates and phosphates.",
+     "explanation": "This is the key's entry for what this type of pollution is.",
+     "context": "Questions 13 through 28: complete the table (1 pt per cell). Rows: Biodegradable waste, Nutrient pollution, Thermal pollution, Sedimentation.\nType of pollution | Definition | Symptoms | Effect | Source\nBiodegradable waste | 13 | 17 | 21 | 25\nNutrient pollution | 14 | 18 | 22 | 26\nThermal pollution | 15 | 19 | 23 | 27\nSedimentation | 16 | 20 | 24 | 28"
     },
     {
-     "id": "qiii15t",
-     "num": "III-15t",
+     "id": "q3-t15",
+     "num": "III-15 (table)",
      "type": "free",
-     "prompt": "Pollution table: Thermal pollution - Definition",
+     "prompt": "Table cell 15: Thermal pollution, Definition.",
      "points": 1,
      "topic": "f",
      "answerSource": "key",
      "rubric": [
       {
-       "text": "Increased water temperatures (from human activity)",
+       "text": "Increased water temperatures",
        "pts": 1
       }
      ],
-     "modelAnswer": "Increased water temperatures (from human activity).",
-     "explanation": "This is the key's entry for the definition of thermal pollution.",
-     "context": "Complete the table of water pollution types. Columns: Definition, Symptoms, Effect, Source."
+     "modelAnswer": "Increased water temperatures.",
+     "explanation": "This is the key's entry for what this type of pollution is.",
+     "context": "Questions 13 through 28: complete the table (1 pt per cell). Rows: Biodegradable waste, Nutrient pollution, Thermal pollution, Sedimentation.\nType of pollution | Definition | Symptoms | Effect | Source\nBiodegradable waste | 13 | 17 | 21 | 25\nNutrient pollution | 14 | 18 | 22 | 26\nThermal pollution | 15 | 19 | 23 | 27\nSedimentation | 16 | 20 | 24 | 28"
     },
     {
-     "id": "qiii16t",
-     "num": "III-16t",
+     "id": "q3-t16",
+     "num": "III-16 (table)",
      "type": "free",
-     "prompt": "Pollution table: Sedimentation - Definition",
+     "prompt": "Table cell 16: Sedimentation, Definition.",
      "points": 1,
      "topic": "f",
      "answerSource": "key",
@@ -1027,14 +2614,14 @@
       }
      ],
      "modelAnswer": "Suspended particles settling out of the water.",
-     "explanation": "This is the key's entry for the definition of sedimentation.",
-     "context": "Complete the table of water pollution types. Columns: Definition, Symptoms, Effect, Source."
+     "explanation": "This is the key's entry for what this type of pollution is.",
+     "context": "Questions 13 through 28: complete the table (1 pt per cell). Rows: Biodegradable waste, Nutrient pollution, Thermal pollution, Sedimentation.\nType of pollution | Definition | Symptoms | Effect | Source\nBiodegradable waste | 13 | 17 | 21 | 25\nNutrient pollution | 14 | 18 | 22 | 26\nThermal pollution | 15 | 19 | 23 | 27\nSedimentation | 16 | 20 | 24 | 28"
     },
     {
-     "id": "qiii17t",
-     "num": "III-17t",
+     "id": "q3-t17",
+     "num": "III-17 (table)",
      "type": "free",
-     "prompt": "Pollution table: Biodegradable waste - Symptoms",
+     "prompt": "Table cell 17: Biodegradable waste, Symptoms.",
      "points": 1,
      "topic": "f",
      "answerSource": "key",
@@ -1045,14 +2632,14 @@
       }
      ],
      "modelAnswer": "Decreasing numbers of fish and other aquatic life; increasing numbers of bacteria.",
-     "explanation": "This is the key's entry for the symptoms of biodegradable waste.",
-     "context": "Complete the table of water pollution types. Columns: Definition, Symptoms, Effect, Source."
+     "explanation": "This is the key's entry for the signs you would observe in the water. Decomposing waste feeds bacteria, which use up oxygen that fish need.",
+     "context": "Questions 13 through 28: complete the table (1 pt per cell). Rows: Biodegradable waste, Nutrient pollution, Thermal pollution, Sedimentation.\nType of pollution | Definition | Symptoms | Effect | Source\nBiodegradable waste | 13 | 17 | 21 | 25\nNutrient pollution | 14 | 18 | 22 | 26\nThermal pollution | 15 | 19 | 23 | 27\nSedimentation | 16 | 20 | 24 | 28"
     },
     {
-     "id": "qiii18t",
-     "num": "III-18t",
+     "id": "q3-t18",
+     "num": "III-18 (table)",
      "type": "free",
-     "prompt": "Pollution table: Nutrient pollution - Symptoms",
+     "prompt": "Table cell 18: Nutrient pollution, Symptoms.",
      "points": 1,
      "topic": "f",
      "answerSource": "key",
@@ -1063,14 +2650,14 @@
       }
      ],
      "modelAnswer": "Green, cloudy, slimy water.",
-     "explanation": "This is the key's entry for the symptoms of nutrient pollution.",
-     "context": "Complete the table of water pollution types. Columns: Definition, Symptoms, Effect, Source."
+     "explanation": "This is the key's entry for the signs you would observe in the water.",
+     "context": "Questions 13 through 28: complete the table (1 pt per cell). Rows: Biodegradable waste, Nutrient pollution, Thermal pollution, Sedimentation.\nType of pollution | Definition | Symptoms | Effect | Source\nBiodegradable waste | 13 | 17 | 21 | 25\nNutrient pollution | 14 | 18 | 22 | 26\nThermal pollution | 15 | 19 | 23 | 27\nSedimentation | 16 | 20 | 24 | 28"
     },
     {
-     "id": "qiii19t",
-     "num": "III-19t",
+     "id": "q3-t19",
+     "num": "III-19 (table)",
      "type": "free",
-     "prompt": "Pollution table: Thermal pollution - Symptoms",
+     "prompt": "Table cell 19: Thermal pollution, Symptoms.",
      "points": 1,
      "topic": "f",
      "answerSource": "key",
@@ -1081,68 +2668,32 @@
       }
      ],
      "modelAnswer": "Water is warmer than normal.",
-     "explanation": "This is the key's entry for the symptoms of thermal pollution.",
-     "context": "Complete the table of water pollution types. Columns: Definition, Symptoms, Effect, Source."
+     "explanation": "This is the key's entry for the signs you would observe in the water.",
+     "context": "Questions 13 through 28: complete the table (1 pt per cell). Rows: Biodegradable waste, Nutrient pollution, Thermal pollution, Sedimentation.\nType of pollution | Definition | Symptoms | Effect | Source\nBiodegradable waste | 13 | 17 | 21 | 25\nNutrient pollution | 14 | 18 | 22 | 26\nThermal pollution | 15 | 19 | 23 | 27\nSedimentation | 16 | 20 | 24 | 28"
     },
     {
-     "id": "qiii20t",
-     "num": "III-20t",
+     "id": "q3-t20",
+     "num": "III-20 (table)",
      "type": "free",
-     "prompt": "Pollution table: Sedimentation - Symptoms",
+     "prompt": "Table cell 20: Sedimentation, Symptoms.",
      "points": 1,
      "topic": "f",
      "answerSource": "key",
      "rubric": [
       {
-       "text": "Cloudy (turbid) water",
+       "text": "Cloudy water",
        "pts": 1
       }
      ],
-     "modelAnswer": "Cloudy (turbid) water.",
-     "explanation": "This is the key's entry for the symptoms of sedimentation.",
-     "context": "Complete the table of water pollution types. Columns: Definition, Symptoms, Effect, Source."
+     "modelAnswer": "Cloudy water.",
+     "explanation": "This is the key's entry for the signs you would observe in the water. Suspended sediment raises turbidity.",
+     "context": "Questions 13 through 28: complete the table (1 pt per cell). Rows: Biodegradable waste, Nutrient pollution, Thermal pollution, Sedimentation.\nType of pollution | Definition | Symptoms | Effect | Source\nBiodegradable waste | 13 | 17 | 21 | 25\nNutrient pollution | 14 | 18 | 22 | 26\nThermal pollution | 15 | 19 | 23 | 27\nSedimentation | 16 | 20 | 24 | 28"
     },
     {
-     "id": "qiii21t",
-     "num": "III-21t",
+     "id": "q3-t21",
+     "num": "III-21 (table)",
      "type": "free",
-     "prompt": "Pollution table: Biodegradable waste - Effect",
-     "points": 1,
-     "topic": "f",
-     "answerSource": "key",
-     "rubric": [
-      {
-       "text": "Decreased oxygen levels; loss of biodiversity",
-       "pts": 1
-      }
-     ],
-     "modelAnswer": "Decreased oxygen levels; loss of biodiversity.",
-     "explanation": "This is the key's entry for the effect of biodegradable waste.",
-     "context": "Complete the table of water pollution types. Columns: Definition, Symptoms, Effect, Source."
-    },
-    {
-     "id": "qiii22t",
-     "num": "III-22t",
-     "type": "free",
-     "prompt": "Pollution table: Nutrient pollution - Effect",
-     "points": 1,
-     "topic": "f",
-     "answerSource": "key",
-     "rubric": [
-      {
-       "text": "Algal blooms and eutrophication",
-       "pts": 1
-      }
-     ],
-     "modelAnswer": "Algal blooms and eutrophication.",
-     "explanation": "This is the key's entry for the effect of nutrient pollution.",
-     "context": "Complete the table of water pollution types. Columns: Definition, Symptoms, Effect, Source."
-    },
-    {
-     "id": "qiii23t",
-     "num": "III-23t",
-     "type": "free",
-     "prompt": "Pollution table: Thermal pollution - Effect",
+     "prompt": "Table cell 21: Biodegradable waste, Effect.",
      "points": 1,
      "topic": "f",
      "answerSource": "key",
@@ -1153,86 +2704,122 @@
       }
      ],
      "modelAnswer": "Decreased oxygen levels; loss of biodiversity.",
-     "explanation": "This is the key's entry for the effect of thermal pollution.",
-     "context": "Complete the table of water pollution types. Columns: Definition, Symptoms, Effect, Source."
+     "explanation": "This is the key's entry for the ecological effect. Bacterial decomposition consumes dissolved oxygen.",
+     "context": "Questions 13 through 28: complete the table (1 pt per cell). Rows: Biodegradable waste, Nutrient pollution, Thermal pollution, Sedimentation.\nType of pollution | Definition | Symptoms | Effect | Source\nBiodegradable waste | 13 | 17 | 21 | 25\nNutrient pollution | 14 | 18 | 22 | 26\nThermal pollution | 15 | 19 | 23 | 27\nSedimentation | 16 | 20 | 24 | 28"
     },
     {
-     "id": "qiii24t",
-     "num": "III-24t",
+     "id": "q3-t22",
+     "num": "III-22 (table)",
      "type": "free",
-     "prompt": "Pollution table: Sedimentation - Effect",
+     "prompt": "Table cell 22: Nutrient pollution, Effect.",
      "points": 1,
      "topic": "f",
      "answerSource": "key",
      "rubric": [
       {
-       "text": "Warms the water; toxins accumulate (also blocks light and smothers habitats)",
+       "text": "Algae blooms, eutrophication",
        "pts": 1
       }
      ],
-     "modelAnswer": "Warms the water; toxins accumulate (also blocks light and smothers habitats).",
-     "explanation": "This is the key's entry for the effect of sedimentation.",
-     "context": "Complete the table of water pollution types. Columns: Definition, Symptoms, Effect, Source."
+     "modelAnswer": "Algae blooms, eutrophication.",
+     "explanation": "This is the key's entry for the ecological effect. Excess nutrients fuel algal growth.",
+     "context": "Questions 13 through 28: complete the table (1 pt per cell). Rows: Biodegradable waste, Nutrient pollution, Thermal pollution, Sedimentation.\nType of pollution | Definition | Symptoms | Effect | Source\nBiodegradable waste | 13 | 17 | 21 | 25\nNutrient pollution | 14 | 18 | 22 | 26\nThermal pollution | 15 | 19 | 23 | 27\nSedimentation | 16 | 20 | 24 | 28"
     },
     {
-     "id": "qiii25t",
-     "num": "III-25t",
+     "id": "q3-t23",
+     "num": "III-23 (table)",
      "type": "free",
-     "prompt": "Pollution table: Biodegradable waste - Source",
+     "prompt": "Table cell 23: Thermal pollution, Effect.",
      "points": 1,
      "topic": "f",
      "answerSource": "key",
      "rubric": [
       {
-       "text": "Runoff or improperly treated effluent; combined sewer overflows",
+       "text": "Decreased oxygen levels; loss of biodiversity",
        "pts": 1
       }
      ],
-     "modelAnswer": "Runoff or improperly treated effluent; combined sewer overflows.",
-     "explanation": "This is the key's entry for the source of biodegradable waste.",
-     "context": "Complete the table of water pollution types. Columns: Definition, Symptoms, Effect, Source."
+     "modelAnswer": "Decreased oxygen levels; loss of biodiversity.",
+     "explanation": "This is the key's entry for the ecological effect. Warm water holds less dissolved oxygen.",
+     "context": "Questions 13 through 28: complete the table (1 pt per cell). Rows: Biodegradable waste, Nutrient pollution, Thermal pollution, Sedimentation.\nType of pollution | Definition | Symptoms | Effect | Source\nBiodegradable waste | 13 | 17 | 21 | 25\nNutrient pollution | 14 | 18 | 22 | 26\nThermal pollution | 15 | 19 | 23 | 27\nSedimentation | 16 | 20 | 24 | 28"
     },
     {
-     "id": "qiii26t",
-     "num": "III-26t",
+     "id": "q3-t24",
+     "num": "III-24 (table)",
      "type": "free",
-     "prompt": "Pollution table: Nutrient pollution - Source",
+     "prompt": "Table cell 24: Sedimentation, Effect.",
      "points": 1,
      "topic": "f",
      "answerSource": "key",
      "rubric": [
       {
-       "text": "Fertilizer runoff and wastewater treatment discharge",
+       "text": "Warms up the water; toxins accumulate",
        "pts": 1
       }
      ],
-     "modelAnswer": "Fertilizer runoff and wastewater treatment discharge.",
-     "explanation": "This is the key's entry for the source of nutrient pollution.",
-     "context": "Complete the table of water pollution types. Columns: Definition, Symptoms, Effect, Source."
+     "modelAnswer": "Warms up the water; toxins accumulate.",
+     "explanation": "This is the key's entry for the ecological effect. Suspended particles absorb sunlight and warm the water, and toxins bind to sediment.",
+     "context": "Questions 13 through 28: complete the table (1 pt per cell). Rows: Biodegradable waste, Nutrient pollution, Thermal pollution, Sedimentation.\nType of pollution | Definition | Symptoms | Effect | Source\nBiodegradable waste | 13 | 17 | 21 | 25\nNutrient pollution | 14 | 18 | 22 | 26\nThermal pollution | 15 | 19 | 23 | 27\nSedimentation | 16 | 20 | 24 | 28"
     },
     {
-     "id": "qiii27t",
-     "num": "III-27t",
+     "id": "q3-t25",
+     "num": "III-25 (table)",
      "type": "free",
-     "prompt": "Pollution table: Thermal pollution - Source",
+     "prompt": "Table cell 25: Biodegradable waste, Source.",
      "points": 1,
      "topic": "f",
      "answerSource": "key",
      "rubric": [
       {
-       "text": "Industrial discharge (cooling water); wastewater treatment; global warming",
+       "text": "Runoff or improperly treated effluent; combined sewer overflow",
        "pts": 1
       }
      ],
-     "modelAnswer": "Industrial discharge (cooling water); wastewater treatment; global warming.",
-     "explanation": "This is the key's entry for the source of thermal pollution.",
-     "context": "Complete the table of water pollution types. Columns: Definition, Symptoms, Effect, Source."
+     "modelAnswer": "Runoff or improperly treated effluent; combined sewer overflow.",
+     "explanation": "This is the key's entry for where this pollution comes from.",
+     "context": "Questions 13 through 28: complete the table (1 pt per cell). Rows: Biodegradable waste, Nutrient pollution, Thermal pollution, Sedimentation.\nType of pollution | Definition | Symptoms | Effect | Source\nBiodegradable waste | 13 | 17 | 21 | 25\nNutrient pollution | 14 | 18 | 22 | 26\nThermal pollution | 15 | 19 | 23 | 27\nSedimentation | 16 | 20 | 24 | 28"
     },
     {
-     "id": "qiii28t",
-     "num": "III-28t",
+     "id": "q3-t26",
+     "num": "III-26 (table)",
      "type": "free",
-     "prompt": "Pollution table: Sedimentation - Source",
+     "prompt": "Table cell 26: Nutrient pollution, Source.",
+     "points": 1,
+     "topic": "f",
+     "answerSource": "key",
+     "rubric": [
+      {
+       "text": "Fertilizer runoff and wastewater treatment",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Fertilizer runoff and wastewater treatment.",
+     "explanation": "This is the key's entry for where this pollution comes from.",
+     "context": "Questions 13 through 28: complete the table (1 pt per cell). Rows: Biodegradable waste, Nutrient pollution, Thermal pollution, Sedimentation.\nType of pollution | Definition | Symptoms | Effect | Source\nBiodegradable waste | 13 | 17 | 21 | 25\nNutrient pollution | 14 | 18 | 22 | 26\nThermal pollution | 15 | 19 | 23 | 27\nSedimentation | 16 | 20 | 24 | 28"
+    },
+    {
+     "id": "q3-t27",
+     "num": "III-27 (table)",
+     "type": "free",
+     "prompt": "Table cell 27: Thermal pollution, Source.",
+     "points": 1,
+     "topic": "f",
+     "answerSource": "key",
+     "rubric": [
+      {
+       "text": "Industrial runoff; wastewater treatment; global warming",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Industrial runoff; wastewater treatment; global warming.",
+     "explanation": "This is the key's entry for where this pollution comes from.",
+     "context": "Questions 13 through 28: complete the table (1 pt per cell). Rows: Biodegradable waste, Nutrient pollution, Thermal pollution, Sedimentation.\nType of pollution | Definition | Symptoms | Effect | Source\nBiodegradable waste | 13 | 17 | 21 | 25\nNutrient pollution | 14 | 18 | 22 | 26\nThermal pollution | 15 | 19 | 23 | 27\nSedimentation | 16 | 20 | 24 | 28"
+    },
+    {
+     "id": "q3-t28",
+     "num": "III-28 (table)",
+     "type": "free",
+     "prompt": "Table cell 28: Sedimentation, Source.",
      "points": 1,
      "topic": "f",
      "answerSource": "key",
@@ -1243,11 +2830,11 @@
       }
      ],
      "modelAnswer": "Runoff from construction sites, farming and livestock operations, logging, flooding, city runoff, dams.",
-     "explanation": "This is the key's entry for the source of sedimentation.",
-     "context": "Complete the table of water pollution types. Columns: Definition, Symptoms, Effect, Source."
+     "explanation": "This is the key's entry for where this pollution comes from.",
+     "context": "Questions 13 through 28: complete the table (1 pt per cell). Rows: Biodegradable waste, Nutrient pollution, Thermal pollution, Sedimentation.\nType of pollution | Definition | Symptoms | Effect | Source\nBiodegradable waste | 13 | 17 | 21 | 25\nNutrient pollution | 14 | 18 | 22 | 26\nThermal pollution | 15 | 19 | 23 | 27\nSedimentation | 16 | 20 | 24 | 28"
     },
     {
-     "id": "qiii25",
+     "id": "q3-25",
      "num": "III-25",
      "type": "free",
      "prompt": "Describe the process of reef bleaching.",
@@ -1256,11 +2843,11 @@
      "answerSource": "key",
      "rubric": [
       {
-       "text": "Coral gets its color from symbiotic zooxanthellae living in its tissue",
+       "text": "Coral get their color from symbiotic zooxanthellae that live within coral tissue",
        "pts": 1
       },
       {
-       "text": "Water temperature rises about 1 °C (2 °F) above normal",
+       "text": "Water temperature increases by about 1 °C (2 °F)",
        "pts": 1
       },
       {
@@ -1272,20 +2859,20 @@
        "pts": 1
       }
      ],
-     "modelAnswer": "Corals get their color (and most of their food) from zooxanthellae living in their tissue. When water temperature rises about 1 °C (2 °F) above the normal maximum, the stressed coral expels the zooxanthellae, turns white, and may starve if conditions don't improve.",
+     "modelAnswer": "Corals get their color (and most of their food) from zooxanthellae living in their tissue. When water temperature rises about 1 °C (2 °F) above normal, the stressed coral expels the zooxanthellae, turns white, and may starve if conditions don't improve.",
      "explanation": "Bleaching is the loss of the symbiotic algae under stress, mainly heat."
     },
     {
-     "id": "qiii26",
+     "id": "q3-26",
      "num": "III-26",
      "type": "free",
-     "prompt": "Describe the process that produces a dead zone.",
+     "prompt": "Describe the process that produces a dead zone",
      "points": 4,
      "topic": "f",
      "answerSource": "key",
      "rubric": [
       {
-       "text": "Nutrient pollution (e.g. fertilizer runoff) causes eutrophication",
+       "text": "Nutrient pollution occurs (e.g. fertilizer runoff), causing eutrophication",
        "pts": 1
       },
       {
@@ -1297,18 +2884,18 @@
        "pts": 1
       },
       {
-       "text": "Bacteria use up the oxygen as they decompose the dead algae",
+       "text": "Bacteria deplete the oxygen as they decompose the dead algae",
        "pts": 1
       }
      ],
      "modelAnswer": "Fertilizer runoff and other nutrient pollution cause eutrophication, which fuels algal blooms. When the algae die and sink, bacteria decompose them and use up the dissolved oxygen, creating a hypoxic dead zone.",
-     "explanation": "Dead zones form when decomposing algae drain the oxygen from bottom water."
+     "explanation": "Dead zones form when decomposing algae drain the oxygen from the water."
     },
     {
-     "id": "qiii27",
+     "id": "q3-27",
      "num": "III-27",
      "type": "free",
-     "prompt": "Define: Stenohaline",
+     "prompt": "Table cell 27: give the definition of stenohaline.",
      "points": 2,
      "topic": "j",
      "answerSource": "key",
@@ -1320,43 +2907,43 @@
      ],
      "modelAnswer": "Able to tolerate only a narrow range of salinity.",
      "explanation": "Steno- means narrow; most coral reef and open-ocean organisms are stenohaline.",
-     "context": "Define each term."
+     "context": "Questions 27 through 29: complete the table (2 pts per cell).\nTerm | Definition\nStenohaline | 27\nEuryhaline | 28\nOsmoregulation | 29"
     },
     {
-     "id": "qiii28",
+     "id": "q3-28",
      "num": "III-28",
      "type": "free",
-     "prompt": "Define: Euryhaline",
+     "prompt": "Table cell 28: give the definition of euryhaline.",
      "points": 2,
      "topic": "j",
      "answerSource": "key",
      "rubric": [
       {
-       "text": "Able to tolerate/adapt to a wide range of salinities",
+       "text": "Able to adapt to (tolerate) a wide range of salinities",
        "pts": 2
       }
      ],
      "modelAnswer": "Able to adapt to a wide range of salinities.",
-     "explanation": "Eury- means wide; many estuarine organisms (e.g. salmon, killifish, blue crabs) are euryhaline.",
-     "context": "Define each term."
+     "explanation": "Eury- means wide; many estuarine organisms (salmon, killifish, blue crabs) are euryhaline.",
+     "context": "Questions 27 through 29: complete the table (2 pts per cell).\nTerm | Definition\nStenohaline | 27\nEuryhaline | 28\nOsmoregulation | 29"
     },
     {
-     "id": "qiii29",
+     "id": "q3-29",
      "num": "III-29",
      "type": "free",
-     "prompt": "Define: Osmoregulation",
+     "prompt": "Table cell 29: give the definition of osmoregulation.",
      "points": 2,
      "topic": "j",
      "answerSource": "key",
      "rubric": [
       {
-       "text": "Maintaining a constant internal osmotic pressure by controlling water and salt concentrations in body fluids",
+       "text": "The maintenance of constant osmotic pressure in an organism's fluids by controlling water and salt concentrations",
        "pts": 2
       }
      ],
-     "modelAnswer": "The maintenance of constant osmotic pressure in an organism's fluids by controlling water and salt concentrations.",
+     "modelAnswer": "The maintenance of constant osmotic pressure in the fluids of an organism by the control of water and salt concentrations.",
      "explanation": "Osmoregulation lets organisms keep internal salt and water balance despite the salinity outside.",
-     "context": "Define each term."
+     "context": "Questions 27 through 29: complete the table (2 pts per cell).\nTerm | Definition\nStenohaline | 27\nEuryhaline | 28\nOsmoregulation | 29"
     }
    ]
   }

@@ -94,6 +94,9 @@ Add `figures` whenever a question shows a picture, diagram, graph or table-as-im
 - PDF, drawn figure or anything without a marker (vector graphs, tables, a scanned page):
   `{"page": 7, "box": [x0, y0, x1, y1]}` with fractions of the page width/height (0 to 1). Measure from the page PNG,
   leave a little margin, and include the figure's labels.
+- Test split across files (e.g. a question packet plus a separate image sheet): list every file in `tests.json`;
+  for a figure from the second file add `"src": 1` (third file `"src": 2`), e.g. `{"src": 1, "page": 3, "imgs": ["p3i4"]}`.
+  `page` and image ids then refer to that file's own prep folder.
 - Word file: `{"media": "image4.png"}`, from the `[MEDIA …]` marker next to the question. `.emf`/`.wmf` images
   convert when the build runs on Windows (they come out small); use them normally.
 
