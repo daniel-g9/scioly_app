@@ -1,0 +1,3775 @@
+{
+ "id": "mit23",
+ "title": "MIT Invitational 2023",
+ "tournament": "MIT Invitational",
+ "year": 2023,
+ "division": "C",
+ "timeLimit": 50,
+ "officialKey": true,
+ "notes": "Answers are from the official key (tournament held January 21, 2023; authors Amber Luo and Robert Chen); point values are those printed in the test booklet. Case Study #5 (Q106-112, 22 pts) is not included. A few key answers were corrected (64, 68, 79, 123, and the heterozygote part of 136a); each correction is explained. Case Study #6 is headed 38 pts, but its printed question values add to 36, which is what is used here. The writers note that tournament grading was more lenient than the key.",
+ "skipped": [
+  {
+   "num": "cover",
+   "reason": "team name/number fields and section point table, no question"
+  },
+  {
+   "num": "106-112",
+   "reason": "Case Study #5: CAR-T for Autoimmune Disease (22 pts), not converted"
+  }
+ ],
+ "sections": [
+  {
+   "title": "Multiple Choice #1: Respiratory System",
+   "questions": [
+    {
+     "id": "q1",
+     "num": "1",
+     "type": "multi",
+     "prompt": "Which of the following statements is (are) true of cystic fibrosis in this child? Select ALL that apply.",
+     "points": 2,
+     "topic": "c",
+     "answerSource": "key",
+     "context": "A 3-year-old male child presents to your clinic with cystic fibrosis and a homozygous F508 deletion.",
+     "explanation": "Without CFTR Cl⁻ secretion, airway epithelium over-absorbs Na⁺ (via ENaC) and water, dehydrating the mucus. ΔF508 is a folding (class II) defect: the misfolded CFTR is retained in the ER and degraded.",
+     "choices": [
+      "This child has thick mucus buildup due to increased cellular reabsorption of Na⁺ and H₂O",
+      "This child has thick mucus buildup due to decreased cellular reabsorption of Na⁺ and H₂O",
+      "The F508 deletion causes CFTR channels to enter the membrane that do not open upon ATP hydrolysis",
+      "The F508 deletion causes retention of CFTR channels in the endoplasmic reticulum",
+      "None of the above"
+     ],
+     "answers": [
+      0,
+      3
+     ]
+    },
+    {
+     "id": "q2",
+     "num": "2",
+     "type": "multi",
+     "prompt": "Which of the following drugs would you prescribe, considering the child's age and mutation? Select ALL that apply.",
+     "points": 2,
+     "topic": "c",
+     "answerSource": "key",
+     "context": "A 3-year-old male child presents to your clinic with cystic fibrosis and a homozygous F508 deletion.",
+     "explanation": "Lumacaftor/ivacaftor (corrector + potentiator) is approved for children as young as 1-2 years who are homozygous for F508del; the elexacaftor/tezacaftor/ivacaftor triple combination was approved only for older children at the time of the test.",
+     "choices": [
+      "Elexacaftor",
+      "Tezacaftor",
+      "Ivacaftor",
+      "Lumacaftor",
+      "None of the above"
+     ],
+     "answers": [
+      2,
+      3
+     ]
+    },
+    {
+     "id": "q3",
+     "num": "3",
+     "type": "mc",
+     "prompt": "You are laying in bed watching Netflix when a jump scare makes you aspirate on the chips you are eating. The chip fragments are most likely to end up in which part of your lung?",
+     "points": 1,
+     "topic": "a",
+     "answerSource": "key",
+     "explanation": "The right main bronchus is wider and more vertical, and when lying supine the first dependent branch is the superior segmental bronchus of the right lower lobe, which points posteriorly.",
+     "choices": [
+      "Apical-posterior segment of left upper lobe",
+      "Anterior segment of right upper lobe",
+      "Superior segment of right lower lobe",
+      "Superior segment of the lingula",
+      "Medial segment of the right middle lobe"
+     ],
+     "answer": 2
+    },
+    {
+     "id": "q4",
+     "num": "4",
+     "type": "multi",
+     "prompt": "Which of the following is (are) features of obstructive sleep apnea? Select ALL that apply.",
+     "points": 2,
+     "topic": "c",
+     "answerSource": "key",
+     "explanation": "OSA is caused by loss (not increase) of pharyngeal muscle tone during sleep, giving repeated apneas with CO₂ retention; hypoglossal nerve stimulation keeps the tongue forward. Apnea-hyperpnea oscillation is Cheyne-Stokes (central) breathing.",
+     "choices": [
+      "Increased upper airway muscle activity during sleep, causing upper airway narrowing",
+      "Multiple apneic episodes lasting 20-30 seconds during sleep",
+      "Oscillations between apnea and hyperpnea during sleep",
+      "Respiratory acidosis due to increased CO₂ retention",
+      "May be treated with stimulation of the hypoglossal nerve"
+     ],
+     "answers": [
+      1,
+      3,
+      4
+     ]
+    },
+    {
+     "id": "q5",
+     "num": "5",
+     "type": "mc",
+     "prompt": "Treating tuberculosis with isoniazid causes major deficiencies in which one of the following vitamins?",
+     "points": 1,
+     "topic": "c",
+     "answerSource": "key",
+     "explanation": "Isoniazid binds pyridoxal phosphate and increases pyridoxine excretion, so vitamin B6 is supplemented to prevent peripheral neuropathy.",
+     "choices": [
+      "B1",
+      "B3",
+      "B6",
+      "B9",
+      "B12"
+     ],
+     "answer": 2
+    },
+    {
+     "id": "q6",
+     "num": "6",
+     "type": "mc",
+     "prompt": "At what lung volume should you begin measuring ΔV and ΔP to obtain the FRC?",
+     "points": 1,
+     "topic": "b",
+     "answerSource": "key",
+     "context": "Suppose you want to measure your teammate's functional residual capacity (FRC) using body plethysmography. As they exhale, you are able to measure the change in volume of the plethysmography cabin (ΔVpleth) and the change in pressure of their mouthpiece (ΔPmouth). The mouthpiece is at barometric pressure (PB) before they exhale.",
+     "figures": [
+      {
+       "page": 3,
+       "imgs": [
+        "p3i1"
+       ]
+      }
+     ],
+     "explanation": "The measurement starts at the end of a normal expiration (when lung volume equals FRC), with the mouthpiece occluded; the gas being compressed or expanded is then exactly the FRC.",
+     "choices": [
+      "Residual volume",
+      "Functional residual capacity",
+      "Functional residual capacity + tidal volume",
+      "Total lung capacity"
+     ],
+     "answer": 1
+    },
+    {
+     "id": "q7",
+     "num": "7",
+     "type": "mc",
+     "prompt": "Which of the following equations correctly states the relationship between FRC and the measured variables?",
+     "points": 1,
+     "topic": "b",
+     "answerSource": "key",
+     "context": "Suppose you want to measure your teammate's functional residual capacity (FRC) using body plethysmography. As they exhale, you are able to measure the change in volume of the plethysmography cabin (ΔVpleth) and the change in pressure of their mouthpiece (ΔPmouth). The mouthpiece is at barometric pressure (PB) before they exhale.",
+     "figures": [
+      {
+       "page": 3,
+       "imgs": [
+        "p3i1"
+       ]
+      }
+     ],
+     "explanation": "Boyle's law: P₁V₁ = P₂V₂. Per the key, the change in mouth pressure and the change in thoracic gas volume are entered with the signs PB × FRC = (PB + ΔP)(FRC + ΔV).",
+     "choices": [
+      "PB × FRC = (PB + ΔP) × (FRC + ΔV)",
+      "PB × FRC = (PB + ΔP) × (FRC − ΔV)",
+      "PB × FRC = (PB − ΔP) × (FRC + ΔV)",
+      "PB × FRC = (PB − ΔP) × (FRC − ΔV)"
+     ],
+     "answer": 0
+    },
+    {
+     "id": "q8",
+     "num": "8",
+     "type": "mc",
+     "prompt": "Which part of the lung demonstrates abnormalities?",
+     "points": 1,
+     "topic": "c",
+     "answerSource": "key",
+     "context": "Refer to the CT image, which is presented in normal orientation.",
+     "figures": [
+      {
+       "page": 3,
+       "imgs": [
+        "p3i2"
+       ]
+      }
+     ],
+     "explanation": "In standard radiologic orientation the patient's left is on the viewer's right; the consolidation/air-bronchogram pattern is in the anterior left lung at the level of the heart, i.e. the left upper (superior) lobe/lingula.",
+     "choices": [
+      "Left lung, superior lobe",
+      "Left lung, inferior lobe",
+      "Right lung, superior lobe",
+      "Right lung, middle lobe",
+      "Right lung, inferior lobe"
+     ],
+     "answer": 0
+    },
+    {
+     "id": "q9",
+     "num": "9",
+     "type": "mc",
+     "prompt": "This CT image is most likely from a patient with the following condition:",
+     "points": 1,
+     "topic": "c",
+     "answerSource": "key",
+     "context": "Refer to the CT image, which is presented in normal orientation.",
+     "figures": [
+      {
+       "page": 3,
+       "imgs": [
+        "p3i2"
+       ]
+      }
+     ],
+     "explanation": "A single lobar consolidation with air bronchograms is the classic appearance of lobar pneumonia, most often caused by Streptococcus pneumoniae.",
+     "choices": [
+      "Pulmonary edema",
+      "Chronic obstructive pulmonary disease",
+      "Infection with S. pneumoniae",
+      "Hydropneumothorax",
+      "Congenital bronchogenic cysts"
+     ],
+     "answer": 2
+    },
+    {
+     "id": "q10",
+     "num": "10",
+     "type": "multi",
+     "prompt": "During exercise, which of the following muscles is (are) used for inspiration? Select ALL that apply.",
+     "points": 2,
+     "topic": "a",
+     "answerSource": "key",
+     "explanation": "Inspiration uses the diaphragm and external intercostals, plus accessory muscles (scalenes, sternocleidomastoid) during exercise. Internal intercostals and abdominal muscles drive forced expiration.",
+     "choices": [
+      "Internal intercostal muscles",
+      "External intercostal muscles",
+      "Transversus abdominis",
+      "Accessory muscles",
+      "Diaphragm"
+     ],
+     "answers": [
+      1,
+      3,
+      4
+     ]
+    },
+    {
+     "id": "q11",
+     "num": "11",
+     "type": "mc",
+     "prompt": "How does the treatment of limited-stage small cell lung cancer (SCLC) compare to that of stage I/II non-small cell lung cancer (NSCLC)?",
+     "points": 1,
+     "topic": "c",
+     "answerSource": "key",
+     "explanation": "SCLC is usually already micrometastatic and is treated with chemotherapy (with radiation); early-stage NSCLC is treated with surgical resection.",
+     "choices": [
+      "Both are initially treated only with chemotherapy",
+      "Both are initially treated only with surgery",
+      "Both are initially treated with a combination of chemotherapy and surgery",
+      "SCLC is initially treated with chemotherapy, while NSCLC is initially treated with surgery",
+      "SCLC is initially treated with surgery, while NSCLC is initially treated with chemotherapy"
+     ],
+     "answer": 3
+    },
+    {
+     "id": "q12",
+     "num": "12",
+     "type": "multi",
+     "prompt": "Which of the following statements is (are) true of pulmonary surfactant? Select ALL that apply.",
+     "points": 2,
+     "topic": "b",
+     "answerSource": "key",
+     "explanation": "Surfactant (made only by type II pneumocytes) lowers surface tension, preventing alveolar collapse and increasing compliance (the slope of the P-V curve). Corticosteroids increase fetal surfactant production; surfactant dysfunction contributes to ARDS.",
+     "choices": [
+      "Corticosteroids may decrease surfactant synthesis in fetuses, increasing the risk of neonatal respiratory distress syndrome",
+      "It is produced by both type I and type II pneumocytes",
+      "It prevents atelectasis by reducing the collapsing force of surface tension",
+      "It increases the slope of lung pressure-volume curves",
+      "Loss or dysfunction of surfactant may cause acute respiratory distress syndrome"
+     ],
+     "answers": [
+      2,
+      3,
+      4
+     ]
+    },
+    {
+     "id": "q13",
+     "num": "13",
+     "type": "mc",
+     "prompt": "Primarily affects the lower lobes of the lung",
+     "points": 1,
+     "topic": "c",
+     "answerSource": "key",
+     "context": "Describe whether each statement is most representative of asbestosis, berylliosis, silicosis, or coal workers' pneumoconiosis. Each disease may be used more than once or not at all.",
+     "explanation": "Asbestosis is the pneumoconiosis that favors the lower lobes; silicosis, coal and berylliosis favor the upper lobes.",
+     "choices": [
+      "Asbestosis",
+      "Berylliosis",
+      "Silicosis",
+      "Coal workers' pneumoconiosis"
+     ],
+     "answer": 0
+    },
+    {
+     "id": "q14",
+     "num": "14",
+     "type": "mc",
+     "prompt": "Increased susceptibility to tuberculosis due to disrupted phagolysosome generation",
+     "points": 1,
+     "topic": "c",
+     "answerSource": "key",
+     "context": "Describe whether each statement is most representative of asbestosis, berylliosis, silicosis, or coal workers' pneumoconiosis. Each disease may be used more than once or not at all.",
+     "explanation": "Silica particles disrupt macrophage phagolysosomes, impairing killing of mycobacteria, so silicosis raises TB risk.",
+     "choices": [
+      "Asbestosis",
+      "Berylliosis",
+      "Silicosis",
+      "Coal workers' pneumoconiosis"
+     ],
+     "answer": 2
+    },
+    {
+     "id": "q15",
+     "num": "15",
+     "type": "mc",
+     "prompt": "Iron-containing inclusion bodies in alveolar septa",
+     "points": 1,
+     "topic": "c",
+     "answerSource": "key",
+     "context": "Describe whether each statement is most representative of asbestosis, berylliosis, silicosis, or coal workers' pneumoconiosis. Each disease may be used more than once or not at all.",
+     "explanation": "Ferruginous (asbestos) bodies are asbestos fibers coated with iron-containing protein, seen in alveolar septa.",
+     "choices": [
+      "Asbestosis",
+      "Berylliosis",
+      "Silicosis",
+      "Coal workers' pneumoconiosis"
+     ],
+     "answer": 0
+    },
+    {
+     "id": "q16",
+     "num": "16",
+     "type": "mc",
+     "prompt": "Presents with non-caseating granulomas",
+     "points": 1,
+     "topic": "c",
+     "answerSource": "key",
+     "context": "Describe whether each statement is most representative of asbestosis, berylliosis, silicosis, or coal workers' pneumoconiosis. Each disease may be used more than once or not at all.",
+     "explanation": "Berylliosis is a type IV hypersensitivity reaction that forms non-caseating granulomas, resembling sarcoidosis.",
+     "choices": [
+      "Asbestosis",
+      "Berylliosis",
+      "Silicosis",
+      "Coal workers' pneumoconiosis"
+     ],
+     "answer": 1
+    },
+    {
+     "id": "q17",
+     "num": "17",
+     "type": "mc",
+     "prompt": "Pulmonary embolism",
+     "points": 1,
+     "topic": "b",
+     "answerSource": "key",
+     "context": "Identify whether the alveolar-arterial (A-a) PaO₂ gradient increases, remains normal, or decreases in each condition.",
+     "explanation": "PE creates V/Q mismatch (dead space and shunting), which widens the A-a gradient.",
+     "choices": [
+      "Increases",
+      "Remains normal",
+      "Decreases"
+     ],
+     "answer": 0
+    },
+    {
+     "id": "q18",
+     "num": "18",
+     "type": "mc",
+     "prompt": "High altitude",
+     "points": 1,
+     "topic": "b",
+     "answerSource": "key",
+     "context": "Identify whether the alveolar-arterial (A-a) PaO₂ gradient increases, remains normal, or decreases in each condition.",
+     "explanation": "At altitude both alveolar and arterial PO₂ fall together; gas exchange itself is normal, so the gradient stays normal.",
+     "choices": [
+      "Increases",
+      "Remains normal",
+      "Decreases"
+     ],
+     "answer": 1
+    },
+    {
+     "id": "q19",
+     "num": "19",
+     "type": "mc",
+     "prompt": "COPD",
+     "points": 1,
+     "topic": "b",
+     "answerSource": "key",
+     "context": "Identify whether the alveolar-arterial (A-a) PaO₂ gradient increases, remains normal, or decreases in each condition.",
+     "explanation": "COPD causes V/Q mismatch, increasing the A-a gradient.",
+     "choices": [
+      "Increases",
+      "Remains normal",
+      "Decreases"
+     ],
+     "answer": 0
+    },
+    {
+     "id": "q20",
+     "num": "20",
+     "type": "mc",
+     "prompt": "Phrenic nerve compression",
+     "points": 1,
+     "topic": "b",
+     "answerSource": "key",
+     "context": "Identify whether the alveolar-arterial (A-a) PaO₂ gradient increases, remains normal, or decreases in each condition.",
+     "explanation": "Hypoventilation lowers alveolar PO₂ but the lungs exchange gas normally, so the A-a gradient is normal.",
+     "choices": [
+      "Increases",
+      "Remains normal",
+      "Decreases"
+     ],
+     "answer": 1
+    },
+    {
+     "id": "q21",
+     "num": "21",
+     "type": "mc",
+     "prompt": "Normal aging",
+     "points": 1,
+     "topic": "b",
+     "answerSource": "key",
+     "context": "Identify whether the alveolar-arterial (A-a) PaO₂ gradient increases, remains normal, or decreases in each condition.",
+     "explanation": "The A-a gradient rises normally with age (roughly age/4 + 4 mmHg) due to increasing V/Q mismatch.",
+     "choices": [
+      "Increases",
+      "Remains normal",
+      "Decreases"
+     ],
+     "answer": 0
+    }
+   ]
+  },
+  {
+   "title": "Multiple Choice #2: Digestive System",
+   "questions": [
+    {
+     "id": "q22",
+     "num": "22",
+     "type": "multi",
+     "prompt": "Which of the following statements is (are) true of gastrointestinal slow waves? Select ALL that apply.",
+     "points": 2,
+     "topic": "e",
+     "answerSource": "key",
+     "explanation": "Slow waves are generated by interstitial cells of Cajal (mesoderm-derived, located at the myenteric/Auerbach's plexus) via cyclic Ca²⁺ and K⁺ currents. They are not action potentials themselves, and the proximal stomach (fundus) lacks them.",
+     "choices": [
+      "The waves are caused by cyclic opening of Na⁺ channels and K⁺ channels",
+      "The cells responsible for generating these waves are derived from neural crest",
+      "The cells responsible for generating these waves are located in Auerbach's plexus",
+      "Slow waves are action potentials responsible for gastrointestinal smooth muscle contractions",
+      "The fundus of the stomach does not have slow waves"
+     ],
+     "answers": [
+      2,
+      4
+     ]
+    },
+    {
+     "id": "q23",
+     "num": "23",
+     "type": "multi",
+     "prompt": "Which of the following presentations is (are) more associated with Crohn's disease as compared to ulcerative colitis? Select ALL that apply.",
+     "points": 2,
+     "topic": "f",
+     "answerSource": "key",
+     "explanation": "Crohn's is transmural (so it forms fistulas, e.g. to the bladder) and Th1-mediated. Rectal involvement, p-ANCA and lead-pipe loss of haustra are typical of ulcerative colitis.",
+     "choices": [
+      "Inflammation of the rectum",
+      "Formation of enterovesical fistulae",
+      "Associated with serum p-ANCA as a biomarker",
+      "Mediated by Th1 cells",
+      "Loss of haustra"
+     ],
+     "answers": [
+      1,
+      3
+     ]
+    },
+    {
+     "id": "q24",
+     "num": "24",
+     "type": "multi",
+     "prompt": "Which of the following statements is (are) true of saliva secretion? Select ALL that apply.",
+     "points": 2,
+     "topic": "e",
+     "answerSource": "key",
+     "explanation": "Both autonomic divisions stimulate salivation. Acinar fluid is isotonic; ducts absorb Na⁺/Cl⁻ and secrete K⁺/HCO₃⁻, making it hypotonic, but at high flow there is less time for modification so osmolarity rises. Saliva's main antibody is IgA.",
+     "choices": [
+      "The predominant immunoglobulin found in saliva is IgG",
+      "Both sympathetic and parasympathetic stimulation increase saliva secretion",
+      "As the flow rate of saliva increases, its osmolarity also increases",
+      "The initial saliva secreted by acinar cells is hypotonic",
+      "Ductal cells modify saliva by absorbing Na⁺ and secreting HCO₃⁻"
+     ],
+     "answers": [
+      1,
+      2,
+      4
+     ]
+    },
+    {
+     "id": "q25",
+     "num": "25",
+     "type": "multi",
+     "prompt": "Colonic diverticula typically involve which layers? Select ALL that apply.",
+     "points": 2,
+     "topic": "f",
+     "answerSource": "key",
+     "explanation": "Colonic diverticula are false diverticula: mucosa and submucosa herniate through weak points in the muscularis externa where vasa recta penetrate.",
+     "choices": [
+      "Mucosa",
+      "Submucosa",
+      "Muscularis externa",
+      "Serosa",
+      "All of the above"
+     ],
+     "answers": [
+      0,
+      1
+     ]
+    },
+    {
+     "id": "q26",
+     "num": "26",
+     "type": "multi",
+     "prompt": "If someone has dysfunctional CCKB and M3 receptors, can their parietal cells still be stimulated to secrete HCl? Select ALL that apply.",
+     "points": 2,
+     "topic": "e",
+     "answerSource": "key",
+     "explanation": "Per the key, ECL cells release histamine in response to gastrin (CCKB) and ACh (M3); with both receptors nonfunctional, histamine release is lost too, so parietal cells cannot be stimulated.",
+     "choices": [
+      "Yes, because gastrin binds functional CCKA receptors on parietal cells",
+      "Yes, because gastrin secretion from G cells does not require CCKB or M3 signaling",
+      "Yes, because histamine secreted by ECL cells can still stimulate parietal cells",
+      "No, because parietal cells are only sensitive to histamine after initial CCKB or M3 signaling",
+      "No, because histamine secretion by ECL cells requires functional CCKB or M3 signaling"
+     ],
+     "answers": [
+      4
+     ]
+    },
+    {
+     "id": "q27",
+     "num": "27",
+     "type": "multi",
+     "prompt": "The rectosigmoid junction is a watershed zone for which two arteries?",
+     "points": 2,
+     "topic": "d",
+     "answerSource": "key",
+     "explanation": "The rectosigmoid junction lies between the last sigmoid branches of the inferior mesenteric artery and the superior rectal artery (Sudeck's point), making it prone to ischemia.",
+     "choices": [
+      "Superior mesenteric artery",
+      "Inferior mesenteric artery",
+      "Superior rectal artery",
+      "Inferior rectal artery",
+      "Internal iliac artery"
+     ],
+     "answers": [
+      1,
+      2
+     ]
+    },
+    {
+     "id": "q28",
+     "num": "28",
+     "type": "mc",
+     "prompt": "This procedure is most likely indicated for which one of the following conditions?",
+     "points": 1,
+     "topic": "f",
+     "answerSource": "key",
+     "context": "In the Kasai procedure, the distal duodenum is separated from the proximal duodenum and attached to the liver. The proximal duodenum is then attached to the jejunum (creating a Y-shaped structure called a \"Roux-en-Y\").",
+     "explanation": "The Kasai portoenterostomy treats biliary atresia by draining bile directly from the liver into an intestinal limb.",
+     "choices": [
+      "Atresia (blockage) of the common bile duct",
+      "Atresia (blockage) of the proximal duodenum",
+      "Atresia (blockage) of the distal duodenum",
+      "Portal hypertension",
+      "Morbid obesity"
+     ],
+     "answer": 0
+    },
+    {
+     "id": "q29",
+     "num": "29",
+     "type": "mc",
+     "prompt": "What vitamins are most essential to supplement in a patient who has undergone the Kasai procedure, due to decreased duodenal absorption?",
+     "points": 1,
+     "topic": "e",
+     "answerSource": "key",
+     "context": "In the Kasai procedure, the distal duodenum is separated from the proximal duodenum and attached to the liver. The proximal duodenum is then attached to the jejunum (creating a Y-shaped structure called a \"Roux-en-Y\").",
+     "explanation": "Poor bile flow impairs fat absorption, so the fat-soluble vitamins A, D, E and K must be supplemented.",
+     "choices": [
+      "Vitamins B12 and C",
+      "Vitamins A and D",
+      "Vitamins A, C, D, and K",
+      "Vitamins A, B12, D, and K",
+      "Vitamins A, D, E, and K"
+     ],
+     "answer": 4
+    },
+    {
+     "id": "q30",
+     "num": "30",
+     "type": "mc",
+     "prompt": "How many products (peptides and individual amino acids) would result from complete trypsin digestion of the peptide MITKRSCIRPLYK?",
+     "points": 1,
+     "topic": "e",
+     "answerSource": "key",
+     "explanation": "Trypsin cuts after K or R unless the next residue is proline: MITK | R | SCIRPLYK (the R-P bond is not cut), giving 3 products.",
+     "choices": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "More than 4"
+     ],
+     "answer": 2
+    },
+    {
+     "id": "q31",
+     "num": "31",
+     "type": "multi",
+     "prompt": "Without further digestion, how are the products from question 30 transported from the intestinal lumen into an enterocyte? Select ALL that apply.",
+     "points": 2,
+     "topic": "e",
+     "answerSource": "key",
+     "explanation": "Small peptides are absorbed by H⁺-coupled PepT1 cotransport; free amino acids (here arginine) enter mainly by Na⁺-coupled cotransport.",
+     "choices": [
+      "Facilitated diffusion",
+      "H⁺ cotransport",
+      "H⁺ exchange",
+      "Na⁺ cotransport",
+      "Na⁺ exchange"
+     ],
+     "answers": [
+      1,
+      3
+     ]
+    },
+    {
+     "id": "q32",
+     "num": "32",
+     "type": "multi",
+     "prompt": "Which of the following lipoproteins is (are) involved in the delivery of cholesterol and triglycerides from the intestine to peripheral tissues? Select ALL that apply.",
+     "points": 2,
+     "topic": "e",
+     "answerSource": "key",
+     "explanation": "Chylomicrons carry dietary lipid from the intestine to tissues; HDL donates apoC-II and apoE that chylomicrons need. Chylomicron remnants go to the liver, and IDL/LDL derive from hepatic VLDL.",
+     "choices": [
+      "Chylomicrons",
+      "Chylomicron remnants",
+      "HDL",
+      "IDL",
+      "LDL"
+     ],
+     "answers": [
+      0,
+      2
+     ]
+    },
+    {
+     "id": "q33",
+     "num": "33",
+     "type": "multi",
+     "prompt": "Which of the following statements is (are) true of duodenal ulcers? Select ALL that apply.",
+     "points": 2,
+     "topic": "f",
+     "answerSource": "key",
+     "explanation": "Duodenal ulcer pain improves with meals, posterior ulcers can penetrate the pancreas causing pancreatitis, and Brunner gland hypertrophy is seen. They are almost never malignant and are strongly associated with H. pylori.",
+     "choices": [
+      "Their pain decreases after meals",
+      "They may cause duodenal carcinoma",
+      "They may cause acute pancreatitis",
+      "They present histologically with hypertrophy of Brunner glands",
+      "They are rarely associated with H. pylori infection"
+     ],
+     "answers": [
+      0,
+      2,
+      3
+     ]
+    },
+    {
+     "id": "q34",
+     "num": "34",
+     "type": "multi",
+     "prompt": "Which of the following statements is (are) true of appendicitis? Select ALL that apply.",
+     "points": 2,
+     "topic": "f",
+     "answerSource": "key",
+     "explanation": "Uncomplicated appendicitis can be managed with antibiotics alone in many patients. Obstruction (e.g. fecalith) raises luminal pressure, and the infection is polymicrobial. Pain typically starts periumbilically before localizing to McBurney's point.",
+     "choices": [
+      "In most cases, patients with nonperforated appendicitis should undergo appendectomy due to the high risk of perforation and sepsis",
+      "Patients with nonperforated appendicitis can be treated with only antibiotics, and do not necessarily need appendectomy",
+      "Pain from appendicitis is first observed at McBurney's point, located between the umbilicus and the anterior superior iliac spine",
+      "A major cause of appendicitis is obstruction, which causes increased luminal and intramural pressure",
+      "Bacterial overgrowth in appendicitis includes both aerobic and anaerobic species"
+     ],
+     "answers": [
+      1,
+      3,
+      4
+     ]
+    },
+    {
+     "id": "q35",
+     "num": "35",
+     "type": "multi",
+     "prompt": "Isosmotic diarrhea results in which of the following secondary effects? Select ALL that apply.",
+     "points": 2,
+     "topic": "f",
+     "answerSource": "key",
+     "explanation": "Isosmotic fluid loss shrinks ECF volume without moving water out of cells, concentrating red cells (higher hematocrit). Stool HCO₃⁻ loss with Cl⁻ retention causes a normal anion gap (hyperchloremic) acidosis.",
+     "choices": [
+      "Increased hematocrit due to decreased volume and unchanged osmolarity of extracellular fluid",
+      "Unchanged hematocrit due to decreased volume and increased osmolarity of extracellular fluid",
+      "Normal anion gap metabolic acidosis due to loss of HCO₃⁻ that is compensated by Cl⁻",
+      "High anion gap metabolic acidosis due to loss of both HCO₃⁻ and Cl⁻",
+      "None of the above"
+     ],
+     "answers": [
+      0,
+      2
+     ]
+    },
+    {
+     "id": "q36",
+     "num": "36",
+     "type": "multi",
+     "prompt": "Which of the following may cause excess iron (hemochromatosis)? Select ALL that apply.",
+     "points": 2,
+     "topic": "e",
+     "answerSource": "key",
+     "explanation": "HFE mutations reduce hepcidin, increasing iron absorption, and more apical DMT1 increases iron uptake. Vitamin C deficiency lowers absorption and increased hepcidin blocks ferroportin, reducing iron.",
+     "choices": [
+      "Loss-of-function mutations in the HFE gene on chromosome 6",
+      "Vitamin C deficiency",
+      "Increased density of DMT1 on the apical surface of enterocytes",
+      "Increased hepcidin synthesis by the liver",
+      "Chronic liver disease"
+     ],
+     "answers": [
+      0,
+      2
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Multiple Choice #3: Immune System",
+   "questions": [
+    {
+     "id": "q37",
+     "num": "37",
+     "type": "mc",
+     "prompt": "Which autoimmune disorder is this?",
+     "points": 1,
+     "topic": "i",
+     "answerSource": "key",
+     "context": "A 1-year-old male presents with type 1 diabetes mellitus, chronic diarrhea, and erythematous plaques on his knees and elbows. Stool cultures are negative for pathogenic microorganisms. His vitals and BMI are normal.",
+     "explanation": "IPEX (Immune dysregulation, Polyendocrinopathy, Enteropathy, X-linked) presents in infant boys with early type 1 diabetes, autoimmune enteropathy (diarrhea) and dermatitis.",
+     "choices": [
+      "Mutation in the AIRE gene, causing autoimmune polyendocrine syndrome 1",
+      "Mutation in the FOXP3 gene, causing IPEX syndrome",
+      "Systemic lupus erythematosus",
+      "Rheumatoid arthritis",
+      "Diffuse scleroderma"
+     ],
+     "answer": 1
+    },
+    {
+     "id": "q38",
+     "num": "38",
+     "type": "mc",
+     "prompt": "The variant(s) causing this disease was (were) most likely inherited from which parent(s)?",
+     "points": 1,
+     "topic": "i",
+     "answerSource": "key",
+     "context": "A 1-year-old male presents with type 1 diabetes mellitus, chronic diarrhea, and erythematous plaques on his knees and elbows. Stool cultures are negative for pathogenic microorganisms. His vitals and BMI are normal.",
+     "explanation": "FOXP3 is on the X chromosome and IPEX is X-linked recessive; an affected boy inherits his X from his mother.",
+     "choices": [
+      "Mother only",
+      "Father only",
+      "Both mother and father",
+      "Unknown; this disease does not have a clear pattern of inheritance",
+      "Neither; the disease is caused primarily by environmental factors"
+     ],
+     "answer": 0
+    },
+    {
+     "id": "q39",
+     "num": "39",
+     "type": "mc",
+     "prompt": "What is the underlying cause of the symptoms?",
+     "points": 1,
+     "topic": "i",
+     "answerSource": "key",
+     "context": "A 1-year-old male presents with type 1 diabetes mellitus, chronic diarrhea, and erythematous plaques on his knees and elbows. Stool cultures are negative for pathogenic microorganisms. His vitals and BMI are normal.",
+     "explanation": "FOXP3 is required for regulatory T cells, which secrete the suppressive cytokines TGF-β, IL-10 and IL-35; without them, autoimmunity is unchecked.",
+     "choices": [
+      "Increase in cells secreting TNF, IL-1, IL-6, IL-8, and IL-12",
+      "Increase in cells secreting IFN-gamma and IL-2",
+      "Decrease/dysfunction in cells secreting IL-4, IL-5, IL-6, IL-10, and IL-13",
+      "Increase in cells secreting IL-17, IL-21, and IL-22",
+      "Decrease/dysfunction in cells secreting TGF-beta, IL-10, and IL-35"
+     ],
+     "answer": 4
+    },
+    {
+     "id": "q40",
+     "num": "40",
+     "type": "mc",
+     "prompt": "What disorder does this woman have?",
+     "points": 1,
+     "topic": "i",
+     "answerSource": "key",
+     "context": "A 45-year-old woman presents with fingers that turn white in the cold, difficulty swallowing food and liquids, and tightened skin on the fingertips.",
+     "explanation": "Raynaud phenomenon, esophageal dysmotility and sclerodactyly limited to the fingers are features of CREST (limited scleroderma).",
+     "choices": [
+      "Limited scleroderma (CREST syndrome)",
+      "Diffuse scleroderma",
+      "Systemic lupus erythematosus",
+      "Dermatomyositis",
+      "Psoriasis"
+     ],
+     "answer": 0
+    },
+    {
+     "id": "q41",
+     "num": "41",
+     "type": "mc",
+     "prompt": "Which of the following labs is most likely to be positive in this patient?",
+     "points": 1,
+     "topic": "i",
+     "answerSource": "key",
+     "context": "A 45-year-old woman presents with fingers that turn white in the cold, difficulty swallowing food and liquids, and tightened skin on the fingertips.",
+     "explanation": "Anti-centromere antibodies are characteristic of limited scleroderma (CREST); anti-topoisomerase (Scl-70) goes with diffuse scleroderma.",
+     "choices": [
+      "Anti-CCP antibodies",
+      "Anti-U1-RNP antibodies",
+      "Anti-DNA topoisomerase antibodies",
+      "Anti-centromere antibodies",
+      "Anti-mitochondrial antibodies"
+     ],
+     "answer": 3
+    },
+    {
+     "id": "q42",
+     "num": "42",
+     "type": "multi",
+     "prompt": "The vaccine consists only of a polysaccharide antigen from the bacterial capsule, and does not contain any protein component. What could you most likely conclude based on this? Select ALL that apply.",
+     "points": 2,
+     "topic": "i",
+     "answerSource": "key",
+     "context": "You are vaccinated against a species of bacteria.",
+     "explanation": "Pure polysaccharides cannot be presented on MHC II, so there is no T-cell help: the response is T (thymus)-independent, mostly IgM without class switching, and gives poor memory. Conjugating to a protein fixes this.",
+     "choices": [
+      "The immune response is not significantly different than that from a vaccine with a protein conjugate",
+      "The immune response is thymus-independent",
+      "B cells that produce antibodies to the polysaccharide antigen cannot undergo class switching",
+      "This vaccine is able to establish immunological memory",
+      "None of the above"
+     ],
+     "answers": [
+      1,
+      2
+     ]
+    },
+    {
+     "id": "q43",
+     "num": "43",
+     "type": "mc",
+     "prompt": "When you are exposed to the bacteria after vaccination, your preformed antibodies bind to the bacteria and activate which complement pathway?",
+     "points": 1,
+     "topic": "g",
+     "answerSource": "key",
+     "context": "You are vaccinated against a species of bacteria.",
+     "explanation": "Antigen-antibody complexes bind C1q and start the classical complement pathway.",
+     "choices": [
+      "Classical pathway",
+      "Lectin pathway",
+      "Alternative pathway"
+     ],
+     "answer": 0
+    },
+    {
+     "id": "q44",
+     "num": "44",
+     "type": "multi",
+     "prompt": "In this pathway, which of the following complement proteins is (are) required for the formation of cytolytic pores in the bacteria? Select ALL that apply.",
+     "points": 2,
+     "topic": "g",
+     "answerSource": "key",
+     "context": "You are vaccinated against a species of bacteria.",
+     "explanation": "The classical pathway needs C1q to start and C3b to form the C5 convertase that leads to the membrane attack complex (C5b-9). C3a and C5a are anaphylatoxins, and Bb belongs to the alternative pathway.",
+     "choices": [
+      "C1q",
+      "C3a",
+      "C3b",
+      "Bb",
+      "C5a"
+     ],
+     "answers": [
+      0,
+      2
+     ]
+    },
+    {
+     "id": "q45",
+     "num": "45",
+     "type": "multi",
+     "prompt": "Which of the following statements is (are) true of the respiratory burst? Select ALL that apply.",
+     "points": 2,
+     "topic": "g",
+     "answerSource": "key",
+     "explanation": "In chronic granulomatous disease, phagocytes can use H₂O₂ made by catalase-negative microbes, so mainly catalase-positive organisms cause infection. Neutrophils can also make nitric oxide from L-arginine via iNOS. NADPH oxidase (not SOD) makes superoxide, and MPO deficiency is usually milder.",
+     "choices": [
+      "The enzyme superoxide dismutase generates superoxide from oxygen",
+      "Patients with deficient NADPH oxidase are susceptible to both catalase-positive and catalase-negative organisms because they cannot produce hydrogen peroxide",
+      "Patients with deficient NADPH oxidase are not susceptible to catalase-negative microorganisms because they can co-opt the hydrogen peroxide generated by the microorganisms themselves",
+      "Deficiency of myeloperoxidase is more serious than NADPH oxidase deficiency because hypochlorous acid generation is needed for effective oxidation of bacterial DNA, lipids, and proteins",
+      "Aside from the NADPH oxidase-myeloperoxidase pathway, neutrophils have an additional pathway to generate reactive oxygen species from L-arginine"
+     ],
+     "answers": [
+      2,
+      4
+     ]
+    },
+    {
+     "id": "q46",
+     "num": "46",
+     "type": "mc",
+     "prompt": "During leukocyte extravasation, which of the following interactions is responsible for leukocyte adhesion to vascular endothelium?",
+     "points": 1,
+     "topic": "g",
+     "answerSource": "key",
+     "explanation": "Selectin-sialyl-LewisX binding mediates rolling; firm adhesion is ICAM-1 on endothelium binding LFA-1 integrin on leukocytes; PECAM-1 mediates transmigration.",
+     "choices": [
+      "E-selectin : Sialyl-LewisX",
+      "ICAM-1 : LFA-1 integrin",
+      "PECAM-1 : PECAM-1",
+      "MHC complex : TCR",
+      "CD40 : CD40L"
+     ],
+     "answer": 1
+    },
+    {
+     "id": "q47",
+     "num": "47",
+     "type": "multi",
+     "prompt": "Which of the following statements is (are) true of somatic hypermutation (SHM)? Select ALL that apply.",
+     "points": 2,
+     "topic": "h",
+     "answerSource": "key",
+     "explanation": "SHM happens in B cells (not T cells) and is driven by activation-induced cytidine (not adenosine) deaminase; mutations concentrate in, but are not limited to, CDRs, occur at roughly one per division, and can include insertions/deletions.",
+     "choices": [
+      "Activation-induced adenosine deaminase is the major enzyme involved in generating mutations",
+      "SHM does not occur in T cells",
+      "SHM mutations occur only in the CDR regions",
+      "During each round of SHM, each receptor accumulates, on average, 50-100 mutations",
+      "Insertions and deletions can be introduced during SHM"
+     ],
+     "answers": [
+      1,
+      4
+     ]
+    },
+    {
+     "id": "q48",
+     "num": "48",
+     "type": "multi",
+     "prompt": "Independent of SHM, why do the variable regions of antibody heavy chains have greater diversity than those of light chains? Select ALL that apply.",
+     "points": 2,
+     "topic": "h",
+     "answerSource": "key",
+     "explanation": "Only heavy chains use D segments (VDJ vs VJ), adding combinations and two junctions for N-nucleotide addition, which makes heavy-chain CDR3 longer and more diverse. Both chains have three CDRs, and kappa/lambda are light chains.",
+     "choices": [
+      "There are different heavy chain variable genes for each antibody isotype",
+      "Only heavy chains have diversity (D) genes, allowing for more combinations during variable gene recombination",
+      "Heavy chains have four CDR regions compared to only three in light chains",
+      "There are lambda and kappa heavy chains, each of which has different variable genes",
+      "Heavy chain CDR3 regions are, on average, longer than those in the light chain"
+     ],
+     "answers": [
+      1,
+      4
+     ]
+    },
+    {
+     "id": "q49",
+     "num": "49",
+     "type": "mc",
+     "prompt": "Associated with viral, fungal, and bacterial infections",
+     "points": 1,
+     "topic": "i",
+     "answerSource": "key",
+     "context": "Describe whether each statement is most representative of common variable immunodeficiency, severe combined immunodeficiency, X-linked agammaglobulinemia, DiGeorge syndrome, or none of the above. Each may be used more than once or not at all.",
+     "explanation": "SCID knocks out both T and B cell immunity, so patients get viral, fungal, bacterial and opportunistic infections.",
+     "choices": [
+      "Common variable immunodeficiency",
+      "Severe combined immunodeficiency",
+      "X-linked agammaglobulinemia",
+      "DiGeorge syndrome",
+      "None of the above"
+     ],
+     "answer": 1
+    },
+    {
+     "id": "q50",
+     "num": "50",
+     "type": "mc",
+     "prompt": "May present with hypocalcemia and congenital heart abnormalities",
+     "points": 1,
+     "topic": "i",
+     "answerSource": "key",
+     "context": "Describe whether each statement is most representative of common variable immunodeficiency, severe combined immunodeficiency, X-linked agammaglobulinemia, DiGeorge syndrome, or none of the above. Each may be used more than once or not at all.",
+     "explanation": "DiGeorge (22q11 deletion) affects the 3rd/4th pharyngeal pouches: absent parathyroids (hypocalcemia), thymic aplasia and conotruncal heart defects.",
+     "choices": [
+      "Common variable immunodeficiency",
+      "Severe combined immunodeficiency",
+      "X-linked agammaglobulinemia",
+      "DiGeorge syndrome",
+      "None of the above"
+     ],
+     "answer": 3
+    },
+    {
+     "id": "q51",
+     "num": "51",
+     "type": "mc",
+     "prompt": "May present with non-inflamed staphylococcal abscesses and eczema",
+     "points": 1,
+     "topic": "i",
+     "answerSource": "key",
+     "context": "Describe whether each statement is most representative of common variable immunodeficiency, severe combined immunodeficiency, X-linked agammaglobulinemia, DiGeorge syndrome, or none of the above. Each may be used more than once or not at all.",
+     "explanation": "\"Cold\" staphylococcal abscesses with eczema describe hyper-IgE (Job) syndrome, which is not on the list.",
+     "choices": [
+      "Common variable immunodeficiency",
+      "Severe combined immunodeficiency",
+      "X-linked agammaglobulinemia",
+      "DiGeorge syndrome",
+      "None of the above"
+     ],
+     "answer": 4
+    },
+    {
+     "id": "q52",
+     "num": "52",
+     "type": "mc",
+     "prompt": "Defective tyrosine kinase involved in B cell receptor signaling",
+     "points": 1,
+     "topic": "i",
+     "answerSource": "key",
+     "context": "Describe whether each statement is most representative of common variable immunodeficiency, severe combined immunodeficiency, X-linked agammaglobulinemia, DiGeorge syndrome, or none of the above. Each may be used more than once or not at all.",
+     "explanation": "X-linked agammaglobulinemia is caused by mutations in Bruton tyrosine kinase (BTK), blocking B cell maturation.",
+     "choices": [
+      "Common variable immunodeficiency",
+      "Severe combined immunodeficiency",
+      "X-linked agammaglobulinemia",
+      "DiGeorge syndrome",
+      "None of the above"
+     ],
+     "answer": 2
+    },
+    {
+     "id": "q53",
+     "num": "53",
+     "type": "mc",
+     "prompt": "Mutation in double stranded break repair gene, causing defective V(D)J recombination",
+     "points": 1,
+     "topic": "i",
+     "answerSource": "key",
+     "context": "Describe whether each statement is most representative of common variable immunodeficiency, severe combined immunodeficiency, X-linked agammaglobulinemia, DiGeorge syndrome, or none of the above. Each may be used more than once or not at all.",
+     "explanation": "The key answers \"none of the above\", intending ataxia-telangiectasia (ATM, a double-strand break repair gene). Note that Artemis or DNA-PKcs defects in DSB repair also cause a form of SCID.",
+     "choices": [
+      "Common variable immunodeficiency",
+      "Severe combined immunodeficiency",
+      "X-linked agammaglobulinemia",
+      "DiGeorge syndrome",
+      "None of the above"
+     ],
+     "answer": 4
+    },
+    {
+     "id": "q54",
+     "num": "54",
+     "type": "mc",
+     "prompt": "Skin induration 48 hours after intradermal injection of tuberculin to test for tuberculosis",
+     "points": 1,
+     "topic": "i",
+     "answerSource": "key",
+     "context": "Describe whether each statement is most representative of type I, II, III, or IV hypersensitivity. Each type may be used more than once or not at all.",
+     "explanation": "The PPD test is a delayed-type (T-cell mediated) type IV reaction peaking at 48-72 hours.",
+     "choices": [
+      "Type I hypersensitivity",
+      "Type II hypersensitivity",
+      "Type III hypersensitivity",
+      "Type IV hypersensitivity"
+     ],
+     "answer": 3
+    },
+    {
+     "id": "q55",
+     "num": "55",
+     "type": "mc",
+     "prompt": "Systemic eosinophilia causing blood vessel inflammation and tissue damage",
+     "points": 1,
+     "topic": "i",
+     "answerSource": "key",
+     "context": "Describe whether each statement is most representative of type I, II, III, or IV hypersensitivity. Each type may be used more than once or not at all.",
+     "explanation": "Eosinophil-driven vasculitis (e.g. eosinophilic granulomatosis with polyangiitis) is grouped with Th2/IgE-mediated type I hypersensitivity.",
+     "choices": [
+      "Type I hypersensitivity",
+      "Type II hypersensitivity",
+      "Type III hypersensitivity",
+      "Type IV hypersensitivity"
+     ],
+     "answer": 0
+    },
+    {
+     "id": "q56",
+     "num": "56",
+     "type": "mc",
+     "prompt": "Platelet activation by IgG antibodies bound to heparin-platelet factor 4 complexes",
+     "points": 1,
+     "topic": "i",
+     "answerSource": "key",
+     "context": "Describe whether each statement is most representative of type I, II, III, or IV hypersensitivity. Each type may be used more than once or not at all.",
+     "explanation": "In heparin-induced thrombocytopenia, IgG binds circulating heparin-PF4 complexes, and these immune complexes activate platelets through Fc receptors; the key classifies this as type III (immune complex). Note that many references list HIT as type II, since the antigen ends up on the platelet surface.",
+     "choices": [
+      "Type I hypersensitivity",
+      "Type II hypersensitivity",
+      "Type III hypersensitivity",
+      "Type IV hypersensitivity"
+     ],
+     "answer": 2
+    },
+    {
+     "id": "q57",
+     "num": "57",
+     "type": "mc",
+     "prompt": "Widespread thrombosis of graft vessels observed during an organ transplant operation",
+     "points": 1,
+     "topic": "i",
+     "answerSource": "key",
+     "context": "Describe whether each statement is most representative of type I, II, III, or IV hypersensitivity. Each type may be used more than once or not at all.",
+     "explanation": "Hyperacute rejection, within minutes, is caused by preformed antibodies against graft endothelium: type II hypersensitivity.",
+     "choices": [
+      "Type I hypersensitivity",
+      "Type II hypersensitivity",
+      "Type III hypersensitivity",
+      "Type IV hypersensitivity"
+     ],
+     "answer": 1
+    },
+    {
+     "id": "q58",
+     "num": "58",
+     "type": "mc",
+     "prompt": "Used to reduce chronic inflammation; may cause reactivation of latent tuberculosis",
+     "points": 1,
+     "topic": "i",
+     "answerSource": "key",
+     "context": "There are many classes of immunosuppressive drugs. Describe whether each statement best describes methotrexate, azathioprine, dapsone, TNF-alpha inhibitors, or cyclosporine. Each drug may be used more than once or not at all.",
+     "explanation": "TNF-α maintains granulomas that wall off TB, so TNF inhibitors (infliximab, adalimumab, etanercept) can reactivate latent TB; patients are screened first.",
+     "choices": [
+      "Methotrexate",
+      "Azathioprine",
+      "Dapsone",
+      "TNF-alpha inhibitors",
+      "Cyclosporine"
+     ],
+     "answer": 3
+    },
+    {
+     "id": "q59",
+     "num": "59",
+     "type": "mc",
+     "prompt": "Competitively inhibits an enzyme necessary for both purine and pyrimidine synthesis",
+     "points": 1,
+     "topic": "i",
+     "answerSource": "key",
+     "context": "There are many classes of immunosuppressive drugs. Describe whether each statement best describes methotrexate, azathioprine, dapsone, TNF-alpha inhibitors, or cyclosporine. Each drug may be used more than once or not at all.",
+     "explanation": "Methotrexate is a folate analog that competitively inhibits dihydrofolate reductase, needed for purine and thymidine synthesis.",
+     "choices": [
+      "Methotrexate",
+      "Azathioprine",
+      "Dapsone",
+      "TNF-alpha inhibitors",
+      "Cyclosporine"
+     ],
+     "answer": 0
+    },
+    {
+     "id": "q60",
+     "num": "60",
+     "type": "mc",
+     "prompt": "Prevents dephosphorylation of the NFAT transcription factor in T cells",
+     "points": 1,
+     "topic": "i",
+     "answerSource": "key",
+     "context": "There are many classes of immunosuppressive drugs. Describe whether each statement best describes methotrexate, azathioprine, dapsone, TNF-alpha inhibitors, or cyclosporine. Each drug may be used more than once or not at all.",
+     "explanation": "Cyclosporine binds cyclophilin and inhibits calcineurin, which normally dephosphorylates NFAT to turn on IL-2 transcription.",
+     "choices": [
+      "Methotrexate",
+      "Azathioprine",
+      "Dapsone",
+      "TNF-alpha inhibitors",
+      "Cyclosporine"
+     ],
+     "answer": 4
+    }
+   ]
+  },
+  {
+   "title": "Case Study #1: Jennie's Jeju Journey (Respiratory)",
+   "context": "Jennie Kim has been training to become a K-pop idol for one year. At the start of her training (A) and at the one-year mark (B), her doctors perform a spirometer trace (time vs. lung volume). Note that the two traces use different y-axis scales.",
+   "questions": [
+    {
+     "id": "q61",
+     "num": "61",
+     "type": "free",
+     "prompt": "From the traces, compute Jennie's tidal volume before and after one year of training. Did her tidal volume increase or decrease?",
+     "points": 1.0,
+     "topic": "b",
+     "answerSource": "key",
+     "figures": [
+      {
+       "page": 11,
+       "imgs": [
+        "p11i1"
+       ]
+      }
+     ],
+     "explanation": "Tidal volume is the height of a normal breath on the trace: the difference between the peak and trough of quiet breathing.",
+     "rubric": [
+      {
+       "text": "Before: 450 mL (2650 − 2200) and after: 550 mL (2900 − 2350)",
+       "pts": 0.5
+      },
+      {
+       "text": "Tidal volume increased",
+       "pts": 0.5
+      }
+     ],
+     "modelAnswer": "Before: 2650 − 2200 = 450 mL. After: 2900 − 2350 = 550 mL. Her tidal volume increased."
+    },
+    {
+     "id": "q62",
+     "num": "62",
+     "type": "numeric",
+     "prompt": "Suppose that Jennie's respiratory rate is 13 breaths/minute. Compute Jennie's minute ventilation after one year of training. Round to one decimal place.",
+     "points": 1,
+     "topic": "b",
+     "answerSource": "key",
+     "figures": [
+      {
+       "page": 11,
+       "imgs": [
+        "p11i1"
+       ]
+      }
+     ],
+     "explanation": "Minute ventilation = rate × tidal volume = 13 × 550 mL = 7150 mL/min ≈ 7.2 L/min.",
+     "value": 7.2,
+     "tol": 0.06,
+     "unit": "L/min"
+    },
+    {
+     "id": "q63",
+     "num": "63",
+     "type": "free",
+     "prompt": "Given that Jennie has 130 mL of conducting airways, which value, x or y, should be equal to 130 mL? Explain your answer.",
+     "points": 2,
+     "topic": "b",
+     "answerSource": "key",
+     "context": "In a nitrogen washout (Fowler's) test, the patient breathes in pure oxygen, then makes a full exhalation through a one-way valve that measures instantaneous nitrogen content and volume. The purpose of Fowler's test is to measure anatomical dead space. Jennie's nitrogen washout test is shown.",
+     "figures": [
+      {
+       "page": 12,
+       "imgs": [
+        "p12i1"
+       ]
+      }
+     ],
+     "explanation": "Fowler's method splits phase 2 at its midpoint so that the areas on either side balance; the volume up to that point equals the conducting-airway volume.",
+     "rubric": [
+      {
+       "text": "x",
+       "pts": 1
+      },
+      {
+       "text": "Explanation: x is where N₂ is half its maximum (the midpoint of phase 2), which marks the boundary between gas from the conducting airways (dead space) and alveolar gas from the previous breath",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "x. In Fowler's method the anatomical dead space is the volume exhaled up to the midpoint of the rising N₂ curve (phase 2), where nitrogen-free dead-space gas gives way to nitrogen-containing alveolar gas; this midpoint is x."
+    },
+    {
+     "id": "q64",
+     "num": "64",
+     "type": "multi",
+     "prompt": "Which of the following statements are true about Jennie's nitrogen washout test? Select ALL that apply.",
+     "points": 2,
+     "topic": "b",
+     "answerSource": "corrected",
+     "confidence": "medium",
+     "context": "In a nitrogen washout (Fowler's) test, the patient breathes in pure oxygen, then makes a full exhalation through a one-way valve that measures instantaneous nitrogen content and volume. The purpose of Fowler's test is to measure anatomical dead space. Jennie's nitrogen washout test is shown.",
+     "figures": [
+      {
+       "page": 12,
+       "imgs": [
+        "p12i1"
+       ]
+      }
+     ],
+     "explanation": "Corrected: the key marks C and E, but phase 2 is a mix of dead-space and alveolar gas; the alveolar plateau is phase 3, so D (not E) is true. The first 50 mL (phase 1) is pure dead-space O₂, not the volume inhaled, and closing volume begins at phase 4, not x.",
+     "choices": [
+      "Jennie breathed in 50 mL of pure oxygen.",
+      "Jennie's closing volume is x mL.",
+      "After Jennie exhales 3500 mL of air, there is only residual volume remaining in Jennie's lungs.",
+      "In phase 3, Jennie is exhaling purely alveolar air.",
+      "In phase 2, Jennie is exhaling purely alveolar air."
+     ],
+     "answers": [
+      2,
+      3
+     ]
+    },
+    {
+     "id": "q65",
+     "num": "65",
+     "type": "numeric",
+     "prompt": "What percentage of Jennie's tidal volume while snorkeling is dead space? Round to the nearest whole number.",
+     "points": 2,
+     "topic": "b",
+     "answerSource": "key",
+     "context": "While scuba diving, Jennie uses a snorkel that is 3 cm in diameter and 50 cm long. Jennie has 130 mL of conducting airways, a tidal volume of 550 mL and a respiratory rate of 13 breaths/min.",
+     "explanation": "Dead space = 130 mL + snorkel volume π(1.5 cm)²(50 cm) = 130 + 353 = 483 mL; 483/550 = 88%.",
+     "value": 88,
+     "tol": 1,
+     "unit": "%"
+    },
+    {
+     "id": "q66",
+     "num": "66",
+     "type": "numeric",
+     "prompt": "Compute Jennie's alveolar ventilation while snorkeling. Round to one decimal place.",
+     "points": 2,
+     "topic": "b",
+     "answerSource": "key",
+     "context": "While scuba diving, Jennie uses a snorkel that is 3 cm in diameter and 50 cm long. Jennie has 130 mL of conducting airways, a tidal volume of 550 mL and a respiratory rate of 13 breaths/min.",
+     "explanation": "Alveolar ventilation = (VT − VD) × rate = (550 − 483) mL × 13/min ≈ 870 mL/min ≈ 0.9 L/min (the key writes 0.87 L/min).",
+     "value": 0.87,
+     "tol": 0.04,
+     "unit": "L/min"
+    },
+    {
+     "id": "q67",
+     "num": "67",
+     "type": "free",
+     "prompt": "In truth, the amount of inspired air that is used in ventilation is even less than the theoretically computed alveolar ventilation. Provide one explanation for this phenomenon.",
+     "points": 1,
+     "topic": "b",
+     "answerSource": "key",
+     "explanation": "Physiological dead space = anatomical + alveolar dead space; only the anatomical part was included in the calculation.",
+     "rubric": [
+      {
+       "text": "Ventilation-perfusion (V/Q) inequality: some ventilated alveoli are poorly perfused (alveolar dead space), so physiological dead space exceeds anatomical dead space",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "There is always some ventilation-perfusion inequality: some alveoli are ventilated but poorly perfused, so they act as alveolar dead space. Physiological dead space is therefore larger than the anatomical dead space used in the calculation."
+    },
+    {
+     "id": "q68",
+     "num": "68",
+     "type": "numeric",
+     "prompt": "Suppose the minimum alveolar ventilation required for human survival is 3 L/min. What is the length of the longest snorkel of diameter 3 cm that Jennie could use without putting herself in danger of suffocation? Round to the nearest centimeter.",
+     "points": 3,
+     "topic": "b",
+     "answerSource": "corrected",
+     "confidence": "high",
+     "context": "While scuba diving, Jennie uses a snorkel that is 3 cm in diameter and 50 cm long. Jennie has 130 mL of conducting airways, a tidal volume of 550 mL and a respiratory rate of 13 breaths/min.",
+     "explanation": "Corrected: 3 L/min = (0.55 − 0.13 − Vs) L × 13/min gives Vs = 0.189 L = 189 mL. Length = 189 / (π × 1.5²) = 189 / 7.07 ≈ 27 cm. The key's 84 cm left out π in the cylinder volume.",
+     "value": 27,
+     "tol": 1,
+     "unit": "cm"
+    },
+    {
+     "id": "q69",
+     "num": "69",
+     "type": "multi",
+     "prompt": "While snorkeling, Jennie begins to feel light-headed and feels an overwhelming urge to hyperventilate. Which of the following stimuli-chemoreceptor pairs are contributing to her urge to hyperventilate? Select ALL that apply.",
+     "points": 2,
+     "topic": "b",
+     "answerSource": "key",
+     "explanation": "The huge dead space causes CO₂ retention: peripheral chemoreceptors sense the high PCO₂ directly, and central chemoreceptors respond to the H⁺ formed when CO₂ diffuses into CSF. The key treats central chemoreceptors as H⁺ (not CO₂) sensors, so E is not marked; central receptors do not sense O₂.",
+     "choices": [
+      "High PCO₂ detected by peripheral chemoreceptors.",
+      "High [H⁺] detected by central chemoreceptors.",
+      "Low PO₂ detected by central chemoreceptors.",
+      "Low [H⁺] detected by peripheral chemoreceptors.",
+      "High PCO₂ detected by central chemoreceptors."
+     ],
+     "answers": [
+      0,
+      1
+     ]
+    },
+    {
+     "id": "q70",
+     "num": "70",
+     "type": "free",
+     "prompt": "H⁺ generated by lactic acid and H⁺ generated from the action of carbonic anhydrase both produce changes in ventilation. However, these changes are due to detection by different chemoreceptors. Provide an explanation for this phenomenon. (Hint: the locations of the two main types of chemoreceptors within the body differ. How?)",
+     "points": 2,
+     "topic": "b",
+     "answerSource": "key",
+     "explanation": "The blood-brain barrier is permeable to CO₂ but not to H⁺ or lactate.",
+     "rubric": [
+      {
+       "text": "H⁺ from carbonic anhydrase (CO₂) acts on central and peripheral chemoreceptors, while lactic acid H⁺ acts only on peripheral chemoreceptors",
+       "pts": 1
+      },
+      {
+       "text": "Because central chemoreceptors are behind the blood-brain barrier: CO₂ crosses it, but lactic acid/H⁺ cannot",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Central chemoreceptors in the medulla sit behind the blood-brain barrier. CO₂ crosses the barrier and is converted by carbonic anhydrase to H⁺ in the CSF, stimulating central (and peripheral) chemoreceptors. Lactic acid and H⁺ in blood cannot cross the barrier, so they are detected only by the peripheral (carotid/aortic body) chemoreceptors."
+    },
+    {
+     "id": "q71a",
+     "num": "71a",
+     "type": "free",
+     "prompt": "Draw Jennie's volume-time curve trace (exhaled volume vs. time). Label pertinent values on the y-axis (the x-axis does not need to be labeled).",
+     "points": 3,
+     "topic": "b",
+     "answerSource": "key",
+     "context": "When Jennie returns from scuba diving, her doctors perform a volume-time curve trace. Her FEV₁ is 3.3 L. Her FVC is the same as it was in spirometer trace B (after 1 year of training).",
+     "figures": [
+      {
+       "page": 11,
+       "imgs": [
+        "p11i1"
+       ]
+      }
+     ],
+     "explanation": "FVC is the full exhaled volume (maximum minus minimum on trace B); FEV₁ is the volume exhaled in the first second.",
+     "rubric": [
+      {
+       "text": "FEV₁: the curve reaches 3.3 L at the 1-second mark",
+       "pts": 1
+      },
+      {
+       "text": "FVC: the curve plateaus at 4.7 L (5900 − 1200 mL)",
+       "pts": 1
+      },
+      {
+       "text": "Correct shape: rises steeply from 0 and levels off (concave down, hyperbolic) to a plateau",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Exhaled volume starts at 0 at time 0, rises steeply, passes 3.3 L at t = 1 s, then curves over to a plateau at FVC = 5900 − 1200 = 4700 mL = 4.7 L."
+    },
+    {
+     "id": "q71b",
+     "num": "71b",
+     "type": "numeric",
+     "prompt": "What is Jennie's FEV₁/FVC ratio? Round your answer to the tenth place.",
+     "points": 1,
+     "topic": "b",
+     "answerSource": "key",
+     "context": "When Jennie returns from scuba diving, her doctors perform a volume-time curve trace. Her FEV₁ is 3.3 L. Her FVC is the same as it was in spirometer trace B (after 1 year of training).",
+     "figures": [
+      {
+       "page": 11,
+       "imgs": [
+        "p11i1"
+       ]
+      }
+     ],
+     "explanation": "FEV₁/FVC = 3.3 / 4.7 = 0.70 (70%).",
+     "value": 0.7,
+     "tol": 0.02
+    }
+   ]
+  },
+  {
+   "title": "Case Study #2: Running Up That Mountain (Respiratory)",
+   "context": "Hemoglobin contains four subunits and transitions from a low-affinity T-state to a high-affinity R-state upon O₂ binding. The allosteric binding of CO₂, H⁺, Cl⁻, and BPG changes its conformation so hemoglobin can load and unload O₂ in different tissues. BPG is produced in erythrocytes during glycolysis and stabilizes the T-state by binding in a cavity between the beta-subunits. The binding pocket of BPG in adult hemoglobin is shown (it is lined by His 2, Lys 82 and His 143 residues).",
+   "questions": [
+    {
+     "id": "q72",
+     "num": "72",
+     "type": "mc",
+     "prompt": "Is BPG positively charged or negatively charged?",
+     "points": 1,
+     "topic": "b",
+     "answerSource": "key",
+     "figures": [
+      {
+       "page": 14,
+       "imgs": [
+        "p14i2"
+       ]
+      }
+     ],
+     "explanation": "2,3-BPG carries several negatively charged phosphate and carboxylate groups, which bind the positively charged His and Lys residues lining the pocket.",
+     "choices": [
+      "Positively charged",
+      "Negatively charged"
+     ],
+     "answer": 1
+    },
+    {
+     "id": "q73",
+     "num": "73",
+     "type": "free",
+     "prompt": "Suppose that you have two solutions of hemoglobin, one containing 0 mM BPG and the other containing 5 mM BPG. At extremely high PaO₂, will the two solutions of hemoglobin have equal SaO₂? Why or why not?",
+     "points": 1,
+     "topic": "b",
+     "answerSource": "key",
+     "explanation": "Allosteric effectors change P50, not the plateau.",
+     "rubric": [
+      {
+       "text": "Yes, equal: BPG only right-shifts the curve (lowers affinity) and does not change maximum saturation",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Yes. BPG lowers O₂ affinity and shifts the dissociation curve to the right, but it doesn't change the number of binding sites. At very high PaO₂ both solutions approach 100% saturation."
+    },
+    {
+     "id": "q74",
+     "num": "74",
+     "type": "free",
+     "prompt": "Fetal hemoglobin binds O₂ more strongly than adult hemoglobin. Comparing the structure of the cavity between the two gamma-subunits in fetal hemoglobin to the binding pocket for adult hemoglobin, provide one reason why fetal hemoglobin has a higher affinity for oxygen than adult hemoglobin.",
+     "points": 2,
+     "topic": "b",
+     "answerSource": "key",
+     "figures": [
+      {
+       "page": 14,
+       "imgs": [
+        "p14i2"
+       ]
+      },
+      {
+       "page": 14,
+       "imgs": [
+        "p14i1"
+       ]
+      }
+     ],
+     "explanation": "BPG binding depends on electrostatic attraction to positive residues; removing them weakens BPG's effect.",
+     "rubric": [
+      {
+       "text": "Positively charged residues (His 143) are replaced by uncharged ones (Ser 143, Gly 1) in the gamma-subunit pocket",
+       "pts": 1
+      },
+      {
+       "text": "Less positive charge → weaker BPG binding → less T-state stabilization → left-shifted curve (higher O₂ affinity)",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "In the γ-subunit cavity, positively charged His 143 is replaced by uncharged serine (and glycine appears at position 1). With less positive charge, negatively charged BPG binds more weakly, the T-state is stabilized less, and HbF's O₂ curve shifts left (higher affinity)."
+    },
+    {
+     "id": "q75aa",
+     "num": "75a-A",
+     "type": "short",
+     "prompt": "In peripheral tissues, CO₂ is converted into A⁺ and B⁻ by the action of X in erythrocytes. Identify A⁺.",
+     "points": 1,
+     "topic": "b",
+     "answerSource": "key",
+     "explanation": "CO₂ + H₂O → H₂CO₃ → H⁺ + HCO₃⁻; the cation is H⁺.",
+     "accept": [
+      "H⁺",
+      "H+",
+      "hydrogen ion",
+      "proton",
+      "hydrogen"
+     ]
+    },
+    {
+     "id": "q75ab",
+     "num": "75a-B",
+     "type": "short",
+     "prompt": "In peripheral tissues, CO₂ is converted into A⁺ and B⁻ by the action of X in erythrocytes. Identify B⁻.",
+     "points": 1,
+     "topic": "b",
+     "answerSource": "key",
+     "explanation": "The anion produced from carbonic acid is bicarbonate, HCO₃⁻.",
+     "accept": [
+      "HCO₃⁻",
+      "HCO3-",
+      "bicarbonate",
+      "bicarbonate ion",
+      "HCO3"
+     ]
+    },
+    {
+     "id": "q75ax",
+     "num": "75a-X",
+     "type": "short",
+     "prompt": "In peripheral tissues, CO₂ is converted into A⁺ and B⁻ by the action of X in erythrocytes. Identify X.",
+     "points": 1,
+     "topic": "b",
+     "answerSource": "key",
+     "explanation": "Carbonic anhydrase in red cells catalyzes CO₂ + H₂O ⇌ H₂CO₃.",
+     "accept": [
+      "carbonic anhydrase",
+      "CA",
+      "carbonic anhydrase II"
+     ]
+    },
+    {
+     "id": "q75b",
+     "num": "75b",
+     "type": "short",
+     "prompt": "A mystery ion C⁻ is exchanged for B⁻ to maintain electroneutrality. What is C⁻?",
+     "points": 1,
+     "topic": "b",
+     "answerSource": "key",
+     "explanation": "In the chloride shift, band 3 exchanges HCO₃⁻ out of the red cell for Cl⁻ in.",
+     "accept": [
+      "Cl⁻",
+      "Cl-",
+      "chloride",
+      "chloride ion",
+      "Cl"
+     ]
+    },
+    {
+     "id": "q75c",
+     "num": "75c",
+     "type": "free",
+     "prompt": "You are told that C⁻ ions either increase or decrease the affinity of hemoglobin for O₂ by binding allosterically to hemoglobin, but are not told which is the case. Considering the relative concentration of C⁻ in erythrocytes in peripheral vs. pulmonary tissues, would you expect an increased number of C⁻ ions bound to hemoglobin to increase or decrease hemoglobin's affinity for O₂?",
+     "points": 2,
+     "topic": "b",
+     "answerSource": "key",
+     "explanation": "Effectors concentrated in metabolically active tissue promote unloading; Cl⁻ stabilizes the T-state.",
+     "rubric": [
+      {
+       "text": "Cl⁻ is higher in RBCs in peripheral tissues (more CO₂ → more HCO₃⁻ exchanged for Cl⁻)",
+       "pts": 1
+      },
+      {
+       "text": "Hb should release O₂ in the periphery, so bound Cl⁻ should decrease O₂ affinity (right shift)",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Decrease. In peripheral tissues more CO₂ means more HCO₃⁻ leaves the RBC in exchange for Cl⁻, so intracellular Cl⁻ is high exactly where hemoglobin needs to offload O₂. Bound Cl⁻ should therefore lower O₂ affinity (shift the curve right)."
+    },
+    {
+     "id": "q76a",
+     "num": "76a",
+     "type": "mc",
+     "prompt": "Under low PO₂ conditions, Ca²⁺ channels in the membrane of PASMC (pulmonary artery smooth muscle cells) are opened. Does this lead to vasoconstriction or vasodilation?",
+     "points": 1,
+     "topic": "b",
+     "answerSource": "key",
+     "context": "The Hopper family goes on a high-altitude hiking trip up Mount Hawkins: Jim (38-year-old male with emphysema), Joyce (pregnant 37-year-old female), and Jane (11-year-old female with anemia). On the first few days of the hike, Jim begins to cough up blood and complains of feeling like he was \"drowning,\" despite not being underwater.",
+     "explanation": "Ca²⁺ influx triggers smooth muscle contraction: hypoxic pulmonary vasoconstriction.",
+     "choices": [
+      "Vasoconstriction",
+      "Vasodilation"
+     ],
+     "answer": 0
+    },
+    {
+     "id": "q76b",
+     "num": "76b",
+     "type": "free",
+     "prompt": "There are two types of conditions that can commonly result in low PO₂ conditions in the lung: shunts and clots. Which one of the two conditions is the above response beneficial for? Briefly explain your answer.",
+     "points": 2,
+     "topic": "b",
+     "answerSource": "key",
+     "context": "The Hopper family goes on a high-altitude hiking trip up Mount Hawkins: Jim (38-year-old male with emphysema), Joyce (pregnant 37-year-old female), and Jane (11-year-old female with anemia). On the first few days of the hike, Jim begins to cough up blood and complains of feeling like he was \"drowning,\" despite not being underwater.",
+     "explanation": "A clot already blocks perfusion, so further vasoconstriction does not help there.",
+     "rubric": [
+      {
+       "text": "Shunts",
+       "pts": 1
+      },
+      {
+       "text": "In a shunt, unventilated alveoli are still perfused; constricting vessels to low-PO₂ alveoli redirects blood to well-ventilated alveoli, improving V/Q matching",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Shunts. In a shunt, alveoli are not ventilated but are still perfused, wasting blood flow. Hypoxic vasoconstriction diverts blood away from those poorly ventilated alveoli toward well-ventilated ones, restoring V/Q matching."
+    },
+    {
+     "id": "q76c",
+     "num": "76c",
+     "type": "short",
+     "prompt": "What condition is Jim experiencing that is responsible for his bloody cough and \"drowning\" feelings?",
+     "points": 1,
+     "topic": "c",
+     "answerSource": "key",
+     "context": "The Hopper family goes on a high-altitude hiking trip up Mount Hawkins: Jim (38-year-old male with emphysema), Joyce (pregnant 37-year-old female), and Jane (11-year-old female with anemia). On the first few days of the hike, Jim begins to cough up blood and complains of feeling like he was \"drowning,\" despite not being underwater.",
+     "explanation": "High-altitude pulmonary edema: widespread hypoxic vasoconstriction raises pulmonary pressure and fluid leaks into the alveoli, causing frothy or bloody sputum and a drowning sensation. (The key gives half credit for pulmonary hypertension.)",
+     "accept": [
+      "pulmonary edema",
+      "high-altitude pulmonary edema",
+      "HAPE",
+      "pulmonary oedema"
+     ]
+    },
+    {
+     "id": "q76d",
+     "num": "76d",
+     "type": "free",
+     "prompt": "Based on Jim's diagnosis of emphysema, explain why he is more susceptible to the above condition than Joyce and Jane.",
+     "points": 2,
+     "topic": "c",
+     "answerSource": "key",
+     "context": "The Hopper family goes on a high-altitude hiking trip up Mount Hawkins: Jim (38-year-old male with emphysema), Joyce (pregnant 37-year-old female), and Jane (11-year-old female with anemia). On the first few days of the hike, Jim begins to cough up blood and complains of feeling like he was \"drowning,\" despite not being underwater.",
+     "explanation": "More hypoxic lung means more vasoconstriction and higher capillary pressure.",
+     "rubric": [
+      {
+       "text": "Emphysema already causes V/Q inequality / poorly ventilated (low PO₂) alveoli, and high altitude lowers alveolar PO₂ further",
+       "pts": 1
+      },
+      {
+       "text": "This causes more widespread hypoxic vasoconstriction → higher pulmonary pressure → pulmonary edema",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Emphysema already creates ventilation-perfusion inequality with poorly ventilated, low-PO₂ regions. High altitude lowers alveolar PO₂ further, so more of his pulmonary vessels constrict. Pulmonary pressure rises and fluid is forced into the alveoli (edema)."
+    },
+    {
+     "id": "q77",
+     "num": "77",
+     "type": "multi",
+     "prompt": "After a few days have passed, Jim begins to recover. Which of the following are true about Jim's condition post-recovery from his mysterious sickness? Select ALL that apply.",
+     "points": 2,
+     "topic": "b",
+     "answerSource": "key",
+     "explanation": "Altitude acclimatization increases EPO (and increases, not decreases, BPG), and the Bohr effect means H⁺ promotes O₂ unloading. Hypoxic hyperventilation is driven by peripheral chemoreceptors; adults do not switch on HbF.",
+     "choices": [
+      "BPG production in erythrocytes has decreased, allowing hemoglobin to more effectively load O₂ in the lung.",
+      "Production of erythropoietin in the kidneys is increased.",
+      "Jim is breathing more deeply primarily due to stimulation from central chemoreceptors.",
+      "Jim begins to produce small amounts of fetal hemoglobin, which enables more effective hemoglobin loading.",
+      "An increase in [H⁺] in peripheral tissues increases O₂ offloading."
+     ],
+     "answers": [
+      1,
+      4
+     ]
+    },
+    {
+     "id": "q78ai",
+     "num": "78a-i",
+     "type": "numeric",
+     "prompt": "What percentage of O₂ picked up by hemoglobin in the lungs is offloaded in peripheral tissues in a person with normal hemoglobin? (An approximate reading of the graph is fine.)",
+     "points": 0.5,
+     "topic": "b",
+     "answerSource": "key",
+     "context": "The cabin boiler has been producing CO all night. CO competes with O₂ for hemoglobin binding sites; normally, CO occupying more than 50% of sites is fatal. However, Jane, who is anemic, functions well with half the amount of hemoglobin of a non-anemic person. The graph shows oxygen-hemoglobin dissociation curves for 3 individuals. Assume pO₂ in peripheral tissues is 4 kPa and pO₂ in the lungs is 13 kPa.",
+     "figures": [
+      {
+       "page": 16,
+       "imgs": [
+        "p16i1"
+       ]
+      }
+     ],
+     "explanation": "Normal Hb saturation falls from about 0.97 (13 kPa) to about 0.55-0.6 (4 kPa), so roughly 0.35-0.45 of the binding capacity (about 40%) is offloaded.",
+     "value": 40,
+     "tol": 5,
+     "unit": "%"
+    },
+    {
+     "id": "q78aii",
+     "num": "78a-ii",
+     "type": "numeric",
+     "prompt": "What percentage is offloaded in a person with 50% of hemoglobin binding sites occupied by CO?",
+     "points": 0.5,
+     "topic": "b",
+     "answerSource": "key",
+     "context": "The cabin boiler has been producing CO all night. CO competes with O₂ for hemoglobin binding sites; normally, CO occupying more than 50% of sites is fatal. However, Jane, who is anemic, functions well with half the amount of hemoglobin of a non-anemic person. The graph shows oxygen-hemoglobin dissociation curves for 3 individuals. Assume pO₂ in peripheral tissues is 4 kPa and pO₂ in the lungs is 13 kPa.",
+     "figures": [
+      {
+       "page": 16,
+       "imgs": [
+        "p16i1"
+       ]
+      }
+     ],
+     "explanation": "The 50% COHb curve is nearly flat between 13 kPa (~0.48) and 4 kPa (~0.42), so only about 5-10% is offloaded.",
+     "value": 7.5,
+     "tol": 2.5,
+     "unit": "%"
+    },
+    {
+     "id": "q78aiii",
+     "num": "78a-iii",
+     "type": "numeric",
+     "prompt": "What percentage is offloaded in an anemic individual with 50% hemoglobin?",
+     "points": 0.5,
+     "topic": "b",
+     "answerSource": "key",
+     "context": "The cabin boiler has been producing CO all night. CO competes with O₂ for hemoglobin binding sites; normally, CO occupying more than 50% of sites is fatal. However, Jane, who is anemic, functions well with half the amount of hemoglobin of a non-anemic person. The graph shows oxygen-hemoglobin dissociation curves for 3 individuals. Assume pO₂ in peripheral tissues is 4 kPa and pO₂ in the lungs is 13 kPa.",
+     "figures": [
+      {
+       "page": 16,
+       "imgs": [
+        "p16i1"
+       ]
+      }
+     ],
+     "explanation": "The anemic curve keeps its sigmoid shape: about 0.48 at 13 kPa and about 0.28-0.3 at 4 kPa, so about 15-25% is offloaded.",
+     "value": 20,
+     "tol": 5,
+     "unit": "%"
+    },
+    {
+     "id": "q78b",
+     "num": "78b",
+     "type": "free",
+     "prompt": "Explain how (in terms of shape) and why (physiologically) the O₂ dissociation curve is different in anemic individuals vs. an individual affected by CO poisoning.",
+     "points": 4,
+     "topic": "b",
+     "answerSource": "key",
+     "context": "The cabin boiler has been producing CO all night. CO competes with O₂ for hemoglobin binding sites; normally, CO occupying more than 50% of sites is fatal. However, Jane, who is anemic, functions well with half the amount of hemoglobin of a non-anemic person. The graph shows oxygen-hemoglobin dissociation curves for 3 individuals. Assume pO₂ in peripheral tissues is 4 kPa and pO₂ in the lungs is 13 kPa.",
+     "figures": [
+      {
+       "page": 16,
+       "imgs": [
+        "p16i1"
+       ]
+      }
+     ],
+     "explanation": "This is why 50% COHb is far more dangerous than a 50% drop in hemoglobin.",
+     "rubric": [
+      {
+       "text": "Shape: the anemic curve stays sigmoidal (just scaled to half capacity); the CO curve becomes hyperbolic and left-shifted",
+       "pts": 2
+      },
+      {
+       "text": "Why: CO bound to some heme groups locks hemoglobin in the high-affinity (R) state, disrupting cooperativity, so the remaining O₂ is held tightly; anemic Hb molecules are normal, only fewer",
+       "pts": 2
+      }
+     ],
+     "modelAnswer": "In anemia, each hemoglobin molecule is normal; there is just less of it, so the curve keeps its sigmoidal shape at about half the height. In CO poisoning, CO bound to one heme raises the O₂ affinity of the other hemes (loss of cooperativity, R-state locked), so the curve becomes hyperbolic and left-shifted. O₂ is not released in the tissues."
+    },
+    {
+     "id": "q79",
+     "num": "79",
+     "type": "multi",
+     "prompt": "When Jane, Joyce, and Jim are treated by the paramedics, they are administered 100% oxygen from masks. Select ALL of the following that are true about treatment with 100% oxygen.",
+     "points": 2,
+     "topic": "b",
+     "answerSource": "corrected",
+     "confidence": "medium",
+     "explanation": "Corrected: the key marks only C and E, but D is also true. High-flow O₂ in hypercapnic (CO₂-retaining) patients is a well-known danger: it removes hypoxic drive (the same mechanism as E), worsens V/Q matching and causes the Haldane effect, raising PCO₂. High O₂ does speed CO displacement (C).",
+     "choices": [
+      "Jim's emphysema could be treated with 100% oxygen.",
+      "Jane's anemia could be treated with 100% oxygen.",
+      "Treatment with 100% oxygen is effective for CO poisoning because the increased O₂ concentration enables O₂ to outcompete CO for binding spots.",
+      "Treating patients with hypercapnia with 100% O₂ can be dangerous.",
+      "Treating patients with 100% oxygen can lead to a decrease in ventilation mediated by peripheral chemoreceptors."
+     ],
+     "answers": [
+      2,
+      3,
+      4
+     ]
+    },
+    {
+     "id": "q80",
+     "num": "80",
+     "type": "free",
+     "prompt": "During CO poisoning, increasing PO₂ in the blood can mitigate the effects of CO poisoning, so increasing ventilation would be adaptive. However, the body does not respond to CO poisoning by increasing ventilation. Why? (Hint: what has to happen for the body to increase ventilation?)",
+     "points": 2,
+     "topic": "b",
+     "answerSource": "key",
+     "explanation": "The carotid bodies sense partial pressure, which is unaffected by CO.",
+     "rubric": [
+      {
+       "text": "Dissolved arterial PO₂ (and PCO₂/H⁺) remain normal in CO poisoning",
+       "pts": 1
+      },
+      {
+       "text": "So the central and peripheral chemoreceptors detect no change and don't trigger increased ventilation",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Chemoreceptors respond to dissolved PO₂, PCO₂ and H⁺, not to O₂ content. In CO poisoning, arterial PO₂ is normal even though hemoglobin is occupied by CO. The peripheral and central chemoreceptors therefore sense nothing abnormal and don't increase ventilation."
+    },
+    {
+     "id": "q81",
+     "num": "81",
+     "type": "multi",
+     "prompt": "Select ALL of the following statements that are true.",
+     "points": 2,
+     "topic": "b",
+     "answerSource": "key",
+     "explanation": "CO crosses the placenta and binds HbF even more tightly than HbA. Fetal arterial PO₂ is low (~30 mmHg) and on the steep part of the curve, so fetuses are especially sensitive to CO's left shift.",
+     "choices": [
+      "CO cannot cross the placental barrier.",
+      "CO binds more strongly to fetal hemoglobin than adult hemoglobin.",
+      "Fetuses have a lower arterial PO₂ than adults.",
+      "Fetuses are more sensitive to shifts in the oxygen dissociation curve.",
+      "Because fetal hemoglobin binds O₂ more strongly than adult hemoglobin, it is more resistant to CO poisoning."
+     ],
+     "answers": [
+      1,
+      2,
+      3
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Case Study #3: CTs and Colon Cancer (Digestive)",
+   "context": "The following is a CT scan from a 42-year-old female patient who has intermittent abdominal pain and constipation.",
+   "questions": [
+    {
+     "id": "q82a",
+     "num": "82A",
+     "type": "short",
+     "prompt": "Identify the organ labeled A on the CT (one word).",
+     "points": 0.5,
+     "topic": "d",
+     "answerSource": "key",
+     "figures": [
+      {
+       "page": 18,
+       "imgs": [
+        "p18i1"
+       ]
+      }
+     ],
+     "explanation": "The large organ in the right upper abdomen is the liver (it contains small air pockets, see question 83).",
+     "accept": [
+      "liver"
+     ]
+    },
+    {
+     "id": "q82b",
+     "num": "82B",
+     "type": "short",
+     "prompt": "Identify the organ labeled B on the CT (one word).",
+     "points": 0.5,
+     "topic": "d",
+     "answerSource": "key",
+     "figures": [
+      {
+       "page": 18,
+       "imgs": [
+        "p18i1"
+       ]
+      }
+     ],
+     "explanation": "The rounded, fluid-filled structure below the liver is the gallbladder.",
+     "accept": [
+      "gallbladder",
+      "gall bladder"
+     ]
+    },
+    {
+     "id": "q82c",
+     "num": "82C",
+     "type": "short",
+     "prompt": "Identify the organ labeled C on the CT (one word).",
+     "points": 0.5,
+     "topic": "d",
+     "answerSource": "key",
+     "figures": [
+      {
+       "page": 18,
+       "imgs": [
+        "p18i1"
+       ]
+      }
+     ],
+     "explanation": "The bowel loop next to the gallbladder is the duodenum, which here is fistulized to the gallbladder.",
+     "accept": [
+      "duodenum"
+     ]
+    },
+    {
+     "id": "q82d",
+     "num": "82D",
+     "type": "short",
+     "prompt": "Identify the organ labeled D on the CT (one word).",
+     "points": 0.5,
+     "topic": "d",
+     "answerSource": "key",
+     "figures": [
+      {
+       "page": 18,
+       "imgs": [
+        "p18i1"
+       ]
+      }
+     ],
+     "explanation": "The large fluid-filled organ on the patient's left with rugal folds is the stomach.",
+     "accept": [
+      "stomach"
+     ]
+    },
+    {
+     "id": "q82e",
+     "num": "82E",
+     "type": "short",
+     "prompt": "Identify the organ labeled E on the CT (one word).",
+     "points": 0.5,
+     "topic": "d",
+     "answerSource": "key",
+     "figures": [
+      {
+       "page": 18,
+       "imgs": [
+        "p18i1"
+       ]
+      }
+     ],
+     "explanation": "The soft-tissue organ lying behind the stomach is the pancreas.",
+     "accept": [
+      "pancreas"
+     ]
+    },
+    {
+     "id": "q83",
+     "num": "83",
+     "type": "free",
+     "prompt": "There are two small black regions in organ A. What do they indicate, and is this physiologically normal?",
+     "points": 2,
+     "topic": "f",
+     "answerSource": "key",
+     "figures": [
+      {
+       "page": 18,
+       "imgs": [
+        "p18i1"
+       ]
+      }
+     ],
+     "explanation": "On CT, air is black; air in the bile ducts suggests an abnormal connection to the bowel.",
+     "rubric": [
+      {
+       "text": "They indicate air (gas) in the liver/biliary tree (pneumobilia)",
+       "pts": 1
+      },
+      {
+       "text": "This is not physiologically normal",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "The black regions are air in the biliary tree (pneumobilia). This is abnormal; here it results from a fistula connecting the gallbladder to the gas-filled duodenum."
+    },
+    {
+     "id": "q84",
+     "num": "84",
+     "type": "free",
+     "prompt": "What is the major anatomical abnormality seen in the CT scan? Is this kind of abnormality usually congenital or acquired?",
+     "points": 2,
+     "topic": "f",
+     "answerSource": "key",
+     "figures": [
+      {
+       "page": 18,
+       "imgs": [
+        "p18i1"
+       ]
+      }
+     ],
+     "explanation": "Test writer's note: only 1-2 teams identified the pneumobilia and gallbladder-duodenum fistula.",
+     "rubric": [
+      {
+       "text": "A fistula between the gallbladder and the duodenum (cholecystoduodenal fistula)",
+       "pts": 1
+      },
+      {
+       "text": "Acquired",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "A cholecystoduodenal fistula (an abnormal connection between gallbladder and duodenum). It is acquired, usually a rare complication of chronic gallstone disease eroding through the gallbladder wall."
+    },
+    {
+     "id": "q85",
+     "num": "85",
+     "type": "free",
+     "prompt": "Although not visible on this CT, you suspect this patient may also have gallstones. Identify the type of gallstone she is most likely to have based on the following risk factors, and briefly explain the causative mechanism for each risk factor.\na. Increased estrogen levels due to female sex and obesity\nb. High body fat and dyslipidemia due to obesity\nc. Significantly reduced caloric intake as part of a recent weight loss regimen",
+     "points": 4,
+     "topic": "f",
+     "answerSource": "key",
+     "explanation": "The classic risk factors are the 4 F's: female, fat, fertile, forty.",
+     "rubric": [
+      {
+       "text": "Cholesterol gallstones",
+       "pts": 1
+      },
+      {
+       "text": "a. Estrogen increases cholesterol synthesis/secretion into bile (HMG-CoA reductase)",
+       "pts": 1
+      },
+      {
+       "text": "b. Obesity/dyslipidemia increases cholesterol (bile supersaturated with cholesterol)",
+       "pts": 1
+      },
+      {
+       "text": "c. Reduced caloric intake reduces gallbladder motility (bile stasis)",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Cholesterol stones. (a) Estrogen raises hepatic cholesterol synthesis and secretion into bile. (b) Obesity and dyslipidemia increase biliary cholesterol, supersaturating bile. (c) Rapid weight loss or fasting reduces CCK-driven gallbladder contraction, so bile stagnates and crystals form."
+    },
+    {
+     "id": "q86",
+     "num": "86",
+     "type": "short",
+     "prompt": "Where may gallstone-mediated obstruction occur in this patient that cannot occur in patients without this anatomical abnormality?",
+     "points": 1,
+     "topic": "f",
+     "answerSource": "key",
+     "explanation": "Through the fistula, a large gallstone can pass into the bowel and lodge at the narrowest point (the ileocecal valve), causing gallstone ileus.",
+     "accept": [
+      "gallstone ileus",
+      "small intestine",
+      "ileocecal junction",
+      "ileocecal valve",
+      "terminal ileum",
+      "small bowel"
+     ]
+    },
+    {
+     "id": "q87",
+     "num": "87",
+     "type": "mc",
+     "prompt": "What is the preferred imaging modality for detecting gallstones?",
+     "points": 1,
+     "topic": "f",
+     "answerSource": "key",
+     "explanation": "Right upper quadrant ultrasound is cheap, radiation-free and very sensitive for gallstones, which many CT scans miss.",
+     "choices": [
+      "CT",
+      "Ultrasound",
+      "MRI",
+      "Radionuclide scan",
+      "None of the above"
+     ],
+     "answer": 1
+    },
+    {
+     "id": "q881",
+     "num": "88-1",
+     "type": "mc",
+     "prompt": "Biopsy 1: identify the histology.",
+     "points": 1,
+     "topic": "f",
+     "answerSource": "key",
+     "context": "Five years later, the patient undergoes her first colonoscopy, which reveals several polyps. The polyps are biopsied. For each biopsy, identify the histology and determine whether or not it has malignant potential.",
+     "figures": [
+      {
+       "page": 19,
+       "imgs": [
+        "p19i1"
+       ]
+      }
+     ],
+     "explanation": "Hyperplastic polyp: elongated crypts with a serrated (saw-tooth) upper surface and abundant goblet cells, but no dysplasia. Small hyperplastic polyps have essentially no malignant potential.",
+     "choices": [
+      "Adenomatous polyp, tubular histology",
+      "Adenomatous polyp, villous histology",
+      "Hamartomatous polyp",
+      "Hyperplastic polyp",
+      "Mucosal polyp",
+      "Normal colonic mucosa",
+      "Serrated polyp"
+     ],
+     "answer": 3
+    },
+    {
+     "id": "q881m",
+     "num": "88-1m",
+     "type": "mc",
+     "prompt": "Biopsy 1: does this polyp have malignant potential?",
+     "points": 0.5,
+     "topic": "f",
+     "answerSource": "key",
+     "context": "Five years later, the patient undergoes her first colonoscopy, which reveals several polyps. The polyps are biopsied. For each biopsy, identify the histology and determine whether or not it has malignant potential.",
+     "figures": [
+      {
+       "page": 19,
+       "imgs": [
+        "p19i1"
+       ]
+      }
+     ],
+     "explanation": "Hyperplastic polyp: elongated crypts with a serrated (saw-tooth) upper surface and abundant goblet cells, but no dysplasia. Small hyperplastic polyps have essentially no malignant potential.",
+     "choices": [
+      "Yes",
+      "No"
+     ],
+     "answer": 1
+    },
+    {
+     "id": "q882",
+     "num": "88-2",
+     "type": "mc",
+     "prompt": "Biopsy 2: identify the histology.",
+     "points": 1,
+     "topic": "f",
+     "answerSource": "key",
+     "context": "Five years later, the patient undergoes her first colonoscopy, which reveals several polyps. The polyps are biopsied. For each biopsy, identify the histology and determine whether or not it has malignant potential.",
+     "figures": [
+      {
+       "page": 19,
+       "imgs": [
+        "p19i2"
+       ]
+      }
+     ],
+     "explanation": "Serrated polyp (sessile serrated lesion): serration extends to the crypt bases with dilated, boot-shaped crypts. These progress to cancer via the serrated (BRAF/CpG methylation) pathway.",
+     "choices": [
+      "Adenomatous polyp, tubular histology",
+      "Adenomatous polyp, villous histology",
+      "Hamartomatous polyp",
+      "Hyperplastic polyp",
+      "Mucosal polyp",
+      "Normal colonic mucosa",
+      "Serrated polyp"
+     ],
+     "answer": 6
+    },
+    {
+     "id": "q882m",
+     "num": "88-2m",
+     "type": "mc",
+     "prompt": "Biopsy 2: does this polyp have malignant potential?",
+     "points": 0.5,
+     "topic": "f",
+     "answerSource": "key",
+     "context": "Five years later, the patient undergoes her first colonoscopy, which reveals several polyps. The polyps are biopsied. For each biopsy, identify the histology and determine whether or not it has malignant potential.",
+     "figures": [
+      {
+       "page": 19,
+       "imgs": [
+        "p19i2"
+       ]
+      }
+     ],
+     "explanation": "Serrated polyp (sessile serrated lesion): serration extends to the crypt bases with dilated, boot-shaped crypts. These progress to cancer via the serrated (BRAF/CpG methylation) pathway.",
+     "choices": [
+      "Yes",
+      "No"
+     ],
+     "answer": 0
+    },
+    {
+     "id": "q883",
+     "num": "88-3",
+     "type": "mc",
+     "prompt": "Biopsy 3: identify the histology.",
+     "points": 1,
+     "topic": "f",
+     "answerSource": "key",
+     "context": "Five years later, the patient undergoes her first colonoscopy, which reveals several polyps. The polyps are biopsied. For each biopsy, identify the histology and determine whether or not it has malignant potential.",
+     "figures": [
+      {
+       "page": 19,
+       "imgs": [
+        "p19i3"
+       ]
+      }
+     ],
+     "explanation": "Villous adenoma: long, finger-like fronds lined by dysplastic epithelium. Villous adenomas have the highest malignant potential of the adenomas.",
+     "choices": [
+      "Adenomatous polyp, tubular histology",
+      "Adenomatous polyp, villous histology",
+      "Hamartomatous polyp",
+      "Hyperplastic polyp",
+      "Mucosal polyp",
+      "Normal colonic mucosa",
+      "Serrated polyp"
+     ],
+     "answer": 1
+    },
+    {
+     "id": "q883m",
+     "num": "88-3m",
+     "type": "mc",
+     "prompt": "Biopsy 3: does this polyp have malignant potential?",
+     "points": 0.5,
+     "topic": "f",
+     "answerSource": "key",
+     "context": "Five years later, the patient undergoes her first colonoscopy, which reveals several polyps. The polyps are biopsied. For each biopsy, identify the histology and determine whether or not it has malignant potential.",
+     "figures": [
+      {
+       "page": 19,
+       "imgs": [
+        "p19i3"
+       ]
+      }
+     ],
+     "explanation": "Villous adenoma: long, finger-like fronds lined by dysplastic epithelium. Villous adenomas have the highest malignant potential of the adenomas.",
+     "choices": [
+      "Yes",
+      "No"
+     ],
+     "answer": 0
+    },
+    {
+     "id": "q884",
+     "num": "88-4",
+     "type": "mc",
+     "prompt": "Biopsy 4: identify the histology.",
+     "points": 1,
+     "topic": "f",
+     "answerSource": "key",
+     "context": "Five years later, the patient undergoes her first colonoscopy, which reveals several polyps. The polyps are biopsied. For each biopsy, identify the histology and determine whether or not it has malignant potential.",
+     "figures": [
+      {
+       "page": 19,
+       "imgs": [
+        "p19i4"
+       ]
+      }
+     ],
+     "explanation": "Hamartomatous (juvenile) polyp: disorganized, cystically dilated glands in abundant inflamed lamina propria. Sporadic juvenile polyps are not considered premalignant.",
+     "choices": [
+      "Adenomatous polyp, tubular histology",
+      "Adenomatous polyp, villous histology",
+      "Hamartomatous polyp",
+      "Hyperplastic polyp",
+      "Mucosal polyp",
+      "Normal colonic mucosa",
+      "Serrated polyp"
+     ],
+     "answer": 2
+    },
+    {
+     "id": "q884m",
+     "num": "88-4m",
+     "type": "mc",
+     "prompt": "Biopsy 4: does this polyp have malignant potential?",
+     "points": 0.5,
+     "topic": "f",
+     "answerSource": "key",
+     "context": "Five years later, the patient undergoes her first colonoscopy, which reveals several polyps. The polyps are biopsied. For each biopsy, identify the histology and determine whether or not it has malignant potential.",
+     "figures": [
+      {
+       "page": 19,
+       "imgs": [
+        "p19i4"
+       ]
+      }
+     ],
+     "explanation": "Hamartomatous (juvenile) polyp: disorganized, cystically dilated glands in abundant inflamed lamina propria. Sporadic juvenile polyps are not considered premalignant.",
+     "choices": [
+      "Yes",
+      "No"
+     ],
+     "answer": 1
+    },
+    {
+     "id": "q89",
+     "num": "89",
+     "type": "multi",
+     "prompt": "Which of the following mutations are likely to increase risk of cancer? Select ALL that apply.",
+     "points": 2,
+     "topic": "f",
+     "answerSource": "key",
+     "context": "Mutations in the APC gene, part of the WNT signaling pathway, are found in 80% of colorectal cancers. When WNT ligand is absent, APC is part of a \"destruction complex\" that causes proteasome-mediated degradation of beta-catenin. When WNT ligand is present and binds to the WNT receptor, the destruction complex is sequestered and beta-catenin is not degraded, allowing it to enter the nucleus and bind to transcription activators.",
+     "explanation": "Cancer risk rises when beta-catenin escapes degradation and accumulates (C). The key also counts B, meaning loss-of-function APC mutations that disable the destruction complex. Taken literally, B's wording could imply the opposite. A and D both reduce beta-catenin signaling.",
+     "choices": [
+      "Mutations in the WNT receptor that prevent recognition of WNT ligand",
+      "Mutations in APC that prevent sequestering of the destruction complex",
+      "Mutations in beta-catenin that prevent recognition by the destruction complex",
+      "Mutations in beta-catenin that prevent binding to transcription activators"
+     ],
+     "answers": [
+      1,
+      2
+     ]
+    },
+    {
+     "id": "q90",
+     "num": "90",
+     "type": "free",
+     "prompt": "Heterozygous mutations in APC, where only one of the two copies becomes abnormal, have been found to initiate tumorigenic activity. Hypothesize why this might occur, given that the other copy is unmutated.",
+     "points": 2,
+     "topic": "f",
+     "answerSource": "key",
+     "context": "Mutations in the APC gene, part of the WNT signaling pathway, are found in 80% of colorectal cancers. When WNT ligand is absent, APC is part of a \"destruction complex\" that causes proteasome-mediated degradation of beta-catenin. When WNT ligand is present and binds to the WNT receptor, the destruction complex is sequestered and beta-catenin is not degraded, allowing it to enter the nucleus and bind to transcription activators.",
+     "explanation": "Both mechanisms explain how a single mutant allele can have an effect.",
+     "rubric": [
+      {
+       "text": "Haploinsufficiency (one normal copy is not enough for normal function) OR dominant negative effect (mutant APC interferes with wild-type APC)",
+       "pts": 2
+      }
+     ],
+     "modelAnswer": "Either haploinsufficiency (one working APC copy doesn't make enough protein to keep beta-catenin in check) or a dominant-negative effect (truncated mutant APC joins the destruction complex and disrupts the wild-type protein)."
+    },
+    {
+     "id": "q91a",
+     "num": "91a",
+     "type": "mc",
+     "prompt": "Is APC a tumor suppressor gene or a proto-oncogene?",
+     "points": 1,
+     "topic": "f",
+     "answerSource": "key",
+     "context": "Mutations in the APC gene, part of the WNT signaling pathway, are found in 80% of colorectal cancers. When WNT ligand is absent, APC is part of a \"destruction complex\" that causes proteasome-mediated degradation of beta-catenin. When WNT ligand is present and binds to the WNT receptor, the destruction complex is sequestered and beta-catenin is not degraded, allowing it to enter the nucleus and bind to transcription activators.",
+     "explanation": "APC restrains growth by promoting beta-catenin degradation; losing it promotes cancer, so it is a tumor suppressor.",
+     "choices": [
+      "Tumor suppressor gene",
+      "Proto-oncogene"
+     ],
+     "answer": 0
+    },
+    {
+     "id": "q91b",
+     "num": "91b",
+     "type": "mc",
+     "prompt": "In this class of genes (tumor suppressors), is it typical that heterozygous mutations are sufficient to initiate tumorigenic activity?",
+     "points": 1,
+     "topic": "f",
+     "answerSource": "key",
+     "explanation": "Tumor suppressors usually follow Knudson's two-hit hypothesis, needing loss of both alleles, so heterozygous mutations initiating tumors is atypical.",
+     "choices": [
+      "Typical",
+      "Not typical"
+     ],
+     "answer": 1
+    },
+    {
+     "id": "q92",
+     "num": "92",
+     "type": "free",
+     "prompt": "For either the chromosomal instability or microsatellite instability pathways, define what instability entails and describe the major source(s) of instability.",
+     "points": 2,
+     "topic": "f",
+     "answerSource": "key",
+     "context": "The diagram shows two pathways by which colorectal cancer can arise: the chromosomal instability pathway (top) and the microsatellite instability pathway (bottom).",
+     "figures": [
+      {
+       "page": 20,
+       "imgs": [
+        "p20i1"
+       ]
+      }
+     ],
+     "explanation": "Either pathway earns full credit.",
+     "rubric": [
+      {
+       "text": "Chromosomal instability: errors in chromosome segregation during mitosis (1) causing gains, losses or rearrangements of DNA (1); OR microsatellite instability: errors in DNA replication (0.5) from loss of DNA mismatch repair (0.5), producing mutations in tumor suppressors/proto-oncogenes (1)",
+       "pts": 2
+      }
+     ],
+     "modelAnswer": "Chromosomal instability: frequent errors in chromosome segregation during mitosis cause gains, losses and rearrangements of chromosomes (aneuploidy, LOH). Microsatellite instability: loss of DNA mismatch repair (e.g. MLH1, MSH2) lets replication errors in repetitive microsatellite sequences accumulate, producing mutations in tumor suppressors and proto-oncogenes."
+    },
+    {
+     "id": "q93",
+     "num": "93",
+     "type": "short",
+     "prompt": "With which autosomal dominant genetic condition is the microsatellite instability pathway associated?",
+     "points": 1,
+     "topic": "f",
+     "answerSource": "key",
+     "context": "The diagram shows two pathways by which colorectal cancer can arise: the chromosomal instability pathway (top) and the microsatellite instability pathway (bottom).",
+     "figures": [
+      {
+       "page": 20,
+       "imgs": [
+        "p20i1"
+       ]
+      }
+     ],
+     "explanation": "Lynch syndrome (HNPCC) is caused by germline mismatch-repair gene mutations, producing microsatellite-unstable tumors.",
+     "accept": [
+      "Lynch syndrome",
+      "hereditary nonpolyposis colorectal cancer",
+      "HNPCC",
+      "Lynch"
+     ]
+    },
+    {
+     "id": "q94",
+     "num": "94",
+     "type": "free",
+     "prompt": "As shown in the microsatellite pathway, TGFBR2 mutations that increase TGF-beta signaling can mediate the epithelial-mesenchymal transition of cancer cells. Describe how this process relates to the progression of cancer.",
+     "points": 2,
+     "topic": "f",
+     "answerSource": "key",
+     "context": "The diagram shows two pathways by which colorectal cancer can arise: the chromosomal instability pathway (top) and the microsatellite instability pathway (bottom).",
+     "figures": [
+      {
+       "page": 20,
+       "imgs": [
+        "p20i1"
+       ]
+      }
+     ],
+     "explanation": "EMT is a key step in invasion and metastasis.",
+     "rubric": [
+      {
+       "text": "Cancer cells must acquire a mesenchymal phenotype to metastasize",
+       "pts": 1
+      },
+      {
+       "text": "Epithelial cells are non-motile and cannot invade into blood vessels, while mesenchymal cells can migrate and invade",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "EMT lets cancer cells lose epithelial polarity and cell-cell junctions and become motile, invasive mesenchymal-like cells. These cells can break through the basement membrane, enter blood vessels and metastasize."
+    }
+   ]
+  },
+  {
+   "title": "Case Study #4: MIT Mascot's Medical Malady (Digestive)",
+   "context": "Tim T. Beaver is addicted to McDonald's and has been obese for much of his life. Recently, Tim has been complaining of chest pain and a sour taste in the back of his mouth, as well as trouble swallowing. He goes to MIT Medical and an X-ray of his chest is taken.",
+   "questions": [
+    {
+     "id": "q95",
+     "num": "95",
+     "type": "short",
+     "prompt": "What abnormality is shown on the X-ray? Provide the medical term.",
+     "points": 1,
+     "topic": "f",
+     "answerSource": "key",
+     "figures": [
+      {
+       "page": 21,
+       "imgs": [
+        "p21i1"
+       ]
+      }
+     ],
+     "explanation": "The barium column narrows in the distal esophagus: an esophageal (peptic) stricture caused by chronic acid injury. The key gives half credit for \"narrowed esophagus\".",
+     "accept": [
+      "esophageal stricture",
+      "stricture",
+      "oesophageal stricture",
+      "esophageal stenosis",
+      "peptic stricture",
+      "narrowed esophagus"
+     ]
+    },
+    {
+     "id": "q96",
+     "num": "96",
+     "type": "mc",
+     "prompt": "Which of Tim's symptoms is directly caused by the abnormality shown in the X-ray?",
+     "points": 1,
+     "topic": "f",
+     "answerSource": "key",
+     "figures": [
+      {
+       "page": 21,
+       "imgs": [
+        "p21i1"
+       ]
+      }
+     ],
+     "explanation": "A narrowed esophagus physically obstructs the passage of food, causing dysphagia; chest pain and sour taste come from the acid reflux itself.",
+     "choices": [
+      "Chest pain",
+      "Sour taste",
+      "Trouble swallowing"
+     ],
+     "answer": 2
+    },
+    {
+     "id": "q97a",
+     "num": "97A",
+     "type": "short",
+     "prompt": "Label A on the histology image.",
+     "points": 1,
+     "topic": "d",
+     "answerSource": "key",
+     "context": "An upper endoscopy and esophageal biopsy are performed and stained. A, B, and C are, in no particular order: stomach, normal esophagus, and diseased esophagus. D, E, and F refer to types of epithelium. G and H are types of cells.",
+     "figures": [
+      {
+       "page": 22,
+       "imgs": [
+        "p22i1"
+       ]
+      }
+     ],
+     "explanation": "Region A is covered by thick stratified squamous epithelium: normal esophagus.",
+     "accept": [
+      "normal esophagus",
+      "esophagus",
+      "normal oesophagus"
+     ]
+    },
+    {
+     "id": "q97b",
+     "num": "97B",
+     "type": "short",
+     "prompt": "Label B on the histology image.",
+     "points": 1,
+     "topic": "d",
+     "answerSource": "key",
+     "context": "An upper endoscopy and esophageal biopsy are performed and stained. A, B, and C are, in no particular order: stomach, normal esophagus, and diseased esophagus. D, E, and F refer to types of epithelium. G and H are types of cells.",
+     "figures": [
+      {
+       "page": 22,
+       "imgs": [
+        "p22i1"
+       ]
+      }
+     ],
+     "explanation": "Region B shows columnar epithelium with goblet cells where squamous epithelium should be: the diseased (metaplastic) esophagus.",
+     "accept": [
+      "diseased esophagus",
+      "Barrett's esophagus",
+      "metaplastic esophagus",
+      "Barrett esophagus"
+     ]
+    },
+    {
+     "id": "q97c",
+     "num": "97C",
+     "type": "short",
+     "prompt": "Label C on the histology image.",
+     "points": 1,
+     "topic": "d",
+     "answerSource": "key",
+     "context": "An upper endoscopy and esophageal biopsy are performed and stained. A, B, and C are, in no particular order: stomach, normal esophagus, and diseased esophagus. D, E, and F refer to types of epithelium. G and H are types of cells.",
+     "figures": [
+      {
+       "page": 22,
+       "imgs": [
+        "p22i1"
+       ]
+      }
+     ],
+     "explanation": "Region C has gastric-type simple columnar epithelium and pits: stomach.",
+     "accept": [
+      "stomach",
+      "gastric mucosa"
+     ]
+    },
+    {
+     "id": "q97d",
+     "num": "97D",
+     "type": "short",
+     "prompt": "Label D on the histology image.",
+     "points": 1,
+     "topic": "d",
+     "answerSource": "key",
+     "context": "An upper endoscopy and esophageal biopsy are performed and stained. A, B, and C are, in no particular order: stomach, normal esophagus, and diseased esophagus. D, E, and F refer to types of epithelium. G and H are types of cells.",
+     "figures": [
+      {
+       "page": 22,
+       "imgs": [
+        "p22i1"
+       ]
+      }
+     ],
+     "explanation": "Normal esophagus is lined by non-keratinized stratified squamous epithelium.",
+     "accept": [
+      "stratified squamous epithelium",
+      "nonkeratinized stratified squamous epithelium",
+      "stratified squamous"
+     ]
+    },
+    {
+     "id": "q97e",
+     "num": "97E",
+     "type": "short",
+     "prompt": "Label E on the histology image.",
+     "points": 1,
+     "topic": "d",
+     "answerSource": "key",
+     "context": "An upper endoscopy and esophageal biopsy are performed and stained. A, B, and C are, in no particular order: stomach, normal esophagus, and diseased esophagus. D, E, and F refer to types of epithelium. G and H are types of cells.",
+     "figures": [
+      {
+       "page": 22,
+       "imgs": [
+        "p22i1"
+       ]
+      }
+     ],
+     "explanation": "The key calls E ciliated pseudostratified columnar epithelium. Textbooks usually describe Barrett's metaplasia as intestinal-type columnar epithelium with goblet cells.",
+     "accept": [
+      "ciliated pseudostratified columnar epithelium",
+      "pseudostratified columnar epithelium",
+      "pseudostratified columnar",
+      "columnar epithelium with goblet cells",
+      "intestinal metaplasia"
+     ]
+    },
+    {
+     "id": "q97f",
+     "num": "97F",
+     "type": "short",
+     "prompt": "Label F on the histology image.",
+     "points": 1,
+     "topic": "d",
+     "answerSource": "key",
+     "context": "An upper endoscopy and esophageal biopsy are performed and stained. A, B, and C are, in no particular order: stomach, normal esophagus, and diseased esophagus. D, E, and F refer to types of epithelium. G and H are types of cells.",
+     "figures": [
+      {
+       "page": 22,
+       "imgs": [
+        "p22i1"
+       ]
+      }
+     ],
+     "explanation": "The stomach is lined by simple columnar (mucus-secreting) epithelium.",
+     "accept": [
+      "simple columnar epithelium",
+      "simple columnar"
+     ]
+    },
+    {
+     "id": "q97g",
+     "num": "97G",
+     "type": "short",
+     "prompt": "Label G on the histology image.",
+     "points": 1,
+     "topic": "d",
+     "answerSource": "key",
+     "context": "An upper endoscopy and esophageal biopsy are performed and stained. A, B, and C are, in no particular order: stomach, normal esophagus, and diseased esophagus. D, E, and F refer to types of epithelium. G and H are types of cells.",
+     "figures": [
+      {
+       "page": 22,
+       "imgs": [
+        "p22i1"
+       ]
+      }
+     ],
+     "explanation": "The pale, mucin-filled cells are goblet cells, the hallmark of intestinal metaplasia in Barrett's esophagus.",
+     "accept": [
+      "goblet cell",
+      "goblet cells"
+     ]
+    },
+    {
+     "id": "q97h",
+     "num": "97H",
+     "type": "short",
+     "prompt": "Label H on the histology image.",
+     "points": 1,
+     "topic": "d",
+     "answerSource": "key",
+     "context": "An upper endoscopy and esophageal biopsy are performed and stained. A, B, and C are, in no particular order: stomach, normal esophagus, and diseased esophagus. D, E, and F refer to types of epithelium. G and H are types of cells.",
+     "figures": [
+      {
+       "page": 22,
+       "imgs": [
+        "p22i1"
+       ]
+      }
+     ],
+     "explanation": "The small dark round nuclei in the lamina propria are lymphocytes (inflammatory infiltrate).",
+     "accept": [
+      "lymphocytes",
+      "lymphocyte",
+      "lymphocytic infiltrate"
+     ]
+    },
+    {
+     "id": "q98",
+     "num": "98",
+     "type": "short",
+     "prompt": "What is the above condition (as seen in the histology) known as?",
+     "points": 2,
+     "topic": "f",
+     "answerSource": "key",
+     "figures": [
+      {
+       "page": 22,
+       "imgs": [
+        "p22i1"
+       ]
+      }
+     ],
+     "explanation": "Replacement of esophageal squamous epithelium by intestinal-type columnar epithelium with goblet cells is Barrett's esophagus.",
+     "accept": [
+      "Barrett's esophagus",
+      "Barrett esophagus",
+      "Barrett's oesophagus",
+      "Barretts esophagus"
+     ]
+    },
+    {
+     "id": "q99",
+     "num": "99",
+     "type": "short",
+     "prompt": "Given all the information presented in this case study, what condition is Tim suffering from?",
+     "points": 1,
+     "topic": "f",
+     "answerSource": "key",
+     "explanation": "Obesity, heartburn-type chest pain, sour taste, stricture and Barrett's metaplasia all point to chronic gastroesophageal reflux disease. Test writer's note: some teams correctly identified GERD but wrote it in the wrong box.",
+     "accept": [
+      "GERD",
+      "gastroesophageal reflux disease",
+      "gastroesophageal reflux disorder",
+      "acid reflux",
+      "GORD"
+     ]
+    },
+    {
+     "id": "q100",
+     "num": "100",
+     "type": "free",
+     "prompt": "Occasionally, patients with Disease Y will experience coughing and asthma-like symptoms. Given that Disease Y is a digestive disorder, how is this possible?",
+     "points": 2,
+     "topic": "f",
+     "answerSource": "key",
+     "context": "From here onwards, Tim's condition (GERD) is referred to as Disease Y.",
+     "explanation": "The pharynx is shared by the digestive and respiratory tracts.",
+     "rubric": [
+      {
+       "text": "Refluxed stomach acid travels up the esophagus to the pharynx and is aspirated down the larynx into the airways, irritating them",
+       "pts": 2
+      }
+     ],
+     "modelAnswer": "Acid refluxes all the way up the esophagus to the pharynx and can be aspirated past the larynx into the trachea and bronchi. It irritates the airways and triggers cough and bronchospasm. (Vagal reflexes from the irritated esophagus also contribute.)"
+    },
+    {
+     "id": "q101",
+     "num": "101",
+     "type": "free",
+     "prompt": "Disease Y is common in both obese patients and pregnant women. What is the similarity in obese patients and pregnant women that increases the risk for Disease Y? Explain why.",
+     "points": 2,
+     "topic": "f",
+     "answerSource": "key",
+     "context": "From here onwards, Tim's condition (GERD) is referred to as Disease Y.",
+     "explanation": "Reflux happens when gastric pressure overcomes the LES.",
+     "rubric": [
+      {
+       "text": "Both have increased intra-abdominal pressure",
+       "pts": 1
+      },
+      {
+       "text": "This raises pressure on the stomach, pushing acid through the lower esophageal sphincter",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Both have increased intra-abdominal pressure (fat or the gravid uterus). This compresses the stomach and pushes gastric contents up through the lower esophageal sphincter. (In pregnancy, progesterone also relaxes the LES.)"
+    },
+    {
+     "id": "q102",
+     "num": "102",
+     "type": "free",
+     "prompt": "Tim eats McDonald's a lot, and often complains of worsened chest pain after eating high-fat meals. Provide two reasons why high-fat meals may exacerbate the symptoms of Disease Y.",
+     "points": 2,
+     "topic": "f",
+     "answerSource": "key",
+     "context": "From here onwards, Tim's condition (GERD) is referred to as Disease Y.",
+     "explanation": "Anything that lowers LES tone or delays gastric emptying worsens reflux.",
+     "rubric": [
+      {
+       "text": "Fats increase acid secretion in the stomach",
+       "pts": 1
+      },
+      {
+       "text": "High-fat meals decrease gastric motility/emptying (via enterogastrones such as CCK), so acidic contents stay in the stomach longer (fat also relaxes the LES)",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Fat in the duodenum releases CCK and other enterogastrones that slow gastric emptying, so acidic chyme sits in the stomach longer. CCK also lowers LES tone. The key also cites increased acid secretion after fatty meals."
+    },
+    {
+     "id": "q103",
+     "num": "103",
+     "type": "multi",
+     "prompt": "Which of the following hypothetical drugs would increase gastric motility? Select ALL that apply. A drug that:",
+     "points": 2,
+     "topic": "e",
+     "answerSource": "key",
+     "explanation": "ACh and gastric distension (stomach mechanoreceptors) stimulate gastric contraction. Distension, osmolarity and acid in the small intestine trigger the enterogastric reflex, which slows the stomach; blocking HCO₃⁻ leaves more acid in the duodenum, also inhibiting motility.",
+     "choices": [
+      "Increases acetylcholine release in the enteric nervous system",
+      "Binds to and activates mechanoreceptors in the stomach",
+      "Binds to and activates mechanoreceptors in the small intestine",
+      "Binds to and activates osmoreceptors in the small intestine",
+      "Prevents HCO₃⁻ release from the pancreas"
+     ],
+     "answers": [
+      0,
+      1
+     ]
+    },
+    {
+     "id": "q104a",
+     "num": "104a",
+     "type": "free",
+     "prompt": "You decide to treat Tim with antacids. Why would antacids be effective for treating Disease Y?",
+     "points": 1,
+     "topic": "f",
+     "answerSource": "key",
+     "context": "From here onwards, Tim's condition (GERD) is referred to as Disease Y.",
+     "explanation": "Neutralizing acid relieves symptoms, although it doesn't stop reflux.",
+     "rubric": [
+      {
+       "text": "Antacids are bases that neutralize stomach acid (raising pH so refluxate is less damaging)",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Antacids are weak bases (e.g. CaCO₃, NaHCO₃, Mg(OH)₂) that neutralize HCl, so refluxed contents are less acidic and less damaging to the esophagus."
+    },
+    {
+     "id": "q104b",
+     "num": "104b",
+     "type": "free",
+     "prompt": "After treatment with antacids, Tim begins burping. Provide the chemical equation that explains Tim's burping.",
+     "points": 1,
+     "topic": "e",
+     "answerSource": "key",
+     "context": "From here onwards, Tim's condition (GERD) is referred to as Disease Y.",
+     "explanation": "Carbonate and bicarbonate antacids release carbon dioxide gas when they react with acid.",
+     "rubric": [
+      {
+       "text": "A balanced equation producing CO₂, e.g. NaHCO₃ + HCl → NaCl + H₂O + CO₂ or CaCO₃ + 2HCl → CaCl₂ + H₂O + CO₂",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "NaHCO₃ + HCl → NaCl + H₂O + CO₂ (or CaCO₃ + 2HCl → CaCl₂ + H₂O + CO₂). The CO₂ gas is released by burping."
+    },
+    {
+     "id": "q105",
+     "num": "105",
+     "type": "free",
+     "prompt": "Instead of antacids, you decide to treat Tim with proton pump inhibitors. After prolonged proton pump inhibitor usage, Tim begins to develop anemia. Explain how this might occur.",
+     "points": 2,
+     "topic": "e",
+     "answerSource": "key",
+     "context": "From here onwards, Tim's condition (GERD) is referred to as Disease Y.",
+     "explanation": "Stomach acid is needed to free dietary B12 and to absorb non-heme iron.",
+     "rubric": [
+      {
+       "text": "Reduced acid/parietal cell function impairs intrinsic factor and vitamin B12 absorption (pernicious-type/megaloblastic anemia); low acid also reduces iron absorption",
+       "pts": 2
+      }
+     ],
+     "modelAnswer": "Per the key, parietal-cell acid secretion goes together with intrinsic factor secretion, which is needed to absorb vitamin B12, so B12-deficiency (megaloblastic) anemia develops. Low acid also impairs release of B12 from food protein and reduction of Fe³⁺ to Fe²⁺, reducing iron absorption."
+    }
+   ]
+  },
+  {
+   "title": "Case Study #6: Crash Landing On The Beach (Immune)",
+   "context": "As the chairwoman of a huge fashion company, slim 30-year-old Yoon Se-ri (Se-ri) is always in meetings and doesn't go outside often. One day, she decides to test the company's new bathing suit herself by wearing it to the beach for a day. It's very sunny on the day she chooses to test the bikini, and she begins to regret not having used sunscreen.\n\nOver the next few weeks, Se-ri begins to develop rashes all over her body, particularly a butterfly rash across her cheeks, and complains of stiff joints to everyone around her. In addition, Se-ri, who was already picky about food, begins refusing to eat at all due to nausea and diarrhea. Finally, Se-ri has to take breaks often during meetings because she feels short of breath. Concerned about her well-being, her bodyguard, Ri Jeong Hyeok (Hyeok), takes her to the Sariwon Hospital for treatment.",
+   "questions": [
+    {
+     "id": "q113ara",
+     "num": "113A-RA",
+     "type": "mc",
+     "prompt": "C-reactive protein in rheumatoid arthritis",
+     "points": 0.5,
+     "topic": "i",
+     "answerSource": "key",
+     "context": "Stiff joints can be caused by two types of arthritis: rheumatoid arthritis and osteoarthritis. Osteoarthritis is caused by degeneration, or \"wear-and-tear\", of joints with age. Indicate whether each value most likely would be normal (0), elevated (+), or low (−) in rheumatoid arthritis and osteoarthritis.",
+     "explanation": "RA is a systemic inflammatory disease, so acute-phase reactants such as CRP rise.",
+     "choices": [
+      "Normal (0)",
+      "Elevated (+)",
+      "Low (−)"
+     ],
+     "answer": 1
+    },
+    {
+     "id": "q113aoa",
+     "num": "113A-OA",
+     "type": "mc",
+     "prompt": "C-reactive protein in osteoarthritis",
+     "points": 0.5,
+     "topic": "i",
+     "answerSource": "key",
+     "context": "Stiff joints can be caused by two types of arthritis: rheumatoid arthritis and osteoarthritis. Osteoarthritis is caused by degeneration, or \"wear-and-tear\", of joints with age. Indicate whether each value most likely would be normal (0), elevated (+), or low (−) in rheumatoid arthritis and osteoarthritis.",
+     "explanation": "Osteoarthritis is degenerative wear-and-tear, not systemic inflammation, so CRP stays normal.",
+     "choices": [
+      "Normal (0)",
+      "Elevated (+)",
+      "Low (−)"
+     ],
+     "answer": 0
+    },
+    {
+     "id": "q113bra",
+     "num": "113B-RA",
+     "type": "mc",
+     "prompt": "Platelet count in rheumatoid arthritis",
+     "points": 0.5,
+     "topic": "i",
+     "answerSource": "key",
+     "context": "Stiff joints can be caused by two types of arthritis: rheumatoid arthritis and osteoarthritis. Osteoarthritis is caused by degeneration, or \"wear-and-tear\", of joints with age. Indicate whether each value most likely would be normal (0), elevated (+), or low (−) in rheumatoid arthritis and osteoarthritis.",
+     "explanation": "The key marks platelets as normal in RA. (Reactive thrombocytosis can occur with very active RA, but it isn't a defining feature.)",
+     "choices": [
+      "Normal (0)",
+      "Elevated (+)",
+      "Low (−)"
+     ],
+     "answer": 0
+    },
+    {
+     "id": "q113boa",
+     "num": "113B-OA",
+     "type": "mc",
+     "prompt": "Platelet count in osteoarthritis",
+     "points": 0.5,
+     "topic": "i",
+     "answerSource": "key",
+     "context": "Stiff joints can be caused by two types of arthritis: rheumatoid arthritis and osteoarthritis. Osteoarthritis is caused by degeneration, or \"wear-and-tear\", of joints with age. Indicate whether each value most likely would be normal (0), elevated (+), or low (−) in rheumatoid arthritis and osteoarthritis.",
+     "explanation": "Osteoarthritis does not affect blood counts.",
+     "choices": [
+      "Normal (0)",
+      "Elevated (+)",
+      "Low (−)"
+     ],
+     "answer": 0
+    },
+    {
+     "id": "q113cra",
+     "num": "113C-RA",
+     "type": "mc",
+     "prompt": "Autoantibodies in rheumatoid arthritis",
+     "points": 0.5,
+     "topic": "i",
+     "answerSource": "key",
+     "context": "Stiff joints can be caused by two types of arthritis: rheumatoid arthritis and osteoarthritis. Osteoarthritis is caused by degeneration, or \"wear-and-tear\", of joints with age. Indicate whether each value most likely would be normal (0), elevated (+), or low (−) in rheumatoid arthritis and osteoarthritis.",
+     "explanation": "RA is autoimmune: rheumatoid factor and anti-CCP antibodies are elevated.",
+     "choices": [
+      "Normal (0)",
+      "Elevated (+)",
+      "Low (−)"
+     ],
+     "answer": 1
+    },
+    {
+     "id": "q113coa",
+     "num": "113C-OA",
+     "type": "mc",
+     "prompt": "Autoantibodies in osteoarthritis",
+     "points": 0.5,
+     "topic": "i",
+     "answerSource": "key",
+     "context": "Stiff joints can be caused by two types of arthritis: rheumatoid arthritis and osteoarthritis. Osteoarthritis is caused by degeneration, or \"wear-and-tear\", of joints with age. Indicate whether each value most likely would be normal (0), elevated (+), or low (−) in rheumatoid arthritis and osteoarthritis.",
+     "explanation": "Osteoarthritis is not autoimmune, so there are no autoantibodies.",
+     "choices": [
+      "Normal (0)",
+      "Elevated (+)",
+      "Low (−)"
+     ],
+     "answer": 0
+    },
+    {
+     "id": "q114a",
+     "num": "114A",
+     "type": "mc",
+     "prompt": "Corticosteroids",
+     "points": 1,
+     "topic": "i",
+     "answerSource": "key",
+     "context": "Indicate whether each treatment is effective for rheumatoid arthritis and/or osteoarthritis.",
+     "explanation": "Per the key, corticosteroids treat RA by broadly suppressing the immune response; OA is not an immune disease. (In practice, steroid joint injections are sometimes used for OA flares.)",
+     "choices": [
+      "Rheumatoid arthritis only",
+      "Osteoarthritis only",
+      "Both",
+      "Neither"
+     ],
+     "answer": 0
+    },
+    {
+     "id": "q114b",
+     "num": "114B",
+     "type": "mc",
+     "prompt": "NSAIDs",
+     "points": 1,
+     "topic": "i",
+     "answerSource": "key",
+     "context": "Indicate whether each treatment is effective for rheumatoid arthritis and/or osteoarthritis.",
+     "explanation": "NSAIDs block COX and prostaglandin synthesis, relieving pain and inflammation in both RA and OA.",
+     "choices": [
+      "Rheumatoid arthritis only",
+      "Osteoarthritis only",
+      "Both",
+      "Neither"
+     ],
+     "answer": 2
+    },
+    {
+     "id": "q114c",
+     "num": "114C",
+     "type": "mc",
+     "prompt": "Cyclosporine (inhibits production of IL-2 by helper T cells)",
+     "points": 1,
+     "topic": "i",
+     "answerSource": "key",
+     "context": "Indicate whether each treatment is effective for rheumatoid arthritis and/or osteoarthritis.",
+     "explanation": "Cyclosporine suppresses T-cell activation, which helps autoimmune RA but does nothing for degenerative OA.",
+     "choices": [
+      "Rheumatoid arthritis only",
+      "Osteoarthritis only",
+      "Both",
+      "Neither"
+     ],
+     "answer": 0
+    },
+    {
+     "id": "q115",
+     "num": "115",
+     "type": "short",
+     "prompt": "What is the medical term for shortness of breath?",
+     "points": 1,
+     "topic": "c",
+     "answerSource": "key",
+     "explanation": "Dyspnea is the medical term for the sensation of shortness of breath.",
+     "accept": [
+      "dyspnea",
+      "dyspnoea"
+     ]
+    },
+    {
+     "id": "q116",
+     "num": "116",
+     "type": "free",
+     "prompt": "Identify one measure on the blood test that is not indicative of rheumatoid arthritis, and explain why.",
+     "points": 2,
+     "topic": "i",
+     "answerSource": "key",
+     "context": "At the hospital, the doctors order a complete blood test:\nMeasured value | Normal range | Se-ri's blood\nHematocrit | 36% - 47% | 31%\nAlbumin | 3.5 - 5.5 g/dL | 3.0 g/dL\nAnti-dsDNA antibodies | <30.0 IU/mL | 90 IU/mL\nC3 complement | 55-120 mg/dL | 30 mg/dL\nBilirubin | 0.3-1.2 mg/dL | 3 mg/dL\nPlatelets | 150,000 - 450,000/μL | 100,000/μL\nWhite blood cells | 4,500 - 10,000/μL | 3,000/μL",
+     "explanation": "RA is marked by rheumatoid factor and anti-CCP; anti-dsDNA points to lupus.",
+     "rubric": [
+      {
+       "text": "Anti-dsDNA antibodies (elevated)",
+       "pts": 1
+      },
+      {
+       "text": "Anti-dsDNA is specific to SLE and indicates widespread autoimmunity, which is not seen in rheumatoid arthritis",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Anti-dsDNA antibodies (90 IU/mL). They are highly specific for systemic lupus erythematosus and reflect widespread autoimmunity against nuclear material, which is not a feature of rheumatoid arthritis."
+    },
+    {
+     "id": "q117",
+     "num": "117",
+     "type": "free",
+     "prompt": "Hyeok is afraid that Se-ri might be suffering from sepsis. To placate him, identify one measure on the blood test that rules out sepsis, and explain why.",
+     "points": 2,
+     "topic": "i",
+     "answerSource": "key",
+     "context": "At the hospital, the doctors order a complete blood test:\nMeasured value | Normal range | Se-ri's blood\nHematocrit | 36% - 47% | 31%\nAlbumin | 3.5 - 5.5 g/dL | 3.0 g/dL\nAnti-dsDNA antibodies | <30.0 IU/mL | 90 IU/mL\nC3 complement | 55-120 mg/dL | 30 mg/dL\nBilirubin | 0.3-1.2 mg/dL | 3 mg/dL\nPlatelets | 150,000 - 450,000/μL | 100,000/μL\nWhite blood cells | 4,500 - 10,000/μL | 3,000/μL",
+     "explanation": "Either measure earns full credit with the reasoning.",
+     "rubric": [
+      {
+       "text": "White blood cell count (low) or C3 complement (low)",
+       "pts": 1
+      },
+      {
+       "text": "In sepsis these would be elevated, because sepsis is a severe immune response to infection",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Her white blood cell count (3,000/μL) is low, or her C3 complement (30 mg/dL) is low. Sepsis is an overwhelming immune response to infection, so per the key both WBCs and complement would be elevated."
+    },
+    {
+     "id": "q118",
+     "num": "118",
+     "type": "free",
+     "prompt": "Se-ri is suffering from nausea and diarrhea. From the blood results, identify two values that may be related to her nausea and diarrhea.",
+     "points": 2,
+     "topic": "f",
+     "answerSource": "key",
+     "context": "At the hospital, the doctors order a complete blood test:\nMeasured value | Normal range | Se-ri's blood\nHematocrit | 36% - 47% | 31%\nAlbumin | 3.5 - 5.5 g/dL | 3.0 g/dL\nAnti-dsDNA antibodies | <30.0 IU/mL | 90 IU/mL\nC3 complement | 55-120 mg/dL | 30 mg/dL\nBilirubin | 0.3-1.2 mg/dL | 3 mg/dL\nPlatelets | 150,000 - 450,000/μL | 100,000/μL\nWhite blood cells | 4,500 - 10,000/μL | 3,000/μL",
+     "explanation": "The liver makes albumin and clears bilirubin, so these two values track liver function.",
+     "rubric": [
+      {
+       "text": "Albumin (low)",
+       "pts": 1
+      },
+      {
+       "text": "Bilirubin (high); both are signs of liver damage, related to her digestive problems",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Low albumin and high bilirubin. Both point to liver involvement, which fits with her digestive symptoms."
+    },
+    {
+     "id": "q119",
+     "num": "119",
+     "type": "short",
+     "prompt": "From now on, the disease that Se-ri is suffering from will be referred to as Disease X. What is Disease X?",
+     "points": 2,
+     "topic": "i",
+     "answerSource": "key",
+     "context": "At the hospital, the doctors order a complete blood test:\nMeasured value | Normal range | Se-ri's blood\nHematocrit | 36% - 47% | 31%\nAlbumin | 3.5 - 5.5 g/dL | 3.0 g/dL\nAnti-dsDNA antibodies | <30.0 IU/mL | 90 IU/mL\nC3 complement | 55-120 mg/dL | 30 mg/dL\nBilirubin | 0.3-1.2 mg/dL | 3 mg/dL\nPlatelets | 150,000 - 450,000/μL | 100,000/μL\nWhite blood cells | 4,500 - 10,000/μL | 3,000/μL",
+     "explanation": "Butterfly (malar) rash after sun exposure, arthritis, serositis/dyspnea, cytopenias, low complement and anti-dsDNA antibodies in a young woman are classic for SLE.",
+     "accept": [
+      "systemic lupus erythematosus",
+      "SLE",
+      "lupus"
+     ]
+    },
+    {
+     "id": "q120",
+     "num": "120",
+     "type": "short",
+     "prompt": "Identify one risk factor that Se-ri has for Disease X.",
+     "points": 1,
+     "topic": "i",
+     "answerSource": "key",
+     "explanation": "SLE is about 9 times more common in women, especially of childbearing age. (UV exposure can trigger flares, but the key's answer is female sex.)",
+     "accept": [
+      "female",
+      "female sex",
+      "being a woman",
+      "woman",
+      "female gender"
+     ]
+    },
+    {
+     "id": "q121",
+     "num": "121",
+     "type": "numeric",
+     "prompt": "Suppose the antibody DNA sequence encoding for the light chain has 40 V segments and 8 J segments. The antibody DNA sequence encoding for the heavy chain has 40 V segments, 25 D segments, and 6 J segments. How many distinct antibodies can be produced from this DNA sequence?",
+     "points": 3,
+     "topic": "h",
+     "answerSource": "key",
+     "context": "In healthy individuals, cytotoxic T cells and antibodies produced by B cells only target foreign, or non-self, antigens. This is possible due to a multi-step selection process that occurs in the thymus, bone marrow, and peripheral tissue. The first step begins with the production of B and T cell receptors.",
+     "explanation": "Light chain: 40 × 8 = 320 combinations. Heavy chain: 40 × 25 × 6 = 6,000. Any light chain can pair with any heavy chain: 320 × 6,000 = 1,920,000.",
+     "value": 1920000,
+     "tol": 0
+    },
+    {
+     "id": "q122",
+     "num": "122",
+     "type": "multi",
+     "prompt": "To prepare for the secondary immune response, most B cells undergo a class-switching process to switch from antibodies involved in the primary immune response to antibodies involved in the secondary immune response. Which of the following antibody types are produced primarily in the secondary immune response? Select ALL that apply.",
+     "points": 2,
+     "topic": "h",
+     "answerSource": "key",
+     "explanation": "Naive B cells express IgM and IgD and secrete IgM in the primary response. Class switching in germinal centers produces IgG, IgA and IgE, which dominate the secondary response.",
+     "choices": [
+      "IgG",
+      "IgM",
+      "IgA",
+      "IgD",
+      "IgE"
+     ],
+     "answers": [
+      0,
+      2,
+      4
+     ]
+    },
+    {
+     "id": "q123",
+     "num": "123",
+     "type": "multi",
+     "prompt": "During class switching, genetic recombination in the B cell produces new antibodies that bind to the same antigen yet are of a different class. Which of the following regions of the antibody may be edited during class switching? Select ALL that apply. (Hint: changing which parts of the antibody would preserve the antigen-binding site yet change its class?)",
+     "points": 2,
+     "topic": "h",
+     "answerSource": "corrected",
+     "confidence": "high",
+     "explanation": "Corrected: the key marks CL and CH, but class-switch recombination happens only in the heavy-chain locus, swapping the heavy-chain constant region (Cμ to Cγ, Cα or Cε). The light-chain constant region (κ or λ) does not determine class and is not changed.",
+     "choices": [
+      "VL",
+      "VH",
+      "CL",
+      "CH"
+     ],
+     "answers": [
+      3
+     ]
+    },
+    {
+     "id": "q124a",
+     "num": "124a",
+     "type": "short",
+     "prompt": "This is possible due to the action of what transcriptional regulator?",
+     "points": 1,
+     "topic": "h",
+     "answerSource": "key",
+     "context": "During selection in the thymus, immature T cells are presented with small amounts of every protein present in the body.",
+     "explanation": "AIRE (autoimmune regulator) lets medullary thymic epithelial cells express tissue-specific self-proteins (e.g. insulin) so self-reactive T cells can be deleted.",
+     "accept": [
+      "AIRE",
+      "autoimmune regulator"
+     ]
+    },
+    {
+     "id": "q124b",
+     "num": "124b",
+     "type": "free",
+     "prompt": "If this transcriptional regulator was nonfunctional, what would the consequence be?",
+     "points": 1,
+     "topic": "i",
+     "answerSource": "key",
+     "context": "During selection in the thymus, immature T cells are presented with small amounts of every protein present in the body.",
+     "explanation": "Without AIRE, negative selection misses tissue-specific antigens.",
+     "rubric": [
+      {
+       "text": "Widespread autoimmunity (self-reactive T cells escape negative selection)",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Self-reactive T cells would not be deleted and would escape to the periphery, causing widespread autoimmune disease (as in APECED/APS-1)."
+    },
+    {
+     "id": "q125",
+     "num": "125",
+     "type": "free",
+     "prompt": "During positive selection, immature T cells that bind weakly to self-antigens in the thymus are given survival signals. Given that recognition of self-antigens is not beneficial for the body, what is the purpose of positive selection?",
+     "points": 2,
+     "topic": "h",
+     "answerSource": "key",
+     "explanation": "The point isn't recognizing self-peptide but being able to read MHC at all.",
+     "rubric": [
+      {
+       "text": "It ensures maturing T cells can bind MHC-antigen complexes (self or otherwise) with sufficient strength",
+       "pts": 1
+      },
+      {
+       "text": "T cells that cannot bind MHC-antigen complexes would be useless, so they are destroyed",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Positive selection checks that a T cell's receptor can recognize self-MHC molecules carrying peptide (MHC restriction). T cells that can't bind MHC at all could never respond to any antigen, so they die by neglect."
+    },
+    {
+     "id": "q126",
+     "num": "126",
+     "type": "free",
+     "prompt": "Even after selection in the thymus, naive T cells circulating in the bloodstream may still have T cell receptors that recognize self-antigens. Describe the process by which these T cells are inactivated.",
+     "points": 2,
+     "topic": "h",
+     "answerSource": "key",
+     "explanation": "Activation needs two signals; signal 1 alone causes anergy.",
+     "rubric": [
+      {
+       "text": "Clonal deactivation (anergy)",
+       "pts": 1
+      },
+      {
+       "text": "T cells that bind MHC-antigen complexes in the periphery without a co-stimulatory signal (e.g. B7-CD28, which indicates no proper APC) are deactivated or destroyed",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Peripheral tolerance by clonal anergy: if a T cell's receptor binds peptide-MHC without the second, co-stimulatory signal (B7 on an activated APC binding CD28), the T cell becomes anergic or is deleted. (Regulatory T cells also suppress self-reactive cells.)"
+    },
+    {
+     "id": "q127",
+     "num": "127",
+     "type": "free",
+     "prompt": "Many autoimmune diseases are limited to one organ. However, Disease X causes widespread autoimmune reactions. Explain why this is the case.",
+     "points": 2,
+     "topic": "i",
+     "answerSource": "key",
+     "explanation": "The target antigen is ubiquitous, unlike organ-specific antigens such as TSH receptor or acetylcholine receptor.",
+     "rubric": [
+      {
+       "text": "In SLE, antibodies target dsDNA (nuclear antigens), and all cells contain dsDNA, so the immune reaction is widespread",
+       "pts": 2
+      }
+     ],
+     "modelAnswer": "SLE autoantibodies are directed at nuclear antigens such as dsDNA, which every nucleated cell contains. Immune complexes form and deposit throughout the body (skin, joints, kidneys, serosa), so many organs are affected."
+    },
+    {
+     "id": "q128",
+     "num": "128",
+     "type": "multi",
+     "prompt": "Which of the following drugs would be effective in treating SLE? Select ALL that apply.",
+     "points": 2,
+     "topic": "i",
+     "answerSource": "key",
+     "explanation": "Topical steroids treat the skin rash, boosting Tregs and calcineurin inhibitors suppress autoimmunity, and hydroxychloroquine works by interfering with lysosomes/autophagy and TLR signaling. More B cells would make more autoantibodies (belimumab actually reduces B cells).",
+     "choices": [
+      "Hydrocortisone skin cream",
+      "A drug that increases the activity of regulatory T cells",
+      "Cyclosporine",
+      "A drug that interferes with lysosomal activity and autophagy",
+      "A drug that increases the production of B cells"
+     ],
+     "answers": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "id": "q129",
+     "num": "129",
+     "type": "short",
+     "prompt": "In addition to the blood test, the doctors had taken a radiograph of Se-ri's lung, shown in the figure. What abnormality is shown in the radiograph? Provide the medical term.",
+     "points": 1,
+     "topic": "c",
+     "answerSource": "key",
+     "figures": [
+      {
+       "page": 28,
+       "imgs": [
+        "p28i1"
+       ]
+      }
+     ],
+     "explanation": "The radiograph shows diffuse bilateral hazy opacities consistent with fluid in the lungs: pulmonary edema.",
+     "accept": [
+      "pulmonary edema",
+      "pulmonary oedema",
+      "lung edema"
+     ]
+    },
+    {
+     "id": "q130",
+     "num": "130",
+     "type": "multi",
+     "prompt": "Which of the following conditions may result in similar symptoms as the condition in the radiograph? Select ALL that apply.",
+     "points": 2,
+     "topic": "c",
+     "answerSource": "key",
+     "figures": [
+      {
+       "page": 28,
+       "imgs": [
+        "p28i1"
+       ]
+      }
+     ],
+     "explanation": "Pulmonary edema impairs gas exchange (thickened diffusion barrier, fluid-filled alveoli acting as shunt), causing hypoxemia and dyspnea. Fibrosis, emphysema and shunt also impair gas exchange in the awake patient; sleep apnea and SCLC don't produce the same picture.",
+     "choices": [
+      "Lung fibrosis",
+      "Emphysema",
+      "Shunt",
+      "Sleep apnea",
+      "Small cell lung cancer"
+     ],
+     "answers": [
+      0,
+      1,
+      2
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Case Study #7: Tracheal Transplantation (Integration)",
+   "context": "You are an otolaryngologist performing the first successful tracheal transplant. The patient is a 56-year-old female with long-segment (8 cm) tracheal stenosis and tracheomalacia. Damage to her trachea is primarily due to repeated and prolonged intubation. (Adapted from Genden et al., Am J Transplant 2021)",
+   "questions": [
+    {
+     "id": "q131",
+     "num": "131",
+     "type": "mc",
+     "prompt": "This patient's flow-volume curve best resembles which of the flow-volume curves (A-E) shown?",
+     "points": 2,
+     "topic": "c",
+     "answerSource": "key",
+     "figures": [
+      {
+       "page": 29,
+       "imgs": [
+        "p29i1"
+       ]
+      }
+     ],
+     "explanation": "Long-segment tracheal stenosis is a fixed upper-airway obstruction: both the inspiratory and expiratory limbs are flattened into a plateau, giving the box-shaped curve D.",
+     "choices": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+     ],
+     "answer": 3
+    },
+    {
+     "id": "q132",
+     "num": "132",
+     "type": "free",
+     "prompt": "Identify artery X, and describe the path of blood flow from the aorta to this artery.",
+     "points": 3,
+     "topic": "a",
+     "answerSource": "key",
+     "context": "The diagram depicts the anatomy of and the arterial blood supply to the esophagus and trachea.",
+     "figures": [
+      {
+       "page": 29,
+       "imgs": [
+        "p29i2"
+       ]
+      }
+     ],
+     "explanation": "The inferior thyroid artery is the main supply of the cervical trachea and esophagus.",
+     "rubric": [
+      {
+       "text": "Inferior thyroid artery",
+       "pts": 1
+      },
+      {
+       "text": "Aorta → subclavian artery",
+       "pts": 1
+      },
+      {
+       "text": "→ thyrocervical trunk → inferior thyroid artery",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Artery X is the inferior thyroid artery. Path: aorta → subclavian artery (via the brachiocephalic trunk on the right) → thyrocervical trunk → inferior thyroid artery, which gives off tracheoesophageal branches."
+    },
+    {
+     "id": "q133",
+     "num": "133",
+     "type": "free",
+     "prompt": "Explain why co-transplanting the trachea with a portion of the esophagus (as shown in the diagram) is much easier than transplanting the trachea alone.",
+     "points": 3.0,
+     "topic": "a",
+     "answerSource": "key",
+     "context": "The diagram depicts the anatomy of and the arterial blood supply to the esophagus and trachea.",
+     "figures": [
+      {
+       "page": 29,
+       "imgs": [
+        "p29i2"
+       ]
+      }
+     ],
+     "explanation": "The shared segmental blood supply is the key idea.",
+     "rubric": [
+      {
+       "text": "Transplanting the trachea alone would require microvascular surgery joining the many small tracheoesophageal arteries",
+       "pts": 1.5
+      },
+      {
+       "text": "Transplanting with the esophagus (and thyroid) only requires reattaching the inferior thyroid arteries (+ veins), which are much larger and only two vessels",
+       "pts": 1.5
+      }
+     ],
+     "modelAnswer": "The trachea has no single main artery; it is fed segmentally by many tiny tracheoesophageal branches shared with the esophagus. Transplanting it alone would require microvascular joining of all those small vessels. Taking the esophagus (and thyroid) with it keeps those branches intact, so only the two large inferior thyroid arteries (and veins) need to be connected."
+    },
+    {
+     "id": "q134",
+     "num": "134",
+     "type": "free",
+     "prompt": "What is the name and macromolecular composition of the connective tissue found in the blue rings of the trachea?",
+     "points": 3.0,
+     "topic": "a",
+     "answerSource": "key",
+     "context": "The diagram depicts the anatomy of and the arterial blood supply to the esophagus and trachea.",
+     "figures": [
+      {
+       "page": 29,
+       "imgs": [
+        "p29i2"
+       ]
+      }
+     ],
+     "explanation": "The tracheal C-rings are hyaline cartilage. (The key's itemized credit adds to 3.5 for this 3-point question, so type II and collagen are combined here.)",
+     "rubric": [
+      {
+       "text": "Hyaline",
+       "pts": 0.5
+      },
+      {
+       "text": "cartilage",
+       "pts": 1
+      },
+      {
+       "text": "type II collagen",
+       "pts": 1
+      },
+      {
+       "text": "chondroitin sulfate (proteoglycans)",
+       "pts": 0.5
+      }
+     ],
+     "modelAnswer": "Hyaline cartilage, whose matrix is made of type II collagen fibers and proteoglycans rich in chondroitin sulfate."
+    },
+    {
+     "id": "q135a",
+     "num": "135a",
+     "type": "free",
+     "prompt": "What are the names of the two layers of muscle?",
+     "points": 1.0,
+     "topic": "d",
+     "answerSource": "key",
+     "context": "The esophagus contains two layers of muscle: an outer layer and an inner layer.",
+     "figures": [
+      {
+       "page": 29,
+       "imgs": [
+        "p29i2"
+       ]
+      }
+     ],
+     "explanation": "The muscularis externa of the GI tract has inner circular and outer longitudinal layers.",
+     "rubric": [
+      {
+       "text": "Longitudinal (outer)",
+       "pts": 0.5
+      },
+      {
+       "text": "Circular (inner)",
+       "pts": 0.5
+      }
+     ],
+     "modelAnswer": "The outer layer is longitudinal muscle and the inner layer is circular muscle."
+    },
+    {
+     "id": "q135b",
+     "num": "135b",
+     "type": "short",
+     "prompt": "What type(s) of muscle fibers are found in these muscles, in this segment of the esophagus?",
+     "points": 2,
+     "topic": "d",
+     "answerSource": "key",
+     "context": "The esophagus contains two layers of muscle: an outer layer and an inner layer.",
+     "figures": [
+      {
+       "page": 29,
+       "imgs": [
+        "p29i2"
+       ]
+      }
+     ],
+     "explanation": "The upper third of the esophagus is skeletal, the lower third smooth, and the middle contains a mixture of both; the key's answer for the segment shown is a mixture of skeletal (striated) and smooth muscle, with no partial credit for only one type.",
+     "accept": [
+      "mixture of skeletal and smooth muscle",
+      "skeletal and smooth",
+      "striated and smooth",
+      "both skeletal and smooth muscle",
+      "mixed skeletal and smooth"
+     ]
+    },
+    {
+     "id": "q135c",
+     "num": "135c",
+     "type": "free",
+     "prompt": "Describe the motions of contraction of the inner and outer layers of muscle, and how this leads to peristalsis.",
+     "points": 3,
+     "topic": "d",
+     "answerSource": "key",
+     "context": "The esophagus contains two layers of muscle: an outer layer and an inner layer.",
+     "explanation": "Peristalsis is coordinated contraction behind and relaxation ahead of the bolus.",
+     "rubric": [
+      {
+       "text": "Inner (circular) layer contracts radially, segment by segment, narrowing the lumen",
+       "pts": 1
+      },
+      {
+       "text": "This creates a peristaltic wave that pushes the bolus forward",
+       "pts": 1
+      },
+      {
+       "text": "Outer (longitudinal) layer contracts longitudinally, shortening the segment; the contracted part has higher pressure than the relaxed part ahead",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "The circular layer contracts radially behind the bolus, squeezing the lumen shut segment by segment, while the longitudinal layer contracts to shorten and widen the segment ahead. The pressure behind the bolus is higher than in the relaxed segment in front, so a wave of contraction moves the bolus toward the stomach."
+    },
+    {
+     "id": "q136a1",
+     "num": "136a",
+     "type": "numeric",
+     "prompt": "If HLA loci satisfied Hardy-Weinberg equilibrium conditions, calculate the expected genotype frequency of HLA-B*46:01 homozygotes in this population. Give your answer as a decimal.",
+     "points": 1,
+     "topic": "h",
+     "answerSource": "key",
+     "context": "Prior to donor selection, you decide to do low resolution HLA typing using HLA-A, HLA-B, and HLA-DR loci. The alleles for the patient and their population frequencies are:\nLocus | Allele 1 (allele freq.) | Allele 2 (allele freq.)\nHLA-A | A*24:02 (12.3%) | A*02:03 (7.81%)\nHLA-B | B*46:01 (10.7%) | B*46:01 (10.7%)\nHLA-DR | DRB1*15:02 (7.54%) | DRB1*10:01 (6.63%)",
+     "explanation": "Homozygote frequency = p² = 0.107² ≈ 0.0114 (1.1%).",
+     "value": 0.0114,
+     "tol": 0.0006
+    },
+    {
+     "id": "q136a2",
+     "num": "136a",
+     "type": "numeric",
+     "prompt": "If HLA loci satisfied Hardy-Weinberg equilibrium conditions, calculate the expected genotype frequency of HLA-A*24:02/A*02:03 heterozygotes in this population. Give your answer as a decimal.",
+     "points": 1,
+     "topic": "h",
+     "answerSource": "corrected",
+     "confidence": "high",
+     "context": "Prior to donor selection, you decide to do low resolution HLA typing using HLA-A, HLA-B, and HLA-DR loci. The alleles for the patient and their population frequencies are:\nLocus | Allele 1 (allele freq.) | Allele 2 (allele freq.)\nHLA-A | A*24:02 (12.3%) | A*02:03 (7.81%)\nHLA-B | B*46:01 (10.7%) | B*46:01 (10.7%)\nHLA-DR | DRB1*15:02 (7.54%) | DRB1*10:01 (6.63%)",
+     "explanation": "Corrected: heterozygote frequency = 2pq = 2 × 0.123 × 0.0781 ≈ 0.0192 (1.9%). The key gives pq = 0.0096 (0.96%), leaving out the factor of 2 for the two ways (A*24:02 from either parent) to be heterozygous.",
+     "value": 0.0192,
+     "tol": 0.0006
+    },
+    {
+     "id": "q136b",
+     "num": "136b",
+     "type": "free",
+     "prompt": "You are interested in knowing the probability that any random person in the population is a 6/6 match to the patient. Your teammate suggests multiplying the allele frequencies (i.e., 0.123 × 0.0781 × 0.107 …), but you know this will give you a very wrong answer. Why is this?",
+     "points": 3,
+     "topic": "h",
+     "answerSource": "key",
+     "context": "Prior to donor selection, you decide to do low resolution HLA typing using HLA-A, HLA-B, and HLA-DR loci. The alleles for the patient and their population frequencies are:\nLocus | Allele 1 (allele freq.) | Allele 2 (allele freq.)\nHLA-A | A*24:02 (12.3%) | A*02:03 (7.81%)\nHLA-B | B*46:01 (10.7%) | B*46:01 (10.7%)\nHLA-DR | DRB1*15:02 (7.54%) | DRB1*10:01 (6.63%)",
+     "explanation": "Any of: not independent, linkage disequilibrium, haplotype blocks, certain combinations more likely earns full credit.",
+     "rubric": [
+      {
+       "text": "HLA alleles are not inherited independently: they are in linkage disequilibrium and inherited as haplotype blocks, so certain combinations are much more likely than others",
+       "pts": 3
+      }
+     ],
+     "modelAnswer": "The HLA genes sit close together on chromosome 6 and are inherited as haplotype blocks, so they are in linkage disequilibrium. Some allele combinations occur together far more (or less) often than independent assortment predicts, so multiplying single-allele frequencies gives a very wrong estimate."
+    },
+    {
+     "id": "q137",
+     "num": "137",
+     "type": "multi",
+     "prompt": "After finding a 6/6 match at low resolution, you proceed to high-resolution HLA typing, where results might be reported as \"HLA-DRB1*10:01:02.\" Which of the following information is included in these results? Select ALL that apply.",
+     "points": 2,
+     "topic": "h",
+     "answerSource": "key",
+     "explanation": "In HLA nomenclature the first field is the allele group (10), the second the specific protein (01), the third synonymous coding substitutions (02). Non-coding differences would need a fourth field, and expression changes a suffix letter (e.g. N, L).",
+     "choices": [
+      "Allele group",
+      "Specific HLA protein",
+      "Synonymous substitutions in coding regions",
+      "Differences in non-coding regions",
+      "Changes in gene expression"
+     ],
+     "answers": [
+      0,
+      1,
+      2
+     ]
+    },
+    {
+     "id": "q138",
+     "num": "138",
+     "type": "short",
+     "prompt": "You harvest the esophagus and trachea from an unrelated 37-year-old male who has been declared brain dead. What type of graft is this?",
+     "points": 1,
+     "topic": "h",
+     "answerSource": "key",
+     "explanation": "A graft between genetically different members of the same species is an allograft.",
+     "accept": [
+      "allograft",
+      "allogeneic graft",
+      "allogenic graft",
+      "homograft"
+     ]
+    },
+    {
+     "id": "q139",
+     "num": "139",
+     "type": "free",
+     "prompt": "Suppose you accidentally transplanted the trachea in an inverted manner (i.e., the bottom of the trachea should have been the top). The transplanted trachea receives adequate blood flow, histology of biopsies are normal, and there is no airway obstruction; however, the patient still has problems clearing mucus. What is the likely cause of this issue?",
+     "points": 3,
+     "topic": "a",
+     "answerSource": "key",
+     "explanation": "Cilia have a built-in direction of beat that doesn't change when the tissue is flipped.",
+     "rubric": [
+      {
+       "text": "The mucociliary escalator is defective: cilia keep their original beating direction, so they push mucus back down toward the bronchi instead of up toward the pharynx",
+       "pts": 3
+      }
+     ],
+     "modelAnswer": "The mucociliary escalator fails. Ciliary beat polarity is fixed in the tissue, so in the inverted graft the cilia beat toward the lungs, moving mucus back down toward the bronchi instead of up to the pharynx (Tsuji et al., Respiratory Research 2018)."
+    }
+   ]
+  }
+ ]
+}

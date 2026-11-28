@@ -1,0 +1,3335 @@
+{
+ "id": "cuso23",
+ "title": "Columbia (CUSO) Invitational 2023",
+ "tournament": "Columbia University Science Olympiad Invitational",
+ "year": 2023,
+ "division": "C",
+ "timeLimit": 50,
+ "officialKey": true,
+ "notes": "Answers are from the official key. Corrected: MC 1 (immunoglobulins are also not lymphocytes), 9 (all listed cells are leukocytes), 21 (tidal volume is 500 mL) and 23 (gas exchange is not a conducting-zone function). MC 29 was skipped because none of its choices is correct. The key's free-response answers 11-13 are printed out of order and were matched by content.",
+ "skipped": [
+  {
+   "num": "29",
+   "reason": "No correct choice: every option (fetal hemoglobin, hypothermia, high pH, carbon monoxide) shifts the oxygen dissociation curve to the LEFT; the key's answer (hypothermia) is wrong"
+  }
+ ],
+ "sections": [
+  {
+   "title": "Multiple Choice",
+   "context": "60 multiple choice questions, 1 point each.",
+   "questions": [
+    {
+     "id": "q1",
+     "num": "1",
+     "type": "multi",
+     "prompt": "Which of the following are not lymphocytes? (Select all that apply.)",
+     "points": 1,
+     "topic": "h",
+     "choices": [
+      "B cells",
+      "T cells",
+      "Immunoglobulins",
+      "Interleukins",
+      "None of the above"
+     ],
+     "answers": [
+      2,
+      3
+     ],
+     "answerSource": "corrected",
+     "explanation": "Immunoglobulins (antibodies) are proteins made by plasma cells and interleukins are cytokines; neither is a cell. The official key gives only D (interleukins), but immunoglobulins are equally not lymphocytes, so both C and D are accepted here."
+    },
+    {
+     "id": "q2",
+     "num": "2",
+     "type": "mc",
+     "prompt": "Which cells release histamine during the inflammatory response?",
+     "points": 1,
+     "topic": "g",
+     "choices": [
+      "NK cells",
+      "T cells",
+      "B cells",
+      "Dendritic cells",
+      "None of the above"
+     ],
+     "answer": 4,
+     "answerSource": "key",
+     "explanation": "Histamine is released mainly by mast cells and basophils, neither of which is listed."
+    },
+    {
+     "id": "q3",
+     "num": "3",
+     "type": "mc",
+     "prompt": "Which of the following best describes how antivirals work:",
+     "points": 1,
+     "topic": "i",
+     "choices": [
+      "Destroys the virus",
+      "Boosts immune system",
+      "Increases antiviral bacteria",
+      "Inhibits viral replication",
+      "None of the above"
+     ],
+     "answer": 3,
+     "answerSource": "key",
+     "explanation": "Most antiviral drugs block a step of the viral life cycle (entry, genome replication, assembly or release) rather than destroying virus particles directly."
+    },
+    {
+     "id": "q4",
+     "num": "4",
+     "type": "mc",
+     "prompt": "Which of the following is not part of the lymphatic system?",
+     "points": 1,
+     "topic": "h",
+     "choices": [
+      "Liver",
+      "Spleen",
+      "Thymus",
+      "Tonsils",
+      "Lymph nodes"
+     ],
+     "answer": 0,
+     "answerSource": "key",
+     "explanation": "The spleen, thymus, tonsils and lymph nodes are lymphoid organs; the liver is a digestive and metabolic organ."
+    },
+    {
+     "id": "q5",
+     "num": "5",
+     "type": "mc",
+     "prompt": "Which of these is not a component of humoral immunity?",
+     "points": 1,
+     "topic": "h",
+     "choices": [
+      "antibodies",
+      "Complement proteins",
+      "Haptens",
+      "antimicrobial peptides",
+      "All of the above"
+     ],
+     "answer": 2,
+     "answerSource": "key",
+     "explanation": "Humoral immunity is mediated by soluble factors in body fluids (antibodies, complement, antimicrobial peptides). Haptens are small foreign molecules that become antigenic only when attached to a carrier; they are not part of the immune system."
+    },
+    {
+     "id": "q6",
+     "num": "6",
+     "type": "mc",
+     "prompt": "Which of these are phagocytes?",
+     "points": 1,
+     "topic": "g",
+     "choices": [
+      "Macrophages",
+      "Neutrophils",
+      "Dendritic cells",
+      "More than one of the above",
+      "All of the above"
+     ],
+     "answer": 4,
+     "answerSource": "key",
+     "explanation": "Macrophages, neutrophils and dendritic cells all engulf particles by phagocytosis."
+    },
+    {
+     "id": "q7",
+     "num": "7",
+     "type": "mc",
+     "prompt": "Which of these terms characterizes haptens?",
+     "points": 1,
+     "topic": "h",
+     "choices": [
+      "antigenic",
+      "immunogenic",
+      "nonimmunogenic",
+      "hemolytic",
+      "More than one of the above"
+     ],
+     "answer": 4,
+     "answerSource": "key",
+     "explanation": "Haptens are antigenic (they can bind antibody) but nonimmunogenic on their own (they cannot trigger a response unless bound to a carrier protein), so more than one term applies."
+    },
+    {
+     "id": "q8",
+     "num": "8",
+     "type": "mc",
+     "prompt": "Which of these are not lymphocytes?",
+     "points": 1,
+     "topic": "h",
+     "choices": [
+      "NK cells",
+      "CD4+ cells",
+      "B cells",
+      "Neutrophils",
+      "All of these are lymphocytes"
+     ],
+     "answer": 3,
+     "answerSource": "key",
+     "explanation": "NK cells, CD4+ T cells and B cells are lymphocytes; neutrophils are granulocytes of the myeloid lineage."
+    },
+    {
+     "id": "q9",
+     "num": "9",
+     "type": "mc",
+     "prompt": "Which of these are not leukocytes?",
+     "points": 1,
+     "topic": "h",
+     "choices": [
+      "NK cells",
+      "CD4+ cells",
+      "B cells",
+      "Neutrophils",
+      "All of these are leukocytes"
+     ],
+     "answer": 4,
+     "answerSource": "corrected",
+     "explanation": "Leukocytes are all white blood cells, so NK cells, CD4+ T cells, B cells and neutrophils all qualify. The official key says A (NK cells), but NK cells are lymphocytes and therefore leukocytes, so the answer was corrected to E."
+    },
+    {
+     "id": "q10",
+     "num": "10",
+     "type": "mc",
+     "prompt": "Where do lymphoid precursors develop into mature T cells?",
+     "points": 1,
+     "topic": "h",
+     "choices": [
+      "Bone marrow",
+      "Thymus",
+      "Thyroid",
+      "Spleen",
+      "None of the above"
+     ],
+     "answer": 1,
+     "answerSource": "key",
+     "explanation": "T cell precursors leave the bone marrow and mature, with positive and negative selection, in the thymus."
+    },
+    {
+     "id": "q11",
+     "num": "11",
+     "type": "mc",
+     "prompt": "Acquired Immunodeficiency Syndrome (AIDS) results from infection by the Human Immunodeficiency Virus (HIV); which best describes HIV?",
+     "points": 1,
+     "topic": "i",
+     "choices": [
+      "Retrovirus",
+      "Reovirus",
+      "Hepevirus",
+      "Adenovirus",
+      "All of the above"
+     ],
+     "answer": 0,
+     "answerSource": "key",
+     "explanation": "HIV is an RNA retrovirus: reverse transcriptase copies its RNA genome into DNA that integrates into the host genome."
+    },
+    {
+     "id": "q12",
+     "num": "12",
+     "type": "mc",
+     "prompt": "Women who are or have been pregnant recently are at higher risk of developing this autoimmune disorder.",
+     "points": 1,
+     "topic": "i",
+     "choices": [
+      "Myasthenia gravis",
+      "Hashimoto thyroiditis",
+      "Lymphatic cancer",
+      "Graves Disease",
+      "Severe combined immunodeficiency"
+     ],
+     "answer": 3,
+     "answerSource": "key",
+     "explanation": "Autoimmune thyroid disease often appears or flares after pregnancy; the key gives Graves disease, which commonly presents in women of childbearing age in the postpartum period."
+    },
+    {
+     "id": "q13",
+     "num": "13",
+     "type": "mc",
+     "prompt": "The anti-citrullinated protein antibody is present and is heavily associated with this disorder.",
+     "points": 1,
+     "topic": "i",
+     "choices": [
+      "Rheumatoid arthritis",
+      "Hashimoto thyroiditis",
+      "Psoriatic arthritis",
+      "Common variable immunodeficiency",
+      "Multiple sclerosis"
+     ],
+     "answer": 0,
+     "answerSource": "key",
+     "explanation": "Anti-CCP (anti-citrullinated protein) antibodies are a highly specific marker for rheumatoid arthritis."
+    },
+    {
+     "id": "q14",
+     "num": "14",
+     "type": "mc",
+     "prompt": "Skin develops a burning rash when irritants are exposed to sunlight.",
+     "points": 1,
+     "topic": "i",
+     "choices": [
+      "Anaphylaxis",
+      "urticaria",
+      "Phototoxic dermatitis",
+      "Arthus reaction",
+      "dermatomyositis"
+     ],
+     "answer": 2,
+     "answerSource": "key",
+     "explanation": "Phototoxic dermatitis is a sunburn-like reaction when a chemical on or in the skin is activated by UV light."
+    },
+    {
+     "id": "q15",
+     "num": "15",
+     "type": "mc",
+     "prompt": "Experts recognize 4 courses of this chronic disease: progressive-relapsing, secondary progressive, primary progressive, and relapsing-remitting",
+     "points": 1,
+     "topic": "i",
+     "choices": [
+      "Graves' Disease",
+      "Systemic lupus erythematosus",
+      "Multiple sclerosis",
+      "Psoriasis",
+      "HIV/AIDS"
+     ],
+     "answer": 2,
+     "answerSource": "key",
+     "explanation": "These four clinical courses are the classic categories of multiple sclerosis, an autoimmune demyelinating disease."
+    },
+    {
+     "id": "q16",
+     "num": "16",
+     "type": "mc",
+     "prompt": "A common course of treatment for this disorder are antiretrovirals and nucleoside reverse transcriptase inhibitors.",
+     "points": 1,
+     "topic": "i",
+     "choices": [
+      "Systemic lupus erythematosus",
+      "Common variable immunodeficiency",
+      "HIV/AIDS",
+      "Severe combined immunodeficiency",
+      "Serum sickness"
+     ],
+     "answer": 2,
+     "answerSource": "key",
+     "explanation": "Reverse transcriptase inhibitors block the retroviral enzyme HIV uses to copy its genome, so they are used to treat HIV/AIDS."
+    },
+    {
+     "id": "q17",
+     "num": "17",
+     "type": "mc",
+     "prompt": "Monocytes move from the systemic circulatory system into general connective tissues, where they differentiate into what phagocytic cell type?",
+     "points": 1,
+     "topic": "g",
+     "choices": [
+      "Macrophage",
+      "T cell",
+      "B cell",
+      "Neutrophil"
+     ],
+     "answer": 0,
+     "answerSource": "key",
+     "explanation": "Monocytes that leave the blood and enter tissues differentiate into macrophages."
+    },
+    {
+     "id": "q18",
+     "num": "18",
+     "type": "mc",
+     "prompt": "Myelogenous leukemias are caused by the cancerous production of innate (non-specific) immune system cells: in which tissue is such production most likely to occur?",
+     "points": 1,
+     "topic": "i",
+     "choices": [
+      "Bone marrow",
+      "Spleen",
+      "Lymph node",
+      "Thymus"
+     ],
+     "answer": 0,
+     "answerSource": "key",
+     "explanation": "Myeloid cells are produced from hematopoietic stem cells in the red bone marrow, where myelogenous leukemias arise."
+    },
+    {
+     "id": "q19",
+     "num": "19",
+     "type": "mc",
+     "prompt": "Recognition of self vs. non-self by the adaptive immune system in humans is accomplished in which of the following ways?",
+     "points": 1,
+     "topic": "h",
+     "choices": [
+      "Exposure of B cells to the body's own antigens in the bursa of Fabricius",
+      "Exposure of B cells to the body's own antigens in the thymus",
+      "Exposure of T cells to the body's own antigens in the bursa of Fabricius",
+      "Exposure of T cells to the body's own antigens in the thymus"
+     ],
+     "answer": 3,
+     "answerSource": "key",
+     "explanation": "In the thymus, developing T cells that react strongly to self antigens are deleted (negative selection). The bursa of Fabricius exists only in birds."
+    },
+    {
+     "id": "q20",
+     "num": "20",
+     "type": "mc",
+     "prompt": "In the developing fetus, prenatal hematopoiesis (the differentiation and development of immune cells) is not generally known to occur in which of the following organs?",
+     "points": 1,
+     "topic": "h",
+     "choices": [
+      "Spleen",
+      "Bone marrow",
+      "Appendix",
+      "thymus"
+     ],
+     "answer": 2,
+     "answerSource": "key",
+     "explanation": "Fetal hematopoiesis occurs in the yolk sac, liver, spleen and bone marrow, and T cells develop in the thymus; the appendix is not a hematopoietic site."
+    },
+    {
+     "id": "q21",
+     "num": "21",
+     "type": "mc",
+     "prompt": "The average tidal volume of healthy adult male:",
+     "points": 1,
+     "topic": "b",
+     "choices": [
+      "400 mL",
+      "500 mL",
+      "3000 mL",
+      "2400 mL"
+     ],
+     "answer": 1,
+     "answerSource": "corrected",
+     "explanation": "Resting tidal volume is about 500 mL. The official key says D (2400 mL), but 2400 mL is the functional residual capacity, so the answer was corrected to B."
+    },
+    {
+     "id": "q22",
+     "num": "22",
+     "type": "mc",
+     "prompt": "What is the correct order of the airway branches leading into your lungs?",
+     "points": 1,
+     "topic": "a",
+     "choices": [
+      "Trachea → Bronchioles → Alveolar ducts → bronchi → Alveolar sacs",
+      "Bronchioles → Bronchi → Trachea → Alveolar ducts → Alveolar sacs",
+      "Trachea → Bronchi → Bronchioles → Alveolar sacs → Alveolar ducts",
+      "Trachea → Bronchi → Bronchioles → Alveolar ducts → Alveolar sacs",
+      "Bronchi → Bronchioles → Trachea → Alveolar sacs → Alveolar ducts"
+     ],
+     "answer": 3,
+     "answerSource": "key",
+     "explanation": "Air passes trachea → bronchi → bronchioles (terminal, then respiratory) → alveolar ducts → alveolar sacs."
+    },
+    {
+     "id": "q23",
+     "num": "23",
+     "type": "mc",
+     "prompt": "The airways beyond the larynx can be divided into two zones (the conducting zone and the respiratory zone) based on their functions. Which of the following is not a function of the conducting zone?",
+     "points": 1,
+     "topic": "a",
+     "choices": [
+      "Provides a low resistance pathway for air to flow into the lungs.",
+      "Defends against microbes, toxic chemicals, dust particles, and other foreign substances.",
+      "Provides the site for gas exchange with the blood.",
+      "Warms and moistens the air.",
+      "Participates in sound production."
+     ],
+     "answer": 2,
+     "answerSource": "corrected",
+     "explanation": "Gas exchange happens only in the respiratory zone (respiratory bronchioles, alveolar ducts, alveoli). The official key says E, but textbook lists of conducting-zone functions (e.g. Vander) include sound production, while gas exchange is clearly not one, so the answer was corrected to C."
+    },
+    {
+     "id": "q24",
+     "num": "24",
+     "type": "multi",
+     "prompt": "What is true about lung compliance? (select 2)",
+     "points": 1,
+     "topic": "b",
+     "choices": [
+      "The thickening of the elastic connective tissues of the lung increases compliance.",
+      "The surface tension between water molecules lining the air-filled sacs of the lung increases compliance.",
+      "Surfactants released by type II alveolar cells can prevent the collapse of smaller alveoli into bigger alveoli.",
+      "Shallow breaths and deep breaths equally stimulate the release of surfactant.",
+      "With the same transpulmonary pressure, an increased lung compliance would mean an increase in the lung volume."
+     ],
+     "answers": [
+      2,
+      4
+     ],
+     "answerSource": "key",
+     "explanation": "Surfactant lowers surface tension more in small alveoli, preventing them from emptying into larger ones (law of Laplace), and compliance = ΔV/ΔP, so higher compliance gives more volume for the same transpulmonary pressure. Thickened tissue and surface tension decrease compliance, and deep breaths stimulate surfactant release more."
+    },
+    {
+     "id": "q25",
+     "num": "25",
+     "type": "mc",
+     "prompt": "Bronchodilators are a class of drug often used in the treatment of asthma and COPD, which act on β-adrenergic receptors of the airways to induce smooth muscle relaxation. The anatomic distribution of these receptors is closely correlated to the function of each structural component of the lungs. What structural component(s) of the airway would be most affected by the use of a bronchodilator, and in what functional zone(s) are they found?",
+     "points": 1,
+     "topic": "a",
+     "choices": [
+      "Lobar bronchi and alveoli would be affected equally, and they are both found in the respiratory zone",
+      "Lobar bronchi and alveoli would be affected equally, and they are found in the conducting and respiratory zones respectively",
+      "Lobar bronchi, which are found in the conducting zone",
+      "Alveoli, which are found in the respiratory zone"
+     ],
+     "answer": 2,
+     "answerSource": "key",
+     "explanation": "Bronchodilators relax airway smooth muscle, which surrounds the bronchi and bronchioles of the conducting zone; alveoli have no smooth muscle to relax."
+    },
+    {
+     "id": "q26",
+     "num": "26",
+     "type": "mc",
+     "prompt": "The partial pressures of carbon dioxide and oxygen in the atmosphere at sea level are 0.3 mmHg and 160 mmHg respectively, but the partial pressures of these gasses in blood leaving the lungs are 40 mmHg and 95 mmHg, respectively. What factor most likely accounts for this difference?",
+     "points": 1,
+     "topic": "b",
+     "choices": [
+      "Carbon dioxide is more soluble in the blood than oxygen",
+      "Carbon dioxide is less soluble in the blood than oxygen",
+      "Carbon dioxide more easily diffuses across small membranes than oxygen",
+      "Carbon dioxide less easily diffuses across small membranes than oxygen"
+     ],
+     "answer": 0,
+     "answerSource": "key",
+     "explanation": "CO₂ is about 20 times more soluble in plasma than O₂, so blood carries a large amount of CO₂ (high PCO₂) relative to air."
+    },
+    {
+     "id": "q27",
+     "num": "27",
+     "type": "mc",
+     "prompt": "Interstitial lung disease (ILD) refers to a set of conditions which affect the pulmonary interstitium-- the area of tissue and space which lies between the alveoli and alveolar capillaries. What factor in the setting of severe ILD, would NOT decrease the extent to which oxygen passes from the air sacs of the lungs into the blood?",
+     "points": 1,
+     "topic": "c",
+     "choices": [
+      "Decreased interstitial thickness",
+      "Increased lung elastic recoil",
+      "Decreased lung capacity",
+      "Increased alveolar surface tension"
+     ],
+     "answer": 0,
+     "answerSource": "key",
+     "explanation": "By Fick's law, diffusion is inversely proportional to membrane thickness, so a thinner interstitium would improve, not reduce, oxygen transfer. The other changes reduce ventilation or surface area."
+    },
+    {
+     "id": "q28",
+     "num": "28",
+     "type": "mc",
+     "prompt": "If the mouth and nose are closed at the peak of a complete inspiration, but before expiration, and the breath is held, what is the pressure of gasses within the alveoli relative to the pressure of atmospheric air?",
+     "points": 1,
+     "topic": "b",
+     "choices": [
+      "Alveolar pressure is greater than the pressure of atmospheric air",
+      "Alveolar pressure is equal to the pressure of atmospheric air",
+      "Alveolar pressure is less than the pressure of atmospheric air",
+      "Cannot be predicted without more information"
+     ],
+     "answer": 0,
+     "answerSource": "key",
+     "explanation": "With the airway closed and the inspiratory muscles relaxed, the elastic recoil of the stretched lungs and chest wall compresses the trapped gas, so alveolar pressure rises above atmospheric (the key's answer). At the instant of peak inspiration, before the muscles relax, alveolar pressure equals atmospheric, so this question is debatable."
+    },
+    {
+     "id": "q30",
+     "num": "30",
+     "type": "mc",
+     "prompt": "_______, which is produced during glycolysis, reversibly binds with hemoglobin, allosterically causing it to have a lower affinity for oxygen.",
+     "points": 1,
+     "topic": "b",
+     "choices": [
+      "2,3 BPG",
+      "2,3 diphosphoglycerate",
+      "Carbon dioxide",
+      "Methemoglobinase"
+     ],
+     "answer": 1,
+     "answerSource": "key",
+     "explanation": "2,3-diphosphoglycerate (2,3-DPG, also called 2,3-bisphosphoglycerate or 2,3-BPG) is made in red cells from a glycolytic intermediate and stabilizes the low-affinity T state of hemoglobin. Choices A and B name the same molecule; the key gives B."
+    },
+    {
+     "id": "q31",
+     "num": "31",
+     "type": "mc",
+     "prompt": "The medial wall of the respiratory region, the nasal septum, is smooth, but the lateral walls are thrown into folds by the presence of three shelf-like, bony projections called ________.",
+     "points": 1,
+     "topic": "a",
+     "choices": [
+      "Chordae",
+      "Conchae",
+      "Choanae",
+      "Ethmoid bone"
+     ],
+     "answer": 1,
+     "answerSource": "key",
+     "explanation": "The superior, middle and inferior nasal conchae (turbinates) project from the lateral walls and increase mucosal surface area to warm and humidify air."
+    },
+    {
+     "id": "q32",
+     "num": "32",
+     "type": "mc",
+     "prompt": "Which of the following is true for the nasal vestibule?",
+     "points": 1,
+     "topic": "a",
+     "choices": [
+      "Lined with Pseudostratified epithelium, Sebaceous glands present",
+      "Lined with Pseudostratified epithelium, Sebaceous glands not present",
+      "Lined with Stratified epithelium, Sebaceous glands not present",
+      "Lined with Stratified epithelium, Sebaceous glands present"
+     ],
+     "answer": 3,
+     "answerSource": "key",
+     "explanation": "The vestibule just inside the nostrils is lined by skin (keratinized stratified squamous epithelium) with hairs, sweat glands and sebaceous glands."
+    },
+    {
+     "id": "q33",
+     "num": "33",
+     "type": "mc",
+     "prompt": "Determine the state of the lung in the following H&E stain micrograph:",
+     "points": 1,
+     "topic": "c",
+     "choices": [
+      "Healthy",
+      "Pneumonia",
+      "Pulmonary edema",
+      "Emphysema"
+     ],
+     "answer": 3,
+     "answerSource": "key",
+     "explanation": "The key identifies this as emphysema: alveolar walls are destroyed, leaving fewer, larger, irregular air spaces with thin, broken septa.",
+     "figures": [
+      {
+       "page": 7,
+       "imgs": [
+        "p7i1"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "q34",
+     "num": "34",
+     "type": "mc",
+     "prompt": "Determine the state of the lung in the following H&E stain micrograph:",
+     "points": 1,
+     "topic": "a",
+     "choices": [
+      "Healthy",
+      "Pneumonia",
+      "Pulmonary edema",
+      "Emphysema"
+     ],
+     "answer": 0,
+     "answerSource": "key",
+     "explanation": "The key identifies this as healthy lung: thin, intact alveolar septa forming many small, regular air spaces around a bronchiole and vessel, with no fluid or inflammatory cells.",
+     "figures": [
+      {
+       "page": 8,
+       "imgs": [
+        "p8i1"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "q35",
+     "num": "35",
+     "type": "mc",
+     "prompt": "Determine the state of the lung in the following stained micrograph:",
+     "points": 1,
+     "topic": "c",
+     "choices": [
+      "Healthy",
+      "Pneumonia",
+      "Pulmonary edema",
+      "Emphysema"
+     ],
+     "answer": 1,
+     "answerSource": "key",
+     "explanation": "The image shows many paired, lancet-shaped Gram-positive cocci (diplococci) typical of Streptococcus pneumoniae, the most common cause of bacterial pneumonia.",
+     "figures": [
+      {
+       "page": 8,
+       "imgs": [
+        "p8i2"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "q36",
+     "num": "36",
+     "type": "mc",
+     "prompt": "Determine the state of the lung in the following H&E stain micrograph:",
+     "points": 1,
+     "topic": "c",
+     "choices": [
+      "Healthy",
+      "Pneumonia",
+      "Pulmonary edema",
+      "Emphysema"
+     ],
+     "answer": 2,
+     "answerSource": "key",
+     "explanation": "The alveoli are filled with pale pink, homogeneous proteinaceous fluid (transudate) with few cells, the hallmark of pulmonary edema.",
+     "figures": [
+      {
+       "page": 9,
+       "imgs": [
+        "p9i1"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "q37",
+     "num": "37",
+     "type": "mc",
+     "prompt": "Where are Clara cells found?",
+     "points": 1,
+     "topic": "a",
+     "choices": [
+      "Bronchi",
+      "Bronchiole",
+      "Type I Alveoli",
+      "Type II Alveoli"
+     ],
+     "answer": 1,
+     "answerSource": "key",
+     "explanation": "Clara (club) cells are non-ciliated secretory cells of the bronchiolar epithelium, especially terminal bronchioles."
+    },
+    {
+     "id": "q38",
+     "num": "38",
+     "type": "mc",
+     "prompt": "Mark has the genetic condition called α1-antitrypsin deficiency, which leads to increased neutrophil elastase activity. Which disease is Mark most likely to have?",
+     "points": 1,
+     "topic": "c",
+     "choices": [
+      "Pneumonia",
+      "Pulmonary fibrosis",
+      "Emphysema",
+      "Respiratory distress syndrome"
+     ],
+     "answer": 2,
+     "answerSource": "key",
+     "explanation": "Without α1-antitrypsin to inhibit it, neutrophil elastase destroys alveolar wall elastin, causing (panacinar) emphysema."
+    },
+    {
+     "id": "q39",
+     "num": "39",
+     "type": "mc",
+     "prompt": "Which type of cartilage are the C-rings of the trachea made from?",
+     "points": 1,
+     "topic": "a",
+     "choices": [
+      "Fibrous cartilage",
+      "Hyaline cartilage",
+      "Elastic cartilage",
+      "Annulus cartilage"
+     ],
+     "answer": 1,
+     "answerSource": "key",
+     "explanation": "The tracheal C-shaped rings are hyaline cartilage, which keeps the airway open."
+    },
+    {
+     "id": "q40",
+     "num": "40",
+     "type": "mc",
+     "prompt": "A patient presents with salty sweat, cough that produces sputum; frequent lung infections; intestinal blockage What disorder is described by the list above?",
+     "points": 1,
+     "topic": "c",
+     "choices": [
+      "Cystic fibrosis",
+      "COPD",
+      "Asthma",
+      "Tuberculosis"
+     ],
+     "answer": 0,
+     "answerSource": "key",
+     "explanation": "Defective CFTR chloride channels cause salty sweat, thick mucus in the airways (cough, recurrent infections) and thick intestinal secretions (meconium ileus/obstruction): cystic fibrosis."
+    },
+    {
+     "id": "q41",
+     "num": "41",
+     "type": "mc",
+     "prompt": "Which of the following is the largest salivary gland?",
+     "points": 1,
+     "topic": "d",
+     "choices": [
+      "Sublingual gland",
+      "Submandibular gland",
+      "Parotid gland",
+      "None of the above"
+     ],
+     "answer": 2,
+     "answerSource": "key",
+     "explanation": "The parotid gland, in front of the ear, is the largest salivary gland."
+    },
+    {
+     "id": "q42",
+     "num": "42",
+     "type": "mc",
+     "prompt": "Ducts of lingual salivary (Von Ebner's) glands empty their serous secretion into the base of the moats of ______.",
+     "points": 1,
+     "topic": "d",
+     "choices": [
+      "Filiform papillae",
+      "Fungiform papillae",
+      "Circumvallate papillae",
+      "Foliate papillae"
+     ],
+     "answer": 2,
+     "answerSource": "key",
+     "explanation": "Von Ebner's glands open into the trench (moat) surrounding the circumvallate papillae, flushing it so taste buds can sample new tastants."
+    },
+    {
+     "id": "q43",
+     "num": "43",
+     "type": "mc",
+     "prompt": "Which of the following layers of the teeth is the hardest?",
+     "points": 1,
+     "topic": "d",
+     "choices": [
+      "Enamel",
+      "Dentin",
+      "Cementum",
+      "Pulp chamber"
+     ],
+     "answer": 0,
+     "answerSource": "key",
+     "explanation": "Enamel, about 96% hydroxyapatite, is the hardest substance in the body."
+    },
+    {
+     "id": "q44",
+     "num": "44",
+     "type": "mc",
+     "prompt": "What anchors the teeth to its socket walls?",
+     "points": 1,
+     "topic": "d",
+     "choices": [
+      "Cementum",
+      "Gingivae",
+      "Gingival Sulcus",
+      "Periodontal Ligament"
+     ],
+     "answer": 3,
+     "answerSource": "key",
+     "explanation": "The periodontal ligament's collagen fibers attach the cementum of the root to the alveolar bone of the socket."
+    },
+    {
+     "id": "q45",
+     "num": "45",
+     "type": "mc",
+     "prompt": "Which bacterial species causes tooth decay?",
+     "points": 1,
+     "topic": "f",
+     "choices": [
+      "Streptococcus pyogenes",
+      "Streptococcus sanguinis",
+      "Streptococcus mitis",
+      "Streptococcus mutans"
+     ],
+     "answer": 3,
+     "answerSource": "key",
+     "explanation": "Streptococcus mutans ferments sugars to acid that demineralizes enamel, causing dental caries."
+    },
+    {
+     "id": "q46",
+     "num": "46",
+     "type": "mc",
+     "prompt": "Meissner's plexus is a network of unmyelinated nerve fibers and ganglion cells. In which layer of the alimentary canal is it located?",
+     "points": 1,
+     "topic": "d",
+     "choices": [
+      "Mucosa",
+      "Submucosa",
+      "Muscularis externa",
+      "Serosa"
+     ],
+     "answer": 1,
+     "answerSource": "key",
+     "explanation": "Meissner's (submucosal) plexus lies in the submucosa; Auerbach's (myenteric) plexus lies in the muscularis externa."
+    },
+    {
+     "id": "q47",
+     "num": "47",
+     "type": "mc",
+     "prompt": "The Serosa is composed of:",
+     "points": 1,
+     "topic": "d",
+     "choices": [
+      "Simple Squamous Epithelium",
+      "Simple Cuboidal Epithelium",
+      "Simple Columnar Epithelium",
+      "Stratified Squamous Epithelium"
+     ],
+     "answer": 0,
+     "answerSource": "key",
+     "explanation": "The serosa (visceral peritoneum) is a thin connective tissue layer covered by mesothelium, a simple squamous epithelium."
+    },
+    {
+     "id": "q48",
+     "num": "48",
+     "type": "mc",
+     "prompt": "Which of the following types of Hepatitis spreads only blood-to-blood?",
+     "points": 1,
+     "topic": "f",
+     "choices": [
+      "Hepatitis A",
+      "Hepatitis B",
+      "Hepatitis C",
+      "Hepatitis D",
+      "Hepatitis E"
+     ],
+     "answer": 2,
+     "answerSource": "key",
+     "explanation": "Hepatitis C is spread mainly by blood (shared needles, transfusions); hepatitis B and D also spread readily by sexual and perinatal contact, and A and E by the fecal-oral route."
+    },
+    {
+     "id": "q49",
+     "num": "49",
+     "type": "mc",
+     "prompt": "A patient has symptoms of nausea, loss of appetite and pain around the navel. What condition is the patient most likely to have?",
+     "points": 1,
+     "topic": "f",
+     "choices": [
+      "Stomach ulcers",
+      "Duodenal ulcers",
+      "Appendicitis",
+      "Hepatitis"
+     ],
+     "answer": 2,
+     "answerSource": "key",
+     "explanation": "Early appendicitis classically begins with vague periumbilical pain, nausea and anorexia before the pain moves to the right lower quadrant."
+    },
+    {
+     "id": "q50",
+     "num": "50",
+     "type": "mc",
+     "prompt": "Which sphincter controls the release of chyme into the small intestine?",
+     "points": 1,
+     "topic": "d",
+     "choices": [
+      "Pharyngoesophageal sphincter",
+      "Inferior esophageal sphincter",
+      "Pyloric sphincter",
+      "Internal anal sphincter"
+     ],
+     "answer": 2,
+     "answerSource": "key",
+     "explanation": "The pyloric sphincter regulates emptying of chyme from the stomach into the duodenum."
+    },
+    {
+     "id": "q51",
+     "num": "51",
+     "type": "mc",
+     "prompt": "Which of the following is NOT a possible cause for pernicious anemia?",
+     "points": 1,
+     "topic": "f",
+     "choices": [
+      "Lack of Vitamin B12 in diet",
+      "Destruction of the gastric mucosa by autoimmune disease",
+      "Decreased gastric mucus secretion",
+      "None of the above"
+     ],
+     "answer": 0,
+     "answerSource": "key",
+     "explanation": "Pernicious anemia is B12 deficiency caused by loss of intrinsic factor from the gastric mucosa (usually autoimmune destruction of parietal cells), not by low dietary B12."
+    },
+    {
+     "id": "q52",
+     "num": "52",
+     "type": "mc",
+     "prompt": "Pepsinogen is secreted by _______.",
+     "points": 1,
+     "topic": "e",
+     "choices": [
+      "Parietal cells",
+      "Chief cells",
+      "Enteroendocrine cells",
+      "Surface mucous cells"
+     ],
+     "answer": 1,
+     "answerSource": "key",
+     "explanation": "Chief cells of the gastric glands secrete pepsinogen (and gastric lipase); parietal cells secrete HCl and intrinsic factor."
+    },
+    {
+     "id": "q53",
+     "num": "53",
+     "type": "mc",
+     "prompt": "Which part of the alimentary canal has receptors to the gastrointestinal hormone ghrelin?",
+     "points": 1,
+     "topic": "e",
+     "choices": [
+      "Cardia",
+      "Fundus",
+      "Duodenum",
+      "Jejunum"
+     ],
+     "answer": 1,
+     "answerSource": "key",
+     "explanation": "The key gives the fundus, the region of the stomach most associated with ghrelin (it is the main site of ghrelin-secreting cells)."
+    },
+    {
+     "id": "q54",
+     "num": "54",
+     "type": "mc",
+     "prompt": "Which of the following cells located in the intestinal mucosal epithelium are responsible for antimicrobial secretions?",
+     "points": 1,
+     "topic": "g",
+     "choices": [
+      "Enterocytes",
+      "Goblet cells",
+      "Paneth cells",
+      "M cells"
+     ],
+     "answer": 2,
+     "answerSource": "key",
+     "explanation": "Paneth cells at the base of the crypts secrete lysozyme, defensins and other antimicrobial peptides."
+    },
+    {
+     "id": "q55",
+     "num": "55",
+     "type": "mc",
+     "prompt": "Which of the following cells are present in the small intestine, but not in the large intestine of humans?",
+     "points": 1,
+     "topic": "d",
+     "choices": [
+      "Enterocytes",
+      "Goblet cells",
+      "Paneth cells",
+      "M cells"
+     ],
+     "answer": 2,
+     "answerSource": "key",
+     "explanation": "Paneth cells are a feature of small intestinal crypts and are normally absent from the colon."
+    },
+    {
+     "id": "q56",
+     "num": "56",
+     "type": "mc",
+     "prompt": "GALT (Gut-associated lymphoid tissue) is more developed in the large intestine due to the large number of microorganisms that live in the lumen. Which layer of the large intestine is GALT in?",
+     "points": 1,
+     "topic": "d",
+     "choices": [
+      "Submucosa",
+      "Lamina Propria",
+      "Serosa",
+      "Muscularis externa"
+     ],
+     "answer": 1,
+     "answerSource": "key",
+     "explanation": "Lymphoid nodules of GALT/MALT sit in the lamina propria of the mucosa (they may extend into the submucosa)."
+    },
+    {
+     "id": "q57",
+     "num": "57",
+     "type": "mc",
+     "prompt": "Where are carcinoid tumors most often found in young adults and children?",
+     "points": 1,
+     "topic": "f",
+     "choices": [
+      "Stomach",
+      "Appendix",
+      "Small intestine",
+      "Large intestine"
+     ],
+     "answer": 1,
+     "answerSource": "key",
+     "explanation": "In children and young adults, carcinoid (neuroendocrine) tumors are found most often in the appendix, often incidentally after appendectomy."
+    },
+    {
+     "id": "q58",
+     "num": "58",
+     "type": "mc",
+     "prompt": "The Anal transition zone (ATZ) is a transition zone from the colorectal zone to the squamous zone. It thus represents a transition between the _________ of the rectal mucosa and the stratified squamous epithelium of the perianal skin.",
+     "points": 1,
+     "topic": "d",
+     "choices": [
+      "Simple squamous epithelium",
+      "Pseudostratified Columnar epithelium",
+      "Simple columnar epithelium",
+      "Stratified columnar epithelium"
+     ],
+     "answer": 2,
+     "answerSource": "key",
+     "explanation": "The rectum is lined by simple columnar epithelium, which changes to stratified squamous epithelium in the anal canal."
+    },
+    {
+     "id": "q59",
+     "num": "59",
+     "type": "mc",
+     "prompt": "What is the main function of the Kupffer cell?",
+     "points": 1,
+     "topic": "g",
+     "choices": [
+      "Secretion",
+      "Absorption",
+      "Structural function",
+      "Immunological function"
+     ],
+     "answer": 3,
+     "answerSource": "key",
+     "explanation": "Kupffer cells are resident macrophages of the liver sinusoids that phagocytose bacteria, debris and old red blood cells."
+    },
+    {
+     "id": "q60",
+     "num": "60",
+     "type": "mc",
+     "prompt": "Through which of the following pancreatic ducts does both bile and pancreatic secretions empty into the duodenum?",
+     "points": 1,
+     "topic": "d",
+     "choices": [
+      "Main pancreatic duct of Wirsung",
+      "Hepatopancreatic ampulla of Vater",
+      "Accessory pancreatic duct of Santorini",
+      "Minor duodenal papilla"
+     ],
+     "answer": 1,
+     "answerSource": "key",
+     "explanation": "The common bile duct and main pancreatic duct join at the hepatopancreatic ampulla (of Vater), which opens at the major duodenal papilla."
+    }
+   ]
+  },
+  {
+   "title": "Labeling",
+   "context": "4 labeling diagrams, 1 point per term.",
+   "questions": [
+    {
+     "id": "l1_1",
+     "num": "L1.1",
+     "type": "short",
+     "prompt": "Stomach diagram: identify the structure labeled 1.",
+     "points": 1,
+     "topic": "d",
+     "accept": [
+      "esophagus",
+      "oesophagus"
+     ],
+     "answerSource": "key",
+     "explanation": "The tube entering the stomach from above is the esophagus.",
+     "figures": [
+      {
+       "page": 13,
+       "imgs": [
+        "p13i1"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "l1_2",
+     "num": "L1.2",
+     "type": "short",
+     "prompt": "Stomach diagram: identify the structure labeled 2.",
+     "points": 1,
+     "topic": "d",
+     "accept": [
+      "cardia",
+      "cardiac region",
+      "cardiac part of stomach"
+     ],
+     "answerSource": "key",
+     "explanation": "The cardia is the small region surrounding the opening from the esophagus.",
+     "figures": [
+      {
+       "page": 13,
+       "imgs": [
+        "p13i1"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "l1_3",
+     "num": "L1.3",
+     "type": "short",
+     "prompt": "Stomach diagram: identify the structure labeled 3.",
+     "points": 1,
+     "topic": "d",
+     "accept": [
+      "fundus",
+      "fundus of stomach"
+     ],
+     "answerSource": "key",
+     "explanation": "The fundus is the dome-shaped part that bulges above the level of the esophageal opening.",
+     "figures": [
+      {
+       "page": 13,
+       "imgs": [
+        "p13i1"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "l1_4",
+     "num": "L1.4",
+     "type": "short",
+     "prompt": "Stomach diagram: identify the structure labeled 4.",
+     "points": 1,
+     "topic": "d",
+     "accept": [
+      "body of stomach",
+      "body",
+      "corpus"
+     ],
+     "answerSource": "key",
+     "explanation": "The body is the large central region below the fundus.",
+     "figures": [
+      {
+       "page": 13,
+       "imgs": [
+        "p13i1"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "l1_5",
+     "num": "L1.5",
+     "type": "short",
+     "prompt": "Stomach diagram: identify the structure labeled 5.",
+     "points": 1,
+     "topic": "d",
+     "accept": [
+      "longitudinal layer",
+      "longitudinal muscle",
+      "longitudinal muscle layer",
+      "outer longitudinal layer"
+     ],
+     "answerSource": "key",
+     "explanation": "The outermost layer of the muscularis externa runs lengthwise (longitudinal).",
+     "figures": [
+      {
+       "page": 13,
+       "imgs": [
+        "p13i1"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "l1_6",
+     "num": "L1.6",
+     "type": "short",
+     "prompt": "Stomach diagram: identify the structure labeled 6.",
+     "points": 1,
+     "topic": "d",
+     "accept": [
+      "circular layer",
+      "circular muscle",
+      "circular muscle layer",
+      "middle circular layer"
+     ],
+     "answerSource": "key",
+     "explanation": "The middle layer of the muscularis externa runs around the stomach (circular).",
+     "figures": [
+      {
+       "page": 13,
+       "imgs": [
+        "p13i1"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "l1_7",
+     "num": "L1.7",
+     "type": "short",
+     "prompt": "Stomach diagram: identify the structure labeled 7.",
+     "points": 1,
+     "topic": "d",
+     "accept": [
+      "oblique layer",
+      "oblique muscle",
+      "oblique muscle layer",
+      "inner oblique layer"
+     ],
+     "answerSource": "key",
+     "explanation": "The stomach uniquely has a third, innermost oblique muscle layer that aids churning.",
+     "figures": [
+      {
+       "page": 13,
+       "imgs": [
+        "p13i1"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "l1_8",
+     "num": "L1.8",
+     "type": "short",
+     "prompt": "Stomach diagram: identify the structure labeled 8.",
+     "points": 1,
+     "topic": "d",
+     "accept": [
+      "rugae",
+      "gastric folds",
+      "ruga",
+      "gastric rugae"
+     ],
+     "answerSource": "key",
+     "explanation": "The folds of the inner stomach lining are rugae; they flatten as the stomach fills.",
+     "figures": [
+      {
+       "page": 13,
+       "imgs": [
+        "p13i1"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "l1_9",
+     "num": "L1.9",
+     "type": "short",
+     "prompt": "Stomach diagram: identify the structure labeled 9.",
+     "points": 1,
+     "topic": "d",
+     "accept": [
+      "greater curvature",
+      "greater curvature of stomach"
+     ],
+     "answerSource": "key",
+     "explanation": "The long, convex lateral border is the greater curvature (the key's spelling 'Creater' is a typo).",
+     "figures": [
+      {
+       "page": 13,
+       "imgs": [
+        "p13i1"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "l1_10",
+     "num": "L1.10",
+     "type": "short",
+     "prompt": "Stomach diagram: identify the structure labeled 10.",
+     "points": 1,
+     "topic": "d",
+     "accept": [
+      "pylorus",
+      "pyloric region",
+      "pyloric antrum",
+      "pyloric canal"
+     ],
+     "answerSource": "key",
+     "explanation": "The funnel-shaped region leading to the duodenum is the pylorus.",
+     "figures": [
+      {
+       "page": 13,
+       "imgs": [
+        "p13i1"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "l1_11",
+     "num": "L1.11",
+     "type": "short",
+     "prompt": "Stomach diagram: identify the structure labeled 11.",
+     "points": 1,
+     "topic": "d",
+     "accept": [
+      "duodenum"
+     ],
+     "answerSource": "key",
+     "explanation": "The first part of the small intestine leaving the stomach is the duodenum.",
+     "figures": [
+      {
+       "page": 13,
+       "imgs": [
+        "p13i1"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "l1_12",
+     "num": "L1.12",
+     "type": "short",
+     "prompt": "Stomach diagram: identify the structure labeled 12.",
+     "points": 1,
+     "topic": "d",
+     "accept": [
+      "pyloric sphincter",
+      "pyloric valve"
+     ],
+     "answerSource": "key",
+     "explanation": "The thick ring of circular muscle at the stomach outlet is the pyloric sphincter.",
+     "figures": [
+      {
+       "page": 13,
+       "imgs": [
+        "p13i1"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "l1_13",
+     "num": "L1.13",
+     "type": "short",
+     "prompt": "Stomach diagram: identify the structure labeled 13.",
+     "points": 1,
+     "topic": "d",
+     "accept": [
+      "lesser curvature",
+      "lesser curvature of stomach"
+     ],
+     "answerSource": "key",
+     "explanation": "The short, concave medial border is the lesser curvature.",
+     "figures": [
+      {
+       "page": 13,
+       "imgs": [
+        "p13i1"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "l1_14",
+     "num": "L1.14",
+     "type": "short",
+     "prompt": "Stomach diagram: identify the structure labeled 14.",
+     "points": 1,
+     "topic": "d",
+     "accept": [
+      "lower esophageal sphincter",
+      "LES",
+      "gastroesophageal sphincter",
+      "cardiac sphincter",
+      "inferior esophageal sphincter"
+     ],
+     "answerSource": "key",
+     "explanation": "The physiological sphincter at the esophagus-stomach junction is the lower esophageal (cardiac) sphincter.",
+     "figures": [
+      {
+       "page": 13,
+       "imgs": [
+        "p13i1"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "l1_15",
+     "num": "L1.15",
+     "type": "short",
+     "prompt": "Stomach diagram: identify the structure labeled 15.",
+     "points": 1,
+     "topic": "d",
+     "accept": [
+      "mucosa",
+      "gastric mucosa"
+     ],
+     "answerSource": "key",
+     "explanation": "The innermost layer of the stomach wall (inset) is the mucosa.",
+     "figures": [
+      {
+       "page": 13,
+       "imgs": [
+        "p13i1"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "l1_16",
+     "num": "L1.16",
+     "type": "short",
+     "prompt": "Stomach diagram: identify the structure labeled 16.",
+     "points": 1,
+     "topic": "d",
+     "accept": [
+      "submucosa"
+     ],
+     "answerSource": "key",
+     "explanation": "Beneath the mucosa lies the connective tissue submucosa.",
+     "figures": [
+      {
+       "page": 13,
+       "imgs": [
+        "p13i1"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "l1_17",
+     "num": "L1.17",
+     "type": "short",
+     "prompt": "Stomach diagram: identify the structure labeled 17.",
+     "points": 1,
+     "topic": "d",
+     "accept": [
+      "muscularis externa",
+      "muscularis",
+      "muscularis propria",
+      "muscle layer"
+     ],
+     "answerSource": "key",
+     "explanation": "The muscle layers form the muscularis externa.",
+     "figures": [
+      {
+       "page": 13,
+       "imgs": [
+        "p13i1"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "l1_18",
+     "num": "L1.18",
+     "type": "short",
+     "prompt": "Stomach diagram: identify the structure labeled 18.",
+     "points": 1,
+     "topic": "d",
+     "accept": [
+      "serosa",
+      "visceral peritoneum"
+     ],
+     "answerSource": "key",
+     "explanation": "The outermost layer of the stomach wall is the serosa (visceral peritoneum).",
+     "figures": [
+      {
+       "page": 13,
+       "imgs": [
+        "p13i1"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "l2_1",
+     "num": "L2.1",
+     "type": "short",
+     "prompt": "Spirometer tracing: identify the lung volume or capacity labeled 1.",
+     "points": 1,
+     "topic": "b",
+     "accept": [
+      "tidal volume",
+      "TV",
+      "VT"
+     ],
+     "answerSource": "key",
+     "explanation": "Label 1 marks the volume of one normal resting breath (about 500 mL).",
+     "figures": [
+      {
+       "page": 14,
+       "imgs": [
+        "p14i1"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "l2_2",
+     "num": "L2.2",
+     "type": "short",
+     "prompt": "Spirometer tracing: identify the lung volume or capacity labeled 2.",
+     "points": 1,
+     "topic": "b",
+     "accept": [
+      "inspiratory reserve volume",
+      "IRV"
+     ],
+     "answerSource": "key",
+     "explanation": "Label 2 spans from the top of a normal breath to maximum inspiration.",
+     "figures": [
+      {
+       "page": 14,
+       "imgs": [
+        "p14i1"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "l2_3",
+     "num": "L2.3",
+     "type": "short",
+     "prompt": "Spirometer tracing: identify the lung volume or capacity labeled 3.",
+     "points": 1,
+     "topic": "b",
+     "accept": [
+      "expiratory reserve volume",
+      "ERV"
+     ],
+     "answerSource": "key",
+     "explanation": "Label 3 spans from the end of a normal expiration down to maximum voluntary expiration.",
+     "figures": [
+      {
+       "page": 14,
+       "imgs": [
+        "p14i1"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "l2_4",
+     "num": "L2.4",
+     "type": "short",
+     "prompt": "Spirometer tracing: identify the lung volume or capacity labeled 4.",
+     "points": 1,
+     "topic": "b",
+     "accept": [
+      "residual volume",
+      "RV"
+     ],
+     "answerSource": "key",
+     "explanation": "Label 4 is the air remaining in the lungs after maximum expiration (about 1200 mL).",
+     "figures": [
+      {
+       "page": 14,
+       "imgs": [
+        "p14i1"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "l2_5",
+     "num": "L2.5",
+     "type": "short",
+     "prompt": "Spirometer tracing: identify the lung volume or capacity labeled 5.",
+     "points": 1,
+     "topic": "b",
+     "accept": [
+      "vital capacity",
+      "VC"
+     ],
+     "answerSource": "key",
+     "explanation": "Label 5 spans maximum expiration to maximum inspiration (IRV + TV + ERV).",
+     "figures": [
+      {
+       "page": 14,
+       "imgs": [
+        "p14i1"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "l2_6",
+     "num": "L2.6",
+     "type": "short",
+     "prompt": "Spirometer tracing: identify the lung volume or capacity labeled 6.",
+     "points": 1,
+     "topic": "b",
+     "accept": [
+      "inspiratory capacity",
+      "IC"
+     ],
+     "answerSource": "key",
+     "explanation": "Label 6 spans from the end of a normal expiration to maximum inspiration (TV + IRV).",
+     "figures": [
+      {
+       "page": 14,
+       "imgs": [
+        "p14i1"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "l2_7",
+     "num": "L2.7",
+     "type": "short",
+     "prompt": "Spirometer tracing: identify the lung volume or capacity labeled 7.",
+     "points": 1,
+     "topic": "b",
+     "accept": [
+      "functional residual capacity",
+      "FRC",
+      "functional residual volume"
+     ],
+     "answerSource": "key",
+     "explanation": "Label 7 is the volume left after a normal expiration (ERV + RV). The key wrote 'functional residual volume'; the standard term is functional residual capacity.",
+     "figures": [
+      {
+       "page": 14,
+       "imgs": [
+        "p14i1"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "l2_8",
+     "num": "L2.8",
+     "type": "short",
+     "prompt": "Spirometer tracing: identify the lung volume or capacity labeled 8.",
+     "points": 1,
+     "topic": "b",
+     "accept": [
+      "total lung capacity",
+      "TLC"
+     ],
+     "answerSource": "key",
+     "explanation": "Label 8 spans 0 to maximum inspiration: all four volumes combined.",
+     "figures": [
+      {
+       "page": 14,
+       "imgs": [
+        "p14i1"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "l3_1",
+     "num": "L3.1",
+     "type": "short",
+     "prompt": "Alimentary canal cross-section: identify the structure labeled 1.",
+     "points": 1,
+     "topic": "d",
+     "accept": [
+      "serosa",
+      "visceral peritoneum"
+     ],
+     "answerSource": "key",
+     "explanation": "The outermost covering of the tube is the serosa.",
+     "figures": [
+      {
+       "page": 15,
+       "imgs": [
+        "p15i1"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "l3_2",
+     "num": "L3.2",
+     "type": "short",
+     "prompt": "Alimentary canal cross-section: identify the structure labeled 2.",
+     "points": 1,
+     "topic": "d",
+     "accept": [
+      "longitudinal muscle",
+      "longitudinal layer",
+      "longitudinal muscle layer"
+     ],
+     "answerSource": "key",
+     "explanation": "The outer layer of the muscularis externa, shown cut across, is longitudinal muscle.",
+     "figures": [
+      {
+       "page": 15,
+       "imgs": [
+        "p15i1"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "l3_3",
+     "num": "L3.3",
+     "type": "short",
+     "prompt": "Alimentary canal cross-section: identify the structure labeled 3.",
+     "points": 1,
+     "topic": "d",
+     "accept": [
+      "myenteric plexus",
+      "Auerbach's plexus",
+      "Auerbach plexus"
+     ],
+     "answerSource": "key",
+     "explanation": "The nerve plexus between the longitudinal and circular muscle layers is the myenteric (Auerbach's) plexus.",
+     "figures": [
+      {
+       "page": 15,
+       "imgs": [
+        "p15i1"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "l3_4",
+     "num": "L3.4",
+     "type": "short",
+     "prompt": "Alimentary canal cross-section: identify the structure labeled 4.",
+     "points": 1,
+     "topic": "d",
+     "accept": [
+      "circular muscle",
+      "circular layer",
+      "circular muscle layer"
+     ],
+     "answerSource": "key",
+     "explanation": "The inner layer of the muscularis externa is circular muscle.",
+     "figures": [
+      {
+       "page": 15,
+       "imgs": [
+        "p15i1"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "l3_5",
+     "num": "L3.5",
+     "type": "short",
+     "prompt": "Alimentary canal cross-section: identify the structure labeled 5.",
+     "points": 1,
+     "topic": "d",
+     "accept": [
+      "submucosa"
+     ],
+     "answerSource": "key",
+     "explanation": "The connective tissue layer with glands and vessels inside the circular muscle is the submucosa.",
+     "figures": [
+      {
+       "page": 15,
+       "imgs": [
+        "p15i1"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "l3_6",
+     "num": "L3.6",
+     "type": "short",
+     "prompt": "Alimentary canal cross-section: identify the structure labeled 6.",
+     "points": 1,
+     "topic": "d",
+     "accept": [
+      "submucosal plexus",
+      "Meissner's plexus",
+      "Meissner plexus"
+     ],
+     "answerSource": "key",
+     "explanation": "The nerve plexus within the submucosa is the submucosal (Meissner's) plexus.",
+     "figures": [
+      {
+       "page": 15,
+       "imgs": [
+        "p15i1"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "l3_7",
+     "num": "L3.7",
+     "type": "short",
+     "prompt": "Alimentary canal cross-section: identify the structure labeled 7.",
+     "points": 1,
+     "topic": "d",
+     "accept": [
+      "muscularis mucosae"
+     ],
+     "answerSource": "key",
+     "explanation": "The thin muscle layer at the base of the mucosa is the muscularis mucosae.",
+     "figures": [
+      {
+       "page": 15,
+       "imgs": [
+        "p15i1"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "l3_8",
+     "num": "L3.8",
+     "type": "short",
+     "prompt": "Alimentary canal cross-section: identify the structure labeled 8.",
+     "points": 1,
+     "topic": "d",
+     "accept": [
+      "mucosa"
+     ],
+     "answerSource": "key",
+     "explanation": "The innermost layer lining the lumen is the mucosa.",
+     "figures": [
+      {
+       "page": 15,
+       "imgs": [
+        "p15i1"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "l3_9",
+     "num": "L3.9",
+     "type": "short",
+     "prompt": "Alimentary canal cross-section: identify the structure labeled 9.",
+     "points": 1,
+     "topic": "d",
+     "accept": [
+      "mesentery"
+     ],
+     "answerSource": "key",
+     "explanation": "The double peritoneal fold attaching the gut to the body wall is the mesentery.",
+     "figures": [
+      {
+       "page": 15,
+       "imgs": [
+        "p15i1"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "l4_1",
+     "num": "L4.1",
+     "type": "mc",
+     "prompt": "Acid-base nomogram: which disorder does the region labeled 1 represent?",
+     "points": 1,
+     "topic": "b",
+     "choices": [
+      "Acute respiratory alkalosis",
+      "Acute respiratory acidosis",
+      "Chronic respiratory alkalosis",
+      "Chronic respiratory acidosis",
+      "Metabolic alkalosis",
+      "Metabolic acidosis"
+     ],
+     "answer": 4,
+     "answerSource": "key",
+     "explanation": "Region 1 has high pH and high HCO₃⁻ with PCO₂ only slightly raised: a primary rise in bicarbonate, metabolic alkalosis.",
+     "figures": [
+      {
+       "page": 16,
+       "imgs": [
+        "p16i1"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "l4_2",
+     "num": "L4.2",
+     "type": "mc",
+     "prompt": "Acid-base nomogram: which disorder does the region labeled 2 represent?",
+     "points": 1,
+     "topic": "b",
+     "choices": [
+      "Acute respiratory alkalosis",
+      "Acute respiratory acidosis",
+      "Chronic respiratory alkalosis",
+      "Chronic respiratory acidosis",
+      "Metabolic alkalosis",
+      "Metabolic acidosis"
+     ],
+     "answer": 0,
+     "answerSource": "key",
+     "explanation": "Region 2 has high pH with low PCO₂ and only a small fall in HCO₃⁻ (no time for renal compensation): acute respiratory alkalosis.",
+     "figures": [
+      {
+       "page": 16,
+       "imgs": [
+        "p16i1"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "l4_3",
+     "num": "L4.3",
+     "type": "mc",
+     "prompt": "Acid-base nomogram: which disorder does the region labeled 3 represent?",
+     "points": 1,
+     "topic": "b",
+     "choices": [
+      "Acute respiratory alkalosis",
+      "Acute respiratory acidosis",
+      "Chronic respiratory alkalosis",
+      "Chronic respiratory acidosis",
+      "Metabolic alkalosis",
+      "Metabolic acidosis"
+     ],
+     "answer": 2,
+     "answerSource": "key",
+     "explanation": "Region 3 has low PCO₂ with a larger fall in HCO₃⁻ and pH closer to normal (renal compensation): chronic respiratory alkalosis.",
+     "figures": [
+      {
+       "page": 16,
+       "imgs": [
+        "p16i1"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "l4_4",
+     "num": "L4.4",
+     "type": "mc",
+     "prompt": "Acid-base nomogram: which disorder does the region labeled 4 represent?",
+     "points": 1,
+     "topic": "b",
+     "choices": [
+      "Acute respiratory alkalosis",
+      "Acute respiratory acidosis",
+      "Chronic respiratory alkalosis",
+      "Chronic respiratory acidosis",
+      "Metabolic alkalosis",
+      "Metabolic acidosis"
+     ],
+     "answer": 5,
+     "answerSource": "key",
+     "explanation": "Region 4 has low pH and very low HCO₃⁻: a primary loss of bicarbonate, metabolic acidosis.",
+     "figures": [
+      {
+       "page": 16,
+       "imgs": [
+        "p16i1"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "l4_5",
+     "num": "L4.5",
+     "type": "mc",
+     "prompt": "Acid-base nomogram: which disorder does the region labeled 5 represent?",
+     "points": 1,
+     "topic": "b",
+     "choices": [
+      "Acute respiratory alkalosis",
+      "Acute respiratory acidosis",
+      "Chronic respiratory alkalosis",
+      "Chronic respiratory acidosis",
+      "Metabolic alkalosis",
+      "Metabolic acidosis"
+     ],
+     "answer": 1,
+     "answerSource": "key",
+     "explanation": "Region 5 has low pH with high PCO₂ and only a small rise in HCO₃⁻: acute respiratory acidosis.",
+     "figures": [
+      {
+       "page": 16,
+       "imgs": [
+        "p16i1"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "l4_6",
+     "num": "L4.6",
+     "type": "mc",
+     "prompt": "Acid-base nomogram: which disorder does the region labeled 6 represent?",
+     "points": 1,
+     "topic": "b",
+     "choices": [
+      "Acute respiratory alkalosis",
+      "Acute respiratory acidosis",
+      "Chronic respiratory alkalosis",
+      "Chronic respiratory acidosis",
+      "Metabolic alkalosis",
+      "Metabolic acidosis"
+     ],
+     "answer": 3,
+     "answerSource": "key",
+     "explanation": "Region 6 has high PCO₂ with a large rise in HCO₃⁻ that brings pH back toward normal (renal compensation): chronic respiratory acidosis.",
+     "figures": [
+      {
+       "page": 16,
+       "imgs": [
+        "p16i1"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Free Response",
+   "questions": [
+    {
+     "id": "f1a",
+     "num": "1a",
+     "type": "free",
+     "prompt": "For this digestive enzyme, identify its organ of origin and its function: trypsin",
+     "points": 2,
+     "topic": "e",
+     "rubric": [
+      {
+       "text": "Organ of origin: Pancreas (secreted as trypsinogen and activated in the small intestine)",
+       "pts": 1
+      },
+      {
+       "text": "Function: cleaves proteins/polypeptides into smaller peptides",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Trypsin. Organ of origin: Pancreas (secreted as trypsinogen and activated in the small intestine). Function: cleaves proteins/polypeptides into smaller peptides.",
+     "answerSource": "key",
+     "explanation": "Trypsin is a pancreatic protease that works in the small intestine."
+    },
+    {
+     "id": "f1b",
+     "num": "1b",
+     "type": "free",
+     "prompt": "For this digestive enzyme, identify its organ of origin and its function: pepsin",
+     "points": 2,
+     "topic": "e",
+     "rubric": [
+      {
+       "text": "Organ of origin: Stomach (chief cells secrete pepsinogen)",
+       "pts": 1
+      },
+      {
+       "text": "Function: cleaves proteins into smaller polypeptides",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Pepsin. Organ of origin: Stomach (chief cells secrete pepsinogen). Function: cleaves proteins into smaller polypeptides.",
+     "answerSource": "key",
+     "explanation": "Pepsin is the gastric protease, active at the stomach's low pH."
+    },
+    {
+     "id": "f1c",
+     "num": "1c",
+     "type": "free",
+     "prompt": "For this digestive enzyme, identify its organ of origin and its function: lysozyme",
+     "points": 2,
+     "topic": "e",
+     "rubric": [
+      {
+       "text": "Organ of origin: Mouth: salivary glands (also tears, mucus)",
+       "pts": 1
+      },
+      {
+       "text": "Function: hydrolyzes the peptidoglycan (polysaccharide) of bacterial cell walls, killing bacteria",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Lysozyme. Organ of origin: Mouth: salivary glands (also tears, mucus). Function: hydrolyzes the peptidoglycan (polysaccharide) of bacterial cell walls, killing bacteria.",
+     "answerSource": "key",
+     "explanation": "The key describes lysozyme as breaking down sugars; more precisely it breaks the sugar backbone (peptidoglycan) of bacterial cell walls, so it is antibacterial rather than a food enzyme."
+    },
+    {
+     "id": "f1d",
+     "num": "1d",
+     "type": "free",
+     "prompt": "For this digestive enzyme, identify its organ of origin and its function: maltase",
+     "points": 2,
+     "topic": "e",
+     "rubric": [
+      {
+       "text": "Organ of origin: Small intestine brush border (enterocytes)",
+       "pts": 1
+      },
+      {
+       "text": "Function: breaks maltose into two glucose molecules",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Maltase. Organ of origin: Small intestine brush border (enterocytes). Function: breaks maltose into two glucose molecules.",
+     "answerSource": "key",
+     "explanation": "Maltase is a brush border disaccharidase."
+    },
+    {
+     "id": "f2",
+     "num": "2",
+     "type": "free",
+     "prompt": "Define peristalsis and explain how it relates to mechanical digestion (2 points).",
+     "points": 2,
+     "topic": "e",
+     "rubric": [
+      {
+       "text": "Definition: waves of alternating contraction and relaxation of smooth muscle in the wall of the alimentary canal (esophagus, stomach, intestine)",
+       "pts": 1
+      },
+      {
+       "text": "Relation: these waves propel food forward and mix/churn it (e.g. in the stomach), part of the mechanical processing of food",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Peristalsis is the coordinated, wave-like contraction and relaxation of the smooth muscle of the esophagus, stomach and intestines. These waves push the contents of the alimentary canal forward and, together with churning and segmentation, physically break up and mix food, which is part of mechanical digestion.",
+     "answerSource": "key",
+     "explanation": "Peristalsis moves food along the tract and contributes to physical mixing; it is muscular movement, not chemical breakdown."
+    },
+    {
+     "id": "f3",
+     "num": "3",
+     "type": "free",
+     "prompt": "List the three functions of saliva OTHER than chemical digestion (1.5 points)",
+     "points": 1.5,
+     "topic": "e",
+     "rubric": [
+      {
+       "text": "Dissolves food chemicals so they can be tasted",
+       "pts": 0.5
+      },
+      {
+       "text": "Moistens/lubricates food to form a bolus for swallowing",
+       "pts": 0.5
+      },
+      {
+       "text": "Cleanses the mouth (rinses, antibacterial lysozyme/IgA)",
+       "pts": 0.5
+      }
+     ],
+     "modelAnswer": "Saliva dissolves food so it can be tasted, lubricates food into a bolus for swallowing, and cleanses the mouth.",
+     "answerSource": "key",
+     "explanation": "Besides amylase and lipase activity, saliva's water and mucus serve taste, swallowing and oral hygiene."
+    },
+    {
+     "id": "f4",
+     "num": "4",
+     "type": "free",
+     "prompt": "List the three salivary glands in humans (1.5 points)",
+     "points": 1.5,
+     "topic": "d",
+     "rubric": [
+      {
+       "text": "Parotid",
+       "pts": 0.5
+      },
+      {
+       "text": "Submandibular",
+       "pts": 0.5
+      },
+      {
+       "text": "Sublingual",
+       "pts": 0.5
+      }
+     ],
+     "modelAnswer": "Parotid, submandibular and sublingual glands.",
+     "answerSource": "key",
+     "explanation": "These are the three pairs of major (extrinsic) salivary glands."
+    },
+    {
+     "id": "f5",
+     "num": "5",
+     "type": "free",
+     "prompt": "We often take swallowing for granted, but it is actually quite a complex process, integrating a variety of different muscle groups and digestive system structures, including the pharynx and the esophagus. Name three key differences between the lining of the esophagus and the lining of the rest of the digestive tract (3 points)",
+     "points": 3,
+     "topic": "d",
+     "rubric": [
+      {
+       "text": "1 point each, any three: nonkeratinized stratified squamous epithelium (vs simple columnar); longitudinal folds when empty; esophageal (mucous) glands in the submucosa; fibrous adventitia instead of serosa; muscularis externa changes from skeletal (top) to mixed to smooth (bottom)",
+       "pts": 3
+      }
+     ],
+     "modelAnswer": "The esophagus is lined by nonkeratinized stratified squamous epithelium instead of simple columnar; its mucosa lies in longitudinal folds when empty; it has esophageal mucous glands in the submucosa; its outer layer is a fibrous adventitia rather than a serosa; and its muscularis externa is skeletal muscle at the top, mixed in the middle and smooth at the bottom.",
+     "answerSource": "key",
+     "explanation": "The esophagus is built for abrasion resistance and swallowing, not absorption, which explains these differences."
+    },
+    {
+     "id": "f6",
+     "num": "6",
+     "type": "free",
+     "prompt": "The stomach is the primary site of chemical digestion, through a multitude of different enzymes. Because the pH of stomach acid is so low, it is a miracle that this organ doesn't simply digest itself! What are three ways the stomach lining prevents itself from being digested? (1.5 points)",
+     "points": 1.5,
+     "topic": "d",
+     "rubric": [
+      {
+       "text": "Any of: thick alkaline (bicarbonate-rich) mucus layer; tight junctions between epithelial cells",
+       "pts": 0.5
+      },
+      {
+       "text": "Enzymes secreted as inactive precursors (pepsinogen)",
+       "pts": 0.5
+      },
+      {
+       "text": "High turnover/rapid replacement of epithelial cells, or tight regulation of acid secretion",
+       "pts": 0.5
+      }
+     ],
+     "modelAnswer": "A thick layer of bicarbonate-rich mucus and tight junctions block acid and enzymes; enzymes are secreted as inactive precursors (pepsinogen); epithelial cells are replaced every few days; and acid secretion is tightly regulated.",
+     "answerSource": "key",
+     "explanation": "The key lists precursor enzymes, high turnover and regulated acid secretion and says only one is needed; the test asks for three at 0.5 points each, and the mucus barrier and tight junctions are standard answers too."
+    },
+    {
+     "id": "f7",
+     "num": "7",
+     "type": "free",
+     "prompt": "You have just eaten a full course meal and which has turned into chyme in your stomach. In which ways does the chyme trigger your gastrointestinal reflexes? (4 points)",
+     "points": 4,
+     "topic": "e",
+     "rubric": [
+      {
+       "text": "Distension of the wall by the volume of the contents",
+       "pts": 1
+      },
+      {
+       "text": "Chyme osmolarity (total solute concentration)",
+       "pts": 1
+      },
+      {
+       "text": "Chyme acidity",
+       "pts": 1
+      },
+      {
+       "text": "Concentrations of specific digestion products (monosaccharides, fatty acids, peptides, amino acids)",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Gastrointestinal reflexes are triggered by (1) distension of the wall by the volume of the contents, (2) the osmolarity of the chyme, (3) its acidity, and (4) the concentrations of specific digestion products such as monosaccharides, fatty acids, peptides and amino acids.",
+     "answerSource": "key",
+     "explanation": "Mechanoreceptors, osmoreceptors and chemoreceptors in the wall detect these stimuli and start neural and hormonal reflexes."
+    },
+    {
+     "id": "f8",
+     "num": "8",
+     "type": "free",
+     "prompt": "What are the two hormones secreted by the enteroendocrine cells of the duodenum that regulate the exocrine pancreas? (2 points)",
+     "points": 2,
+     "topic": "e",
+     "rubric": [
+      {
+       "text": "Secretin",
+       "pts": 1
+      },
+      {
+       "text": "Cholecystokinin (CCK)",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Secretin and cholecystokinin (CCK).",
+     "answerSource": "key",
+     "explanation": "Secretin stimulates bicarbonate-rich pancreatic juice and CCK stimulates enzyme-rich pancreatic juice."
+    },
+    {
+     "id": "f9a",
+     "num": "9a",
+     "type": "short",
+     "prompt": "Name the major secretion of this type of stomach cell: G cell",
+     "points": 1,
+     "topic": "e",
+     "accept": [
+      "gastrin"
+     ],
+     "answerSource": "key",
+     "explanation": "G cells in the pyloric antrum secrete gastrin, which stimulates acid secretion."
+    },
+    {
+     "id": "f9b",
+     "num": "9b",
+     "type": "short",
+     "prompt": "Name the major secretion of this type of stomach cell: D cell",
+     "points": 1,
+     "topic": "e",
+     "accept": [
+      "somatostatin",
+      "growth hormone-inhibiting hormone",
+      "GHIH"
+     ],
+     "answerSource": "key",
+     "explanation": "D cells secrete somatostatin, which inhibits gastrin and acid secretion."
+    },
+    {
+     "id": "f10",
+     "num": "10",
+     "type": "free",
+     "prompt": "The alkaline tide is a phenomenon that describes why the blood draining from the stomach is more alkaline than the blood entering the stomach. Why does this occur? Hint: think about ion transport during HCl secretion (2 points)",
+     "points": 2,
+     "topic": "e",
+     "rubric": [
+      {
+       "text": "In parietal cells, carbonic anhydrase makes H⁺ and HCO₃⁻ from CO₂ and water; H⁺ is pumped into the stomach lumen",
+       "pts": 1
+      },
+      {
+       "text": "HCO₃⁻ is exchanged for Cl⁻ across the basolateral membrane into the blood, making the blood leaving the stomach more alkaline",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "During HCl production, parietal cells make H⁺ and HCO₃⁻ from CO₂ and water (carbonic anhydrase). H⁺ is pumped into the lumen while bicarbonate is exchanged for chloride across the basolateral membrane into the capillary blood, so blood draining the stomach carries extra bicarbonate.",
+     "answerSource": "key",
+     "explanation": "For every H⁺ secreted into the stomach, one HCO₃⁻ enters the blood."
+    },
+    {
+     "id": "f11",
+     "num": "11",
+     "type": "free",
+     "prompt": "The colon is the final tube through which foodstuff travels in its perilous journey through the human digestive system. How does the lining of the colon differ from that of the small intestine? (3 points)",
+     "points": 3,
+     "topic": "d",
+     "rubric": [
+      {
+       "text": "1 point each, any three: no circular folds (plicae); no villi; no digestive enzymes/glands secreted; deeper/thicker intestinal crypts; many more goblet cells secreting mucus; (simple columnar epithelium except in the anal canal)",
+       "pts": 3
+      }
+     ],
+     "modelAnswer": "The colon has simple columnar epithelium (except in the anal canal) like the small intestine, but it lacks circular folds and villi, secretes no digestive enzymes, has deeper crypts, and has many more mucus-secreting goblet cells.",
+     "answerSource": "key",
+     "explanation": "The colon absorbs water and lubricates feces rather than digesting and absorbing nutrients, so it needs less surface area and more mucus. The key's answers for questions 11-13 are printed in a different order; they were matched by content."
+    },
+    {
+     "id": "f12",
+     "num": "12",
+     "type": "free",
+     "prompt": "Outline the role of the liver in the storage of nutrients (2 points)",
+     "points": 2,
+     "topic": "e",
+     "rubric": [
+      {
+       "text": "Stores excess glucose as glycogen and releases glucose from glycogen when blood levels drop",
+       "pts": 1
+      },
+      {
+       "text": "Stores iron (from red cell/hemoglobin breakdown) and/or fat-soluble vitamins (A, D) and vitamin B12 / folic acid",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "The liver stores excess glucose as glycogen and breaks it down to release glucose when blood glucose falls. It also stores iron recovered from old red blood cells and stores vitamins, especially fat-soluble vitamins A and D, plus vitamin B12 and folate.",
+     "answerSource": "key",
+     "explanation": "The liver acts as a buffer for nutrients, storing them after meals and releasing them between meals."
+    },
+    {
+     "id": "f13",
+     "num": "13",
+     "type": "free",
+     "prompt": "Describe the process of erythrocyte and hemoglobin breakdown in the liver (4 points)",
+     "points": 4,
+     "topic": "e",
+     "rubric": [
+      {
+       "text": "Old erythrocytes (about 120 days) are taken up by phagocytosis by Kupffer cells (liver macrophages)",
+       "pts": 1
+      },
+      {
+       "text": "Hemoglobin is split into globin and heme; globin is digested to amino acids",
+       "pts": 1
+      },
+      {
+       "text": "Iron is removed from heme (and stored/recycled), leaving bilirubin (bile pigment)",
+       "pts": 1
+      },
+      {
+       "text": "Bilirubin is secreted in bile into the alimentary canal",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Red blood cells at the end of their roughly 120-day life span are engulfed by Kupffer cells in the liver. Hemoglobin is split into globin, which is digested to amino acids, and heme. Iron is removed from heme and stored or recycled, and the rest of the heme is converted to the bile pigment bilirubin, which is secreted in bile into the small intestine.",
+     "answerSource": "key",
+     "explanation": "This pathway recycles iron and amino acids and explains why bile is colored by bilirubin."
+    },
+    {
+     "id": "f14a",
+     "num": "14a",
+     "type": "free",
+     "prompt": "Clostridium difficile, commonly referred to as C diff, is a bacterial infection of the colon that occurs commonly after intense, prolonged, diarrhea. Why might diarrhea increase one's susceptibility to C diff? (1 point)",
+     "points": 1,
+     "topic": "f",
+     "rubric": [
+      {
+       "text": "It washes out the normal 'good' gut bacteria that would otherwise outcompete C. diff",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Prolonged diarrhea flushes out the normal gut flora, removing the competition that normally keeps C. diff from colonizing the colon.",
+     "answerSource": "key",
+     "explanation": "Healthy gut flora provide colonization resistance against pathogens."
+    },
+    {
+     "id": "f14b",
+     "num": "14b",
+     "type": "free",
+     "prompt": "The appendix has a hypothesized role in helping the body rebound from this sort of illness (C diff after diarrhea). What could this mechanism be? (1 point)",
+     "points": 1,
+     "topic": "f",
+     "rubric": [
+      {
+       "text": "The appendix stores a reserve of 'good' bacteria that can recolonize the colon after diarrhea",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "The appendix may act as a safe house for beneficial bacteria (in biofilms) that repopulate the colon after diarrhea flushes it out.",
+     "answerSource": "key",
+     "explanation": "This 'safe house' hypothesis may explain why people without an appendix have higher C. diff recurrence."
+    },
+    {
+     "id": "f14c",
+     "num": "14c",
+     "type": "free",
+     "prompt": "Why is a fecal transplant necessary to treat this infection (C diff)? A fecal transplant is unfortunately exactly what it sounds like. (1 point)",
+     "points": 1,
+     "topic": "f",
+     "rubric": [
+      {
+       "text": "It replaces the missing 'good' bacteria, which then outcompete C. diff and fight off the infection",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "A fecal transplant restores a healthy, diverse gut microbiota from a donor, which outcompetes C. diff where antibiotics alone have failed.",
+     "answerSource": "key",
+     "explanation": "Antibiotics further disrupt the flora, so restoring the microbiome breaks the cycle of recurrence."
+    },
+    {
+     "id": "f15a",
+     "num": "15a",
+     "type": "free",
+     "prompt": "State the main function of this immune cell and whether it is derived from myeloid or lymphoid stem cells (1 point): Macrophage",
+     "points": 1.0,
+     "topic": "g",
+     "rubric": [
+      {
+       "text": "Function: engulfs and digests microorganisms and debris (phagocytosis) and presents antigen to helper T cells",
+       "pts": 0.5
+      },
+      {
+       "text": "Lineage: myeloid",
+       "pts": 0.5
+      }
+     ],
+     "modelAnswer": "Macrophage: engulfs and digests microorganisms and debris (phagocytosis) and presents antigen to helper T cells. Derived from myeloid stem cells.",
+     "answerSource": "key",
+     "explanation": "Macrophage come from the myeloid lineage. The key gives 1 point per cell; splitting it evenly between function and lineage is our assumption."
+    },
+    {
+     "id": "f15b",
+     "num": "15b",
+     "type": "free",
+     "prompt": "State the main function of this immune cell and whether it is derived from myeloid or lymphoid stem cells (1 point): Eosinophil",
+     "points": 1.0,
+     "topic": "g",
+     "rubric": [
+      {
+       "text": "Function: defends against parasitic (and fungal) infections; takes part in allergic/hypersensitivity reactions",
+       "pts": 0.5
+      },
+      {
+       "text": "Lineage: myeloid",
+       "pts": 0.5
+      }
+     ],
+     "modelAnswer": "Eosinophil: defends against parasitic (and fungal) infections; takes part in allergic/hypersensitivity reactions. Derived from myeloid stem cells.",
+     "answerSource": "key",
+     "explanation": "Eosinophil come from the myeloid lineage. The key gives 1 point per cell; splitting it evenly between function and lineage is our assumption."
+    },
+    {
+     "id": "f15c",
+     "num": "15c",
+     "type": "free",
+     "prompt": "State the main function of this immune cell and whether it is derived from myeloid or lymphoid stem cells (1 point): Cytotoxic T cells",
+     "points": 1.0,
+     "topic": "h",
+     "rubric": [
+      {
+       "text": "Function: bind antigen on infected, cancerous or transplanted cells and directly kill them",
+       "pts": 0.5
+      },
+      {
+       "text": "Lineage: lymphoid",
+       "pts": 0.5
+      }
+     ],
+     "modelAnswer": "Cytotoxic T cells: bind antigen on infected, cancerous or transplanted cells and directly kill them. Derived from lymphoid stem cells.",
+     "answerSource": "key",
+     "explanation": "Cytotoxic T cells come from the lymphoid lineage. The key gives 1 point per cell; splitting it evenly between function and lineage is our assumption."
+    },
+    {
+     "id": "f15d",
+     "num": "15d",
+     "type": "free",
+     "prompt": "State the main function of this immune cell and whether it is derived from myeloid or lymphoid stem cells (1 point): Helper T cells",
+     "points": 1.0,
+     "topic": "h",
+     "rubric": [
+      {
+       "text": "Function: secrete cytokines that activate B cells, cytotoxic T cells, NK cells and macrophages",
+       "pts": 0.5
+      },
+      {
+       "text": "Lineage: lymphoid",
+       "pts": 0.5
+      }
+     ],
+     "modelAnswer": "Helper T cells: secrete cytokines that activate B cells, cytotoxic T cells, NK cells and macrophages. Derived from lymphoid stem cells.",
+     "answerSource": "key",
+     "explanation": "Helper T cells come from the lymphoid lineage. The key gives 1 point per cell; splitting it evenly between function and lineage is our assumption."
+    },
+    {
+     "id": "f15e",
+     "num": "15e",
+     "type": "free",
+     "prompt": "State the main function of this immune cell and whether it is derived from myeloid or lymphoid stem cells (1 point): B cells",
+     "points": 1.0,
+     "topic": "h",
+     "rubric": [
+      {
+       "text": "Function: become plasma cells that secrete antibodies",
+       "pts": 0.5
+      },
+      {
+       "text": "Lineage: lymphoid",
+       "pts": 0.5
+      }
+     ],
+     "modelAnswer": "B cells: become plasma cells that secrete antibodies. Derived from lymphoid stem cells.",
+     "answerSource": "key",
+     "explanation": "B cells come from the lymphoid lineage. The key gives 1 point per cell; splitting it evenly between function and lineage is our assumption."
+    },
+    {
+     "id": "f15f",
+     "num": "15f",
+     "type": "free",
+     "prompt": "State the main function of this immune cell and whether it is derived from myeloid or lymphoid stem cells (1 point): Basophil",
+     "points": 1.0,
+     "topic": "g",
+     "rubric": [
+      {
+       "text": "Function: releases histamine and other chemicals that promote inflammation",
+       "pts": 0.5
+      },
+      {
+       "text": "Lineage: myeloid",
+       "pts": 0.5
+      }
+     ],
+     "modelAnswer": "Basophil: releases histamine and other chemicals that promote inflammation. Derived from myeloid stem cells.",
+     "answerSource": "key",
+     "explanation": "Basophil come from the myeloid lineage. The key gives 1 point per cell; splitting it evenly between function and lineage is our assumption."
+    },
+    {
+     "id": "f15g",
+     "num": "15g",
+     "type": "free",
+     "prompt": "State the main function of this immune cell and whether it is derived from myeloid or lymphoid stem cells (1 point): Neutrophil",
+     "points": 1.0,
+     "topic": "g",
+     "rubric": [
+      {
+       "text": "Function: phagocytosis of bacteria (first responders to infection)",
+       "pts": 0.5
+      },
+      {
+       "text": "Lineage: myeloid",
+       "pts": 0.5
+      }
+     ],
+     "modelAnswer": "Neutrophil: phagocytosis of bacteria (first responders to infection). Derived from myeloid stem cells.",
+     "answerSource": "key",
+     "explanation": "Neutrophil come from the myeloid lineage. The key gives 1 point per cell; splitting it evenly between function and lineage is our assumption."
+    },
+    {
+     "id": "f15h",
+     "num": "15h",
+     "type": "free",
+     "prompt": "State the main function of this immune cell and whether it is derived from myeloid or lymphoid stem cells (1 point): Natural Killer cells",
+     "points": 1.0,
+     "topic": "g",
+     "rubric": [
+      {
+       "text": "Function: bind and kill virus-infected and cancer cells nonspecifically",
+       "pts": 0.5
+      },
+      {
+       "text": "Lineage: lymphoid",
+       "pts": 0.5
+      }
+     ],
+     "modelAnswer": "Natural Killer cells: bind and kill virus-infected and cancer cells nonspecifically. Derived from lymphoid stem cells.",
+     "answerSource": "key",
+     "explanation": "Natural Killer cells come from the lymphoid lineage. The key gives 1 point per cell; splitting it evenly between function and lineage is our assumption."
+    },
+    {
+     "id": "f16",
+     "num": "16",
+     "type": "free",
+     "prompt": "Describe the difference between red and white pulp in the spleen. (2 points)",
+     "points": 2,
+     "topic": "h",
+     "rubric": [
+      {
+       "text": "Red pulp filters the blood (removes old red cells and pathogens) using macrophages/nonspecific defenses",
+       "pts": 1
+      },
+      {
+       "text": "White pulp is lymphoid tissue where adaptive T and B cell responses are mounted",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Red pulp is made of blood-filled sinusoids and cords where macrophages filter the blood, removing old red blood cells and pathogens. White pulp is lymphoid tissue around central arteries where T and B cells mount adaptive immune responses.",
+     "answerSource": "key",
+     "explanation": "Red pulp is about filtration; white pulp is about lymphocyte activation."
+    },
+    {
+     "id": "f17",
+     "num": "17",
+     "type": "free",
+     "prompt": "What is the major function of the tonsils? (1 point)",
+     "points": 1,
+     "topic": "h",
+     "rubric": [
+      {
+       "text": "They trap pathogens entering the mouth/throat and help the body recognize, destroy and develop immunity to common environmental pathogens",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "The tonsils are lymphoid tissue at the entrance of the pharynx that sample inhaled and swallowed pathogens, helping (especially children's) bodies recognize, destroy and develop immunity to common pathogens.",
+     "answerSource": "key",
+     "explanation": "Tonsils are secondary lymphoid organs positioned where pathogens enter."
+    },
+    {
+     "id": "f18",
+     "num": "18",
+     "type": "free",
+     "prompt": "Why are the tonsils often removed in children? (2 points)",
+     "points": 2,
+     "topic": "i",
+     "rubric": [
+      {
+       "text": "Recurring throat/tonsil infections (tonsillitis), especially of the palatine tonsils",
+       "pts": 1
+      },
+      {
+       "text": "Swelling of the tonsils can interfere with breathing (e.g. sleep apnea) and/or swallowing",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Tonsils are removed in children who have recurrent throat infections, especially of the palatine tonsils, or whose enlarged tonsils interfere with breathing (such as obstructive sleep apnea) or swallowing.",
+     "answerSource": "key",
+     "explanation": "Tonsillectomy is done when the tonsils cause more problems than the protection they offer."
+    },
+    {
+     "id": "f19a",
+     "num": "19a",
+     "type": "free",
+     "prompt": "For this site of barrier defense, describe the specific defense and mechanisms by which it contributes to immune protection (1 point): Skin",
+     "points": 1,
+     "topic": "g",
+     "rubric": [
+      {
+       "text": "Keratinized epidermis is a physical barrier; sweat and sebaceous gland secretions give low pH and washing action; Langerhans cells capture antigen",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Skin: keratinized epidermis is a physical barrier; sweat and sebaceous gland secretions give low pH and washing action; Langerhans cells capture antigen.",
+     "answerSource": "key",
+     "explanation": "Barrier defenses are part of innate immunity: they block or kill microbes before they enter tissues."
+    },
+    {
+     "id": "f19b",
+     "num": "19b",
+     "type": "free",
+     "prompt": "For this site of barrier defense, describe the specific defense and mechanisms by which it contributes to immune protection (1 point): Oral cavity",
+     "points": 1,
+     "topic": "g",
+     "rubric": [
+      {
+       "text": "Saliva washes the mouth and contains lysozyme (and IgA) that kill bacteria",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Oral cavity: saliva washes the mouth and contains lysozyme (and IgA) that kill bacteria.",
+     "answerSource": "key",
+     "explanation": "Barrier defenses are part of innate immunity: they block or kill microbes before they enter tissues."
+    },
+    {
+     "id": "f19c",
+     "num": "19c",
+     "type": "free",
+     "prompt": "For this site of barrier defense, describe the specific defense and mechanisms by which it contributes to immune protection (1 point): Stomach",
+     "points": 1,
+     "topic": "g",
+     "rubric": [
+      {
+       "text": "Very low pH (acid) kills most swallowed microbes",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Stomach: very low pH (acid) kills most swallowed microbes.",
+     "answerSource": "key",
+     "explanation": "Barrier defenses are part of innate immunity: they block or kill microbes before they enter tissues."
+    },
+    {
+     "id": "f19d",
+     "num": "19d",
+     "type": "free",
+     "prompt": "For this site of barrier defense, describe the specific defense and mechanisms by which it contributes to immune protection (1 point): Mucosal surfaces",
+     "points": 1,
+     "topic": "g",
+     "rubric": [
+      {
+       "text": "Nonkeratinized epithelium covered by mucus traps microbes and keeps them from growing; cilia and antimicrobial secretions remove them",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Mucosal surfaces: nonkeratinized epithelium covered by mucus traps microbes and keeps them from growing; cilia and antimicrobial secretions remove them.",
+     "answerSource": "key",
+     "explanation": "Barrier defenses are part of innate immunity: they block or kill microbes before they enter tissues."
+    },
+    {
+     "id": "f20",
+     "num": "20",
+     "type": "free",
+     "prompt": "Describe the difference between cytokines and chemokines (2 points).",
+     "points": 2,
+     "topic": "g",
+     "rubric": [
+      {
+       "text": "Cytokines: signaling molecules secreted by cells that communicate over short distances and change the physiology of the receiving cell",
+       "pts": 1
+      },
+      {
+       "text": "Chemokines: cytokine-like mediators whose function is to attract cells (chemotaxis), often from longer distances",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "A cytokine is a signaling molecule secreted into the intercellular space that lets cells communicate over short distances and changes the behavior of the receiving cell. A chemokine is a type of cytokine whose specific function is to attract cells by chemotaxis, drawing them from longer distances.",
+     "answerSource": "key",
+     "explanation": "All chemokines are cytokines, but chemokines specialize in directing cell migration."
+    },
+    {
+     "id": "f21",
+     "num": "21",
+     "type": "free",
+     "prompt": "You are walking up the stairs when you stub your toe. What are the four characteristics of inflammation? (1 point)",
+     "points": 1,
+     "topic": "g",
+     "rubric": [
+      {
+       "text": "All four (all or nothing): heat, redness, pain, swelling ('loss of function' may replace one)",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Heat (calor), redness (rubor), pain (dolor) and swelling (tumor); loss of function is sometimes added as a fifth.",
+     "answerSource": "key",
+     "explanation": "These cardinal signs come from vasodilation, increased permeability and mediators that stimulate pain receptors."
+    },
+    {
+     "id": "f22",
+     "num": "22",
+     "type": "free",
+     "prompt": "Describe the four parts to the inflammatory response. (4 points)",
+     "points": 4,
+     "topic": "g",
+     "rubric": [
+      {
+       "text": "Tissue injury: damaged cells trigger mast cells to release mediators (histamine, leukotrienes, prostaglandins)",
+       "pts": 1
+      },
+      {
+       "text": "Vasodilation: increased blood flow causes heat and redness and brings more blood to the site",
+       "pts": 1
+      },
+      {
+       "text": "Increased vascular permeability: fluid leaks into tissues, causing swelling (edema)",
+       "pts": 1
+      },
+      {
+       "text": "Recruitment of phagocytes: chemotaxis brings neutrophils first, then macrophages to clear debris",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "1) Tissue injury: contents of injured cells stimulate mast cells to release histamine, leukotrienes and prostaglandins. 2) Vasodilation: mediators widen local vessels, increasing blood flow and causing heat and redness. 3) Increased vascular permeability: plasma leaks into the interstitial space, causing swelling (edema). 4) Recruitment of phagocytes: leukotrienes and chemokines attract neutrophils by chemotaxis, followed by macrophages that clean up debris.",
+     "answerSource": "key",
+     "explanation": "Each step leads to the next and produces the cardinal signs of inflammation."
+    },
+    {
+     "id": "f23",
+     "num": "23",
+     "type": "free",
+     "prompt": "There are two chains in the T cell receptor, and each chain consists of two domains: variable region and constant region. Describe the function of each region (2 points).",
+     "points": 2,
+     "topic": "h",
+     "rubric": [
+      {
+       "text": "Variable region: farthest from the membrane; its amino acid sequence varies between receptors, forming the antigen (peptide-MHC) binding site that gives each TCR its specificity",
+       "pts": 1
+      },
+      {
+       "text": "Constant region: near the membrane, little variation; anchors the chain in the membrane and associates with CD3 for signaling",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "The variable domain is farthest from the T cell membrane; its amino acid sequence differs between receptors, and these differences form the antigen-binding site and create the diversity of antigens TCRs can recognize. The constant domain is closer to the membrane, varies little, anchors the receptor and associates with the CD3 signaling complex.",
+     "answerSource": "key",
+     "explanation": "Variable = antigen recognition; constant = structure and signaling."
+    },
+    {
+     "id": "f24",
+     "num": "24",
+     "type": "short",
+     "prompt": "The COVID-19 mRNA vaccine uses mRNA created in a laboratory to teach our cells how to make a protein—or even just a piece of a protein—that triggers an immune response inside our bodies. This immune response, which produces antibodies, is what helps protect us from getting sick from that germ in the future. What type of immunity does this trigger? (1 point)",
+     "points": 1,
+     "topic": "i",
+     "accept": [
+      "active artificial immunity",
+      "artificial active immunity",
+      "artificially acquired active immunity",
+      "active artificially acquired immunity",
+      "active immunity"
+     ],
+     "answerSource": "key",
+     "explanation": "Vaccination makes the body produce its own antibodies and memory cells (active) by deliberate exposure (artificial)."
+    },
+    {
+     "id": "f25",
+     "num": "25",
+     "type": "free",
+     "prompt": "Explain why antibiotics are used to treat bacterial but not viral diseases (2 points)",
+     "points": 2,
+     "topic": "i",
+     "rubric": [
+      {
+       "text": "Antibiotics block bacterial structures/metabolism (cell wall formation, bacterial ribosomes/protein synthesis, metabolic pathways)",
+       "pts": 1
+      },
+      {
+       "text": "Viruses lack these (no cell wall, use host cell machinery), so antibiotics are ineffective against them and may harm helpful bacteria",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Antibiotics target structures and pathways specific to bacteria, such as cell wall synthesis, bacterial ribosomes and bacterial metabolic enzymes. Viruses have no cell wall or metabolism of their own and replicate using host cell machinery, so antibiotics do not affect them, and using them anyway only harms helpful bacteria and promotes resistance.",
+     "answerSource": "key",
+     "explanation": "Antibiotics work because bacteria have their own targets; viruses do not."
+    },
+    {
+     "id": "f26",
+     "num": "26",
+     "type": "free",
+     "prompt": "Polio is a viral disease which affects the nervous system. Describe the different ways in which the body could acquire immunity to this disease (3 points)",
+     "points": 3,
+     "topic": "i",
+     "rubric": [
+      {
+       "text": "1 point each, any three: natural active immunity by catching the disease (antigen presentation, helper T cells, clonal selection of B cells, antibodies, memory cells); natural passive immunity from antibodies across the placenta or in breast milk; artificial active immunity by vaccination (Salk or Sabin vaccine); artificial passive immunity by injection of antibodies",
+       "pts": 3
+      }
+     ],
+     "modelAnswer": "Natural active: catching polio; macrophages present antigen, helper T cells activate B cells, clonal selection produces plasma cells making antibodies and memory cells. Natural passive: maternal antibodies cross the placenta or come in breast milk. Artificial active: vaccination with the inactivated (Salk) or oral live attenuated (Sabin) vaccine. Artificial passive: injection of antibodies.",
+     "answerSource": "key",
+     "explanation": "Immunity can be active or passive, and natural or artificial, giving four routes."
+    },
+    {
+     "id": "f27",
+     "num": "27",
+     "type": "free",
+     "prompt": "Outline how the skin and mucous membranes prevent entry of pathogens into the body (3 points)",
+     "points": 3,
+     "topic": "g",
+     "rubric": [
+      {
+       "text": "1 point each, any three: intact skin is a physical barrier (dry skin inhibits growth); low pH/acid secretions; fatty acids and waxes are antimicrobial; normal flora outcompete pathogens; lysozyme in sweat, tears and saliva; sticky mucus traps microbes; cilia sweep mucus to be swallowed; macrophages/phagocytes in membranes",
+       "pts": 3
+      }
+     ],
+     "modelAnswer": "Intact keratinized skin is a physical barrier and its dryness limits growth; secretions keep the skin acidic and contain antimicrobial fatty acids; normal flora compete with pathogens; lysozyme in sweat, tears and saliva breaks bacterial walls; mucous membranes trap microbes in sticky mucus that cilia sweep away to be swallowed; and phagocytes in the membranes engulf invaders.",
+     "answerSource": "key",
+     "explanation": "These are the first line of innate defense."
+    },
+    {
+     "id": "f28",
+     "num": "28",
+     "type": "short",
+     "prompt": "What is the scientific term for the \"Adam's apple?\"",
+     "points": 1,
+     "topic": "a",
+     "accept": [
+      "laryngeal prominence",
+      "prominentia laryngea",
+      "thyroid cartilage"
+     ],
+     "answerSource": "key",
+     "explanation": "The Adam's apple is the laryngeal prominence of the thyroid cartilage."
+    },
+    {
+     "id": "f29a",
+     "num": "29a",
+     "type": "short",
+     "prompt": "The alveolar wall consists of three major cell types: type I alveolar cells, type II alveolar cells, and alveolar macrophages. Which cell type removes debris and pathogens that have reached the alveoli?",
+     "points": 1,
+     "topic": "a",
+     "accept": [
+      "alveolar macrophage",
+      "alveolar macrophages",
+      "dust cell",
+      "dust cells",
+      "macrophage"
+     ],
+     "answerSource": "key",
+     "explanation": "Alveolar macrophages (dust cells) phagocytose particles and microbes in the alveoli."
+    },
+    {
+     "id": "f29b",
+     "num": "29b",
+     "type": "short",
+     "prompt": "The alveolar wall consists of three major cell types: type I alveolar cells, type II alveolar cells, and alveolar macrophages. Which cell type is most common?",
+     "points": 1,
+     "topic": "a",
+     "accept": [
+      "type I alveolar cell",
+      "type I alveolar cells",
+      "type I pneumocyte",
+      "type 1 alveolar cell",
+      "type I"
+     ],
+     "answerSource": "key",
+     "explanation": "Thin type I cells cover about 95% of the alveolar surface and form the gas-exchange barrier. (By number type II cells are about as numerous, but the key gives type I.)"
+    },
+    {
+     "id": "f29c",
+     "num": "29c",
+     "type": "short",
+     "prompt": "The alveolar wall consists of three major cell types: type I alveolar cells, type II alveolar cells, and alveolar macrophages. Which cell type secretes pulmonary surfactant?",
+     "points": 1,
+     "topic": "a",
+     "accept": [
+      "type II alveolar cell",
+      "type II alveolar cells",
+      "type II pneumocyte",
+      "type 2 alveolar cell",
+      "type II",
+      "septal cell"
+     ],
+     "answerSource": "key",
+     "explanation": "Cuboidal type II alveolar (septal) cells secrete surfactant."
+    },
+    {
+     "id": "f29d",
+     "num": "29d",
+     "type": "free",
+     "prompt": "What is the function of pulmonary surfactant?",
+     "points": 1,
+     "topic": "b",
+     "rubric": [
+      {
+       "text": "It reduces the surface tension of the fluid lining the alveoli (preventing collapse and making inflation easier)",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Pulmonary surfactant, a mix of phospholipids and proteins, reduces the surface tension of the fluid lining the alveoli, which keeps them from collapsing and increases lung compliance.",
+     "answerSource": "key",
+     "explanation": "Lower surface tension means less work to inflate the lungs and stable small alveoli."
+    },
+    {
+     "id": "f30",
+     "num": "30",
+     "type": "free",
+     "prompt": "What are the two major functions of the pleura? (2 points)",
+     "points": 2,
+     "topic": "a",
+     "rubric": [
+      {
+       "text": "Produce pleural fluid that lubricates and reduces friction between the layers, and whose surface tension holds the lungs against the thoracic wall so they expand with it",
+       "pts": 1
+      },
+      {
+       "text": "Create separate cavities/compartments that divide the major organs, preventing interference between moving organs and limiting the spread of infection",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "The pleurae secrete pleural fluid that lubricates the two layers so they slide without friction, and its surface tension makes the lungs stick to the thoracic wall so they expand with it. They also form separate cavities that divide the major organs, preventing interference from organ movement and limiting the spread of infection.",
+     "answerSource": "key",
+     "explanation": "Lubrication/adhesion and compartmentalization are the two main pleural functions."
+    },
+    {
+     "id": "f31",
+     "num": "31",
+     "type": "short",
+     "prompt": "The medulla oblongata and pons are the main center in the brain that drive respiration. What is the major factor that stimulates the medulla oblongata to produce respiration? (1 point)",
+     "points": 1,
+     "topic": "b",
+     "accept": [
+      "carbon dioxide concentration in the blood",
+      "CO2",
+      "carbon dioxide",
+      "blood CO2",
+      "PCO2",
+      "CO₂",
+      "rising CO2",
+      "H+ in cerebrospinal fluid"
+     ],
+     "answerSource": "key",
+     "explanation": "Rising blood CO₂ (detected as H⁺ in cerebrospinal fluid by central chemoreceptors) is the main stimulus to breathe."
+    },
+    {
+     "id": "f32",
+     "num": "32",
+     "type": "free",
+     "prompt": "There are two types of sleep apnea: obstructive sleep apnea and central sleep apnea. Both have similar symptoms, but have different underlying causes. For each type of sleep apnea, describe the physiological mechanism that causes it and suggest a potential medical condition that could lead to it (4 points).",
+     "points": 4,
+     "topic": "c",
+     "rubric": [
+      {
+       "text": "Obstructive: physical blockage/collapse of the upper airway during sleep",
+       "pts": 1
+      },
+      {
+       "text": "Obstructive condition: e.g. obesity (fat in the neck narrows the airway), enlarged tonsils",
+       "pts": 1
+      },
+      {
+       "text": "Central: the brain's respiratory centers fail to respond to rising CO₂, so the diaphragm and intercostals are not stimulated and breathing stops",
+       "pts": 1
+      },
+      {
+       "text": "Central condition: e.g. stroke or congestive heart failure damaging the pons/medulla, or drugs such as morphine/opioids",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Obstructive sleep apnea is caused by blockage of the airway during sleep, for example in obesity, where excess fat in the neck pushes soft tissue into the airway. In central sleep apnea the respiratory centers do not respond properly to rising CO₂ and fail to stimulate the diaphragm and intercostal muscles, so breathing stops briefly; stroke or congestive heart failure (damage to the pons or medulla) or drugs such as morphine can cause it.",
+     "answerSource": "key",
+     "explanation": "Obstructive = the airway is blocked despite effort; central = no signal to breathe."
+    },
+    {
+     "id": "f33",
+     "num": "33",
+     "type": "free",
+     "prompt": "There are four main gases that make up the composition in the air in both the atmosphere and the alveoli. Rank the relative concentration of these gases. (1 point)",
+     "points": 1,
+     "topic": "b",
+     "rubric": [
+      {
+       "text": "Nitrogen > oxygen > water vapor > carbon dioxide",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Nitrogen > oxygen > water vapor > carbon dioxide.",
+     "answerSource": "key",
+     "explanation": "In alveolar air, PN₂ is about 569, PO₂ about 104, PH₂O 47 and PCO₂ 40 mmHg."
+    },
+    {
+     "id": "f34a",
+     "num": "34a",
+     "type": "free",
+     "prompt": "A hyperbaric chamber is a unit that can be sealed and expose a patient to either 100 percent oxygen with increased pressure or a mixture of gases that includes a higher concentration of oxygen than normal atmospheric air, also at a higher partial pressure than the atmosphere. How might hyperbaric chambers help a patient with carbon monoxide poisoning? (2 points)",
+     "points": 2,
+     "topic": "c",
+     "rubric": [
+      {
+       "text": "The increased pressure/partial pressure of oxygen makes more oxygen diffuse into the blood",
+       "pts": 1
+      },
+      {
+       "text": "The high oxygen concentration displaces carbon monoxide from hemoglobin",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "The increased pressure and oxygen concentration drive more oxygen into the blood (including dissolved in plasma), and the high PO₂ displaces carbon monoxide from hemoglobin, speeding its removal.",
+     "answerSource": "key",
+     "explanation": "CO binds hemoglobin about 200 times more tightly than O₂, so a very high PO₂ is needed to compete it off."
+    },
+    {
+     "id": "f34b",
+     "num": "34b",
+     "type": "free",
+     "prompt": "A hyperbaric chamber exposes a patient to oxygen at a higher partial pressure than the atmosphere. How might it help a patient with an anaerobic bacterial infection? (2 points)",
+     "points": 2,
+     "topic": "c",
+     "rubric": [
+      {
+       "text": "Anaerobic bacteria cannot live (or prefer not to live) in the presence of oxygen",
+       "pts": 1
+      },
+      {
+       "text": "Raising blood and tissue oxygen levels is toxic to the anaerobic bacteria and kills them",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Anaerobic bacteria cannot tolerate oxygen. Raising blood and tissue oxygen levels makes the infected tissue toxic to them, helping to kill the bacteria responsible for the infection.",
+     "answerSource": "key",
+     "explanation": "Oxygen is toxic to obligate anaerobes such as Clostridium (gas gangrene)."
+    },
+    {
+     "id": "f35",
+     "num": "35",
+     "type": "free",
+     "prompt": "What are the three methods by which carbon dioxide is transported in the blood? (1.5 points)",
+     "points": 1.5,
+     "topic": "b",
+     "rubric": [
+      {
+       "text": "Dissolved in plasma",
+       "pts": 0.5
+      },
+      {
+       "text": "As bicarbonate (HCO₃⁻)",
+       "pts": 0.5
+      },
+      {
+       "text": "Bound to hemoglobin as carbaminohemoglobin",
+       "pts": 0.5
+      }
+     ],
+     "modelAnswer": "Dissolved in plasma (about 7-10%), as bicarbonate ions (about 70%), and bound to hemoglobin as carbaminohemoglobin (about 20%).",
+     "answerSource": "key",
+     "explanation": "Most CO₂ travels as bicarbonate formed by carbonic anhydrase in red blood cells."
+    },
+    {
+     "id": "f36",
+     "num": "36",
+     "type": "free",
+     "prompt": "An increase in altitude results in a decrease in atmospheric pressure. Although the proportion of oxygen relative to gases in the atmosphere remains at 21 percent, its partial pressure decreases. As a result, it is more difficult for a body to achieve the same level of oxygen saturation at high altitude than at low altitude. What is the major mechanism that results in acclimatization? (2 points)",
+     "points": 2,
+     "topic": "b",
+     "rubric": [
+      {
+       "text": "Increased production of erythrocytes (red blood cells)",
+       "pts": 1
+      },
+      {
+       "text": "Low tissue oxygen stimulates the kidneys to release erythropoietin (EPO), which signals the bone marrow",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "The major mechanism is increased production of red blood cells: low tissue oxygen stimulates the kidneys to release erythropoietin, which signals the bone marrow to make more erythrocytes.",
+     "answerSource": "key",
+     "explanation": "More red cells and hemoglobin increase the oxygen-carrying capacity of the blood."
+    },
+    {
+     "id": "f37",
+     "num": "37",
+     "type": "free",
+     "prompt": "A smoker develops damage to several alveoli that then can no longer function. How does this affect gas exchange? (2 points)",
+     "points": 2,
+     "topic": "c",
+     "rubric": [
+      {
+       "text": "Damaged alveolar walls break down and merge into fewer, larger air spaces (emphysema)",
+       "pts": 1
+      },
+      {
+       "text": "This reduces the surface area available for gas exchange, so less O₂/CO₂ is exchanged",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Damaged alveolar walls rupture and merge into larger air spaces (as in emphysema), which reduces the total surface area available for gas exchange, so less oxygen and carbon dioxide can diffuse.",
+     "answerSource": "key",
+     "explanation": "By Fick's law, diffusion is proportional to surface area."
+    },
+    {
+     "id": "f38",
+     "num": "38",
+     "type": "free",
+     "prompt": "What are the factors that determine lung compliance? (2 points)",
+     "points": 2,
+     "topic": "b",
+     "rubric": [
+      {
+       "text": "Stretchability (elasticity) of the lung tissues",
+       "pts": 1
+      },
+      {
+       "text": "Surface tension at the air-water interfaces within the alveoli",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Lung compliance is determined by the stretchability of the lung tissue (its elastic connective tissue) and by the surface tension at the air-water interface in the alveoli, which surfactant reduces.",
+     "answerSource": "key",
+     "explanation": "Fibrosis lowers compliance by stiffening tissue; lack of surfactant lowers it by raising surface tension."
+    },
+    {
+     "id": "f39a",
+     "num": "39a",
+     "type": "numeric",
+     "prompt": "State the value of this respiratory volume or capacity for a young adult male, in mL: Inspiratory reserve volume (0.5 points)",
+     "points": 0.5,
+     "topic": "b",
+     "value": 3000,
+     "tol": 200,
+     "unit": "mL",
+     "answerSource": "key",
+     "explanation": "The key uses IRV 3000, ERV 1200, RV 1200, VC 4700, IC 3500, FRC 2400 and TLC 5900 mL. Textbooks differ slightly (e.g. IRV 3100, TLC 6000), so a tolerance of about ±200 mL is allowed."
+    },
+    {
+     "id": "f39b",
+     "num": "39b",
+     "type": "numeric",
+     "prompt": "State the value of this respiratory volume or capacity for a young adult male, in mL: Expiratory reserve volume (0.5 points)",
+     "points": 0.5,
+     "topic": "b",
+     "value": 1200,
+     "tol": 100,
+     "unit": "mL",
+     "answerSource": "key",
+     "explanation": "The key uses IRV 3000, ERV 1200, RV 1200, VC 4700, IC 3500, FRC 2400 and TLC 5900 mL. Textbooks differ slightly (e.g. IRV 3100, TLC 6000), so a tolerance of about ±100 mL is allowed."
+    },
+    {
+     "id": "f39c",
+     "num": "39c",
+     "type": "numeric",
+     "prompt": "State the value of this respiratory volume or capacity for a young adult male, in mL: Residual volume (0.5 points)",
+     "points": 0.5,
+     "topic": "b",
+     "value": 1200,
+     "tol": 100,
+     "unit": "mL",
+     "answerSource": "key",
+     "explanation": "The key uses IRV 3000, ERV 1200, RV 1200, VC 4700, IC 3500, FRC 2400 and TLC 5900 mL. Textbooks differ slightly (e.g. IRV 3100, TLC 6000), so a tolerance of about ±100 mL is allowed."
+    },
+    {
+     "id": "f39d",
+     "num": "39d",
+     "type": "numeric",
+     "prompt": "State the value of this respiratory volume or capacity for a young adult male, in mL: Vital capacity (0.5 points)",
+     "points": 0.5,
+     "topic": "b",
+     "value": 4700,
+     "tol": 200,
+     "unit": "mL",
+     "answerSource": "key",
+     "explanation": "The key uses IRV 3000, ERV 1200, RV 1200, VC 4700, IC 3500, FRC 2400 and TLC 5900 mL. Textbooks differ slightly (e.g. IRV 3100, TLC 6000), so a tolerance of about ±200 mL is allowed."
+    },
+    {
+     "id": "f39e",
+     "num": "39e",
+     "type": "numeric",
+     "prompt": "State the value of this respiratory volume or capacity for a young adult male, in mL: Inspiratory capacity (0.5 points)",
+     "points": 0.5,
+     "topic": "b",
+     "value": 3500,
+     "tol": 200,
+     "unit": "mL",
+     "answerSource": "key",
+     "explanation": "The key uses IRV 3000, ERV 1200, RV 1200, VC 4700, IC 3500, FRC 2400 and TLC 5900 mL. Textbooks differ slightly (e.g. IRV 3100, TLC 6000), so a tolerance of about ±200 mL is allowed."
+    },
+    {
+     "id": "f39f",
+     "num": "39f",
+     "type": "numeric",
+     "prompt": "State the value of this respiratory volume or capacity for a young adult male, in mL: Functional residual capacity (0.5 points)",
+     "points": 0.5,
+     "topic": "b",
+     "value": 2400,
+     "tol": 100,
+     "unit": "mL",
+     "answerSource": "key",
+     "explanation": "The key uses IRV 3000, ERV 1200, RV 1200, VC 4700, IC 3500, FRC 2400 and TLC 5900 mL. Textbooks differ slightly (e.g. IRV 3100, TLC 6000), so a tolerance of about ±100 mL is allowed."
+    },
+    {
+     "id": "f39g",
+     "num": "39g",
+     "type": "numeric",
+     "prompt": "State the value of this respiratory volume or capacity for a young adult male, in mL: Total lung capacity (0.5 points)",
+     "points": 0.5,
+     "topic": "b",
+     "value": 5900,
+     "tol": 200,
+     "unit": "mL",
+     "answerSource": "key",
+     "explanation": "The key uses IRV 3000, ERV 1200, RV 1200, VC 4700, IC 3500, FRC 2400 and TLC 5900 mL. Textbooks differ slightly (e.g. IRV 3100, TLC 6000), so a tolerance of about ±200 mL is allowed."
+    },
+    {
+     "id": "f40",
+     "num": "40",
+     "type": "free",
+     "prompt": "State the two main anatomical components of the medullary respiratory center and state their functions. (4 points)",
+     "points": 4,
+     "topic": "b",
+     "rubric": [
+      {
+       "text": "Dorsal respiratory group (DRG)",
+       "pts": 1
+      },
+      {
+       "text": "DRG function: fires mainly during inspiration, driving the spinal motor neurons to the inspiratory muscles (diaphragm, external intercostals)",
+       "pts": 1
+      },
+      {
+       "text": "Ventral respiratory group (VRG)",
+       "pts": 1
+      },
+      {
+       "text": "VRG function: contains the rhythm generator (pre-Bötzinger complex) that sets the basic breathing rate and drives the expiratory (and accessory) muscles during active/forced expiration",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "The dorsal respiratory group (DRG) fires mainly during inspiration and sends input to the spinal motor neurons that activate the inspiratory muscles. The ventral respiratory group (VRG) contains the respiratory rhythm generator in the pre-Bötzinger complex, which sets the basal breathing rate, and its expiratory neurons activate the expiratory muscles during active expiration.",
+     "answerSource": "key",
+     "explanation": "The DRG and VRG together generate and shape the breathing rhythm."
+    }
+   ]
+  }
+ ]
+}

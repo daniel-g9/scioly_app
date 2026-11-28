@@ -1,0 +1,2313 @@
+{
+ "id": "umso23",
+ "title": "University of Michigan Invitational 2023",
+ "tournament": "University of Michigan Science Olympiad Invitational",
+ "year": 2023,
+ "division": "C",
+ "timeLimit": 50,
+ "officialKey": true,
+ "notes": "A 12-station test; answers and point values are from the official key (partial credit was allowed on everything except multiple choice). Tiebreakers count toward the station totals, as on the answer sheet. Station 3 #3b includes the test's 1-point bonus. One key answer was corrected (Station 5 #2c: histamine, not antihistamines, is released in urticaria). Station 1 #4's answer choices were printed only on the answer sheet.",
+ "skipped": [],
+ "sections": [
+  {
+   "title": "Station 1 (16 points)",
+   "questions": [
+    {
+     "id": "s1q1_1",
+     "num": "1-1.1",
+     "type": "short",
+     "prompt": "Label the spirogram: which respiratory volume or capacity is numbered 1?",
+     "accept": [
+      "inspiratory reserve volume",
+      "IRV"
+     ],
+     "points": 1,
+     "topic": "b",
+     "answerSource": "key",
+     "explanation": "The extra air that can be forcibly inhaled above a normal tidal inspiration (3.0 to 5.0 L here).",
+     "figures": [
+      {
+       "page": 4,
+       "imgs": [
+        "p4i1"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "s1q1_2",
+     "num": "1-1.2",
+     "type": "short",
+     "prompt": "Label the spirogram: which respiratory volume or capacity is numbered 2?",
+     "accept": [
+      "tidal volume",
+      "TV",
+      "VT"
+     ],
+     "points": 1,
+     "topic": "b",
+     "answerSource": "key",
+     "explanation": "The volume of a normal quiet breath (2.5 to 3.0 L here).",
+     "figures": [
+      {
+       "page": 4,
+       "imgs": [
+        "p4i1"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "s1q1_3",
+     "num": "1-1.3",
+     "type": "short",
+     "prompt": "Label the spirogram: which respiratory volume or capacity is numbered 3?",
+     "accept": [
+      "functional residual capacity",
+      "FRC"
+     ],
+     "points": 1,
+     "topic": "b",
+     "answerSource": "key",
+     "explanation": "The air left in the lungs after a normal expiration: ERV + RV (0 to 2.5 L).",
+     "figures": [
+      {
+       "page": 4,
+       "imgs": [
+        "p4i1"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "s1q1_4",
+     "num": "1-1.4",
+     "type": "short",
+     "prompt": "Label the spirogram: which respiratory volume or capacity is numbered 4?",
+     "accept": [
+      "residual volume",
+      "RV"
+     ],
+     "points": 1,
+     "topic": "b",
+     "answerSource": "key",
+     "explanation": "The air that stays in the lungs even after maximal expiration (0 to 1.5 L).",
+     "figures": [
+      {
+       "page": 4,
+       "imgs": [
+        "p4i1"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "s1q1_5",
+     "num": "1-1.5",
+     "type": "short",
+     "prompt": "Label the spirogram: which respiratory volume or capacity is numbered 5?",
+     "accept": [
+      "expiratory reserve volume",
+      "ERV"
+     ],
+     "points": 1,
+     "topic": "b",
+     "answerSource": "key",
+     "explanation": "The extra air that can be forcibly exhaled after a normal expiration (1.5 to 2.5 L).",
+     "figures": [
+      {
+       "page": 4,
+       "imgs": [
+        "p4i1"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "s1q1_6",
+     "num": "1-1.6",
+     "type": "short",
+     "prompt": "Label the spirogram: which respiratory volume or capacity is numbered 6?",
+     "accept": [
+      "inspiratory capacity",
+      "IC"
+     ],
+     "points": 1,
+     "topic": "b",
+     "answerSource": "key",
+     "explanation": "TV + IRV: the maximum inhaled from the end of a normal expiration (2.5 to 5.0 L).",
+     "figures": [
+      {
+       "page": 4,
+       "imgs": [
+        "p4i1"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "s1q1_7",
+     "num": "1-1.7",
+     "type": "short",
+     "prompt": "Label the spirogram: which respiratory volume or capacity is numbered 7?",
+     "accept": [
+      "vital capacity",
+      "VC"
+     ],
+     "points": 1,
+     "topic": "b",
+     "answerSource": "key",
+     "explanation": "IRV + TV + ERV: maximal inspiration to maximal expiration (1.5 to 5.0 L).",
+     "figures": [
+      {
+       "page": 4,
+       "imgs": [
+        "p4i1"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "s1q1_8",
+     "num": "1-1.8",
+     "type": "short",
+     "prompt": "Label the spirogram: which respiratory volume or capacity is numbered 8?",
+     "accept": [
+      "total lung capacity",
+      "TLC"
+     ],
+     "points": 1,
+     "topic": "b",
+     "answerSource": "key",
+     "explanation": "VC + RV: all the air the lungs can hold (0 to 5.0 L).",
+     "figures": [
+      {
+       "page": 4,
+       "imgs": [
+        "p4i1"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "s1q2",
+     "num": "1-2",
+     "type": "free",
+     "prompt": "Is the spirogram below (volume-time curve) and its associated flow-volume curve normal or abnormal? If abnormal, identify the type of abnormality.",
+     "rubric": [
+      {
+       "text": "Abnormal",
+       "pts": 1
+      },
+      {
+       "text": "Obstructive pattern",
+       "pts": 2
+      }
+     ],
+     "modelAnswer": "Abnormal: an obstructive pattern. The expiratory volume-time curve rises slowly and takes many seconds to plateau, and the expiratory limb of the flow-volume loop is scooped (concave).",
+     "points": 3,
+     "topic": "b",
+     "answerSource": "key",
+     "explanation": "In obstruction, air leaves the lungs slowly (low FEV₁ relative to FVC), so the volume-time curve is drawn out and the flow-volume loop has a concave, \"scooped\" expiratory limb.",
+     "figures": [
+      {
+       "page": 4,
+       "imgs": [
+        "p4i2"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "s1q3",
+     "num": "1-3",
+     "type": "free",
+     "prompt": "Spirograms are commonly used to diagnose a certain group of respiratory diseases, which are characterized by progressive, long-term airflow limitation that is NOT reversible. They are associated with an abnormal inflammatory response of the lungs following exposure to noxious gases. Identify the name of this condition and explain what spirogram readings are needed for its diagnosis.",
+     "rubric": [
+      {
+       "text": "COPD (chronic obstructive pulmonary disease)",
+       "pts": 2
+      },
+      {
+       "text": "Post-bronchodilator FEV₁/FVC ratio below 70% (an obstructive pattern earns 1 pt)",
+       "pts": 2
+      }
+     ],
+     "modelAnswer": "COPD (chronic obstructive pulmonary disease). Diagnosis requires an FEV₁/FVC ratio below 0.70 (70%) on spirometry, showing persistent, not fully reversible, airflow obstruction.",
+     "points": 4,
+     "topic": "c",
+     "answerSource": "key",
+     "explanation": "COPD is defined by persistent airflow limitation; a post-bronchodilator FEV₁/FVC below 0.70 confirms it."
+    },
+    {
+     "id": "s1q4",
+     "num": "1-4",
+     "type": "mc",
+     "prompt": "The disease described above particularly affects the airways. Which option correctly labels the components (I-IV) of the airways in the diagram?",
+     "choices": [
+      "I. Trachea, II. Larynx, III. Pharynx, IV. Alveolus",
+      "I. Bronchus, II. Nasal cavity, III. Bronchiole, IV. Trachea",
+      "I. Bronchiole, II. Sinus, III. Bronchus, IV. Trachea",
+      "I. Bronchus, II. Sinus, III. Bronchiole, IV. Trachea"
+     ],
+     "answer": 1,
+     "points": 1,
+     "topic": "a",
+     "answerSource": "key",
+     "explanation": "I points to a main bronchus branching off the trachea, II to the nasal cavity, III to a small bronchiole leading to the alveoli, and IV to the trachea.",
+     "figures": [
+      {
+       "page": 6,
+       "imgs": [
+        "p6i1"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Station 2 (20 points)",
+   "questions": [
+    {
+     "id": "s2q1",
+     "num": "2-1",
+     "type": "free",
+     "prompt": "What happens when an antigen binds to antibodies on the surface of a mast cell? What is the process called, and what subsequent process does this trigger?",
+     "rubric": [
+      {
+       "text": "Degranulation (the process)",
+       "pts": 1
+      },
+      {
+       "text": "Release of histamine (and other mediators)",
+       "pts": 1
+      },
+      {
+       "text": "Triggers an inflammatory (allergic) reaction",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "When an antigen cross-links IgE on a mast cell, the mast cell degranulates, releasing histamine and other mediators, which trigger an inflammatory (allergic) reaction.",
+     "points": 3,
+     "topic": "g",
+     "answerSource": "key",
+     "explanation": "Cross-linking of IgE bound to Fc receptors makes mast cells dump their granules; histamine causes vasodilation and leaky vessels (inflammation)."
+    },
+    {
+     "id": "s2q2",
+     "num": "2-2",
+     "type": "free",
+     "prompt": "How might the complement system be triggered (2 pathways)? What does it do to pathogens?",
+     "rubric": [
+      {
+       "text": "Classical pathway: triggered by antibody bound to a pathogen",
+       "pts": 2
+      },
+      {
+       "text": "Alternative pathway: triggered directly by pathogen surfaces, without antibodies (the lectin pathway is also correct)",
+       "pts": 2
+      },
+      {
+       "text": "The membrane attack complex punches holes in pathogen (bacterial) membranes, making them osmotically unstable / lysing them",
+       "pts": 2
+      }
+     ],
+     "modelAnswer": "The classical pathway is triggered when antibodies bind a pathogen (antigen-antibody complexes activate C1). The alternative pathway is triggered directly by microbial surfaces, without antibodies. Complement then forms membrane attack complexes that punch holes in bacterial membranes so they lyse; it also opsonizes and promotes inflammation.",
+     "points": 6,
+     "topic": "g",
+     "answerSource": "key",
+     "explanation": "Complement proteins circulate inactive; either pathway leads to C3 activation and the membrane attack complex (C5b-C9)."
+    },
+    {
+     "id": "s2q3",
+     "num": "2-3",
+     "type": "free",
+     "prompt": "What are the 5 isotypes (the test says \"isotopes\") of immunoglobulins?",
+     "rubric": [
+      {
+       "text": "IgM",
+       "pts": 1
+      },
+      {
+       "text": "IgD",
+       "pts": 1
+      },
+      {
+       "text": "IgG",
+       "pts": 1
+      },
+      {
+       "text": "IgE",
+       "pts": 1
+      },
+      {
+       "text": "IgA",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "IgM, IgD, IgG, IgE, IgA.",
+     "points": 5,
+     "topic": "h",
+     "answerSource": "key",
+     "explanation": "The five antibody classes are named for their heavy chains: μ, δ, γ, ε and α."
+    },
+    {
+     "id": "s2q4",
+     "num": "2-4",
+     "type": "free",
+     "prompt": "What are the main characteristics that differentiate cell-mediated immunity and humoral immunity?",
+     "rubric": [
+      {
+       "text": "Cell-mediated: naive T cells are activated, proliferate and differentiate, then act directly on infected cells",
+       "pts": 2
+      },
+      {
+       "text": "Humoral: antibodies produced by B lymphocytes (plasma cells) act in body fluids",
+       "pts": 2
+      }
+     ],
+     "modelAnswer": "Cell-mediated immunity uses T cells: naive T cells are activated by antigen, proliferate and differentiate into effector cells (e.g., cytotoxic T cells that kill infected cells directly). Humoral immunity uses B lymphocytes, which become plasma cells that secrete antibodies into the blood and lymph against extracellular pathogens.",
+     "points": 4,
+     "topic": "h",
+     "answerSource": "key",
+     "explanation": "Cell-mediated immunity uses T cells directly; humoral immunity uses antibodies circulating in body fluids."
+    },
+    {
+     "id": "s2tb",
+     "num": "2-TB",
+     "type": "free",
+     "prompt": "(Tiebreaker) Monoclonal antibodies are laboratory-derived antibodies that may be used to treat cancer. Describe one way in which they actively participate in cancer treatment.",
+     "rubric": [
+      {
+       "text": "Any one valid mechanism: mark cancer cells as targets for immune attack / trigger membrane destruction / block growth signals / deliver drugs or radiation / block immune checkpoints / block blood vessel growth / link cancer cells to immune cells",
+       "pts": 2
+      }
+     ],
+     "modelAnswer": "For example, they bind antigens on cancer cells and flag them for destruction by immune cells (or complement). Other mechanisms: blocking growth-factor receptors, carrying chemotherapy or radioisotopes to the tumor, blocking immune checkpoint inhibitors (e.g., anti-PD-1), blocking angiogenesis, or bispecific antibodies that link T cells to cancer cells.",
+     "points": 2,
+     "topic": "h",
+     "answerSource": "key",
+     "explanation": "Monoclonal antibodies bind one specific antigen, so they can deliver an effect precisely to cancer cells."
+    }
+   ]
+  },
+  {
+   "title": "Station 3 (24 points + 1 bonus)",
+   "questions": [
+    {
+     "id": "s3q1",
+     "num": "3-1",
+     "type": "free",
+     "prompt": "Name the four types of teeth, and describe their roles in mechanical digestion (mastication).",
+     "rubric": [
+      {
+       "text": "Incisors",
+       "pts": 1
+      },
+      {
+       "text": "Incisors: cutting/biting",
+       "pts": 1
+      },
+      {
+       "text": "Canines (cuspids)",
+       "pts": 1
+      },
+      {
+       "text": "Canines: grasping/tearing",
+       "pts": 1
+      },
+      {
+       "text": "Bicuspids (premolars)",
+       "pts": 1
+      },
+      {
+       "text": "Bicuspids: grinding/crushing",
+       "pts": 1
+      },
+      {
+       "text": "Molars",
+       "pts": 1
+      },
+      {
+       "text": "Molars: grinding",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Incisors cut/bite; canines grasp and tear; bicuspids (premolars) crush and grind; molars grind. (\"Chewing\" alone is not accepted as a role.)",
+     "points": 8,
+     "topic": "d",
+     "answerSource": "key",
+     "explanation": "Tooth shape matches its job: chisel-edged incisors, pointed canines, flatter premolars and broad molars."
+    },
+    {
+     "id": "s3q2a",
+     "num": "3-2a",
+     "type": "free",
+     "prompt": "For Pepsin, list the macromolecule it helps to chemically digest and its site of action.",
+     "rubric": [
+      {
+       "text": "Macromolecule: Proteins/polypeptides",
+       "pts": 1
+      },
+      {
+       "text": "Site: Stomach",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Proteins/polypeptides; Stomach.",
+     "points": 2,
+     "topic": "e",
+     "answerSource": "key",
+     "explanation": "Pepsin (activated from pepsinogen by HCl) breaks proteins into polypeptides in the acidic stomach."
+    },
+    {
+     "id": "s3q2b",
+     "num": "3-2b",
+     "type": "free",
+     "prompt": "For Amylase, list the macromolecule it helps to chemically digest and its site of action.",
+     "rubric": [
+      {
+       "text": "Macromolecule: Starches/polysaccharides (carbohydrates)",
+       "pts": 1
+      },
+      {
+       "text": "Site: Mouth/oral cavity (salivary amylase; pancreatic amylase also acts in the small intestine)",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Starches/polysaccharides (carbohydrates); Mouth/oral cavity (salivary amylase; pancreatic amylase also acts in the small intestine).",
+     "points": 2,
+     "topic": "e",
+     "answerSource": "key",
+     "explanation": "Salivary amylase starts breaking starch into sugars in the mouth; pancreatic amylase continues in the small intestine."
+    },
+    {
+     "id": "s3q2c",
+     "num": "3-2c",
+     "type": "free",
+     "prompt": "For Trypsin, list the macromolecule it helps to chemically digest and its site of action.",
+     "rubric": [
+      {
+       "text": "Macromolecule: Proteins/large polypeptides",
+       "pts": 1
+      },
+      {
+       "text": "Site: Small intestine",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Proteins/large polypeptides; Small intestine.",
+     "points": 2,
+     "topic": "e",
+     "answerSource": "key",
+     "explanation": "Trypsin is a pancreatic protease activated in the duodenum by enteropeptidase."
+    },
+    {
+     "id": "s3q2d",
+     "num": "3-2d",
+     "type": "free",
+     "prompt": "For Lipase, list the macromolecule it helps to chemically digest and its site of action.",
+     "rubric": [
+      {
+       "text": "Macromolecule: Lipids/emulsified fats (triglycerides)",
+       "pts": 1
+      },
+      {
+       "text": "Site: Small intestine",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Lipids/emulsified fats (triglycerides); Small intestine.",
+     "points": 2,
+     "topic": "e",
+     "answerSource": "key",
+     "explanation": "Pancreatic lipase digests bile-emulsified fats into fatty acids and monoglycerides in the small intestine."
+    },
+    {
+     "id": "s3q2f",
+     "num": "3-2f",
+     "type": "free",
+     "prompt": "For Ribonuclease, list the macromolecule it helps to chemically digest and its site of action.",
+     "rubric": [
+      {
+       "text": "Macromolecule: Nucleic acids (RNA)",
+       "pts": 1
+      },
+      {
+       "text": "Site: Small intestine",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Nucleic acids (RNA); Small intestine.",
+     "points": 2,
+     "topic": "e",
+     "answerSource": "key",
+     "explanation": "Pancreatic ribonuclease digests RNA in the small intestine."
+    },
+    {
+     "id": "s3q3a",
+     "num": "3-3a",
+     "type": "short",
+     "prompt": "Name the exocrine cells that make up the majority of the pancreas.",
+     "accept": [
+      "acinar cells",
+      "acinar",
+      "pancreatic acinar cells",
+      "acini"
+     ],
+     "points": 1,
+     "topic": "d",
+     "answerSource": "key",
+     "explanation": "Acinar cells make up most of the pancreas and secrete digestive enzymes; the endocrine islets are only about 1-2%.",
+     "context": "The pancreas is both an accessory organ of the digestive system and an endocrine organ. While it is more widely known for its endocrine function, it plays an important role in digestion as well."
+    },
+    {
+     "id": "s3q3b",
+     "num": "3-3b",
+     "type": "free",
+     "prompt": "What substance do the acinar cells secrete, and what function does this substance have in digestion? (What is in the substance that actively participates in digestion?) A bonus point is awarded for describing the general chemical character of this substance.",
+     "rubric": [
+      {
+       "text": "Pancreatic juice",
+       "pts": 1
+      },
+      {
+       "text": "Contains many digestive enzymes (proteases, amylase, lipase, nucleases)",
+       "pts": 1
+      },
+      {
+       "text": "BONUS: alkaline / bicarbonate-rich",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "They secrete pancreatic juice, which contains digestive enzymes (trypsinogen, chymotrypsinogen, pancreatic amylase, lipase, nucleases) that digest proteins, carbohydrates, fats and nucleic acids. Pancreatic juice is alkaline (bicarbonate-rich, from the duct cells), which neutralizes acidic chyme.",
+     "points": 3,
+     "topic": "e",
+     "answerSource": "key",
+     "explanation": "The bicarbonate raises chyme pH to the range where pancreatic enzymes work. The third rubric line is the test's bonus point.",
+     "context": "The pancreas is both an accessory organ of the digestive system and an endocrine organ. While it is more widely known for its endocrine function, it plays an important role in digestion as well."
+    },
+    {
+     "id": "s3q4",
+     "num": "3-4",
+     "type": "free",
+     "prompt": "Describe the process of peristalsis. (3 muscle actions)",
+     "rubric": [
+      {
+       "text": "Circular muscles behind the bolus contract, pushing food forward",
+       "pts": 1
+      },
+      {
+       "text": "Longitudinal muscles contract, shortening the segment ahead of the bolus",
+       "pts": 1
+      },
+      {
+       "text": "Muscles ahead relax / the gastroesophageal sphincter opens to let the bolus into the stomach",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Circular muscle behind the bolus contracts, squeezing it forward; longitudinal muscle ahead of it contracts, shortening and widening that segment; then the muscle ahead relaxes and the lower esophageal (gastroesophageal) sphincter opens to let the bolus into the stomach.",
+     "points": 3,
+     "topic": "d",
+     "answerSource": "key",
+     "explanation": "Peristalsis is a coordinated wave of contraction behind and relaxation ahead that moves food in one direction."
+    }
+   ]
+  },
+  {
+   "title": "Station 4 (17 points)",
+   "questions": [
+    {
+     "id": "s4q1",
+     "num": "4-1",
+     "type": "free",
+     "prompt": "A hungry student named Cantaloupe Jones eats an entire watermelon (rind and all) for a midnight snack one night. Which portions of the alimentary canal will the fruit be the most chemically digested in? (Hint: watermelons are mostly water and carbohydrates.)",
+     "rubric": [
+      {
+       "text": "Mouth (salivary amylase)",
+       "pts": 2
+      },
+      {
+       "text": "Small intestine (pancreatic amylase, brush-border enzymes)",
+       "pts": 2
+      }
+     ],
+     "modelAnswer": "The mouth and the small intestine.",
+     "points": 4,
+     "topic": "e",
+     "answerSource": "key",
+     "explanation": "Carbohydrate digestion starts with salivary amylase in the mouth, pauses in the acidic stomach, and finishes with pancreatic amylase and brush-border enzymes in the small intestine."
+    },
+    {
+     "id": "s4q2",
+     "num": "4-2",
+     "type": "free",
+     "prompt": "After deciding to pull an all-nighter to study for his chemistry exam (don't try this at home), Cantaloupe takes a break at 2:45 AM to take a jog around his neighborhood. What effect will this light exercise have on his digestive system?",
+     "rubric": [
+      {
+       "text": "Increases/aids digestion (and GI motility)",
+       "pts": 2
+      },
+      {
+       "text": "Increases blood flow to the digestive organs",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Light exercise tends to aid digestion: it stimulates GI motility and (per the key) increases blood flow to the digestive organs.",
+     "points": 3,
+     "topic": "e",
+     "answerSource": "key",
+     "explanation": "Mild activity helps move food through the GI tract; only intense exercise diverts significant blood away from the gut."
+    },
+    {
+     "id": "s4q3",
+     "num": "4-3",
+     "type": "free",
+     "prompt": "If Cantaloupe had run a marathon instead of doing a lap around his neighborhood, what effects might the exercise have had on his digestion?",
+     "rubric": [
+      {
+       "text": "Any GI symptom: heartburn, vomiting, abdominal pain, diarrhea, GI bleeding, or nausea",
+       "pts": 2
+      }
+     ],
+     "modelAnswer": "Intense, prolonged exercise diverts blood away from the gut, which can cause nausea, vomiting, heartburn, abdominal cramps, diarrhea or even gastrointestinal bleeding.",
+     "points": 2,
+     "topic": "f",
+     "answerSource": "key",
+     "explanation": "During strenuous exercise, sympathetic activity sends blood to the muscles, and the poorly perfused gut gets upset."
+    },
+    {
+     "id": "s4tba",
+     "num": "4-TBa",
+     "type": "short",
+     "prompt": "(Tiebreaker) What kind of cell is likely to be activated in Cantaloupe's liver to deal with the extra acetaminophen?",
+     "accept": [
+      "Kupffer cell",
+      "Kupffer cells",
+      "stellate macrophage",
+      "hepatic macrophage"
+     ],
+     "points": 2,
+     "topic": "d",
+     "answerSource": "key",
+     "explanation": "The key gives Kupffer cells, the resident macrophages of the liver sinusoids. (The actual drug metabolism is done by hepatocytes.)",
+     "context": "Oops: staying up all night gave Cantaloupe a headache, so he had some acetaminophen. However, because he was so sleep-deprived, he accidentally took one more tablet than the recommended dose."
+    },
+    {
+     "id": "s4tbb",
+     "num": "4-TBb",
+     "type": "short",
+     "prompt": "(Tiebreaker) The liver has an important interface with the cardiovascular system through which vein?",
+     "accept": [
+      "hepatic portal vein",
+      "portal vein",
+      "hepatic portal"
+     ],
+     "points": 2,
+     "topic": "d",
+     "answerSource": "key",
+     "explanation": "The hepatic portal vein carries nutrient-rich blood from the GI tract and spleen to the liver for processing before it reaches the rest of the body.",
+     "context": "Oops: staying up all night gave Cantaloupe a headache, so he had some acetaminophen. However, because he was so sleep-deprived, he accidentally took one more tablet than the recommended dose."
+    },
+    {
+     "id": "s4tbc",
+     "num": "4-TBc",
+     "type": "free",
+     "prompt": "(Tiebreaker) Many of the liver's critical functions are facilitated through this interaction with the bloodstream. Name and describe two blood-related functions this organ is responsible for.",
+     "rubric": [
+      {
+       "text": "First valid function: taking up excess blood glucose and storing it as glycogen / storing fats as triglycerides / releasing glucose (glycogenolysis, gluconeogenesis) / releasing fats as lipoproteins / detoxifying the blood (alcohol, ammonia, drugs)",
+       "pts": 2
+      },
+      {
+       "text": "Second, different valid function from the same list",
+       "pts": 2
+      }
+     ],
+     "modelAnswer": "1) Regulating blood glucose: taking up excess glucose and storing it as glycogen, then releasing glucose (glycogenolysis/gluconeogenesis) when levels fall. 2) Detoxifying the blood: breaking down alcohol, drugs and ammonia (converted to urea).",
+     "points": 4,
+     "topic": "d",
+     "answerSource": "key",
+     "explanation": "Portal blood passes through the liver first, so it can regulate nutrients and remove toxins before the blood reaches general circulation.",
+     "context": "Oops: staying up all night gave Cantaloupe a headache, so he had some acetaminophen. However, because he was so sleep-deprived, he accidentally took one more tablet than the recommended dose."
+    }
+   ]
+  },
+  {
+   "title": "Station 5 (17 points)",
+   "questions": [
+    {
+     "id": "s5q1a",
+     "num": "5-1a",
+     "type": "short",
+     "prompt": "Name the organ labeled B.",
+     "accept": [
+      "spleen"
+     ],
+     "points": 1,
+     "topic": "g",
+     "answerSource": "key",
+     "explanation": "The purple organ in the upper left abdomen is the spleen.",
+     "figures": [
+      {
+       "page": 16,
+       "imgs": [
+        "p16i1"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "s5q1b",
+     "num": "5-1b",
+     "type": "short",
+     "prompt": "Which abdominal region is the organ labeled B found in?",
+     "accept": [
+      "left hypochondriac region",
+      "left hypochondriac",
+      "left hypochondrium"
+     ],
+     "points": 1,
+     "topic": "d",
+     "answerSource": "key",
+     "explanation": "The spleen sits under the left ribs in the left hypochondriac region (left upper quadrant).",
+     "figures": [
+      {
+       "page": 16,
+       "imgs": [
+        "p16i1"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "s5q1c",
+     "num": "5-1c",
+     "type": "free",
+     "prompt": "What are this organ's (the spleen's) two main divisions? What are their functions? (Think about names)",
+     "rubric": [
+      {
+       "text": "Red pulp",
+       "pts": 1
+      },
+      {
+       "text": "Red pulp removes old/damaged red blood cells (and bacteria) from the blood",
+       "pts": 2
+      },
+      {
+       "text": "White pulp",
+       "pts": 1
+      },
+      {
+       "text": "White pulp contains lymphoid nodules/lymphocytes and mounts immune responses",
+       "pts": 2
+      }
+     ],
+     "modelAnswer": "Red pulp: filters the blood, removing old and damaged red blood cells and bacteria. White pulp: lymphoid tissue (lymphocytes in lymphoid nodules around arterioles) that mounts immune responses to blood-borne antigens.",
+     "points": 6,
+     "topic": "g",
+     "answerSource": "key",
+     "explanation": "The names match the functions: red pulp handles red blood cells; white pulp is the white blood cell (lymphocyte) tissue.",
+     "figures": [
+      {
+       "page": 16,
+       "imgs": [
+        "p16i1"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "s5q2a",
+     "num": "5-2a",
+     "type": "short",
+     "prompt": "Name the organ labeled C.",
+     "accept": [
+      "skin",
+      "integument",
+      "integumentary system"
+     ],
+     "points": 1,
+     "topic": "g",
+     "answerSource": "key",
+     "explanation": "Label C points to the body surface: the skin, the body's largest organ.",
+     "figures": [
+      {
+       "page": 16,
+       "imgs": [
+        "p16i1"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "s5q2b",
+     "num": "5-2b",
+     "type": "short",
+     "prompt": "Which line of defense is the organ labeled C part of?",
+     "accept": [
+      "first line of defense",
+      "1st line of defense",
+      "first line",
+      "innate immunity",
+      "innate"
+     ],
+     "points": 1,
+     "topic": "g",
+     "answerSource": "key",
+     "explanation": "Skin is a physical barrier, part of the first line of (innate) defense.",
+     "figures": [
+      {
+       "page": 16,
+       "imgs": [
+        "p16i1"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "s5q2c",
+     "num": "5-2c",
+     "type": "free",
+     "prompt": "What happens within the skin when it is affected by urticaria? (Describe the specific process urticaria is characterized by.)",
+     "rubric": [
+      {
+       "text": "Mast cells in the skin release histamine (degranulate), causing vasodilation, leaky capillaries and raised itchy wheals (hives)",
+       "pts": 2
+      }
+     ],
+     "modelAnswer": "In urticaria (hives), mast cells in the dermis degranulate and release histamine. Histamine dilates blood vessels and makes them leaky, so fluid leaks into the skin and forms raised, red, itchy wheals.",
+     "points": 2,
+     "topic": "i",
+     "answerSource": "corrected",
+     "explanation": "The key says \"antihistamines released\", which is backwards: histamine is released, and antihistamines are the treatment. Corrected to histamine release.",
+     "figures": [
+      {
+       "page": 16,
+       "imgs": [
+        "p16i1"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "s5q3a",
+     "num": "5-3a",
+     "type": "short",
+     "prompt": "Name the organ labeled A (on the immune system diagram).",
+     "accept": [
+      "thymus",
+      "thymus gland"
+     ],
+     "points": 1,
+     "topic": "h",
+     "answerSource": "key",
+     "explanation": "Label A points to the organ just above the heart behind the sternum: the thymus, where T cells mature.",
+     "figures": [
+      {
+       "page": 16,
+       "imgs": [
+        "p16i1"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "s5q3b",
+     "num": "5-3b",
+     "type": "free",
+     "prompt": "How does the thymus change as a person ages?",
+     "rubric": [
+      {
+       "text": "It is large in youth, then shrinks (involutes) and is replaced by fat with age",
+       "pts": 2
+      }
+     ],
+     "modelAnswer": "The thymus is largest and most active in childhood (peaking around puberty), then it gradually shrinks (involutes) and is largely replaced by fatty tissue in adults.",
+     "points": 2,
+     "topic": "h",
+     "answerSource": "key",
+     "explanation": "Most T cells are made early in life, so the thymus atrophies with age (thymic involution)."
+    },
+    {
+     "id": "s5q3c",
+     "num": "5-3c",
+     "type": "free",
+     "prompt": "Name the immune disorder displayed in the image, and identify the type of immune disorder it is.",
+     "rubric": [
+      {
+       "text": "Hashimoto's thyroiditis (Hashimoto's disease)",
+       "pts": 1
+      },
+      {
+       "text": "Autoimmune disease",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Hashimoto's thyroiditis, an autoimmune disease.",
+     "points": 2,
+     "topic": "i",
+     "answerSource": "key",
+     "explanation": "The photo shows a goiter (enlarged thyroid). In Hashimoto's thyroiditis the immune system attacks the thyroid; it is the most common cause of goiter with hypothyroidism in iodine-sufficient regions.",
+     "figures": [
+      {
+       "page": 18,
+       "imgs": [
+        "p18i1"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Station 6 (15 points)",
+   "questions": [
+    {
+     "id": "s6q1",
+     "num": "6-1",
+     "type": "free",
+     "prompt": "What are 3 of the changes associated with the shift of the curve as illustrated in the diagram?",
+     "rubric": [
+      {
+       "text": "First valid change: reduced O₂ saturation at a given PO₂ / reduced hemoglobin-O₂ affinity / increased CO₂ / increased temperature / increased 2,3-DPG (BPG) / decreased pH",
+       "pts": 2
+      },
+      {
+       "text": "Second valid change from the list",
+       "pts": 2
+      },
+      {
+       "text": "Third valid change from the list",
+       "pts": 2
+      }
+     ],
+     "modelAnswer": "The curve has shifted RIGHT (P50 rises from about 27 mmHg): hemoglobin's affinity for O₂ is reduced, so saturation is lower at any PO₂. This is caused by increased CO₂, decreased pH (more H⁺), increased temperature and increased 2,3-DPG.",
+     "points": 6,
+     "topic": "b",
+     "answerSource": "key",
+     "explanation": "A right shift (Bohr effect, heat, DPG) means hemoglobin unloads O₂ more easily to the tissues.",
+     "figures": [
+      {
+       "page": 20,
+       "imgs": [
+        "p20i1"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "s6q2",
+     "num": "6-2",
+     "type": "free",
+     "prompt": "What are some ways the body might try to compensate for the above changes?",
+     "rubric": [
+      {
+       "text": "Increased respiration (breathing rate/depth) to blow off CO₂ and raise O₂",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Increase ventilation (breathing rate and depth) to blow off CO₂ and raise pH and PO₂. Longer-term: increased heart rate/cardiac output and more red blood cells (EPO).",
+     "points": 1,
+     "topic": "b",
+     "answerSource": "key",
+     "explanation": "Hyperventilation removes CO₂, raising pH, which partly shifts the curve back and raises alveolar PO₂.",
+     "figures": [
+      {
+       "page": 20,
+       "imgs": [
+        "p20i1"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "s6q3",
+     "num": "6-3",
+     "type": "mc",
+     "prompt": "Is this curve shift (a right shift) likely to happen in someone at a high altitude?",
+     "choices": [
+      "Yes",
+      "No"
+     ],
+     "answer": 0,
+     "points": 1,
+     "topic": "b",
+     "answerSource": "key",
+     "explanation": "Yes. At high altitude, red blood cells make more 2,3-DPG, which shifts the curve right so more O₂ is unloaded to the tissues. (Acute hyperventilation-induced alkalosis pushes the other way, but the key accepts \"yes\".)",
+     "figures": [
+      {
+       "page": 20,
+       "imgs": [
+        "p20i1"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "s6q4",
+     "num": "6-4",
+     "type": "free",
+     "prompt": "How will this change in partial pressure affect gas exchange?",
+     "rubric": [
+      {
+       "text": "The rate of gas exchange (O₂ loading in the lungs) decreases",
+       "pts": 2
+      }
+     ],
+     "modelAnswer": "The rate of gas exchange decreases: with a smaller partial pressure gradient and lower hemoglobin affinity, less O₂ is loaded onto hemoglobin in the lungs.",
+     "points": 2,
+     "topic": "b",
+     "answerSource": "key",
+     "explanation": "Diffusion rate depends on the partial pressure gradient; reduced affinity also lowers O₂ loading at the alveoli.",
+     "figures": [
+      {
+       "page": 20,
+       "imgs": [
+        "p20i1"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "s6tba",
+     "num": "6-TBa",
+     "type": "numeric",
+     "prompt": "(Tiebreaker) What is normal human blood pH? (a range is ok; ± 0.1 pH receives full credit)",
+     "value": 7.4,
+     "tol": 0.15,
+     "points": 1,
+     "topic": "b",
+     "answerSource": "key",
+     "explanation": "Normal arterial blood pH is 7.35-7.45.",
+     "unit": "pH"
+    },
+    {
+     "id": "s6tbb",
+     "num": "6-TBb",
+     "type": "short",
+     "prompt": "(Tiebreaker) The lungs allow for control of blood pH through the adjustment of concentrations of which chemical?",
+     "accept": [
+      "carbon dioxide",
+      "CO₂",
+      "CO2",
+      "carbonic acid"
+     ],
+     "points": 1,
+     "topic": "b",
+     "answerSource": "key",
+     "explanation": "CO₂ + H₂O ⇌ H₂CO₃ ⇌ H⁺ + HCO₃⁻, so exhaling more CO₂ raises pH and retaining it lowers pH."
+    },
+    {
+     "id": "s6tbc",
+     "num": "6-TBc",
+     "type": "free",
+     "prompt": "(Tiebreaker) It is physically impossible for a typical human to voluntarily hold their breath until their blood CO₂ levels become dangerous. Why? (Hint: include the specific brain regions in your answer.)",
+     "rubric": [
+      {
+       "text": "Medulla oblongata",
+       "pts": 1
+      },
+      {
+       "text": "Pons (or \"brainstem\" for this point)",
+       "pts": 1
+      },
+      {
+       "text": "These respiratory centers detect rising CO₂ and forcibly take autonomous (involuntary) control of breathing",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Rising CO₂/H⁺ is detected by chemoreceptors, and the respiratory centers in the brainstem (medulla oblongata and pons) override voluntary control, forcing you to take a breath (the breaking point) before CO₂ becomes dangerous.",
+     "points": 3,
+     "topic": "b",
+     "answerSource": "key",
+     "explanation": "Involuntary brainstem control of breathing overrides voluntary cortical control once CO₂ builds up."
+    }
+   ]
+  },
+  {
+   "title": "Station 7 (13 points)",
+   "questions": [
+    {
+     "id": "s7q1a",
+     "num": "7-1a",
+     "type": "free",
+     "prompt": "Which accessory organ produces bile? What function does bile have in digestion?",
+     "rubric": [
+      {
+       "text": "Liver",
+       "pts": 1
+      },
+      {
+       "text": "Bile emulsifies (breaks up) fats for digestion",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "The liver produces bile (stored in the gallbladder). Bile salts emulsify fats into small droplets, increasing the surface area for lipase.",
+     "points": 2,
+     "topic": "e",
+     "answerSource": "key",
+     "explanation": "Bile has no enzymes; it physically breaks up fat (emulsification) so lipase can work.",
+     "context": "Accessory digestive organs are not directly part of the digestive tract, but are still integral parts of digestion."
+    },
+    {
+     "id": "s7q1b",
+     "num": "7-1b",
+     "type": "short",
+     "prompt": "Which quadrant of the abdomen is the liver located in?",
+     "accept": [
+      "right upper quadrant",
+      "upper right quadrant",
+      "RUQ"
+     ],
+     "points": 1,
+     "topic": "d",
+     "answerSource": "key",
+     "explanation": "Most of the liver lies in the right upper quadrant, under the right ribs.",
+     "context": "Accessory digestive organs are not directly part of the digestive tract, but are still integral parts of digestion."
+    },
+    {
+     "id": "s7q1c",
+     "num": "7-1c",
+     "type": "short",
+     "prompt": "Which embryonic germ layer did the liver develop from?",
+     "accept": [
+      "endoderm",
+      "foregut endoderm",
+      "foregut"
+     ],
+     "points": 1,
+     "topic": "d",
+     "answerSource": "key",
+     "explanation": "The liver arises as a bud of foregut endoderm (its connective tissue comes from mesoderm).",
+     "context": "Accessory digestive organs are not directly part of the digestive tract, but are still integral parts of digestion."
+    },
+    {
+     "id": "s7q2",
+     "num": "7-2",
+     "type": "free",
+     "prompt": "The stomach, esophagus, and intestines (large and small) are all different segments of the alimentary canal, yet they perform very different functions, particularly the stomach, which has perhaps the most extreme conditions in the entire human body. What are 2 types of cells unique to the stomach?",
+     "rubric": [
+      {
+       "text": "First cell type: parietal cells / chief cells / mucous (neck) cells / gastrin-secreting G cells",
+       "pts": 2
+      },
+      {
+       "text": "Second, different cell type from the list",
+       "pts": 2
+      }
+     ],
+     "modelAnswer": "Parietal cells (secrete HCl and intrinsic factor) and chief cells (secrete pepsinogen). Mucous neck cells and G cells (gastrin) were also accepted.",
+     "points": 4,
+     "topic": "d",
+     "answerSource": "key",
+     "explanation": "The gastric glands hold specialized cells for acid, enzyme and hormone secretion."
+    },
+    {
+     "id": "s7q3",
+     "num": "7-3",
+     "type": "free",
+     "prompt": "Which microorganism causes stomach ulcers? How exactly does it cause ulcers?",
+     "rubric": [
+      {
+       "text": "Helicobacter pylori",
+       "pts": 1
+      },
+      {
+       "text": "It weakens/damages the protective mucous layer of the stomach so acid irritates and erodes the lining",
+       "pts": 2
+      }
+     ],
+     "modelAnswer": "Helicobacter pylori. It burrows into the mucus layer (neutralizing acid with urease), damages the protective mucous lining and inflames the mucosa, leaving the stomach wall exposed to acid and pepsin, which erode it into an ulcer.",
+     "points": 3,
+     "topic": "f",
+     "answerSource": "key",
+     "explanation": "With the mucus barrier compromised, the stomach's own acid digests its lining."
+    },
+    {
+     "id": "s7q4",
+     "num": "7-4",
+     "type": "free",
+     "prompt": "Surprisingly to some, the stomach also has an immune function. How does it protect the body from infection?",
+     "rubric": [
+      {
+       "text": "Its highly acidic environment (HCl, pH ~1.5-3.5) destroys many ingested pathogens",
+       "pts": 2
+      }
+     ],
+     "modelAnswer": "The highly acidic gastric juice (HCl) kills most microorganisms swallowed with food, acting as a chemical barrier.",
+     "points": 2,
+     "topic": "g",
+     "answerSource": "key",
+     "explanation": "Stomach acid is part of the first line of innate defense."
+    }
+   ]
+  },
+  {
+   "title": "Station 8 (18 points)",
+   "questions": [
+    {
+     "id": "s8q1a",
+     "num": "8-1a",
+     "type": "free",
+     "prompt": "Identify the white blood cell labeled A and briefly describe its function. (The two cells marked \"A\" are the same type of cell.)",
+     "rubric": [
+      {
+       "text": "Neutrophil",
+       "pts": 1
+      },
+      {
+       "text": "Function: Among the first responders to a site of infection; phagocytize bacteria and boost the immune response",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Neutrophil: Among the first responders to a site of infection; phagocytize bacteria and boost the immune response.",
+     "points": 2,
+     "topic": "g",
+     "answerSource": "key",
+     "explanation": "Identified by its multilobed nucleus, pale granules.",
+     "figures": [
+      {
+       "page": 26,
+       "imgs": [
+        "p26i1"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "s8q1b",
+     "num": "8-1b",
+     "type": "free",
+     "prompt": "Identify the white blood cell labeled B and briefly describe its function.",
+     "rubric": [
+      {
+       "text": "Monocyte",
+       "pts": 1
+      },
+      {
+       "text": "Function: Ingest foreign material and debris (become macrophages); boost the immune response",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Monocyte: Ingest foreign material and debris (become macrophages); boost the immune response.",
+     "points": 2,
+     "topic": "g",
+     "answerSource": "key",
+     "explanation": "Identified by its large cell with a kidney-shaped nucleus.",
+     "figures": [
+      {
+       "page": 26,
+       "imgs": [
+        "p26i1"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "s8q1c",
+     "num": "8-1c",
+     "type": "free",
+     "prompt": "Identify the white blood cell labeled C and briefly describe its function.",
+     "rubric": [
+      {
+       "text": "Lymphocyte",
+       "pts": 1
+      },
+      {
+       "text": "Function: Kill tumor/infected cells and control (regulate) the immune response; B and T cells drive adaptive immunity",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Lymphocyte: Kill tumor/infected cells and control (regulate) the immune response; B and T cells drive adaptive immunity.",
+     "points": 2,
+     "topic": "g",
+     "answerSource": "key",
+     "explanation": "Identified by its round nucleus that fills almost the whole cell.",
+     "figures": [
+      {
+       "page": 26,
+       "imgs": [
+        "p26i1"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "s8q1d",
+     "num": "8-1d",
+     "type": "free",
+     "prompt": "Identify the white blood cell labeled D and briefly describe its function.",
+     "rubric": [
+      {
+       "text": "Eosinophil",
+       "pts": 1
+      },
+      {
+       "text": "Function: Destroy foreign substances (e.g., parasites) and regulate inflammation/allergic responses",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Eosinophil: Destroy foreign substances (e.g., parasites) and regulate inflammation/allergic responses.",
+     "points": 2,
+     "topic": "g",
+     "answerSource": "key",
+     "explanation": "Identified by its bilobed nucleus with red-orange granules.",
+     "figures": [
+      {
+       "page": 26,
+       "imgs": [
+        "p26i1"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "s8q1e",
+     "num": "8-1e",
+     "type": "free",
+     "prompt": "Identify the white blood cell labeled E and briefly describe its function.",
+     "rubric": [
+      {
+       "text": "Basophil",
+       "pts": 1
+      },
+      {
+       "text": "Function: Responsible for inflammatory reactions (release histamine and heparin)",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Basophil: Responsible for inflammatory reactions (release histamine and heparin).",
+     "points": 2,
+     "topic": "g",
+     "answerSource": "key",
+     "explanation": "Identified by its dark purple granules hiding the nucleus.",
+     "figures": [
+      {
+       "page": 26,
+       "imgs": [
+        "p26i1"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "s8q2",
+     "num": "8-2",
+     "type": "free",
+     "prompt": "An E. coli, two Staphylococcus aureus, and several Malassezia breach the skin at the site of an open wound. What are the next steps the immune system takes?",
+     "rubric": [
+      {
+       "text": "The second line of defense / inflammatory response: e.g., mast cells release histamine, neutrophils and macrophages arrive and phagocytize, complement is activated",
+       "pts": 2
+      }
+     ],
+     "modelAnswer": "Once past the skin barrier, the second line of defense (innate, nonspecific) takes over: an inflammatory response at the wound (mast cells release histamine → vasodilation, redness, swelling), with neutrophils and then macrophages migrating in to phagocytize the microbes, complement activation, and possibly fever.",
+     "points": 2,
+     "topic": "g",
+     "answerSource": "key",
+     "explanation": "Breaching the first line (skin) triggers the innate inflammatory response, which is the second line of defense."
+    },
+    {
+     "id": "s8q3",
+     "num": "8-3",
+     "type": "free",
+     "prompt": "Suppose that the E. coli and Malassezia are quickly apprehended by the first responders, but the Staph are a bit trickier and begin spreading to other areas of the body to reproduce. What happens now?",
+     "rubric": [
+      {
+       "text": "The third line of defense / adaptive (specific) immune response: antigen presentation activates helper T cells, B cells make antibodies, etc.",
+       "pts": 2
+      }
+     ],
+     "modelAnswer": "The third line of defense, the adaptive (specific) response, is activated: dendritic cells carry Staph antigens to the lymph nodes and present them to helper T cells, which activate B cells to make plasma cells and anti-Staph antibodies (plus cytotoxic T cells and memory cells).",
+     "points": 2,
+     "topic": "h",
+     "answerSource": "key",
+     "explanation": "When innate defenses fail to contain an infection, antigen presentation launches the specific adaptive response."
+    },
+    {
+     "id": "s8tba",
+     "num": "8-TBa",
+     "type": "free",
+     "prompt": "(Tiebreaker) The immune system is generally pretty good at its job, but sometimes it can be a bit too good. For this reason, autografts tend to be more successful than allografts. Why does this trend happen?",
+     "rubric": [
+      {
+       "text": "Autografts are tissue taken from the patient themself",
+       "pts": 1
+      },
+      {
+       "text": "Self molecules (matching MHC/HLA) do not cause an immune response, while allografts are recognized as foreign and rejected",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "An autograft is the patient's own tissue, so its MHC (HLA) self-markers match and the immune system does not attack it. An allograft comes from another person whose MHC differs, so T cells recognize it as foreign and may reject it.",
+     "points": 2,
+     "topic": "i",
+     "answerSource": "key",
+     "explanation": "Graft rejection is driven by recognition of non-self MHC molecules."
+    },
+    {
+     "id": "s8tbb",
+     "num": "8-TBb",
+     "type": "free",
+     "prompt": "(Tiebreaker) Organ transplant recipients are among the at-risk population for COVID-19, and most were not able to receive the vaccine. Why is this so?",
+     "rubric": [
+      {
+       "text": "Transplant recipients take immunosuppressants so the body doesn't attack the donated organ (which weakens their response to infection and to vaccines)",
+       "pts": 2
+      }
+     ],
+     "modelAnswer": "Organ transplant recipients must take immunosuppressant drugs so their immune system won't reject the donated organ. Suppressed immunity makes them vulnerable to infections like COVID-19, and it means a vaccine may not produce an adequate protective response.",
+     "points": 2,
+     "topic": "i",
+     "answerSource": "key",
+     "explanation": "Immunosuppression prevents rejection but also blunts the response to pathogens and vaccines."
+    }
+   ]
+  },
+  {
+   "title": "Station 9 (16 points)",
+   "questions": [
+    {
+     "id": "s9q1a",
+     "num": "9-1a",
+     "type": "short",
+     "prompt": "Label the cross-section of the alimentary canal: what is structure A?",
+     "accept": [
+      "longitudinal muscle",
+      "longitudinal muscle layer",
+      "outer longitudinal muscle"
+     ],
+     "points": 1,
+     "topic": "d",
+     "answerSource": "key",
+     "explanation": "The outer layer of the muscularis externa, with fibers running along the tube.",
+     "figures": [
+      {
+       "page": 30,
+       "imgs": [
+        "p30i1"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "s9q1b",
+     "num": "9-1b",
+     "type": "short",
+     "prompt": "Label the cross-section of the alimentary canal: what is structure B?",
+     "accept": [
+      "circular muscle",
+      "circular muscle layer",
+      "inner circular muscle"
+     ],
+     "points": 1,
+     "topic": "d",
+     "answerSource": "key",
+     "explanation": "The inner layer of the muscularis externa, with fibers wrapping around the tube.",
+     "figures": [
+      {
+       "page": 30,
+       "imgs": [
+        "p30i1"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "s9q1c",
+     "num": "9-1c",
+     "type": "short",
+     "prompt": "Label the cross-section of the alimentary canal: what is structure C?",
+     "accept": [
+      "submucosa"
+     ],
+     "points": 1,
+     "topic": "d",
+     "answerSource": "key",
+     "explanation": "Connective tissue with blood vessels (and glands) between the mucosa and muscularis.",
+     "figures": [
+      {
+       "page": 30,
+       "imgs": [
+        "p30i1"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "s9q1d",
+     "num": "9-1d",
+     "type": "short",
+     "prompt": "Label the cross-section of the alimentary canal: what is structure D?",
+     "accept": [
+      "mucosa",
+      "mucous membrane"
+     ],
+     "points": 1,
+     "topic": "d",
+     "answerSource": "key",
+     "explanation": "The innermost layer lining the lumen: epithelium, lamina propria and muscularis mucosae.",
+     "figures": [
+      {
+       "page": 30,
+       "imgs": [
+        "p30i1"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "s9q1e",
+     "num": "9-1e",
+     "type": "short",
+     "prompt": "Label the cross-section of the alimentary canal: what is structure E?",
+     "accept": [
+      "epithelial lining",
+      "epithelium",
+      "epithelial layer",
+      "mucosal epithelium"
+     ],
+     "points": 1,
+     "topic": "d",
+     "answerSource": "key",
+     "explanation": "The epithelial cells directly lining the lumen.",
+     "figures": [
+      {
+       "page": 30,
+       "imgs": [
+        "p30i1"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "s9q1f",
+     "num": "9-1f",
+     "type": "short",
+     "prompt": "Label the cross-section of the alimentary canal: what is structure F?",
+     "accept": [
+      "mesentery"
+     ],
+     "points": 1,
+     "topic": "d",
+     "answerSource": "key",
+     "explanation": "The double fold of peritoneum that suspends the gut and carries its vessels and nerves.",
+     "figures": [
+      {
+       "page": 30,
+       "imgs": [
+        "p30i1"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "s9q2",
+     "num": "9-2",
+     "type": "free",
+     "prompt": "What is the function of the villi in the small intestine?",
+     "rubric": [
+      {
+       "text": "Increase the surface area of the small intestine for greater absorption of nutrients",
+       "pts": 2
+      }
+     ],
+     "modelAnswer": "Villi (and microvilli) greatly increase the surface area of the small intestine, allowing much greater absorption of nutrients into their capillaries and lacteals.",
+     "points": 2,
+     "topic": "d",
+     "answerSource": "key",
+     "explanation": "More surface area means faster absorption."
+    },
+    {
+     "id": "s9q3",
+     "num": "9-3",
+     "type": "free",
+     "prompt": "How do parietal cells in the stomach produce hydrochloric acid?",
+     "rubric": [
+      {
+       "text": "Active transport of H⁺ out of the cell into the lumen by the H⁺/K⁺ ATPase (proton pump)",
+       "pts": 2
+      },
+      {
+       "text": "H⁺ combines with Cl⁻ in the lumen to form HCl",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Carbonic anhydrase makes H⁺ and HCO₃⁻ from CO₂ and water. H⁺ is actively pumped into the gastric lumen by the H⁺/K⁺ ATPase (in exchange for K⁺), Cl⁻ follows through channels, and H⁺ and Cl⁻ combine in the lumen as HCl.",
+     "points": 3,
+     "topic": "e",
+     "answerSource": "key",
+     "explanation": "HCl forms in the lumen, not inside the cell; the proton pump is the target of drugs like omeprazole."
+    },
+    {
+     "id": "s9q4a",
+     "num": "9-4a",
+     "type": "mc",
+     "prompt": "True or false? The liver is anterior to the stomach.",
+     "choices": [
+      "True",
+      "False"
+     ],
+     "answer": 0,
+     "points": 1,
+     "topic": "d",
+     "answerSource": "key",
+     "explanation": "True (per the key): the liver's left lobe lies anterior to (in front of) part of the stomach."
+    },
+    {
+     "id": "s9q4b",
+     "num": "9-4b",
+     "type": "mc",
+     "prompt": "True or false? The stomach is located in the epigastric region.",
+     "choices": [
+      "True",
+      "False"
+     ],
+     "answer": 0,
+     "points": 1,
+     "topic": "d",
+     "answerSource": "key",
+     "explanation": "True. The stomach lies mainly in the epigastric region (extending into the left hypochondriac region)."
+    },
+    {
+     "id": "s9q4c",
+     "num": "9-4c",
+     "type": "free",
+     "prompt": "True or false? (If the statement is false, fix it to be correct.) The descending colon is located in the right lumbar and right iliac regions.",
+     "rubric": [
+      {
+       "text": "False",
+       "pts": 1
+      },
+      {
+       "text": "Correction: the ASCENDING colon is in the right lumbar/iliac regions, OR the descending colon is in the LEFT lumbar and left iliac regions",
+       "pts": 2
+      }
+     ],
+     "modelAnswer": "False. The descending colon is in the left lumbar and left iliac regions (it's the ascending colon that is on the right).",
+     "points": 3,
+     "topic": "d",
+     "answerSource": "key",
+     "explanation": "The ascending colon runs up the right side; the descending colon runs down the left side."
+    }
+   ]
+  },
+  {
+   "title": "Station 10 (12 points)",
+   "questions": [
+    {
+     "id": "s10q1",
+     "num": "10-1",
+     "type": "short",
+     "prompt": "Which respiratory infection does the figure (chest X-ray) show?",
+     "accept": [
+      "pneumonia",
+      "lobar pneumonia",
+      "bacterial pneumonia"
+     ],
+     "points": 2,
+     "topic": "c",
+     "answerSource": "key",
+     "explanation": "The X-ray shows a hazy white area of consolidation in the lower lung field, where fluid fills the alveoli: pneumonia.",
+     "figures": [
+      {
+       "page": 32,
+       "imgs": [
+        "p32i1"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "s10q2",
+     "num": "10-2",
+     "type": "mc",
+     "prompt": "True or false: Tachypnea is a common symptom of this respiratory infection (pneumonia).",
+     "choices": [
+      "True",
+      "False"
+     ],
+     "answer": 0,
+     "points": 2,
+     "topic": "c",
+     "answerSource": "key",
+     "explanation": "True. Rapid breathing (tachypnea) is a common sign of pneumonia, as the body compensates for impaired gas exchange."
+    },
+    {
+     "id": "s10q3",
+     "num": "10-3",
+     "type": "free",
+     "prompt": "Pneumonia causes fluid to accumulate in the lungs. Describe why this is debilitating to respiratory function.",
+     "rubric": [
+      {
+       "text": "Fluid in the alveoli decreases the area (and increases the diffusion distance) available for gas exchange",
+       "pts": 2
+      }
+     ],
+     "modelAnswer": "Fluid and pus fill the alveoli, so less alveolar surface area is available for gas exchange and the diffusion distance increases, lowering blood O₂.",
+     "points": 2,
+     "topic": "c",
+     "answerSource": "key",
+     "explanation": "Gas exchange depends on thin, air-filled alveoli; fluid blocks it."
+    },
+    {
+     "id": "s10q4",
+     "num": "10-4",
+     "type": "multi",
+     "prompt": "Select all of the following that are NOT a common cause of pneumonia.",
+     "choices": [
+      "Chlamydophila pneumoniae",
+      "SARS-CoV-2",
+      "Histoplasma",
+      "Bordetella bronchiseptica"
+     ],
+     "answers": [
+      3
+     ],
+     "points": 2,
+     "topic": "c",
+     "answerSource": "key",
+     "explanation": "Bordetella bronchiseptica mainly causes kennel cough in animals and rarely infects humans. Chlamydophila pneumoniae (atypical bacterial), SARS-CoV-2 (viral) and Histoplasma (fungal) all cause pneumonia."
+    },
+    {
+     "id": "s10tb",
+     "num": "10-TB",
+     "type": "free",
+     "prompt": "(Tiebreaker) List 2 treatments for pneumonia.",
+     "rubric": [
+      {
+       "text": "First treatment: antibiotics / IV fluids / oxygen therapy (antivirals or antifungals for those causes are also reasonable)",
+       "pts": 2
+      },
+      {
+       "text": "Second, different treatment",
+       "pts": 2
+      }
+     ],
+     "modelAnswer": "Antibiotics (for bacterial pneumonia), IV fluids and oxygen therapy.",
+     "points": 4,
+     "topic": "c",
+     "answerSource": "key",
+     "explanation": "Treatment targets the cause (antibiotics for bacteria) and supports breathing and hydration."
+    }
+   ]
+  },
+  {
+   "title": "Station 11 (18 points)",
+   "questions": [
+    {
+     "id": "s11q1a",
+     "num": "11-1a",
+     "type": "mc",
+     "prompt": "Which description matches Dyspnea?",
+     "choices": [
+      "Normal respiratory rate at rest",
+      "Increased respiratory rate",
+      "Dramatically decreased tidal volume",
+      "Decreased respiratory rate",
+      "Increased tidal volume",
+      "Transient pauses in breathing"
+     ],
+     "answer": 2,
+     "points": 1,
+     "topic": "b",
+     "answerSource": "key",
+     "explanation": "The key matches dyspnea (difficult/labored breathing) to dramatically decreased tidal volume.",
+     "context": "Match the following patterns of breathing to their descriptions."
+    },
+    {
+     "id": "s11q1b",
+     "num": "11-1b",
+     "type": "mc",
+     "prompt": "Which description matches Apnea?",
+     "choices": [
+      "Normal respiratory rate at rest",
+      "Increased respiratory rate",
+      "Dramatically decreased tidal volume",
+      "Decreased respiratory rate",
+      "Increased tidal volume",
+      "Transient pauses in breathing"
+     ],
+     "answer": 5,
+     "points": 1,
+     "topic": "b",
+     "answerSource": "key",
+     "explanation": "Apnea is a pause in (absence of) breathing.",
+     "context": "Match the following patterns of breathing to their descriptions."
+    },
+    {
+     "id": "s11q1c",
+     "num": "11-1c",
+     "type": "mc",
+     "prompt": "Which description matches Hyperpnea?",
+     "choices": [
+      "Normal respiratory rate at rest",
+      "Increased respiratory rate",
+      "Dramatically decreased tidal volume",
+      "Decreased respiratory rate",
+      "Increased tidal volume",
+      "Transient pauses in breathing"
+     ],
+     "answer": 4,
+     "points": 1,
+     "topic": "b",
+     "answerSource": "key",
+     "explanation": "Hyperpnea is increased depth of breathing (larger tidal volume), as in exercise.",
+     "context": "Match the following patterns of breathing to their descriptions."
+    },
+    {
+     "id": "s11q1d",
+     "num": "11-1d",
+     "type": "mc",
+     "prompt": "Which description matches Bradypnea?",
+     "choices": [
+      "Normal respiratory rate at rest",
+      "Increased respiratory rate",
+      "Dramatically decreased tidal volume",
+      "Decreased respiratory rate",
+      "Increased tidal volume",
+      "Transient pauses in breathing"
+     ],
+     "answer": 3,
+     "points": 1,
+     "topic": "b",
+     "answerSource": "key",
+     "explanation": "Brady- = slow: an abnormally decreased respiratory rate.",
+     "context": "Match the following patterns of breathing to their descriptions."
+    },
+    {
+     "id": "s11q1e",
+     "num": "11-1e",
+     "type": "mc",
+     "prompt": "Which description matches Tachypnea?",
+     "choices": [
+      "Normal respiratory rate at rest",
+      "Increased respiratory rate",
+      "Dramatically decreased tidal volume",
+      "Decreased respiratory rate",
+      "Increased tidal volume",
+      "Transient pauses in breathing"
+     ],
+     "answer": 1,
+     "points": 1,
+     "topic": "b",
+     "answerSource": "key",
+     "explanation": "Tachy- = fast: an increased respiratory rate.",
+     "context": "Match the following patterns of breathing to their descriptions."
+    },
+    {
+     "id": "s11q1f",
+     "num": "11-1f",
+     "type": "mc",
+     "prompt": "Which description matches Eupnea?",
+     "choices": [
+      "Normal respiratory rate at rest",
+      "Increased respiratory rate",
+      "Dramatically decreased tidal volume",
+      "Decreased respiratory rate",
+      "Increased tidal volume",
+      "Transient pauses in breathing"
+     ],
+     "answer": 0,
+     "points": 1,
+     "topic": "b",
+     "answerSource": "key",
+     "explanation": "Eu- = good/normal: normal quiet breathing at rest.",
+     "context": "Match the following patterns of breathing to their descriptions."
+    },
+    {
+     "id": "s11q2",
+     "num": "11-2",
+     "type": "free",
+     "prompt": "Singers have to closely control their breathing while singing. Name 2 muscles that might be activated during singing that are not normally consciously controlled in passive breathing.",
+     "rubric": [
+      {
+       "text": "First muscle: e.g., vocal cords/laryngeal muscles, internal/external obliques, diaphragm, rectus abdominis, internal intercostals",
+       "pts": 1
+      },
+      {
+       "text": "Second, different muscle",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "For example, the abdominal muscles (internal and external obliques, rectus abdominis) and the laryngeal muscles (vocal folds). The key also accepted the diaphragm.",
+     "points": 2,
+     "topic": "b",
+     "answerSource": "key",
+     "explanation": "Singing needs controlled active expiration (abdominals, internal intercostals) and fine laryngeal control."
+    },
+    {
+     "id": "s11q3a",
+     "num": "11-3a",
+     "type": "short",
+     "prompt": "Fill in blank a).",
+     "accept": [
+      "alveoli",
+      "alveolus",
+      "alveolar sacs"
+     ],
+     "points": 1,
+     "topic": "b",
+     "answerSource": "key",
+     "explanation": "Gas exchange happens across the thin walls of the alveoli.",
+     "context": "Gas exchange occurs in the a)_____, and is possible due to the ability of the moist mucous membrane to create the b)_____ to dissolve gases, which can then diffuse across according to c)_____ Law. Blood d)_____ in O₂ and e)_____ in CO₂ enters the alveoli and leaves f)_____ in O₂ and g)_____ in CO₂."
+    },
+    {
+     "id": "s11q3b",
+     "num": "11-3b",
+     "type": "short",
+     "prompt": "Fill in blank b).",
+     "accept": [
+      "air-water interface",
+      "air-liquid interface",
+      "air water interface",
+      "gas-liquid interface"
+     ],
+     "points": 1,
+     "topic": "b",
+     "answerSource": "key",
+     "explanation": "The moist alveolar lining creates an air-water interface where gases dissolve before diffusing.",
+     "context": "Gas exchange occurs in the a)_____, and is possible due to the ability of the moist mucous membrane to create the b)_____ to dissolve gases, which can then diffuse across according to c)_____ Law. Blood d)_____ in O₂ and e)_____ in CO₂ enters the alveoli and leaves f)_____ in O₂ and g)_____ in CO₂."
+    },
+    {
+     "id": "s11q3c",
+     "num": "11-3c",
+     "type": "short",
+     "prompt": "Fill in blank c).",
+     "accept": [
+      "Henry's",
+      "Henry",
+      "Henry's Law"
+     ],
+     "points": 1,
+     "topic": "b",
+     "answerSource": "key",
+     "explanation": "Henry's law: the amount of gas dissolved in a liquid is proportional to its partial pressure.",
+     "context": "Gas exchange occurs in the a)_____, and is possible due to the ability of the moist mucous membrane to create the b)_____ to dissolve gases, which can then diffuse across according to c)_____ Law. Blood d)_____ in O₂ and e)_____ in CO₂ enters the alveoli and leaves f)_____ in O₂ and g)_____ in CO₂."
+    },
+    {
+     "id": "s11q3d",
+     "num": "11-3d",
+     "type": "short",
+     "prompt": "Fill in blank d).",
+     "accept": [
+      "low"
+     ],
+     "points": 1,
+     "topic": "b",
+     "answerSource": "key",
+     "explanation": "Blood arriving from the pulmonary arteries is deoxygenated (low O₂).",
+     "context": "Gas exchange occurs in the a)_____, and is possible due to the ability of the moist mucous membrane to create the b)_____ to dissolve gases, which can then diffuse across according to c)_____ Law. Blood d)_____ in O₂ and e)_____ in CO₂ enters the alveoli and leaves f)_____ in O₂ and g)_____ in CO₂."
+    },
+    {
+     "id": "s11q3e",
+     "num": "11-3e",
+     "type": "short",
+     "prompt": "Fill in blank e).",
+     "accept": [
+      "high"
+     ],
+     "points": 1,
+     "topic": "b",
+     "answerSource": "key",
+     "explanation": "...and carries CO₂ from the tissues (high CO₂).",
+     "context": "Gas exchange occurs in the a)_____, and is possible due to the ability of the moist mucous membrane to create the b)_____ to dissolve gases, which can then diffuse across according to c)_____ Law. Blood d)_____ in O₂ and e)_____ in CO₂ enters the alveoli and leaves f)_____ in O₂ and g)_____ in CO₂."
+    },
+    {
+     "id": "s11q3f",
+     "num": "11-3f",
+     "type": "short",
+     "prompt": "Fill in blank f).",
+     "accept": [
+      "high"
+     ],
+     "points": 1,
+     "topic": "b",
+     "answerSource": "key",
+     "explanation": "It leaves oxygenated (high O₂)...",
+     "context": "Gas exchange occurs in the a)_____, and is possible due to the ability of the moist mucous membrane to create the b)_____ to dissolve gases, which can then diffuse across according to c)_____ Law. Blood d)_____ in O₂ and e)_____ in CO₂ enters the alveoli and leaves f)_____ in O₂ and g)_____ in CO₂."
+    },
+    {
+     "id": "s11q3g",
+     "num": "11-3g",
+     "type": "short",
+     "prompt": "Fill in blank g).",
+     "accept": [
+      "low"
+     ],
+     "points": 1,
+     "topic": "b",
+     "answerSource": "key",
+     "explanation": "...having unloaded CO₂ (low CO₂).",
+     "context": "Gas exchange occurs in the a)_____, and is possible due to the ability of the moist mucous membrane to create the b)_____ to dissolve gases, which can then diffuse across according to c)_____ Law. Blood d)_____ in O₂ and e)_____ in CO₂ enters the alveoli and leaves f)_____ in O₂ and g)_____ in CO₂."
+    },
+    {
+     "id": "s11q4",
+     "num": "11-4",
+     "type": "free",
+     "prompt": "Altitude sickness can have many symptoms, the most prominent of which is shortness of breath. Explain how this happens using your knowledge of partial pressures.",
+     "rubric": [
+      {
+       "text": "Air pressure is lower at high altitude",
+       "pts": 1
+      },
+      {
+       "text": "So the partial pressure of oxygen is reduced",
+       "pts": 1
+      },
+      {
+       "text": "Less oxygen diffuses into the lungs/blood (smaller gradient), so you feel short of breath",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "At high altitude, barometric pressure is lower, so the partial pressure of O₂ in inspired air is lower even though O₂ is still ~21% of the air. The smaller PO₂ gradient between alveoli and blood means less O₂ diffuses into the blood, causing hypoxemia and shortness of breath.",
+     "points": 3,
+     "topic": "c",
+     "answerSource": "key",
+     "explanation": "Oxygen diffusion is driven by the partial pressure gradient, which shrinks at altitude."
+    }
+   ]
+  },
+  {
+   "title": "Station 12 (16 points)",
+   "questions": [
+    {
+     "id": "s12q1",
+     "num": "12-1",
+     "type": "multi",
+     "prompt": "Which of the following are digestive diseases that are related to obesity? (select all that apply)",
+     "choices": [
+      "Hepatitis C",
+      "Stomach ulcers",
+      "Colon cancer",
+      "Fatty liver disease"
+     ],
+     "answers": [
+      0,
+      2,
+      3
+     ],
+     "points": 3,
+     "topic": "f",
+     "answerSource": "key",
+     "explanation": "The key gives A, C and D. Obesity is a well-known risk factor for colon cancer and non-alcoholic fatty liver disease. Hepatitis C is a viral infection, but obesity speeds the liver damage it causes (steatosis/fibrosis), which is presumably why it was counted."
+    },
+    {
+     "id": "s12q2a",
+     "num": "12-2a",
+     "type": "short",
+     "prompt": "Label the parts of the stomach: what is structure A?",
+     "accept": [
+      "longitudinal layer",
+      "longitudinal muscle",
+      "longitudinal muscle layer"
+     ],
+     "points": 1,
+     "topic": "d",
+     "answerSource": "key",
+     "explanation": "The outermost muscle layer of the stomach wall.",
+     "figures": [
+      {
+       "page": 38,
+       "imgs": [
+        "p38i1"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "s12q2b",
+     "num": "12-2b",
+     "type": "short",
+     "prompt": "Label the parts of the stomach: what is structure B?",
+     "accept": [
+      "oblique layer",
+      "oblique muscle",
+      "oblique muscle layer"
+     ],
+     "points": 1,
+     "topic": "d",
+     "answerSource": "key",
+     "explanation": "The innermost muscle layer, unique to the stomach, which helps churn food.",
+     "figures": [
+      {
+       "page": 38,
+       "imgs": [
+        "p38i1"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "s12q2c",
+     "num": "12-2c",
+     "type": "short",
+     "prompt": "Label the parts of the stomach: what is structure C?",
+     "accept": [
+      "lesser curvature"
+     ],
+     "points": 1,
+     "topic": "d",
+     "answerSource": "key",
+     "explanation": "The short, concave right/upper border of the stomach.",
+     "figures": [
+      {
+       "page": 38,
+       "imgs": [
+        "p38i1"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "s12q2d",
+     "num": "12-2d",
+     "type": "short",
+     "prompt": "Label the parts of the stomach: what is structure D?",
+     "accept": [
+      "pyloric sphincter",
+      "pylorus",
+      "pyloric valve"
+     ],
+     "points": 1,
+     "topic": "d",
+     "answerSource": "key",
+     "explanation": "The muscular ring controlling passage of chyme into the duodenum.",
+     "figures": [
+      {
+       "page": 38,
+       "imgs": [
+        "p38i1"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "s12q2e",
+     "num": "12-2e",
+     "type": "short",
+     "prompt": "Label the parts of the stomach: what is structure E?",
+     "accept": [
+      "pyloric antrum",
+      "antrum"
+     ],
+     "points": 1,
+     "topic": "d",
+     "answerSource": "key",
+     "explanation": "The funnel-shaped region leading to the pyloric canal.",
+     "figures": [
+      {
+       "page": 38,
+       "imgs": [
+        "p38i1"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "s12q2f",
+     "num": "12-2f",
+     "type": "short",
+     "prompt": "Label the parts of the stomach: what is structure F?",
+     "accept": [
+      "cardia",
+      "cardiac region",
+      "cardiac part"
+     ],
+     "points": 1,
+     "topic": "d",
+     "answerSource": "key",
+     "explanation": "The region around the opening from the esophagus.",
+     "figures": [
+      {
+       "page": 38,
+       "imgs": [
+        "p38i1"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "s12q2g",
+     "num": "12-2g",
+     "type": "short",
+     "prompt": "Label the parts of the stomach: what is structure G?",
+     "accept": [
+      "rugae of mucosa",
+      "rugae",
+      "gastric rugae",
+      "gastric folds"
+     ],
+     "points": 1,
+     "topic": "d",
+     "answerSource": "key",
+     "explanation": "The folds of the stomach mucosa, which let it expand.",
+     "figures": [
+      {
+       "page": 38,
+       "imgs": [
+        "p38i1"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "s12q3a",
+     "num": "12-3a",
+     "type": "short",
+     "prompt": "Lactose intolerance involves a deficiency of which digestive enzyme?",
+     "accept": [
+      "lactase",
+      "beta-galactosidase"
+     ],
+     "points": 2,
+     "topic": "f",
+     "answerSource": "key",
+     "explanation": "Lactase, a brush-border enzyme of the small intestine, splits lactose into glucose and galactose.",
+     "context": "Lactose intolerance is a very common digestive condition; an estimated 65% of the global population develops lactose intolerance after infancy."
+    },
+    {
+     "id": "s12q3b",
+     "num": "12-3b",
+     "type": "free",
+     "prompt": "What is the specific cause of the symptoms (bloating, diarrhea, abdominal pain, nausea, etc.) of lactose intolerance?",
+     "rubric": [
+      {
+       "text": "Undigested lactose reaches the colon and is fermented by gut bacteria (producing gas, and drawing water in osmotically)",
+       "pts": 2
+      }
+     ],
+     "modelAnswer": "Undigested lactose passes into the large intestine, where gut bacteria ferment it, producing gas (bloating, pain), and the osmotic load draws water into the bowel (diarrhea).",
+     "points": 2,
+     "topic": "f",
+     "answerSource": "key",
+     "explanation": "Lactose that isn't absorbed becomes food for colonic bacteria.",
+     "context": "Lactose intolerance is a very common digestive condition; an estimated 65% of the global population develops lactose intolerance after infancy."
+    },
+    {
+     "id": "s12tb",
+     "num": "12-TB",
+     "type": "free",
+     "prompt": "(Tiebreaker) Lactose intolerance can sometimes be caused by a disease which is characterized as an immune reaction in response to gluten consumption. What is the disease, and how does it cause lactose intolerance?",
+     "rubric": [
+      {
+       "text": "Celiac disease",
+       "pts": 1
+      },
+      {
+       "text": "Damage to the small intestine (villi) reduces lactase production",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Celiac disease. The immune reaction to gluten damages and flattens the small intestine's villi, where lactase is made, so lactase production falls (secondary lactose intolerance).",
+     "points": 2,
+     "topic": "i",
+     "answerSource": "key",
+     "explanation": "Lactase lives on the villus brush border, so villous atrophy causes secondary lactase deficiency."
+    }
+   ]
+  }
+ ]
+}

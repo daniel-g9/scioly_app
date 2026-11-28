@@ -1,0 +1,4526 @@
+{
+ "id": "ggso23",
+ "title": "Golden Gate Invitational 2023",
+ "tournament": "Golden Gate Science Olympiad (GGSO) Invitational",
+ "year": 2023,
+ "division": "C",
+ "timeLimit": 50,
+ "officialKey": true,
+ "notes": "Answers are from the official key. Point values come from the test, or from the key where the test gives none (unmarked answers are 1 point). Two key answers were corrected (11 hives, 37d), and 1d was not graded at the tournament. Tiebreakers were 1, 24, 75, 80 and 81.",
+ "skipped": [
+  {
+   "num": "Cover page",
+   "reason": "name/team fields and tiebreaker list, no question"
+  }
+ ],
+ "sections": [
+  {
+   "title": "Immune System",
+   "questions": [
+    {
+     "id": "q1ai",
+     "num": "1a (i)",
+     "type": "mc",
+     "prompt": "Immunity caused by this vaccine is:",
+     "points": 1,
+     "topic": "i",
+     "context": "The first successful COVID-19 vaccines consisted of lipid nanoparticles enclosing mRNA fragments that code for the SARS-CoV-2 spike protein. Non-immune cells are capable of absorbing vaccine mRNA, but dendritic cells take it up most readily. Once in the dendritic cell, the mRNA fragment is expressed, causing the cell to produce the spike protein. It's then attached to MHC molecules and transported to the cell membrane.",
+     "answerSource": "key",
+     "explanation": "The vaccine makes the person's own immune system produce antibodies and memory cells, so the immunity is active (passive immunity means receiving ready-made antibodies).",
+     "choices": [
+      "Active",
+      "Passive"
+     ],
+     "answer": 0
+    },
+    {
+     "id": "q1aii",
+     "num": "1a (ii)",
+     "type": "mc",
+     "prompt": "Immunity caused by this vaccine is:",
+     "points": 1,
+     "topic": "h",
+     "context": "The first successful COVID-19 vaccines consisted of lipid nanoparticles enclosing mRNA fragments that code for the SARS-CoV-2 spike protein. Non-immune cells are capable of absorbing vaccine mRNA, but dendritic cells take it up most readily. Once in the dendritic cell, the mRNA fragment is expressed, causing the cell to produce the spike protein. It's then attached to MHC molecules and transported to the cell membrane.",
+     "answerSource": "key",
+     "explanation": "The vaccine generates antigen-specific T and B cells and memory, which is adaptive immunity.",
+     "choices": [
+      "Adaptive",
+      "Innate"
+     ],
+     "answer": 0
+    },
+    {
+     "id": "q1b",
+     "num": "1b",
+     "type": "free",
+     "prompt": "Researchers chose to use mRNA that codes for the spike protein of the virus. Give one biological reason why the spike protein was chosen instead of some other easily synthesized protein found in the virus.",
+     "points": 4,
+     "topic": "i",
+     "context": "The first successful COVID-19 vaccines consisted of lipid nanoparticles enclosing mRNA fragments that code for the SARS-CoV-2 spike protein. Non-immune cells are capable of absorbing vaccine mRNA, but dendritic cells take it up most readily. Once in the dendritic cell, the mRNA fragment is expressed, causing the cell to produce the spike protein. It's then attached to MHC molecules and transported to the cell membrane.",
+     "answerSource": "key",
+     "explanation": "Antibodies can only bind antigens they can reach; surface proteins like spike are the targets that neutralize the virus.",
+     "rubric": [
+      {
+       "text": "The spike protein is physically exposed on the outside of the virus, so immune cells/antibodies can recognize it on intact virions (unlike hidden internal proteins). (Partial credit 1.5: the spike-coding RNA evolves relatively slowly.)",
+       "pts": 4
+      }
+     ],
+     "modelAnswer": "The spike protein sticks out from the surface of the virus, so antibodies and immune cells primed against it will recognize the intact virus quickly; an internal protein would be hidden from antibodies."
+    },
+    {
+     "id": "q1c",
+     "num": "1c",
+     "type": "free",
+     "prompt": "Give one simple reason why it may be easier for dendritic cells to take up foreign mRNA compared to other somatic cells. Don't discuss biochemistry or cell receptors.",
+     "points": 3,
+     "topic": "g",
+     "context": "The first successful COVID-19 vaccines consisted of lipid nanoparticles enclosing mRNA fragments that code for the SARS-CoV-2 spike protein. Non-immune cells are capable of absorbing vaccine mRNA, but dendritic cells take it up most readily. Once in the dendritic cell, the mRNA fragment is expressed, causing the cell to produce the spike protein. It's then attached to MHC molecules and transported to the cell membrane.",
+     "answerSource": "key",
+     "explanation": "APCs like dendritic cells are specialized for phagocytosis and macropinocytosis of foreign material.",
+     "rubric": [
+      {
+       "text": "Dendritic cells are antigen-presenting cells whose job is to take up (phagocytose/endocytose) foreign material",
+       "pts": 3
+      }
+     ],
+     "modelAnswer": "Dendritic cells are professional antigen-presenting cells that constantly sample and engulf foreign material, so taking up the vaccine particles is what they are built to do."
+    },
+    {
+     "id": "q1d",
+     "num": "1d",
+     "type": "free",
+     "prompt": "Dendritic cells non-specifically recognize pathogenic material mainly through receptors called PRRs. If a dendritic cell encounters a bacterium, give three examples of molecules the PRR could bind to recognize the pathogen. (This part was omitted from grading on the original test.)",
+     "points": 3,
+     "topic": "g",
+     "context": "The first successful COVID-19 vaccines consisted of lipid nanoparticles enclosing mRNA fragments that code for the SARS-CoV-2 spike protein. Non-immune cells are capable of absorbing vaccine mRNA, but dendritic cells take it up most readily. Once in the dendritic cell, the mRNA fragment is expressed, causing the cell to produce the spike protein. It's then attached to MHC molecules and transported to the cell membrane.",
+     "answerSource": "key",
+     "explanation": "PRRs such as Toll-like receptors bind conserved pathogen-associated molecular patterns (PAMPs) found on bacteria but not on host cells.",
+     "rubric": [
+      {
+       "text": "First valid PAMP (e.g. flagellin, LPS, peptidoglycan, lipoteichoic acid, bacterial CpG DNA)",
+       "pts": 1
+      },
+      {
+       "text": "Second valid PAMP",
+       "pts": 1
+      },
+      {
+       "text": "Third valid PAMP",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Flagellin, lipopolysaccharide (LPS), and peptidoglycan (also lipoteichoic acid, unmethylated CpG DNA)."
+    },
+    {
+     "id": "q1e",
+     "num": "1e",
+     "type": "free",
+     "prompt": "Which class of MHC is most integral to the adaptive immune response? Explain why.",
+     "points": 4,
+     "topic": "h",
+     "context": "The first successful COVID-19 vaccines consisted of lipid nanoparticles enclosing mRNA fragments that code for the SARS-CoV-2 spike protein. Non-immune cells are capable of absorbing vaccine mRNA, but dendritic cells take it up most readily. Once in the dendritic cell, the mRNA fragment is expressed, causing the cell to produce the spike protein. It's then attached to MHC molecules and transported to the cell membrane.",
+     "answerSource": "key",
+     "explanation": "MHC II on antigen-presenting cells is how helper T cells are activated, and helper T cells coordinate the adaptive response.",
+     "rubric": [
+      {
+       "text": "MHC class II",
+       "pts": 1
+      },
+      {
+       "text": "It presents antigen fragments to (helper) T cells, activating them",
+       "pts": 3
+      }
+     ],
+     "modelAnswer": "MHC class II. Dendritic cells present antigen fragments on MHC II to CD4+ helper T cells, which activates them; helper T cells then drive both B-cell and cytotoxic T-cell responses."
+    },
+    {
+     "id": "q1f",
+     "num": "1f",
+     "type": "free",
+     "prompt": "There are two methods of B-cell activation: T-cell-dependent and T-cell-independent. With this vaccine, state whether any method of B-cell activation is possible and explain why. If any method is impossible, explain why not.",
+     "points": 6,
+     "topic": "h",
+     "context": "The first successful COVID-19 vaccines consisted of lipid nanoparticles enclosing mRNA fragments that code for the SARS-CoV-2 spike protein. Non-immune cells are capable of absorbing vaccine mRNA, but dendritic cells take it up most readily. Once in the dendritic cell, the mRNA fragment is expressed, causing the cell to produce the spike protein. It's then attached to MHC molecules and transported to the cell membrane.",
+     "answerSource": "key",
+     "explanation": "T-independent activation needs B cells to bind free, usually repetitive antigens; this vaccine only presents the antigen on cells, so help from T cells is required (per the test's model).",
+     "rubric": [
+      {
+       "text": "T-cell-dependent activation is possible",
+       "pts": 1
+      },
+      {
+       "text": "Dendritic cells present the spike antigen to helper T cells, which then activate B cells that recognize the antigen",
+       "pts": 2
+      },
+      {
+       "text": "T-cell-independent activation is impossible",
+       "pts": 1
+      },
+      {
+       "text": "The antigen is never free/unbound (it is made inside cells and displayed on MHC), so B cells cannot directly contact free antigen to be activated",
+       "pts": 2
+      }
+     ],
+     "modelAnswer": "T-cell-dependent activation is possible: dendritic cells present spike antigen on MHC II to helper T cells, and activated helper T cells then activate spike-specific B cells. T-cell-independent activation is not possible here, because the antigen is never present as free (unbound) antigen that B cells could encounter directly."
+    },
+    {
+     "id": "q2",
+     "num": "2",
+     "type": "free",
+     "prompt": "An antibody consists of two ____________ regions and one _____________ region.",
+     "points": 4,
+     "topic": "h",
+     "answerSource": "key",
+     "explanation": "The Y-shaped antibody has two identical antigen-binding arms (Fab) and one stem (Fc) that binds Fc receptors and complement.",
+     "rubric": [
+      {
+       "text": "Two Fab (antigen-binding fragment / variable) regions",
+       "pts": 2
+      },
+      {
+       "text": "One Fc (crystallizable fragment / constant) region",
+       "pts": 2
+      }
+     ],
+     "modelAnswer": "Two Fab (antigen-binding) regions and one Fc (crystallizable) region."
+    },
+    {
+     "id": "q3a",
+     "num": "3a",
+     "type": "mc",
+     "prompt": "Antibodies physically block pathogens from attacking host tissues:",
+     "points": 2,
+     "topic": "h",
+     "answerSource": "key",
+     "explanation": "Neutralization is antibodies coating a pathogen or toxin so it can't bind host cells.",
+     "choices": [
+      "Neutralization",
+      "Agglutination",
+      "Precipitation",
+      "Opsonization",
+      "Paratope"
+     ],
+     "answer": 0
+    },
+    {
+     "id": "q3b",
+     "num": "3b",
+     "type": "mc",
+     "prompt": "Fat-soluble antigens are held together by antibodies, causing them to appear in clumps:",
+     "points": 2,
+     "topic": "h",
+     "answerSource": "key",
+     "explanation": "Precipitation is cross-linking of soluble antigens into insoluble complexes; agglutination is the clumping of particulate antigens such as whole cells.",
+     "choices": [
+      "Neutralization",
+      "Agglutination",
+      "Precipitation",
+      "Opsonization",
+      "Paratope"
+     ],
+     "answer": 2
+    },
+    {
+     "id": "q3c",
+     "num": "3c",
+     "type": "mc",
+     "prompt": "Lambda light chains are highly represented in antibodies associated with allergy.",
+     "points": 1,
+     "topic": "h",
+     "answerSource": "key",
+     "explanation": "Allergy is defined by the heavy-chain class (IgE), not the light chain; kappa and lambda light chains are found across all classes.",
+     "choices": [
+      "True",
+      "False"
+     ],
+     "answer": 1
+    },
+    {
+     "id": "q3d",
+     "num": "3d",
+     "type": "short",
+     "prompt": "Name the antibody class involved in passive immunity.",
+     "points": 1,
+     "topic": "h",
+     "answerSource": "key",
+     "explanation": "IgG is the only antibody that crosses the placenta, giving the fetus passive immunity.",
+     "accept": [
+      "IgG",
+      "immunoglobulin G"
+     ]
+    },
+    {
+     "id": "q3e",
+     "num": "3e",
+     "type": "short",
+     "prompt": "Name the antibody class secreted in this shape (two antibody units joined together).",
+     "points": 1,
+     "topic": "h",
+     "figures": [
+      {
+       "page": 3,
+       "imgs": [
+        "p3i1"
+       ]
+      }
+     ],
+     "answerSource": "key",
+     "explanation": "Secretory IgA is a dimer of two antibody units joined by a J chain and secretory component.",
+     "accept": [
+      "IgA",
+      "immunoglobulin A",
+      "secretory IgA"
+     ]
+    },
+    {
+     "id": "q4a",
+     "num": "4a",
+     "type": "free",
+     "prompt": "VDJ recombination is essential to generate antibody diversity. What does VDJ stand for?",
+     "points": 3,
+     "topic": "h",
+     "answerSource": "key",
+     "explanation": "V, D and J are the gene segments that are cut and rejoined to make a unique antibody variable region.",
+     "rubric": [
+      {
+       "text": "Variable",
+       "pts": 1
+      },
+      {
+       "text": "Diversity",
+       "pts": 1
+      },
+      {
+       "text": "Joining",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Variable, Diversity, Joining."
+    },
+    {
+     "id": "q4b",
+     "num": "4b",
+     "type": "short",
+     "prompt": "State which cell type goes through VDJ recombination (to generate antibody diversity).",
+     "points": 2,
+     "topic": "h",
+     "answerSource": "key",
+     "explanation": "Developing B cells rearrange their immunoglobulin genes by VDJ recombination (T cells do the same for their T-cell receptor).",
+     "accept": [
+      "B cells",
+      "B lymphocytes",
+      "B cell",
+      "lymphocytes"
+     ]
+    },
+    {
+     "id": "q4ci",
+     "num": "4c (i)",
+     "type": "multi",
+     "prompt": "Antibody LIGHT chains are associated with which genetic segments? Select all that apply.",
+     "points": 2,
+     "topic": "h",
+     "answerSource": "key",
+     "explanation": "Light chains are made by VJ recombination only; they have no D segments.",
+     "choices": [
+      "V",
+      "D",
+      "J"
+     ],
+     "answers": [
+      0,
+      2
+     ]
+    },
+    {
+     "id": "q4cii",
+     "num": "4c (ii)",
+     "type": "multi",
+     "prompt": "Antibody HEAVY chains are associated with which genetic segments? Select all that apply.",
+     "points": 2,
+     "topic": "h",
+     "answerSource": "key",
+     "explanation": "Heavy chains use all three segments: a D segment is joined to a J, then a V to the DJ.",
+     "choices": [
+      "V",
+      "D",
+      "J"
+     ],
+     "answers": [
+      0,
+      1,
+      2
+     ]
+    },
+    {
+     "id": "q4d",
+     "num": "4d",
+     "type": "mc",
+     "prompt": "Which is true about the role of RAG proteins?",
+     "points": 2,
+     "topic": "h",
+     "answerSource": "key",
+     "explanation": "RAG1/RAG2 form a recombinase that recognizes recombination signal sequences and cuts the DNA between gene segments.",
+     "choices": [
+      "Triggers expression of one of the VDJ genes, causing expression of unique antibodies",
+      "Selects the specific V/D/J exons that will determine the structure of a specific antibody",
+      "Triggers the process of VDJ recombination",
+      "Cleaves DNA between the V/D/J exons, allowing for exon selection"
+     ],
+     "answer": 3
+    },
+    {
+     "id": "q5a",
+     "num": "5a",
+     "type": "free",
+     "prompt": "Opsonization is essential to innate immune function. Define opsonization in 1 sentence.",
+     "points": 2,
+     "topic": "g",
+     "answerSource": "key",
+     "explanation": "Opsonins act as handles that phagocyte receptors (Fc and complement receptors) grab.",
+     "rubric": [
+      {
+       "text": "Proteins (antibodies or complement such as C3b) bind/coat antigens or pathogens",
+       "pts": 1
+      },
+      {
+       "text": "...which promotes phagocytosis",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Opsonization is the coating of a pathogen by antibodies or complement proteins (opsonins) that makes it easier for phagocytes to engulf."
+    },
+    {
+     "id": "q5b",
+     "num": "5b",
+     "type": "free",
+     "prompt": "All cell membranes have a negative electric potential. With this information, explain why phagocytosis would be more difficult without opsonization.",
+     "points": 3,
+     "topic": "g",
+     "answerSource": "key",
+     "explanation": "Like charges repel; opsonins neutralize this barrier by linking the microbe to phagocyte receptors.",
+     "rubric": [
+      {
+       "text": "Without opsonins, the negatively charged pathogen and phagocyte membranes repel each other, so the phagocyte can't easily make contact; opsonins bridge the gap",
+       "pts": 3
+      }
+     ],
+     "modelAnswer": "Both the pathogen's surface and the phagocyte's membrane carry negative charge, so they electrostatically repel. Opsonins bridge the two and bind phagocyte receptors, overcoming this repulsion."
+    },
+    {
+     "id": "q6a",
+     "num": "6a",
+     "type": "free",
+     "prompt": "Do you expect the concentration of polypeptides in solution to increase, decrease, or remain constant? Explain why.",
+     "points": 3,
+     "topic": "h",
+     "context": "You add beta-mercaptoethanol, a strong reducing agent, to a 0.3 micromolar IgE solution.",
+     "answerSource": "key",
+     "explanation": "An antibody monomer is 2 heavy + 2 light chains held by disulfide bonds; breaking them releases the chains.",
+     "rubric": [
+      {
+       "text": "Increase",
+       "pts": 1
+      },
+      {
+       "text": "The reducing agent breaks the disulfide bonds holding the heavy and light chains together",
+       "pts": 2
+      }
+     ],
+     "modelAnswer": "Increase. Beta-mercaptoethanol reduces the disulfide bonds linking the four chains, so each antibody falls apart into 4 separate polypeptides."
+    },
+    {
+     "id": "q6b",
+     "num": "6b",
+     "type": "free",
+     "prompt": "You then add the same reducing agent to a 0.3 micromolar IgM solution. Do you expect the final concentration of polypeptides in solution to be higher, lower, or equal to the final concentration of the treated IgE solution? Explain why.",
+     "points": 3,
+     "topic": "h",
+     "context": "You add beta-mercaptoethanol, a strong reducing agent, to a 0.3 micromolar IgE solution.",
+     "answerSource": "key",
+     "explanation": "Same molar concentration, but each IgM is five antibody units.",
+     "rubric": [
+      {
+       "text": "Higher",
+       "pts": 1
+      },
+      {
+       "text": "IgM is a pentamer (5 units, plus J chain), so each molecule releases many more polypeptides than monomeric IgE",
+       "pts": 2
+      }
+     ],
+     "modelAnswer": "Higher. IgM is secreted as a pentamer, so each IgM molecule releases 5x as many chains (about 20 plus the J chain) as an IgE monomer (4)."
+    },
+    {
+     "id": "q7a",
+     "num": "7a",
+     "type": "multi",
+     "prompt": "Select all molecules that you expect TLRs to be able to bind to:",
+     "points": 3,
+     "topic": "g",
+     "context": "Toll-like receptors are essential to the innate immune response. In white blood cells, TLR binding induces a signal transduction pathway that results in a nonspecific response against pathogens. The basic layout of a signal transduction pathway is shown.",
+     "figures": [
+      {
+       "page": 4,
+       "imgs": [
+        "p4i1"
+       ]
+      }
+     ],
+     "answerSource": "key",
+     "explanation": "TLRs recognize conserved PAMPs: zymosan (TLR2) and dsRNA (TLR3). Hemagglutinin is a variable, strain-specific protein recognized by antibodies, not a PAMP.",
+     "choices": [
+      "Hemagglutinin (protein on influenza virus)",
+      "Zymosan (component of fungal cell wall)",
+      "Double-stranded RNA"
+     ],
+     "answers": [
+      1,
+      2
+     ]
+    },
+    {
+     "id": "q7b",
+     "num": "7b",
+     "type": "free",
+     "prompt": "Would you expect TLRs to be able to bind extracellular cytoplasmic proteins? Explain why in 1-2 sentences.",
+     "points": 5,
+     "topic": "g",
+     "context": "Toll-like receptors are essential to the innate immune response. In white blood cells, TLR binding induces a signal transduction pathway that results in a nonspecific response against pathogens. The basic layout of a signal transduction pathway is shown.",
+     "answerSource": "key",
+     "explanation": "Besides PAMPs, TLRs bind DAMPs such as heat-shock proteins and HMGB1 released from damaged cells.",
+     "rubric": [
+      {
+       "text": "Yes",
+       "pts": 1
+      },
+      {
+       "text": "Infection causes cell damage, which releases cytoplasmic proteins outside cells",
+       "pts": 2
+      },
+      {
+       "text": "Binding these (damage signals) lets innate immune cells quickly detect the infection and respond",
+       "pts": 2
+      }
+     ],
+     "modelAnswer": "Yes. Infection damages cells, releasing their cytoplasmic proteins (damage-associated molecular patterns); TLRs binding these lets innate cells detect the damage and respond quickly."
+    },
+    {
+     "id": "q7c",
+     "num": "7c",
+     "type": "free",
+     "prompt": "The diagram shows multiple secondary messenger molecules. Describe 2 advantages of multiple secondary messenger molecules in the pathway, over a single secondary messenger that directly activates the cellular response.",
+     "points": 4,
+     "topic": "g",
+     "context": "Toll-like receptors are essential to the innate immune response. In white blood cells, TLR binding induces a signal transduction pathway that results in a nonspecific response against pathogens. The basic layout of a signal transduction pathway is shown.",
+     "figures": [
+      {
+       "page": 4,
+       "imgs": [
+        "p4i1"
+       ]
+      }
+     ],
+     "answerSource": "key",
+     "explanation": "Multi-step cascades amplify signals and allow branching and regulation.",
+     "rubric": [
+      {
+       "text": "Signal amplification / quicker, more robust response (less ligand binding needed)",
+       "pts": 2
+      },
+      {
+       "text": "Allows multiple parts of the cellular response, each triggered by specific messengers (branching/regulation points)",
+       "pts": 2
+      }
+     ],
+     "modelAnswer": "A cascade amplifies the signal (each step activates many molecules, so little ligand gives a big, fast response), and different messengers can branch off to trigger different parts of the cellular response and be regulated separately."
+    },
+    {
+     "id": "q8",
+     "num": "8",
+     "type": "short",
+     "prompt": "The protein in which the classical and alternative complement pathways converge:",
+     "points": 1,
+     "topic": "g",
+     "answerSource": "key",
+     "explanation": "All complement pathways meet at C3, which is cleaved by C3 convertase into C3a and C3b; C3b then forms C5 convertase.",
+     "accept": [
+      "C3b",
+      "C3",
+      "C3 convertase",
+      "C3 convertases"
+     ]
+    },
+    {
+     "id": "q9",
+     "num": "9",
+     "type": "multi",
+     "prompt": "Select all molecules you expect mannose-binding lectin to be able to bind. For this problem, ignore spontaneous conversions between conformations or stability of the conformation shown.",
+     "points": 5,
+     "topic": "g",
+     "figures": [
+      {
+       "page": 5,
+       "box": [
+        0.1,
+        0.07,
+        0.84,
+        0.31
+       ]
+      }
+     ],
+     "answerSource": "key",
+     "explanation": "Mannose-binding lectin recognizes mannose-type sugar configurations (with the right arrangement of hydroxyl groups) that are common on microbial surfaces; per the key, structures a and c fit.",
+     "choices": [
+      "a",
+      "b",
+      "c",
+      "d",
+      "e"
+     ],
+     "answers": [
+      0,
+      2
+     ]
+    },
+    {
+     "id": "q10a",
+     "num": "10a",
+     "type": "free",
+     "prompt": "Explain the reasoning behind a non-pink solution indicating a positive result.",
+     "points": 4,
+     "topic": "g",
+     "context": "The complement fixation test is a method formerly used to detect specific antibodies in a patient's blood. Steps:\n1. Serum is isolated from the patient\n2. Serum is heated to destroy all complement proteins, leaving only antibodies from the original patient\n3. Known amount of standard complement proteins then added to the serum\n4. Antigen of interest is added\n5. Wait period (~20 min)\n6. Sheep RBCs pre-bound to anti-sheep RBC antibodies are added\nSolution will turn pink if sheep RBCs are lysed. If this happens after step 6, test is considered negative. Otherwise, no color change will occur and test is positive.",
+     "answerSource": "key",
+     "explanation": "Complement is consumed by antigen-antibody complexes, so its absence at step 6 shows that complexes formed.",
+     "rubric": [
+      {
+       "text": "If the antibody is present, an antigen-antibody complex forms",
+       "pts": 1
+      },
+      {
+       "text": "The complex binds/activates complement, using up the complement in solution",
+       "pts": 2
+      },
+      {
+       "text": "With complement used up, none is left to bind the sheep RBC-antibody complexes, so no lysis (no pink)",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "If the patient has the antibody, it binds the added antigen; these complexes fix (use up) the complement. When the sensitized sheep RBCs are added there is no complement left to lyse them, so the solution stays non-pink."
+    },
+    {
+     "id": "q10b",
+     "num": "10b",
+     "type": "free",
+     "prompt": "Explain the reasoning behind a pink solution indicating a positive result. (As the test's procedure states, a pink solution actually means a NEGATIVE result; explain the reasoning for that outcome.)",
+     "points": 5,
+     "topic": "g",
+     "context": "The complement fixation test is a method formerly used to detect specific antibodies in a patient's blood. Steps:\n1. Serum is isolated from the patient\n2. Serum is heated to destroy all complement proteins, leaving only antibodies from the original patient\n3. Known amount of standard complement proteins then added to the serum\n4. Antigen of interest is added\n5. Wait period (~20 min)\n6. Sheep RBCs pre-bound to anti-sheep RBC antibodies are added\nSolution will turn pink if sheep RBCs are lysed. If this happens after step 6, test is considered negative. Otherwise, no color change will occur and test is positive.",
+     "answerSource": "key",
+     "explanation": "The test's wording says 'positive' but its own rules and the key describe the negative (pink) result: free complement lyses the indicator RBCs.",
+     "rubric": [
+      {
+       "text": "If the antibody is not present, no antigen-antibody complex forms",
+       "pts": 1
+      },
+      {
+       "text": "No complexes means complement isn't consumed",
+       "pts": 2
+      },
+      {
+       "text": "Complement remains available and binds the sheep RBC-antibody complexes",
+       "pts": 1
+      },
+      {
+       "text": "Complement binding causes RBC lysis (pink)",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Without the patient antibody, no antigen-antibody complexes form, so the complement stays free in solution. It then binds the antibody-coated sheep RBCs and lyses them, releasing hemoglobin and turning the solution pink, which is a negative result."
+    },
+    {
+     "id": "q10c",
+     "num": "10c",
+     "type": "short",
+     "prompt": "When the sample is positive, state which complement pathway this test activates.",
+     "points": 2,
+     "topic": "g",
+     "context": "The complement fixation test is a method formerly used to detect specific antibodies in a patient's blood. Steps:\n1. Serum is isolated from the patient\n2. Serum is heated to destroy all complement proteins, leaving only antibodies from the original patient\n3. Known amount of standard complement proteins then added to the serum\n4. Antigen of interest is added\n5. Wait period (~20 min)\n6. Sheep RBCs pre-bound to anti-sheep RBC antibodies are added\nSolution will turn pink if sheep RBCs are lysed. If this happens after step 6, test is considered negative. Otherwise, no color change will occur and test is positive.",
+     "answerSource": "key",
+     "explanation": "Antigen-antibody complexes bind C1q, starting the classical pathway.",
+     "accept": [
+      "classical",
+      "classical pathway"
+     ]
+    },
+    {
+     "id": "q11fever",
+     "num": "11 (fever)",
+     "type": "mc",
+     "prompt": "Match the description to the cell type that matches best: Induces fever",
+     "points": 1,
+     "topic": "g",
+     "answerSource": "key",
+     "explanation": "Monocytes/macrophages release pyrogenic cytokines (IL-1, IL-6, TNF-α) that reset the hypothalamic set point.",
+     "choices": [
+      "Neutrophil",
+      "Monocyte",
+      "Mast cell",
+      "Basophil",
+      "Eosinophil"
+     ],
+     "answer": 1
+    },
+    {
+     "id": "q11hives",
+     "num": "11 (hives)",
+     "type": "mc",
+     "prompt": "Match the description to the cell type that matches best: Causes hives",
+     "points": 1,
+     "topic": "g",
+     "answerSource": "corrected",
+     "explanation": "Hives (urticaria) come from histamine released when mast cells degranulate (basophils contribute too). The official key said eosinophil, which doesn't fit, so this was corrected.",
+     "choices": [
+      "Neutrophil",
+      "Monocyte",
+      "Mast cell",
+      "Basophil",
+      "Eosinophil"
+     ],
+     "answer": 2
+    },
+    {
+     "id": "q11yellowmucus",
+     "num": "11 (yellow mucus)",
+     "type": "mc",
+     "prompt": "Match the description to the cell type that matches best: Causes yellow mucus",
+     "points": 1,
+     "topic": "g",
+     "answerSource": "key",
+     "explanation": "Neutrophils flood infected mucosa and their myeloperoxidase/dead cells give mucus a yellow-green color.",
+     "choices": [
+      "Neutrophil",
+      "Monocyte",
+      "Mast cell",
+      "Basophil",
+      "Eosinophil"
+     ],
+     "answer": 0
+    },
+    {
+     "id": "q11heat",
+     "num": "11 (heat)",
+     "type": "mc",
+     "prompt": "Match the description to the cell type that matches best: Causes heat at site of inflammation",
+     "points": 1,
+     "topic": "g",
+     "answerSource": "key",
+     "explanation": "Mast cell histamine causes vasodilation, bringing warm blood to the site.",
+     "choices": [
+      "Neutrophil",
+      "Monocyte",
+      "Mast cell",
+      "Basophil",
+      "Eosinophil"
+     ],
+     "answer": 2
+    },
+    {
+     "id": "q11parasites",
+     "num": "11 (parasites)",
+     "type": "mc",
+     "prompt": "Match the description to the cell type that matches best: Associated with parasitic infection",
+     "points": 1,
+     "topic": "g",
+     "answerSource": "key",
+     "explanation": "Eosinophils fight helminths with toxic granule proteins and rise in parasitic infection.",
+     "choices": [
+      "Neutrophil",
+      "Monocyte",
+      "Mast cell",
+      "Basophil",
+      "Eosinophil"
+     ],
+     "answer": 4
+    },
+    {
+     "id": "q12a",
+     "num": "12a",
+     "type": "short",
+     "prompt": "Refer to Figure A. What cell type is being pointed to?",
+     "points": 2,
+     "topic": "g",
+     "figures": [
+      {
+       "page": 23,
+       "imgs": [
+        "p23i1"
+       ]
+      }
+     ],
+     "answerSource": "key",
+     "explanation": "A bilobed nucleus with large reddish-orange granules is an eosinophil.",
+     "accept": [
+      "eosinophil",
+      "eosinophils"
+     ]
+    },
+    {
+     "id": "q12b",
+     "num": "12b",
+     "type": "free",
+     "prompt": "Do you expect this cell (Figure A) to normally be present in blood? If not, describe the conditions you'd expect to see it in the bloodstream.",
+     "points": 2,
+     "topic": "g",
+     "figures": [
+      {
+       "page": 23,
+       "imgs": [
+        "p23i1"
+       ]
+      }
+     ],
+     "answerSource": "key",
+     "explanation": "Eosinophilia is classic in helminth infections and allergic disease.",
+     "rubric": [
+      {
+       "text": "Answer: no, not normally (very few)",
+       "pts": 1
+      },
+      {
+       "text": "Seen in severe sickness / allergy or parasitic infection",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Not normally in large numbers (they are only 1-4% of white cells and mostly live in tissues); they become prominent in the blood during parasitic infections, allergies or severe illness."
+    },
+    {
+     "id": "q12c",
+     "num": "12c",
+     "type": "mc",
+     "prompt": "Select the molecule NOT found in the dark purple lobes (Figure A cell).",
+     "points": 2,
+     "topic": "g",
+     "figures": [
+      {
+       "page": 23,
+       "imgs": [
+        "p23i1"
+       ]
+      }
+     ],
+     "answerSource": "key",
+     "explanation": "Eosinophil peroxidase (EPX), major basic protein (MBP), eosinophil-derived neurotoxin (EDN) and plasminogen are eosinophil proteins; MPL is not.",
+     "choices": [
+      "EPX",
+      "MBP",
+      "MPL",
+      "Plasminogen",
+      "EDN"
+     ],
+     "answer": 2
+    },
+    {
+     "id": "q13a",
+     "num": "13a",
+     "type": "free",
+     "prompt": "A robust gut microbiome is essential for good health. Describe how the gut microbiome directly aids function of the immune system and how it directly aids function of the digestive system.",
+     "points": 2,
+     "topic": "g",
+     "answerSource": "key",
+     "explanation": "Competitive exclusion protects against pathogens; microbial fermentation extends our digestive capacity.",
+     "rubric": [
+      {
+       "text": "Immune: competitively inhibits growth of pathogenic bacteria, preventing infection",
+       "pts": 1
+      },
+      {
+       "text": "Digestive: digests food we can't digest ourselves (e.g. fiber)",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Immune: commensal bacteria outcompete pathogens for space and nutrients. Digestive: they ferment food we can't digest (fiber), producing short-chain fatty acids and vitamins."
+    },
+    {
+     "id": "q13b",
+     "num": "13b",
+     "type": "free",
+     "prompt": "According to the basic model of innate and adaptive immunity, we shouldn't be able to host trillions of bacteria in our gut without constantly triggering the inflammatory response. Explain how this is possible.",
+     "points": 3,
+     "topic": "g",
+     "answerSource": "key",
+     "explanation": "Regulatory T cells and tolerance mechanisms keep the immune system from attacking commensals.",
+     "rubric": [
+      {
+       "text": "Gut bacteria produce tolerance signals such as polysaccharide A (PSA)",
+       "pts": 1
+      },
+      {
+       "text": "Dendritic cells present these to (induced) regulatory T cells, which suppress immune responses against the commensal bacteria",
+       "pts": 2
+      }
+     ],
+     "modelAnswer": "Commensals such as Bacteroides fragilis make molecules like polysaccharide A; dendritic cells present them to induce regulatory T cells, which suppress inflammation against these bacteria (oral tolerance)."
+    },
+    {
+     "id": "q14",
+     "num": "14",
+     "type": "free",
+     "prompt": "Occasionally, women are prone to contracting urinary tract infections during certain points in their menstrual cycle. One hypothesis is that this is caused by compromised innate immunity in the urogenital area. Explain the reasoning/possible mechanism behind this hypothesis.",
+     "points": 3,
+     "topic": "g",
+     "answerSource": "key",
+     "explanation": "Acidic pH from lactobacilli and mucus are innate barriers; hormone-driven changes can weaken them.",
+     "rubric": [
+      {
+       "text": "Hormone levels affect vaginal pH (e.g. more estrogen, lower pH) OR the viscosity/composition of vaginal mucus",
+       "pts": 1
+      },
+      {
+       "text": "At certain points in the cycle, the pH/mucus is better for pathogen growth",
+       "pts": 1
+      },
+      {
+       "text": "This shift raises the chance of pathogens infecting the urinary tract",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Cycling hormones change vaginal pH and mucus composition (estrogen supports lactobacilli and low pH). At points in the cycle when pH rises or mucus changes, pathogens grow more easily and can ascend into the nearby urethra."
+    },
+    {
+     "id": "q15a",
+     "num": "15a",
+     "type": "free",
+     "prompt": "Describe specifically how lysozyme in mucus contributes to innate immunity.",
+     "points": 2,
+     "topic": "g",
+     "answerSource": "key",
+     "explanation": "Lysozyme breaks the bonds between NAM and NAG in peptidoglycan.",
+     "rubric": [
+      {
+       "text": "Degrades peptidoglycan in the bacterial cell wall, killing bacteria",
+       "pts": 2
+      }
+     ],
+     "modelAnswer": "Lysozyme hydrolyzes peptidoglycan in bacterial cell walls, causing the bacteria to lyse."
+    },
+    {
+     "id": "q15b",
+     "num": "15b",
+     "type": "free",
+     "prompt": "Describe specifically how lactoferrin in mucus contributes to innate immunity.",
+     "points": 2,
+     "topic": "g",
+     "answerSource": "key",
+     "explanation": "Iron withholding (nutritional immunity) slows bacterial growth.",
+     "rubric": [
+      {
+       "text": "Binds iron, preventing pathogens from using it",
+       "pts": 2
+      }
+     ],
+     "modelAnswer": "Lactoferrin sequesters iron, which bacteria need to grow."
+    },
+    {
+     "id": "q15c",
+     "num": "15c",
+     "type": "free",
+     "prompt": "Describe specifically how lactoperoxidase in mucus contributes to innate immunity.",
+     "points": 2,
+     "topic": "g",
+     "answerSource": "key",
+     "explanation": "It uses hydrogen peroxide to oxidize thiocyanate into antimicrobial compounds.",
+     "rubric": [
+      {
+       "text": "Generates superoxides / free radicals (oxidizing agents) that kill pathogens",
+       "pts": 2
+      }
+     ],
+     "modelAnswer": "Lactoperoxidase generates reactive oxidants (such as hypothiocyanite and free radicals) that kill microbes."
+    },
+    {
+     "id": "q16",
+     "num": "16",
+     "type": "mc",
+     "prompt": "Myeloid cells are typically associated with ____ immunity.",
+     "points": 1,
+     "topic": "g",
+     "answerSource": "key",
+     "explanation": "Myeloid cells (neutrophils, monocytes/macrophages, dendritic cells, granulocytes) are the main innate immune cells; lymphoid cells make up adaptive immunity.",
+     "choices": [
+      "Innate",
+      "Active"
+     ],
+     "answer": 0
+    },
+    {
+     "id": "q17",
+     "num": "17",
+     "type": "multi",
+     "prompt": "Select all fluids that HIV CAN'T be transmitted through:",
+     "points": 2,
+     "topic": "i",
+     "answerSource": "key",
+     "explanation": "HIV is transmitted by blood, semen, vaginal fluid, rectal fluid and breast milk; tears and sweat don't contain enough virus.",
+     "choices": [
+      "Breast milk",
+      "Tears",
+      "Vaginal fluid",
+      "Semen",
+      "Sweat",
+      "Blood"
+     ],
+     "answers": [
+      1,
+      4
+     ]
+    },
+    {
+     "id": "q18",
+     "num": "18",
+     "type": "multi",
+     "prompt": "A patient in the last stage of AIDS has a CD4 count of 80 cells/mm³. Select all FUNGAL infections that they are at risk of contracting:",
+     "points": 1,
+     "topic": "i",
+     "answerSource": "key",
+     "explanation": "Candida, Coccidioides and Histoplasma are fungi; M. tuberculosis is a bacterium and Toxoplasma is a protozoan.",
+     "choices": [
+      "Mycobacterium tuberculosis",
+      "Candidiasis",
+      "Toxoplasmosis",
+      "Coccidioidomycosis",
+      "Histoplasmosis"
+     ],
+     "answers": [
+      1,
+      3,
+      4
+     ]
+    },
+    {
+     "id": "q19",
+     "num": "19",
+     "type": "short",
+     "prompt": "A patient with AIDS has this kind of lesion on their mucous membranes. What opportunistic disease does this correlate with?",
+     "points": 1,
+     "topic": "i",
+     "figures": [
+      {
+       "page": 7,
+       "imgs": [
+        "p7i1"
+       ]
+      }
+     ],
+     "answerSource": "key",
+     "explanation": "Purple vascular lesions on mucosa or skin in AIDS are Kaposi sarcoma, caused by human herpesvirus 8.",
+     "accept": [
+      "Kaposi sarcoma",
+      "Kaposi's sarcoma"
+     ]
+    },
+    {
+     "id": "q20",
+     "num": "20",
+     "type": "short",
+     "prompt": "What enzyme is responsible for HIV replication?",
+     "points": 1,
+     "topic": "i",
+     "answerSource": "key",
+     "explanation": "Reverse transcriptase copies HIV's RNA genome into DNA, which integrase inserts into the host genome.",
+     "accept": [
+      "reverse transcriptase"
+     ]
+    },
+    {
+     "id": "q21",
+     "num": "21",
+     "type": "free",
+     "prompt": "Give two biological reasons why HIV is difficult to create a vaccine for.",
+     "points": 4,
+     "topic": "i",
+     "answerSource": "key",
+     "explanation": "High variability and latency let HIV escape immune memory.",
+     "rubric": [
+      {
+       "text": "Rapid mutation (error-prone reverse transcriptase, high antigenic variation)",
+       "pts": 2
+      },
+      {
+       "text": "Latent infection: it hides inside cells / integrates into host DNA",
+       "pts": 2
+      }
+     ],
+     "modelAnswer": "HIV mutates very rapidly because reverse transcriptase is error-prone, so its envelope proteins keep changing; and it integrates into host DNA and hides in latent reservoirs where antibodies can't reach it. (It also infects and destroys the helper T cells a vaccine response needs.)"
+    },
+    {
+     "id": "q22a",
+     "num": "22a",
+     "type": "short",
+     "prompt": "The first known attempt at gene-edited babies was performed on a specific gene in the hopes of increasing the babies' resistance to HIV infection. Name the gene they attempted to edit.",
+     "points": 1,
+     "topic": "i",
+     "answerSource": "key",
+     "explanation": "He Jiankui edited CCR5 to mimic the natural CCR5-Δ32 mutation that confers HIV resistance.",
+     "accept": [
+      "CCR5"
+     ]
+    },
+    {
+     "id": "q22b",
+     "num": "22b",
+     "type": "free",
+     "prompt": "This gene (CCR5) encodes a cell receptor on helper T cells. With this information, provide a possible reason why a mutation in this gene could increase resistance to HIV infection.",
+     "points": 3,
+     "topic": "i",
+     "answerSource": "key",
+     "explanation": "Most transmitted HIV strains are R5-tropic and need CCR5 to enter cells.",
+     "rubric": [
+      {
+       "text": "A mutated receptor could prevent HIV from recognizing, docking to, or entering the target cell",
+       "pts": 3
+      }
+     ],
+     "modelAnswer": "CCR5 is a co-receptor HIV uses (with CD4) to enter helper T cells; if it is mutated or missing, the virus can't dock and fuse, so the cell resists infection."
+    },
+    {
+     "id": "q23",
+     "num": "23",
+     "type": "free",
+     "prompt": "In infants born to HIV-positive mothers, the preferred method of HIV testing is with a PCR test. Describe the advantages of a PCR test in this scenario over a Western blot or ELISA.",
+     "points": 5,
+     "topic": "i",
+     "answerSource": "key",
+     "explanation": "Antibody tests can't tell maternal from infant antibodies; nucleic acid tests detect the virus itself.",
+     "rubric": [
+      {
+       "text": "Regardless of infection status, infants carry maternal anti-HIV antibodies (IgG crosses the placenta)",
+       "pts": 3
+      },
+      {
+       "text": "So antibody tests (Western blot/ELISA) give false positives; PCR detects the virus's genetic material itself",
+       "pts": 2
+      }
+     ],
+     "modelAnswer": "Maternal anti-HIV IgG crosses the placenta, so every baby of an HIV-positive mother tests antibody-positive for months. ELISA and Western blot detect antibodies and would give false positives; PCR detects viral RNA/DNA directly."
+    },
+    {
+     "id": "q24a",
+     "num": "24a",
+     "type": "short",
+     "prompt": "What's your diagnosis?",
+     "points": 2,
+     "topic": "i",
+     "context": "A patient presents with nonpitting edema and eyes that look like the picture.",
+     "figures": [
+      {
+       "page": 8,
+       "imgs": [
+        "p8i1"
+       ]
+      }
+     ],
+     "answerSource": "key",
+     "explanation": "Bulging eyes (exophthalmos) plus nonpitting edema (pretibial myxedema) point to Graves disease, an autoimmune hyperthyroidism.",
+     "accept": [
+      "Graves disease",
+      "Graves' disease",
+      "Graves"
+     ]
+    },
+    {
+     "id": "q24b",
+     "num": "24b",
+     "type": "free",
+     "prompt": "Specifically describe why this disease causes the symptom in the picture (bulging eyes).",
+     "points": 2,
+     "topic": "i",
+     "context": "A patient presents with nonpitting edema and eyes that look like the picture.",
+     "figures": [
+      {
+       "page": 8,
+       "imgs": [
+        "p8i1"
+       ]
+      }
+     ],
+     "answerSource": "key",
+     "explanation": "Graves ophthalmopathy is caused by autoantibodies against TSH receptors on orbital tissue.",
+     "rubric": [
+      {
+       "text": "TSH receptors (antigens) are also found in tissues behind the eyes",
+       "pts": 1
+      },
+      {
+       "text": "Autoantibodies bind the tissues behind the eyes (causing inflammation and swelling). (Partial: 'immune system attacks tissues behind the eyes' earns 1)",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "TSH receptors are also expressed on orbital fibroblasts and fat behind the eyes; the autoantibodies bind them, causing inflammation and swelling that push the eyeballs forward."
+    },
+    {
+     "id": "q24c",
+     "num": "24c",
+     "type": "free",
+     "prompt": "Describe why this disease causes nonpitting edema.",
+     "points": 2,
+     "topic": "i",
+     "context": "A patient presents with nonpitting edema and eyes that look like the picture.",
+     "answerSource": "key",
+     "explanation": "The edema is from glycosaminoglycan deposition, not free fluid, so it doesn't pit.",
+     "rubric": [
+      {
+       "text": "TSH receptors are also found on adipose/fat (connective) tissue",
+       "pts": 1
+      },
+      {
+       "text": "Autoantibodies bind this tissue (causing glycosaminoglycan buildup)",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "TSH receptors are also on fibroblasts/adipose tissue of the skin (such as the shins); autoantibodies stimulate them to deposit glycosaminoglycans, which hold water and make firm, nonpitting swelling (pretibial myxedema)."
+    },
+    {
+     "id": "q24di",
+     "num": "24d (i)",
+     "type": "free",
+     "prompt": "You keep evaluating the patient. Describe the physiology behind: elevated levels of T3 and T4.",
+     "points": 2,
+     "topic": "i",
+     "context": "A patient presents with nonpitting edema and eyes that look like the picture.",
+     "answerSource": "key",
+     "explanation": "The antibodies are agonists of the TSH receptor.",
+     "rubric": [
+      {
+       "text": "Autoantibodies bind and chronically stimulate the TSH receptor, increasing T3/T4 production",
+       "pts": 2
+      }
+     ],
+     "modelAnswer": "Thyroid-stimulating immunoglobulins act like TSH on the TSH receptor, continuously stimulating the thyroid to make T3 and T4."
+    },
+    {
+     "id": "q24dii",
+     "num": "24d (ii)",
+     "type": "free",
+     "prompt": "Describe the physiology behind: goiter.",
+     "points": 2,
+     "topic": "i",
+     "context": "A patient presents with nonpitting edema and eyes that look like the picture.",
+     "answerSource": "key",
+     "explanation": "TSH-receptor signaling drives thyroid growth as well as hormone release.",
+     "rubric": [
+      {
+       "text": "Constant stimulation causes thyroid overactivity/growth (hypertrophy and hyperplasia)",
+       "pts": 2
+      }
+     ],
+     "modelAnswer": "Constant TSH-receptor stimulation by the autoantibodies makes the thyroid overactive and makes it grow, producing a diffuse goiter."
+    },
+    {
+     "id": "q24diii",
+     "num": "24d (iii)",
+     "type": "free",
+     "prompt": "Describe the physiology behind: low TSH level.",
+     "points": 1,
+     "topic": "i",
+     "context": "A patient presents with nonpitting edema and eyes that look like the picture.",
+     "answerSource": "key",
+     "explanation": "Negative feedback: thyroid hormone inhibits TRH and TSH.",
+     "rubric": [
+      {
+       "text": "High T3/T4 suppress TSH production (negative feedback on the pituitary/hypothalamus)",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "The high T3/T4 levels feed back negatively on the hypothalamus and anterior pituitary, suppressing TSH release."
+    }
+   ]
+  },
+  {
+   "title": "Digestive System",
+   "questions": [
+    {
+     "id": "q25",
+     "num": "25",
+     "type": "free",
+     "prompt": "Describe the purpose of zymogens.",
+     "points": 4,
+     "topic": "e",
+     "answerSource": "key",
+     "explanation": "Activation only in the lumen (by acid or enteropeptidase) protects the gland from autodigestion.",
+     "rubric": [
+      {
+       "text": "Provide a readily available digestive enzyme when it's needed (stored inactive, activated quickly)",
+       "pts": 2
+      },
+      {
+       "text": "Decrease the risk of digesting the body's own tissue (the cells that make them)",
+       "pts": 2
+      }
+     ],
+     "modelAnswer": "Zymogens are inactive enzyme precursors (e.g. pepsinogen, trypsinogen). They can be stored and released ready for quick activation when food arrives, and staying inactive until they reach the lumen keeps them from digesting the cells that make them."
+    },
+    {
+     "id": "q26aa",
+     "num": "26a (A)",
+     "type": "mc",
+     "prompt": "Which flavor will Person A (tip numbed) taste at the end of the trial?",
+     "points": 1,
+     "topic": "e",
+     "context": "Three people go through a taste test experiment with numbing agents injected into different parts of their tongue.\nPerson A: tip of tongue\nPerson B: back of tongue\nPerson C: sides of tongue\nYou have them all suck on plain white bread for about 10 min.",
+     "answerSource": "key",
+     "explanation": "Salivary amylase breaks bread starch into sugars, which taste sweet. The test uses the classic 'tongue map' (sweet at the tip), so only people whose tip is NOT numbed taste the sweetness. (In reality all taste qualities are detected across the tongue.)",
+     "choices": [
+      "Sweet",
+      "Sour",
+      "Umami",
+      "Bitter",
+      "Salty",
+      "None"
+     ],
+     "answer": 5
+    },
+    {
+     "id": "q26ab",
+     "num": "26a (B)",
+     "type": "mc",
+     "prompt": "Which flavor will Person B (back numbed) taste at the end of the trial?",
+     "points": 1,
+     "topic": "e",
+     "context": "Three people go through a taste test experiment with numbing agents injected into different parts of their tongue.\nPerson A: tip of tongue\nPerson B: back of tongue\nPerson C: sides of tongue\nYou have them all suck on plain white bread for about 10 min.",
+     "answerSource": "key",
+     "explanation": "Salivary amylase breaks bread starch into sugars, which taste sweet. The test uses the classic 'tongue map' (sweet at the tip), so only people whose tip is NOT numbed taste the sweetness. (In reality all taste qualities are detected across the tongue.)",
+     "choices": [
+      "Sweet",
+      "Sour",
+      "Umami",
+      "Bitter",
+      "Salty",
+      "None"
+     ],
+     "answer": 0
+    },
+    {
+     "id": "q26ac",
+     "num": "26a (C)",
+     "type": "mc",
+     "prompt": "Which flavor will Person C (sides numbed) taste at the end of the trial?",
+     "points": 1,
+     "topic": "e",
+     "context": "Three people go through a taste test experiment with numbing agents injected into different parts of their tongue.\nPerson A: tip of tongue\nPerson B: back of tongue\nPerson C: sides of tongue\nYou have them all suck on plain white bread for about 10 min.",
+     "answerSource": "key",
+     "explanation": "Salivary amylase breaks bread starch into sugars, which taste sweet. The test uses the classic 'tongue map' (sweet at the tip), so only people whose tip is NOT numbed taste the sweetness. (In reality all taste qualities are detected across the tongue.)",
+     "choices": [
+      "Sweet",
+      "Sour",
+      "Umami",
+      "Bitter",
+      "Salty",
+      "None"
+     ],
+     "answer": 0
+    },
+    {
+     "id": "q26b",
+     "num": "26b",
+     "type": "free",
+     "prompt": "Justify your answer to part a, stating any specific enzymes involved.",
+     "points": 4,
+     "topic": "e",
+     "context": "Three people go through a taste test experiment with numbing agents injected into different parts of their tongue.\nPerson A: tip of tongue\nPerson B: back of tongue\nPerson C: sides of tongue\nYou have them all suck on plain white bread for about 10 min.",
+     "answerSource": "key",
+     "explanation": "Amylase starts starch digestion in the mouth.",
+     "rubric": [
+      {
+       "text": "Saliva contains (salivary) amylase",
+       "pts": 1
+      },
+      {
+       "text": "Amylase breaks down the complex carbohydrates (starch) in white bread into sugars",
+       "pts": 1
+      },
+      {
+       "text": "Sweet flavor of sugars is detected by the tip of the tongue (per the test's tongue map)",
+       "pts": 1
+      },
+      {
+       "text": "Only people without numbing on the tip (B and C) can taste sweet",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Salivary amylase digests the starch in bread into maltose and other sugars over the 10 minutes. Sugars taste sweet, which (by the tongue map) is sensed at the tip, so B and C taste sweet while A, whose tip is numb, tastes nothing."
+    },
+    {
+     "id": "q26c",
+     "num": "26c",
+     "type": "free",
+     "prompt": "You take another volunteer, Person D. You have free rein to inject nerve-blocking agents into any other organ in the nasopharyngeal region, not including the brain. Pick all organs that will cause the volunteer to be unable to taste anything at the end of the 10-minute white bread trial. Justify your answer.",
+     "points": 3.5,
+     "topic": "e",
+     "context": "Three people go through a taste test experiment with numbing agents injected into different parts of their tongue.\nPerson A: tip of tongue\nPerson B: back of tongue\nPerson C: sides of tongue\nYou have them all suck on plain white bread for about 10 min.",
+     "answerSource": "key",
+     "explanation": "No amylase means no sugar from starch; no saliva also means nothing dissolves tastants.",
+     "rubric": [
+      {
+       "text": "Parotid glands",
+       "pts": 0.5
+      },
+      {
+       "text": "Submandibular glands",
+       "pts": 0.5
+      },
+      {
+       "text": "Sublingual glands",
+       "pts": 0.5
+      },
+      {
+       "text": "Tubarial glands",
+       "pts": 0.5
+      },
+      {
+       "text": "Von Ebner's glands",
+       "pts": 0.5
+      },
+      {
+       "text": "Justification: blocking them prevents saliva/amylase production, so the starch is not broken down into sugars",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "The salivary glands: parotid, submandibular, sublingual (plus the minor tubarial and von Ebner's glands). Blocking them stops saliva and amylase, so the starch is never broken down into sugars and there is nothing sweet to taste."
+    },
+    {
+     "id": "q26d",
+     "num": "26d",
+     "type": "free",
+     "prompt": "Say your experiment in part c was successful. You have Person D taste some Jolly Ranchers. Describe the flavor they will taste and explain why.",
+     "points": 3,
+     "topic": "e",
+     "context": "Three people go through a taste test experiment with numbing agents injected into different parts of their tongue.\nPerson A: tip of tongue\nPerson B: back of tongue\nPerson C: sides of tongue\nYou have them all suck on plain white bread for about 10 min.",
+     "answerSource": "key",
+     "explanation": "Tastants must be dissolved in saliva to stimulate taste buds.",
+     "rubric": [
+      {
+       "text": "None (they taste nothing)",
+       "pts": 1
+      },
+      {
+       "text": "Little or no saliva is produced, so there is no solvent for flavor molecules to dissolve in and reach taste receptors",
+       "pts": 2
+      }
+     ],
+     "modelAnswer": "Little or nothing: without saliva, the candy's flavor molecules can't dissolve and reach the taste receptor cells in the taste pores."
+    },
+    {
+     "id": "q27",
+     "num": "27",
+     "type": "free",
+     "prompt": "Name the two major blood vessels that supply the liver, describe the function of each, and state the percentage of hepatic blood flow each vessel is responsible for.",
+     "points": 6,
+     "topic": "d",
+     "answerSource": "key",
+     "explanation": "The liver's dual supply: most volume comes from the portal vein, but about half the oxygen comes from the hepatic artery.",
+     "rubric": [
+      {
+       "text": "Hepatic artery",
+       "pts": 1
+      },
+      {
+       "text": "Provides oxygenated blood to the liver",
+       "pts": 1
+      },
+      {
+       "text": "About 25%",
+       "pts": 1
+      },
+      {
+       "text": "Hepatic portal vein",
+       "pts": 1
+      },
+      {
+       "text": "Brings nutrient-rich blood (metabolic substrates/toxins to process) from the GI tract and spleen",
+       "pts": 1
+      },
+      {
+       "text": "About 75%",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "The hepatic (proper) artery brings oxygen-rich blood, about 25% of flow. The hepatic portal vein brings nutrient- and toxin-laden blood from the gut and spleen for processing, about 75% of flow."
+    },
+    {
+     "id": "q28a",
+     "num": "28a",
+     "type": "short",
+     "prompt": "Fill in the diagram of the esophagus found in Figure B (use Latin names when appropriate). Label A.",
+     "points": 1,
+     "topic": "d",
+     "figures": [
+      {
+       "page": 23,
+       "imgs": [
+        "p23i2"
+       ]
+      }
+     ],
+     "answerSource": "key",
+     "explanation": "The thin smooth-muscle layer at the base of the mucosa, just beneath the lamina propria.",
+     "accept": [
+      "muscularis mucosae",
+      "muscularis mucosa"
+     ]
+    },
+    {
+     "id": "q28b",
+     "num": "28b",
+     "type": "short",
+     "prompt": "Fill in the diagram of the esophagus found in Figure B (use Latin names when appropriate). Label B.",
+     "points": 1,
+     "topic": "d",
+     "figures": [
+      {
+       "page": 23,
+       "imgs": [
+        "p23i2"
+       ]
+      }
+     ],
+     "answerSource": "key",
+     "explanation": "The esophagus is lined by non-keratinized stratified squamous epithelium.",
+     "accept": [
+      "epithelium",
+      "stratified squamous epithelium",
+      "non-keratinized stratified squamous epithelium"
+     ]
+    },
+    {
+     "id": "q28c",
+     "num": "28c",
+     "type": "short",
+     "prompt": "Fill in the diagram of the esophagus found in Figure B (use Latin names when appropriate). Label C.",
+     "points": 1,
+     "topic": "d",
+     "figures": [
+      {
+       "page": 23,
+       "imgs": [
+        "p23i2"
+       ]
+      }
+     ],
+     "answerSource": "key",
+     "explanation": "The bracket spans the whole mucosa: epithelium, lamina propria and muscularis mucosae.",
+     "accept": [
+      "mucosa",
+      "tunica mucosa"
+     ]
+    },
+    {
+     "id": "q28d",
+     "num": "28d",
+     "type": "short",
+     "prompt": "Fill in the diagram of the esophagus found in Figure B (use Latin names when appropriate). Label D.",
+     "points": 1,
+     "topic": "d",
+     "figures": [
+      {
+       "page": 23,
+       "imgs": [
+        "p23i2"
+       ]
+      }
+     ],
+     "answerSource": "key",
+     "explanation": "The loose connective tissue directly under the epithelium.",
+     "accept": [
+      "lamina propria"
+     ]
+    },
+    {
+     "id": "q28e",
+     "num": "28e",
+     "type": "short",
+     "prompt": "Fill in the diagram of the esophagus found in Figure B (use Latin names when appropriate). Label E.",
+     "points": 1,
+     "topic": "d",
+     "figures": [
+      {
+       "page": 23,
+       "imgs": [
+        "p23i2"
+       ]
+      }
+     ],
+     "answerSource": "key",
+     "explanation": "Dense irregular connective tissue with esophageal glands and vessels, outside the muscularis mucosae.",
+     "accept": [
+      "submucosa",
+      "tela submucosa"
+     ]
+    },
+    {
+     "id": "q28f",
+     "num": "28f",
+     "type": "short",
+     "prompt": "Fill in the diagram of the esophagus found in Figure B (use Latin names when appropriate). Label F.",
+     "points": 1,
+     "topic": "d",
+     "figures": [
+      {
+       "page": 23,
+       "imgs": [
+        "p23i2"
+       ]
+      }
+     ],
+     "answerSource": "key",
+     "explanation": "The thick outer muscle layer (inner circular, outer longitudinal).",
+     "accept": [
+      "muscularis externa",
+      "muscularis propria",
+      "muscularis"
+     ]
+    },
+    {
+     "id": "q29a",
+     "num": "29 (A)",
+     "type": "short",
+     "prompt": "Refer to Figure C. These three histology slides are taken from three different regions of the stomach. State which region Slide A is from.",
+     "points": 1,
+     "topic": "d",
+     "figures": [
+      {
+       "page": 24,
+       "imgs": [
+        "p24i1",
+        "p24i2",
+        "p24i3"
+       ]
+      }
+     ],
+     "answerSource": "key",
+     "explanation": "Deep gastric pits and short, coiled mucous glands are typical of the pyloric region.",
+     "accept": [
+      "pylorus",
+      "pyloric region",
+      "pyloric antrum",
+      "antrum"
+     ]
+    },
+    {
+     "id": "q29b",
+     "num": "29 (B)",
+     "type": "short",
+     "prompt": "Refer to Figure C. These three histology slides are taken from three different regions of the stomach. State which region Slide B is from.",
+     "points": 1,
+     "topic": "d",
+     "figures": [
+      {
+       "page": 24,
+       "imgs": [
+        "p24i1",
+        "p24i2",
+        "p24i3"
+       ]
+      }
+     ],
+     "answerSource": "key",
+     "explanation": "Short pits and long, straight glands packed with parietal and chief cells mark the body (and fundus).",
+     "accept": [
+      "body",
+      "fundus",
+      "body/fundus",
+      "corpus"
+     ]
+    },
+    {
+     "id": "q29c",
+     "num": "29 (C)",
+     "type": "short",
+     "prompt": "Refer to Figure C. These three histology slides are taken from three different regions of the stomach. State which region Slide C is from.",
+     "points": 1,
+     "topic": "d",
+     "figures": [
+      {
+       "page": 24,
+       "imgs": [
+        "p24i1",
+        "p24i2",
+        "p24i3"
+       ]
+      }
+     ],
+     "answerSource": "key",
+     "explanation": "Shallow, coiled mucus-secreting glands near the esophageal junction are characteristic of the cardia.",
+     "accept": [
+      "cardia",
+      "cardiac region",
+      "cardiac"
+     ]
+    },
+    {
+     "id": "q30a",
+     "num": "30a",
+     "type": "short",
+     "prompt": "Describing the location of the stomach: its highest point is at the _________ rib.",
+     "points": 2,
+     "topic": "d",
+     "answerSource": "key",
+     "explanation": "The fundus rises to about the level of the left 5th rib / intercostal space, under the dome of the diaphragm.",
+     "accept": [
+      "fifth",
+      "5th",
+      "5",
+      "fifth rib",
+      "left fifth rib"
+     ]
+    },
+    {
+     "id": "q30b",
+     "num": "30b",
+     "type": "short",
+     "prompt": "A section of folded visceral peritoneum called the __________________ hangs down from the greater curvature.",
+     "points": 2,
+     "topic": "d",
+     "answerSource": "key",
+     "explanation": "The greater omentum is an apron-like double fold of peritoneum hanging from the greater curvature.",
+     "accept": [
+      "greater omentum"
+     ]
+    },
+    {
+     "id": "q30c",
+     "num": "30c",
+     "type": "short",
+     "prompt": "The top of the stomach touches this organ:",
+     "points": 2,
+     "topic": "d",
+     "answerSource": "key",
+     "explanation": "The fundus sits directly under the left dome of the diaphragm.",
+     "accept": [
+      "diaphragm",
+      "the diaphragm"
+     ]
+    },
+    {
+     "id": "q31",
+     "num": "31",
+     "type": "mc",
+     "prompt": "True/false: in a healthy person, the stomach is palpable.",
+     "points": 2,
+     "topic": "d",
+     "answerSource": "key",
+     "explanation": "The key says true: the stomach lies in the epigastric region and left upper quadrant just below the costal margin. (Many clinical texts say a normal stomach usually is not distinctly palpable, so this one is debatable.)",
+     "choices": [
+      "True",
+      "False"
+     ],
+     "answer": 0
+    },
+    {
+     "id": "q32",
+     "num": "32",
+     "type": "short",
+     "prompt": "State the one-word name for a drug, hormone, or compound that increases appetite.",
+     "points": 3,
+     "topic": "e",
+     "answerSource": "key",
+     "explanation": "Orexigenic substances (like ghrelin) stimulate appetite; anorexigenic ones suppress it.",
+     "accept": [
+      "orexigenic",
+      "orexigen",
+      "orexigenic agent"
+     ]
+    },
+    {
+     "id": "q33",
+     "num": "33",
+     "type": "short",
+     "prompt": "State the one-word name for a gastrointestinal peptide hormone released during nutrient absorption to stimulate insulin secretion.",
+     "points": 3,
+     "topic": "e",
+     "answerSource": "key",
+     "explanation": "Incretins (GLP-1 and GIP) are released by gut cells after a meal and boost insulin secretion.",
+     "accept": [
+      "incretin",
+      "incretins"
+     ]
+    },
+    {
+     "id": "q34",
+     "num": "34",
+     "type": "mc",
+     "prompt": "True/false: 40% of circulating ghrelin is unacylated.",
+     "points": 2,
+     "topic": "e",
+     "answerSource": "key",
+     "explanation": "Most circulating ghrelin (roughly 80-90%) is the unacylated form, so 40% is false.",
+     "choices": [
+      "True",
+      "False"
+     ],
+     "answer": 1
+    },
+    {
+     "id": "q35",
+     "num": "35",
+     "type": "free",
+     "prompt": "You find two unrelated animal fossils. One has high enamel content and lots of teeth with rounded cusps. The other has low enamel content with lots of incisors and cuspids. Describe the differences in diet you'd expect between the two animals.",
+     "points": 4,
+     "topic": "d",
+     "answerSource": "key",
+     "explanation": "Tooth shape reflects diet: grinding molars for plants, sharp incisors and canines for slicing.",
+     "rubric": [
+      {
+       "text": "High enamel, rounded cusps: grinding plant material (herbivore)",
+       "pts": 2
+      },
+      {
+       "text": "Low enamel, many incisors/cuspids: slicing/tearing food (meat or other material)",
+       "pts": 2
+      }
+     ],
+     "modelAnswer": "The first animal, with thick enamel and broad rounded cusps (like molars), ground tough plant material. The second, with many incisors and canines, cut and tore its food, as in a carnivore or omnivore."
+    },
+    {
+     "id": "q36",
+     "num": "36",
+     "type": "free",
+     "prompt": "Compare and contrast the roles of bile and lipase. For full credit, discuss mechanical and chemical digestion.",
+     "points": 5,
+     "topic": "e",
+     "answerSource": "key",
+     "explanation": "Emulsification by bile gives lipase more surface area to act on.",
+     "rubric": [
+      {
+       "text": "Both are involved in the breakdown/digestion of fats",
+       "pts": 1
+      },
+      {
+       "text": "Bile mechanically digests (emulsifies) fat into smaller droplets",
+       "pts": 2
+      },
+      {
+       "text": "Lipase chemically digests fat (hydrolyzes triglycerides into fatty acids and monoglycerides)",
+       "pts": 2
+      }
+     ],
+     "modelAnswer": "Both help digest fats. Bile salts emulsify fat, breaking large globules into small droplets (mechanical digestion, no bonds broken), which increases surface area. Lipase chemically breaks triglycerides into free fatty acids and monoglycerides."
+    },
+    {
+     "id": "q37a",
+     "num": "37a",
+     "type": "mc",
+     "prompt": "State whether you expect an increase or decrease in appetite (right after intense aerobic activity).",
+     "points": 1,
+     "topic": "e",
+     "context": "Intense aerobic activity causes a change in appetite.",
+     "answerSource": "key",
+     "explanation": "Intense aerobic exercise causes 'exercise-induced anorexia': ghrelin falls and PYY and GLP-1 rise, temporarily suppressing appetite.",
+     "choices": [
+      "Increase",
+      "Decrease"
+     ],
+     "answer": 1
+    },
+    {
+     "id": "q37b",
+     "num": "37b",
+     "type": "free",
+     "prompt": "Aerobic activity causes release of 4 major hormones which are likely responsible for this change in appetite. Give the full name of these hormones (no acronyms).",
+     "points": 5,
+     "topic": "e",
+     "context": "Intense aerobic activity causes a change in appetite.",
+     "answerSource": "key",
+     "explanation": "These gut, pancreatic and fat-derived hormones regulate hunger and satiety.",
+     "rubric": [
+      {
+       "text": "Ghrelin",
+       "pts": 1
+      },
+      {
+       "text": "Leptin",
+       "pts": 1
+      },
+      {
+       "text": "Peptide YY",
+       "pts": 1
+      },
+      {
+       "text": "Insulin",
+       "pts": 1
+      },
+      {
+       "text": "Glucagon-like peptide-1",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Ghrelin, leptin, peptide YY, insulin and glucagon-like peptide-1 (the key accepts any of these)."
+    },
+    {
+     "id": "q37ci",
+     "num": "37c (i)",
+     "type": "free",
+     "prompt": "From your answer in part b: state which hormones are associated with short-term appetite.",
+     "points": 3,
+     "topic": "e",
+     "context": "Intense aerobic activity causes a change in appetite.",
+     "answerSource": "key",
+     "explanation": "Gut hormones rise and fall with individual meals.",
+     "rubric": [
+      {
+       "text": "Ghrelin",
+       "pts": 1
+      },
+      {
+       "text": "Peptide YY",
+       "pts": 1
+      },
+      {
+       "text": "Glucagon-like peptide-1 (GLP-1)",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Ghrelin, peptide YY and GLP-1 (meal-to-meal signals from the gut)."
+    },
+    {
+     "id": "q37cii",
+     "num": "37c (ii)",
+     "type": "free",
+     "prompt": "State which hormones are associated with long-term appetite.",
+     "points": 3.0,
+     "topic": "e",
+     "context": "Intense aerobic activity causes a change in appetite.",
+     "answerSource": "key",
+     "explanation": "Leptin (from fat) and insulin levels are proportional to body fat.",
+     "rubric": [
+      {
+       "text": "Insulin",
+       "pts": 1.5
+      },
+      {
+       "text": "Leptin",
+       "pts": 1.5
+      }
+     ],
+     "modelAnswer": "Insulin and leptin, which signal the body's long-term energy (fat) stores to the hypothalamus."
+    },
+    {
+     "id": "q37ciii",
+     "num": "37c (iii)",
+     "type": "free",
+     "prompt": "State which hormones are commonly elevated in people with obesity.",
+     "points": 3,
+     "topic": "e",
+     "context": "Intense aerobic activity causes a change in appetite.",
+     "answerSource": "key",
+     "explanation": "More fat means more leptin; insulin resistance raises insulin.",
+     "rubric": [
+      {
+       "text": "Insulin and leptin (the long-term appetite hormones), both required",
+       "pts": 3
+      }
+     ],
+     "modelAnswer": "Insulin and leptin are both elevated in obesity (leptin resistance and insulin resistance)."
+    },
+    {
+     "id": "q37civ",
+     "num": "37c (iv)",
+     "type": "free",
+     "prompt": "State the cell type and organ that primarily secretes each hormone. If no organ is applicable, state it explicitly.",
+     "points": 7.5,
+     "topic": "e",
+     "context": "Intense aerobic activity causes a change in appetite.",
+     "answerSource": "key",
+     "explanation": "Each appetite hormone comes from a specific endocrine cell type.",
+     "rubric": [
+      {
+       "text": "Ghrelin: P/D1 (X/A-like) cells",
+       "pts": 1
+      },
+      {
+       "text": "Ghrelin: stomach",
+       "pts": 0.5
+      },
+      {
+       "text": "Peptide YY: L cells",
+       "pts": 1
+      },
+      {
+       "text": "Peptide YY: small intestine (ileum/colon)",
+       "pts": 0.5
+      },
+      {
+       "text": "GLP-1: L cells",
+       "pts": 1
+      },
+      {
+       "text": "GLP-1: small intestine",
+       "pts": 0.5
+      },
+      {
+       "text": "Insulin: beta cells",
+       "pts": 1
+      },
+      {
+       "text": "Insulin: pancreas",
+       "pts": 0.5
+      },
+      {
+       "text": "Leptin: adipocytes (fat cells)",
+       "pts": 1
+      },
+      {
+       "text": "Leptin: no organ",
+       "pts": 0.5
+      }
+     ],
+     "modelAnswer": "Ghrelin: P/D1 cells, stomach. Peptide YY: L cells, small intestine. GLP-1: L cells, small intestine. Insulin: beta cells, pancreas (islets). Leptin: adipocytes, no specific organ (adipose tissue)."
+    },
+    {
+     "id": "q37d",
+     "num": "37d",
+     "type": "multi",
+     "prompt": "Select all molecules that promote post-meal satiety:",
+     "points": 2,
+     "topic": "e",
+     "answerSource": "corrected",
+     "explanation": "Cholecystokinin and pancreatic polypeptide are released after meals and promote satiety. The official key listed lipase (i) and pancreatic polypeptide (iii); lipase is a digestive enzyme, not a satiety signal, so this looks like a typo for ii (CCK) and was corrected.",
+     "choices": [
+      "Lipase",
+      "Cholecystokinin",
+      "Pancreatic polypeptide",
+      "Fatty acid monomers",
+      "Unacylated ghrelin"
+     ],
+     "answers": [
+      1,
+      2
+     ]
+    },
+    {
+     "id": "q38a",
+     "num": "38a",
+     "type": "short",
+     "prompt": "Regarding stomach acid production: what cells are responsible for stomach acid production?",
+     "points": 1,
+     "topic": "e",
+     "answerSource": "key",
+     "explanation": "Parietal (oxyntic) cells secrete HCl via the H⁺/K⁺-ATPase.",
+     "accept": [
+      "parietal cells",
+      "oxyntic cells",
+      "parietal"
+     ]
+    },
+    {
+     "id": "q38b",
+     "num": "38b",
+     "type": "short",
+     "prompt": "The H⁺ ions that make up stomach acid are originally obtained from what molecule?",
+     "points": 1,
+     "topic": "e",
+     "answerSource": "key",
+     "explanation": "Carbonic anhydrase combines CO₂ and H₂O into carbonic acid, which dissociates into H⁺ (pumped out) and HCO₃⁻.",
+     "accept": [
+      "carbonic acid",
+      "H2CO3",
+      "H₂CO₃"
+     ]
+    },
+    {
+     "id": "q38c",
+     "num": "38c",
+     "type": "mc",
+     "prompt": "An increase in stomach acid production would lead to a(n) ____ in the pH of the venous blood leaving the stomach.",
+     "points": 1,
+     "topic": "e",
+     "answerSource": "key",
+     "explanation": "For every H⁺ secreted, a HCO₃⁻ goes into the blood, making it more alkaline.",
+     "choices": [
+      "Increase",
+      "Decrease",
+      "No change"
+     ],
+     "answer": 0
+    },
+    {
+     "id": "q38ci",
+     "num": "38c (i)",
+     "type": "short",
+     "prompt": "This change in venous blood pH (after stomach acid secretion) is due to what substance in the blood?",
+     "points": 1,
+     "topic": "e",
+     "answerSource": "key",
+     "explanation": "Bicarbonate is exchanged for Cl⁻ across the basolateral membrane of parietal cells and enters the blood.",
+     "accept": [
+      "bicarbonate",
+      "HCO3-",
+      "HCO₃⁻",
+      "bicarbonate ions"
+     ]
+    },
+    {
+     "id": "q38cii",
+     "num": "38c (ii)",
+     "type": "short",
+     "prompt": "This change in pH (after a meal) is often referred to as the \"_________ tide\".",
+     "points": 1,
+     "topic": "e",
+     "answerSource": "key",
+     "explanation": "The post-meal rise in blood and urine pH from parietal-cell bicarbonate is called the alkaline tide.",
+     "accept": [
+      "alkaline",
+      "alkaline tide"
+     ]
+    },
+    {
+     "id": "q39a",
+     "num": "39a",
+     "type": "short",
+     "prompt": "What supplement does John have to take?",
+     "points": 2,
+     "topic": "f",
+     "context": "In order to treat his stomach cancer, John receives a total gastrectomy. Although his digestive function is relatively unchanged after the procedure, John's doctor tells him that he needs to take supplements of a particular substance for the rest of his life in order to survive.",
+     "answerSource": "key",
+     "explanation": "Without a stomach, vitamin B12 can't be absorbed, so it must be given (usually by injection) for life.",
+     "accept": [
+      "vitamin B12",
+      "B12",
+      "cobalamin",
+      "cyanocobalamin"
+     ]
+    },
+    {
+     "id": "q39b",
+     "num": "39b",
+     "type": "short",
+     "prompt": "A lack of what protein is responsible for the decreased levels of the substance you mentioned in part a?",
+     "points": 2,
+     "topic": "f",
+     "context": "In order to treat his stomach cancer, John receives a total gastrectomy. Although his digestive function is relatively unchanged after the procedure, John's doctor tells him that he needs to take supplements of a particular substance for the rest of his life in order to survive.",
+     "answerSource": "key",
+     "explanation": "Intrinsic factor binds B12 so it can be absorbed in the terminal ileum.",
+     "accept": [
+      "intrinsic factor",
+      "gastric intrinsic factor"
+     ]
+    },
+    {
+     "id": "q39c",
+     "num": "39c",
+     "type": "short",
+     "prompt": "What cell normally secretes the protein from part b?",
+     "points": 1,
+     "topic": "f",
+     "context": "In order to treat his stomach cancer, John receives a total gastrectomy. Although his digestive function is relatively unchanged after the procedure, John's doctor tells him that he needs to take supplements of a particular substance for the rest of his life in order to survive.",
+     "answerSource": "key",
+     "explanation": "Parietal cells secrete both HCl and intrinsic factor.",
+     "accept": [
+      "parietal cells",
+      "parietal cell",
+      "oxyntic cells"
+     ]
+    },
+    {
+     "id": "q40a",
+     "num": "40a",
+     "type": "mc",
+     "prompt": "Gastrin ____ gastric secretions.",
+     "points": 1,
+     "topic": "e",
+     "answerSource": "key",
+     "explanation": "Gastrin stimulates parietal cells (directly and via ECL histamine) to secrete acid.",
+     "choices": [
+      "Increases",
+      "Decreases",
+      "Does not affect"
+     ],
+     "answer": 0
+    },
+    {
+     "id": "q40b",
+     "num": "40b",
+     "type": "mc",
+     "prompt": "Gastrin ____ intestinal movements.",
+     "points": 1,
+     "topic": "e",
+     "answerSource": "key",
+     "explanation": "Gastrin increases gastric and intestinal motility (gastroileal reflex).",
+     "choices": [
+      "Increases",
+      "Decreases",
+      "Does not affect"
+     ],
+     "answer": 0
+    },
+    {
+     "id": "q40c",
+     "num": "40c",
+     "type": "mc",
+     "prompt": "Gastrin ____ the ileocecal valve.",
+     "points": 1,
+     "topic": "e",
+     "answerSource": "key",
+     "explanation": "Gastrin relaxes the ileocecal valve so ileal contents can move into the cecum.",
+     "choices": [
+      "Relaxes",
+      "Contracts",
+      "Does not affect"
+     ],
+     "answer": 0
+    },
+    {
+     "id": "q40d",
+     "num": "40d",
+     "type": "short",
+     "prompt": "Gastrin is produced by what enteroendocrine cell?",
+     "points": 1,
+     "topic": "e",
+     "answerSource": "key",
+     "explanation": "G cells in the pyloric antrum (and duodenum) secrete gastrin.",
+     "accept": [
+      "G cells",
+      "G cell"
+     ]
+    },
+    {
+     "id": "q41a",
+     "num": "41a",
+     "type": "short",
+     "prompt": "Somatostatin regulates gastric secretions. What cell type is it released by?",
+     "points": 1,
+     "topic": "e",
+     "answerSource": "key",
+     "explanation": "D (delta) cells of the stomach and pancreatic islets secrete somatostatin.",
+     "accept": [
+      "D cells",
+      "D cell",
+      "delta cells"
+     ]
+    },
+    {
+     "id": "q41ai",
+     "num": "41a (i)",
+     "type": "mc",
+     "prompt": "Does somatostatin increase, decrease, or have no effect on gastric secretions?",
+     "points": 1,
+     "topic": "e",
+     "answerSource": "key",
+     "explanation": "Somatostatin is a general inhibitor of gastric secretion.",
+     "choices": [
+      "Increase",
+      "Decrease",
+      "No effect"
+     ],
+     "answer": 1
+    },
+    {
+     "id": "q41aii",
+     "num": "41a (ii)",
+     "type": "mc",
+     "prompt": "Does somatostatin increase, decrease, or have no effect on the release of gastrin?",
+     "points": 1,
+     "topic": "e",
+     "answerSource": "key",
+     "explanation": "Somatostatin inhibits G cells, reducing gastrin.",
+     "choices": [
+      "Increase",
+      "Decrease",
+      "No effect"
+     ],
+     "answer": 1
+    },
+    {
+     "id": "q41b",
+     "num": "41b",
+     "type": "short",
+     "prompt": "Enterochromaffin-like cells (ECL cells) release what substance?",
+     "points": 1,
+     "topic": "e",
+     "answerSource": "key",
+     "explanation": "ECL cells release histamine, which acts on H2 receptors of parietal cells.",
+     "accept": [
+      "histamine"
+     ]
+    },
+    {
+     "id": "q41bi",
+     "num": "41b (i)",
+     "type": "mc",
+     "prompt": "Does the ECL-cell substance increase, decrease, or have no effect on gastric secretions?",
+     "points": 1,
+     "topic": "e",
+     "answerSource": "key",
+     "explanation": "Histamine strongly stimulates acid secretion (the target of H2 blockers).",
+     "choices": [
+      "Increase",
+      "Decrease",
+      "No effect"
+     ],
+     "answer": 0
+    },
+    {
+     "id": "q41c",
+     "num": "41c",
+     "type": "short",
+     "prompt": "Foveolar cells in the stomach lining produce what substance that plays a major role in the mucosal barrier?",
+     "points": 1,
+     "topic": "e",
+     "answerSource": "key",
+     "explanation": "Surface foveolar (mucous) cells secrete mucin/mucus and bicarbonate that protect the stomach lining.",
+     "accept": [
+      "mucin",
+      "mucus",
+      "mucins"
+     ]
+    },
+    {
+     "id": "q41d",
+     "num": "41d",
+     "type": "short",
+     "prompt": "Secretin is produced by a certain type of cell in the duodenum. What cell produces secretin?",
+     "points": 1,
+     "topic": "e",
+     "answerSource": "key",
+     "explanation": "S cells in the duodenal mucosa secrete secretin in response to acid.",
+     "accept": [
+      "S cells",
+      "S cell"
+     ]
+    },
+    {
+     "id": "q41di",
+     "num": "41d (i)",
+     "type": "mc",
+     "prompt": "Does secretin increase, decrease, or have no effect on the release of gastrin?",
+     "points": 1,
+     "topic": "e",
+     "answerSource": "key",
+     "explanation": "Secretin inhibits gastrin release and gastric acid secretion.",
+     "choices": [
+      "Increase",
+      "Decrease",
+      "No effect"
+     ],
+     "answer": 1
+    },
+    {
+     "id": "q41dii",
+     "num": "41d (ii)",
+     "type": "mc",
+     "prompt": "Does secretin increase, decrease, or have no effect on bile production?",
+     "points": 1,
+     "topic": "e",
+     "answerSource": "key",
+     "explanation": "Secretin stimulates bicarbonate-rich bile secretion by bile duct cells.",
+     "choices": [
+      "Increase",
+      "Decrease",
+      "No effect"
+     ],
+     "answer": 0
+    },
+    {
+     "id": "q41diii",
+     "num": "41d (iii)",
+     "type": "mc",
+     "prompt": "Does secretin increase, decrease, or have no effect on bicarbonate secretion by the pancreas?",
+     "points": 1,
+     "topic": "e",
+     "answerSource": "key",
+     "explanation": "Secretin's main action is bicarbonate secretion by pancreatic duct cells to neutralize acid.",
+     "choices": [
+      "Increase",
+      "Decrease",
+      "No effect"
+     ],
+     "answer": 0
+    },
+    {
+     "id": "q42",
+     "num": "42",
+     "type": "short",
+     "prompt": "What hormone is responsible for stimulating the sensation of hunger?",
+     "points": 1,
+     "topic": "e",
+     "answerSource": "key",
+     "explanation": "Ghrelin from the stomach rises before meals and stimulates hunger.",
+     "accept": [
+      "ghrelin"
+     ]
+    },
+    {
+     "id": "q43",
+     "num": "43",
+     "type": "short",
+     "prompt": "What enzyme is produced by gastric glands during the infancy of some animals that functions to digest milk proteins?",
+     "points": 1,
+     "topic": "e",
+     "answerSource": "key",
+     "explanation": "Rennin (chymosin) curdles casein in milk; it is made by young ruminants.",
+     "accept": [
+      "rennin",
+      "chymosin"
+     ]
+    },
+    {
+     "id": "q44",
+     "num": "44",
+     "type": "short",
+     "prompt": "After a long day of school, you come home and smell fresh pizza. Consequently, your stomach begins secreting gastric juice. What phase of gastric secretion are you experiencing?",
+     "points": 2,
+     "topic": "e",
+     "answerSource": "key",
+     "explanation": "The cephalic phase is triggered by sight, smell, taste or thought of food via the vagus nerve.",
+     "accept": [
+      "cephalic",
+      "cephalic phase",
+      "reflex phase"
+     ]
+    },
+    {
+     "id": "q45a",
+     "num": "45a",
+     "type": "mc",
+     "prompt": "Match the small intestine mucosa cell with the substance it secretes: Goblet cells",
+     "points": 1,
+     "topic": "e",
+     "answerSource": "key",
+     "explanation": "Goblet cells secrete mucus.",
+     "choices": [
+      "Glucose-dependent insulinotropic peptide",
+      "Antimicrobial proteins",
+      "Mucus",
+      "Cholecystokinin"
+     ],
+     "answer": 2
+    },
+    {
+     "id": "q45b",
+     "num": "45b",
+     "type": "mc",
+     "prompt": "Match the small intestine mucosa cell with the substance it secretes: I cells",
+     "points": 1,
+     "topic": "e",
+     "answerSource": "key",
+     "explanation": "I cells in the duodenum secrete cholecystokinin.",
+     "choices": [
+      "Glucose-dependent insulinotropic peptide",
+      "Antimicrobial proteins",
+      "Mucus",
+      "Cholecystokinin"
+     ],
+     "answer": 3
+    },
+    {
+     "id": "q45c",
+     "num": "45c",
+     "type": "mc",
+     "prompt": "Match the small intestine mucosa cell with the substance it secretes: K cells",
+     "points": 1,
+     "topic": "e",
+     "answerSource": "key",
+     "explanation": "K cells secrete GIP (glucose-dependent insulinotropic peptide).",
+     "choices": [
+      "Glucose-dependent insulinotropic peptide",
+      "Antimicrobial proteins",
+      "Mucus",
+      "Cholecystokinin"
+     ],
+     "answer": 0
+    },
+    {
+     "id": "q45d",
+     "num": "45d",
+     "type": "mc",
+     "prompt": "Match the small intestine mucosa cell with the substance it secretes: Paneth cells",
+     "points": 1,
+     "topic": "e",
+     "answerSource": "key",
+     "explanation": "Paneth cells at the base of crypts secrete lysozyme and defensins (antimicrobial proteins).",
+     "choices": [
+      "Glucose-dependent insulinotropic peptide",
+      "Antimicrobial proteins",
+      "Mucus",
+      "Cholecystokinin"
+     ],
+     "answer": 1
+    },
+    {
+     "id": "q46a",
+     "num": "46a",
+     "type": "short",
+     "prompt": "What does MALT stand for?",
+     "points": 1,
+     "topic": "d",
+     "answerSource": "key",
+     "explanation": "MALT is lymphoid tissue scattered in mucosal linings.",
+     "accept": [
+      "mucosa-associated lymphoid tissue",
+      "mucosa associated lymphoid tissue",
+      "mucosal associated lymphoid tissue"
+     ]
+    },
+    {
+     "id": "q46b",
+     "num": "46b",
+     "type": "short",
+     "prompt": "Aggregations of MALT occurring in the mouth (throat) are known as __________________.",
+     "points": 1,
+     "topic": "d",
+     "answerSource": "key",
+     "explanation": "Tonsils are MALT aggregations around the oral cavity and pharynx.",
+     "accept": [
+      "tonsils"
+     ]
+    },
+    {
+     "id": "q46c",
+     "num": "46c",
+     "type": "short",
+     "prompt": "Aggregations of MALT occurring in the ileum are known as __________________.",
+     "points": 1,
+     "topic": "d",
+     "answerSource": "key",
+     "explanation": "Peyer's patches are lymphoid follicles in the ileum.",
+     "accept": [
+      "Peyer's patches",
+      "Peyers patches"
+     ]
+    },
+    {
+     "id": "q47a",
+     "num": "47a",
+     "type": "short",
+     "prompt": "Following segmentation in the small intestine, chyme is transported via peristalsis. What hormone produced by the duodenum is responsible for initiating this peristalsis after segmentation is mostly complete?",
+     "points": 1,
+     "topic": "e",
+     "answerSource": "key",
+     "explanation": "Motilin, released periodically between meals, starts the migrating motor complex.",
+     "accept": [
+      "motilin"
+     ]
+    },
+    {
+     "id": "q47b",
+     "num": "47b",
+     "type": "short",
+     "prompt": "In the small intestine, peristalsis begins at the duodenum, proceeds a bit further, and stops; the next wave starts further down, and eventually the wave reaches the ileocecal valve, then restarts at the duodenum. This type of peristaltic movement is known as a \"________________ complex\".",
+     "points": 1,
+     "topic": "e",
+     "answerSource": "key",
+     "explanation": "The migrating motor (motility) complex sweeps leftover material through the small intestine between meals.",
+     "accept": [
+      "migrating motor",
+      "migrating motor complex",
+      "migrating motility complex",
+      "migrating myoelectric complex",
+      "migrating motility"
+     ]
+    },
+    {
+     "id": "q48a",
+     "num": "48a",
+     "type": "short",
+     "prompt": "The longitudinal muscle layer of the large intestine is made of 3 bands of smooth muscle referred to as ____________________.",
+     "points": 1,
+     "topic": "d",
+     "answerSource": "key",
+     "explanation": "Three ribbons of longitudinal muscle, the teniae coli, run along the colon.",
+     "accept": [
+      "teniae coli",
+      "taeniae coli",
+      "tenia coli"
+     ]
+    },
+    {
+     "id": "q48b",
+     "num": "48b",
+     "type": "short",
+     "prompt": "The wrinkled \"pouches\" that seem to make up the large intestine are called __________.",
+     "points": 1,
+     "topic": "d",
+     "answerSource": "key",
+     "explanation": "The tone of the teniae coli bunches the colon into pouches called haustra.",
+     "accept": [
+      "haustra",
+      "haustrum"
+     ]
+    },
+    {
+     "id": "q49",
+     "num": "49",
+     "type": "short",
+     "prompt": "During defecation, individuals often hold their breath and contract their diaphragm to increase intra-abdominal pressure. This process is known as the \"_____________ maneuver\".",
+     "points": 3,
+     "topic": "e",
+     "answerSource": "key",
+     "explanation": "Forced expiration against a closed glottis is the Valsalva maneuver.",
+     "accept": [
+      "Valsalva",
+      "Valsalva maneuver"
+     ]
+    },
+    {
+     "id": "q50a",
+     "num": "50a",
+     "type": "short",
+     "prompt": "What is this condition known as?",
+     "points": 1,
+     "topic": "f",
+     "context": "Cornelius uses the restroom one day and notices that his stool has an abnormal white and fatty appearance.",
+     "answerSource": "key",
+     "explanation": "Steatorrhea is fatty, pale, foul-smelling stool from fat malabsorption.",
+     "accept": [
+      "steatorrhea",
+      "steatorrhoea"
+     ]
+    },
+    {
+     "id": "q50b",
+     "num": "50b",
+     "type": "short",
+     "prompt": "A lack of what digestive substance do you suspect is causing this symptom?",
+     "points": 1,
+     "topic": "f",
+     "context": "Cornelius uses the restroom one day and notices that his stool has an abnormal white and fatty appearance.",
+     "answerSource": "key",
+     "explanation": "Without bile, fats aren't emulsified and absorbed, and stool loses its brown pigment.",
+     "accept": [
+      "bile salts",
+      "bile",
+      "bile acids"
+     ]
+    },
+    {
+     "id": "q50c",
+     "num": "50c",
+     "type": "short",
+     "prompt": "The next day, Cornelius's stool returns to its normal brown color. What pigment is responsible for giving stool this color?",
+     "points": 1,
+     "topic": "f",
+     "context": "Cornelius uses the restroom one day and notices that his stool has an abnormal white and fatty appearance.",
+     "answerSource": "key",
+     "explanation": "Bilirubin in bile is converted by gut bacteria to urobilinogen and then stercobilin, which colors stool brown.",
+     "accept": [
+      "stercobilin",
+      "bilirubin"
+     ]
+    },
+    {
+     "id": "q51a",
+     "num": "51a",
+     "type": "short",
+     "prompt": "Refer to Figure D. What organ does this tissue belong to?",
+     "points": 1,
+     "topic": "d",
+     "figures": [
+      {
+       "page": 24,
+       "imgs": [
+        "p24i4"
+       ]
+      }
+     ],
+     "answerSource": "key",
+     "explanation": "Acini surrounding a paler islet is pancreatic tissue.",
+     "accept": [
+      "pancreas"
+     ]
+    },
+    {
+     "id": "q51b",
+     "num": "51b",
+     "type": "short",
+     "prompt": "The circular cell clusters indicated by the arrows labeled \"A\" are referred to as what?",
+     "points": 1,
+     "topic": "d",
+     "figures": [
+      {
+       "page": 24,
+       "imgs": [
+        "p24i4"
+       ]
+      }
+     ],
+     "answerSource": "key",
+     "explanation": "Pancreatic acini are clusters of exocrine cells with dark basal cytoplasm and pink zymogen granules.",
+     "accept": [
+      "pancreatic acini",
+      "acini",
+      "acinar cells",
+      "acinus"
+     ]
+    },
+    {
+     "id": "q51c",
+     "num": "51c",
+     "type": "short",
+     "prompt": "The cluster of cells stained in a lighter color and labeled \"B\" are called what?",
+     "points": 1,
+     "topic": "d",
+     "figures": [
+      {
+       "page": 24,
+       "imgs": [
+        "p24i4"
+       ]
+      }
+     ],
+     "answerSource": "key",
+     "explanation": "Islets of Langerhans are pale-staining endocrine clusters.",
+     "accept": [
+      "islets of Langerhans",
+      "pancreatic islets",
+      "islets",
+      "islet of Langerhans"
+     ]
+    },
+    {
+     "id": "q51d",
+     "num": "51d",
+     "type": "mc",
+     "prompt": "Which of the two (A or B in Figure D) are responsible for secreting digestive enzymes?",
+     "points": 1,
+     "topic": "d",
+     "figures": [
+      {
+       "page": 24,
+       "imgs": [
+        "p24i4"
+       ]
+      }
+     ],
+     "answerSource": "key",
+     "explanation": "Acini (A) are exocrine and secrete digestive enzymes; islets (B) secrete hormones.",
+     "choices": [
+      "A",
+      "B"
+     ],
+     "answer": 0
+    },
+    {
+     "id": "q52a",
+     "num": "52a",
+     "type": "short",
+     "prompt": "Regarding lipid absorption: what is the name of the lipid-protein complex that forms during the process of lipid absorption?",
+     "points": 1,
+     "topic": "e",
+     "answerSource": "key",
+     "explanation": "Enterocytes package triglycerides with apoproteins into chylomicrons.",
+     "accept": [
+      "chylomicron",
+      "chylomicrons"
+     ]
+    },
+    {
+     "id": "q52b",
+     "num": "52b",
+     "type": "short",
+     "prompt": "The complex from part a is absorbed by specialized lymph vessels known as __________.",
+     "points": 1,
+     "topic": "e",
+     "answerSource": "key",
+     "explanation": "Chylomicrons are too big for capillaries and enter the lacteals in villi.",
+     "accept": [
+      "lacteals",
+      "lacteal"
+     ]
+    },
+    {
+     "id": "q52c",
+     "num": "52c",
+     "type": "short",
+     "prompt": "Through what vein do these lipids first enter the circulatory system?",
+     "points": 1,
+     "topic": "e",
+     "answerSource": "key",
+     "explanation": "Lymph from the lacteals flows through the thoracic duct into the left subclavian vein.",
+     "accept": [
+      "left subclavian vein",
+      "subclavian vein",
+      "subclavian veins"
+     ]
+    },
+    {
+     "id": "q53a",
+     "num": "53a",
+     "type": "short",
+     "prompt": "Regarding metal ion absorption: what protein within duodenal mucosal cells is responsible for binding and absorbing iron?",
+     "points": 1,
+     "topic": "e",
+     "answerSource": "key",
+     "explanation": "The key's answer is ferritin, which binds and stores iron inside enterocytes; uptake across the apical membrane is by DMT1, which is also accepted.",
+     "accept": [
+      "ferritin",
+      "DMT1",
+      "mobilferrin"
+     ]
+    },
+    {
+     "id": "q53b",
+     "num": "53b",
+     "type": "short",
+     "prompt": "What substance is needed to facilitate calcium absorption in the small intestine?",
+     "points": 1,
+     "topic": "e",
+     "answerSource": "key",
+     "explanation": "Calcitriol (active vitamin D) induces calcium transport proteins like calbindin in enterocytes.",
+     "accept": [
+      "vitamin D",
+      "calcitriol",
+      "1,25-dihydroxyvitamin D"
+     ]
+    },
+    {
+     "id": "q54",
+     "num": "54",
+     "type": "short",
+     "prompt": "Ashley has abdominal pain and diarrhea after consuming dairy. She suspects lactose intolerance. To diagnose her, her doctor should test for the presence of what gas in her breath?",
+     "points": 1,
+     "topic": "f",
+     "answerSource": "key",
+     "explanation": "Undigested lactose is fermented by colon bacteria, producing hydrogen that is exhaled (hydrogen breath test).",
+     "accept": [
+      "hydrogen",
+      "H2",
+      "H₂",
+      "hydrogen gas"
+     ]
+    },
+    {
+     "id": "q55a",
+     "num": "55a",
+     "type": "short",
+     "prompt": "Fill in the table: (a) the enzyme in the mouth that targets starch/carbohydrates.",
+     "points": 1,
+     "topic": "e",
+     "context": "Digestive enzymes table:\nDigestive Enzyme | Location | Target\n(a) ? | Mouth | Starch / Carbohydrates\nTrypsin | Small Intestine | (b) ?\nSucrase | (c) ? | Sucrose\n(d) ? | Mouth | Lipids\n(e) ? | Stomach | Polypeptides",
+     "answerSource": "key",
+     "explanation": "Salivary amylase begins starch digestion.",
+     "accept": [
+      "salivary amylase",
+      "amylase",
+      "ptyalin",
+      "alpha-amylase"
+     ]
+    },
+    {
+     "id": "q55b",
+     "num": "55b",
+     "type": "short",
+     "prompt": "Fill in the table: (b) the target of trypsin.",
+     "points": 1,
+     "topic": "e",
+     "context": "Digestive enzymes table:\nDigestive Enzyme | Location | Target\n(a) ? | Mouth | Starch / Carbohydrates\nTrypsin | Small Intestine | (b) ?\nSucrase | (c) ? | Sucrose\n(d) ? | Mouth | Lipids\n(e) ? | Stomach | Polypeptides",
+     "answerSource": "key",
+     "explanation": "Trypsin is a pancreatic protease that cleaves proteins and peptides.",
+     "accept": [
+      "proteins",
+      "peptides",
+      "protein",
+      "polypeptides",
+      "protein/peptides"
+     ]
+    },
+    {
+     "id": "q55c",
+     "num": "55c",
+     "type": "short",
+     "prompt": "Fill in the table: (c) the location of sucrase.",
+     "points": 1,
+     "topic": "e",
+     "context": "Digestive enzymes table:\nDigestive Enzyme | Location | Target\n(a) ? | Mouth | Starch / Carbohydrates\nTrypsin | Small Intestine | (b) ?\nSucrase | (c) ? | Sucrose\n(d) ? | Mouth | Lipids\n(e) ? | Stomach | Polypeptides",
+     "answerSource": "key",
+     "explanation": "Sucrase is a brush-border enzyme of the small intestine.",
+     "accept": [
+      "small intestine",
+      "brush border",
+      "small intestine brush border"
+     ]
+    },
+    {
+     "id": "q55d",
+     "num": "55d",
+     "type": "short",
+     "prompt": "Fill in the table: (d) the enzyme in the mouth that targets lipids.",
+     "points": 1,
+     "topic": "e",
+     "context": "Digestive enzymes table:\nDigestive Enzyme | Location | Target\n(a) ? | Mouth | Starch / Carbohydrates\nTrypsin | Small Intestine | (b) ?\nSucrase | (c) ? | Sucrose\n(d) ? | Mouth | Lipids\n(e) ? | Stomach | Polypeptides",
+     "answerSource": "key",
+     "explanation": "Lingual lipase from von Ebner's glands starts fat digestion.",
+     "accept": [
+      "lingual lipase",
+      "lipase"
+     ]
+    },
+    {
+     "id": "q55e",
+     "num": "55e",
+     "type": "short",
+     "prompt": "Fill in the table: (e) the enzyme in the stomach that targets polypeptides.",
+     "points": 1,
+     "topic": "e",
+     "context": "Digestive enzymes table:\nDigestive Enzyme | Location | Target\n(a) ? | Mouth | Starch / Carbohydrates\nTrypsin | Small Intestine | (b) ?\nSucrase | (c) ? | Sucrose\n(d) ? | Mouth | Lipids\n(e) ? | Stomach | Polypeptides",
+     "answerSource": "key",
+     "explanation": "Pepsin, activated from pepsinogen by acid, digests proteins in the stomach.",
+     "accept": [
+      "pepsin"
+     ]
+    },
+    {
+     "id": "q56",
+     "num": "56",
+     "type": "multi",
+     "prompt": "Which of the following structures are retroperitoneal? Select all that apply.",
+     "points": 1,
+     "topic": "d",
+     "answerSource": "key",
+     "explanation": "The pancreas (except its tail) and rectum are retroperitoneal; the stomach and liver are intraperitoneal.",
+     "choices": [
+      "Stomach",
+      "Liver",
+      "Pancreas",
+      "Rectum"
+     ],
+     "answers": [
+      2,
+      3
+     ]
+    },
+    {
+     "id": "q57",
+     "num": "57",
+     "type": "short",
+     "prompt": "What nerve plexus is responsible for regulating smooth muscle contractions in the muscularis layer of the alimentary canal?",
+     "points": 1,
+     "topic": "d",
+     "answerSource": "key",
+     "explanation": "The myenteric (Auerbach's) plexus lies between the muscle layers and controls motility; the submucosal plexus controls secretion.",
+     "accept": [
+      "myenteric plexus",
+      "Auerbach's plexus",
+      "plexus of Auerbach",
+      "myenteric"
+     ]
+    },
+    {
+     "id": "q58a",
+     "num": "58a",
+     "type": "short",
+     "prompt": "What bacterium is the predominant cause of gastric ulcers?",
+     "points": 1,
+     "topic": "f",
+     "answerSource": "key",
+     "explanation": "H. pylori causes most peptic ulcers.",
+     "accept": [
+      "Helicobacter pylori",
+      "H. pylori",
+      "H pylori"
+     ]
+    },
+    {
+     "id": "q58b",
+     "num": "58b",
+     "type": "short",
+     "prompt": "What enzyme released by this bacterium allows for the production of ammonia to neutralize stomach acid?",
+     "points": 1,
+     "topic": "f",
+     "answerSource": "key",
+     "explanation": "Urease splits urea into ammonia and CO₂, buffering acid around the bacterium (the basis of the urea breath test).",
+     "accept": [
+      "urease"
+     ]
+    },
+    {
+     "id": "q58c",
+     "num": "58c",
+     "type": "short",
+     "prompt": "Chronic gastric infection of this bacterium can cause a cancer of B cells known as what?",
+     "points": 1,
+     "topic": "f",
+     "answerSource": "key",
+     "explanation": "Chronic H. pylori stimulation of gastric lymphoid tissue can lead to MALT lymphoma.",
+     "accept": [
+      "MALT lymphoma",
+      "MALToma",
+      "gastric MALT lymphoma",
+      "mucosa-associated lymphoid tissue lymphoma"
+     ]
+    },
+    {
+     "id": "q59a",
+     "num": "59a",
+     "type": "short",
+     "prompt": "Hepatocytes undergoing apoptosis can be seen on histology slides and are referred to as \"_____________ bodies\".",
+     "points": 2,
+     "topic": "f",
+     "answerSource": "key",
+     "explanation": "Councilman (acidophil) bodies are shrunken eosinophilic apoptotic hepatocytes, seen in viral hepatitis.",
+     "accept": [
+      "Councilman",
+      "Councilman bodies",
+      "acidophil",
+      "acidophil bodies"
+     ]
+    },
+    {
+     "id": "q59bi",
+     "num": "59b (I)",
+     "type": "mc",
+     "prompt": "Match the type of hepatitis with its characteristic: Hepatitis A",
+     "points": 1,
+     "topic": "f",
+     "answerSource": "key",
+     "explanation": "Hepatitis A is an acute, self-limiting infection, the least severe.",
+     "choices": [
+      "Is often chronic in nature",
+      "Typically mild, but dangerous for pregnant women",
+      "Least severe type of hepatitis",
+      "Associated with liver cancer",
+      "Can only infect in conjunction with HBV"
+     ],
+     "answer": 2
+    },
+    {
+     "id": "q59bii",
+     "num": "59b (II)",
+     "type": "mc",
+     "prompt": "Match the type of hepatitis with its characteristic: Hepatitis B",
+     "points": 1,
+     "topic": "f",
+     "answerSource": "key",
+     "explanation": "Chronic HBV is a leading cause of hepatocellular carcinoma (the key's pairing).",
+     "choices": [
+      "Is often chronic in nature",
+      "Typically mild, but dangerous for pregnant women",
+      "Least severe type of hepatitis",
+      "Associated with liver cancer",
+      "Can only infect in conjunction with HBV"
+     ],
+     "answer": 3
+    },
+    {
+     "id": "q59biii",
+     "num": "59b (III)",
+     "type": "mc",
+     "prompt": "Match the type of hepatitis with its characteristic: Hepatitis C",
+     "points": 1,
+     "topic": "f",
+     "answerSource": "key",
+     "explanation": "Most HCV infections (about 75-85%) become chronic.",
+     "choices": [
+      "Is often chronic in nature",
+      "Typically mild, but dangerous for pregnant women",
+      "Least severe type of hepatitis",
+      "Associated with liver cancer",
+      "Can only infect in conjunction with HBV"
+     ],
+     "answer": 0
+    },
+    {
+     "id": "q59biv",
+     "num": "59b (IV)",
+     "type": "mc",
+     "prompt": "Match the type of hepatitis with its characteristic: Hepatitis D",
+     "points": 1,
+     "topic": "f",
+     "answerSource": "key",
+     "explanation": "HDV is defective and needs HBV surface antigen to infect.",
+     "choices": [
+      "Is often chronic in nature",
+      "Typically mild, but dangerous for pregnant women",
+      "Least severe type of hepatitis",
+      "Associated with liver cancer",
+      "Can only infect in conjunction with HBV"
+     ],
+     "answer": 4
+    },
+    {
+     "id": "q59bv",
+     "num": "59b (V)",
+     "type": "mc",
+     "prompt": "Match the type of hepatitis with its characteristic: Hepatitis E",
+     "points": 1,
+     "topic": "f",
+     "answerSource": "key",
+     "explanation": "HEV is usually mild but has high mortality in pregnant women.",
+     "choices": [
+      "Is often chronic in nature",
+      "Typically mild, but dangerous for pregnant women",
+      "Least severe type of hepatitis",
+      "Associated with liver cancer",
+      "Can only infect in conjunction with HBV"
+     ],
+     "answer": 1
+    },
+    {
+     "id": "q60a",
+     "num": "60a",
+     "type": "short",
+     "prompt": "What is the name of Bond A?",
+     "points": 2,
+     "topic": "e",
+     "context": "The image depicts a carbohydrate and highlights two different types of bonds, labeled \"A\" (at the branch point) and \"B\" (in the straight chain). Bond B is an alpha 1,4 glycosidic linkage.",
+     "figures": [
+      {
+       "page": 15,
+       "imgs": [
+        "p15i1"
+       ]
+      }
+     ],
+     "answerSource": "key",
+     "explanation": "Branch points in amylopectin/glycogen are α-1,6 glycosidic bonds.",
+     "accept": [
+      "alpha 1,6 glycosidic linkage",
+      "α-1,6 glycosidic bond",
+      "alpha-1,6",
+      "alpha 1-6 glycosidic bond",
+      "1,6"
+     ]
+    },
+    {
+     "id": "q60bi",
+     "num": "60b (i)",
+     "type": "mc",
+     "prompt": "Does amylase target Bond A, Bond B, or neither?",
+     "points": 1,
+     "topic": "e",
+     "context": "The image depicts a carbohydrate and highlights two different types of bonds, labeled \"A\" (at the branch point) and \"B\" (in the straight chain). Bond B is an alpha 1,4 glycosidic linkage.",
+     "figures": [
+      {
+       "page": 15,
+       "imgs": [
+        "p15i1"
+       ]
+      }
+     ],
+     "answerSource": "key",
+     "explanation": "Amylase cleaves internal α-1,4 bonds but not α-1,6 branches.",
+     "choices": [
+      "Bond A",
+      "Bond B",
+      "Neither"
+     ],
+     "answer": 1
+    },
+    {
+     "id": "q60bii",
+     "num": "60b (ii)",
+     "type": "mc",
+     "prompt": "Does isomaltase target Bond A, Bond B, or neither?",
+     "points": 1,
+     "topic": "e",
+     "context": "The image depicts a carbohydrate and highlights two different types of bonds, labeled \"A\" (at the branch point) and \"B\" (in the straight chain). Bond B is an alpha 1,4 glycosidic linkage.",
+     "figures": [
+      {
+       "page": 15,
+       "imgs": [
+        "p15i1"
+       ]
+      }
+     ],
+     "answerSource": "key",
+     "explanation": "Isomaltase (α-dextrinase) cleaves the α-1,6 branch bonds of limit dextrins.",
+     "choices": [
+      "Bond A",
+      "Bond B",
+      "Neither"
+     ],
+     "answer": 0
+    },
+    {
+     "id": "q60biii",
+     "num": "60b (iii)",
+     "type": "mc",
+     "prompt": "Does maltase target Bond A, Bond B, or neither?",
+     "points": 1,
+     "topic": "e",
+     "context": "The image depicts a carbohydrate and highlights two different types of bonds, labeled \"A\" (at the branch point) and \"B\" (in the straight chain). Bond B is an alpha 1,4 glycosidic linkage.",
+     "figures": [
+      {
+       "page": 15,
+       "imgs": [
+        "p15i1"
+       ]
+      }
+     ],
+     "answerSource": "key",
+     "explanation": "Maltase splits maltose's α-1,4 bond into two glucoses.",
+     "choices": [
+      "Bond A",
+      "Bond B",
+      "Neither"
+     ],
+     "answer": 1
+    },
+    {
+     "id": "q60biv",
+     "num": "60b (iv)",
+     "type": "mc",
+     "prompt": "Does pepsin target Bond A, Bond B, or neither?",
+     "points": 1,
+     "topic": "e",
+     "context": "The image depicts a carbohydrate and highlights two different types of bonds, labeled \"A\" (at the branch point) and \"B\" (in the straight chain). Bond B is an alpha 1,4 glycosidic linkage.",
+     "figures": [
+      {
+       "page": 15,
+       "imgs": [
+        "p15i1"
+       ]
+      }
+     ],
+     "answerSource": "key",
+     "explanation": "Pepsin is a protease; it doesn't act on carbohydrates.",
+     "choices": [
+      "Bond A",
+      "Bond B",
+      "Neither"
+     ],
+     "answer": 2
+    }
+   ]
+  },
+  {
+   "title": "Respiratory System",
+   "questions": [
+    {
+     "id": "q61",
+     "num": "61",
+     "type": "short",
+     "prompt": "Refer to Figure E. Name the type of epithelium depicted in the slide.",
+     "points": 1,
+     "topic": "a",
+     "figures": [
+      {
+       "page": 24,
+       "imgs": [
+        "p24i5"
+       ]
+      }
+     ],
+     "answerSource": "key",
+     "explanation": "Nuclei at different heights in a single layer of tall cells reaching the basement membrane is pseudostratified columnar (respiratory) epithelium.",
+     "accept": [
+      "pseudostratified ciliated columnar epithelium",
+      "pseudostratified columnar epithelium",
+      "pseudostratified columnar",
+      "respiratory epithelium",
+      "ciliated epithelium"
+     ]
+    },
+    {
+     "id": "q62",
+     "num": "62",
+     "type": "multi",
+     "prompt": "Which of the following airway structures contain this type of epithelium (Figure E)? Select all that apply.",
+     "points": 2,
+     "topic": "a",
+     "figures": [
+      {
+       "page": 24,
+       "imgs": [
+        "p24i5"
+       ]
+      }
+     ],
+     "answerSource": "key",
+     "explanation": "The nasopharynx and trachea have respiratory (pseudostratified ciliated) epithelium; the oropharynx and laryngopharynx carry food and have stratified squamous epithelium.",
+     "choices": [
+      "Nasopharynx",
+      "Oropharynx",
+      "Laryngopharynx",
+      "Trachea"
+     ],
+     "answers": [
+      0,
+      3
+     ]
+    },
+    {
+     "id": "q63",
+     "num": "63",
+     "type": "free",
+     "prompt": "What is the anatomical term for the \"Adam's apple\"? Which laryngeal cartilage does this structure belong to?",
+     "points": 2,
+     "topic": "a",
+     "answerSource": "key",
+     "explanation": "The two laminae of the thyroid cartilage meet at an angle in front to form the laryngeal prominence.",
+     "rubric": [
+      {
+       "text": "Laryngeal prominence",
+       "pts": 1
+      },
+      {
+       "text": "Thyroid cartilage",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "The laryngeal prominence, part of the thyroid cartilage."
+    },
+    {
+     "id": "q64",
+     "num": "64",
+     "type": "short",
+     "prompt": "Which laryngeal cartilage forms a complete ring around the larynx?",
+     "points": 1,
+     "topic": "a",
+     "answerSource": "key",
+     "explanation": "The cricoid is the only complete cartilage ring in the airway.",
+     "accept": [
+      "cricoid cartilage",
+      "cricoid"
+     ]
+    },
+    {
+     "id": "q65a",
+     "num": "65a",
+     "type": "short",
+     "prompt": "Write an expression for the given value based on the spirogram (a single letter like \"X\" or a combination like \"X + Y - Z\"): Tidal Volume",
+     "points": 1,
+     "topic": "b",
+     "figures": [
+      {
+       "page": 16,
+       "imgs": [
+        "p16i1"
+       ]
+      }
+     ],
+     "answerSource": "key",
+     "explanation": "X is the normal breath, from end of quiet expiration to end of quiet inspiration.",
+     "accept": [
+      "X"
+     ]
+    },
+    {
+     "id": "q65b",
+     "num": "65b",
+     "type": "short",
+     "prompt": "Write an expression for the given value based on the spirogram (a single letter like \"X\" or a combination like \"X + Y - Z\"): Inspiratory Capacity",
+     "points": 1,
+     "topic": "b",
+     "figures": [
+      {
+       "page": 16,
+       "imgs": [
+        "p16i1"
+       ]
+      }
+     ],
+     "answerSource": "key",
+     "explanation": "Inspiratory capacity = tidal volume + inspiratory reserve volume = X + W.",
+     "accept": [
+      "W + X",
+      "X + W",
+      "W+X",
+      "X+W"
+     ]
+    },
+    {
+     "id": "q65c",
+     "num": "65c",
+     "type": "short",
+     "prompt": "Write an expression for the given value based on the spirogram (a single letter like \"X\" or a combination like \"X + Y - Z\"): Expiratory Reserve Volume",
+     "points": 1,
+     "topic": "b",
+     "figures": [
+      {
+       "page": 16,
+       "imgs": [
+        "p16i1"
+       ]
+      }
+     ],
+     "answerSource": "key",
+     "explanation": "Y is the extra air forced out after a normal exhalation.",
+     "accept": [
+      "Y"
+     ]
+    },
+    {
+     "id": "q65d",
+     "num": "65d",
+     "type": "short",
+     "prompt": "Write an expression for the given value based on the spirogram (a single letter like \"X\" or a combination like \"X + Y - Z\"): Functional Residual Capacity",
+     "points": 1,
+     "topic": "b",
+     "figures": [
+      {
+       "page": 16,
+       "imgs": [
+        "p16i1"
+       ]
+      }
+     ],
+     "answerSource": "key",
+     "explanation": "FRC = expiratory reserve + residual volume = Y + Z.",
+     "accept": [
+      "Y + Z",
+      "Z + Y",
+      "Y+Z",
+      "Z+Y"
+     ]
+    },
+    {
+     "id": "q65e",
+     "num": "65e",
+     "type": "short",
+     "prompt": "Write an expression for the given value based on the spirogram (a single letter like \"X\" or a combination like \"X + Y - Z\"): Vital Capacity",
+     "points": 1,
+     "topic": "b",
+     "figures": [
+      {
+       "page": 16,
+       "imgs": [
+        "p16i1"
+       ]
+      }
+     ],
+     "answerSource": "key",
+     "explanation": "Vital capacity = IRV + TV + ERV = W + X + Y (everything except residual volume Z).",
+     "accept": [
+      "W + X + Y",
+      "W+X+Y",
+      "X + W + Y",
+      "Y + X + W"
+     ]
+    },
+    {
+     "id": "q66",
+     "num": "66",
+     "type": "short",
+     "prompt": "What is the name for the type of graph shown in question 65?",
+     "points": 1,
+     "topic": "b",
+     "figures": [
+      {
+       "page": 16,
+       "imgs": [
+        "p16i1"
+       ]
+      }
+     ],
+     "answerSource": "key",
+     "explanation": "A plot of lung volume over time from a spirometer is a spirogram.",
+     "accept": [
+      "spirogram",
+      "spirometry tracing",
+      "spirograph"
+     ]
+    },
+    {
+     "id": "q67",
+     "num": "67",
+     "type": "short",
+     "prompt": "Ross has had some issues with his breathing after falling on the back of his head. He is able to breathe well at rest, but has trouble with forced breathing during exercise. What part of the primary respiratory center is most likely affected?",
+     "points": 1,
+     "topic": "b",
+     "answerSource": "key",
+     "explanation": "In the medulla, the dorsal respiratory group drives quiet inspiration, while the ventral respiratory group is recruited for forced inspiration and expiration.",
+     "accept": [
+      "ventral respiratory group",
+      "VRG",
+      "ventral respiratory group (VRG)"
+     ]
+    },
+    {
+     "id": "q68a",
+     "num": "68a",
+     "type": "mc",
+     "prompt": "Would lactic acid accumulation lead to an increase, decrease, or no change in respiratory rate?",
+     "points": 1,
+     "topic": "b",
+     "answerSource": "key",
+     "explanation": "Acid (H⁺) stimulates peripheral chemoreceptors to increase ventilation and blow off CO₂.",
+     "choices": [
+      "Increase",
+      "Decrease",
+      "No change"
+     ],
+     "answer": 0
+    },
+    {
+     "id": "q68b",
+     "num": "68b",
+     "type": "mc",
+     "prompt": "Would an increase in temperature lead to an increase, decrease, or no change in respiratory rate?",
+     "points": 1,
+     "topic": "b",
+     "answerSource": "key",
+     "explanation": "Higher body temperature increases metabolism and stimulates breathing.",
+     "choices": [
+      "Increase",
+      "Decrease",
+      "No change"
+     ],
+     "answer": 0
+    },
+    {
+     "id": "q68c",
+     "num": "68c",
+     "type": "mc",
+     "prompt": "Would an increase in blood pH lead to an increase, decrease, or no change in respiratory rate?",
+     "points": 1,
+     "topic": "b",
+     "answerSource": "key",
+     "explanation": "Alkalosis reduces chemoreceptor drive, so breathing slows to retain CO₂.",
+     "choices": [
+      "Increase",
+      "Decrease",
+      "No change"
+     ],
+     "answer": 1
+    },
+    {
+     "id": "q69",
+     "num": "69",
+     "type": "short",
+     "prompt": "When an oxygen molecule binds to one of the heme groups in hemoglobin, the remaining heme groups are able to bind oxygen more easily. This phenomenon is known as ______________.",
+     "points": 1,
+     "topic": "b",
+     "answerSource": "key",
+     "explanation": "Cooperative binding gives the oxygen-hemoglobin curve its sigmoid shape.",
+     "accept": [
+      "cooperativity",
+      "cooperative binding",
+      "positive cooperativity"
+     ]
+    },
+    {
+     "id": "q70",
+     "num": "70",
+     "type": "numeric",
+     "prompt": "Using the oxygen-hemoglobin dissociation curve, suppose the partial pressure of oxygen in the capillaries is 100 mmHg and the surrounding tissue has an oxygen partial pressure of 40 mmHg. About what volume of oxygen will be released into the tissues (per 100 mL of blood)?",
+     "points": 1,
+     "topic": "b",
+     "figures": [
+      {
+       "page": 17,
+       "imgs": [
+        "p17i1"
+       ]
+      }
+     ],
+     "answerSource": "key",
+     "explanation": "At 100 mmHg blood carries about 20 mL O₂/100 mL; at 40 mmHg about 15 mL. About 5 mL is released (the key accepts 5-7).",
+     "value": 6,
+     "tol": 1,
+     "unit": "mL O₂/100 mL blood"
+    },
+    {
+     "id": "q71a",
+     "num": "71a",
+     "type": "mc",
+     "prompt": "Would a decrease in temperature shift the oxygen-hemoglobin dissociation curve to the left or right?",
+     "points": 1,
+     "topic": "b",
+     "figures": [
+      {
+       "page": 17,
+       "imgs": [
+        "p17i1"
+       ]
+      }
+     ],
+     "answerSource": "key",
+     "explanation": "Cooler temperature raises hemoglobin's O₂ affinity: left shift.",
+     "choices": [
+      "Left",
+      "Right"
+     ],
+     "answer": 0
+    },
+    {
+     "id": "q71b",
+     "num": "71b",
+     "type": "mc",
+     "prompt": "Would an increase in the concentration of 2,3-BPG shift the curve to the left or right?",
+     "points": 1,
+     "topic": "b",
+     "figures": [
+      {
+       "page": 17,
+       "imgs": [
+        "p17i1"
+       ]
+      }
+     ],
+     "answerSource": "key",
+     "explanation": "2,3-BPG stabilizes deoxyhemoglobin, lowering affinity: right shift.",
+     "choices": [
+      "Left",
+      "Right"
+     ],
+     "answer": 1
+    },
+    {
+     "id": "q71c",
+     "num": "71c",
+     "type": "mc",
+     "prompt": "Would an increase in pH shift the curve to the left or right?",
+     "points": 1,
+     "topic": "b",
+     "figures": [
+      {
+       "page": 17,
+       "imgs": [
+        "p17i1"
+       ]
+      }
+     ],
+     "answerSource": "key",
+     "explanation": "Higher pH (less H⁺) increases affinity: left shift.",
+     "choices": [
+      "Left",
+      "Right"
+     ],
+     "answer": 0
+    },
+    {
+     "id": "q72",
+     "num": "72",
+     "type": "short",
+     "prompt": "The shift caused by pH changes (as in 71c) is known as the \"___________ effect\".",
+     "points": 2,
+     "topic": "b",
+     "answerSource": "key",
+     "explanation": "The Bohr effect is the change in hemoglobin's O₂ affinity with pH/CO₂.",
+     "accept": [
+      "Bohr",
+      "Bohr effect"
+     ]
+    },
+    {
+     "id": "q73a",
+     "num": "73a",
+     "type": "short",
+     "prompt": "Fetal hemoglobin has a slightly different structure from adult hemoglobin. While both adult and fetal hemoglobin have two ______ subunits, fetal hemoglobin also has two _______ subunits as opposed to the two ________ subunits in adult hemoglobin. (Give the three answers in order.)",
+     "points": 3,
+     "topic": "b",
+     "answerSource": "key",
+     "explanation": "HbF is α₂γ₂; adult HbA is α₂β₂.",
+     "accept": [
+      "alpha, gamma, beta",
+      "α, γ, β",
+      "alpha gamma beta"
+     ]
+    },
+    {
+     "id": "q73b",
+     "num": "73b",
+     "type": "mc",
+     "prompt": "Would the oxygen dissociation curve for fetal hemoglobin be located to the left or right of the curve for adult hemoglobin?",
+     "points": 1,
+     "topic": "b",
+     "answerSource": "key",
+     "explanation": "HbF binds 2,3-BPG poorly, so it has higher O₂ affinity (left shift) and can take O₂ from maternal blood.",
+     "choices": [
+      "Left",
+      "Right"
+     ],
+     "answer": 0
+    },
+    {
+     "id": "q73c",
+     "num": "73c",
+     "type": "free",
+     "prompt": "Explain why individuals with sickle cell anemia don't begin experiencing symptoms until later (after the newborn period).",
+     "points": 3,
+     "topic": "c",
+     "answerSource": "key",
+     "explanation": "The switch from γ to β globin after birth unmasks the β-globin mutation. (The test says 'later in adulthood', but symptoms usually start in infancy.)",
+     "rubric": [
+      {
+       "text": "Sickle cell anemia is caused by a mutation in the beta subunit of hemoglobin, and fetal hemoglobin (which predominates early) has no beta subunits (uses gamma instead)",
+       "pts": 3
+      }
+     ],
+     "modelAnswer": "The sickle mutation is in the β-globin gene. Fetal hemoglobin uses γ chains instead of β, so while HbF predominates (before birth and the first months), the defective HbS isn't made in large amounts; symptoms appear as HbF is replaced by HbS, usually after about 6 months."
+    },
+    {
+     "id": "q74a",
+     "num": "74a",
+     "type": "mc",
+     "prompt": "Match the type of ventilation with the muscles it is most closely associated with: Quiet inspiration",
+     "points": 1,
+     "topic": "b",
+     "answerSource": "key",
+     "explanation": "Quiet inspiration uses the diaphragm and external intercostals.",
+     "choices": [
+      "No muscles involved",
+      "Obliques, transversus abdominis, rectus abdominis",
+      "Sternocleidomastoid, scalenes, trapezius",
+      "External intercostals, diaphragm"
+     ],
+     "answer": 3
+    },
+    {
+     "id": "q74b",
+     "num": "74b",
+     "type": "mc",
+     "prompt": "Match the type of ventilation with the muscles it is most closely associated with: Forced inspiration",
+     "points": 1,
+     "topic": "b",
+     "answerSource": "key",
+     "explanation": "Forced inspiration adds accessory muscles: sternocleidomastoid, scalenes, trapezius (and pectoralis minor).",
+     "choices": [
+      "No muscles involved",
+      "Obliques, transversus abdominis, rectus abdominis",
+      "Sternocleidomastoid, scalenes, trapezius",
+      "External intercostals, diaphragm"
+     ],
+     "answer": 2
+    },
+    {
+     "id": "q74c",
+     "num": "74c",
+     "type": "mc",
+     "prompt": "Match the type of ventilation with the muscles it is most closely associated with: Quiet expiration",
+     "points": 1,
+     "topic": "b",
+     "answerSource": "key",
+     "explanation": "Quiet expiration is passive elastic recoil.",
+     "choices": [
+      "No muscles involved",
+      "Obliques, transversus abdominis, rectus abdominis",
+      "Sternocleidomastoid, scalenes, trapezius",
+      "External intercostals, diaphragm"
+     ],
+     "answer": 0
+    },
+    {
+     "id": "q74d",
+     "num": "74d",
+     "type": "mc",
+     "prompt": "Match the type of ventilation with the muscles it is most closely associated with: Forced expiration",
+     "points": 1,
+     "topic": "b",
+     "answerSource": "key",
+     "explanation": "Forced expiration uses abdominal muscles (and internal intercostals).",
+     "choices": [
+      "No muscles involved",
+      "Obliques, transversus abdominis, rectus abdominis",
+      "Sternocleidomastoid, scalenes, trapezius",
+      "External intercostals, diaphragm"
+     ],
+     "answer": 1
+    },
+    {
+     "id": "q75ai",
+     "num": "75a (i)",
+     "type": "numeric",
+     "prompt": "Calculate the FEV1/FVC ratio (round each value to the nearest half-liter before dividing; give a percentage) for the blue curve.",
+     "points": 2,
+     "topic": "c",
+     "context": "Refer to Figure F. Three patients were given a pulmonary function test: each inhaled as deeply as possible, then exhaled as quickly as possible. The volume exhaled vs. time is plotted, with each colored curve representing one patient.",
+     "figures": [
+      {
+       "page": 25,
+       "imgs": [
+        "p25i1"
+       ]
+      }
+     ],
+     "answerSource": "key",
+     "explanation": "FEV1 ≈ 4 L, FVC ≈ 5 L: 4/5 = 80%.",
+     "value": 80,
+     "tol": 1,
+     "unit": "%"
+    },
+    {
+     "id": "q75aii",
+     "num": "75a (ii)",
+     "type": "numeric",
+     "prompt": "Calculate the FEV1/FVC ratio (round each value to the nearest half-liter before dividing; give a percentage) for the green curve.",
+     "points": 2,
+     "topic": "c",
+     "context": "Refer to Figure F. Three patients were given a pulmonary function test: each inhaled as deeply as possible, then exhaled as quickly as possible. The volume exhaled vs. time is plotted, with each colored curve representing one patient.",
+     "figures": [
+      {
+       "page": 25,
+       "imgs": [
+        "p25i1"
+       ]
+      }
+     ],
+     "answerSource": "key",
+     "explanation": "FEV1 ≈ 2 L, FVC ≈ 4 L: 2/4 = 50%.",
+     "value": 50,
+     "tol": 1,
+     "unit": "%"
+    },
+    {
+     "id": "q75aiii",
+     "num": "75a (iii)",
+     "type": "numeric",
+     "prompt": "Calculate the FEV1/FVC ratio (round each value to the nearest half-liter before dividing; give a percentage) for the red curve.",
+     "points": 2,
+     "topic": "c",
+     "context": "Refer to Figure F. Three patients were given a pulmonary function test: each inhaled as deeply as possible, then exhaled as quickly as possible. The volume exhaled vs. time is plotted, with each colored curve representing one patient.",
+     "figures": [
+      {
+       "page": 25,
+       "imgs": [
+        "p25i1"
+       ]
+      }
+     ],
+     "answerSource": "key",
+     "explanation": "FEV1 ≈ 2 L, FVC ≈ 2.5 L: 2/2.5 = 80%.",
+     "value": 80,
+     "tol": 1,
+     "unit": "%"
+    },
+    {
+     "id": "q75b",
+     "num": "75b",
+     "type": "mc",
+     "prompt": "Which colored curve represents a restrictive lung disorder?",
+     "points": 1,
+     "topic": "c",
+     "context": "Refer to Figure F. Three patients were given a pulmonary function test: each inhaled as deeply as possible, then exhaled as quickly as possible. The volume exhaled vs. time is plotted, with each colored curve representing one patient.",
+     "figures": [
+      {
+       "page": 25,
+       "imgs": [
+        "p25i1"
+       ]
+      }
+     ],
+     "answerSource": "key",
+     "explanation": "Red: small FVC (2.5 L) with a normal ratio (80%) means the lungs can't fill, i.e. restriction.",
+     "choices": [
+      "Blue",
+      "Green",
+      "Red"
+     ],
+     "answer": 2
+    },
+    {
+     "id": "q75c",
+     "num": "75c",
+     "type": "mc",
+     "prompt": "Which colored curve represents an obstructive lung disorder?",
+     "points": 1,
+     "topic": "c",
+     "context": "Refer to Figure F. Three patients were given a pulmonary function test: each inhaled as deeply as possible, then exhaled as quickly as possible. The volume exhaled vs. time is plotted, with each colored curve representing one patient.",
+     "figures": [
+      {
+       "page": 25,
+       "imgs": [
+        "p25i1"
+       ]
+      }
+     ],
+     "answerSource": "key",
+     "explanation": "Green: FEV1/FVC is 50%, well below ~70%, meaning air leaves slowly, i.e. obstruction.",
+     "choices": [
+      "Blue",
+      "Green",
+      "Red"
+     ],
+     "answer": 1
+    },
+    {
+     "id": "q75d",
+     "num": "75d",
+     "type": "mc",
+     "prompt": "Which colored curve represents healthy respiratory capacity?",
+     "points": 1,
+     "topic": "c",
+     "context": "Refer to Figure F. Three patients were given a pulmonary function test: each inhaled as deeply as possible, then exhaled as quickly as possible. The volume exhaled vs. time is plotted, with each colored curve representing one patient.",
+     "figures": [
+      {
+       "page": 25,
+       "imgs": [
+        "p25i1"
+       ]
+      }
+     ],
+     "answerSource": "key",
+     "explanation": "Blue: large FVC (5 L) and a normal ratio (80%).",
+     "choices": [
+      "Blue",
+      "Green",
+      "Red"
+     ],
+     "answer": 0
+    },
+    {
+     "id": "q75ei",
+     "num": "75e (i)",
+     "type": "mc",
+     "prompt": "Which curve most closely corresponds to asthma?",
+     "points": 1,
+     "topic": "c",
+     "context": "Refer to Figure F. Three patients were given a pulmonary function test: each inhaled as deeply as possible, then exhaled as quickly as possible. The volume exhaled vs. time is plotted, with each colored curve representing one patient.",
+     "figures": [
+      {
+       "page": 25,
+       "imgs": [
+        "p25i1"
+       ]
+      }
+     ],
+     "answerSource": "key",
+     "explanation": "Asthma is obstructive (green).",
+     "choices": [
+      "Blue",
+      "Green",
+      "Red"
+     ],
+     "answer": 1
+    },
+    {
+     "id": "q75eii",
+     "num": "75e (ii)",
+     "type": "mc",
+     "prompt": "Which curve most closely corresponds to COPD?",
+     "points": 1,
+     "topic": "c",
+     "context": "Refer to Figure F. Three patients were given a pulmonary function test: each inhaled as deeply as possible, then exhaled as quickly as possible. The volume exhaled vs. time is plotted, with each colored curve representing one patient.",
+     "figures": [
+      {
+       "page": 25,
+       "imgs": [
+        "p25i1"
+       ]
+      }
+     ],
+     "answerSource": "key",
+     "explanation": "COPD is obstructive (green).",
+     "choices": [
+      "Blue",
+      "Green",
+      "Red"
+     ],
+     "answer": 1
+    },
+    {
+     "id": "q75eiii",
+     "num": "75e (iii)",
+     "type": "mc",
+     "prompt": "Which curve most closely corresponds to pulmonary fibrosis?",
+     "points": 1,
+     "topic": "c",
+     "context": "Refer to Figure F. Three patients were given a pulmonary function test: each inhaled as deeply as possible, then exhaled as quickly as possible. The volume exhaled vs. time is plotted, with each colored curve representing one patient.",
+     "figures": [
+      {
+       "page": 25,
+       "imgs": [
+        "p25i1"
+       ]
+      }
+     ],
+     "answerSource": "key",
+     "explanation": "Pulmonary fibrosis stiffens the lungs: restrictive (red).",
+     "choices": [
+      "Blue",
+      "Green",
+      "Red"
+     ],
+     "answer": 2
+    },
+    {
+     "id": "q76a",
+     "num": "76a",
+     "type": "free",
+     "prompt": "Carbon dioxide is transported in the blood through several mechanisms. Name the three main mechanisms of CO₂ transport from least significant to most significant.",
+     "points": 3,
+     "topic": "b",
+     "answerSource": "key",
+     "explanation": "Most CO₂ travels as HCO₃⁻ made in red blood cells.",
+     "rubric": [
+      {
+       "text": "1st (least): dissolved CO₂ in plasma",
+       "pts": 1
+      },
+      {
+       "text": "2nd: bound to hemoglobin as carbaminohemoglobin",
+       "pts": 1
+      },
+      {
+       "text": "3rd (most): as bicarbonate (via carbonic acid)",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Dissolved in plasma (~7-10%), carbaminohemoglobin (~20-23%), bicarbonate ions (~70%)."
+    },
+    {
+     "id": "q76b",
+     "num": "76b",
+     "type": "short",
+     "prompt": "What enzyme catalyzes the reaction between water and carbon dioxide in the most significant CO₂ transport mechanism?",
+     "points": 1,
+     "topic": "b",
+     "answerSource": "key",
+     "explanation": "Carbonic anhydrase in RBCs rapidly forms carbonic acid from CO₂ and H₂O.",
+     "accept": [
+      "carbonic anhydrase"
+     ]
+    },
+    {
+     "id": "q76c",
+     "num": "76c",
+     "type": "short",
+     "prompt": "To balance charge, what ion enters erythrocytes when bicarbonate ions diffuse out of the RBCs?",
+     "points": 1,
+     "topic": "b",
+     "answerSource": "key",
+     "explanation": "The chloride shift: Cl⁻ moves in as HCO₃⁻ moves out through band 3.",
+     "accept": [
+      "chloride",
+      "Cl-",
+      "Cl⁻",
+      "chloride ion"
+     ]
+    },
+    {
+     "id": "q76d",
+     "num": "76d",
+     "type": "short",
+     "prompt": "Carbon dioxide is able to bind to hemoglobin more easily when it is not oxygenated. This phenomenon is referred to as the __________________ effect.",
+     "points": 1,
+     "topic": "b",
+     "answerSource": "key",
+     "explanation": "The Haldane effect: deoxygenated hemoglobin carries more CO₂.",
+     "accept": [
+      "Haldane",
+      "Haldane effect"
+     ]
+    },
+    {
+     "id": "q77a",
+     "num": "77a",
+     "type": "short",
+     "prompt": "At high altitudes, the partial pressure of oxygen is greatly reduced. During acclimatization, what hormone is released by the kidneys?",
+     "points": 1,
+     "topic": "b",
+     "answerSource": "key",
+     "explanation": "Hypoxia triggers renal EPO release, increasing red blood cell production.",
+     "accept": [
+      "erythropoietin",
+      "EPO"
+     ]
+    },
+    {
+     "id": "q77b",
+     "num": "77b",
+     "type": "short",
+     "prompt": "What substance is secreted in greater amounts by RBCs in order to increase oxygen dissociation at high altitudes?",
+     "points": 1,
+     "topic": "b",
+     "answerSource": "key",
+     "explanation": "More 2,3-BPG shifts the curve right so more O₂ unloads in tissues.",
+     "accept": [
+      "2,3-BPG",
+      "2,3-bisphosphoglycerate",
+      "2,3-DPG",
+      "2,3-diphosphoglycerate"
+     ]
+    },
+    {
+     "id": "q77c",
+     "num": "77c",
+     "type": "short",
+     "prompt": "Peripheral chemoreceptors such as the carotid and aortic bodies monitor gas levels in the blood. What is the main gas that these receptors monitor?",
+     "points": 1,
+     "topic": "b",
+     "answerSource": "key",
+     "explanation": "Peripheral chemoreceptors are the only sensors of arterial PO₂ (they also respond to CO₂/H⁺, which central chemoreceptors mainly monitor).",
+     "accept": [
+      "oxygen",
+      "O2",
+      "O₂"
+     ]
+    },
+    {
+     "id": "q77ci",
+     "num": "77c (i)",
+     "type": "mc",
+     "prompt": "Suppose this gas (O₂) has a partial pressure of 50 mmHg in the blood. In response, the peripheral chemoreceptors would promote a(n) ____ in alveolar ventilation.",
+     "points": 1,
+     "topic": "b",
+     "answerSource": "key",
+     "explanation": "PO₂ below about 60 mmHg strongly stimulates the carotid bodies, increasing ventilation.",
+     "choices": [
+      "Increase",
+      "Decrease",
+      "No change"
+     ],
+     "answer": 0
+    },
+    {
+     "id": "q77di",
+     "num": "77d (i)",
+     "type": "mc",
+     "prompt": "To adjust to low oxygen at high altitude, Caroline begins breathing very fast. What do you expect to happen to the pH of her blood?",
+     "points": 1,
+     "topic": "b",
+     "answerSource": "key",
+     "explanation": "Hyperventilation blows off CO₂, raising blood pH.",
+     "choices": [
+      "Too low",
+      "Too high",
+      "Normal"
+     ],
+     "answer": 1
+    },
+    {
+     "id": "q77dii",
+     "num": "77d (ii)",
+     "type": "short",
+     "prompt": "This acid-base imbalance (from Caroline's fast breathing) is referred to as \"acute ______________________\".",
+     "points": 2,
+     "topic": "b",
+     "answerSource": "key",
+     "explanation": "Low CO₂ from hyperventilation causes respiratory alkalosis.",
+     "accept": [
+      "respiratory alkalosis"
+     ]
+    },
+    {
+     "id": "q77e",
+     "num": "77e",
+     "type": "short",
+     "prompt": "The image shows an anatomical finding in natives of very high altitude areas (like the Himalayas). This phenomenon is known as \"_____________ chest\".",
+     "points": 1,
+     "topic": "a",
+     "figures": [
+      {
+       "page": 20,
+       "imgs": [
+        "p20i1"
+       ]
+      }
+     ],
+     "answerSource": "key",
+     "explanation": "High-altitude natives develop an enlarged, barrel-shaped chest with greater lung volumes.",
+     "accept": [
+      "barrel",
+      "barrel chest"
+     ]
+    },
+    {
+     "id": "q78a",
+     "num": "78a",
+     "type": "short",
+     "prompt": "Refer to Figure G. The slide depicts a magnified image of what respiratory structure?",
+     "points": 1,
+     "topic": "a",
+     "figures": [
+      {
+       "page": 25,
+       "imgs": [
+        "p25i2"
+       ]
+      }
+     ],
+     "answerSource": "key",
+     "explanation": "Thin-walled air sacs in a lacy network are alveoli.",
+     "accept": [
+      "alveoli",
+      "alveolus",
+      "lung alveoli"
+     ]
+    },
+    {
+     "id": "q78b",
+     "num": "78b",
+     "type": "short",
+     "prompt": "What cell type is labeled \"B\" in Figure G?",
+     "points": 1,
+     "topic": "a",
+     "figures": [
+      {
+       "page": 25,
+       "imgs": [
+        "p25i2"
+       ]
+      }
+     ],
+     "answerSource": "key",
+     "explanation": "Type II pneumocytes are cuboidal cells with round nuclei, often at alveolar corners.",
+     "accept": [
+      "type II pneumocyte",
+      "type II alveolar cell",
+      "type 2 pneumocyte",
+      "great alveolar cell",
+      "septal cell"
+     ]
+    },
+    {
+     "id": "q78c",
+     "num": "78c",
+     "type": "short",
+     "prompt": "What cell type is labeled \"C\" in Figure G?",
+     "points": 1,
+     "topic": "a",
+     "figures": [
+      {
+       "page": 25,
+       "imgs": [
+        "p25i2"
+       ]
+      }
+     ],
+     "answerSource": "key",
+     "explanation": "Type I pneumocytes are very thin, flat cells that line most of the alveolar surface for gas exchange.",
+     "accept": [
+      "type I pneumocyte",
+      "type I alveolar cell",
+      "type 1 pneumocyte",
+      "squamous alveolar cell"
+     ]
+    },
+    {
+     "id": "q78d",
+     "num": "78d",
+     "type": "short",
+     "prompt": "What substance is secreted by the cell labeled B?",
+     "points": 1,
+     "topic": "a",
+     "figures": [
+      {
+       "page": 25,
+       "imgs": [
+        "p25i2"
+       ]
+      }
+     ],
+     "answerSource": "key",
+     "explanation": "Type II cells secrete surfactant to lower surface tension.",
+     "accept": [
+      "surfactant",
+      "pulmonary surfactant"
+     ]
+    },
+    {
+     "id": "q78di",
+     "num": "78d (i)",
+     "type": "short",
+     "prompt": "Surfactant is stored in organelles called \"_____________ bodies\".",
+     "points": 1,
+     "topic": "a",
+     "answerSource": "key",
+     "explanation": "Surfactant is stored in lamellar bodies before exocytosis.",
+     "accept": [
+      "lamellar",
+      "lamellar bodies"
+     ]
+    },
+    {
+     "id": "q79a",
+     "num": "79a",
+     "type": "short",
+     "prompt": "What disorder does Jeff have?",
+     "points": 1,
+     "topic": "c",
+     "context": "Charlotte is ecstatic at the birth of her son, Jeff. However, during his infancy, she notices that when she kisses him, she gets an abnormal salty taste. His stool is also fatty in appearance. Later in childhood, Jeff develops pneumonia, chronic lung inflammation, and other respiratory symptoms.",
+     "answerSource": "key",
+     "explanation": "Salty skin, fatty stools and recurrent lung infections are classic cystic fibrosis.",
+     "accept": [
+      "cystic fibrosis",
+      "CF"
+     ]
+    },
+    {
+     "id": "q79b",
+     "num": "79b",
+     "type": "short",
+     "prompt": "This disorder involves a mutation of what gene?",
+     "points": 1,
+     "topic": "c",
+     "context": "Charlotte is ecstatic at the birth of her son, Jeff. However, during his infancy, she notices that when she kisses him, she gets an abnormal salty taste. His stool is also fatty in appearance. Later in childhood, Jeff develops pneumonia, chronic lung inflammation, and other respiratory symptoms.",
+     "answerSource": "key",
+     "explanation": "CFTR encodes a chloride channel.",
+     "accept": [
+      "CFTR",
+      "cystic fibrosis transmembrane conductance regulator"
+     ]
+    },
+    {
+     "id": "q79c",
+     "num": "79c",
+     "type": "short",
+     "prompt": "What substance is causing Jeff to taste salty?",
+     "points": 1,
+     "topic": "c",
+     "context": "Charlotte is ecstatic at the birth of her son, Jeff. However, during his infancy, she notices that when she kisses him, she gets an abnormal salty taste. His stool is also fatty in appearance. Later in childhood, Jeff develops pneumonia, chronic lung inflammation, and other respiratory symptoms.",
+     "answerSource": "key",
+     "explanation": "Defective CFTR can't reabsorb chloride (and sodium) from sweat, so sweat is very salty.",
+     "accept": [
+      "chloride ions",
+      "chloride",
+      "Cl-",
+      "sodium chloride",
+      "salt",
+      "NaCl"
+     ]
+    },
+    {
+     "id": "q79d",
+     "num": "79d",
+     "type": "short",
+     "prompt": "The damage of which organ is causing the fat-containing stools?",
+     "points": 1,
+     "topic": "c",
+     "context": "Charlotte is ecstatic at the birth of her son, Jeff. However, during his infancy, she notices that when she kisses him, she gets an abnormal salty taste. His stool is also fatty in appearance. Later in childhood, Jeff develops pneumonia, chronic lung inflammation, and other respiratory symptoms.",
+     "answerSource": "key",
+     "explanation": "Thick secretions block pancreatic ducts, so lipase doesn't reach the intestine.",
+     "accept": [
+      "pancreas"
+     ]
+    },
+    {
+     "id": "q79e",
+     "num": "79e",
+     "type": "numeric",
+     "prompt": "After he reaches adulthood, Jeff plans on having a child with his wife Jemma, who does not have the condition but has a father who does. What is the probability (%) that their child will inherit the disorder?",
+     "points": 2,
+     "topic": "c",
+     "context": "Charlotte is ecstatic at the birth of her son, Jeff. However, during his infancy, she notices that when she kisses him, she gets an abnormal salty taste. His stool is also fatty in appearance. Later in childhood, Jeff develops pneumonia, chronic lung inflammation, and other respiratory symptoms.",
+     "answerSource": "key",
+     "explanation": "CF is autosomal recessive. Jemma's affected father gave her a mutant allele, so she is a carrier (Aa). Jeff (aa) x Jemma (Aa): half the children are aa = 50%.",
+     "value": 50,
+     "tol": 1,
+     "unit": "%"
+    },
+    {
+     "id": "q79f",
+     "num": "79f",
+     "type": "short",
+     "prompt": "What ethnic group is this condition most common in?",
+     "points": 1,
+     "topic": "c",
+     "context": "Charlotte is ecstatic at the birth of her son, Jeff. However, during his infancy, she notices that when she kisses him, she gets an abnormal salty taste. His stool is also fatty in appearance. Later in childhood, Jeff develops pneumonia, chronic lung inflammation, and other respiratory symptoms.",
+     "answerSource": "key",
+     "explanation": "CF is most common in people of Northern European descent.",
+     "accept": [
+      "European descent",
+      "Caucasian",
+      "Northern European",
+      "white",
+      "European"
+     ]
+    },
+    {
+     "id": "q80a",
+     "num": "80a",
+     "type": "short",
+     "prompt": "What condition does Gertrude have?",
+     "points": 1,
+     "topic": "c",
+     "context": "Gertrude is a 50-year-old chronic smoker with worsening respiratory symptoms, including a progressive cough, shortness of breath, and difficulty exhaling.",
+     "answerSource": "key",
+     "explanation": "A long-time smoker with progressive cough, dyspnea and trouble exhaling has COPD.",
+     "accept": [
+      "COPD",
+      "chronic obstructive pulmonary disease"
+     ]
+    },
+    {
+     "id": "q80b",
+     "num": "80b",
+     "type": "short",
+     "prompt": "The difficulty with exhalation is a result of what condition that is part of the larger disorder from part a?",
+     "points": 1,
+     "topic": "c",
+     "context": "Gertrude is a 50-year-old chronic smoker with worsening respiratory symptoms, including a progressive cough, shortness of breath, and difficulty exhaling.",
+     "answerSource": "key",
+     "explanation": "Emphysema destroys alveolar walls and elastic recoil, so airways collapse on expiration and air is trapped.",
+     "accept": [
+      "emphysema"
+     ]
+    },
+    {
+     "id": "q80ci",
+     "num": "80c (i)",
+     "type": "mc",
+     "prompt": "Would you expect Gertrude's FEV1 to FVC ratio to be high, low, or normal?",
+     "points": 1,
+     "topic": "c",
+     "context": "Gertrude is a 50-year-old chronic smoker with worsening respiratory symptoms, including a progressive cough, shortness of breath, and difficulty exhaling.",
+     "answerSource": "key",
+     "explanation": "Obstruction slows exhalation, so FEV1/FVC falls below ~70%.",
+     "choices": [
+      "High",
+      "Low",
+      "Normal"
+     ],
+     "answer": 1
+    },
+    {
+     "id": "q80cii",
+     "num": "80c (ii)",
+     "type": "mc",
+     "prompt": "Would you expect Gertrude's total lung capacity to be high, low, or normal?",
+     "points": 1,
+     "topic": "c",
+     "context": "Gertrude is a 50-year-old chronic smoker with worsening respiratory symptoms, including a progressive cough, shortness of breath, and difficulty exhaling.",
+     "answerSource": "key",
+     "explanation": "Air trapping and lost elastic recoil raise TLC (hyperinflation).",
+     "choices": [
+      "High",
+      "Low",
+      "Normal"
+     ],
+     "answer": 0
+    },
+    {
+     "id": "q80d",
+     "num": "80d",
+     "type": "free",
+     "prompt": "Would you expect Gertrude's distal alveoli to be substantially damaged? Why or why not?",
+     "points": 4,
+     "topic": "c",
+     "context": "Gertrude is a 50-year-old chronic smoker with worsening respiratory symptoms, including a progressive cough, shortness of breath, and difficulty exhaling.",
+     "answerSource": "key",
+     "explanation": "Smoking-related emphysema is centriacinar (proximal), while alpha-1 antitrypsin deficiency is panacinar.",
+     "rubric": [
+      {
+       "text": "No",
+       "pts": 1
+      },
+      {
+       "text": "Cigarette smoke doesn't reach the distal alveoli as easily, so it mainly damages the proximal (centriacinar) parts of the acinus",
+       "pts": 3
+      }
+     ],
+     "modelAnswer": "No. Smoking causes centriacinar emphysema: the smoke particles mostly deposit in and damage the proximal respiratory bronchioles and alveoli, sparing the distal alveoli (unlike panacinar emphysema from alpha-1 antitrypsin deficiency)."
+    },
+    {
+     "id": "q81a",
+     "num": "81a",
+     "type": "numeric",
+     "prompt": "A particular area of the lung has an alveolar ventilation rate of 4 L/min and a perfusion rate of 5 L/min. Calculate the V/Q ratio as a decimal number.",
+     "points": 1,
+     "topic": "b",
+     "answerSource": "key",
+     "explanation": "V/Q = 4/5 = 0.8.",
+     "value": 0.8,
+     "tol": 0.01
+    },
+    {
+     "id": "q81b",
+     "num": "81b",
+     "type": "mc",
+     "prompt": "Suppose the V/Q ratio increased due to a higher rate of ventilation. To return to homeostasis, you would expect pulmonary vessels to undergo:",
+     "points": 1,
+     "topic": "b",
+     "answerSource": "key",
+     "explanation": "High local O₂ dilates pulmonary vessels, increasing perfusion to match the ventilation.",
+     "choices": [
+      "Vasoconstriction",
+      "Vasodilation"
+     ],
+     "answer": 1
+    },
+    {
+     "id": "q81ci",
+     "num": "81c (i)",
+     "type": "mc",
+     "prompt": "John, at rest with a normal V/Q ratio, begins vigorous aerobic exercise; his cardiac output and perfusion increase. Assuming no significant change in ventilation, would the V/Q ratio be higher, lower, or unchanged?",
+     "points": 1,
+     "topic": "b",
+     "answerSource": "key",
+     "explanation": "More perfusion (Q) with the same ventilation (V) lowers V/Q.",
+     "choices": [
+      "Higher",
+      "Lower",
+      "Unchanged"
+     ],
+     "answer": 1
+    },
+    {
+     "id": "q81cii",
+     "num": "81c (ii)",
+     "type": "short",
+     "prompt": "What will occur to the diameter of the bronchioles to return John's V/Q ratio back to normal?",
+     "points": 1,
+     "topic": "b",
+     "answerSource": "key",
+     "explanation": "Bronchodilation increases ventilation to match the increased perfusion (high local CO₂ dilates bronchioles).",
+     "accept": [
+      "increase",
+      "increases",
+      "bronchodilation",
+      "dilate",
+      "dilation",
+      "widen"
+     ]
+    },
+    {
+     "id": "q81di",
+     "num": "81d (i)",
+     "type": "numeric",
+     "prompt": "Suppose a region of the lung gets filled with fluid such that no air reaches the alveoli. What is the value of the V/Q ratio in this area?",
+     "points": 2,
+     "topic": "b",
+     "answerSource": "key",
+     "explanation": "No ventilation: V = 0, so V/Q = 0.",
+     "value": 0,
+     "tol": 0
+    },
+    {
+     "id": "q81dii",
+     "num": "81d (ii)",
+     "type": "short",
+     "prompt": "What is the anatomical term for such an area (perfused but not ventilated)?",
+     "points": 2,
+     "topic": "b",
+     "answerSource": "key",
+     "explanation": "Blood flowing past unventilated alveoli is a shunt.",
+     "accept": [
+      "pulmonary shunt",
+      "shunt",
+      "intrapulmonary shunt"
+     ]
+    },
+    {
+     "id": "q81e",
+     "num": "81e",
+     "type": "short",
+     "prompt": "Suppose a region of the lungs is ventilated well but has no perfusion. What is the term for such a space?",
+     "points": 2,
+     "topic": "b",
+     "answerSource": "key",
+     "explanation": "Ventilated but unperfused alveoli are (alveolar) dead space; V/Q is infinite.",
+     "accept": [
+      "dead space",
+      "alveolar dead space",
+      "physiological dead space"
+     ]
+    },
+    {
+     "id": "q81f",
+     "num": "81f",
+     "type": "short",
+     "prompt": "The image shows a diagram of the right lung (base at bottom, apex at top), with points A (top), B (middle) and C (bottom). Arrange the letters in order of increasing V/Q ratio.",
+     "points": 2,
+     "topic": "b",
+     "figures": [
+      {
+       "page": 22,
+       "imgs": [
+        "p22i1"
+       ]
+      }
+     ],
+     "answerSource": "key",
+     "explanation": "Both ventilation and perfusion are greatest at the base, but perfusion rises more steeply, so V/Q is lowest at the base (C) and highest at the apex (A).",
+     "accept": [
+      "C, B, A",
+      "CBA",
+      "C B A",
+      "C,B,A",
+      "C < B < A"
+     ]
+    }
+   ]
+  }
+ ]
+}

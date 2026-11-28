@@ -1,0 +1,2023 @@
+{
+ "id": "carolina23",
+ "title": "Carolina Invitational 2023",
+ "tournament": "Carolina Science Olympiad Invitational",
+ "year": 2023,
+ "division": "C",
+ "timeLimit": 50,
+ "officialKey": true,
+ "notes": "Answers are from the official key. Respiratory #5's key entry belonged to a different question and was corrected to sleep apnea. Immune #21 (lymph node labeling) was skipped because its diagram is missing from the test. Select-all questions were scored as # correct choices minus # incorrect choices.",
+ "skipped": [
+  {
+   "num": "III-21",
+   "reason": "lymph node labeling (7 pts): the diagram is not in the test file (only the labeled answer image appears in the key)"
+  }
+ ],
+ "sections": [
+  {
+   "title": "Part 1: Respiratory System",
+   "questions": [
+    {
+     "id": "r1_1",
+     "num": "I-1.1",
+     "type": "short",
+     "prompt": "Fill in the blank: name the structure labeled 1 in the diagram.",
+     "accept": [
+      "nasal cavity",
+      "nose",
+      "nasal passages"
+     ],
+     "points": 1,
+     "topic": "a",
+     "answerSource": "key",
+     "explanation": "The upper airway space behind the nose, above the hard palate.",
+     "figures": [
+      {
+       "page": 2,
+       "imgs": [
+        "p2i1"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "r1_2",
+     "num": "I-1.2",
+     "type": "short",
+     "prompt": "Fill in the blank: name the structure labeled 2 in the diagram.",
+     "accept": [
+      "pharynx",
+      "throat",
+      "nasopharynx",
+      "oropharynx"
+     ],
+     "points": 1,
+     "topic": "a",
+     "answerSource": "key",
+     "explanation": "The shared passage for air and food behind the nasal and oral cavities.",
+     "figures": [
+      {
+       "page": 2,
+       "imgs": [
+        "p2i1"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "r1_3",
+     "num": "I-1.3",
+     "type": "short",
+     "prompt": "Fill in the blank: name the structure labeled 3 in the diagram.",
+     "accept": [
+      "larynx",
+      "voice box"
+     ],
+     "points": 1,
+     "topic": "a",
+     "answerSource": "key",
+     "explanation": "The cartilage box (thyroid cartilage) at the top of the trachea that houses the vocal folds.",
+     "figures": [
+      {
+       "page": 2,
+       "imgs": [
+        "p2i1"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "r1_4",
+     "num": "I-1.4",
+     "type": "short",
+     "prompt": "Fill in the blank: name the structure labeled 4 in the diagram.",
+     "accept": [
+      "trachea",
+      "windpipe"
+     ],
+     "points": 1,
+     "topic": "a",
+     "answerSource": "key",
+     "explanation": "The tube held open by C-shaped cartilage rings running down to the bronchi.",
+     "figures": [
+      {
+       "page": 2,
+       "imgs": [
+        "p2i1"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "r1_5",
+     "num": "I-1.5",
+     "type": "short",
+     "prompt": "Fill in the blank: name the structure labeled 5 in the diagram.",
+     "accept": [
+      "bronchi",
+      "bronchus",
+      "primary bronchi",
+      "main bronchus",
+      "bronchial tree"
+     ],
+     "points": 1,
+     "topic": "a",
+     "answerSource": "key",
+     "explanation": "The trachea branches into the right and left (primary) bronchi inside the lungs.",
+     "figures": [
+      {
+       "page": 2,
+       "imgs": [
+        "p2i1"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "r1_6",
+     "num": "I-1.6",
+     "type": "short",
+     "prompt": "Fill in the blank: name the structure labeled 6 in the diagram.",
+     "accept": [
+      "lungs",
+      "lung"
+     ],
+     "points": 1,
+     "topic": "a",
+     "answerSource": "key",
+     "explanation": "The two lungs, which contain the bronchial tree and alveoli.",
+     "figures": [
+      {
+       "page": 2,
+       "imgs": [
+        "p2i1"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "r2",
+     "num": "I-2",
+     "type": "mc",
+     "prompt": "Fetal hemoglobin is known to bind to oxygen better than maternal hemoglobin. When plotting the oxygen dissociation curves, what is the expected shift from the maternal oxygen dissociation curve to the fetal oxygen dissociation curve?",
+     "choices": [
+      "Left shift",
+      "Right shift",
+      "Upward shift",
+      "Downward shift"
+     ],
+     "answer": 0,
+     "points": 1,
+     "topic": "b",
+     "answerSource": "key",
+     "explanation": "Higher O₂ affinity means hemoglobin is more saturated at any given PO₂, which shifts the curve to the left. This lets fetal blood pull O₂ off maternal hemoglobin at the placenta."
+    },
+    {
+     "id": "r3",
+     "num": "I-3",
+     "type": "multi",
+     "prompt": "Which muscles are involved in inspiration? (select all that apply)",
+     "choices": [
+      "Diaphragm",
+      "External intercostals",
+      "Serratus posterior superior",
+      "Leg muscles"
+     ],
+     "answers": [
+      0,
+      1,
+      2
+     ],
+     "points": 1,
+     "topic": "b",
+     "answerSource": "key",
+     "explanation": "The diaphragm and external intercostals are the main inspiratory muscles; the serratus posterior superior elevates the upper ribs and is an accessory muscle of inspiration. Leg muscles play no role."
+    },
+    {
+     "id": "r4",
+     "num": "I-4",
+     "type": "mc",
+     "prompt": "Michael Jordan is a Science Olympiad student and is really nervous about his Anatomy and Physiology Event. His breathing all of a sudden becomes inefficient and his airways are starting to become inflamed. He has wheezing and tightness in his chest. He also has no history of smoking and his symptoms are only provoked with exercise. What condition is he most likely undergoing?",
+     "choices": [
+      "COPD",
+      "Asthma",
+      "Pneumonia",
+      "Sleep apnea"
+     ],
+     "answer": 1,
+     "points": 1,
+     "topic": "c",
+     "answerSource": "key",
+     "explanation": "Sudden, episodic airway inflammation with wheezing and chest tightness triggered by exercise is (exercise-induced) asthma. COPD is chronic, progressive and usually linked to smoking."
+    },
+    {
+     "id": "r5",
+     "num": "I-5",
+     "type": "mc",
+     "prompt": "CPAP machines assist in breathing by creating positive air pressure that prevents the collapse of the lungs. This allows for effortless breathing. What condition are CPAP machines most commonly used to assist in the treatment of?",
+     "choices": [
+      "Asthma",
+      "COPD",
+      "Pneumothorax",
+      "Sleep apnea"
+     ],
+     "answer": 3,
+     "points": 1,
+     "topic": "c",
+     "answerSource": "corrected",
+     "explanation": "CPAP (continuous positive airway pressure) is the standard treatment for obstructive sleep apnea: the steady pressure splints the upper airway open during sleep. The key's entry for this number (\"A, increased blood pH\") belongs to a different question, so the answer here was corrected to D."
+    },
+    {
+     "id": "r6",
+     "num": "I-6",
+     "type": "mc",
+     "prompt": "When someone inspires air, they increase the volume of their lungs to create what kind of pressure in their lungs? (hint: think about the relationship between pressure and volume)",
+     "choices": [
+      "Lower pressure than atmospheric air",
+      "Higher pressure than atmospheric air",
+      "Neutral pressure with atmospheric air",
+      "All of the above"
+     ],
+     "answer": 0,
+     "points": 1,
+     "topic": "b",
+     "answerSource": "key",
+     "explanation": "By Boyle's law, increasing lung volume lowers intrapulmonary pressure below atmospheric pressure, so air flows in down the pressure gradient."
+    },
+    {
+     "id": "r7",
+     "num": "I-7",
+     "type": "mc",
+     "prompt": "Vince Carter has recently not been feeling well. He has recently gotten mucus stuck in his lungs due to an infection. What disease is closest to his condition?",
+     "choices": [
+      "Pneumonia",
+      "Pneumothorax",
+      "Bronchitis",
+      "Cystic fibrosis"
+     ],
+     "answer": 0,
+     "points": 1,
+     "topic": "c",
+     "answerSource": "key",
+     "explanation": "The key gives pneumonia: an infection of the lungs in which the air spaces fill with fluid, pus and mucus. (Acute bronchitis, an infection of the bronchi with mucus production, is a close alternative, but the key accepts only pneumonia.)"
+    },
+    {
+     "id": "r8",
+     "num": "I-8",
+     "type": "short",
+     "prompt": "Name one purpose of the nasal conchae.",
+     "accept": [
+      "warming inspired air",
+      "heating inspired air",
+      "warm the air",
+      "moistening inspired air",
+      "humidify the air",
+      "moisten the air",
+      "filtering inspired air",
+      "filter the air",
+      "trap particles",
+      "increase surface area",
+      "create turbulence"
+     ],
+     "points": 2,
+     "topic": "a",
+     "answerSource": "key",
+     "explanation": "The conchae (turbinates) create turbulence and add mucosal surface area so inspired air is warmed and humidified (and particles are trapped in mucus) before reaching the lungs."
+    },
+    {
+     "id": "r9",
+     "num": "I-9",
+     "type": "mc",
+     "prompt": "Surfactant dysfunction is a lung disorder that results in issues with respiration. What is the function of surfactant in respiration?",
+     "choices": [
+      "Lubrication of the intrapleural cavity",
+      "Increasing the neural conductivity from the brain",
+      "Decreasing the surface tension of the alveoli",
+      "Allowing for oxygen particles to diffuse to the blood"
+     ],
+     "answer": 2,
+     "points": 1,
+     "topic": "b",
+     "answerSource": "key",
+     "explanation": "Surfactant, secreted by type II alveolar cells, lowers the surface tension of the fluid lining the alveoli, preventing alveolar collapse at end of expiration."
+    },
+    {
+     "id": "r10",
+     "num": "I-10",
+     "type": "mc",
+     "prompt": "True or False: The diaphragm contracts during expiration (exhaling or breathing out).",
+     "choices": [
+      "True",
+      "False"
+     ],
+     "answer": 1,
+     "points": 1,
+     "topic": "b",
+     "answerSource": "key",
+     "explanation": "False. The diaphragm contracts (flattens) during inspiration to enlarge the thoracic cavity; it relaxes during quiet expiration."
+    },
+    {
+     "id": "r11",
+     "num": "I-11",
+     "type": "mc",
+     "prompt": "Cystic fibrosis is the condition in which the mucus produced is sticky and clogs up the airways in the respiratory system. Which type of cell is most likely the culprit for such conditions?",
+     "choices": [
+      "Goblet cell",
+      "Epithelial cells",
+      "Neutrophils",
+      "Melanocytes"
+     ],
+     "answer": 0,
+     "points": 1,
+     "topic": "c",
+     "answerSource": "key",
+     "explanation": "Goblet cells secrete airway mucus, and goblet cell hyperplasia is strongly associated with CF. (The underlying defect is the CFTR chloride channel, which leaves that mucus thick and dehydrated.)"
+    },
+    {
+     "id": "r12",
+     "num": "I-12",
+     "type": "free",
+     "prompt": "Draw two oxygen dissociation curves (do not need to be to scale). One of the curves is for a person with normal blood pH and the other is for a person with lower blood pH. Label your curves and explain the choices you made in your graph (3 sentences).",
+     "rubric": [
+      {
+       "text": "Both curves drawn as sigmoidal (S-shaped) curves of % O₂ saturation vs. PO₂, with labeled axes",
+       "pts": 1
+      },
+      {
+       "text": "Low-pH curve drawn to the RIGHT of the normal-pH curve, both labeled",
+       "pts": 1
+      },
+      {
+       "text": "Explains that lower pH lowers hemoglobin's affinity for O₂ (Bohr effect), so saturation is lower at the same PO₂",
+       "pts": 1
+      },
+      {
+       "text": "Explains the S shape: cooperative binding of O₂ to hemoglobin",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Plot % O₂ saturation (y) against PO₂ (x). The normal-pH curve is an S-shaped curve; the lower-pH curve is the same shape shifted to the right. Lower blood pH (more H⁺, as in active tissue) decreases hemoglobin's affinity for oxygen (the Bohr effect), so at the same partial pressure there is less O₂ saturation and more O₂ is unloaded to the tissues. Both curves are sigmoidal because O₂ binds hemoglobin cooperatively.",
+     "points": 4,
+     "topic": "b",
+     "answerSource": "key",
+     "explanation": "Acidity shifts the curve right (Bohr effect): hemoglobin gives up O₂ more readily where it is needed. The sigmoid shape comes from cooperative binding."
+    },
+    {
+     "id": "r13",
+     "num": "I-13",
+     "type": "free",
+     "prompt": "Exercise is an important activity that affects the respiratory system. Muscle cells require a lot of oxygen for cellular respiration and in turn generate a lot of CO₂. In 2-3 sentences, explain the role of the respiratory system in maintaining homeostasis during exercise.",
+     "rubric": [
+      {
+       "text": "CO₂ production makes the blood more acidic (lower pH)",
+       "pts": 1
+      },
+      {
+       "text": "Chemoreceptors/brainstem detect this and increase breathing rate and depth (ventilation)",
+       "pts": 1
+      },
+      {
+       "text": "Increased ventilation removes CO₂ and brings in more O₂ for cellular respiration, restoring pH",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "During exercise, muscle cells produce more CO₂, which makes the blood more acidic. Chemoreceptors detect the rise in CO₂/H⁺ and the brainstem respiratory centers increase the rate and depth of breathing. The extra ventilation blows off CO₂ (restoring pH) and supplies more O₂ for cellular respiration.",
+     "points": 3,
+     "topic": "b",
+     "answerSource": "key",
+     "explanation": "Ventilation is driven mainly by blood CO₂/pH; speeding it up removes CO₂ and delivers O₂, keeping blood gases and pH stable."
+    },
+    {
+     "id": "r14a",
+     "num": "I-14a",
+     "type": "numeric",
+     "prompt": "What is the tidal volume?",
+     "value": 7,
+     "tol": 0.5,
+     "points": 1,
+     "topic": "b",
+     "answerSource": "key",
+     "explanation": "Tidal volume is the normal breath: from 30 to 37 mL/kg, so 37 − 30 = 7 mL/kg.",
+     "unit": "mL/kg",
+     "figures": [
+      {
+       "page": 4,
+       "imgs": [
+        "p4i1"
+       ]
+      }
+     ],
+     "context": "A spirogram is an important measurement tool for the respiratory capacity of someone's lungs. Use the example spirogram (volume in mL/kg)."
+    },
+    {
+     "id": "r14b",
+     "num": "I-14b",
+     "type": "numeric",
+     "prompt": "What is the total lung capacity? (the test says \"tidal lung capacity\")",
+     "value": 80,
+     "tol": 1,
+     "points": 1,
+     "topic": "b",
+     "answerSource": "key",
+     "explanation": "Total lung capacity is the full height of the graph from 0 to the maximal inspiration peak: 80 mL/kg.",
+     "unit": "mL/kg",
+     "figures": [
+      {
+       "page": 4,
+       "imgs": [
+        "p4i1"
+       ]
+      }
+     ],
+     "context": "A spirogram is an important measurement tool for the respiratory capacity of someone's lungs. Use the example spirogram (volume in mL/kg)."
+    },
+    {
+     "id": "r14c",
+     "num": "I-14c",
+     "type": "numeric",
+     "prompt": "What is the vital capacity?",
+     "value": 65,
+     "tol": 1,
+     "points": 1,
+     "topic": "b",
+     "answerSource": "key",
+     "explanation": "Vital capacity is maximal inspiration to maximal expiration: 80 − 15 = 65 mL/kg (total lung capacity minus the 15 mL/kg residual volume).",
+     "unit": "mL/kg",
+     "figures": [
+      {
+       "page": 4,
+       "imgs": [
+        "p4i1"
+       ]
+      }
+     ],
+     "context": "A spirogram is an important measurement tool for the respiratory capacity of someone's lungs. Use the example spirogram (volume in mL/kg)."
+    },
+    {
+     "id": "r15",
+     "num": "I-15",
+     "type": "free",
+     "prompt": "(Tiebreaker) In two sentences, explain what COPD is and what the relationship between COPD and emphysema is.",
+     "rubric": [
+      {
+       "text": "COPD = chronic obstructive pulmonary disease, a group of diseases that block airflow / damage the airways or alveoli",
+       "pts": 1
+      },
+      {
+       "text": "Emphysema is one form of COPD, in which the alveolar walls are irreversibly destroyed",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "COPD (chronic obstructive pulmonary disease) is a group of progressive lung diseases that cause long-term blockage of airflow, through damage to the airways or alveoli. Emphysema is one type of COPD, a severe condition in which the alveoli are irreparably damaged.",
+     "points": 2,
+     "topic": "c",
+     "answerSource": "key",
+     "explanation": "COPD is the umbrella term; emphysema (alveolar destruction) and chronic bronchitis are its main forms."
+    }
+   ]
+  },
+  {
+   "title": "Part 2: Digestive System",
+   "questions": [
+    {
+     "id": "d1",
+     "num": "II-1",
+     "type": "mc",
+     "prompt": "Which of the following are accessory organs of the digestive system?",
+     "choices": [
+      "pancreas, gallbladder, appendix, and liver",
+      "pancreas, gallbladder, liver, and salivary glands",
+      "pancreas, gallbladder, liver, salivary glands, and appendix",
+      "pancreas, gallbladder, liver, appendix, and small/large intestine"
+     ],
+     "answer": 1,
+     "points": 1,
+     "topic": "d",
+     "answerSource": "key",
+     "explanation": "Accessory organs secrete into the tract but food doesn't pass through them: salivary glands, liver, gallbladder and pancreas. The appendix and intestines are part of the alimentary canal."
+    },
+    {
+     "id": "d2",
+     "num": "II-2",
+     "type": "mc",
+     "prompt": "The lesser curvature of the stomach has a length of approximately _______, while the greater curvature has an approximate length of ________.",
+     "choices": [
+      "10 cm, 40 cm",
+      "20 cm, 60 cm",
+      "10 cm, 30 cm",
+      "20 cm, 50 cm"
+     ],
+     "answer": 0,
+     "points": 1,
+     "topic": "d",
+     "answerSource": "key",
+     "explanation": "The short, concave lesser curvature is about 10 cm long; the convex greater curvature is about four times longer, roughly 40 cm."
+    },
+    {
+     "id": "d3",
+     "num": "II-3",
+     "type": "mc",
+     "prompt": "What types of cells line the oral cavity?",
+     "choices": [
+      "Keratinized and Langerhans cells",
+      "Nonkeratinized squamous epithelial cells",
+      "Nonkeratinized and Langerhans cells",
+      "Keratinized and squamous epithelial cells"
+     ],
+     "answer": 3,
+     "points": 1,
+     "topic": "d",
+     "answerSource": "key",
+     "explanation": "The key gives D. The oral cavity is lined by stratified squamous epithelium, keratinized where there is heavy friction (gums, hard palate, top of tongue) and nonkeratinized elsewhere (cheeks, floor of mouth), so choice B is also partly true."
+    },
+    {
+     "id": "d4",
+     "num": "II-4",
+     "type": "mc",
+     "prompt": "What are the three types of salivary glands and their functions?",
+     "choices": [
+      "Parotid: secrete amylase; Sublingual: secrete mucous to act as a buffer; Submandibular: secrete mucins and amylase",
+      "Parotid: secrete mucous to act as a buffer; Sublingual: secrete amylase; Submandibular: secrete mucins and amylase",
+      "Parotid: secrete mucins and amylase; Sublingual: secrete mucins and amylase; Submandibular: secrete mucous to act as a buffer",
+      "Parotid: secrete amylase; Sublingual: secrete mucins and amylase; Submandibular: secrete mucous to act as a buffer"
+     ],
+     "answer": 0,
+     "points": 1,
+     "topic": "d",
+     "answerSource": "key",
+     "explanation": "The parotid glands are serous (watery, amylase-rich), the sublingual glands are mostly mucous, and the submandibular glands are mixed (mucins plus amylase)."
+    },
+    {
+     "id": "d5",
+     "num": "II-5",
+     "type": "mc",
+     "prompt": "What are the layers of the alimentary canal?",
+     "choices": [
+      "Mucosa, submucosa, serous/serosa, and the muscular layer",
+      "Mucosa, submucosa, serous/serosa, and the epithelial layer",
+      "Serous/serosa, epithelial layer, muscular layer, and lamina propria",
+      "Serous/serosa, muscular layer, lamina propria, and the peritoneum"
+     ],
+     "answer": 0,
+     "points": 1,
+     "topic": "d",
+     "answerSource": "key",
+     "explanation": "From the lumen outward the GI tract wall has four layers: mucosa, submucosa, muscularis externa and serosa (adventitia in places). Epithelium and lamina propria are parts of the mucosa."
+    },
+    {
+     "id": "d6_1",
+     "num": "II-6.1",
+     "type": "mc",
+     "prompt": "Which histology image (A-D) shows the lining of the esophagus?",
+     "choices": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "answer": 3,
+     "points": 1,
+     "topic": "d",
+     "answerSource": "key",
+     "explanation": "D shows the esophagus: a collapsed, star-shaped (folded) lumen lined by stratified squamous epithelium with a thick muscular wall.",
+     "figures": [
+      {
+       "page": 5,
+       "box": [
+        0.13,
+        0.34,
+        0.56,
+        0.9
+       ]
+      },
+      {
+       "page": 6,
+       "box": [
+        0.13,
+        0.08,
+        0.52,
+        0.28
+       ]
+      }
+     ],
+     "context": "Match the lining with the associated structure (histology images A-D)."
+    },
+    {
+     "id": "d6_2",
+     "num": "II-6.2",
+     "type": "mc",
+     "prompt": "Which histology image (A-D) shows the lining of the small intestine?",
+     "choices": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "answer": 1,
+     "points": 1,
+     "topic": "d",
+     "answerSource": "key",
+     "explanation": "B shows finger-like villi projecting into the lumen, the hallmark of the small intestine.",
+     "figures": [
+      {
+       "page": 5,
+       "box": [
+        0.13,
+        0.34,
+        0.56,
+        0.9
+       ]
+      },
+      {
+       "page": 6,
+       "box": [
+        0.13,
+        0.08,
+        0.52,
+        0.28
+       ]
+      }
+     ],
+     "context": "Match the lining with the associated structure (histology images A-D)."
+    },
+    {
+     "id": "d6_3",
+     "num": "II-6.3",
+     "type": "mc",
+     "prompt": "Which histology image (A-D) shows the lining of the large intestine?",
+     "choices": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "answer": 2,
+     "points": 1,
+     "topic": "d",
+     "answerSource": "key",
+     "explanation": "The key matches C to the large intestine: no villi, with a mucosa of goblet-cell-rich glands over a thick muscular wall.",
+     "figures": [
+      {
+       "page": 5,
+       "box": [
+        0.13,
+        0.34,
+        0.56,
+        0.9
+       ]
+      },
+      {
+       "page": 6,
+       "box": [
+        0.13,
+        0.08,
+        0.52,
+        0.28
+       ]
+      }
+     ],
+     "context": "Match the lining with the associated structure (histology images A-D)."
+    },
+    {
+     "id": "d6_4",
+     "num": "II-6.4",
+     "type": "mc",
+     "prompt": "Which histology image (A-D) shows the lining of the stomach?",
+     "choices": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "answer": 0,
+     "points": 1,
+     "topic": "d",
+     "answerSource": "key",
+     "explanation": "A shows a thick mucosa packed with gastric pits and glands and no villi, typical of the stomach.",
+     "figures": [
+      {
+       "page": 5,
+       "box": [
+        0.13,
+        0.34,
+        0.56,
+        0.9
+       ]
+      },
+      {
+       "page": 6,
+       "box": [
+        0.13,
+        0.08,
+        0.52,
+        0.28
+       ]
+      }
+     ],
+     "context": "Match the lining with the associated structure (histology images A-D)."
+    },
+    {
+     "id": "d7",
+     "num": "II-7",
+     "type": "mc",
+     "prompt": "In which organs does chemical digestion take place?",
+     "choices": [
+      "Stomach, small intestine, large intestine",
+      "Mouth, stomach, large intestine",
+      "Mouth, stomach, small intestine",
+      "Stomach, small intestine, and liver"
+     ],
+     "answer": 2,
+     "points": 1,
+     "topic": "e",
+     "answerSource": "key",
+     "explanation": "Enzymes act in the mouth (salivary amylase), stomach (pepsin) and small intestine (pancreatic and brush-border enzymes). The large intestine mainly absorbs water; the liver makes bile but food doesn't pass through it."
+    },
+    {
+     "id": "d8",
+     "num": "II-8",
+     "type": "mc",
+     "prompt": "In which organs does physical digestion take place?",
+     "choices": [
+      "Mouth and small intestine",
+      "Stomach and small intestine",
+      "Mouth and stomach",
+      "Mouth and esophagus"
+     ],
+     "answer": 1,
+     "points": 1,
+     "topic": "e",
+     "answerSource": "key",
+     "explanation": "The key gives stomach (churning) and small intestine (segmentation). Note that chewing in the mouth is also mechanical digestion, so \"mouth and stomach\" is defensible too."
+    },
+    {
+     "id": "d9",
+     "num": "II-9",
+     "type": "mc",
+     "prompt": "Which enzymes in the mouth primarily break down carbohydrates and fats?",
+     "choices": [
+      "Trypsin and carboxypeptidase",
+      "Carboxypeptidase and trypsin",
+      "Amylase and lipase",
+      "Lipase and carboxypeptidase"
+     ],
+     "answer": 2,
+     "points": 1,
+     "topic": "e",
+     "answerSource": "key",
+     "explanation": "Salivary amylase begins starch digestion and lingual lipase begins fat digestion. Trypsin and carboxypeptidase are pancreatic proteases."
+    },
+    {
+     "id": "d10",
+     "num": "II-10",
+     "type": "mc",
+     "prompt": "Which enzymes primarily break down proteins?",
+     "choices": [
+      "Trypsin, carboxypeptidase, and lipase",
+      "Trypsin, chymotrypsin, and amylase",
+      "Trypsin, amylase, and glucose",
+      "Trypsin, chymotrypsin, and carboxypeptidase"
+     ],
+     "answer": 3,
+     "points": 1,
+     "topic": "e",
+     "answerSource": "key",
+     "explanation": "Trypsin, chymotrypsin and carboxypeptidase are all pancreatic proteases. Lipase digests fats, amylase digests starch, and glucose is a sugar, not an enzyme."
+    },
+    {
+     "id": "d11",
+     "num": "II-11",
+     "type": "mc",
+     "prompt": "True or False: Chief cells in the stomach secrete pepsinogen.",
+     "choices": [
+      "True",
+      "False"
+     ],
+     "answer": 0,
+     "points": 1,
+     "topic": "e",
+     "answerSource": "key",
+     "explanation": "True. Chief cells secrete pepsinogen, which HCl converts into the active protease pepsin."
+    },
+    {
+     "id": "d12",
+     "num": "II-12",
+     "type": "mc",
+     "prompt": "True or False: Parietal cells produce hydrochloric acid.",
+     "choices": [
+      "True",
+      "False"
+     ],
+     "answer": 0,
+     "points": 1,
+     "topic": "e",
+     "answerSource": "key",
+     "explanation": "True. Parietal cells secrete HCl (and intrinsic factor)."
+    },
+    {
+     "id": "d13",
+     "num": "II-13",
+     "type": "mc",
+     "prompt": "Peptic ulcers are most commonly caused by _______.",
+     "choices": [
+      "Actinobacteria",
+      "H. pylori",
+      "H. peptori",
+      "Microbes"
+     ],
+     "answer": 1,
+     "points": 1,
+     "topic": "f",
+     "answerSource": "key",
+     "explanation": "Helicobacter pylori infection is the most common cause of peptic ulcers, followed by NSAID use."
+    },
+    {
+     "id": "d14",
+     "num": "II-14",
+     "type": "mc",
+     "prompt": "Risk factors for developing peptic ulcers include all of the following EXCEPT:",
+     "choices": [
+      "History of pancreatitis",
+      "Serotonin-reuptake inhibitor medications",
+      "Smoking",
+      "Osteoporosis treatments"
+     ],
+     "answer": 0,
+     "points": 1,
+     "topic": "f",
+     "answerSource": "key",
+     "explanation": "SSRIs, smoking and osteoporosis drugs (bisphosphonates) all raise ulcer risk; pancreatitis is not a recognized risk factor."
+    },
+    {
+     "id": "d15",
+     "num": "II-15",
+     "type": "mc",
+     "prompt": "Obesity is associated with all of the following diseases/illnesses EXCEPT:",
+     "choices": [
+      "Appendicitis in adults",
+      "Acid reflux",
+      "High LDL cholesterol",
+      "High HDL cholesterol"
+     ],
+     "answer": 3,
+     "points": 1,
+     "topic": "f",
+     "answerSource": "key",
+     "explanation": "Obesity is associated with LOW HDL (\"good\") cholesterol, not high HDL. Reflux, high LDL and adult appendicitis are all linked to obesity."
+    },
+    {
+     "id": "d16",
+     "num": "II-16",
+     "type": "short",
+     "prompt": "A patient presents to the hospital complaining of acute onset abdominal pain. The patient tells the doctor that they have had tarry stools for the past 12 hours. Upon viewing imaging results of the patient's abdomen, the doctor finds that the patient has a perforation, leading to an ulcer. What type of ulcer does the patient most likely have?",
+     "accept": [
+      "stomach ulcer",
+      "gastric ulcer",
+      "perforated gastric ulcer",
+      "perforated stomach ulcer"
+     ],
+     "points": 3,
+     "topic": "f",
+     "answerSource": "key",
+     "explanation": "Tarry stools (melena) mean upper-GI bleeding, and a perforation with acute abdominal pain points to a perforated stomach (gastric) ulcer."
+    },
+    {
+     "id": "d17",
+     "num": "II-17",
+     "type": "short",
+     "prompt": "(Tiebreaker) A patient presents to the ER complaining of vomiting, nausea, and dark urine. The patient is HIV positive, and was recently taken off of dialysis. The patient's HBsAg test result came back as positive. What disease does this patient have?",
+     "accept": [
+      "hepatitis B",
+      "hep B",
+      "HBV",
+      "hepatitis B infection"
+     ],
+     "points": 3,
+     "topic": "f",
+     "answerSource": "key",
+     "explanation": "A positive HBsAg (hepatitis B surface antigen) test means active hepatitis B infection; dark urine and nausea reflect liver injury. HIV and dialysis are both risk factors."
+    },
+    {
+     "id": "d18_1",
+     "num": "II-18.1",
+     "type": "short",
+     "prompt": "Label the structure numbered 1 in the diagram.",
+     "accept": [
+      "right colic flexure",
+      "hepatic flexure",
+      "right colic (hepatic) flexure"
+     ],
+     "points": 1,
+     "topic": "d",
+     "answerSource": "key",
+     "explanation": "The bend between the ascending and transverse colon, next to the liver.",
+     "figures": [
+      {
+       "page": 7,
+       "box": [
+        0.1,
+        0.545,
+        0.76,
+        0.885
+       ]
+      }
+     ]
+    },
+    {
+     "id": "d18_2",
+     "num": "II-18.2",
+     "type": "short",
+     "prompt": "Label the structure numbered 2 in the diagram.",
+     "accept": [
+      "transverse colon"
+     ],
+     "points": 1,
+     "topic": "d",
+     "answerSource": "key",
+     "explanation": "The segment crossing the abdomen from right to left.",
+     "figures": [
+      {
+       "page": 7,
+       "box": [
+        0.1,
+        0.545,
+        0.76,
+        0.885
+       ]
+      }
+     ]
+    },
+    {
+     "id": "d18_3",
+     "num": "II-18.3",
+     "type": "short",
+     "prompt": "Label the structure numbered 3 in the diagram.",
+     "accept": [
+      "ascending colon"
+     ],
+     "points": 1,
+     "topic": "d",
+     "answerSource": "key",
+     "explanation": "The segment rising up the right side from the cecum.",
+     "figures": [
+      {
+       "page": 7,
+       "box": [
+        0.1,
+        0.545,
+        0.76,
+        0.885
+       ]
+      }
+     ]
+    },
+    {
+     "id": "d18_4",
+     "num": "II-18.4",
+     "type": "short",
+     "prompt": "Label the structure numbered 4 in the diagram.",
+     "accept": [
+      "ileum",
+      "small intestine",
+      "terminal ileum"
+     ],
+     "points": 1,
+     "topic": "d",
+     "answerSource": "key",
+     "explanation": "The last part of the small intestine, entering the large intestine at the ileocecal valve.",
+     "figures": [
+      {
+       "page": 7,
+       "box": [
+        0.1,
+        0.545,
+        0.76,
+        0.885
+       ]
+      }
+     ]
+    },
+    {
+     "id": "d18_5",
+     "num": "II-18.5",
+     "type": "short",
+     "prompt": "Label the structure numbered 5 in the diagram.",
+     "accept": [
+      "cecum",
+      "caecum"
+     ],
+     "points": 1,
+     "topic": "d",
+     "answerSource": "key",
+     "explanation": "The blind pouch at the start of the large intestine.",
+     "figures": [
+      {
+       "page": 7,
+       "box": [
+        0.1,
+        0.545,
+        0.76,
+        0.885
+       ]
+      }
+     ]
+    },
+    {
+     "id": "d18_6",
+     "num": "II-18.6",
+     "type": "short",
+     "prompt": "Label the structure numbered 6 in the diagram.",
+     "accept": [
+      "vermiform appendix",
+      "appendix"
+     ],
+     "points": 1,
+     "topic": "d",
+     "answerSource": "key",
+     "explanation": "The narrow tube hanging from the cecum.",
+     "figures": [
+      {
+       "page": 7,
+       "box": [
+        0.1,
+        0.545,
+        0.76,
+        0.885
+       ]
+      }
+     ]
+    },
+    {
+     "id": "d18_7",
+     "num": "II-18.7",
+     "type": "short",
+     "prompt": "Label the structure numbered 7 in the diagram.",
+     "accept": [
+      "anal canal",
+      "anus"
+     ],
+     "points": 1,
+     "topic": "d",
+     "answerSource": "key",
+     "explanation": "The final short segment of the tract below the rectum.",
+     "figures": [
+      {
+       "page": 7,
+       "box": [
+        0.1,
+        0.545,
+        0.76,
+        0.885
+       ]
+      }
+     ]
+    },
+    {
+     "id": "d18_8",
+     "num": "II-18.8",
+     "type": "short",
+     "prompt": "Label the structure numbered 8 in the diagram.",
+     "accept": [
+      "left colic flexure",
+      "splenic flexure",
+      "left colic (splenic) flexure"
+     ],
+     "points": 1,
+     "topic": "d",
+     "answerSource": "key",
+     "explanation": "The bend between the transverse and descending colon, next to the spleen.",
+     "figures": [
+      {
+       "page": 7,
+       "box": [
+        0.1,
+        0.545,
+        0.76,
+        0.885
+       ]
+      }
+     ]
+    },
+    {
+     "id": "d18_9",
+     "num": "II-18.9",
+     "type": "short",
+     "prompt": "Label the structure numbered 9 in the diagram.",
+     "accept": [
+      "descending colon"
+     ],
+     "points": 1,
+     "topic": "d",
+     "answerSource": "key",
+     "explanation": "The segment running down the left side.",
+     "figures": [
+      {
+       "page": 7,
+       "box": [
+        0.1,
+        0.545,
+        0.76,
+        0.885
+       ]
+      }
+     ]
+    },
+    {
+     "id": "d18_10",
+     "num": "II-18.10",
+     "type": "short",
+     "prompt": "Label the structure numbered 10 in the diagram.",
+     "accept": [
+      "sigmoid colon"
+     ],
+     "points": 1,
+     "topic": "d",
+     "answerSource": "key",
+     "explanation": "The S-shaped segment between the descending colon and the rectum.",
+     "figures": [
+      {
+       "page": 7,
+       "box": [
+        0.1,
+        0.545,
+        0.76,
+        0.885
+       ]
+      }
+     ]
+    },
+    {
+     "id": "d18_11",
+     "num": "II-18.11",
+     "type": "short",
+     "prompt": "Label the structure numbered 11 in the diagram.",
+     "accept": [
+      "rectum"
+     ],
+     "points": 1,
+     "topic": "d",
+     "answerSource": "key",
+     "explanation": "The straight segment above the anal canal.",
+     "figures": [
+      {
+       "page": 7,
+       "box": [
+        0.1,
+        0.545,
+        0.76,
+        0.885
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Part 3: Immune System",
+   "questions": [
+    {
+     "id": "i1",
+     "num": "III-1",
+     "type": "mc",
+     "prompt": "The innate immune system",
+     "choices": [
+      "Is specific",
+      "Has immunological memory",
+      "Has a lag between responses",
+      "Includes physical barriers"
+     ],
+     "answer": 3,
+     "points": 1,
+     "topic": "g",
+     "answerSource": "key",
+     "explanation": "Innate immunity is nonspecific, has no memory and responds immediately; it includes physical barriers such as skin and mucous membranes."
+    },
+    {
+     "id": "i2",
+     "num": "III-2",
+     "type": "mc",
+     "prompt": "Specific immune system responses are the",
+     "choices": [
+      "First line of defense",
+      "Second line of defense",
+      "Third line of defense",
+      "Fourth line of defense"
+     ],
+     "answer": 2,
+     "points": 1,
+     "topic": "h",
+     "answerSource": "key",
+     "explanation": "Barriers are the first line, nonspecific internal defenses (inflammation, phagocytes) the second, and specific (adaptive) immunity the third."
+    },
+    {
+     "id": "i3",
+     "num": "III-3",
+     "type": "multi",
+     "prompt": "Border defenses include (select all that apply)",
+     "choices": [
+      "Mucous membranes",
+      "Eyes and mouth",
+      "Antibodies",
+      "Gastric juice"
+     ],
+     "answers": [
+      0,
+      1,
+      3
+     ],
+     "points": 1,
+     "topic": "g",
+     "answerSource": "key",
+     "explanation": "Border (first-line) defenses are surface barriers and their secretions: mucous membranes, the eyes and mouth (tears, saliva with lysozyme) and acidic gastric juice. Antibodies belong to adaptive immunity."
+    },
+    {
+     "id": "i4",
+     "num": "III-4",
+     "type": "mc",
+     "prompt": "A T cell is a",
+     "choices": [
+      "Lymphoid stem cell",
+      "Monocyte",
+      "Myeloblast",
+      "Dendritic cell"
+     ],
+     "answer": 0,
+     "points": 1,
+     "topic": "h",
+     "answerSource": "key",
+     "explanation": "The key gives A: T cells come from the lymphoid stem cell line (common lymphoid progenitor), whereas monocytes and myeloblasts are myeloid."
+    },
+    {
+     "id": "i5",
+     "num": "III-5",
+     "type": "short",
+     "prompt": "T cells are produced in the ____________ (fill in the blank).",
+     "accept": [
+      "bone marrow",
+      "red bone marrow",
+      "marrow"
+     ],
+     "points": 1,
+     "topic": "h",
+     "answerSource": "key",
+     "explanation": "Like all blood cells, T cell precursors are made in the red bone marrow."
+    },
+    {
+     "id": "i6",
+     "num": "III-6",
+     "type": "short",
+     "prompt": "T cells are matured in the ____________ (fill in the blank).",
+     "accept": [
+      "thymus",
+      "thymus gland"
+     ],
+     "points": 1,
+     "topic": "h",
+     "answerSource": "key",
+     "explanation": "T cell precursors migrate to the thymus, where they mature and undergo positive and negative selection (the \"T\" stands for thymus)."
+    },
+    {
+     "id": "i7",
+     "num": "III-7",
+     "type": "free",
+     "prompt": "What are the four symptoms (cardinal signs) of inflammation?",
+     "rubric": [
+      {
+       "text": "Heat (calor)",
+       "pts": 1
+      },
+      {
+       "text": "Swelling (tumor)",
+       "pts": 1
+      },
+      {
+       "text": "Redness (rubor)",
+       "pts": 1
+      },
+      {
+       "text": "Pain (dolor)",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Heat, swelling, redness and pain.",
+     "points": 4,
+     "topic": "g",
+     "answerSource": "key",
+     "explanation": "Vasodilation causes redness and heat, leaky capillaries cause swelling, and chemical mediators plus swelling cause pain."
+    },
+    {
+     "id": "i8",
+     "num": "III-8",
+     "type": "multi",
+     "prompt": "Major functions of adaptive immunity (select all that apply):",
+     "choices": [
+      "Recognizing specific non-self antigens during antigen presentation",
+      "Generation of specific responses to eliminate particular pathogens",
+      "No immunological memory",
+      "Production of red blood cells"
+     ],
+     "answers": [
+      0,
+      1
+     ],
+     "points": 1,
+     "topic": "h",
+     "answerSource": "key",
+     "explanation": "Adaptive immunity recognizes specific antigens and mounts targeted responses, and it DOES have memory. RBC production is hematopoiesis, not an immune function."
+    },
+    {
+     "id": "i9s_1",
+     "num": "III-9.IgA-structure",
+     "type": "mc",
+     "prompt": "Which structure matches IgA?",
+     "choices": [
+      "a (pentamer)",
+      "b or c (monomer)",
+      "d (dimer)"
+     ],
+     "answer": 2,
+     "points": 1,
+     "topic": "h",
+     "answerSource": "key",
+     "explanation": "Secretory IgA is a dimer joined by a J chain and secretory component.",
+     "figures": [
+      {
+       "page": 8,
+       "box": [
+        0.15,
+        0.7,
+        0.4,
+        0.83
+       ]
+      },
+      {
+       "page": 9,
+       "box": [
+        0.15,
+        0.08,
+        0.4,
+        0.43
+       ]
+      }
+     ],
+     "context": "Match each immunoglobulin with its structure (drawings a-d) and its function. Drawings b and c are identical monomer (Y-shaped) structures, so they are combined into one choice here."
+    },
+    {
+     "id": "i9f_1",
+     "num": "III-9.IgA-function",
+     "type": "mc",
+     "prompt": "Which function matches IgA?",
+     "choices": [
+      "Help with immune function of mucous membranes",
+      "Most common antibodies circulating the blood; facilitates phagocytic destruction of microorganisms; provides main humoral immune response",
+      "Expressed in plasma membranes of immature B lymphocytes",
+      "Produced in response to an allergy or hypersensitivity",
+      "Released into the bloodstream early in the immune response; largest form of antibody"
+     ],
+     "answer": 0,
+     "points": 1,
+     "topic": "h",
+     "answerSource": "key",
+     "explanation": "It guards mucous membranes and is found in secretions (saliva, tears, breast milk).",
+     "context": "Match each immunoglobulin with its structure (drawings a-d) and its function. Drawings b and c are identical monomer (Y-shaped) structures, so they are combined into one choice here."
+    },
+    {
+     "id": "i9s_2",
+     "num": "III-9.IgD-structure",
+     "type": "mc",
+     "prompt": "Which structure matches IgD?",
+     "choices": [
+      "a (pentamer)",
+      "b or c (monomer)",
+      "d (dimer)"
+     ],
+     "answer": 1,
+     "points": 1,
+     "topic": "h",
+     "answerSource": "key",
+     "explanation": "IgD is a monomer.",
+     "figures": [
+      {
+       "page": 8,
+       "box": [
+        0.15,
+        0.7,
+        0.4,
+        0.83
+       ]
+      },
+      {
+       "page": 9,
+       "box": [
+        0.15,
+        0.08,
+        0.4,
+        0.43
+       ]
+      }
+     ],
+     "context": "Match each immunoglobulin with its structure (drawings a-d) and its function. Drawings b and c are identical monomer (Y-shaped) structures, so they are combined into one choice here."
+    },
+    {
+     "id": "i9f_2",
+     "num": "III-9.IgD-function",
+     "type": "mc",
+     "prompt": "Which function matches IgD?",
+     "choices": [
+      "Help with immune function of mucous membranes",
+      "Most common antibodies circulating the blood; facilitates phagocytic destruction of microorganisms; provides main humoral immune response",
+      "Expressed in plasma membranes of immature B lymphocytes",
+      "Produced in response to an allergy or hypersensitivity",
+      "Released into the bloodstream early in the immune response; largest form of antibody"
+     ],
+     "answer": 2,
+     "points": 1,
+     "topic": "h",
+     "answerSource": "key",
+     "explanation": "It is a B-cell receptor on the surface of naive (immature) B lymphocytes.",
+     "context": "Match each immunoglobulin with its structure (drawings a-d) and its function. Drawings b and c are identical monomer (Y-shaped) structures, so they are combined into one choice here."
+    },
+    {
+     "id": "i9s_3",
+     "num": "III-9.IgE-structure",
+     "type": "mc",
+     "prompt": "Which structure matches IgE?",
+     "choices": [
+      "a (pentamer)",
+      "b or c (monomer)",
+      "d (dimer)"
+     ],
+     "answer": 1,
+     "points": 1,
+     "topic": "h",
+     "answerSource": "key",
+     "explanation": "IgE is a monomer.",
+     "figures": [
+      {
+       "page": 8,
+       "box": [
+        0.15,
+        0.7,
+        0.4,
+        0.83
+       ]
+      },
+      {
+       "page": 9,
+       "box": [
+        0.15,
+        0.08,
+        0.4,
+        0.43
+       ]
+      }
+     ],
+     "context": "Match each immunoglobulin with its structure (drawings a-d) and its function. Drawings b and c are identical monomer (Y-shaped) structures, so they are combined into one choice here."
+    },
+    {
+     "id": "i9f_3",
+     "num": "III-9.IgE-function",
+     "type": "mc",
+     "prompt": "Which function matches IgE?",
+     "choices": [
+      "Help with immune function of mucous membranes",
+      "Most common antibodies circulating the blood; facilitates phagocytic destruction of microorganisms; provides main humoral immune response",
+      "Expressed in plasma membranes of immature B lymphocytes",
+      "Produced in response to an allergy or hypersensitivity",
+      "Released into the bloodstream early in the immune response; largest form of antibody"
+     ],
+     "answer": 3,
+     "points": 1,
+     "topic": "h",
+     "answerSource": "key",
+     "explanation": "It binds mast cells and basophils and triggers allergic (type I hypersensitivity) reactions.",
+     "context": "Match each immunoglobulin with its structure (drawings a-d) and its function. Drawings b and c are identical monomer (Y-shaped) structures, so they are combined into one choice here."
+    },
+    {
+     "id": "i9s_4",
+     "num": "III-9.IgG-structure",
+     "type": "mc",
+     "prompt": "Which structure matches IgG?",
+     "choices": [
+      "a (pentamer)",
+      "b or c (monomer)",
+      "d (dimer)"
+     ],
+     "answer": 1,
+     "points": 1,
+     "topic": "h",
+     "answerSource": "key",
+     "explanation": "IgG is a monomer.",
+     "figures": [
+      {
+       "page": 8,
+       "box": [
+        0.15,
+        0.7,
+        0.4,
+        0.83
+       ]
+      },
+      {
+       "page": 9,
+       "box": [
+        0.15,
+        0.08,
+        0.4,
+        0.43
+       ]
+      }
+     ],
+     "context": "Match each immunoglobulin with its structure (drawings a-d) and its function. Drawings b and c are identical monomer (Y-shaped) structures, so they are combined into one choice here."
+    },
+    {
+     "id": "i9f_4",
+     "num": "III-9.IgG-function",
+     "type": "mc",
+     "prompt": "Which function matches IgG?",
+     "choices": [
+      "Help with immune function of mucous membranes",
+      "Most common antibodies circulating the blood; facilitates phagocytic destruction of microorganisms; provides main humoral immune response",
+      "Expressed in plasma membranes of immature B lymphocytes",
+      "Produced in response to an allergy or hypersensitivity",
+      "Released into the bloodstream early in the immune response; largest form of antibody"
+     ],
+     "answer": 1,
+     "points": 1,
+     "topic": "h",
+     "answerSource": "key",
+     "explanation": "It is the most abundant antibody in blood, opsonizes microbes for phagocytosis and crosses the placenta.",
+     "context": "Match each immunoglobulin with its structure (drawings a-d) and its function. Drawings b and c are identical monomer (Y-shaped) structures, so they are combined into one choice here."
+    },
+    {
+     "id": "i9s_5",
+     "num": "III-9.IgM-structure",
+     "type": "mc",
+     "prompt": "Which structure matches IgM?",
+     "choices": [
+      "a (pentamer)",
+      "b or c (monomer)",
+      "d (dimer)"
+     ],
+     "answer": 0,
+     "points": 1,
+     "topic": "h",
+     "answerSource": "key",
+     "explanation": "Secreted IgM is a pentamer, the largest antibody.",
+     "figures": [
+      {
+       "page": 8,
+       "box": [
+        0.15,
+        0.7,
+        0.4,
+        0.83
+       ]
+      },
+      {
+       "page": 9,
+       "box": [
+        0.15,
+        0.08,
+        0.4,
+        0.43
+       ]
+      }
+     ],
+     "context": "Match each immunoglobulin with its structure (drawings a-d) and its function. Drawings b and c are identical monomer (Y-shaped) structures, so they are combined into one choice here."
+    },
+    {
+     "id": "i9f_5",
+     "num": "III-9.IgM-function",
+     "type": "mc",
+     "prompt": "Which function matches IgM?",
+     "choices": [
+      "Help with immune function of mucous membranes",
+      "Most common antibodies circulating the blood; facilitates phagocytic destruction of microorganisms; provides main humoral immune response",
+      "Expressed in plasma membranes of immature B lymphocytes",
+      "Produced in response to an allergy or hypersensitivity",
+      "Released into the bloodstream early in the immune response; largest form of antibody"
+     ],
+     "answer": 4,
+     "points": 1,
+     "topic": "h",
+     "answerSource": "key",
+     "explanation": "It is the first antibody made in a primary response.",
+     "context": "Match each immunoglobulin with its structure (drawings a-d) and its function. Drawings b and c are identical monomer (Y-shaped) structures, so they are combined into one choice here."
+    },
+    {
+     "id": "i10",
+     "num": "III-10",
+     "type": "mc",
+     "prompt": "Case study: Tom experienced flu-like symptoms for about a week. He felt completely healthy for years afterwards. Then, Tom suddenly began to experience rapid weight loss, prolonged swelling of lymph glands in his armpits, and recurring fever. What does Tom likely have?",
+     "choices": [
+      "Severe combined immunodeficiency",
+      "HIV/AIDS",
+      "Graves' Disease",
+      "Arthus reaction"
+     ],
+     "answer": 1,
+     "points": 1,
+     "topic": "i",
+     "answerSource": "key",
+     "explanation": "Acute HIV causes a brief flu-like illness, followed by years of clinical latency. Progression to AIDS then brings weight loss, swollen lymph nodes and recurrent fevers."
+    },
+    {
+     "id": "i11a",
+     "num": "III-11(1)",
+     "type": "short",
+     "prompt": "(1)_____ helper T cells become activated when antigen-presenting cells present antigen on MHC Class (2)_____. Fill in blank (1).",
+     "accept": [
+      "CD4+",
+      "CD4",
+      "CD4 positive"
+     ],
+     "points": 1,
+     "topic": "h",
+     "answerSource": "key",
+     "explanation": "Helper T cells carry the CD4 co-receptor, which binds MHC class II."
+    },
+    {
+     "id": "i11b",
+     "num": "III-11(2)",
+     "type": "short",
+     "prompt": "(1)_____ helper T cells become activated when antigen-presenting cells present antigen on MHC Class (2)_____. Fill in blank (2).",
+     "accept": [
+      "II",
+      "2",
+      "class II"
+     ],
+     "points": 1,
+     "topic": "h",
+     "answerSource": "key",
+     "explanation": "Professional antigen-presenting cells (dendritic cells, macrophages, B cells) show exogenous antigen on MHC class II to CD4+ helper T cells."
+    },
+    {
+     "id": "i12a",
+     "num": "III-12(1)",
+     "type": "short",
+     "prompt": "(1)_____ cytotoxic T cells become activated when nucleated body cells present antigen on MHC Class (2)_____. Fill in blank (1).",
+     "accept": [
+      "CD8+",
+      "CD8",
+      "CD8 positive"
+     ],
+     "points": 1,
+     "topic": "h",
+     "answerSource": "key",
+     "explanation": "Cytotoxic T cells carry the CD8 co-receptor, which binds MHC class I."
+    },
+    {
+     "id": "i12b",
+     "num": "III-12(2)",
+     "type": "short",
+     "prompt": "(1)_____ cytotoxic T cells become activated when nucleated body cells present antigen on MHC Class (2)_____. Fill in blank (2).",
+     "accept": [
+      "I",
+      "1",
+      "class I"
+     ],
+     "points": 1,
+     "topic": "h",
+     "answerSource": "key",
+     "explanation": "All nucleated cells display internal (e.g., viral) peptides on MHC class I, which CD8+ cytotoxic T cells survey."
+    },
+    {
+     "id": "i13",
+     "num": "III-13",
+     "type": "mc",
+     "prompt": "True or False: Humoral immunity utilizes B lymphocytes to produce antibodies that target intracellular pathogens (inside body cells).",
+     "choices": [
+      "True",
+      "False"
+     ],
+     "answer": 1,
+     "points": 1,
+     "topic": "h",
+     "answerSource": "key",
+     "explanation": "False. Antibodies act on extracellular pathogens and toxins in body fluids; intracellular pathogens are handled by cell-mediated immunity (cytotoxic T cells)."
+    },
+    {
+     "id": "i14",
+     "num": "III-14",
+     "type": "mc",
+     "prompt": "Toll-like receptors:",
+     "choices": [
+      "Do not span the membrane",
+      "Are linked to the innate immune system",
+      "Are not linked to inflammatory pathways",
+      "Are only present in vertebrates"
+     ],
+     "answer": 1,
+     "points": 1,
+     "topic": "g",
+     "answerSource": "key",
+     "explanation": "TLRs are transmembrane pattern-recognition receptors of innate immunity. They detect microbial molecules (PAMPs) and trigger inflammatory signaling, and they are also found in invertebrates."
+    },
+    {
+     "id": "i15",
+     "num": "III-15",
+     "type": "free",
+     "prompt": "Draw the change in the concentration of antibodies and immune response after initial and secondary exposure to pathogens.",
+     "rubric": [
+      {
+       "text": "Graph shows a small, delayed primary response after first exposure and a faster, much larger antibody peak after secondary exposure",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Antibody concentration vs. time: after the initial exposure there is a lag, then a small, low peak (the primary response) that falls off. After the second exposure the curve rises almost immediately to a much higher peak of high-affinity antibodies (the secondary response), which lasts longer.",
+     "points": 1,
+     "topic": "h",
+     "answerSource": "key",
+     "explanation": "Memory B cells made in the primary response allow a faster, stronger and longer-lasting secondary response."
+    },
+    {
+     "id": "i16",
+     "num": "III-16",
+     "type": "free",
+     "prompt": "What are the two components of adaptive immunity?",
+     "rubric": [
+      {
+       "text": "Humoral (antibody-mediated, B cell) immunity",
+       "pts": 1
+      },
+      {
+       "text": "Cell-mediated (T cell) immunity",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Humoral immunity and cell-mediated immunity.",
+     "points": 2,
+     "topic": "h",
+     "answerSource": "key",
+     "explanation": "Adaptive immunity works through B cells and antibodies (humoral) and through T cells acting directly (cell-mediated)."
+    },
+    {
+     "id": "i17",
+     "num": "III-17",
+     "type": "mc",
+     "prompt": "Identify the following condition:",
+     "choices": [
+      "Serum sickness",
+      "Contact dermatitis",
+      "Myasthenia gravis",
+      "Urticaria"
+     ],
+     "answer": 1,
+     "points": 1,
+     "topic": "i",
+     "answerSource": "key",
+     "explanation": "The photo shows patchy red, irritated skin where something touched it: contact dermatitis, a type IV (delayed) hypersensitivity.",
+     "figures": [
+      {
+       "page": 10,
+       "imgs": [
+        "p10i1"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "i18",
+     "num": "III-18",
+     "type": "mc",
+     "prompt": "Identify the following condition:",
+     "choices": [
+      "Hashimoto thyroiditis",
+      "Graves' disease",
+      "HIV/AIDS",
+      "Anaphylaxis"
+     ],
+     "answer": 1,
+     "points": 1,
+     "topic": "i",
+     "answerSource": "key",
+     "explanation": "Bulging eyes (exophthalmos) and an enlarged thyroid are classic for Graves' disease, an autoimmune hyperthyroidism caused by antibodies that stimulate the TSH receptor.",
+     "figures": [
+      {
+       "page": 10,
+       "imgs": [
+        "p10i2"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "i19",
+     "num": "III-19",
+     "type": "mc",
+     "prompt": "Identify the following condition:",
+     "choices": [
+      "Arthus reaction",
+      "Crohn's disease",
+      "Severe combined immunodeficiency",
+      "Common variable immunodeficiency"
+     ],
+     "answer": 0,
+     "points": 1,
+     "topic": "i",
+     "answerSource": "key",
+     "explanation": "A local red, swollen, indurated area (e.g., at an injection site) is an Arthus reaction, a localized type III (immune complex) hypersensitivity.",
+     "figures": [
+      {
+       "page": 10,
+       "box": [
+        0.17,
+        0.585,
+        0.36,
+        0.765
+       ]
+      }
+     ]
+    },
+    {
+     "id": "i20",
+     "num": "III-20",
+     "type": "mc",
+     "prompt": "Identify the following condition:",
+     "choices": [
+      "Multiple sclerosis",
+      "Pulmonary edema",
+      "Rheumatoid arthritis",
+      "Addison disease"
+     ],
+     "answer": 2,
+     "points": 1,
+     "topic": "i",
+     "answerSource": "key",
+     "explanation": "Swollen, deformed finger joints and knuckles are typical of rheumatoid arthritis, an autoimmune disease attacking the synovial joints.",
+     "figures": [
+      {
+       "page": 11,
+       "imgs": [
+        "p11i1"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "i22",
+     "num": "III-22",
+     "type": "mc",
+     "prompt": "Proteins that help your immune system recognize potential invaders are called",
+     "choices": [
+      "Histamine",
+      "Receptor",
+      "Antibody",
+      "Antigen"
+     ],
+     "answer": 3,
+     "points": 1,
+     "topic": "h",
+     "answerSource": "key",
+     "explanation": "The key gives antigen: the molecular markers (often proteins) on invaders that the immune system recognizes as foreign."
+    },
+    {
+     "id": "i23",
+     "num": "III-23",
+     "type": "mc",
+     "prompt": "What is a characteristic of an early stage of local inflammation?",
+     "choices": [
+      "Release of histamine",
+      "Fever",
+      "Anaphylactic shock",
+      "Lysis of microbes"
+     ],
+     "answer": 0,
+     "points": 1,
+     "topic": "g",
+     "answerSource": "key",
+     "explanation": "Mast cells release histamine early, causing vasodilation and leaky capillaries. Fever is a systemic response."
+    },
+    {
+     "id": "i24",
+     "num": "III-24",
+     "type": "mc",
+     "prompt": "Antibodies can mediate inflammation through activation of:",
+     "choices": [
+      "Plasma cells",
+      "Memory B cells",
+      "Cytotoxic T cells",
+      "Basophils and mast cells"
+     ],
+     "answer": 3,
+     "points": 1,
+     "topic": "g",
+     "answerSource": "key",
+     "explanation": "IgE bound to basophils and mast cells triggers their degranulation, releasing histamine and other inflammatory mediators."
+    },
+    {
+     "id": "i25",
+     "num": "III-25",
+     "type": "free",
+     "prompt": "Why is fetal antibody production uncommon?",
+     "rubric": [
+      {
+       "text": "The fetus has natural passive immunity from maternal antibodies (IgG crossing the placenta), and its own immune system is immature / rarely sees antigen",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "The developing fetus usually has natural passive immunity: maternal IgG crosses the placenta, and the fetus is rarely exposed to foreign antigens in the womb, so it seldom needs to make its own antibodies.",
+     "points": 1,
+     "topic": "h",
+     "answerSource": "key",
+     "explanation": "Maternal IgG crosses the placenta and protects the fetus, which lives in a mostly sterile environment."
+    },
+    {
+     "id": "i26",
+     "num": "III-26",
+     "type": "mc",
+     "prompt": "T lymphocytes make up ______ % of lymphocytes that circulate in peripheral blood.",
+     "choices": [
+      "5-10",
+      "30-40",
+      "50-60",
+      "70-80"
+     ],
+     "answer": 3,
+     "points": 1,
+     "topic": "h",
+     "answerSource": "key",
+     "explanation": "About 70-80% of circulating lymphocytes are T cells; B cells are about 10-15% and NK cells the rest."
+    },
+    {
+     "id": "i27",
+     "num": "III-27",
+     "type": "mc",
+     "prompt": "What are the four characteristics of specific defenses?",
+     "choices": [
+      "Innate, active, passive, adaptive",
+      "Specificity, memory, versatility, tolerance",
+      "Recognition, destruction, immunity, activation",
+      "None of the above"
+     ],
+     "answer": 1,
+     "points": 1,
+     "topic": "h",
+     "answerSource": "key",
+     "explanation": "Specific (adaptive) immunity is defined by specificity, versatility (a huge receptor diversity), memory and tolerance of self."
+    },
+    {
+     "id": "i28",
+     "num": "III-28",
+     "type": "multi",
+     "prompt": "Which of the following are nonspecific defenses? (select all that apply)",
+     "choices": [
+      "Hair",
+      "Phagocytosis",
+      "Skin",
+      "Inflammation"
+     ],
+     "answers": [
+      0,
+      1,
+      2,
+      3
+     ],
+     "points": 1,
+     "topic": "g",
+     "answerSource": "key",
+     "explanation": "All four are innate (nonspecific): hair and skin are barriers, while phagocytosis and inflammation are second-line defenses."
+    },
+    {
+     "id": "i29",
+     "num": "III-29",
+     "type": "multi",
+     "prompt": "Which of the following is a type of heavy chain in an immunoglobulin? (select all that apply)",
+     "choices": [
+      "α",
+      "δ",
+      "ε",
+      "π"
+     ],
+     "answers": [
+      0,
+      1,
+      2
+     ],
+     "points": 1,
+     "topic": "h",
+     "answerSource": "key",
+     "explanation": "The five heavy-chain classes are α (IgA), δ (IgD), ε (IgE), γ (IgG) and μ (IgM). There is no π heavy chain."
+    },
+    {
+     "id": "i30",
+     "num": "III-30",
+     "type": "mc",
+     "prompt": "A patient comes in with a rash on her arm. She tells you that she baked a cake with different ingredients than usual and noticed the rash a few hours after it was prepared and served. What type of hypersensitivity is this patient likely demonstrating?",
+     "choices": [
+      "Type I",
+      "Type II",
+      "Type III",
+      "Type IV"
+     ],
+     "answer": 0,
+     "points": 1,
+     "topic": "i",
+     "answerSource": "key",
+     "explanation": "The key gives Type I (IgE-mediated allergy to a new food ingredient, causing a rash/hives after eating). A rash only where the ingredients touched the skin, appearing a day or two later, would instead suggest type IV contact dermatitis."
+    }
+   ]
+  }
+ ]
+}

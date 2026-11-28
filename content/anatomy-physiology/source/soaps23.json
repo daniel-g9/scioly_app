@@ -1,0 +1,4114 @@
+{
+ "id": "soaps23",
+ "title": "SOAPS (Penn State) Invitational 2023",
+ "tournament": "Science Olympiad at Penn State (SOAPS) Invitational",
+ "year": 2023,
+ "division": "C",
+ "timeLimit": 50,
+ "officialKey": "partial",
+ "notes": "A 32-station image-based test (January 14, 2023), one point per question. Answers are from the official key, which has no answers for Station 22 (complement) or 30-6; those were worked out. Several key mistakes were corrected (1-1, 1-3, 1-5, 7-4/7-5, 10-5, 21-3/21-4, 25-2, 25-5, 27-5, 27-6), and each is explained with its question.",
+ "skipped": [
+  {
+   "num": "15-7",
+   "reason": "exact duplicate of 13-1 (allograft question) printed again at the end of Station 15"
+  },
+  {
+   "num": "cover",
+   "reason": "cover sheet and answer sheet: team/name fields only"
+  }
+ ],
+ "sections": [
+  {
+   "title": "Station 1: Innate Immune System",
+   "questions": [
+    {
+     "id": "s1q1",
+     "num": "1-1",
+     "type": "mc",
+     "prompt": "Match the Toll-like receptor to its function: TLR 9",
+     "choices": [
+      "Binds to triacylated lipoproteins as well as peptidoglycan in gram-positive bacteria",
+      "[Printed text is garbled: it repeats the flagellin description. The intended function is most likely: binds unmethylated CpG DNA of bacteria and viruses]",
+      "Binds to the protein flagellin found on bacterial flagella"
+     ],
+     "answer": 1,
+     "points": 1,
+     "topic": "g",
+     "answerSource": "corrected",
+     "explanation": "TLR9 sits in endosomes and recognizes unmethylated CpG DNA. The key gives A, but A (triacylated lipoproteins) describes TLR1/TLR2. Choice B's printed text is a garbled copy of C, so the CpG DNA function is our best reading of what was intended."
+    },
+    {
+     "id": "s1q2",
+     "num": "1-2",
+     "type": "mc",
+     "prompt": "Match the Toll-like receptor to its function: TLR 5",
+     "choices": [
+      "Binds to triacylated lipoproteins as well as peptidoglycan in gram-positive bacteria",
+      "[Printed text is garbled: it repeats the flagellin description. The intended function is most likely: binds unmethylated CpG DNA of bacteria and viruses]",
+      "Binds to the protein flagellin found on bacterial flagella"
+     ],
+     "answer": 2,
+     "points": 1,
+     "topic": "g",
+     "answerSource": "key",
+     "explanation": "TLR5 is the surface receptor for flagellin, the protein that makes up bacterial flagella."
+    },
+    {
+     "id": "s1q3",
+     "num": "1-3",
+     "type": "mc",
+     "prompt": "Match the Toll-like receptor to its function: TLR 1",
+     "choices": [
+      "Binds to triacylated lipoproteins as well as peptidoglycan in gram-positive bacteria",
+      "[Printed text is garbled: it repeats the flagellin description. The intended function is most likely: binds unmethylated CpG DNA of bacteria and viruses]",
+      "Binds to the protein flagellin found on bacterial flagella"
+     ],
+     "answer": 0,
+     "points": 1,
+     "topic": "g",
+     "answerSource": "corrected",
+     "explanation": "TLR1 pairs with TLR2 to recognize triacylated lipoproteins (TLR2 also senses peptidoglycan of gram-positive bacteria). The key gives B, but B is a garbled flagellin description; A is the TLR1 function."
+    },
+    {
+     "id": "s1q4",
+     "num": "1-4",
+     "type": "mc",
+     "prompt": "True or false: TLR 1, 2, 4, 5, 6, and 10 recognize molecular patterns belonging to bacteria, protozoa, and fungi while TLR 3, 7, 8, and 9 recognize molecular patterns of nucleic acids of viruses.",
+     "choices": [
+      "True",
+      "False"
+     ],
+     "answer": 0,
+     "points": 1,
+     "topic": "g",
+     "answerSource": "key",
+     "explanation": "The surface TLRs (1, 2, 4, 5, 6, 10) bind microbial membrane and wall components. The endosomal TLRs (3, 7, 8, 9) bind nucleic acids: dsRNA, ssRNA and CpG DNA."
+    },
+    {
+     "id": "s1q5",
+     "num": "1-5",
+     "type": "mc",
+     "prompt": "True or false: The innate immune system has increased specificity when compared with the adaptive immune system.",
+     "choices": [
+      "True",
+      "False"
+     ],
+     "answer": 1,
+     "points": 1,
+     "topic": "g",
+     "answerSource": "corrected",
+     "explanation": "The innate system recognizes broad patterns shared by many microbes (PAMPs); the adaptive system's antibodies and T-cell receptors are highly specific. The key says True, which is backwards."
+    },
+    {
+     "id": "s1q6",
+     "num": "1-6",
+     "type": "mc",
+     "prompt": "True or false: Complement proteins are a part of the innate immune system.",
+     "choices": [
+      "True",
+      "False"
+     ],
+     "answer": 0,
+     "points": 1,
+     "topic": "g",
+     "answerSource": "key",
+     "explanation": "Complement is a set of plasma proteins that act without prior exposure (innate), though the classical pathway can be triggered by antibodies."
+    }
+   ]
+  },
+  {
+   "title": "Station 2: Layers of the Alimentary Tract: Esophagus",
+   "questions": [
+    {
+     "id": "s2q1",
+     "num": "2-1",
+     "type": "mc",
+     "prompt": "Label this histology cross-section of the esophagus. What layer is labeled 1?",
+     "choices": [
+      "Muscularis externa",
+      "Lamina propria",
+      "Muscularis mucosa",
+      "Submucosa",
+      "Mucosa",
+      "Epithelium"
+     ],
+     "answer": 2,
+     "points": 1,
+     "topic": "d",
+     "answerSource": "key",
+     "explanation": "Label 1 points to the thin smooth muscle band at the base of the mucosa, the muscularis mucosae, which separates the mucosa from the submucosa.",
+     "figures": [
+      {
+       "page": 2,
+       "imgs": [
+        "p2i1"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "s2q2",
+     "num": "2-2",
+     "type": "mc",
+     "prompt": "Label this histology cross-section of the esophagus. What layer is labeled 2?",
+     "choices": [
+      "Muscularis externa",
+      "Lamina propria",
+      "Muscularis mucosa",
+      "Submucosa",
+      "Mucosa",
+      "Epithelium"
+     ],
+     "answer": 1,
+     "points": 1,
+     "topic": "d",
+     "answerSource": "key",
+     "explanation": "Label 2 points to the loose connective tissue just under the epithelium in a mucosal fold, the lamina propria.",
+     "figures": [
+      {
+       "page": 2,
+       "imgs": [
+        "p2i1"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "s2q3",
+     "num": "2-3",
+     "type": "mc",
+     "prompt": "Label this histology cross-section of the esophagus. What layer is labeled 3?",
+     "choices": [
+      "Muscularis externa",
+      "Lamina propria",
+      "Muscularis mucosa",
+      "Submucosa",
+      "Mucosa",
+      "Epithelium"
+     ],
+     "answer": 3,
+     "points": 1,
+     "topic": "d",
+     "answerSource": "key",
+     "explanation": "Label 3 points to the paler connective tissue layer outside the mucosa, the submucosa, which holds the larger vessels and esophageal glands.",
+     "figures": [
+      {
+       "page": 2,
+       "imgs": [
+        "p2i1"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "s2q4",
+     "num": "2-4",
+     "type": "mc",
+     "prompt": "Label this histology cross-section of the esophagus. What layer is labeled 4?",
+     "choices": [
+      "Muscularis externa",
+      "Lamina propria",
+      "Muscularis mucosa",
+      "Submucosa",
+      "Mucosa",
+      "Epithelium"
+     ],
+     "answer": 4,
+     "points": 1,
+     "topic": "d",
+     "answerSource": "key",
+     "explanation": "The bracket at 4 spans the whole inner lining layer (epithelium + lamina propria + muscularis mucosae), the mucosa.",
+     "figures": [
+      {
+       "page": 2,
+       "imgs": [
+        "p2i1"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "s2q5",
+     "num": "2-5",
+     "type": "mc",
+     "prompt": "Label this histology cross-section of the esophagus. What layer is labeled 5?",
+     "choices": [
+      "Muscularis externa",
+      "Lamina propria",
+      "Muscularis mucosa",
+      "Submucosa",
+      "Mucosa",
+      "Epithelium"
+     ],
+     "answer": 5,
+     "points": 1,
+     "topic": "d",
+     "answerSource": "key",
+     "explanation": "Label 5 points to the dark-pink lining on the folds, the stratified squamous epithelium.",
+     "figures": [
+      {
+       "page": 2,
+       "imgs": [
+        "p2i1"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "s2q6",
+     "num": "2-6",
+     "type": "mc",
+     "prompt": "Label this histology cross-section of the esophagus. What layer is labeled 6?",
+     "choices": [
+      "Muscularis externa",
+      "Lamina propria",
+      "Muscularis mucosa",
+      "Submucosa",
+      "Mucosa",
+      "Epithelium"
+     ],
+     "answer": 0,
+     "points": 1,
+     "topic": "d",
+     "answerSource": "key",
+     "explanation": "Label 6 is the thick outer band of muscle, the muscularis externa (inner circular and outer longitudinal layers).",
+     "figures": [
+      {
+       "page": 2,
+       "imgs": [
+        "p2i1"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Station 3: Lung Anatomy as Seen on Chest X-ray",
+   "questions": [
+    {
+     "id": "s3q1",
+     "num": "3-1",
+     "type": "short",
+     "prompt": "In which lobe of the lungs is the pneumonia (example: left lower lobe)? Chest X-ray, Question 1.",
+     "accept": [
+      "right middle lobe",
+      "RML",
+      "middle lobe"
+     ],
+     "points": 1,
+     "topic": "a",
+     "answerSource": "key",
+     "explanation": "The haziness blurs the right heart border, and on the lateral view (circled) the opacity sits in front, bounded by the fissures: the right middle lobe.",
+     "figures": [
+      {
+       "page": 3,
+       "box": [
+        0.04,
+        0.15,
+        0.51,
+        0.54
+       ]
+      }
+     ]
+    },
+    {
+     "id": "s3q2",
+     "num": "3-2",
+     "type": "short",
+     "prompt": "In which lobe of the lungs is the pneumonia (example: left lower lobe)? Chest X-ray, Question 2.",
+     "accept": [
+      "left upper lobe",
+      "LUL"
+     ],
+     "points": 1,
+     "topic": "a",
+     "answerSource": "key",
+     "explanation": "The arrows mark an opacity in the upper half of the left lung, the left upper lobe.",
+     "figures": [
+      {
+       "page": 3,
+       "box": [
+        0.61,
+        0.15,
+        0.915,
+        0.505
+       ]
+      }
+     ]
+    },
+    {
+     "id": "s3q3",
+     "num": "3-3",
+     "type": "short",
+     "prompt": "In which lobe of the lungs is the pneumonia (example: left lower lobe)? Chest X-ray, Question 3.",
+     "accept": [
+      "right lower lobe",
+      "RLL"
+     ],
+     "points": 1,
+     "topic": "a",
+     "answerSource": "key",
+     "explanation": "The opacity is at the right base, and on the lateral view it lies behind the major fissure over the lower spine: the right lower lobe.",
+     "figures": [
+      {
+       "page": 3,
+       "box": [
+        0.05,
+        0.6,
+        0.58,
+        0.95
+       ]
+      }
+     ]
+    },
+    {
+     "id": "s3q4",
+     "num": "3-4",
+     "type": "short",
+     "prompt": "In which lobe of the lungs is the pneumonia (example: left lower lobe)? Chest X-ray, Question 4.",
+     "accept": [
+      "right upper lobe",
+      "RUL"
+     ],
+     "points": 1,
+     "topic": "a",
+     "answerSource": "key",
+     "explanation": "The consolidation is in the upper right lung field, above the horizontal fissure: the right upper lobe.",
+     "figures": [
+      {
+       "page": 3,
+       "box": [
+        0.625,
+        0.53,
+        0.9,
+        0.97
+       ]
+      }
+     ]
+    },
+    {
+     "id": "s3q5",
+     "num": "3-5",
+     "type": "short",
+     "prompt": "In which lobe of the lungs is the pneumonia (example: left lower lobe)? Chest X-ray, Question 5.",
+     "accept": [
+      "left lower lobe",
+      "LLL"
+     ],
+     "points": 1,
+     "topic": "a",
+     "answerSource": "key",
+     "explanation": "The opacity is in the lower left lung field behind the heart shadow: the left lower lobe.",
+     "figures": [
+      {
+       "page": 4,
+       "box": [
+        0.05,
+        0.1,
+        0.34,
+        0.44
+       ]
+      }
+     ]
+    },
+    {
+     "id": "s3q6",
+     "num": "3-6",
+     "type": "short",
+     "prompt": "Chest X-ray 6: In what structure is the tip of the tube indicated by the arrow? (Hint: it is used for a ventilator to provide oxygen to the lung.)",
+     "accept": [
+      "trachea"
+     ],
+     "points": 1,
+     "topic": "a",
+     "answerSource": "key",
+     "explanation": "This is an endotracheal tube; its tip should sit in the trachea a few centimeters above the carina.",
+     "figures": [
+      {
+       "page": 4,
+       "box": [
+        0.05,
+        0.55,
+        0.46,
+        0.97
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Station 4: Classes of Immunoglobulins",
+   "questions": [
+    {
+     "id": "s4q1",
+     "num": "4-1",
+     "type": "mc",
+     "prompt": "You are a family practice doctor working in a clinic when a patient comes in with a history of a parasitic worm infection. You want to order a blood test to determine if she is mounting an immune response. Which immunoglobulin level would you check?",
+     "choices": [
+      "IgA",
+      "IgD",
+      "IgE",
+      "IgG",
+      "IgM"
+     ],
+     "answer": 2,
+     "points": 1,
+     "topic": "h",
+     "answerSource": "key",
+     "explanation": "IgE (with eosinophils) is the main antibody response to helminths, and IgE levels rise in parasitic worm infections."
+    },
+    {
+     "id": "s4q2",
+     "num": "4-2",
+     "type": "mc",
+     "prompt": "You are a pediatrician who takes a swab along the surface of a patient's throat to see if he is producing any antibodies to a recent bacterial infection. Which immunoglobulin level would you check?",
+     "choices": [
+      "IgA",
+      "IgD",
+      "IgE",
+      "IgG",
+      "IgM"
+     ],
+     "answer": 0,
+     "points": 1,
+     "topic": "h",
+     "answerSource": "key",
+     "explanation": "Secretory IgA is the antibody of mucosal surfaces such as the throat, gut and airways."
+    },
+    {
+     "id": "s4q3",
+     "num": "4-3",
+     "type": "mc",
+     "prompt": "You are an obstetrician/gynecologist (OB/GYN) and wish to see if maternal antibodies have crossed the placenta from the mother into a newborn's blood. Which immunoglobulin blood level would you check?",
+     "choices": [
+      "IgA",
+      "IgD",
+      "IgE",
+      "IgG",
+      "IgM"
+     ],
+     "answer": 3,
+     "points": 1,
+     "topic": "h",
+     "answerSource": "key",
+     "explanation": "IgG is the only antibody class that crosses the placenta (through FcRn receptors), giving the newborn passive immunity."
+    },
+    {
+     "id": "s4q4",
+     "num": "4-4",
+     "type": "mc",
+     "prompt": "You are an infectious disease doctor who wants to see if your patient has developed an antibody response to a first time COVID infection which most likely occurred about two weeks ago. Which immunoglobulin blood level would you check?",
+     "choices": [
+      "IgA",
+      "IgD",
+      "IgE",
+      "IgG",
+      "IgM"
+     ],
+     "answer": 4,
+     "points": 1,
+     "topic": "h",
+     "answerSource": "key",
+     "explanation": "IgM is the first antibody made in a primary immune response, so it marks a recent, first-time infection."
+    },
+    {
+     "id": "s4q5",
+     "num": "4-5",
+     "type": "mc",
+     "prompt": "You are an immunologist who wishes to determine the function of a type of immunoglobulin that binds to B cell surfaces and stimulates IgM production. Which immunoglobulin type are you studying?",
+     "choices": [
+      "IgA",
+      "IgD",
+      "IgE",
+      "IgG",
+      "IgM"
+     ],
+     "answer": 1,
+     "points": 1,
+     "topic": "h",
+     "answerSource": "key",
+     "explanation": "IgD sits (with IgM) on the surface of naive B cells as an antigen receptor and helps activate them."
+    },
+    {
+     "id": "s4q6",
+     "num": "4-6",
+     "type": "mc",
+     "prompt": "You are a student researcher and run an assay to isolate an immunoglobulin dimer. Which class of immunoglobulin have you most likely isolated?",
+     "choices": [
+      "IgA",
+      "IgD",
+      "IgE",
+      "IgG",
+      "IgM"
+     ],
+     "answer": 0,
+     "points": 1,
+     "topic": "h",
+     "answerSource": "key",
+     "explanation": "Secretory IgA is a dimer joined by a J chain; IgM is a pentamer, and the others are monomers."
+    }
+   ],
+   "context": "Name the immunoglobulin associated with each clinical scenario (IgA, IgE, IgG, IgD, IgM)."
+  },
+  {
+   "title": "Station 5: Pulmonary Function Tests",
+   "questions": [
+    {
+     "id": "s5q1",
+     "num": "5-1",
+     "type": "mc",
+     "prompt": "Mr. Marlboro is a long time smoker and you suspect he has a diagnosis of COPD. Would you expect the FEV1/FVC ratio to be significantly increased, significantly decreased, or about the same as a normal patient to help confirm your diagnosis?",
+     "choices": [
+      "Significantly increased",
+      "Significantly decreased",
+      "About the same as a normal patient"
+     ],
+     "answer": 1,
+     "points": 1,
+     "topic": "c",
+     "answerSource": "key",
+     "explanation": "In obstructive disease like COPD, air is exhaled slowly, so FEV1 falls more than FVC and FEV1/FVC drops below about 0.70."
+    },
+    {
+     "id": "s5q2",
+     "num": "5-2",
+     "type": "mc",
+     "prompt": "Your next patient worked in an asbestos field and you suspect she has lung fibrosis. Would you expect the FEV1/FVC ratio to be significantly increased, significantly decreased, or about the same as a normal patient to help confirm your diagnosis?",
+     "choices": [
+      "Significantly increased",
+      "Significantly decreased",
+      "About the same as a normal patient"
+     ],
+     "answer": 2,
+     "points": 1,
+     "topic": "c",
+     "answerSource": "key",
+     "explanation": "In restrictive disease both FEV1 and FVC fall together, so the ratio is normal (or even slightly raised). The key's answer is 'about the same'."
+    },
+    {
+     "id": "s5q3",
+     "num": "5-3",
+     "type": "mc",
+     "prompt": "Ms. Parakeet works in a bird shop and cleans out the cages; you think she also has lung fibrosis. Would you expect the FVC in this patient to be significantly increased, significantly decreased, or roughly the same as a normal patient to help confirm her diagnosis?",
+     "choices": [
+      "Significantly increased",
+      "Significantly decreased",
+      "About the same as a normal patient"
+     ],
+     "answer": 1,
+     "points": 1,
+     "topic": "c",
+     "answerSource": "key",
+     "explanation": "Fibrosis stiffens the lungs so they can't fully expand, which lowers lung volumes including FVC."
+    },
+    {
+     "id": "s5q4",
+     "num": "5-4",
+     "type": "mc",
+     "prompt": "Mr. Marlboro is taking rapid shallow breaths. Are you suspecting restrictive or obstructive lung disease?",
+     "choices": [
+      "Restrictive",
+      "Obstructive"
+     ],
+     "answer": 0,
+     "points": 1,
+     "topic": "c",
+     "answerSource": "key",
+     "explanation": "Stiff, restrictive lungs take a lot of work to stretch, so patients use rapid shallow breaths. The question asks about the breathing pattern, even though the earlier question described him as a COPD patient."
+    },
+    {
+     "id": "s5q5",
+     "num": "5-5",
+     "type": "mc",
+     "prompt": "Ms. Parakeet is taking slow deep breaths. Are you suspecting restrictive or obstructive lung disease?",
+     "choices": [
+      "Restrictive",
+      "Obstructive"
+     ],
+     "answer": 1,
+     "points": 1,
+     "topic": "c",
+     "answerSource": "key",
+     "explanation": "In obstructive disease, airway resistance is the problem, so slow deep breaths (with long exhalation) are most efficient. The question asks about the breathing pattern, even though the earlier question described her as having fibrosis."
+    },
+    {
+     "id": "s5q6",
+     "num": "5-6",
+     "type": "mc",
+     "prompt": "You are a pulmonologist in the ICU. You need to adjust the ventilator settings for tidal volume on a patient who weighs 80 kg. Which is the correct setting to use?",
+     "choices": [
+      "3 mL/kg",
+      "6 mL/kg",
+      "9 mL/kg"
+     ],
+     "answer": 1,
+     "points": 1,
+     "topic": "b",
+     "answerSource": "key",
+     "explanation": "Lung-protective ventilation uses about 6 mL/kg of (ideal) body weight, here about 480 mL, to avoid overstretching the alveoli."
+    }
+   ]
+  },
+  {
+   "title": "Station 6: Liver Anatomy",
+   "questions": [
+    {
+     "id": "s6q1",
+     "num": "6-1",
+     "type": "short",
+     "prompt": "What is the ligament labeled as \"A\"?",
+     "accept": [
+      "coronary ligament"
+     ],
+     "points": 1,
+     "topic": "d",
+     "answerSource": "key",
+     "explanation": "A is at the top of the liver where the peritoneum reflects onto the diaphragm: the coronary ligament.",
+     "figures": [
+      {
+       "page": 8,
+       "box": [
+        0.07,
+        0.45,
+        0.95,
+        0.94
+       ]
+      }
+     ]
+    },
+    {
+     "id": "s6q2",
+     "num": "6-2",
+     "type": "short",
+     "prompt": "Which lobe of the liver is labeled as \"B\"?",
+     "accept": [
+      "left lobe",
+      "left lobe of the liver"
+     ],
+     "points": 1,
+     "topic": "d",
+     "answerSource": "key",
+     "explanation": "In this front view, the patient's left is on the viewer's right. B lies left of the falciform ligament: the left lobe.",
+     "figures": [
+      {
+       "page": 8,
+       "box": [
+        0.07,
+        0.45,
+        0.95,
+        0.94
+       ]
+      }
+     ]
+    },
+    {
+     "id": "s6q3",
+     "num": "6-3",
+     "type": "short",
+     "prompt": "Which lobe of the liver is labeled as \"C\"?",
+     "accept": [
+      "right lobe",
+      "right lobe of the liver"
+     ],
+     "points": 1,
+     "topic": "d",
+     "answerSource": "key",
+     "explanation": "C is on the patient's right side of the falciform ligament: the right lobe.",
+     "figures": [
+      {
+       "page": 8,
+       "box": [
+        0.07,
+        0.45,
+        0.95,
+        0.94
+       ]
+      }
+     ]
+    },
+    {
+     "id": "s6q4",
+     "num": "6-4",
+     "type": "short",
+     "prompt": "What is the structure labeled as \"D\"?",
+     "accept": [
+      "falciform ligament"
+     ],
+     "points": 1,
+     "topic": "d",
+     "answerSource": "key",
+     "explanation": "D is the falciform ligament, the thin peritoneal fold running down the front surface between the right and left lobes.",
+     "figures": [
+      {
+       "page": 8,
+       "box": [
+        0.07,
+        0.45,
+        0.95,
+        0.94
+       ]
+      }
+     ]
+    },
+    {
+     "id": "s6q5",
+     "num": "6-5",
+     "type": "short",
+     "prompt": "What is the structure labeled as \"E\"?",
+     "accept": [
+      "gallbladder",
+      "gall bladder"
+     ],
+     "points": 1,
+     "topic": "d",
+     "answerSource": "key",
+     "explanation": "E is the gallbladder, peeking out under the inferior border of the right lobe.",
+     "figures": [
+      {
+       "page": 8,
+       "box": [
+        0.07,
+        0.45,
+        0.95,
+        0.94
+       ]
+      }
+     ]
+    },
+    {
+     "id": "s6q6",
+     "num": "6-6",
+     "type": "short",
+     "prompt": "Which lobe of the liver, which abuts the inferior vena cava, do you not see in this picture?",
+     "accept": [
+      "caudate lobe",
+      "caudate"
+     ],
+     "points": 1,
+     "topic": "d",
+     "answerSource": "key",
+     "explanation": "The caudate lobe is on the posterior/visceral surface next to the IVC, so it isn't visible from the front. (The quadrate lobe is also on the visceral surface but doesn't touch the IVC.)",
+     "figures": [
+      {
+       "page": 8,
+       "box": [
+        0.07,
+        0.45,
+        0.95,
+        0.94
+       ]
+      }
+     ]
+    }
+   ],
+   "context": "You are a pathologist processing a liver specimen in the morgue."
+  },
+  {
+   "title": "Station 7: HIV/AIDS",
+   "questions": [
+    {
+     "id": "s7q1",
+     "num": "7-1",
+     "type": "mc",
+     "prompt": "Your first patient is newly diagnosed HIV+. You order a CD4 blood count and the result comes back at 350 cells/cc. Does this patient have a diagnosis of AIDS (Acquired Immunodeficiency Syndrome)?",
+     "choices": [
+      "Yes",
+      "No"
+     ],
+     "answer": 1,
+     "points": 1,
+     "topic": "i",
+     "answerSource": "key",
+     "explanation": "AIDS is defined by a CD4 count below 200 cells/mm³ (or an AIDS-defining illness); 350 is low but not AIDS."
+    },
+    {
+     "id": "s7q2",
+     "num": "7-2",
+     "type": "mc",
+     "prompt": "Is HIV a DNA virus or an RNA virus?",
+     "choices": [
+      "DNA virus",
+      "RNA virus"
+     ],
+     "answer": 1,
+     "points": 1,
+     "topic": "i",
+     "answerSource": "key",
+     "explanation": "HIV is a retrovirus with an RNA genome that reverse transcriptase copies into DNA."
+    },
+    {
+     "id": "s7q3",
+     "num": "7-3",
+     "type": "short",
+     "prompt": "What is the general name of the type of infection that occurs more often and is more severe in people with weakened immune systems than in people with healthy immune systems?",
+     "accept": [
+      "opportunistic infection",
+      "opportunistic",
+      "opportunistic infections"
+     ],
+     "points": 1,
+     "topic": "i",
+     "answerSource": "key",
+     "explanation": "Opportunistic infections, such as Pneumocystis pneumonia, CMV and toxoplasmosis, take advantage of a weakened immune system."
+    },
+    {
+     "id": "s7q4",
+     "num": "7-4",
+     "type": "short",
+     "prompt": "Your next patient has advanced HIV. You notice he has painless purplish growths on his skin. What is the most likely diagnosis?",
+     "accept": [
+      "Kaposi's sarcoma",
+      "Kaposi sarcoma",
+      "Kaposi"
+     ],
+     "points": 1,
+     "topic": "i",
+     "answerSource": "corrected",
+     "explanation": "Painless purple skin lesions in advanced HIV are Kaposi sarcoma, a tumor caused by human herpesvirus 8. The key's answers for 4 and 5 are swapped (it gives PCP here)."
+    },
+    {
+     "id": "s7q5",
+     "num": "7-5",
+     "type": "short",
+     "prompt": "The next patient, Mr. Icant Breath, has clinical AIDS with a dry cough caused by a fungal infection. The chest X-ray and sample from washings of his bronchus (GMS stain of bronchoalveolar lavage) are shown. What is the fungus most commonly associated with AIDS in this scenario?",
+     "accept": [
+      "Pneumocystis jirovecii",
+      "Pneumocystis",
+      "PCP",
+      "Pneumocystis carinii",
+      "Pneumocystis jiroveci",
+      "Pneumocystis pneumonia"
+     ],
+     "points": 1,
+     "topic": "i",
+     "answerSource": "corrected",
+     "explanation": "Dry cough, diffuse interstitial opacities and cup-shaped cysts on GMS (silver) stain point to Pneumocystis jirovecii pneumonia (PCP). The key's answers for 4 and 5 are swapped (it gives Kaposi's sarcoma here).",
+     "figures": [
+      {
+       "page": 9,
+       "box": [
+        0.05,
+        0.48,
+        0.97,
+        0.93
+       ]
+      }
+     ]
+    },
+    {
+     "id": "s7q6",
+     "num": "7-6",
+     "type": "short",
+     "prompt": "What type of therapy has greatly prolonged the life expectancy of HIV patients?",
+     "accept": [
+      "antiretroviral therapy",
+      "antiretroviral",
+      "ART",
+      "HAART",
+      "highly active antiretroviral therapy",
+      "antiretrovirals"
+     ],
+     "points": 1,
+     "topic": "i",
+     "answerSource": "key",
+     "explanation": "Combination antiretroviral therapy (ART/HAART) suppresses viral replication, letting CD4 counts recover; treated patients now have near-normal life expectancy."
+    }
+   ],
+   "context": "You are an intern and are following patients on the HIV service."
+  },
+  {
+   "title": "Station 8: Alveoli",
+   "questions": [
+    {
+     "id": "s8q1",
+     "num": "8-1",
+     "type": "short",
+     "prompt": "What type of cell is \"A\"?",
+     "accept": [
+      "type II pneumocyte",
+      "type 2 pneumocyte",
+      "type II alveolar cell",
+      "type 2 alveolar cell",
+      "great alveolar cell",
+      "septal cell"
+     ],
+     "points": 1,
+     "topic": "a",
+     "answerSource": "key",
+     "explanation": "A points to plump cells with rounded nuclei at the alveolar corners: type II pneumocytes.",
+     "figures": [
+      {
+       "page": 10,
+       "box": [
+        0.05,
+        0.13,
+        0.95,
+        0.58
+       ]
+      }
+     ]
+    },
+    {
+     "id": "s8q2",
+     "num": "8-2",
+     "type": "short",
+     "prompt": "What type of cell is \"B\"?",
+     "accept": [
+      "type I pneumocyte",
+      "type 1 pneumocyte",
+      "type I alveolar cell",
+      "type 1 alveolar cell",
+      "squamous alveolar cell"
+     ],
+     "points": 1,
+     "topic": "a",
+     "answerSource": "key",
+     "explanation": "B points to a very thin, flat cell lining the alveolar wall: a type I pneumocyte, which forms the gas-exchange surface.",
+     "figures": [
+      {
+       "page": 10,
+       "box": [
+        0.05,
+        0.13,
+        0.95,
+        0.58
+       ]
+      }
+     ]
+    },
+    {
+     "id": "s8q3",
+     "num": "8-3",
+     "type": "mc",
+     "prompt": "Which letter would you expect to secrete surfactant?",
+     "choices": [
+      "A",
+      "B"
+     ],
+     "answer": 0,
+     "points": 1,
+     "topic": "a",
+     "answerSource": "key",
+     "explanation": "Type II pneumocytes (A) secrete surfactant from their lamellar bodies.",
+     "figures": [
+      {
+       "page": 10,
+       "box": [
+        0.05,
+        0.13,
+        0.95,
+        0.58
+       ]
+      }
+     ]
+    },
+    {
+     "id": "s8q4",
+     "num": "8-4",
+     "type": "short",
+     "prompt": "What structure is labeled as \"C\"?",
+     "accept": [
+      "alveolar duct"
+     ],
+     "points": 1,
+     "topic": "a",
+     "answerSource": "key",
+     "explanation": "C is an alveolar duct, the airway whose walls are lined with alveolar openings, leading to alveolar sacs.",
+     "figures": [
+      {
+       "page": 10,
+       "box": [
+        0.05,
+        0.13,
+        0.95,
+        0.58
+       ]
+      }
+     ]
+    },
+    {
+     "id": "s8q5",
+     "num": "8-5",
+     "type": "short",
+     "prompt": "What structure is labeled as \"D\"?",
+     "accept": [
+      "alveolar sac",
+      "alveolar sacs"
+     ],
+     "points": 1,
+     "topic": "a",
+     "answerSource": "key",
+     "explanation": "D spans an alveolar sac, a cluster of alveoli that open off the end of an alveolar duct.",
+     "figures": [
+      {
+       "page": 10,
+       "box": [
+        0.05,
+        0.13,
+        0.95,
+        0.58
+       ]
+      }
+     ]
+    },
+    {
+     "id": "s8q6",
+     "num": "8-6",
+     "type": "short",
+     "prompt": "What structure is labeled as \"E\"?",
+     "accept": [
+      "alveolus",
+      "alveoli"
+     ],
+     "points": 1,
+     "topic": "a",
+     "answerSource": "key",
+     "explanation": "E marks a single alveolus, one of the small air spaces where gas exchange happens.",
+     "figures": [
+      {
+       "page": 10,
+       "box": [
+        0.05,
+        0.13,
+        0.95,
+        0.58
+       ]
+      }
+     ]
+    }
+   ],
+   "context": "Refer to the histological stains."
+  },
+  {
+   "title": "Station 9: Crohn's Disease and Ulcerative Colitis",
+   "questions": [
+    {
+     "id": "s9q1",
+     "num": "9-1",
+     "type": "mc",
+     "prompt": "Continuous and uniform bowel inflammation",
+     "choices": [
+      "Ulcerative colitis only",
+      "Crohn's disease only",
+      "Both ulcerative colitis and Crohn's disease",
+      "Neither ulcerative colitis nor Crohn's disease"
+     ],
+     "answer": 0,
+     "points": 1,
+     "topic": "f",
+     "answerSource": "key",
+     "explanation": "Ulcerative colitis spreads continuously from the rectum upward; Crohn's has patchy 'skip lesions'."
+    },
+    {
+     "id": "s9q2",
+     "num": "9-2",
+     "type": "mc",
+     "prompt": "Transmural inflammation (involving all layers of the bowel wall)",
+     "choices": [
+      "Ulcerative colitis only",
+      "Crohn's disease only",
+      "Both ulcerative colitis and Crohn's disease",
+      "Neither ulcerative colitis nor Crohn's disease"
+     ],
+     "answer": 1,
+     "points": 1,
+     "topic": "f",
+     "answerSource": "key",
+     "explanation": "Crohn's inflammation goes through the full wall (causing fistulas and strictures); UC is limited to the mucosa and submucosa."
+    },
+    {
+     "id": "s9q3",
+     "num": "9-3",
+     "type": "mc",
+     "prompt": "Involves the terminal ileum",
+     "choices": [
+      "Ulcerative colitis only",
+      "Crohn's disease only",
+      "Both ulcerative colitis and Crohn's disease",
+      "Neither ulcerative colitis nor Crohn's disease"
+     ],
+     "answer": 1,
+     "points": 1,
+     "topic": "f",
+     "answerSource": "key",
+     "explanation": "Crohn's most often affects the terminal ileum; UC involves only the colon and rectum (apart from mild 'backwash ileitis')."
+    },
+    {
+     "id": "s9q4",
+     "num": "9-4",
+     "type": "mc",
+     "prompt": "Age of onset is typically 15-35 and 55-70 years old",
+     "choices": [
+      "Ulcerative colitis only",
+      "Crohn's disease only",
+      "Both ulcerative colitis and Crohn's disease",
+      "Neither ulcerative colitis nor Crohn's disease"
+     ],
+     "answer": 2,
+     "points": 1,
+     "topic": "f",
+     "answerSource": "key",
+     "explanation": "Both forms of IBD have a bimodal age of onset, with a main peak in young adults and a smaller one in later life."
+    },
+    {
+     "id": "s9q5",
+     "num": "9-5",
+     "type": "mc",
+     "prompt": "Can be completely cured with surgery",
+     "choices": [
+      "Ulcerative colitis only",
+      "Crohn's disease only",
+      "Both ulcerative colitis and Crohn's disease",
+      "Neither ulcerative colitis nor Crohn's disease"
+     ],
+     "answer": 0,
+     "points": 1,
+     "topic": "f",
+     "answerSource": "key",
+     "explanation": "Removing the colon and rectum (proctocolectomy) cures UC; Crohn's can recur anywhere in the GI tract after surgery."
+    },
+    {
+     "id": "s9q6",
+     "num": "9-6",
+     "type": "mc",
+     "prompt": "Is a type of irritable bowel syndrome",
+     "choices": [
+      "Ulcerative colitis only",
+      "Crohn's disease only",
+      "Both ulcerative colitis and Crohn's disease",
+      "Neither ulcerative colitis nor Crohn's disease"
+     ],
+     "answer": 3,
+     "points": 1,
+     "topic": "f",
+     "answerSource": "key",
+     "explanation": "Both are inflammatory bowel diseases (IBD), not irritable bowel syndrome (IBS), which is a functional disorder without inflammation."
+    }
+   ],
+   "context": "Answer with the letter from the list (A: ulcerative colitis only; B: Crohn's disease only; C: both; D: neither)."
+  },
+  {
+   "title": "Station 10: Thymus",
+   "questions": [
+    {
+     "id": "s10q1",
+     "num": "10-1",
+     "type": "short",
+     "prompt": "What is the most important hormone that the thymus secretes?",
+     "accept": [
+      "thymosin",
+      "thymosins"
+     ],
+     "points": 1,
+     "topic": "h",
+     "answerSource": "key",
+     "explanation": "Thymosin (along with thymopoietin and thymulin) promotes the maturation of T cells."
+    },
+    {
+     "id": "s10q2",
+     "num": "10-2",
+     "type": "short",
+     "prompt": "What is the layer of epithelial reticular cells around the cortex of the thymus called that separates maturing T cells from the general circulation?",
+     "accept": [
+      "blood-thymus barrier",
+      "blood thymus barrier",
+      "thymic barrier"
+     ],
+     "points": 1,
+     "topic": "h",
+     "answerSource": "key",
+     "explanation": "The blood-thymus barrier (epithelial reticular cells around cortical capillaries) keeps circulating antigens away from developing T cells."
+    },
+    {
+     "id": "s10q3",
+     "num": "10-3",
+     "type": "mc",
+     "prompt": "True or false: The thymus is most active during the newborn and pre-adolescent periods.",
+     "choices": [
+      "True",
+      "False"
+     ],
+     "answer": 0,
+     "points": 1,
+     "topic": "h",
+     "answerSource": "key",
+     "explanation": "The thymus is largest and most active in childhood; after puberty it gradually involutes and is replaced by fat."
+    },
+    {
+     "id": "s10q4",
+     "num": "10-4",
+     "type": "mc",
+     "prompt": "True or false: A 50 year old patient who has their thymus removed is more likely to have recurring infections than an otherwise normal patient.",
+     "choices": [
+      "True",
+      "False"
+     ],
+     "answer": 1,
+     "points": 1,
+     "topic": "h",
+     "answerSource": "key",
+     "explanation": "By adulthood the thymus has involuted and a lifelong pool of T cells already exists, so adult thymectomy causes little immune deficit."
+    },
+    {
+     "id": "s10q5",
+     "num": "10-5",
+     "type": "mc",
+     "prompt": "True or false: The cortex of the thymus contains T-cell progenitors.",
+     "choices": [
+      "True",
+      "False"
+     ],
+     "answer": 0,
+     "points": 1,
+     "topic": "h",
+     "answerSource": "corrected",
+     "explanation": "The thymic cortex is packed with immature thymocytes (developing T cells) that undergo positive selection there. The key says False, but this is standard thymus histology."
+    },
+    {
+     "id": "s10q6",
+     "num": "10-6",
+     "type": "mc",
+     "prompt": "True or false: After about 3 weeks, maturing T cells can leave the medulla of the thymus via adjacent blood vessels or lymphatics.",
+     "choices": [
+      "True",
+      "False"
+     ],
+     "answer": 0,
+     "points": 1,
+     "topic": "h",
+     "answerSource": "key",
+     "explanation": "T cells that survive selection finish maturing in the medulla over about 3 weeks, then leave as naive T cells through venules and efferent lymphatics."
+    }
+   ]
+  },
+  {
+   "title": "Station 11: Lung Disease on CT Scan",
+   "questions": [
+    {
+     "id": "s11q1",
+     "num": "11-1",
+     "type": "mc",
+     "prompt": "CT scan, Question 1: which disease does this scan show?",
+     "choices": [
+      "Fibrosis",
+      "Pneumonia",
+      "Emphysema",
+      "Small cell lung cancer",
+      "Asbestosis",
+      "Normal"
+     ],
+     "answer": 1,
+     "points": 1,
+     "topic": "c",
+     "answerSource": "key",
+     "explanation": "The arrows mark patchy hazy (ground-glass) and consolidated areas at the lung edges, typical of pneumonia (this pattern is classic for viral/COVID pneumonia).",
+     "figures": [
+      {
+       "page": 13,
+       "box": [
+        0.095,
+        0.35,
+        0.485,
+        0.85
+       ]
+      }
+     ]
+    },
+    {
+     "id": "s11q2",
+     "num": "11-2",
+     "type": "mc",
+     "prompt": "CT scan, Question 2: which disease does this scan show?",
+     "choices": [
+      "Fibrosis",
+      "Pneumonia",
+      "Emphysema",
+      "Small cell lung cancer",
+      "Asbestosis",
+      "Normal"
+     ],
+     "answer": 0,
+     "points": 1,
+     "topic": "c",
+     "answerSource": "key",
+     "explanation": "Coarse honeycombing (clustered cysts) and reticular scarring at the lung bases and edges is pulmonary fibrosis.",
+     "figures": [
+      {
+       "page": 13,
+       "box": [
+        0.55,
+        0.34,
+        0.96,
+        0.85
+       ]
+      }
+     ]
+    },
+    {
+     "id": "s11q3",
+     "num": "11-3",
+     "type": "mc",
+     "prompt": "CT scan, Question 3: which disease does this scan show?",
+     "choices": [
+      "Fibrosis",
+      "Pneumonia",
+      "Emphysema",
+      "Small cell lung cancer",
+      "Asbestosis",
+      "Normal"
+     ],
+     "answer": 5,
+     "points": 1,
+     "topic": "c",
+     "answerSource": "key",
+     "explanation": "Clear, evenly dark lungs with normal vessels and no masses, scarring or holes: a normal CT.",
+     "figures": [
+      {
+       "page": 14,
+       "box": [
+        0.04,
+        0.37,
+        0.47,
+        0.93
+       ]
+      }
+     ]
+    },
+    {
+     "id": "s11q4",
+     "num": "11-4",
+     "type": "mc",
+     "prompt": "CT scan, Question 4: which disease does this scan show?",
+     "choices": [
+      "Fibrosis",
+      "Pneumonia",
+      "Emphysema",
+      "Small cell lung cancer",
+      "Asbestosis",
+      "Normal"
+     ],
+     "answer": 3,
+     "points": 1,
+     "topic": "c",
+     "answerSource": "key",
+     "explanation": "A large mass next to the central airway and mediastinum is typical of small cell lung cancer, which arises centrally; the surrounding lung also shows emphysema from smoking.",
+     "figures": [
+      {
+       "page": 14,
+       "box": [
+        0.53,
+        0.37,
+        0.96,
+        0.93
+       ]
+      }
+     ]
+    },
+    {
+     "id": "s11q5",
+     "num": "11-5",
+     "type": "mc",
+     "prompt": "CT scan, Question 5: which disease does this scan show?",
+     "choices": [
+      "Fibrosis",
+      "Pneumonia",
+      "Emphysema",
+      "Small cell lung cancer",
+      "Asbestosis",
+      "Normal"
+     ],
+     "answer": 2,
+     "points": 1,
+     "topic": "c",
+     "answerSource": "key",
+     "explanation": "Large dark areas with few vessels (destroyed alveolar walls) are emphysema.",
+     "figures": [
+      {
+       "page": 15,
+       "box": [
+        0.0,
+        0.35,
+        0.54,
+        0.89
+       ]
+      }
+     ]
+    },
+    {
+     "id": "s11q6",
+     "num": "11-6",
+     "type": "mc",
+     "prompt": "CT scan, Question 6: which disease does this scan show?",
+     "choices": [
+      "Fibrosis",
+      "Pneumonia",
+      "Emphysema",
+      "Small cell lung cancer",
+      "Asbestosis",
+      "Normal"
+     ],
+     "answer": 4,
+     "points": 1,
+     "topic": "c",
+     "answerSource": "key",
+     "explanation": "The arrows point to pleural thickening/plaques along the back of the lungs with subpleural lines, a sign of asbestos exposure (asbestosis).",
+     "figures": [
+      {
+       "page": 15,
+       "box": [
+        0.55,
+        0.35,
+        0.94,
+        0.89
+       ]
+      }
+     ]
+    }
+   ],
+   "context": "Match the CT scan with the corresponding disease."
+  },
+  {
+   "title": "Station 12: Cells of the Stomach",
+   "questions": [
+    {
+     "id": "s12q1",
+     "num": "12-1",
+     "type": "short",
+     "prompt": "Gastrin in the stomach is produced by _____ cells.",
+     "accept": [
+      "G",
+      "G cells"
+     ],
+     "points": 1,
+     "topic": "d",
+     "answerSource": "key",
+     "explanation": "G cells in the antrum (pyloric glands) release gastrin, which stimulates acid secretion."
+    },
+    {
+     "id": "s12q2",
+     "num": "12-2",
+     "type": "short",
+     "prompt": "Somatostatin in the stomach is produced by _____ cells.",
+     "accept": [
+      "D",
+      "D cells",
+      "delta cells"
+     ],
+     "points": 1,
+     "topic": "d",
+     "answerSource": "key",
+     "explanation": "D cells secrete somatostatin, which inhibits gastrin and acid release."
+    },
+    {
+     "id": "s12q3",
+     "num": "12-3",
+     "type": "short",
+     "prompt": "Pepsinogen is secreted by ________ cells.",
+     "accept": [
+      "chief",
+      "chief cells",
+      "zymogenic",
+      "peptic cells"
+     ],
+     "points": 1,
+     "topic": "d",
+     "answerSource": "key",
+     "explanation": "Chief (zymogenic) cells secrete pepsinogen, which acid activates into pepsin."
+    },
+    {
+     "id": "s12q4",
+     "num": "12-4",
+     "type": "short",
+     "prompt": "Intrinsic factor is secreted by _________ cells.",
+     "accept": [
+      "parietal",
+      "parietal cells",
+      "oxyntic"
+     ],
+     "points": 1,
+     "topic": "d",
+     "answerSource": "key",
+     "explanation": "Parietal cells secrete intrinsic factor (needed for vitamin B12 absorption in the ileum) as well as HCl."
+    },
+    {
+     "id": "s12q5",
+     "num": "12-5",
+     "type": "short",
+     "prompt": "Epithelial cells in the stomach produce alkaline _________ to protect the lining of the stomach.",
+     "accept": [
+      "mucus",
+      "mucous",
+      "bicarbonate-rich mucus"
+     ],
+     "points": 1,
+     "topic": "d",
+     "answerSource": "key",
+     "explanation": "Surface mucous cells secrete a thick, bicarbonate-rich mucus layer that protects the lining from acid and pepsin."
+    },
+    {
+     "id": "s12q6",
+     "num": "12-6",
+     "type": "short",
+     "prompt": "_______ cells are indirectly responsible for the production of hydrochloric acid in the stomach.",
+     "accept": [
+      "parietal",
+      "parietal cells",
+      "oxyntic"
+     ],
+     "points": 1,
+     "topic": "d",
+     "answerSource": "key",
+     "explanation": "Parietal cells pump H⁺ (via the H⁺/K⁺ ATPase) and Cl⁻ separately into the lumen, where they form HCl, so they make the acid indirectly."
+    }
+   ],
+   "context": "Fill in the blank."
+  },
+  {
+   "title": "Station 13: Transplant Immunology",
+   "questions": [
+    {
+     "id": "s13q1",
+     "num": "13-1",
+     "type": "mc",
+     "prompt": "A patient receives a liver transplant from a donor recently killed in a car accident. Is this considered an allograft?",
+     "choices": [
+      "Yes",
+      "No"
+     ],
+     "answer": 0,
+     "points": 1,
+     "topic": "i",
+     "answerSource": "key",
+     "explanation": "An allograft is a transplant between two genetically different members of the same species, like a human donor and recipient."
+    },
+    {
+     "id": "s13q2",
+     "num": "13-2",
+     "type": "mc",
+     "prompt": "True or false: Immunosuppressive drugs are commonly prescribed to patients after a transplant.",
+     "choices": [
+      "True",
+      "False"
+     ],
+     "answer": 0,
+     "points": 1,
+     "topic": "i",
+     "answerSource": "key",
+     "explanation": "Recipients take immunosuppressants (e.g., tacrolimus, mycophenolate, steroids), usually for life, to prevent rejection."
+    },
+    {
+     "id": "s13q3",
+     "num": "13-3",
+     "type": "short",
+     "prompt": "Besides blood type and cross match, which antigen blood marker is evaluated to try to have a close to perfect match between an organ donor and recipient?",
+     "accept": [
+      "HLA",
+      "human leukocyte antigen",
+      "MHC",
+      "major histocompatibility complex",
+      "HLA antigens"
+     ],
+     "points": 1,
+     "topic": "i",
+     "answerSource": "key",
+     "explanation": "Human leukocyte antigens (HLA, the human MHC) are typed to match donor and recipient as closely as possible."
+    },
+    {
+     "id": "s13q4",
+     "num": "13-4",
+     "type": "short",
+     "prompt": "What is the most commonly transplanted organ in the US?",
+     "accept": [
+      "kidney",
+      "kidneys"
+     ],
+     "points": 1,
+     "topic": "i",
+     "answerSource": "key",
+     "explanation": "The kidney is the most commonly transplanted organ, followed by the liver."
+    },
+    {
+     "id": "s13q5",
+     "num": "13-5",
+     "type": "mc",
+     "prompt": "True or false: The bone marrow cannot be transplanted as it is not a singular organ.",
+     "choices": [
+      "True",
+      "False"
+     ],
+     "answer": 1,
+     "points": 1,
+     "topic": "i",
+     "answerSource": "key",
+     "explanation": "Bone marrow (hematopoietic stem cell) transplants are routine, e.g., for leukemia."
+    },
+    {
+     "id": "s13q6",
+     "num": "13-6",
+     "type": "short",
+     "prompt": "The process in which a transplant recipient's immune system attacks the transplanted organ or tissue is called __________.",
+     "accept": [
+      "rejection",
+      "transplant rejection",
+      "graft rejection"
+     ],
+     "points": 1,
+     "topic": "i",
+     "answerSource": "key",
+     "explanation": "Rejection is the recipient's immune response, mainly T cells and antibodies, against the donor's foreign HLA."
+    }
+   ]
+  },
+  {
+   "title": "Station 14: Hemoglobin/Oxygen Dissociation Curves",
+   "questions": [
+    {
+     "id": "s14q1",
+     "num": "14-1",
+     "type": "mc",
+     "prompt": "Running a marathon",
+     "choices": [
+      "Right shift",
+      "Left shift",
+      "No change"
+     ],
+     "answer": 0,
+     "points": 1,
+     "topic": "b",
+     "answerSource": "key",
+     "explanation": "Exercise raises CO₂, H⁺ (lower pH), temperature and 2,3-BPG, which all shift the curve right so muscles get more O₂.",
+     "figures": [
+      {
+       "page": 18,
+       "imgs": [
+        "p18i1"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "s14q2",
+     "num": "14-2",
+     "type": "mc",
+     "prompt": "Surviving with your lower body partially submerged in the ocean overnight",
+     "choices": [
+      "Right shift",
+      "Left shift",
+      "No change"
+     ],
+     "answer": 1,
+     "points": 1,
+     "topic": "b",
+     "answerSource": "key",
+     "explanation": "Cold (hypothermia) lowers temperature, which increases hemoglobin's O₂ affinity: a left shift.",
+     "figures": [
+      {
+       "page": 18,
+       "imgs": [
+        "p18i1"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "s14q3",
+     "num": "14-3",
+     "type": "mc",
+     "prompt": "Climbing to the top of Mount Everest",
+     "choices": [
+      "Right shift",
+      "Left shift",
+      "No change"
+     ],
+     "answer": 0,
+     "points": 1,
+     "topic": "b",
+     "answerSource": "key",
+     "explanation": "High-altitude hypoxia raises 2,3-BPG, shifting the curve right so more O₂ is unloaded in tissues. (Strong hyperventilation can cause an acute alkalosis that pushes the other way, but the key expects right.)",
+     "figures": [
+      {
+       "page": 18,
+       "imgs": [
+        "p18i1"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "s14q4",
+     "num": "14-4",
+     "type": "mc",
+     "prompt": "A baby with cyanotic heart disease (cyanotic means \"blue\")",
+     "choices": [
+      "Right shift",
+      "Left shift",
+      "No change"
+     ],
+     "answer": 0,
+     "points": 1,
+     "topic": "b",
+     "answerSource": "key",
+     "explanation": "Chronic hypoxemia raises red-cell 2,3-BPG, shifting the curve right to improve tissue O₂ delivery.",
+     "figures": [
+      {
+       "page": 18,
+       "imgs": [
+        "p18i1"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "s14q5",
+     "num": "14-5",
+     "type": "mc",
+     "prompt": "Recovery the day after playing football",
+     "choices": [
+      "Right shift",
+      "Left shift",
+      "No change"
+     ],
+     "answer": 1,
+     "points": 1,
+     "topic": "b",
+     "answerSource": "key",
+     "explanation": "The key's answer is a left shift: at rest, metabolic CO₂, acid and temperature return toward normal or lower, so affinity rises relative to the exercise state.",
+     "figures": [
+      {
+       "page": 18,
+       "imgs": [
+        "p18i1"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "s14q6",
+     "num": "14-6",
+     "type": "mc",
+     "prompt": "Drinking alkaline water",
+     "choices": [
+      "Right shift",
+      "Left shift",
+      "No change"
+     ],
+     "answer": 2,
+     "points": 1,
+     "topic": "b",
+     "answerSource": "key",
+     "explanation": "Blood pH is tightly buffered and the stomach neutralizes alkaline water, so blood pH and the curve don't change.",
+     "figures": [
+      {
+       "page": 18,
+       "imgs": [
+        "p18i1"
+       ]
+      }
+     ]
+    }
+   ],
+   "context": "Describe the change that would be observed in the oxygen dissociation curve of hemoglobin (right shift, left shift, or no change)."
+  },
+  {
+   "title": "Station 15: Physiology of the Pancreas",
+   "questions": [
+    {
+     "id": "s15q1",
+     "num": "15-1",
+     "type": "mc",
+     "prompt": "You measure the pH of pancreatic fluid in a normal patient. Which value would you expect?",
+     "choices": [
+      "1.0",
+      "6.5",
+      "7.0",
+      "8.5",
+      "12"
+     ],
+     "answer": 3,
+     "points": 1,
+     "topic": "e",
+     "answerSource": "key",
+     "explanation": "Pancreatic juice is rich in bicarbonate, giving a pH around 8 (7.5-8.8), which neutralizes acidic chyme."
+    },
+    {
+     "id": "s15q2",
+     "num": "15-2",
+     "type": "short",
+     "prompt": "Which enzyme is secreted by both the salivary glands and pancreas that is able to break down carbohydrates?",
+     "accept": [
+      "amylase",
+      "alpha-amylase",
+      "α-amylase"
+     ],
+     "points": 1,
+     "topic": "e",
+     "answerSource": "key",
+     "explanation": "Amylase breaks starch into maltose and other short sugars; salivary and pancreatic amylase are closely related forms."
+    },
+    {
+     "id": "s15q3",
+     "num": "15-3",
+     "type": "short",
+     "prompt": "Which hormone stimulates the pancreas to secrete bicarbonate rich fluid when chyme arrives in the duodenum?",
+     "accept": [
+      "secretin"
+     ],
+     "points": 1,
+     "topic": "e",
+     "answerSource": "key",
+     "explanation": "Acid in the duodenum triggers S cells to release secretin, which makes pancreatic duct cells secrete bicarbonate."
+    },
+    {
+     "id": "s15q4",
+     "num": "15-4",
+     "type": "short",
+     "prompt": "Which duodenal hormone stimulates the pancreas to release pancreatic enzymes?",
+     "accept": [
+      "cholecystokinin",
+      "CCK"
+     ],
+     "points": 1,
+     "topic": "e",
+     "answerSource": "key",
+     "explanation": "Fats and proteins in the duodenum trigger I cells to release CCK, which stimulates pancreatic acinar cells to secrete enzymes (and the gallbladder to contract)."
+    },
+    {
+     "id": "s15q5",
+     "num": "15-5",
+     "type": "mc",
+     "prompt": "True or false: Chymotrypsin is secreted by the pancreas.",
+     "choices": [
+      "True",
+      "False"
+     ],
+     "answer": 1,
+     "points": 1,
+     "topic": "e",
+     "answerSource": "key",
+     "explanation": "The pancreas secretes the inactive proenzyme chymotrypsinogen; trypsin activates it to chymotrypsin in the intestine. That is why the key marks this False."
+    },
+    {
+     "id": "s15q6",
+     "num": "15-6",
+     "type": "mc",
+     "prompt": "True or false: The pancreas secretes enzymes or proenzymes that break down carbohydrates, fats, proteins and nucleic acids.",
+     "choices": [
+      "True",
+      "False"
+     ],
+     "answer": 0,
+     "points": 1,
+     "topic": "e",
+     "answerSource": "key",
+     "explanation": "Pancreatic juice contains amylase (carbohydrates), lipase (fats), protease precursors such as trypsinogen (proteins) and nucleases (DNA and RNA)."
+    }
+   ]
+  },
+  {
+   "title": "Station 16: What Type of Hypersensitivity?",
+   "questions": [
+    {
+     "id": "s16q1",
+     "num": "16-1",
+     "type": "mc",
+     "prompt": "Pollen or dust allergy",
+     "choices": [
+      "Type I",
+      "Type II",
+      "Type III",
+      "Type IV"
+     ],
+     "answer": 0,
+     "points": 1,
+     "topic": "i",
+     "answerSource": "key",
+     "explanation": "Hay fever is IgE-mediated mast cell degranulation, a type I (immediate) hypersensitivity."
+    },
+    {
+     "id": "s16q2",
+     "num": "16-2",
+     "type": "mc",
+     "prompt": "Poison ivy",
+     "choices": [
+      "Type I",
+      "Type II",
+      "Type III",
+      "Type IV"
+     ],
+     "answer": 3,
+     "points": 1,
+     "topic": "i",
+     "answerSource": "key",
+     "explanation": "Poison ivy contact dermatitis is a delayed, T cell-mediated type IV reaction."
+    },
+    {
+     "id": "s16q3",
+     "num": "16-3",
+     "type": "mc",
+     "prompt": "Erythroblastosis fetalis",
+     "choices": [
+      "Type I",
+      "Type II",
+      "Type III",
+      "Type IV"
+     ],
+     "answer": 1,
+     "points": 1,
+     "topic": "i",
+     "answerSource": "key",
+     "explanation": "Maternal anti-Rh IgG binds fetal red cells and destroys them: an antibody-against-cell (type II) reaction."
+    },
+    {
+     "id": "s16q4",
+     "num": "16-4",
+     "type": "mc",
+     "prompt": "Peanut (food) allergy",
+     "choices": [
+      "Type I",
+      "Type II",
+      "Type III",
+      "Type IV"
+     ],
+     "answer": 0,
+     "points": 1,
+     "topic": "i",
+     "answerSource": "key",
+     "explanation": "Food allergy and anaphylaxis are IgE-mediated type I reactions."
+    },
+    {
+     "id": "s16q5",
+     "num": "16-5",
+     "type": "mc",
+     "prompt": "Glomerulonephritis",
+     "choices": [
+      "Type I",
+      "Type II",
+      "Type III",
+      "Type IV"
+     ],
+     "answer": 2,
+     "points": 1,
+     "topic": "i",
+     "answerSource": "key",
+     "explanation": "Most glomerulonephritis (e.g., post-streptococcal, lupus nephritis) comes from immune complexes deposited in glomeruli: type III."
+    },
+    {
+     "id": "s16q6",
+     "num": "16-6",
+     "type": "mc",
+     "prompt": "Immune complex mediated",
+     "choices": [
+      "Type I",
+      "Type II",
+      "Type III",
+      "Type IV"
+     ],
+     "answer": 2,
+     "points": 1,
+     "topic": "i",
+     "answerSource": "key",
+     "explanation": "Type III hypersensitivity is defined by antigen-antibody immune complex deposition and complement activation."
+    }
+   ],
+   "context": "Match the hypersensitivity reaction to the condition associated with it."
+  },
+  {
+   "title": "Station 17: Tuberculosis",
+   "questions": [
+    {
+     "id": "s17q1",
+     "num": "17-1",
+     "type": "mc",
+     "prompt": "Is tuberculosis caused by a virus, bacteria, fungus, or protozoa?",
+     "choices": [
+      "Virus",
+      "Bacteria",
+      "Fungus",
+      "Protozoa"
+     ],
+     "answer": 1,
+     "points": 1,
+     "topic": "c",
+     "answerSource": "key",
+     "explanation": "TB is caused by the bacterium Mycobacterium tuberculosis."
+    },
+    {
+     "id": "s17q2",
+     "num": "17-2",
+     "type": "mc",
+     "prompt": "Is tuberculosis curable?",
+     "choices": [
+      "Yes",
+      "No"
+     ],
+     "answer": 0,
+     "points": 1,
+     "topic": "c",
+     "answerSource": "key",
+     "explanation": "Drug-susceptible TB is cured with a multi-drug antibiotic course (e.g., isoniazid, rifampin, pyrazinamide, ethambutol) for about 6 months."
+    },
+    {
+     "id": "s17q3",
+     "num": "17-3",
+     "type": "short",
+     "prompt": "A patient is infected with M. tuberculosis, but does not have TB disease (does not feel sick and does not have any symptoms). The only sign of TB infection is a positive reaction to the tuberculin skin test or TB blood test. What is the name given to the stage of TB that this patient has?",
+     "accept": [
+      "latent TB",
+      "latent",
+      "latent tuberculosis",
+      "latent TB infection",
+      "LTBI"
+     ],
+     "points": 1,
+     "topic": "c",
+     "answerSource": "key",
+     "explanation": "In latent TB infection, bacteria are walled off in granulomas, causing no symptoms and no contagion, but they can reactivate later."
+    },
+    {
+     "id": "s17q4",
+     "num": "17-4",
+     "type": "mc",
+     "prompt": "True or false: A calcified granuloma in the lung is a sign of old TB.",
+     "choices": [
+      "True",
+      "False"
+     ],
+     "answer": 0,
+     "points": 1,
+     "topic": "c",
+     "answerSource": "key",
+     "explanation": "Healed primary TB leaves calcified granulomas (a Ghon focus or Ghon complex) visible on X-ray."
+    },
+    {
+     "id": "s17q5",
+     "num": "17-5",
+     "type": "short",
+     "prompt": "In which part of the right lower lobe of the lungs would you be most likely to find an active TB infection?",
+     "accept": [
+      "apex",
+      "superior segment",
+      "superior",
+      "apical segment",
+      "upper part",
+      "top"
+     ],
+     "points": 1,
+     "topic": "c",
+     "answerSource": "key",
+     "explanation": "Reactivation TB favors the most oxygen-rich, well-ventilated regions: the lung apices, and within a lower lobe its superior (apical) segment."
+    },
+    {
+     "id": "s17q6",
+     "num": "17-6",
+     "type": "short",
+     "prompt": "What type of stain would be used to detect TB under a microscope?",
+     "accept": [
+      "acid-fast",
+      "AFB",
+      "acid-fast stain",
+      "acid fast bacilli stain",
+      "Ziehl-Neelsen",
+      "Ziehl-Neelsen stain",
+      "Kinyoun",
+      "auramine-rhodamine"
+     ],
+     "points": 1,
+     "topic": "c",
+     "answerSource": "key",
+     "explanation": "Mycobacteria have waxy mycolic acid walls that resist Gram staining, so an acid-fast stain (Ziehl-Neelsen or Kinyoun) is used."
+    }
+   ]
+  },
+  {
+   "title": "Station 18: MRI of the Biliary System (MRCP)",
+   "questions": [
+    {
+     "id": "s18q1",
+     "num": "18-1",
+     "type": "mc",
+     "prompt": "Which letter is the cystic duct?",
+     "choices": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F",
+      "G",
+      "H",
+      "I"
+     ],
+     "answer": 6,
+     "points": 1,
+     "topic": "d",
+     "answerSource": "key",
+     "explanation": "G is the cystic duct, the short duct from the gallbladder neck that joins the common hepatic duct.",
+     "figures": [
+      {
+       "page": 22,
+       "box": [
+        0.04,
+        0.38,
+        0.74,
+        0.98
+       ]
+      }
+     ]
+    },
+    {
+     "id": "s18q2",
+     "num": "18-2",
+     "type": "mc",
+     "prompt": "Which letter is the common hepatic duct?",
+     "choices": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F",
+      "G",
+      "H",
+      "I"
+     ],
+     "answer": 1,
+     "points": 1,
+     "topic": "d",
+     "answerSource": "key",
+     "explanation": "B is the common hepatic duct, formed where the right and left hepatic ducts meet, above the cystic duct junction.",
+     "figures": [
+      {
+       "page": 22,
+       "box": [
+        0.04,
+        0.38,
+        0.74,
+        0.98
+       ]
+      }
+     ]
+    },
+    {
+     "id": "s18q3",
+     "num": "18-3",
+     "type": "mc",
+     "prompt": "Which letter is the pancreatic duct?",
+     "choices": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F",
+      "G",
+      "H",
+      "I"
+     ],
+     "answer": 3,
+     "points": 1,
+     "topic": "d",
+     "answerSource": "key",
+     "explanation": "D is the long thin duct running horizontally to the left (across the image), the main pancreatic duct.",
+     "figures": [
+      {
+       "page": 22,
+       "box": [
+        0.04,
+        0.38,
+        0.74,
+        0.98
+       ]
+      }
+     ]
+    },
+    {
+     "id": "s18q4",
+     "num": "18-4",
+     "type": "mc",
+     "prompt": "Which letter is the right hepatic duct?",
+     "choices": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F",
+      "G",
+      "H",
+      "I"
+     ],
+     "answer": 8,
+     "points": 1,
+     "topic": "d",
+     "answerSource": "key",
+     "explanation": "I points to the right hepatic duct, which drains the right lobe.",
+     "figures": [
+      {
+       "page": 22,
+       "box": [
+        0.04,
+        0.38,
+        0.74,
+        0.98
+       ]
+      }
+     ]
+    },
+    {
+     "id": "s18q5",
+     "num": "18-5",
+     "type": "mc",
+     "prompt": "Which letter is the left hepatic duct?",
+     "choices": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F",
+      "G",
+      "H",
+      "I"
+     ],
+     "answer": 0,
+     "points": 1,
+     "topic": "d",
+     "answerSource": "key",
+     "explanation": "A is the left hepatic duct, which drains the left lobe.",
+     "figures": [
+      {
+       "page": 22,
+       "box": [
+        0.04,
+        0.38,
+        0.74,
+        0.98
+       ]
+      }
+     ]
+    },
+    {
+     "id": "s18q6",
+     "num": "18-6",
+     "type": "mc",
+     "prompt": "Which letter is the duodenum?",
+     "choices": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F",
+      "G",
+      "H",
+      "I"
+     ],
+     "answer": 4,
+     "points": 1,
+     "topic": "d",
+     "answerSource": "key",
+     "explanation": "E is the fluid-filled C-loop of the duodenum around the ampulla.",
+     "figures": [
+      {
+       "page": 22,
+       "box": [
+        0.04,
+        0.38,
+        0.74,
+        0.98
+       ]
+      }
+     ]
+    },
+    {
+     "id": "s18q7",
+     "num": "18-7",
+     "type": "mc",
+     "prompt": "Which letter is the gall bladder?",
+     "choices": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F",
+      "G",
+      "H",
+      "I"
+     ],
+     "answer": 7,
+     "points": 1,
+     "topic": "d",
+     "answerSource": "key",
+     "explanation": "H is the gallbladder, the large bright oval sac.",
+     "figures": [
+      {
+       "page": 22,
+       "box": [
+        0.04,
+        0.38,
+        0.74,
+        0.98
+       ]
+      }
+     ]
+    }
+   ],
+   "context": "The image is an MRI of the biliary system (MRCP). Identify the letter associated with each structure."
+  },
+  {
+   "title": "Station 19: CAR T-Cell Therapy",
+   "questions": [
+    {
+     "id": "s19q1",
+     "num": "19-1",
+     "type": "short",
+     "prompt": "What does CAR stand for in the term \"CAR T-cell therapy\"?",
+     "accept": [
+      "chimeric antigen receptor"
+     ],
+     "points": 1,
+     "topic": "h",
+     "answerSource": "key",
+     "explanation": "CAR = chimeric antigen receptor: an engineered receptor that fuses an antibody's antigen-binding part to T-cell signaling domains."
+    },
+    {
+     "id": "s19q2",
+     "num": "19-2",
+     "type": "mc",
+     "prompt": "Does modification of T-cells occur ex vivo or in vivo?",
+     "choices": [
+      "Ex vivo",
+      "In vivo"
+     ],
+     "answer": 0,
+     "points": 1,
+     "topic": "h",
+     "answerSource": "key",
+     "explanation": "The patient's T cells are collected, genetically modified and expanded in the lab (ex vivo), then infused back."
+    },
+    {
+     "id": "s19q3",
+     "num": "19-3",
+     "type": "mc",
+     "prompt": "True or false: Immunosuppressive drugs are used to enhance the effectiveness of CAR T-cell therapy.",
+     "choices": [
+      "True",
+      "False"
+     ],
+     "answer": 1,
+     "points": 1,
+     "topic": "h",
+     "answerSource": "key",
+     "explanation": "Immunosuppressants would blunt the CAR T cells; they are used only to manage side effects like cytokine release syndrome. (Patients do get lymphodepleting chemotherapy beforehand to make room for the cells.)"
+    },
+    {
+     "id": "s19q4",
+     "num": "19-4",
+     "type": "short",
+     "prompt": "In CAR T-cell therapy, ___________ in a T-cell are being modified to have special receptors.",
+     "accept": [
+      "genes",
+      "gene",
+      "DNA"
+     ],
+     "points": 1,
+     "topic": "h",
+     "answerSource": "key",
+     "explanation": "A viral vector inserts the CAR gene into the T cell's DNA, so the cell expresses the new receptor."
+    },
+    {
+     "id": "s19q5",
+     "num": "19-5",
+     "type": "mc",
+     "prompt": "True or false: CAR T-cell therapy has generally fewer side effects than systemic chemotherapy.",
+     "choices": [
+      "True",
+      "False"
+     ],
+     "answer": 0,
+     "points": 1,
+     "topic": "h",
+     "answerSource": "key",
+     "explanation": "The key says True: CAR T cells target cancer cells specifically and avoid many of chemotherapy's widespread toxicities, though they can cause serious cytokine release syndrome and neurotoxicity."
+    },
+    {
+     "id": "s19q6",
+     "num": "19-6",
+     "type": "mc",
+     "prompt": "True or false: CAR T-cell therapy is currently approved for use in blood cancers (leukemia/lymphoma) as well as myeloma.",
+     "choices": [
+      "True",
+      "False"
+     ],
+     "answer": 0,
+     "points": 1,
+     "topic": "h",
+     "answerSource": "key",
+     "explanation": "FDA-approved CAR T products target CD19 (B-cell leukemias and lymphomas) and BCMA (multiple myeloma)."
+    }
+   ]
+  },
+  {
+   "title": "Station 20: The Larynx",
+   "questions": [
+    {
+     "id": "s20q1",
+     "num": "20-1",
+     "type": "mc",
+     "prompt": "Which letter is the true vocal cords?",
+     "choices": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F",
+      "G",
+      "H"
+     ],
+     "answer": 4,
+     "points": 1,
+     "topic": "a",
+     "answerSource": "key",
+     "explanation": "E points to the lower fold, the true vocal cord (vocal fold), which vibrates to make sound.",
+     "figures": [
+      {
+       "page": 24,
+       "box": [
+        0.09,
+        0.31,
+        0.8,
+        0.98
+       ]
+      }
+     ]
+    },
+    {
+     "id": "s20q2",
+     "num": "20-2",
+     "type": "mc",
+     "prompt": "Which letter is the false vocal cords?",
+     "choices": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F",
+      "G",
+      "H"
+     ],
+     "answer": 2,
+     "points": 1,
+     "topic": "a",
+     "answerSource": "key",
+     "explanation": "C points to the upper fold, the false vocal cord (vestibular fold).",
+     "figures": [
+      {
+       "page": 24,
+       "box": [
+        0.09,
+        0.31,
+        0.8,
+        0.98
+       ]
+      }
+     ]
+    },
+    {
+     "id": "s20q3",
+     "num": "20-3",
+     "type": "mc",
+     "prompt": "Which letter is the epiglottis?",
+     "choices": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F",
+      "G",
+      "H"
+     ],
+     "answer": 0,
+     "points": 1,
+     "topic": "a",
+     "answerSource": "key",
+     "explanation": "A is the leaf-shaped epiglottis at the top of the larynx.",
+     "figures": [
+      {
+       "page": 24,
+       "box": [
+        0.09,
+        0.31,
+        0.8,
+        0.98
+       ]
+      }
+     ]
+    },
+    {
+     "id": "s20q4",
+     "num": "20-4",
+     "type": "mc",
+     "prompt": "Which letter is the glottis?",
+     "choices": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F",
+      "G",
+      "H"
+     ],
+     "answer": 6,
+     "points": 1,
+     "topic": "a",
+     "answerSource": "key",
+     "explanation": "The key gives G for the glottis, the vocal folds and the opening between them.",
+     "figures": [
+      {
+       "page": 24,
+       "box": [
+        0.09,
+        0.31,
+        0.8,
+        0.98
+       ]
+      }
+     ]
+    },
+    {
+     "id": "s20q5",
+     "num": "20-5",
+     "type": "mc",
+     "prompt": "Which letter is the vestibule?",
+     "choices": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F",
+      "G",
+      "H"
+     ],
+     "answer": 1,
+     "points": 1,
+     "topic": "a",
+     "answerSource": "key",
+     "explanation": "The key gives B for the vestibule, the space above the false vocal cords and below the inlet.",
+     "figures": [
+      {
+       "page": 24,
+       "box": [
+        0.09,
+        0.31,
+        0.8,
+        0.98
+       ]
+      }
+     ]
+    },
+    {
+     "id": "s20q6",
+     "num": "20-6",
+     "type": "mc",
+     "prompt": "Which letter is the ventricle?",
+     "choices": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F",
+      "G",
+      "H"
+     ],
+     "answer": 3,
+     "points": 1,
+     "topic": "a",
+     "answerSource": "key",
+     "explanation": "D points into the ventricle, the small recess between the false and true vocal cords.",
+     "figures": [
+      {
+       "page": 24,
+       "box": [
+        0.09,
+        0.31,
+        0.8,
+        0.98
+       ]
+      }
+     ]
+    }
+   ],
+   "context": "Match the letters from the specimen of the larynx to the anatomical structures."
+  },
+  {
+   "title": "Station 21: The Lining of the Intestinal Tract",
+   "questions": [
+    {
+     "id": "s21q1",
+     "num": "21-1",
+     "type": "mc",
+     "prompt": "Associate the organ with the histological slide: Question 1.",
+     "choices": [
+      "Esophagus",
+      "Stomach",
+      "Small intestine",
+      "Large intestine"
+     ],
+     "answer": 3,
+     "points": 1,
+     "topic": "d",
+     "answerSource": "key",
+     "explanation": "Straight, test-tube-like crypts full of goblet cells and a flat surface with no villi: large intestine.",
+     "figures": [
+      {
+       "page": 25,
+       "box": [
+        0.01,
+        0.16,
+        0.35,
+        0.57
+       ]
+      }
+     ]
+    },
+    {
+     "id": "s21q2",
+     "num": "21-2",
+     "type": "mc",
+     "prompt": "Associate the organ with the histological slide: Question 2.",
+     "choices": [
+      "Esophagus",
+      "Stomach",
+      "Small intestine",
+      "Large intestine"
+     ],
+     "answer": 0,
+     "points": 1,
+     "topic": "d",
+     "answerSource": "key",
+     "explanation": "A folded lumen lined by thick stratified squamous epithelium with a thick muscular wall: esophagus.",
+     "figures": [
+      {
+       "page": 25,
+       "box": [
+        0.39,
+        0.2,
+        0.76,
+        0.57
+       ]
+      }
+     ]
+    },
+    {
+     "id": "s21q3",
+     "num": "21-3",
+     "type": "mc",
+     "prompt": "Associate the organ with the histological slide: Question 3.",
+     "choices": [
+      "Esophagus",
+      "Stomach",
+      "Small intestine",
+      "Large intestine"
+     ],
+     "answer": 2,
+     "points": 1,
+     "topic": "d",
+     "answerSource": "corrected",
+     "explanation": "Tall finger-like villi lined by columnar cells with many goblet cells: small intestine. The key gives stomach for 3 and small intestine for 4, but the stomach has no villi or goblet cells, so the key appears swapped.",
+     "figures": [
+      {
+       "page": 25,
+       "box": [
+        0.045,
+        0.64,
+        0.47,
+        1.0
+       ]
+      }
+     ]
+    },
+    {
+     "id": "s21q4",
+     "num": "21-4",
+     "type": "mc",
+     "prompt": "Associate the organ with the histological slide: Question 4.",
+     "choices": [
+      "Esophagus",
+      "Stomach",
+      "Small intestine",
+      "Large intestine"
+     ],
+     "answer": 1,
+     "points": 1,
+     "topic": "d",
+     "answerSource": "corrected",
+     "explanation": "Short gastric pits (foveolae) opening onto a surface with clustered glands below and no goblet cells: stomach. The key gives small intestine here (and stomach for 3), which appears swapped.",
+     "figures": [
+      {
+       "page": 25,
+       "box": [
+        0.555,
+        0.64,
+        0.93,
+        1.0
+       ]
+      }
+     ]
+    },
+    {
+     "id": "s21q5",
+     "num": "21-5",
+     "type": "short",
+     "prompt": "Which part of the small intestine has patches of lymph nodes called \"Peyer's patches\"? (The red circle in the image is a histological specimen of a Peyer's patch.)",
+     "accept": [
+      "ileum",
+      "terminal ileum"
+     ],
+     "points": 1,
+     "topic": "d",
+     "answerSource": "key",
+     "explanation": "Peyer's patches (aggregated lymphoid follicles, part of GALT) are most abundant in the ileum.",
+     "figures": [
+      {
+       "page": 26,
+       "box": [
+        0.02,
+        0.42,
+        0.68,
+        0.8
+       ]
+      }
+     ]
+    },
+    {
+     "id": "s21q6",
+     "num": "21-6",
+     "type": "short",
+     "prompt": "Which organ has structures called haustra and corresponding folds called haustral folds? (The test misprints 'haustra' as 'hausfrau'.)",
+     "accept": [
+      "colon",
+      "large intestine",
+      "large bowel"
+     ],
+     "points": 1,
+     "topic": "d",
+     "answerSource": "key",
+     "explanation": "Haustra are the pouches of the colon, formed because the teniae coli are shorter than the colon wall."
+    }
+   ]
+  },
+  {
+   "title": "Station 22: Complement System",
+   "questions": [
+    {
+     "id": "s22q1",
+     "num": "22-1",
+     "type": "short",
+     "prompt": "The process in which complement protein C3b tags cells for phagocytosis is termed ____________.",
+     "accept": [
+      "opsonization",
+      "opsonisation"
+     ],
+     "points": 1,
+     "topic": "g",
+     "answerSource": "claude",
+     "confidence": "high",
+     "explanation": "C3b coats microbes and phagocytes bind it through complement receptors (CR1). Coating a target to enhance phagocytosis is opsonization."
+    },
+    {
+     "id": "s22q2",
+     "num": "22-2",
+     "type": "short",
+     "prompt": "The complement pathway which involves the hydrolysis of C3 is termed the ___________ pathway.",
+     "accept": [
+      "alternative",
+      "alternative pathway",
+      "alternate"
+     ],
+     "points": 1,
+     "topic": "g",
+     "answerSource": "claude",
+     "confidence": "high",
+     "explanation": "The alternative pathway is always 'ticking over' through spontaneous hydrolysis of C3 into C3(H₂O), which binds factor B."
+    },
+    {
+     "id": "s22q3",
+     "num": "22-3",
+     "type": "short",
+     "prompt": "The complement pathway which is triggered by the activation of C1 is termed the ___________ pathway.",
+     "accept": [
+      "classical",
+      "classical pathway",
+      "classic"
+     ],
+     "points": 1,
+     "topic": "g",
+     "answerSource": "claude",
+     "confidence": "high",
+     "explanation": "In the classical pathway, C1q binds antibody (IgG/IgM) on an antigen and activates C1r and C1s, which cleave C4 and C2."
+    },
+    {
+     "id": "s22q4",
+     "num": "22-4",
+     "type": "short",
+     "prompt": "The complement pathway which is triggered by the binding of mannose residues is termed the _____________ pathway. (The test misprints 'mannose' as 'mangos'.)",
+     "accept": [
+      "lectin",
+      "lectin pathway",
+      "mannose-binding lectin",
+      "MBL",
+      "mannan-binding lectin"
+     ],
+     "points": 1,
+     "topic": "g",
+     "answerSource": "claude",
+     "confidence": "high",
+     "explanation": "In the lectin pathway, mannose-binding lectin (MBL) recognizes mannose sugars on microbial surfaces and activates MASPs, which cleave C4 and C2."
+    },
+    {
+     "id": "s22q5",
+     "num": "22-5",
+     "type": "short",
+     "prompt": "C5b, C6, C7, C8 and C9 together form the ____________________ complex.",
+     "accept": [
+      "membrane attack",
+      "membrane attack complex",
+      "MAC",
+      "terminal complement complex"
+     ],
+     "points": 1,
+     "topic": "g",
+     "answerSource": "claude",
+     "confidence": "high",
+     "explanation": "C5b-C9 assemble into the membrane attack complex, a pore that lyses cells (especially Neisseria bacteria)."
+    },
+    {
+     "id": "s22q6",
+     "num": "22-6",
+     "type": "mc",
+     "prompt": "True or false: The complement system is part of the innate immunity system.",
+     "choices": [
+      "True",
+      "False"
+     ],
+     "answer": 0,
+     "points": 1,
+     "topic": "g",
+     "answerSource": "claude",
+     "confidence": "high",
+     "explanation": "Complement is a germline-encoded plasma protein system that acts immediately, so it belongs to innate immunity."
+    }
+   ]
+  },
+  {
+   "title": "Station 23: Cystic Fibrosis",
+   "questions": [
+    {
+     "id": "s23q1",
+     "num": "23-1",
+     "type": "short",
+     "prompt": "Which gene or protein (same name) is defective in cystic fibrosis patients?",
+     "accept": [
+      "CFTR",
+      "cystic fibrosis transmembrane conductance regulator"
+     ],
+     "points": 1,
+     "topic": "c",
+     "answerSource": "key",
+     "explanation": "CF is caused by mutations (most commonly ΔF508) in CFTR, the cystic fibrosis transmembrane conductance regulator."
+    },
+    {
+     "id": "s23q2",
+     "num": "23-2",
+     "type": "short",
+     "prompt": "Because of a defect in this protein, which ion gets trapped in cells?",
+     "accept": [
+      "chloride",
+      "Cl-",
+      "Cl⁻",
+      "chloride ion"
+     ],
+     "points": 1,
+     "topic": "c",
+     "answerSource": "key",
+     "explanation": "CFTR is a chloride channel; when it fails, Cl⁻ (and therefore water) stays in the cells, so secretions become thick."
+    },
+    {
+     "id": "s23q3",
+     "num": "23-3",
+     "type": "mc",
+     "prompt": "The inheritance pattern of cystic fibrosis is:",
+     "choices": [
+      "X-linked dominant",
+      "X-linked recessive",
+      "Autosomal dominant",
+      "Autosomal recessive"
+     ],
+     "answer": 3,
+     "points": 1,
+     "topic": "c",
+     "answerSource": "key",
+     "explanation": "CF is autosomal recessive: affected people inherit a mutant CFTR allele from each carrier parent."
+    },
+    {
+     "id": "s23q4",
+     "num": "23-4",
+     "type": "short",
+     "prompt": "Which GI organ does cystic fibrosis commonly affect?",
+     "accept": [
+      "pancreas"
+     ],
+     "points": 1,
+     "topic": "f",
+     "answerSource": "key",
+     "explanation": "Thick secretions block pancreatic ducts, causing pancreatic insufficiency and fat malabsorption in most CF patients."
+    },
+    {
+     "id": "s23q5",
+     "num": "23-5",
+     "type": "mc",
+     "prompt": "Is cystic fibrosis curable?",
+     "choices": [
+      "Yes",
+      "No"
+     ],
+     "answer": 1,
+     "points": 1,
+     "topic": "c",
+     "answerSource": "key",
+     "explanation": "There is no cure. CFTR modulators (e.g., elexacaftor/tezacaftor/ivacaftor) greatly improve function but don't fix the gene."
+    },
+    {
+     "id": "s23q6",
+     "num": "23-6",
+     "type": "short",
+     "prompt": "Cystic fibrosis causes lung disease by a buildup of _____________ within the lungs.",
+     "accept": [
+      "mucus",
+      "mucous",
+      "thick mucus",
+      "sputum"
+     ],
+     "points": 1,
+     "topic": "c",
+     "answerSource": "key",
+     "explanation": "Thick, sticky mucus clogs the airways and traps bacteria, leading to chronic infections and bronchiectasis."
+    }
+   ]
+  },
+  {
+   "title": "Station 24: Function of the Liver",
+   "questions": [
+    {
+     "id": "s24q1",
+     "num": "24-1",
+     "type": "short",
+     "prompt": "When the liver removes glucose from the bloodstream it stores it as the compound __________.",
+     "accept": [
+      "glycogen"
+     ],
+     "points": 1,
+     "topic": "e",
+     "answerSource": "key",
+     "explanation": "Hepatocytes store glucose as glycogen (glycogenesis) and break it down to release glucose between meals."
+    },
+    {
+     "id": "s24q2",
+     "num": "24-2",
+     "type": "short",
+     "prompt": "Which B vitamin is stored in the liver?",
+     "accept": [
+      "B12",
+      "vitamin B12",
+      "cobalamin",
+      "cyanocobalamin"
+     ],
+     "points": 1,
+     "topic": "e",
+     "answerSource": "key",
+     "explanation": "The liver stores several years' supply of vitamin B12 (cobalamin)."
+    },
+    {
+     "id": "s24q3",
+     "num": "24-3",
+     "type": "short",
+     "prompt": "Ammonia, which is a waste product that builds up when the liver breaks down proteins for energy, is neutralized by the liver to form ______ which is harmlessly excreted in the kidneys.",
+     "accept": [
+      "urea"
+     ],
+     "points": 1,
+     "topic": "e",
+     "answerSource": "key",
+     "explanation": "The liver's urea cycle converts toxic ammonia into urea, which the kidneys excrete."
+    },
+    {
+     "id": "s24q4",
+     "num": "24-4",
+     "type": "short",
+     "prompt": "Which metallic mineral is stored in the liver?",
+     "accept": [
+      "iron",
+      "Fe"
+     ],
+     "points": 1,
+     "topic": "e",
+     "answerSource": "key",
+     "explanation": "The liver stores iron as ferritin and hemosiderin (it also stores copper)."
+    },
+    {
+     "id": "s24q5",
+     "num": "24-5",
+     "type": "short",
+     "prompt": "The stellate macrophages in the liver which engulf pathogens are called ____________ cells.",
+     "accept": [
+      "Kupffer",
+      "Kupffer cells",
+      "Kupffer's"
+     ],
+     "points": 1,
+     "topic": "g",
+     "answerSource": "key",
+     "explanation": "Kupffer cells are resident macrophages lining the liver sinusoids; they remove bacteria from portal blood and old red cells."
+    },
+    {
+     "id": "s24q6",
+     "num": "24-6",
+     "type": "short",
+     "prompt": "The liver synthesizes bile from a precursor known as ____________ that results from a breakdown of red blood cells.",
+     "accept": [
+      "bilirubin"
+     ],
+     "points": 1,
+     "topic": "e",
+     "answerSource": "key",
+     "explanation": "Heme from old red cells becomes biliverdin and then bilirubin, which the liver conjugates and excretes in bile as a bile pigment."
+    }
+   ]
+  },
+  {
+   "title": "Station 25: Cells of the Immune System",
+   "questions": [
+    {
+     "id": "s25q1",
+     "num": "25-1",
+     "type": "mc",
+     "prompt": "Release histamine",
+     "choices": [
+      "NK cells",
+      "Eosinophils",
+      "Neutrophils",
+      "Basophils",
+      "CD4 cells",
+      "Macrophages"
+     ],
+     "answer": 3,
+     "points": 1,
+     "topic": "g",
+     "answerSource": "key",
+     "explanation": "Basophils (and mast cells) have granules full of histamine, released in allergic reactions."
+    },
+    {
+     "id": "s25q2",
+     "num": "25-2",
+     "type": "mc",
+     "prompt": "Important in fighting parasitic infections",
+     "choices": [
+      "NK cells",
+      "Eosinophils",
+      "Neutrophils",
+      "Basophils",
+      "CD4 cells",
+      "Macrophages"
+     ],
+     "answer": 1,
+     "points": 1,
+     "topic": "g",
+     "answerSource": "corrected",
+     "explanation": "Eosinophils release major basic protein and other toxic granules against helminths. The key gives E (CD4 cells), apparently a typo, since each letter is used once and eosinophils (B) are otherwise unused."
+    },
+    {
+     "id": "s25q3",
+     "num": "25-3",
+     "type": "mc",
+     "prompt": "Thought to be important in destroying tumor cells",
+     "choices": [
+      "NK cells",
+      "Eosinophils",
+      "Neutrophils",
+      "Basophils",
+      "CD4 cells",
+      "Macrophages"
+     ],
+     "answer": 0,
+     "points": 1,
+     "topic": "g",
+     "answerSource": "key",
+     "explanation": "NK cells kill tumor and virus-infected cells that have lost MHC class I ('missing self')."
+    },
+    {
+     "id": "s25q4",
+     "num": "25-4",
+     "type": "mc",
+     "prompt": "Comprise 40-60% of all white blood cells",
+     "choices": [
+      "NK cells",
+      "Eosinophils",
+      "Neutrophils",
+      "Basophils",
+      "CD4 cells",
+      "Macrophages"
+     ],
+     "answer": 2,
+     "points": 1,
+     "topic": "g",
+     "answerSource": "key",
+     "explanation": "Neutrophils are the most abundant white blood cells, about 40-70% of WBCs."
+    },
+    {
+     "id": "s25q5",
+     "num": "25-5",
+     "type": "mc",
+     "prompt": "Also known as T helper cells",
+     "choices": [
+      "NK cells",
+      "Eosinophils",
+      "Neutrophils",
+      "Basophils",
+      "CD4 cells",
+      "Macrophages"
+     ],
+     "answer": 4,
+     "points": 1,
+     "topic": "h",
+     "answerSource": "corrected",
+     "explanation": "Helper T cells carry the CD4 co-receptor. The key gives C (neutrophils) twice, for 4 and 5; CD4 cells (E) is clearly the intended answer here."
+    },
+    {
+     "id": "s25q6",
+     "num": "25-6",
+     "type": "mc",
+     "prompt": "Antigen processing with type II MHC proteins",
+     "choices": [
+      "NK cells",
+      "Eosinophils",
+      "Neutrophils",
+      "Basophils",
+      "CD4 cells",
+      "Macrophages"
+     ],
+     "answer": 5,
+     "points": 1,
+     "topic": "h",
+     "answerSource": "key",
+     "explanation": "Macrophages are professional antigen-presenting cells that show processed peptides on MHC class II to CD4 T cells."
+    }
+   ],
+   "context": "Match the cells with their function (each answer is used only once)."
+  },
+  {
+   "title": "Station 26: Histology",
+   "questions": [
+    {
+     "id": "s26q1",
+     "num": "26-1",
+     "type": "mc",
+     "prompt": "Alveoli",
+     "choices": [
+      "Pseudostratified ciliated columnar",
+      "Cuboidal",
+      "Stratified squamous",
+      "Simple squamous",
+      "Hyaline cartilage",
+      "Elastic cartilage"
+     ],
+     "answer": 3,
+     "points": 1,
+     "topic": "a",
+     "answerSource": "key",
+     "explanation": "Alveoli are lined by simple squamous (type I) cells, giving a very thin diffusion barrier."
+    },
+    {
+     "id": "s26q2",
+     "num": "26-2",
+     "type": "mc",
+     "prompt": "Cricoid cartilage",
+     "choices": [
+      "Pseudostratified ciliated columnar",
+      "Cuboidal",
+      "Stratified squamous",
+      "Simple squamous",
+      "Hyaline cartilage",
+      "Elastic cartilage"
+     ],
+     "answer": 4,
+     "points": 1,
+     "topic": "a",
+     "answerSource": "key",
+     "explanation": "The cricoid, thyroid and arytenoid cartilages and the tracheal rings are hyaline cartilage."
+    },
+    {
+     "id": "s26q3",
+     "num": "26-3",
+     "type": "mc",
+     "prompt": "Nasal cavity",
+     "choices": [
+      "Pseudostratified ciliated columnar",
+      "Cuboidal",
+      "Stratified squamous",
+      "Simple squamous",
+      "Hyaline cartilage",
+      "Elastic cartilage"
+     ],
+     "answer": 0,
+     "points": 1,
+     "topic": "a",
+     "answerSource": "key",
+     "explanation": "The nasal cavity has pseudostratified ciliated columnar (respiratory) epithelium with goblet cells."
+    },
+    {
+     "id": "s26q4",
+     "num": "26-4",
+     "type": "mc",
+     "prompt": "Lower pharynx",
+     "choices": [
+      "Pseudostratified ciliated columnar",
+      "Cuboidal",
+      "Stratified squamous",
+      "Simple squamous",
+      "Hyaline cartilage",
+      "Elastic cartilage"
+     ],
+     "answer": 2,
+     "points": 1,
+     "topic": "a",
+     "answerSource": "key",
+     "explanation": "The oropharynx and laryngopharynx carry food, so they are lined with protective stratified squamous epithelium."
+    },
+    {
+     "id": "s26q5",
+     "num": "26-5",
+     "type": "mc",
+     "prompt": "Terminal and respiratory bronchioles",
+     "choices": [
+      "Pseudostratified ciliated columnar",
+      "Cuboidal",
+      "Stratified squamous",
+      "Simple squamous",
+      "Hyaline cartilage",
+      "Elastic cartilage"
+     ],
+     "answer": 1,
+     "points": 1,
+     "topic": "a",
+     "answerSource": "key",
+     "explanation": "The smallest bronchioles have simple cuboidal epithelium (with club cells) as the airway lining thins."
+    },
+    {
+     "id": "s26q6",
+     "num": "26-6",
+     "type": "mc",
+     "prompt": "Epiglottis",
+     "choices": [
+      "Pseudostratified ciliated columnar",
+      "Cuboidal",
+      "Stratified squamous",
+      "Simple squamous",
+      "Hyaline cartilage",
+      "Elastic cartilage"
+     ],
+     "answer": 5,
+     "points": 1,
+     "topic": "a",
+     "answerSource": "key",
+     "explanation": "The epiglottis is supported by flexible elastic cartilage."
+    }
+   ],
+   "context": "Match the epithelium (or cartilage) associated with the tissue or structure (each answer is used only once)."
+  },
+  {
+   "title": "Station 27: Small Intestine",
+   "questions": [
+    {
+     "id": "s27q1",
+     "num": "27-1",
+     "type": "short",
+     "prompt": "Which part of the small intestine is labeled as \"A\"?",
+     "accept": [
+      "duodenum"
+     ],
+     "points": 1,
+     "topic": "d",
+     "answerSource": "key",
+     "explanation": "A is the first segment, just past the stomach: the duodenum.",
+     "figures": [
+      {
+       "page": 32,
+       "box": [
+        0.1,
+        0.3,
+        0.82,
+        1.0
+       ]
+      }
+     ]
+    },
+    {
+     "id": "s27q2",
+     "num": "27-2",
+     "type": "short",
+     "prompt": "Which part of the small intestine is labeled as \"B\"?",
+     "accept": [
+      "jejunum"
+     ],
+     "points": 1,
+     "topic": "d",
+     "answerSource": "key",
+     "explanation": "B, in the left upper abdomen with a feathery mucosal pattern (many circular folds), is the jejunum.",
+     "figures": [
+      {
+       "page": 32,
+       "box": [
+        0.1,
+        0.3,
+        0.82,
+        1.0
+       ]
+      }
+     ]
+    },
+    {
+     "id": "s27q3",
+     "num": "27-3",
+     "type": "short",
+     "prompt": "Which part of the small intestine is labeled as \"C\"?",
+     "accept": [
+      "ileum"
+     ],
+     "points": 1,
+     "topic": "d",
+     "answerSource": "key",
+     "explanation": "C, in the right lower abdomen with smoother loops, is the ileum.",
+     "figures": [
+      {
+       "page": 32,
+       "box": [
+        0.1,
+        0.3,
+        0.82,
+        1.0
+       ]
+      }
+     ]
+    },
+    {
+     "id": "s27q4",
+     "num": "27-4",
+     "type": "mc",
+     "prompt": "Transit time in the small intestine averages about how many hours?",
+     "choices": [
+      "1.5",
+      "5",
+      "6",
+      "10"
+     ],
+     "answer": 1,
+     "points": 1,
+     "topic": "e",
+     "answerSource": "key",
+     "explanation": "Chyme takes roughly 3-5 hours to pass through the small intestine; the key's answer is 5 hours."
+    },
+    {
+     "id": "s27q5",
+     "num": "27-5",
+     "type": "short",
+     "prompt": "In which portion of the small intestine are the villi the smallest?",
+     "accept": [
+      "ileum"
+     ],
+     "points": 1,
+     "topic": "d",
+     "answerSource": "corrected",
+     "explanation": "Villi are tallest and most numerous in the duodenum and jejunum and get shorter and sparser along the ileum. The key says duodenum, but the ileum has the smallest villi."
+    },
+    {
+     "id": "s27q6",
+     "num": "27-6",
+     "type": "short",
+     "prompt": "Which is the longest portion of the small intestine?",
+     "accept": [
+      "ileum"
+     ],
+     "points": 1,
+     "topic": "d",
+     "answerSource": "corrected",
+     "explanation": "The ileum is about 3.5 m (about 3/5 of the small intestine), the jejunum about 2.5 m and the duodenum about 25 cm. The key says jejunum, but the ileum is longest."
+    }
+   ],
+   "context": "The image is a radiographic image (small bowel follow-through) of the small intestine."
+  },
+  {
+   "title": "Station 28: Lymph Nodes, Spleen, and Bone Marrow",
+   "questions": [
+    {
+     "id": "s28q1",
+     "num": "28-1",
+     "type": "mc",
+     "prompt": "This is where B lymphocytes mature.",
+     "choices": [
+      "Lymph node",
+      "Spleen",
+      "Bone marrow"
+     ],
+     "answer": 2,
+     "points": 1,
+     "topic": "h",
+     "answerSource": "key",
+     "explanation": "B cells develop and mature in the bone marrow (T cells mature in the thymus)."
+    },
+    {
+     "id": "s28q2",
+     "num": "28-2",
+     "type": "mc",
+     "prompt": "The marginal zone contains macrophages.",
+     "choices": [
+      "Lymph node",
+      "Spleen",
+      "Bone marrow"
+     ],
+     "answer": 1,
+     "points": 1,
+     "topic": "h",
+     "answerSource": "key",
+     "explanation": "The splenic marginal zone, between red and white pulp, holds macrophages and B cells that filter blood-borne antigens."
+    },
+    {
+     "id": "s28q3",
+     "num": "28-3",
+     "type": "mc",
+     "prompt": "Cortex of this organ contains mostly B cells.",
+     "choices": [
+      "Lymph node",
+      "Spleen",
+      "Bone marrow"
+     ],
+     "answer": 0,
+     "points": 1,
+     "topic": "h",
+     "answerSource": "key",
+     "explanation": "The outer cortex of a lymph node holds B-cell follicles; T cells sit in the paracortex."
+    },
+    {
+     "id": "s28q4",
+     "num": "28-4",
+     "type": "mc",
+     "prompt": "Contains myeloid tissue.",
+     "choices": [
+      "Lymph node",
+      "Spleen",
+      "Bone marrow"
+     ],
+     "answer": 2,
+     "points": 1,
+     "topic": "h",
+     "answerSource": "key",
+     "explanation": "Red bone marrow is myeloid (blood-forming) tissue."
+    },
+    {
+     "id": "s28q5",
+     "num": "28-5",
+     "type": "mc",
+     "prompt": "Common site of metastatic spread of breast and colon cancers.",
+     "choices": [
+      "Lymph node",
+      "Spleen",
+      "Bone marrow"
+     ],
+     "answer": 0,
+     "points": 1,
+     "topic": "h",
+     "answerSource": "key",
+     "explanation": "Breast and colon cancers commonly spread first through lymphatics to regional lymph nodes, which are checked for cancer staging."
+    },
+    {
+     "id": "s28q6",
+     "num": "28-6",
+     "type": "mc",
+     "prompt": "Removal can increase risk of infection with gram-negative encapsulated bacteria.",
+     "choices": [
+      "Lymph node",
+      "Spleen",
+      "Bone marrow"
+     ],
+     "answer": 1,
+     "points": 1,
+     "topic": "h",
+     "answerSource": "key",
+     "explanation": "After splenectomy, patients are at risk from encapsulated bacteria (S. pneumoniae, H. influenzae, N. meningitidis) because the spleen clears opsonized organisms."
+    }
+   ],
+   "context": "Match the organ with the statement (each answer can be used more than once)."
+  },
+  {
+   "title": "Station 29: Stomach Anatomy",
+   "questions": [
+    {
+     "id": "s29q1",
+     "num": "29-1",
+     "type": "mc",
+     "prompt": "Which letter is the lesser curvature?",
+     "choices": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F",
+      "G"
+     ],
+     "answer": 2,
+     "points": 1,
+     "topic": "d",
+     "answerSource": "key",
+     "explanation": "C points to the short concave inner (right) border of the stomach, the lesser curvature.",
+     "figures": [
+      {
+       "page": 34,
+       "box": [
+        0.05,
+        0.29,
+        0.85,
+        1.0
+       ]
+      }
+     ]
+    },
+    {
+     "id": "s29q2",
+     "num": "29-2",
+     "type": "mc",
+     "prompt": "Which letter is the pylorus?",
+     "choices": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F",
+      "G"
+     ],
+     "answer": 5,
+     "points": 1,
+     "topic": "d",
+     "answerSource": "key",
+     "explanation": "The key gives F, the pyloric region leading to the duodenum.",
+     "figures": [
+      {
+       "page": 34,
+       "box": [
+        0.05,
+        0.29,
+        0.85,
+        1.0
+       ]
+      }
+     ]
+    },
+    {
+     "id": "s29q3",
+     "num": "29-3",
+     "type": "mc",
+     "prompt": "Which letter is the body?",
+     "choices": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F",
+      "G"
+     ],
+     "answer": 1,
+     "points": 1,
+     "topic": "d",
+     "answerSource": "key",
+     "explanation": "B is the large central part of the stomach, the body.",
+     "figures": [
+      {
+       "page": 34,
+       "box": [
+        0.05,
+        0.29,
+        0.85,
+        1.0
+       ]
+      }
+     ]
+    },
+    {
+     "id": "s29q4",
+     "num": "29-4",
+     "type": "mc",
+     "prompt": "Which letter is the pyloric sphincter?",
+     "choices": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F",
+      "G"
+     ],
+     "answer": 6,
+     "points": 1,
+     "topic": "d",
+     "answerSource": "key",
+     "explanation": "G points to the narrow channel at the outlet of the stomach, the pyloric sphincter.",
+     "figures": [
+      {
+       "page": 34,
+       "box": [
+        0.05,
+        0.29,
+        0.85,
+        1.0
+       ]
+      }
+     ]
+    },
+    {
+     "id": "s29q5",
+     "num": "29-5",
+     "type": "mc",
+     "prompt": "Which letter is the fundus?",
+     "choices": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F",
+      "G"
+     ],
+     "answer": 0,
+     "points": 1,
+     "topic": "d",
+     "answerSource": "key",
+     "explanation": "A is the dome above the gastroesophageal junction (the red line), the fundus, here filled with air.",
+     "figures": [
+      {
+       "page": 34,
+       "box": [
+        0.05,
+        0.29,
+        0.85,
+        1.0
+       ]
+      }
+     ]
+    },
+    {
+     "id": "s29q6",
+     "num": "29-6",
+     "type": "mc",
+     "prompt": "Which letter is the greater curvature?",
+     "choices": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F",
+      "G"
+     ],
+     "answer": 3,
+     "points": 1,
+     "topic": "d",
+     "answerSource": "key",
+     "explanation": "D points to the long convex outer (left) border, the greater curvature.",
+     "figures": [
+      {
+       "page": 34,
+       "box": [
+        0.05,
+        0.29,
+        0.85,
+        1.0
+       ]
+      }
+     ]
+    }
+   ],
+   "context": "Indicate which letter corresponds to each anatomical section of the stomach in the barium swallow image."
+  },
+  {
+   "title": "Station 30: Diagnosis of Diseases Part 1 (Immune System)",
+   "questions": [
+    {
+     "id": "s30q1",
+     "num": "30-1",
+     "type": "mc",
+     "prompt": "Diffuse tightening of the skin",
+     "choices": [
+      "Systemic lupus",
+      "Dermatomyositis",
+      "Scleroderma",
+      "Psoriasis",
+      "Multiple sclerosis",
+      "Rheumatoid arthritis"
+     ],
+     "answer": 2,
+     "points": 1,
+     "topic": "i",
+     "answerSource": "key",
+     "explanation": "Scleroderma (systemic sclerosis) is excess collagen deposition that thickens and tightens the skin."
+    },
+    {
+     "id": "s30q2",
+     "num": "30-2",
+     "type": "mc",
+     "prompt": "Patchy scaly skin, often \"salmon\" colored lesions",
+     "choices": [
+      "Systemic lupus",
+      "Dermatomyositis",
+      "Scleroderma",
+      "Psoriasis",
+      "Multiple sclerosis",
+      "Rheumatoid arthritis"
+     ],
+     "answer": 3,
+     "points": 1,
+     "topic": "i",
+     "answerSource": "key",
+     "explanation": "Psoriasis causes well-defined salmon-pink plaques with silvery scale."
+    },
+    {
+     "id": "s30q3",
+     "num": "30-3",
+     "type": "mc",
+     "prompt": "Usually seen in 30-60 year olds but has a juvenile form as well",
+     "choices": [
+      "Systemic lupus",
+      "Dermatomyositis",
+      "Scleroderma",
+      "Psoriasis",
+      "Multiple sclerosis",
+      "Rheumatoid arthritis"
+     ],
+     "answer": 5,
+     "points": 1,
+     "topic": "i",
+     "answerSource": "key",
+     "explanation": "Rheumatoid arthritis usually starts between 30 and 60 and has a childhood form (juvenile idiopathic arthritis)."
+    },
+    {
+     "id": "s30q4",
+     "num": "30-4",
+     "type": "mc",
+     "prompt": "Red or purple rash",
+     "choices": [
+      "Systemic lupus",
+      "Dermatomyositis",
+      "Scleroderma",
+      "Psoriasis",
+      "Multiple sclerosis",
+      "Rheumatoid arthritis"
+     ],
+     "answer": 1,
+     "points": 1,
+     "topic": "i",
+     "answerSource": "key",
+     "explanation": "Dermatomyositis causes a violaceous (purple) heliotrope rash on the eyelids and red Gottron papules on the knuckles, with muscle weakness."
+    },
+    {
+     "id": "s30q5",
+     "num": "30-5",
+     "type": "mc",
+     "prompt": "Numbness and tingling in the arms or legs",
+     "choices": [
+      "Systemic lupus",
+      "Dermatomyositis",
+      "Scleroderma",
+      "Psoriasis",
+      "Multiple sclerosis",
+      "Rheumatoid arthritis"
+     ],
+     "answer": 4,
+     "points": 1,
+     "topic": "i",
+     "answerSource": "key",
+     "explanation": "Demyelination in MS causes sensory symptoms such as numbness and tingling, plus weakness and vision problems."
+    },
+    {
+     "id": "s30q6",
+     "num": "30-6",
+     "type": "mc",
+     "prompt": "Commonly can affect the kidneys",
+     "choices": [
+      "Systemic lupus",
+      "Dermatomyositis",
+      "Scleroderma",
+      "Psoriasis",
+      "Multiple sclerosis",
+      "Rheumatoid arthritis"
+     ],
+     "answer": 0,
+     "points": 1,
+     "topic": "i",
+     "answerSource": "claude",
+     "confidence": "high",
+     "explanation": "Lupus nephritis (immune complex glomerulonephritis) is a common, serious feature of SLE. The key leaves this blank; lupus is also the only choice not used elsewhere."
+    }
+   ],
+   "context": "Match the disease with the associated condition (each answer is used only once)."
+  },
+  {
+   "title": "Station 31: Diagnosis of Diseases Part 2 (Respiratory System)",
+   "questions": [
+    {
+     "id": "s31q1",
+     "num": "31-1",
+     "type": "mc",
+     "prompt": "65 year old male with chest pain, shortness of breath, and bilateral leg swelling",
+     "choices": [
+      "Pulmonary edema",
+      "Sleep apnea",
+      "Asbestosis",
+      "Silicosis",
+      "Asthma",
+      "Non-small-cell lung cancer"
+     ],
+     "answer": 0,
+     "points": 1,
+     "topic": "c",
+     "answerSource": "key",
+     "explanation": "Leg edema with shortness of breath suggests heart failure, which backs fluid up into the lungs: pulmonary edema."
+    },
+    {
+     "id": "s31q2",
+     "num": "31-2",
+     "type": "mc",
+     "prompt": "50 year old male who worked in a stone quarry",
+     "choices": [
+      "Pulmonary edema",
+      "Sleep apnea",
+      "Asbestosis",
+      "Silicosis",
+      "Asthma",
+      "Non-small-cell lung cancer"
+     ],
+     "answer": 3,
+     "points": 1,
+     "topic": "c",
+     "answerSource": "key",
+     "explanation": "Inhaling crystalline silica dust from quarrying, sandblasting or mining causes silicosis."
+    },
+    {
+     "id": "s31q3",
+     "num": "31-3",
+     "type": "mc",
+     "prompt": "85 year old female with hemoptysis and 20 pound unexpected weight loss",
+     "choices": [
+      "Pulmonary edema",
+      "Sleep apnea",
+      "Asbestosis",
+      "Silicosis",
+      "Asthma",
+      "Non-small-cell lung cancer"
+     ],
+     "answer": 5,
+     "points": 1,
+     "topic": "c",
+     "answerSource": "key",
+     "explanation": "Coughing blood with unexplained weight loss in an older adult suggests lung cancer, most often non-small-cell."
+    },
+    {
+     "id": "s31q4",
+     "num": "31-4",
+     "type": "mc",
+     "prompt": "60 year old male with morbid obesity and loud snoring",
+     "choices": [
+      "Pulmonary edema",
+      "Sleep apnea",
+      "Asbestosis",
+      "Silicosis",
+      "Asthma",
+      "Non-small-cell lung cancer"
+     ],
+     "answer": 1,
+     "points": 1,
+     "topic": "c",
+     "answerSource": "key",
+     "explanation": "Obesity and loud snoring are the classic risk profile for obstructive sleep apnea."
+    },
+    {
+     "id": "s31q5",
+     "num": "31-5",
+     "type": "mc",
+     "prompt": "50 year old male who worked in a shipyard",
+     "choices": [
+      "Pulmonary edema",
+      "Sleep apnea",
+      "Asbestosis",
+      "Silicosis",
+      "Asthma",
+      "Non-small-cell lung cancer"
+     ],
+     "answer": 2,
+     "points": 1,
+     "topic": "c",
+     "answerSource": "key",
+     "explanation": "Shipyard work (insulation, pipe lagging) is a classic source of asbestos exposure, leading to asbestosis."
+    },
+    {
+     "id": "s31q6",
+     "num": "31-6",
+     "type": "mc",
+     "prompt": "13 year old female with intermittent wheezing",
+     "choices": [
+      "Pulmonary edema",
+      "Sleep apnea",
+      "Asbestosis",
+      "Silicosis",
+      "Asthma",
+      "Non-small-cell lung cancer"
+     ],
+     "answer": 4,
+     "points": 1,
+     "topic": "c",
+     "answerSource": "key",
+     "explanation": "Episodic, reversible wheezing in a young person is typical of asthma."
+    }
+   ],
+   "context": "Match the disease with the associated patient (each answer is used only once)."
+  },
+  {
+   "title": "Station 32: Treatment of Diseases (Digestive System)",
+   "questions": [
+    {
+     "id": "s32q1",
+     "num": "32-1",
+     "type": "mc",
+     "prompt": "Ribavirin",
+     "choices": [
+      "GERD (gastroesophageal reflux disease)",
+      "Hepatitis",
+      "Celiac disease",
+      "Appendicitis",
+      "Diverticular disease",
+      "Viral diarrhea"
+     ],
+     "answer": 1,
+     "points": 1,
+     "topic": "f",
+     "answerSource": "key",
+     "explanation": "Ribavirin is an antiviral used (with other drugs) for chronic hepatitis C (and E)."
+    },
+    {
+     "id": "s32q2",
+     "num": "32-2",
+     "type": "mc",
+     "prompt": "Surgery",
+     "choices": [
+      "GERD (gastroesophageal reflux disease)",
+      "Hepatitis",
+      "Celiac disease",
+      "Appendicitis",
+      "Diverticular disease",
+      "Viral diarrhea"
+     ],
+     "answer": 3,
+     "points": 1,
+     "topic": "f",
+     "answerSource": "key",
+     "explanation": "Appendicitis is usually treated by surgically removing the appendix (appendectomy)."
+    },
+    {
+     "id": "s32q3",
+     "num": "32-3",
+     "type": "mc",
+     "prompt": "Proton pump inhibitors and H2 blockers",
+     "choices": [
+      "GERD (gastroesophageal reflux disease)",
+      "Hepatitis",
+      "Celiac disease",
+      "Appendicitis",
+      "Diverticular disease",
+      "Viral diarrhea"
+     ],
+     "answer": 0,
+     "points": 1,
+     "topic": "f",
+     "answerSource": "key",
+     "explanation": "PPIs and H2 blockers reduce stomach acid, the main treatment for GERD."
+    },
+    {
+     "id": "s32q4",
+     "num": "32-4",
+     "type": "mc",
+     "prompt": "IV fluids and supportive management (antibiotics can worsen symptoms)",
+     "choices": [
+      "GERD (gastroesophageal reflux disease)",
+      "Hepatitis",
+      "Celiac disease",
+      "Appendicitis",
+      "Diverticular disease",
+      "Viral diarrhea"
+     ],
+     "answer": 5,
+     "points": 1,
+     "topic": "f",
+     "answerSource": "key",
+     "explanation": "Viral diarrhea is self-limited; treatment is rehydration, and antibiotics don't help viruses."
+    },
+    {
+     "id": "s32q5",
+     "num": "32-5",
+     "type": "mc",
+     "prompt": "Gluten-free diet",
+     "choices": [
+      "GERD (gastroesophageal reflux disease)",
+      "Hepatitis",
+      "Celiac disease",
+      "Appendicitis",
+      "Diverticular disease",
+      "Viral diarrhea"
+     ],
+     "answer": 2,
+     "points": 1,
+     "topic": "f",
+     "answerSource": "key",
+     "explanation": "Celiac disease is an immune reaction to gluten, so a strict lifelong gluten-free diet is the treatment."
+    },
+    {
+     "id": "s32q6",
+     "num": "32-6",
+     "type": "mc",
+     "prompt": "Oral or IV antibiotics",
+     "choices": [
+      "GERD (gastroesophageal reflux disease)",
+      "Hepatitis",
+      "Celiac disease",
+      "Appendicitis",
+      "Diverticular disease",
+      "Viral diarrhea"
+     ],
+     "answer": 4,
+     "points": 1,
+     "topic": "f",
+     "answerSource": "key",
+     "explanation": "Diverticulitis (infected/inflamed diverticula) is treated with oral or IV antibiotics."
+    }
+   ],
+   "context": "Match the disease with the associated treatment (each answer is used only once). The test letters these A, B, D, E, F, G (skipping C); the key uses A-F in order."
+  }
+ ]
+}

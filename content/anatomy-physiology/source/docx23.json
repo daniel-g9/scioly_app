@@ -1,0 +1,2747 @@
+{
+ "id": "docx23",
+ "title": "Brown Invitational 2023",
+ "tournament": "Brown University Science Olympiad Invitational",
+ "year": 2023,
+ "division": "C",
+ "timeLimit": 50,
+ "officialKey": true,
+ "notes": "Answers are from the official key (multiple-choice answers are marked in bold in the key). The test gives no point values, so each item is worth 1 point and written answers 1 point per idea. The lung-volume diagram (Respiratory 29) is described in words because the picture in the file shows its labels. Respiratory 3 (airflow is maximal mid-inspiration) and one table description (Langerhans cells are dendritic cells) were corrected.",
+ "skipped": [],
+ "sections": [
+  {
+   "title": "Respiratory",
+   "questions": [
+    {
+     "id": "r1",
+     "num": "R1",
+     "type": "mc",
+     "prompt": "In which structure would you expect to find cartilage?",
+     "points": 1,
+     "topic": "a",
+     "choices": [
+      "Alveolus",
+      "Respiratory Bronchiole",
+      "Terminal Bronchiole",
+      "Bronchus"
+     ],
+     "answer": 3,
+     "answerSource": "key",
+     "explanation": "Cartilage rings or plates support the trachea and bronchi; bronchioles (terminal and respiratory) and alveoli have no cartilage."
+    },
+    {
+     "id": "r2",
+     "num": "R2",
+     "type": "mc",
+     "prompt": "At the end of a normal expiration,",
+     "points": 1,
+     "topic": "b",
+     "choices": [
+      "Intrapulmonary pressure is less than atmospheric pressure",
+      "Intrapulmonary pressure is greater than atmospheric pressure",
+      "Intrapulmonary pressure is equal to atmospheric pressure",
+      "Intrapleural pressure is greater than atmospheric pressure",
+      "Intrapleural pressure is greater than intra-alveolar pressure"
+     ],
+     "answer": 2,
+     "answerSource": "key",
+     "explanation": "When airflow stops between breaths, alveolar (intrapulmonary) pressure equals atmospheric pressure; intrapleural pressure stays negative (below both)."
+    },
+    {
+     "id": "r3",
+     "num": "R3",
+     "type": "mc",
+     "prompt": "At which point in inspiration is airflow maximal?",
+     "points": 1,
+     "topic": "b",
+     "choices": [
+      "At the beginning of inspiration",
+      "At the middle of inspiration",
+      "At the end of inspiration"
+     ],
+     "answer": 1,
+     "answerSource": "corrected",
+     "explanation": "Alveolar pressure falls to its most negative value (about -1 cmH₂O) halfway through a normal inspiration, so the pressure gradient and airflow peak in the middle; flow is zero at the start and end. The key marks 'beginning', which contradicts the standard pressure-flow curves, so it was corrected."
+    },
+    {
+     "id": "r4",
+     "num": "R4",
+     "type": "mc",
+     "prompt": "Which of the following is characteristic of the Haldane effect?",
+     "points": 1,
+     "topic": "b",
+     "choices": [
+      "Enhanced oxygen release from hemoglobin in the capillaries of active tissue",
+      "Enhanced carbon dioxide exchange in the lungs due to high levels of oxygen",
+      "Decreased alveolar ventilation following inhalation of chemical irritants",
+      "Quickened breathing in due to metabolic acidosis"
+     ],
+     "answer": 1,
+     "answerSource": "key",
+     "explanation": "The Haldane effect: oxygenation of hemoglobin in the lungs lowers its affinity for CO₂ and H⁺, promoting CO₂ unloading. Choice A describes the Bohr effect."
+    },
+    {
+     "id": "r5",
+     "num": "R5",
+     "type": "mc",
+     "prompt": "Which of the following is increased in someone with COPD?",
+     "points": 1,
+     "topic": "c",
+     "choices": [
+      "FVC",
+      "FEV1",
+      "FEV1/FVC",
+      "FRC"
+     ],
+     "answer": 3,
+     "answerSource": "key",
+     "explanation": "Air trapping in COPD raises FRC and residual volume, while FEV₁, FVC and the FEV₁/FVC ratio fall."
+    },
+    {
+     "id": "r6",
+     "num": "R6",
+     "type": "short",
+     "prompt": "A 39-year-old man comes to the physician because of a 6-month history of progressive shortness of breath. He has had a cough productive of white sputum for 2 years. He smoked 1 pack of cigarettes daily for 16 years but quit 10 years ago. He is in mild respiratory distress with pursed lips and a barrel chest; he is using the accessory muscles of respiration. Breath sounds are distant and crackles are present in the lower lung fields bilaterally. Pulmonary function tests show a decreased FEV1:FVC ratio, increased residual volume, and decreased diffusion capacity. An x-ray of the chest shows hyperinflation and hypertranslucency of the lower lobes of both lungs. What is his most likely diagnosis?",
+     "points": 1,
+     "topic": "c",
+     "accept": [
+      "emphysema",
+      "panacinar emphysema",
+      "COPD",
+      "chronic obstructive pulmonary disease"
+     ],
+     "answerSource": "key",
+     "explanation": "Obstruction (low FEV₁/FVC), air trapping (high RV, barrel chest), low diffusing capacity and lower-lobe hyperlucency point to emphysema; lower-lobe panacinar emphysema in a young patient suggests α1-antitrypsin deficiency."
+    },
+    {
+     "id": "r7",
+     "num": "R7",
+     "type": "mc",
+     "prompt": "In a situation where the respiratory bronchioles become inflamed and narrowed, such as is seen in asthma, which aspect of respiration would be most mechanically impaired?",
+     "points": 1,
+     "topic": "c",
+     "choices": [
+      "normal expiration",
+      "normal inhalation",
+      "forced expiration",
+      "forced inhalation"
+     ],
+     "answer": 2,
+     "answerSource": "key",
+     "explanation": "During forced expiration, positive intrathoracic pressure compresses the small airways, so already-narrowed bronchioles collapse and limit airflow (reduced FEV₁)."
+    },
+    {
+     "id": "r8",
+     "num": "R8",
+     "type": "mc",
+     "prompt": "The partial pressures of carbon dioxide (pCO2) and oxygen (pO2) in the atmosphere at sea level are 0.3 mmHg and 160 mmHg respectively, but the partial pressures of these gasses in blood leaving the lungs are 40 mmHg (pCO2) and 95 mmHg (pO2). What factor most likely accounts for this difference?",
+     "points": 1,
+     "topic": "b",
+     "choices": [
+      "CO2 penetrates more deeply into small airways than O2",
+      "O2 penetrates more deeply into small airways than CO2",
+      "CO2 is less soluble in blood than O2",
+      "CO2 is more soluble in blood than O2"
+     ],
+     "answer": 3,
+     "answerSource": "key",
+     "explanation": "CO₂ is about 20 times more soluble in plasma than O₂, so blood carries a large amount of CO₂ relative to the trace in air."
+    },
+    {
+     "id": "r9",
+     "num": "R9",
+     "type": "mc",
+     "prompt": "Which of the following would be a result of removing surfactant from the lungs?\nI. Increase in surface tension in the alveoli\nII. Decrease in FRC\nIII. Increased difficulty of inhalation",
+     "points": 1,
+     "topic": "b",
+     "choices": [
+      "I only",
+      "III only",
+      "both I and II",
+      "both I and III",
+      "I, II, and III"
+     ],
+     "answer": 4,
+     "answerSource": "key",
+     "explanation": "Without surfactant, alveolar surface tension rises, alveoli collapse (lower FRC, atelectasis) and compliance falls, making inhalation harder: all three occur."
+    },
+    {
+     "id": "r10",
+     "num": "R10",
+     "type": "mc",
+     "prompt": "When carbon dioxide is removed by the lungs, which of the following describes an accurate change in the system?",
+     "points": 1,
+     "topic": "b",
+     "choices": [
+      "The pKa of carbonate goes down",
+      "The pH of the blood goes down",
+      "The equilibrium shifts away from carbonic acid",
+      "The equilibrium shifts toward carbonic acid",
+      "Bicarbonate builds up in the blood"
+     ],
+     "answer": 2,
+     "answerSource": "key",
+     "explanation": "Removing CO₂ pulls the reactions toward CO₂: carbonic acid is converted to CO₂ and water (the key's 'shifts away from carbonic acid'), H⁺ is consumed and pH rises. The pKa does not change and bicarbonate falls rather than builds up.",
+     "context": "Among the most important pH buffer systems in humans is the bicarbonate buffer, which keeps the blood at a remarkably precise 7.42 pH. The bicarbonate buffer system uses a series of important compounds and enzymes to make the system function. Figure 1 depicts the key reactions that take place (CO₂ ⇌ carbonic acid ⇌ bicarbonate, with carbonic anhydrase catalyzing the first step).\nThe activity of this buffer system is mainly controlled by the renal and respiratory systems. The renal system excretes bicarbonate in the urine, while the respiratory system \"blows off\" carbon dioxide as needed. By balancing these two systems as needed, blood pH is maintained in such a narrow range.",
+     "figures": [
+      {
+       "media": "image3.png"
+      }
+     ]
+    },
+    {
+     "id": "r11",
+     "num": "R11",
+     "type": "mc",
+     "prompt": "Which of the following may signal a respiratory abnormality?\nI. Low concentration of oxygen in the alveoli\nII. High concentration of carbon dioxide in the alveoli\nIII. Contraction of intercostal muscles upon inhalation",
+     "points": 1,
+     "topic": "c",
+     "choices": [
+      "Both I and II",
+      "Only I",
+      "I, II, and III",
+      "Only II",
+      "Only III"
+     ],
+     "answer": 0,
+     "answerSource": "key",
+     "explanation": "Low alveolar O₂ and high alveolar CO₂ indicate inadequate ventilation; contraction of the external intercostals during inhalation is normal."
+    },
+    {
+     "id": "r12",
+     "num": "R12",
+     "type": "mc",
+     "prompt": "Pleural membranes surround the lungs. These membranes serve as the glue between the lungs and the thoracic cavity. Which of the following statements is correct about these structures?",
+     "points": 1,
+     "topic": "a",
+     "choices": [
+      "The parietal pleura lines the outside of the lungs, the visceral pleura lines the thoracic cavity, and the intrapleural space seals the two layers together",
+      "The thoracic cavity and lungs are only only connected by the parietal pleura",
+      "The thoracic cavity and lungs are only only connected by the visceral pleura",
+      "The visceral pleura lines the outside of the lungs, the parietal pleura lines the thoracic cavity, and the intrapleural space seals the two layers together"
+     ],
+     "answer": 3,
+     "answerSource": "key",
+     "explanation": "The visceral pleura covers the lung surface and the parietal pleura lines the thoracic wall; the thin fluid layer between them holds them together."
+    },
+    {
+     "id": "r13",
+     "num": "R13",
+     "type": "mc",
+     "prompt": "A 26-year-old man training for a marathon reaches a workload that exceeds his anaerobic threshold. If he continues running at or above this workload, which of the following will increase?",
+     "points": 1,
+     "topic": "b",
+     "choices": [
+      "Alveolar ventilation",
+      "Arterial pH",
+      "PaCO2",
+      "Plasma [HCO-3]",
+      "Firing of the central chemoreceptors"
+     ],
+     "answer": 0,
+     "answerSource": "key",
+     "explanation": "Above the anaerobic threshold, lactic acid lowers pH and bicarbonate; peripheral chemoreceptors drive extra ventilation, so alveolar ventilation rises and PaCO₂ falls (which reduces central chemoreceptor drive)."
+    },
+    {
+     "id": "r14",
+     "num": "R14",
+     "type": "mc",
+     "prompt": "_____ is located between two pleural sacs and is the central compartment of the thoracic cavity?",
+     "points": 1,
+     "topic": "a",
+     "choices": [
+      "Hilum",
+      "Pleura",
+      "Mediastinum",
+      "Thoracic cage"
+     ],
+     "answer": 2,
+     "answerSource": "key",
+     "explanation": "The mediastinum lies between the two pleural cavities and contains the heart, great vessels, trachea and esophagus."
+    },
+    {
+     "id": "r15a",
+     "num": "R15a",
+     "type": "mc",
+     "prompt": "Which spirogram reading (a-f) shows this abnormal breathing pattern: Cheyne-Stokes?",
+     "points": 1,
+     "topic": "c",
+     "choices": [
+      "a",
+      "b",
+      "c",
+      "d",
+      "e",
+      "f"
+     ],
+     "answer": 4,
+     "answerSource": "key",
+     "explanation": "Cheyne-Stokes breathing is a crescendo-decrescendo pattern of breaths that wax and wane in depth, separated by periods of apnea (reading e).",
+     "context": "The figures show, in order: the eupnea (normal breathing) reference tracing, then spirogram readings a, b, c, d, e and f. Match each abnormal breathing pattern to its spirogram reading.",
+     "figures": [
+      {
+       "media": "image7.png"
+      },
+      {
+       "media": "image2.png"
+      },
+      {
+       "media": "image1.png"
+      },
+      {
+       "media": "image9.png"
+      },
+      {
+       "media": "image8.png"
+      },
+      {
+       "media": "image4.png"
+      },
+      {
+       "media": "image11.png"
+      }
+     ]
+    },
+    {
+     "id": "r15b",
+     "num": "R15b",
+     "type": "mc",
+     "prompt": "Which spirogram reading (a-f) shows this abnormal breathing pattern: Tachypnea?",
+     "points": 1,
+     "topic": "c",
+     "choices": [
+      "a",
+      "b",
+      "c",
+      "d",
+      "e",
+      "f"
+     ],
+     "answer": 2,
+     "answerSource": "key",
+     "explanation": "Tachypnea is rapid breathing of roughly normal depth (reading c).",
+     "context": "The figures show, in order: the eupnea (normal breathing) reference tracing, then spirogram readings a, b, c, d, e and f. Match each abnormal breathing pattern to its spirogram reading.",
+     "figures": [
+      {
+       "media": "image7.png"
+      },
+      {
+       "media": "image2.png"
+      },
+      {
+       "media": "image1.png"
+      },
+      {
+       "media": "image9.png"
+      },
+      {
+       "media": "image8.png"
+      },
+      {
+       "media": "image4.png"
+      },
+      {
+       "media": "image11.png"
+      }
+     ]
+    },
+    {
+     "id": "r15c",
+     "num": "R15c",
+     "type": "mc",
+     "prompt": "Which spirogram reading (a-f) shows this abnormal breathing pattern: Hyperpnea?",
+     "points": 1,
+     "topic": "c",
+     "choices": [
+      "a",
+      "b",
+      "c",
+      "d",
+      "e",
+      "f"
+     ],
+     "answer": 0,
+     "answerSource": "key",
+     "explanation": "Hyperpnea is deeper (larger-amplitude) breathing, here also rapid (reading a).",
+     "context": "The figures show, in order: the eupnea (normal breathing) reference tracing, then spirogram readings a, b, c, d, e and f. Match each abnormal breathing pattern to its spirogram reading.",
+     "figures": [
+      {
+       "media": "image7.png"
+      },
+      {
+       "media": "image2.png"
+      },
+      {
+       "media": "image1.png"
+      },
+      {
+       "media": "image9.png"
+      },
+      {
+       "media": "image8.png"
+      },
+      {
+       "media": "image4.png"
+      },
+      {
+       "media": "image11.png"
+      }
+     ]
+    },
+    {
+     "id": "r15d",
+     "num": "R15d",
+     "type": "mc",
+     "prompt": "Which spirogram reading (a-f) shows this abnormal breathing pattern: Agonal?",
+     "points": 1,
+     "topic": "c",
+     "choices": [
+      "a",
+      "b",
+      "c",
+      "d",
+      "e",
+      "f"
+     ],
+     "answer": 1,
+     "answerSource": "key",
+     "explanation": "Agonal breathing is occasional, irregular gasps separated by long pauses (reading b).",
+     "context": "The figures show, in order: the eupnea (normal breathing) reference tracing, then spirogram readings a, b, c, d, e and f. Match each abnormal breathing pattern to its spirogram reading.",
+     "figures": [
+      {
+       "media": "image7.png"
+      },
+      {
+       "media": "image2.png"
+      },
+      {
+       "media": "image1.png"
+      },
+      {
+       "media": "image9.png"
+      },
+      {
+       "media": "image8.png"
+      },
+      {
+       "media": "image4.png"
+      },
+      {
+       "media": "image11.png"
+      }
+     ]
+    },
+    {
+     "id": "r15e",
+     "num": "R15e",
+     "type": "mc",
+     "prompt": "Which spirogram reading (a-f) shows this abnormal breathing pattern: Biot?",
+     "points": 1,
+     "topic": "c",
+     "choices": [
+      "a",
+      "b",
+      "c",
+      "d",
+      "e",
+      "f"
+     ],
+     "answer": 5,
+     "answerSource": "key",
+     "explanation": "Biot (ataxic) breathing is groups of quick, equal-depth breaths separated by irregular periods of apnea (reading f).",
+     "context": "The figures show, in order: the eupnea (normal breathing) reference tracing, then spirogram readings a, b, c, d, e and f. Match each abnormal breathing pattern to its spirogram reading.",
+     "figures": [
+      {
+       "media": "image7.png"
+      },
+      {
+       "media": "image2.png"
+      },
+      {
+       "media": "image1.png"
+      },
+      {
+       "media": "image9.png"
+      },
+      {
+       "media": "image8.png"
+      },
+      {
+       "media": "image4.png"
+      },
+      {
+       "media": "image11.png"
+      }
+     ]
+    },
+    {
+     "id": "r15f",
+     "num": "R15f",
+     "type": "mc",
+     "prompt": "Which spirogram reading (a-f) shows this abnormal breathing pattern: Kussmaul's?",
+     "points": 1,
+     "topic": "c",
+     "choices": [
+      "a",
+      "b",
+      "c",
+      "d",
+      "e",
+      "f"
+     ],
+     "answer": 3,
+     "answerSource": "key",
+     "explanation": "Kussmaul breathing is deep, rapid, labored, regular breathing typical of metabolic acidosis (reading d).",
+     "context": "The figures show, in order: the eupnea (normal breathing) reference tracing, then spirogram readings a, b, c, d, e and f. Match each abnormal breathing pattern to its spirogram reading.",
+     "figures": [
+      {
+       "media": "image7.png"
+      },
+      {
+       "media": "image2.png"
+      },
+      {
+       "media": "image1.png"
+      },
+      {
+       "media": "image9.png"
+      },
+      {
+       "media": "image8.png"
+      },
+      {
+       "media": "image4.png"
+      },
+      {
+       "media": "image11.png"
+      }
+     ]
+    },
+    {
+     "id": "r16",
+     "num": "R16",
+     "type": "mc",
+     "prompt": "What is the entrance into the lungs called?",
+     "points": 1,
+     "topic": "a",
+     "choices": [
+      "Carina",
+      "Apex",
+      "Lobule",
+      "Hilus"
+     ],
+     "answer": 3,
+     "answerSource": "key",
+     "explanation": "The hilum (hilus) on the medial surface is where the bronchi, vessels and nerves enter the lung."
+    },
+    {
+     "id": "r17",
+     "num": "R17",
+     "type": "mc",
+     "prompt": "A history of smoking, abnormal permanent enlargement of the alveoli, cough, and dyspnea suggest",
+     "points": 1,
+     "topic": "c",
+     "choices": [
+      "Asthma",
+      "Emphysema",
+      "Chronic bronchitis",
+      "Obstructive sleep apnea"
+     ],
+     "answer": 1,
+     "answerSource": "key",
+     "explanation": "Permanent enlargement of air spaces with destruction of alveolar walls defines emphysema."
+    },
+    {
+     "id": "r18",
+     "num": "R18",
+     "type": "mc",
+     "prompt": "Cystic fibrosis patients suffer pulmonary infections of all of the following pathogens except:",
+     "points": 1,
+     "topic": "c",
+     "choices": [
+      "Pseudomonas aeruginosa",
+      "Haemophilus influenzae",
+      "Staphylococcus aureus",
+      "Candida albicans"
+     ],
+     "answer": 3,
+     "answerSource": "key",
+     "explanation": "Pseudomonas, H. influenzae and S. aureus are the classic bacterial pathogens in CF lungs; Candida albicans is a fungus that colonizes but is not a typical cause of CF pneumonia."
+    },
+    {
+     "id": "r19",
+     "num": "R19",
+     "type": "mc",
+     "prompt": "Breathing is mainly controlled by the _____.",
+     "points": 1,
+     "topic": "b",
+     "choices": [
+      "Local alveoli",
+      "Medulla oblongata",
+      "Pons",
+      "Pneumotaxic center"
+     ],
+     "answer": 1,
+     "answerSource": "key",
+     "explanation": "The medullary respiratory centers (DRG and VRG) generate the basic breathing rhythm; the pons only modifies it."
+    },
+    {
+     "id": "r20",
+     "num": "R20",
+     "type": "mc",
+     "prompt": "Which area exerts its effect on the primary breathing control areas?",
+     "points": 1,
+     "topic": "b",
+     "choices": [
+      "Pneumotaxic area of pons",
+      "Dorsal respiratory group",
+      "Ventral respiratory group",
+      "Brain stem rhythmicity centers"
+     ],
+     "answer": 0,
+     "answerSource": "key",
+     "explanation": "The pontine (pneumotaxic) center modifies the activity of the medullary centers, which are the primary control areas."
+    },
+    {
+     "id": "r21",
+     "num": "R21",
+     "type": "mc",
+     "prompt": "Which one of the following statements is true of lung cancer?",
+     "points": 1,
+     "topic": "c",
+     "choices": [
+      "Most are small cell in type",
+      "Approximately 25% of lung cancers are large cell anaplastic in histological type",
+      "80% are due to smoking",
+      "Screening has proved beneficial",
+      "More than one of the above",
+      "All of the above"
+     ],
+     "answer": 2,
+     "answerSource": "key",
+     "explanation": "Roughly 80-90% of lung cancers are attributable to smoking. Most are non-small cell, and large cell carcinoma makes up only about 10%."
+    },
+    {
+     "id": "r22",
+     "num": "R22",
+     "type": "mc",
+     "prompt": "Which mechanism prevents over-inflation of the lungs?",
+     "points": 1,
+     "topic": "b",
+     "choices": [
+      "Fischer-Gill reflex",
+      "Kamojjala-Malhotra reflex",
+      "Hering-Breuer reflex",
+      "Müller-Goldberg reflex"
+     ],
+     "answer": 2,
+     "answerSource": "key",
+     "explanation": "Stretch receptors in the airways trigger the Hering-Breuer reflex, which inhibits inspiration when the lungs are greatly inflated."
+    },
+    {
+     "id": "r23",
+     "num": "R23",
+     "type": "free",
+     "prompt": "What makes TB hard to diagnose?",
+     "points": 1,
+     "topic": "c",
+     "rubric": [
+      {
+       "text": "The disease may take years to become active: a person can have a latent (inactive, non-contagious) TB infection without symptoms before it progresses to active disease",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "TB can stay latent for years: a person can be infected without being sick or contagious, and active disease may develop decades later (or soon after infection, especially with a weak immune system), so infection is easy to miss.",
+     "answerSource": "key",
+     "explanation": "Latent infection without symptoms is what makes TB hard to detect."
+    },
+    {
+     "id": "r24",
+     "num": "R24",
+     "type": "short",
+     "prompt": "What is the typical non-surgical treatment option for Obstructive Sleep Apnea?",
+     "points": 1,
+     "topic": "c",
+     "accept": [
+      "continuous positive airway pressure",
+      "CPAP",
+      "CPAP machine",
+      "positive airway pressure",
+      "PAP"
+     ],
+     "answerSource": "key",
+     "explanation": "CPAP blows air through a mask to keep the upper airway splinted open during sleep."
+    },
+    {
+     "id": "r25",
+     "num": "R25",
+     "type": "free",
+     "prompt": "List 3 symptoms of asthma",
+     "points": 3,
+     "topic": "c",
+     "rubric": [
+      {
+       "text": "1 point each, any three: shortness of breath; chest tightness or pain; wheezing (especially on exhaling); coughing; trouble sleeping due to shortness of breath, coughing or wheezing; coughing or wheezing attacks worsened by a respiratory virus",
+       "pts": 3
+      }
+     ],
+     "modelAnswer": "Shortness of breath, chest tightness or pain, and wheezing when exhaling (also coughing and trouble sleeping because of these symptoms).",
+     "answerSource": "key",
+     "explanation": "These symptoms come from inflamed, constricted airways that limit airflow, especially on expiration."
+    },
+    {
+     "id": "r26",
+     "num": "R26",
+     "type": "numeric",
+     "prompt": "Using the Fick equation, calculate cardiac output given the following values: VO2 = 400 mL/min, alveolar [O2] = 0.15 mL/mL blood, venous [O2] = 0.10 mL/mL blood. (Give your answer in mL/min.)",
+     "points": 1,
+     "topic": "b",
+     "value": 8000,
+     "tol": 100,
+     "unit": "mL/min",
+     "answerSource": "key",
+     "explanation": "Cardiac output = VO₂ / (arterial O₂ - venous O₂) = 400 / (0.15 - 0.10) = 8000 mL/min (8 L/min). The 'alveolar' O₂ content here plays the role of arterial content."
+    },
+    {
+     "id": "r27",
+     "num": "R27",
+     "type": "mc",
+     "prompt": "Which of the following respiratory changes occurs with exercise?\nI. Increased minute ventilation\nII. Increased pH\nIII. Increased pulmonary blood flow",
+     "points": 1,
+     "topic": "b",
+     "choices": [
+      "I only",
+      "III only",
+      "I and II only",
+      "I and III only",
+      "I, II, and III"
+     ],
+     "answer": 3,
+     "answerSource": "key",
+     "explanation": "Exercise raises minute ventilation and cardiac output (pulmonary blood flow); arterial pH stays about the same in moderate exercise and falls in heavy exercise."
+    },
+    {
+     "id": "r28",
+     "num": "R28",
+     "type": "mc",
+     "prompt": "Which of the following is an effect of altitude on the respiratory system?",
+     "points": 1,
+     "topic": "b",
+     "choices": [
+      "Breathing instability, with periods of deep and rapid breathing alternating with central apnea",
+      "Hyperventilation",
+      "Decreased tidal volume",
+      "More than one of the above",
+      "All of the above"
+     ],
+     "answer": 3,
+     "answerSource": "key",
+     "explanation": "At altitude, hypoxia drives hyperventilation and often periodic breathing with central apneas during sleep; tidal volume increases rather than decreases."
+    },
+    {
+     "id": "r29a",
+     "num": "R29a",
+     "type": "mc",
+     "prompt": "Fill in the labeled box with the correct term. Box a is the band from the top of a normal breath (37) up to maximal inspiration (80 mL/kg).",
+     "points": 1,
+     "topic": "b",
+     "choices": [
+      "Inspiratory Reserve Volume (IRV)",
+      "Expiratory Reserve Volume (ERV)",
+      "Inspiratory Capacity (IC)",
+      "Tidal Volume (TV)",
+      "Total Lung Capacity (TLC)",
+      "Vital Capacity (VC)",
+      "Functional Residual Capacity (FRC)",
+      "Residual Volume (RV)"
+     ],
+     "answer": 0,
+     "answerSource": "key",
+     "explanation": "From the end of a tidal inspiration to maximal inspiration is the inspiratory reserve volume.",
+     "context": "A spirogram (volume in mL/kg) shows normal breaths between 30 and 37 mL/kg, one maximal inspiration to 80 mL/kg and one maximal expiration to 15 mL/kg. Boxes beside it are labeled a-h. (The test's own diagram is not shown because its labels are visible in the file.)"
+    },
+    {
+     "id": "r29b",
+     "num": "R29b",
+     "type": "mc",
+     "prompt": "Fill in the labeled box with the correct term. Box b is the band between the bottom and top of a normal breath (30 to 37 mL/kg).",
+     "points": 1,
+     "topic": "b",
+     "choices": [
+      "Inspiratory Reserve Volume (IRV)",
+      "Expiratory Reserve Volume (ERV)",
+      "Inspiratory Capacity (IC)",
+      "Tidal Volume (TV)",
+      "Total Lung Capacity (TLC)",
+      "Vital Capacity (VC)",
+      "Functional Residual Capacity (FRC)",
+      "Residual Volume (RV)"
+     ],
+     "answer": 3,
+     "answerSource": "key",
+     "explanation": "One normal resting breath is the tidal volume.",
+     "context": "A spirogram (volume in mL/kg) shows normal breaths between 30 and 37 mL/kg, one maximal inspiration to 80 mL/kg and one maximal expiration to 15 mL/kg. Boxes beside it are labeled a-h. (The test's own diagram is not shown because its labels are visible in the file.)"
+    },
+    {
+     "id": "r29c",
+     "num": "R29c",
+     "type": "mc",
+     "prompt": "Fill in the labeled box with the correct term. Box c is the band from the end of a normal expiration (30) down to maximal expiration (15 mL/kg).",
+     "points": 1,
+     "topic": "b",
+     "choices": [
+      "Inspiratory Reserve Volume (IRV)",
+      "Expiratory Reserve Volume (ERV)",
+      "Inspiratory Capacity (IC)",
+      "Tidal Volume (TV)",
+      "Total Lung Capacity (TLC)",
+      "Vital Capacity (VC)",
+      "Functional Residual Capacity (FRC)",
+      "Residual Volume (RV)"
+     ],
+     "answer": 1,
+     "answerSource": "key",
+     "explanation": "Air that can still be forced out after a normal expiration is the expiratory reserve volume.",
+     "context": "A spirogram (volume in mL/kg) shows normal breaths between 30 and 37 mL/kg, one maximal inspiration to 80 mL/kg and one maximal expiration to 15 mL/kg. Boxes beside it are labeled a-h. (The test's own diagram is not shown because its labels are visible in the file.)"
+    },
+    {
+     "id": "r29d",
+     "num": "R29d",
+     "type": "mc",
+     "prompt": "Fill in the labeled box with the correct term. Box d is the band from 0 up to maximal expiration (15 mL/kg) (this label appears twice in the diagram).",
+     "points": 1,
+     "topic": "b",
+     "choices": [
+      "Inspiratory Reserve Volume (IRV)",
+      "Expiratory Reserve Volume (ERV)",
+      "Inspiratory Capacity (IC)",
+      "Tidal Volume (TV)",
+      "Total Lung Capacity (TLC)",
+      "Vital Capacity (VC)",
+      "Functional Residual Capacity (FRC)",
+      "Residual Volume (RV)"
+     ],
+     "answer": 7,
+     "answerSource": "key",
+     "explanation": "Air that always remains in the lungs after maximal expiration is the residual volume.",
+     "context": "A spirogram (volume in mL/kg) shows normal breaths between 30 and 37 mL/kg, one maximal inspiration to 80 mL/kg and one maximal expiration to 15 mL/kg. Boxes beside it are labeled a-h. (The test's own diagram is not shown because its labels are visible in the file.)"
+    },
+    {
+     "id": "r29e",
+     "num": "R29e",
+     "type": "mc",
+     "prompt": "Fill in the labeled box with the correct term. Box e is the column from the end of a normal expiration (30) up to maximal inspiration (80 mL/kg).",
+     "points": 1,
+     "topic": "b",
+     "choices": [
+      "Inspiratory Reserve Volume (IRV)",
+      "Expiratory Reserve Volume (ERV)",
+      "Inspiratory Capacity (IC)",
+      "Tidal Volume (TV)",
+      "Total Lung Capacity (TLC)",
+      "Vital Capacity (VC)",
+      "Functional Residual Capacity (FRC)",
+      "Residual Volume (RV)"
+     ],
+     "answer": 2,
+     "answerSource": "key",
+     "explanation": "Tidal volume plus IRV is the inspiratory capacity.",
+     "context": "A spirogram (volume in mL/kg) shows normal breaths between 30 and 37 mL/kg, one maximal inspiration to 80 mL/kg and one maximal expiration to 15 mL/kg. Boxes beside it are labeled a-h. (The test's own diagram is not shown because its labels are visible in the file.)"
+    },
+    {
+     "id": "r29f",
+     "num": "R29f",
+     "type": "mc",
+     "prompt": "Fill in the labeled box with the correct term. Box f is the column from 0 up to the end of a normal expiration (30 mL/kg).",
+     "points": 1,
+     "topic": "b",
+     "choices": [
+      "Inspiratory Reserve Volume (IRV)",
+      "Expiratory Reserve Volume (ERV)",
+      "Inspiratory Capacity (IC)",
+      "Tidal Volume (TV)",
+      "Total Lung Capacity (TLC)",
+      "Vital Capacity (VC)",
+      "Functional Residual Capacity (FRC)",
+      "Residual Volume (RV)"
+     ],
+     "answer": 6,
+     "answerSource": "key",
+     "explanation": "ERV plus residual volume, the air left after a normal expiration, is the functional residual capacity.",
+     "context": "A spirogram (volume in mL/kg) shows normal breaths between 30 and 37 mL/kg, one maximal inspiration to 80 mL/kg and one maximal expiration to 15 mL/kg. Boxes beside it are labeled a-h. (The test's own diagram is not shown because its labels are visible in the file.)"
+    },
+    {
+     "id": "r29g",
+     "num": "R29g",
+     "type": "mc",
+     "prompt": "Fill in the labeled box with the correct term. Box g is the column from maximal expiration (15) up to maximal inspiration (80 mL/kg).",
+     "points": 1,
+     "topic": "b",
+     "choices": [
+      "Inspiratory Reserve Volume (IRV)",
+      "Expiratory Reserve Volume (ERV)",
+      "Inspiratory Capacity (IC)",
+      "Tidal Volume (TV)",
+      "Total Lung Capacity (TLC)",
+      "Vital Capacity (VC)",
+      "Functional Residual Capacity (FRC)",
+      "Residual Volume (RV)"
+     ],
+     "answer": 5,
+     "answerSource": "key",
+     "explanation": "IRV + TV + ERV, the most air that can be exhaled after a maximal inspiration, is the vital capacity.",
+     "context": "A spirogram (volume in mL/kg) shows normal breaths between 30 and 37 mL/kg, one maximal inspiration to 80 mL/kg and one maximal expiration to 15 mL/kg. Boxes beside it are labeled a-h. (The test's own diagram is not shown because its labels are visible in the file.)"
+    },
+    {
+     "id": "r29h",
+     "num": "R29h",
+     "type": "mc",
+     "prompt": "Fill in the labeled box with the correct term. Box h is the column from 0 up to maximal inspiration (80 mL/kg).",
+     "points": 1,
+     "topic": "b",
+     "choices": [
+      "Inspiratory Reserve Volume (IRV)",
+      "Expiratory Reserve Volume (ERV)",
+      "Inspiratory Capacity (IC)",
+      "Tidal Volume (TV)",
+      "Total Lung Capacity (TLC)",
+      "Vital Capacity (VC)",
+      "Functional Residual Capacity (FRC)",
+      "Residual Volume (RV)"
+     ],
+     "answer": 4,
+     "answerSource": "key",
+     "explanation": "All four volumes together make up the total lung capacity.",
+     "context": "A spirogram (volume in mL/kg) shows normal breaths between 30 and 37 mL/kg, one maximal inspiration to 80 mL/kg and one maximal expiration to 15 mL/kg. Boxes beside it are labeled a-h. (The test's own diagram is not shown because its labels are visible in the file.)"
+    },
+    {
+     "id": "r30a",
+     "num": "R30a",
+     "type": "short",
+     "prompt": "What disease is shown in the following image?",
+     "points": 1,
+     "topic": "c",
+     "accept": [
+      "pneumoconiosis",
+      "asbestosis",
+      "coal workers' pneumoconiosis",
+      "black lung disease",
+      "black lung",
+      "silicosis",
+      "anthracosis"
+     ],
+     "answerSource": "key",
+     "explanation": "The lung tissue is fibrotic and full of dark deposits of inhaled mineral dust, including brown beaded rods (ferruginous/asbestos bodies), typical of a pneumoconiosis such as asbestosis.",
+     "figures": [
+      {
+       "media": "image10.jpg"
+      }
+     ]
+    },
+    {
+     "id": "r30b",
+     "num": "R30b",
+     "type": "free",
+     "prompt": "How do you know? (What in the image shows this disease?)",
+     "points": 1,
+     "topic": "c",
+     "rubric": [
+      {
+       "text": "Dark/black abnormal deposits of inhaled dust (e.g. brown beaded ferruginous bodies) in fibrotic lung tissue",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "The image shows dark, abnormal depositions of inhaled particles (including brown, beaded ferruginous bodies) within thickened, fibrotic lung tissue, which is typical of pneumoconiosis.",
+     "answerSource": "key",
+     "explanation": "Pneumoconioses are fibrotic lung diseases caused by inhaled mineral dust, which is visible in tissue.",
+     "figures": [
+      {
+       "media": "image10.jpg"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Digestive",
+   "questions": [
+    {
+     "id": "d1",
+     "num": "D1",
+     "type": "free",
+     "prompt": "Name the two major types of digestion, and provide an example of each in the human body.",
+     "points": 4,
+     "topic": "e",
+     "rubric": [
+      {
+       "text": "Type 1: mechanical (physical) digestion",
+       "pts": 1
+      },
+      {
+       "text": "Example: chewing by the teeth, churning by the stomach, segmentation/contractions of the small intestine",
+       "pts": 1
+      },
+      {
+       "text": "Type 2: chemical digestion",
+       "pts": 1
+      },
+      {
+       "text": "Example: enzymes from the salivary glands, stomach, pancreas or small intestine (e.g. salivary amylase, pepsin)",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Mechanical digestion, for example chewing by the teeth or churning by the stomach; chemical digestion, for example enzymes such as salivary amylase, pepsin, or pancreatic and brush border enzymes.",
+     "answerSource": "key",
+     "explanation": "Mechanical digestion breaks food into smaller pieces; chemical digestion breaks molecular bonds with enzymes."
+    },
+    {
+     "id": "d2A",
+     "num": "D2A",
+     "type": "short",
+     "prompt": "Name the major layer of the alimentary canal labeled A.",
+     "points": 1,
+     "topic": "d",
+     "accept": [
+      "mucosa"
+     ],
+     "answerSource": "key",
+     "explanation": "Layer A, lining the lumen, is the mucosa.",
+     "context": "Refer to the diagram of the wall of the alimentary canal. The major layers are labeled A-D; layer A is divided into E-G and layer D into H and I.",
+     "figures": [
+      {
+       "media": "image6.jpg"
+      }
+     ]
+    },
+    {
+     "id": "d2B",
+     "num": "D2B",
+     "type": "short",
+     "prompt": "Name the major layer of the alimentary canal labeled B.",
+     "points": 1,
+     "topic": "d",
+     "accept": [
+      "submucosa"
+     ],
+     "answerSource": "key",
+     "explanation": "Layer B, the connective tissue under the mucosa, is the submucosa.",
+     "context": "Refer to the diagram of the wall of the alimentary canal. The major layers are labeled A-D; layer A is divided into E-G and layer D into H and I.",
+     "figures": [
+      {
+       "media": "image6.jpg"
+      }
+     ]
+    },
+    {
+     "id": "d2C",
+     "num": "D2C",
+     "type": "short",
+     "prompt": "Name the major layer of the alimentary canal labeled C. (For layer C, any possibility is okay.)",
+     "points": 1,
+     "topic": "d",
+     "accept": [
+      "serosa",
+      "adventitia",
+      "serosa/adventitia",
+      "visceral peritoneum"
+     ],
+     "answerSource": "key",
+     "explanation": "Layer C, the outermost covering, is the serosa (or adventitia where there is no peritoneum); the test accepts either.",
+     "context": "Refer to the diagram of the wall of the alimentary canal. The major layers are labeled A-D; layer A is divided into E-G and layer D into H and I.",
+     "figures": [
+      {
+       "media": "image6.jpg"
+      }
+     ]
+    },
+    {
+     "id": "d2D",
+     "num": "D2D",
+     "type": "short",
+     "prompt": "Name the major layer of the alimentary canal labeled D.",
+     "points": 1,
+     "topic": "d",
+     "accept": [
+      "muscularis externa",
+      "muscularis propria",
+      "muscularis",
+      "muscle layer"
+     ],
+     "answerSource": "key",
+     "explanation": "Layer D, the two muscle layers, is the muscularis externa.",
+     "context": "Refer to the diagram of the wall of the alimentary canal. The major layers are labeled A-D; layer A is divided into E-G and layer D into H and I.",
+     "figures": [
+      {
+       "media": "image6.jpg"
+      }
+     ]
+    },
+    {
+     "id": "d3E",
+     "num": "D3E",
+     "type": "short",
+     "prompt": "Layer A can be divided further into three layers. Name the layer labeled E.",
+     "points": 1,
+     "topic": "d",
+     "accept": [
+      "epithelium",
+      "inner epithelium",
+      "simple columnar epithelium",
+      "mucosal epithelium"
+     ],
+     "answerSource": "key",
+     "explanation": "E is the epithelium lining the lumen.",
+     "context": "Refer to the diagram of the wall of the alimentary canal. The major layers are labeled A-D; layer A is divided into E-G and layer D into H and I.",
+     "figures": [
+      {
+       "media": "image6.jpg"
+      }
+     ]
+    },
+    {
+     "id": "d3F",
+     "num": "D3F",
+     "type": "short",
+     "prompt": "Layer A can be divided further into three layers. Name the layer labeled F.",
+     "points": 1,
+     "topic": "d",
+     "accept": [
+      "lamina propria"
+     ],
+     "answerSource": "key",
+     "explanation": "F is the loose connective tissue lamina propria beneath the epithelium.",
+     "context": "Refer to the diagram of the wall of the alimentary canal. The major layers are labeled A-D; layer A is divided into E-G and layer D into H and I.",
+     "figures": [
+      {
+       "media": "image6.jpg"
+      }
+     ]
+    },
+    {
+     "id": "d3G",
+     "num": "D3G",
+     "type": "short",
+     "prompt": "Layer A can be divided further into three layers. Name the layer labeled G.",
+     "points": 1,
+     "topic": "d",
+     "accept": [
+      "muscularis mucosae"
+     ],
+     "answerSource": "key",
+     "explanation": "G is the thin smooth muscle layer at the base of the mucosa, the muscularis mucosae.",
+     "context": "Refer to the diagram of the wall of the alimentary canal. The major layers are labeled A-D; layer A is divided into E-G and layer D into H and I.",
+     "figures": [
+      {
+       "media": "image6.jpg"
+      }
+     ]
+    },
+    {
+     "id": "d4",
+     "num": "D4",
+     "type": "short",
+     "prompt": "For most of the digestive tract, layer E is composed of simple columnar epithelial cells. What type of epithelial cell composes from the oral cavity through the esophagus, and in the lower anal canal, where the tract is subject to more abrasion?",
+     "points": 1,
+     "topic": "d",
+     "accept": [
+      "stratified squamous",
+      "stratified squamous epithelium",
+      "nonkeratinized stratified squamous epithelium",
+      "non-keratinized stratified squamous"
+     ],
+     "answerSource": "key",
+     "explanation": "Stratified squamous epithelium has many cell layers that can be worn away without exposing deeper tissue."
+    },
+    {
+     "id": "d5",
+     "num": "D5",
+     "type": "short",
+     "prompt": "Layer G exhibits a collection of lymphocytes and lymphatic nodules. What are they collectively called?",
+     "points": 1,
+     "topic": "g",
+     "accept": [
+      "mucosa-associated lymphatic tissue",
+      "MALT",
+      "mucosa-associated lymphoid tissue",
+      "gut-associated lymphoid tissue",
+      "GALT"
+     ],
+     "answerSource": "key",
+     "explanation": "Lymphoid tissue in the mucosa is called mucosa-associated lymphatic tissue (MALT); in the gut it is also called GALT.",
+     "context": "Refer to the diagram of the wall of the alimentary canal. The major layers are labeled A-D; layer A is divided into E-G and layer D into H and I.",
+     "figures": [
+      {
+       "media": "image6.jpg"
+      }
+     ]
+    },
+    {
+     "id": "d6H",
+     "num": "D6H",
+     "type": "short",
+     "prompt": "Layer D is divided into two layers, H and I. Identify layer H.",
+     "points": 1,
+     "topic": "d",
+     "accept": [
+      "outer longitudinal layer",
+      "longitudinal layer",
+      "longitudinal muscle",
+      "outer longitudinal muscle"
+     ],
+     "answerSource": "key",
+     "explanation": "H is the outer longitudinal muscle layer, cut across in the diagram.",
+     "context": "Refer to the diagram of the wall of the alimentary canal. The major layers are labeled A-D; layer A is divided into E-G and layer D into H and I.",
+     "figures": [
+      {
+       "media": "image6.jpg"
+      }
+     ]
+    },
+    {
+     "id": "d6I",
+     "num": "D6I",
+     "type": "short",
+     "prompt": "Layer D is divided into two layers, H and I. Identify layer I.",
+     "points": 1,
+     "topic": "d",
+     "accept": [
+      "inner circular layer",
+      "circular layer",
+      "circular muscle",
+      "inner circular muscle"
+     ],
+     "answerSource": "key",
+     "explanation": "I is the inner circular muscle layer.",
+     "context": "Refer to the diagram of the wall of the alimentary canal. The major layers are labeled A-D; layer A is divided into E-G and layer D into H and I.",
+     "figures": [
+      {
+       "media": "image6.jpg"
+      }
+     ]
+    },
+    {
+     "id": "d6x",
+     "num": "D6",
+     "type": "free",
+     "prompt": "Explain the need for the two layers (H and I) of layer D.",
+     "points": 1,
+     "topic": "d",
+     "rubric": [
+      {
+       "text": "The two layers have muscle fibers in different orientations, producing different movements (constriction vs shortening) that mix and propel food through the tract (peristalsis/segmentation); the circular layer also thickens to form sphincters",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "The longitudinal layer shortens the tube and the circular layer constricts it. Together their contractions produce peristalsis and segmentation that mix and move food along the tract; the circular layer is also thickened to form valves and sphincters.",
+     "answerSource": "key",
+     "explanation": "Two perpendicular muscle layers allow coordinated motility.",
+     "context": "Refer to the diagram of the wall of the alimentary canal. The major layers are labeled A-D; layer A is divided into E-G and layer D into H and I.",
+     "figures": [
+      {
+       "media": "image6.jpg"
+      }
+     ]
+    },
+    {
+     "id": "d7",
+     "num": "D7",
+     "type": "short",
+     "prompt": "Layer D has an additional layer in the stomach. What is it called?",
+     "points": 1,
+     "topic": "d",
+     "accept": [
+      "oblique layer",
+      "inner oblique layer",
+      "oblique muscle",
+      "oblique muscle layer"
+     ],
+     "answerSource": "key",
+     "explanation": "The stomach's muscularis externa has an extra innermost oblique layer that helps churn food.",
+     "context": "Refer to the diagram of the wall of the alimentary canal. The major layers are labeled A-D; layer A is divided into E-G and layer D into H and I."
+    },
+    {
+     "id": "d8",
+     "num": "D8",
+     "type": "multi",
+     "prompt": "Choose ALL of the following nutrients that start chemical digestion in the mouth. (More than one answer possible.)",
+     "points": 1,
+     "topic": "e",
+     "choices": [
+      "Carbohydrates",
+      "Nucleic acids",
+      "Fats",
+      "Proteins"
+     ],
+     "answers": [
+      0,
+      2
+     ],
+     "answerSource": "key",
+     "explanation": "Salivary amylase begins starch digestion and lingual lipase begins fat digestion in the mouth; protein digestion starts in the stomach and nucleic acid digestion in the small intestine."
+    },
+    {
+     "id": "d9",
+     "num": "D9",
+     "type": "mc",
+     "prompt": "Blood leaving the stomach has a higher pH when digestion is occurring compared to when the stomach is empty. This blood with higher pH is called the alkaline tide. Why does this occur?",
+     "points": 1,
+     "topic": "e",
+     "choices": [
+      "The reaction in the parietal cells causes HCl to accumulate in the stomach while bicarbonate ions accumulate in the blood",
+      "The reaction in the chief cells causes HCl to accumulate in the stomach while bicarbonate ions accumulate in the blood",
+      "Free floating hydrogen ions are removed from the blood by enteroendocrine cells and used to make HCl in the stomach",
+      "Free floating hydrogen ions are removed from the blood by parietal cells and used to make HCl in the stomach",
+      "Free floating hydrogen ions are removed from the blood by chief cells and used to make HCl in the stomach"
+     ],
+     "answer": 0,
+     "answerSource": "key",
+     "explanation": "Parietal cells make H⁺ and HCO₃⁻ from CO₂ and water; H⁺ is pumped into the lumen as HCl while HCO₃⁻ is exchanged for Cl⁻ into the blood."
+    },
+    {
+     "id": "d10",
+     "num": "D10",
+     "type": "free",
+     "prompt": "Provide two reasons that the stomach does not digest itself. What disease comes about if these mechanisms do not function correctly?",
+     "points": 3,
+     "topic": "f",
+     "rubric": [
+      {
+       "text": "Reason 1 (any of): thick, alkaline mucous coat resists acid and enzymes; tight junctions between epithelial cells keep gastric juice out of the tissue below; rapid epithelial cell replacement (cells live 3-6 days)",
+       "pts": 1
+      },
+      {
+       "text": "Reason 2: a second, different reason from the list above",
+       "pts": 1
+      },
+      {
+       "text": "Disease: stomach/peptic (gastric) ulcers (½ credit for just 'ulcers')",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "1) A thick, highly alkaline mucous coat resists both acid and enzymes. 2) Tight junctions between epithelial cells keep gastric juice from leaking between them and digesting the connective tissue below. (Also: epithelial cells are replaced every 3-6 days by cell division in the gastric pits.) If these defenses fail, peptic (gastric) ulcers form.",
+     "answerSource": "key",
+     "explanation": "The stomach protects itself with a mucus-bicarbonate barrier, tight junctions and rapid cell turnover; a breach causes peptic ulcers."
+    },
+    {
+     "id": "d11",
+     "num": "D11",
+     "type": "mc",
+     "prompt": "Which of the following do NOT stimulate gastric secretions?",
+     "points": 1,
+     "topic": "e",
+     "choices": [
+      "Secretin",
+      "Acetylcholine",
+      "Histamine",
+      "Gastrin",
+      "Peptides and amino acids"
+     ],
+     "answer": 0,
+     "answerSource": "key",
+     "explanation": "Secretin, released by the duodenum in response to acid, inhibits gastric secretion; ACh, histamine, gastrin and protein digestion products all stimulate it."
+    },
+    {
+     "id": "d12",
+     "num": "D12",
+     "type": "mc",
+     "prompt": "Which of the following is NOT a component of pancreatic juice, which is the combined secretion by the exocrine tissues of the pancreas?",
+     "points": 1,
+     "topic": "e",
+     "choices": [
+      "Sodium bicarbonate",
+      "Trypsin",
+      "Ribonuclease",
+      "Chymotrypsinogen",
+      "Procarboxypeptidase"
+     ],
+     "answer": 1,
+     "answerSource": "key",
+     "explanation": "The pancreas secretes trypsin as inactive trypsinogen, which enteropeptidase activates in the duodenum; the other choices are secreted as listed."
+    },
+    {
+     "id": "d13",
+     "num": "D13",
+     "type": "short",
+     "prompt": "Fill in the name of the appropriate region of the small intestine. This is the region of the small intestine where most digestion and nutrient absorption occurs.",
+     "points": 1,
+     "topic": "d",
+     "accept": [
+      "jejunum"
+     ],
+     "answerSource": "key",
+     "explanation": "The jejunum has the tallest villi and most prominent circular folds and does most absorption."
+    },
+    {
+     "id": "d14",
+     "num": "D14",
+     "type": "short",
+     "prompt": "Fill in the name of the appropriate region of the small intestine. While the other two regions are intraperitoneal, most of this region is retroperitoneal, and has a serosa only on its anterior surface, with the other surface covered by adventitia.",
+     "points": 1,
+     "topic": "d",
+     "accept": [
+      "duodenum"
+     ],
+     "answerSource": "key",
+     "explanation": "Most of the duodenum is retroperitoneal."
+    },
+    {
+     "id": "d15",
+     "num": "D15",
+     "type": "short",
+     "prompt": "Fill in the name of the appropriate region of the small intestine. This region contains Peyer patches, prominent lymphatic nodule clusters, that keep intestinal flora at bay.",
+     "points": 1,
+     "topic": "d",
+     "accept": [
+      "ileum"
+     ],
+     "answerSource": "key",
+     "explanation": "Peyer patches are concentrated in the ileum, near the bacteria-rich colon."
+    },
+    {
+     "id": "d16",
+     "num": "D16",
+     "type": "short",
+     "prompt": "Fill in the name of the appropriate region of the small intestine. This region has Brunner glands that secrete bicarbonate-rich mucus, serving to neutralize the stomach acid.",
+     "points": 1,
+     "topic": "d",
+     "accept": [
+      "duodenum"
+     ],
+     "answerSource": "key",
+     "explanation": "Brunner (duodenal) glands in the submucosa of the duodenum secrete alkaline mucus."
+    },
+    {
+     "id": "d17",
+     "num": "D17",
+     "type": "mc",
+     "prompt": "Which of the following is not an enzyme used in the breakdown of starch?",
+     "points": 1,
+     "topic": "e",
+     "choices": [
+      "Pancreatic amylase",
+      "Dextrinase",
+      "Sucrase",
+      "Glucoamylase",
+      "Maltase"
+     ],
+     "answer": 2,
+     "answerSource": "key",
+     "explanation": "Sucrase splits sucrose into glucose and fructose; amylase, dextrinase, glucoamylase and maltase act on starch and its fragments."
+    },
+    {
+     "id": "d18",
+     "num": "D18",
+     "type": "mc",
+     "prompt": "To bring glucose into the absorptive cell from the lumen, we use:",
+     "points": 1,
+     "topic": "e",
+     "choices": [
+      "Facilitated diffusion",
+      "Symports",
+      "Antiport",
+      "Solvent drag"
+     ],
+     "answer": 1,
+     "answerSource": "key",
+     "explanation": "Glucose enters enterocytes with Na⁺ through the SGLT1 symporter (secondary active transport).",
+     "context": "For absorption of monosaccharides by the small intestine, different mechanisms are used. Identify the type of transport used."
+    },
+    {
+     "id": "d19",
+     "num": "D19",
+     "type": "mc",
+     "prompt": "To bring fructose into the absorptive cell from the lumen, we use:",
+     "points": 1,
+     "topic": "e",
+     "choices": [
+      "Facilitated diffusion",
+      "Symports",
+      "Antiport",
+      "Solvent drag"
+     ],
+     "answer": 0,
+     "answerSource": "key",
+     "explanation": "Fructose enters by facilitated diffusion through GLUT5.",
+     "context": "For absorption of monosaccharides by the small intestine, different mechanisms are used. Identify the type of transport used."
+    },
+    {
+     "id": "d20",
+     "num": "D20",
+     "type": "mc",
+     "prompt": "To bring glucose out of the absorptive cell into the core of the villus, we use:",
+     "points": 1,
+     "topic": "e",
+     "choices": [
+      "Facilitated diffusion",
+      "Symports",
+      "Antiport",
+      "Solvent drag"
+     ],
+     "answer": 0,
+     "answerSource": "key",
+     "explanation": "Glucose leaves the basolateral side by facilitated diffusion through GLUT2.",
+     "context": "For absorption of monosaccharides by the small intestine, different mechanisms are used. Identify the type of transport used."
+    },
+    {
+     "id": "d21",
+     "num": "D21",
+     "type": "mc",
+     "prompt": "To bring glucose directly from the lumen into the core of the villus, we use:",
+     "points": 1,
+     "topic": "e",
+     "choices": [
+      "Facilitated diffusion",
+      "Symports",
+      "Antiport",
+      "Solvent drag"
+     ],
+     "answer": 3,
+     "answerSource": "key",
+     "explanation": "Water absorbed between cells (paracellularly) carries dissolved glucose with it: solvent drag.",
+     "context": "For absorption of monosaccharides by the small intestine, different mechanisms are used. Identify the type of transport used."
+    },
+    {
+     "id": "d22",
+     "num": "D22",
+     "type": "mc",
+     "prompt": "The empty shells of these lipoproteins are produced in the liver, and they function to mainly transport cholesterol.",
+     "points": 1,
+     "topic": "e",
+     "choices": [
+      "Chylomicrons",
+      "Very low-density lipoproteins",
+      "Low-density lipoproteins",
+      "High-density lipoproteins"
+     ],
+     "answer": 3,
+     "answerSource": "key",
+     "explanation": "The liver releases HDL as nearly empty protein shells that pick up excess cholesterol from tissues and return it to the liver.",
+     "context": "Lipids are hydrophobic and cannot dissolve in blood plasma. They are thus transported in complexes called lipoproteins. Identify the lipoproteins that produce each function. More than one choice may be possible for these questions."
+    },
+    {
+     "id": "d23",
+     "num": "D23",
+     "type": "multi",
+     "prompt": "These lipoproteins form the intermediaries between production in the liver and absorption in cells by receptor-mediated endocytosis. Triglycerides are also removed to be stored in adipocytes. (Select all that apply.)",
+     "points": 1,
+     "topic": "e",
+     "choices": [
+      "Chylomicrons",
+      "Very low-density lipoproteins",
+      "Low-density lipoproteins",
+      "High-density lipoproteins"
+     ],
+     "answers": [
+      1,
+      2
+     ],
+     "answerSource": "key",
+     "explanation": "VLDL from the liver loses triglycerides to adipocytes (lipoprotein lipase) and becomes LDL, which cells take up by receptor-mediated endocytosis.",
+     "context": "Lipids are hydrophobic and cannot dissolve in blood plasma. They are thus transported in complexes called lipoproteins. Identify the lipoproteins that produce each function. More than one choice may be possible for these questions."
+    },
+    {
+     "id": "d24",
+     "num": "D24",
+     "type": "mc",
+     "prompt": "These form in the small intestine, are absorbed into the lymph, and lipids are removed by lipoprotein lipase to be stored in adipocytes.",
+     "points": 1,
+     "topic": "e",
+     "choices": [
+      "Chylomicrons",
+      "Very low-density lipoproteins",
+      "Low-density lipoproteins",
+      "High-density lipoproteins"
+     ],
+     "answer": 0,
+     "answerSource": "key",
+     "explanation": "Chylomicrons are made by enterocytes, enter lacteals (lymph), and lose triglycerides to lipoprotein lipase.",
+     "context": "Lipids are hydrophobic and cannot dissolve in blood plasma. They are thus transported in complexes called lipoproteins. Identify the lipoproteins that produce each function. More than one choice may be possible for these questions."
+    },
+    {
+     "id": "d25",
+     "num": "D25",
+     "type": "mc",
+     "prompt": "Which of the following is an inessential amino acid?",
+     "points": 1,
+     "topic": "e",
+     "choices": [
+      "Leucine",
+      "Valine",
+      "Threonine",
+      "Isoleucine",
+      "Tyrosine"
+     ],
+     "answer": 4,
+     "answerSource": "key",
+     "explanation": "Tyrosine can be made from phenylalanine, so it is nonessential (conditionally essential); the others are essential."
+    },
+    {
+     "id": "d26",
+     "num": "D26",
+     "type": "mc",
+     "prompt": "Lactose intolerance comes about due to the lack of lactase in the small intestine. Of the four types, which could result as a result of celiac disease, in which ingesting gluten triggers a damaging autoimmune response in your small intestine?",
+     "points": 1,
+     "topic": "f",
+     "choices": [
+      "Primary",
+      "Secondary",
+      "Developmental",
+      "Congenital"
+     ],
+     "answer": 1,
+     "answerSource": "key",
+     "explanation": "Secondary lactose intolerance results from injury to the intestinal brush border (as in celiac disease) that reduces lactase."
+    },
+    {
+     "id": "d27",
+     "num": "D27",
+     "type": "mc",
+     "prompt": "Which condition is typically caused by the bacterium vibrio cholerae?",
+     "points": 1,
+     "topic": "f",
+     "choices": [
+      "Duodenal ulcers",
+      "Appendicitis",
+      "Hepatitis",
+      "Diarrhea",
+      "Stomach cancer"
+     ],
+     "answer": 3,
+     "answerSource": "key",
+     "explanation": "Cholera toxin makes intestinal cells secrete Cl⁻ and water, causing massive watery diarrhea."
+    },
+    {
+     "id": "d28",
+     "num": "D28",
+     "type": "mc",
+     "prompt": "In which condition is jaundice, a yellowish pigmentation of the skin, a symptom?",
+     "points": 1,
+     "topic": "f",
+     "choices": [
+      "Duodenal ulcers",
+      "Appendicitis",
+      "Hepatitis",
+      "Diarrhea",
+      "Stomach cancer"
+     ],
+     "answer": 2,
+     "answerSource": "key",
+     "explanation": "Liver inflammation in hepatitis impairs bilirubin processing, so bilirubin builds up in the blood and skin."
+    },
+    {
+     "id": "d29",
+     "num": "D29",
+     "type": "mc",
+     "prompt": "Which of the following is a long-term regulator of appetite?",
+     "points": 1,
+     "topic": "e",
+     "choices": [
+      "Ghrelin",
+      "Peptide YY",
+      "Cholecystokinin",
+      "Leptin",
+      "Somatostatin"
+     ],
+     "answer": 3,
+     "answerSource": "key",
+     "explanation": "Leptin from adipose tissue signals the body's fat stores to the hypothalamus over the long term; ghrelin, PYY and CCK act meal to meal."
+    },
+    {
+     "id": "d30",
+     "num": "D30",
+     "type": "mc",
+     "prompt": "Which of the following is NOT an effect of excessive alcohol on the digestive system?",
+     "points": 1,
+     "topic": "f",
+     "choices": [
+      "Stressing the liver with much acetaldehyde and acetate, depleting oxidizing agents and the ability to catabolize intermediates and fatty acids",
+      "Inciting hepatitis and pancreatitis with acetaldehyde",
+      "Upsetting the balance of cholesterol, leading to gallstone formation",
+      "Increasing the incidence of esophageal cancer",
+      "Breaking down the mucous and tight junctions of the stomach, causing gastritis and bleeding, and potentially stomach ulcers"
+     ],
+     "answer": 2,
+     "answerSource": "key",
+     "explanation": "Alcohol damages the liver and pancreas, raises esophageal cancer risk and causes gastritis; it is not a recognized cause of gallstones."
+    }
+   ]
+  },
+  {
+   "title": "Immune",
+   "questions": [
+    {
+     "id": "i1a",
+     "num": "I1a",
+     "type": "short",
+     "prompt": "Indicate whether the lineage of this immune cell is myeloid (M), lymphoid (L), both (B), or neither (N): B cells",
+     "points": 1,
+     "topic": "h",
+     "accept": [
+      "lymphoid",
+      "L"
+     ],
+     "answerSource": "key",
+     "explanation": "B cells develop from the common lymphoid progenitor."
+    },
+    {
+     "id": "i1b",
+     "num": "I1b",
+     "type": "short",
+     "prompt": "Indicate whether the lineage of this immune cell is myeloid (M), lymphoid (L), both (B), or neither (N): Mast cells",
+     "points": 1,
+     "topic": "g",
+     "accept": [
+      "myeloid",
+      "M"
+     ],
+     "answerSource": "key",
+     "explanation": "Mast cells come from the common myeloid progenitor."
+    },
+    {
+     "id": "i1c",
+     "num": "I1c",
+     "type": "short",
+     "prompt": "Indicate whether the lineage of this immune cell is myeloid (M), lymphoid (L), both (B), or neither (N): Granulocytes",
+     "points": 1,
+     "topic": "g",
+     "accept": [
+      "myeloid",
+      "M"
+     ],
+     "answerSource": "key",
+     "explanation": "Neutrophils, eosinophils and basophils are myeloid."
+    },
+    {
+     "id": "i1d",
+     "num": "I1d",
+     "type": "short",
+     "prompt": "Indicate whether the lineage of this immune cell is myeloid (M), lymphoid (L), both (B), or neither (N): Epithelial cells",
+     "points": 1,
+     "topic": "g",
+     "accept": [
+      "neither",
+      "N"
+     ],
+     "answerSource": "key",
+     "explanation": "Epithelial cells are not blood cells, so they come from neither hematopoietic lineage."
+    },
+    {
+     "id": "i1e",
+     "num": "I1e",
+     "type": "short",
+     "prompt": "Indicate whether the lineage of this immune cell is myeloid (M), lymphoid (L), both (B), or neither (N): Monocytes",
+     "points": 1,
+     "topic": "g",
+     "accept": [
+      "myeloid",
+      "M"
+     ],
+     "answerSource": "key",
+     "explanation": "Monocytes (and the macrophages they become) are myeloid."
+    },
+    {
+     "id": "i2r1f",
+     "num": "I2.1",
+     "type": "mc",
+     "prompt": "Table row 1 (organ: bone marrow): which structural feature belongs in this row?",
+     "points": 1,
+     "topic": "h",
+     "choices": [
+      "microfold (M) cells",
+      "red pulp",
+      "white pulp",
+      "marginal zone",
+      "hematopoietic stem cells (HSCs)",
+      "Langerhans cells",
+      "follicle",
+      "paracortex",
+      "thymocytes"
+     ],
+     "answer": 4,
+     "answerSource": "key",
+     "explanation": "Hematopoietic stem cells in the bone marrow give rise to all blood cells; bone marrow is a primary lymphoid organ where B cells mature.",
+     "context": "Table: structural feature | description | organ | primary (1°) or secondary (2°) organ. Place each structural feature (each used once): microfold (M) cells, red pulp, white pulp, marginal zone, hematopoietic stem cells (HSCs), Langerhans cells, follicle, paracortex, thymocytes; and fill in the rest of the table."
+    },
+    {
+     "id": "i2r1d",
+     "num": "I2.1",
+     "type": "free",
+     "prompt": "Table row 1 (organ: bone marrow): give the description for this row's structural feature (hematopoietic stem cells (HSCs)).",
+     "points": 1,
+     "topic": "h",
+     "rubric": [
+      {
+       "text": "Stem cells that can develop into all kinds of blood cells",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Stem cells that can develop into all kinds of blood cells.",
+     "answerSource": "key",
+     "explanation": "Hematopoietic stem cells in the bone marrow give rise to all blood cells; bone marrow is a primary lymphoid organ where B cells mature.",
+     "context": "Table: structural feature | description | organ | primary (1°) or secondary (2°) organ. Place each structural feature (each used once): microfold (M) cells, red pulp, white pulp, marginal zone, hematopoietic stem cells (HSCs), Langerhans cells, follicle, paracortex, thymocytes; and fill in the rest of the table."
+    },
+    {
+     "id": "i2r1l",
+     "num": "I2.1",
+     "type": "mc",
+     "prompt": "Table row 1 (organ: bone marrow): is this a primary or secondary lymphoid organ?",
+     "points": 1,
+     "topic": "h",
+     "choices": [
+      "Primary (1°) lymphoid organ",
+      "Secondary (2°) lymphoid organ"
+     ],
+     "answer": 0,
+     "answerSource": "key",
+     "explanation": "Primary lymphoid organs (bone marrow, thymus) are where lymphocytes develop; secondary organs are where they meet antigen. Hematopoietic stem cells in the bone marrow give rise to all blood cells; bone marrow is a primary lymphoid organ where B cells mature.",
+     "context": "Table: structural feature | description | organ | primary (1°) or secondary (2°) organ. Place each structural feature (each used once): microfold (M) cells, red pulp, white pulp, marginal zone, hematopoietic stem cells (HSCs), Langerhans cells, follicle, paracortex, thymocytes; and fill in the rest of the table."
+    },
+    {
+     "id": "i2r2f",
+     "num": "I2.2",
+     "type": "mc",
+     "prompt": "Table row 2 (organ: skin): which structural feature belongs in this row?",
+     "points": 1,
+     "topic": "g",
+     "choices": [
+      "microfold (M) cells",
+      "red pulp",
+      "white pulp",
+      "marginal zone",
+      "hematopoietic stem cells (HSCs)",
+      "Langerhans cells",
+      "follicle",
+      "paracortex",
+      "thymocytes"
+     ],
+     "answer": 5,
+     "answerSource": "key",
+     "explanation": "Langerhans cells are the dendritic cells of the epidermis; the key lists the skin as secondary.",
+     "context": "Table: structural feature | description | organ | primary (1°) or secondary (2°) organ. Place each structural feature (each used once): microfold (M) cells, red pulp, white pulp, marginal zone, hematopoietic stem cells (HSCs), Langerhans cells, follicle, paracortex, thymocytes; and fill in the rest of the table."
+    },
+    {
+     "id": "i2r2d",
+     "num": "I2.2",
+     "type": "free",
+     "prompt": "Table row 2 (organ: skin): give the description for this row's structural feature (Langerhans cells).",
+     "points": 1,
+     "topic": "g",
+     "rubric": [
+      {
+       "text": "Antigen-presenting dendritic cells of the epidermis that capture antigen and carry it to lymph nodes (the key says 'tissue-resident macrophages of the skin')",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Antigen-presenting dendritic cells of the epidermis that capture antigen and carry it to lymph nodes (the key says 'tissue-resident macrophages of the skin').",
+     "answerSource": "corrected",
+     "explanation": "Langerhans cells are the dendritic cells of the epidermis; the key lists the skin as secondary. The key calls them tissue-resident macrophages, but Langerhans cells are dendritic cells (as question I4 of this test itself says), so the description was corrected.",
+     "context": "Table: structural feature | description | organ | primary (1°) or secondary (2°) organ. Place each structural feature (each used once): microfold (M) cells, red pulp, white pulp, marginal zone, hematopoietic stem cells (HSCs), Langerhans cells, follicle, paracortex, thymocytes; and fill in the rest of the table."
+    },
+    {
+     "id": "i2r2l",
+     "num": "I2.2",
+     "type": "mc",
+     "prompt": "Table row 2 (organ: skin): is this a primary or secondary lymphoid organ?",
+     "points": 1,
+     "topic": "g",
+     "choices": [
+      "Primary (1°) lymphoid organ",
+      "Secondary (2°) lymphoid organ"
+     ],
+     "answer": 1,
+     "answerSource": "key",
+     "explanation": "The key marks the skin row as secondary (2°): the skin is not a classic lymphoid organ, but its Langerhans cells and skin-associated lymphoid tissue work like secondary tissue, where immune responses begin, not where lymphocytes develop.",
+     "context": "Table: structural feature | description | organ | primary (1°) or secondary (2°) organ. Place each structural feature (each used once): microfold (M) cells, red pulp, white pulp, marginal zone, hematopoietic stem cells (HSCs), Langerhans cells, follicle, paracortex, thymocytes; and fill in the rest of the table."
+    },
+    {
+     "id": "i2r3f",
+     "num": "I2.3",
+     "type": "mc",
+     "prompt": "Table row 3 (description: B cell zone): which structural feature belongs in this row?",
+     "points": 1,
+     "topic": "h",
+     "choices": [
+      "microfold (M) cells",
+      "red pulp",
+      "white pulp",
+      "marginal zone",
+      "hematopoietic stem cells (HSCs)",
+      "Langerhans cells",
+      "follicle",
+      "paracortex",
+      "thymocytes"
+     ],
+     "answer": 6,
+     "answerSource": "key",
+     "explanation": "B cells cluster in follicles in the cortex of lymph nodes (follicles also occur in the spleen and MALT).",
+     "context": "Table: structural feature | description | organ | primary (1°) or secondary (2°) organ. Place each structural feature (each used once): microfold (M) cells, red pulp, white pulp, marginal zone, hematopoietic stem cells (HSCs), Langerhans cells, follicle, paracortex, thymocytes; and fill in the rest of the table."
+    },
+    {
+     "id": "i2r3o",
+     "num": "I2.3",
+     "type": "short",
+     "prompt": "Table row 3 (description: B cell zone): which organ is this structural feature found in?",
+     "points": 1,
+     "topic": "h",
+     "accept": [
+      "lymph node",
+      "lymph nodes"
+     ],
+     "answerSource": "key",
+     "explanation": "B cells cluster in follicles in the cortex of lymph nodes (follicles also occur in the spleen and MALT).",
+     "context": "Table: structural feature | description | organ | primary (1°) or secondary (2°) organ. Place each structural feature (each used once): microfold (M) cells, red pulp, white pulp, marginal zone, hematopoietic stem cells (HSCs), Langerhans cells, follicle, paracortex, thymocytes; and fill in the rest of the table."
+    },
+    {
+     "id": "i2r3l",
+     "num": "I2.3",
+     "type": "mc",
+     "prompt": "Table row 3 (description: B cell zone): is this a primary or secondary lymphoid organ?",
+     "points": 1,
+     "topic": "h",
+     "choices": [
+      "Primary (1°) lymphoid organ",
+      "Secondary (2°) lymphoid organ"
+     ],
+     "answer": 1,
+     "answerSource": "key",
+     "explanation": "Primary lymphoid organs (bone marrow, thymus) are where lymphocytes develop; secondary organs are where they meet antigen. B cells cluster in follicles in the cortex of lymph nodes (follicles also occur in the spleen and MALT).",
+     "context": "Table: structural feature | description | organ | primary (1°) or secondary (2°) organ. Place each structural feature (each used once): microfold (M) cells, red pulp, white pulp, marginal zone, hematopoietic stem cells (HSCs), Langerhans cells, follicle, paracortex, thymocytes; and fill in the rest of the table."
+    },
+    {
+     "id": "i2r4f",
+     "num": "I2.4",
+     "type": "mc",
+     "prompt": "Table row 4 (description: T cell zone): which structural feature belongs in this row?",
+     "points": 1,
+     "topic": "h",
+     "choices": [
+      "microfold (M) cells",
+      "red pulp",
+      "white pulp",
+      "marginal zone",
+      "hematopoietic stem cells (HSCs)",
+      "Langerhans cells",
+      "follicle",
+      "paracortex",
+      "thymocytes"
+     ],
+     "answer": 7,
+     "answerSource": "key",
+     "explanation": "The paracortex, between the follicles and medulla of a lymph node, is the T cell zone.",
+     "context": "Table: structural feature | description | organ | primary (1°) or secondary (2°) organ. Place each structural feature (each used once): microfold (M) cells, red pulp, white pulp, marginal zone, hematopoietic stem cells (HSCs), Langerhans cells, follicle, paracortex, thymocytes; and fill in the rest of the table."
+    },
+    {
+     "id": "i2r4o",
+     "num": "I2.4",
+     "type": "short",
+     "prompt": "Table row 4 (description: T cell zone): which organ is this structural feature found in?",
+     "points": 1,
+     "topic": "h",
+     "accept": [
+      "lymph node",
+      "lymph nodes"
+     ],
+     "answerSource": "key",
+     "explanation": "The paracortex, between the follicles and medulla of a lymph node, is the T cell zone.",
+     "context": "Table: structural feature | description | organ | primary (1°) or secondary (2°) organ. Place each structural feature (each used once): microfold (M) cells, red pulp, white pulp, marginal zone, hematopoietic stem cells (HSCs), Langerhans cells, follicle, paracortex, thymocytes; and fill in the rest of the table."
+    },
+    {
+     "id": "i2r4l",
+     "num": "I2.4",
+     "type": "mc",
+     "prompt": "Table row 4 (description: T cell zone): is this a primary or secondary lymphoid organ?",
+     "points": 1,
+     "topic": "h",
+     "choices": [
+      "Primary (1°) lymphoid organ",
+      "Secondary (2°) lymphoid organ"
+     ],
+     "answer": 1,
+     "answerSource": "key",
+     "explanation": "Primary lymphoid organs (bone marrow, thymus) are where lymphocytes develop; secondary organs are where they meet antigen. The paracortex, between the follicles and medulla of a lymph node, is the T cell zone.",
+     "context": "Table: structural feature | description | organ | primary (1°) or secondary (2°) organ. Place each structural feature (each used once): microfold (M) cells, red pulp, white pulp, marginal zone, hematopoietic stem cells (HSCs), Langerhans cells, follicle, paracortex, thymocytes; and fill in the rest of the table."
+    },
+    {
+     "id": "i2r5f",
+     "num": "I2.5",
+     "type": "mc",
+     "prompt": "Table row 5 (description: where erythrocytes are destroyed): which structural feature belongs in this row?",
+     "points": 1,
+     "topic": "h",
+     "choices": [
+      "microfold (M) cells",
+      "red pulp",
+      "white pulp",
+      "marginal zone",
+      "hematopoietic stem cells (HSCs)",
+      "Langerhans cells",
+      "follicle",
+      "paracortex",
+      "thymocytes"
+     ],
+     "answer": 1,
+     "answerSource": "key",
+     "explanation": "Macrophages in the red pulp of the spleen remove old red blood cells.",
+     "context": "Table: structural feature | description | organ | primary (1°) or secondary (2°) organ. Place each structural feature (each used once): microfold (M) cells, red pulp, white pulp, marginal zone, hematopoietic stem cells (HSCs), Langerhans cells, follicle, paracortex, thymocytes; and fill in the rest of the table."
+    },
+    {
+     "id": "i2r5o",
+     "num": "I2.5",
+     "type": "short",
+     "prompt": "Table row 5 (description: where erythrocytes are destroyed): which organ is this structural feature found in?",
+     "points": 1,
+     "topic": "h",
+     "accept": [
+      "spleen"
+     ],
+     "answerSource": "key",
+     "explanation": "Macrophages in the red pulp of the spleen remove old red blood cells.",
+     "context": "Table: structural feature | description | organ | primary (1°) or secondary (2°) organ. Place each structural feature (each used once): microfold (M) cells, red pulp, white pulp, marginal zone, hematopoietic stem cells (HSCs), Langerhans cells, follicle, paracortex, thymocytes; and fill in the rest of the table."
+    },
+    {
+     "id": "i2r5l",
+     "num": "I2.5",
+     "type": "mc",
+     "prompt": "Table row 5 (description: where erythrocytes are destroyed): is this a primary or secondary lymphoid organ?",
+     "points": 1,
+     "topic": "h",
+     "choices": [
+      "Primary (1°) lymphoid organ",
+      "Secondary (2°) lymphoid organ"
+     ],
+     "answer": 1,
+     "answerSource": "key",
+     "explanation": "Primary lymphoid organs (bone marrow, thymus) are where lymphocytes develop; secondary organs are where they meet antigen. Macrophages in the red pulp of the spleen remove old red blood cells.",
+     "context": "Table: structural feature | description | organ | primary (1°) or secondary (2°) organ. Place each structural feature (each used once): microfold (M) cells, red pulp, white pulp, marginal zone, hematopoietic stem cells (HSCs), Langerhans cells, follicle, paracortex, thymocytes; and fill in the rest of the table."
+    },
+    {
+     "id": "i2r6f",
+     "num": "I2.6",
+     "type": "mc",
+     "prompt": "Table row 6 (description: enriched in B and T cells): which structural feature belongs in this row?",
+     "points": 1,
+     "topic": "h",
+     "choices": [
+      "microfold (M) cells",
+      "red pulp",
+      "white pulp",
+      "marginal zone",
+      "hematopoietic stem cells (HSCs)",
+      "Langerhans cells",
+      "follicle",
+      "paracortex",
+      "thymocytes"
+     ],
+     "answer": 2,
+     "answerSource": "key",
+     "explanation": "White pulp is the lymphoid tissue of the spleen, with T cell sheaths and B cell follicles.",
+     "context": "Table: structural feature | description | organ | primary (1°) or secondary (2°) organ. Place each structural feature (each used once): microfold (M) cells, red pulp, white pulp, marginal zone, hematopoietic stem cells (HSCs), Langerhans cells, follicle, paracortex, thymocytes; and fill in the rest of the table."
+    },
+    {
+     "id": "i2r6o",
+     "num": "I2.6",
+     "type": "short",
+     "prompt": "Table row 6 (description: enriched in B and T cells): which organ is this structural feature found in?",
+     "points": 1,
+     "topic": "h",
+     "accept": [
+      "spleen"
+     ],
+     "answerSource": "key",
+     "explanation": "White pulp is the lymphoid tissue of the spleen, with T cell sheaths and B cell follicles.",
+     "context": "Table: structural feature | description | organ | primary (1°) or secondary (2°) organ. Place each structural feature (each used once): microfold (M) cells, red pulp, white pulp, marginal zone, hematopoietic stem cells (HSCs), Langerhans cells, follicle, paracortex, thymocytes; and fill in the rest of the table."
+    },
+    {
+     "id": "i2r6l",
+     "num": "I2.6",
+     "type": "mc",
+     "prompt": "Table row 6 (description: enriched in B and T cells): is this a primary or secondary lymphoid organ?",
+     "points": 1,
+     "topic": "h",
+     "choices": [
+      "Primary (1°) lymphoid organ",
+      "Secondary (2°) lymphoid organ"
+     ],
+     "answer": 1,
+     "answerSource": "key",
+     "explanation": "Primary lymphoid organs (bone marrow, thymus) are where lymphocytes develop; secondary organs are where they meet antigen. White pulp is the lymphoid tissue of the spleen, with T cell sheaths and B cell follicles.",
+     "context": "Table: structural feature | description | organ | primary (1°) or secondary (2°) organ. Place each structural feature (each used once): microfold (M) cells, red pulp, white pulp, marginal zone, hematopoietic stem cells (HSCs), Langerhans cells, follicle, paracortex, thymocytes; and fill in the rest of the table."
+    },
+    {
+     "id": "i2r7f",
+     "num": "I2.7",
+     "type": "mc",
+     "prompt": "Table row 7 (description: separates red and white pulp): which structural feature belongs in this row?",
+     "points": 1,
+     "topic": "h",
+     "choices": [
+      "microfold (M) cells",
+      "red pulp",
+      "white pulp",
+      "marginal zone",
+      "hematopoietic stem cells (HSCs)",
+      "Langerhans cells",
+      "follicle",
+      "paracortex",
+      "thymocytes"
+     ],
+     "answer": 3,
+     "answerSource": "key",
+     "explanation": "The marginal zone lies between the red and white pulp of the spleen.",
+     "context": "Table: structural feature | description | organ | primary (1°) or secondary (2°) organ. Place each structural feature (each used once): microfold (M) cells, red pulp, white pulp, marginal zone, hematopoietic stem cells (HSCs), Langerhans cells, follicle, paracortex, thymocytes; and fill in the rest of the table."
+    },
+    {
+     "id": "i2r7o",
+     "num": "I2.7",
+     "type": "short",
+     "prompt": "Table row 7 (description: separates red and white pulp): which organ is this structural feature found in?",
+     "points": 1,
+     "topic": "h",
+     "accept": [
+      "spleen"
+     ],
+     "answerSource": "key",
+     "explanation": "The marginal zone lies between the red and white pulp of the spleen.",
+     "context": "Table: structural feature | description | organ | primary (1°) or secondary (2°) organ. Place each structural feature (each used once): microfold (M) cells, red pulp, white pulp, marginal zone, hematopoietic stem cells (HSCs), Langerhans cells, follicle, paracortex, thymocytes; and fill in the rest of the table."
+    },
+    {
+     "id": "i2r7l",
+     "num": "I2.7",
+     "type": "mc",
+     "prompt": "Table row 7 (description: separates red and white pulp): is this a primary or secondary lymphoid organ?",
+     "points": 1,
+     "topic": "h",
+     "choices": [
+      "Primary (1°) lymphoid organ",
+      "Secondary (2°) lymphoid organ"
+     ],
+     "answer": 1,
+     "answerSource": "key",
+     "explanation": "Primary lymphoid organs (bone marrow, thymus) are where lymphocytes develop; secondary organs are where they meet antigen. The marginal zone lies between the red and white pulp of the spleen.",
+     "context": "Table: structural feature | description | organ | primary (1°) or secondary (2°) organ. Place each structural feature (each used once): microfold (M) cells, red pulp, white pulp, marginal zone, hematopoietic stem cells (HSCs), Langerhans cells, follicle, paracortex, thymocytes; and fill in the rest of the table."
+    },
+    {
+     "id": "i2r8f",
+     "num": "I2.8",
+     "type": "mc",
+     "prompt": "Table row 8 (description: endocytose antigen and deliver to immune cells; organ: MALT): which structural feature belongs in this row?",
+     "points": 1,
+     "topic": "g",
+     "choices": [
+      "microfold (M) cells",
+      "red pulp",
+      "white pulp",
+      "marginal zone",
+      "hematopoietic stem cells (HSCs)",
+      "Langerhans cells",
+      "follicle",
+      "paracortex",
+      "thymocytes"
+     ],
+     "answer": 0,
+     "answerSource": "key",
+     "explanation": "M cells in the epithelium over Peyer patches (MALT) transport antigen to underlying immune cells.",
+     "context": "Table: structural feature | description | organ | primary (1°) or secondary (2°) organ. Place each structural feature (each used once): microfold (M) cells, red pulp, white pulp, marginal zone, hematopoietic stem cells (HSCs), Langerhans cells, follicle, paracortex, thymocytes; and fill in the rest of the table."
+    },
+    {
+     "id": "i2r8l",
+     "num": "I2.8",
+     "type": "mc",
+     "prompt": "Table row 8 (description: endocytose antigen and deliver to immune cells; organ: MALT): is this a primary or secondary lymphoid organ?",
+     "points": 1,
+     "topic": "g",
+     "choices": [
+      "Primary (1°) lymphoid organ",
+      "Secondary (2°) lymphoid organ"
+     ],
+     "answer": 1,
+     "answerSource": "key",
+     "explanation": "Primary lymphoid organs (bone marrow, thymus) are where lymphocytes develop; secondary organs are where they meet antigen. M cells in the epithelium over Peyer patches (MALT) transport antigen to underlying immune cells.",
+     "context": "Table: structural feature | description | organ | primary (1°) or secondary (2°) organ. Place each structural feature (each used once): microfold (M) cells, red pulp, white pulp, marginal zone, hematopoietic stem cells (HSCs), Langerhans cells, follicle, paracortex, thymocytes; and fill in the rest of the table."
+    },
+    {
+     "id": "i2r9f",
+     "num": "I2.9",
+     "type": "mc",
+     "prompt": "Table row 9 (description: immature T cells): which structural feature belongs in this row?",
+     "points": 1,
+     "topic": "h",
+     "choices": [
+      "microfold (M) cells",
+      "red pulp",
+      "white pulp",
+      "marginal zone",
+      "hematopoietic stem cells (HSCs)",
+      "Langerhans cells",
+      "follicle",
+      "paracortex",
+      "thymocytes"
+     ],
+     "answer": 8,
+     "answerSource": "key",
+     "explanation": "Thymocytes are developing T cells in the thymus, a primary lymphoid organ.",
+     "context": "Table: structural feature | description | organ | primary (1°) or secondary (2°) organ. Place each structural feature (each used once): microfold (M) cells, red pulp, white pulp, marginal zone, hematopoietic stem cells (HSCs), Langerhans cells, follicle, paracortex, thymocytes; and fill in the rest of the table."
+    },
+    {
+     "id": "i2r9o",
+     "num": "I2.9",
+     "type": "short",
+     "prompt": "Table row 9 (description: immature T cells): which organ is this structural feature found in?",
+     "points": 1,
+     "topic": "h",
+     "accept": [
+      "thymus"
+     ],
+     "answerSource": "key",
+     "explanation": "Thymocytes are developing T cells in the thymus, a primary lymphoid organ.",
+     "context": "Table: structural feature | description | organ | primary (1°) or secondary (2°) organ. Place each structural feature (each used once): microfold (M) cells, red pulp, white pulp, marginal zone, hematopoietic stem cells (HSCs), Langerhans cells, follicle, paracortex, thymocytes; and fill in the rest of the table."
+    },
+    {
+     "id": "i2r9l",
+     "num": "I2.9",
+     "type": "mc",
+     "prompt": "Table row 9 (description: immature T cells): is this a primary or secondary lymphoid organ?",
+     "points": 1,
+     "topic": "h",
+     "choices": [
+      "Primary (1°) lymphoid organ",
+      "Secondary (2°) lymphoid organ"
+     ],
+     "answer": 0,
+     "answerSource": "key",
+     "explanation": "Primary lymphoid organs (bone marrow, thymus) are where lymphocytes develop; secondary organs are where they meet antigen. Thymocytes are developing T cells in the thymus, a primary lymphoid organ.",
+     "context": "Table: structural feature | description | organ | primary (1°) or secondary (2°) organ. Place each structural feature (each used once): microfold (M) cells, red pulp, white pulp, marginal zone, hematopoietic stem cells (HSCs), Langerhans cells, follicle, paracortex, thymocytes; and fill in the rest of the table."
+    },
+    {
+     "id": "i3",
+     "num": "I3",
+     "type": "mc",
+     "prompt": "Which cell type is effective against intracellular pathogens such as viruses?",
+     "points": 1,
+     "topic": "h",
+     "choices": [
+      "CD4+ T cells",
+      "CD8+ T cells",
+      "Macrophages",
+      "Neutrophils"
+     ],
+     "answer": 1,
+     "answerSource": "key",
+     "explanation": "CD8+ cytotoxic T cells recognize viral peptides on MHC I and kill infected cells."
+    },
+    {
+     "id": "i4",
+     "num": "I4",
+     "type": "mc",
+     "prompt": "Langerhans cells are a specialized form of which cell type?",
+     "points": 1,
+     "topic": "g",
+     "choices": [
+      "NK cell",
+      "B cell",
+      "Dendritic cell",
+      "Neutrophil"
+     ],
+     "answer": 2,
+     "answerSource": "key",
+     "explanation": "Langerhans cells are the dendritic (antigen-presenting) cells of the epidermis."
+    },
+    {
+     "id": "i5",
+     "num": "I5",
+     "type": "free",
+     "prompt": "Draw a secreted antibody with its corresponding antigen. Label the following on your drawing: hinge, V region, a CDR region, constant regions, light chain, heavy chain, disulfide bond(s), antigen binding site, Fab, FC",
+     "points": 5,
+     "topic": "h",
+     "rubric": [
+      {
+       "text": "Y-shaped molecule of 2 heavy and 2 light chains, with heavy chain and light chain labeled",
+       "pts": 1
+      },
+      {
+       "text": "V regions (VH, VL) at the tips of the arms and a CDR labeled within a V region (VH or VL)",
+       "pts": 1
+      },
+      {
+       "text": "Constant regions (CL, CH1-CH3) labeled",
+       "pts": 1
+      },
+      {
+       "text": "Hinge and disulfide bonds (between the heavy chains and between heavy and light chains) labeled",
+       "pts": 1
+      },
+      {
+       "text": "Antigen-binding site at the arm tips with antigen bound, plus Fab (arms) and Fc (stem) labeled",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "A Y-shaped antibody: two identical heavy chains and two identical light chains joined by disulfide bonds. Each arm (Fab) has a light chain (VL + CL) paired with the top of a heavy chain (VH + CH1); the variable regions at the tips contain the hypervariable CDRs and form the two antigen-binding sites, each holding the antigen. The flexible hinge joins the arms to the stem (Fc), made of the heavy chain constant domains CH2 and CH3. Disulfide bonds link the two heavy chains at the hinge and each light chain to its heavy chain.",
+     "answerSource": "key",
+     "explanation": "The key shows a labeled antibody diagram and notes a CDR can be labeled anywhere in VH or VL. Point values here are our split, since the test gives none."
+    },
+    {
+     "id": "i6",
+     "num": "I6",
+     "type": "free",
+     "prompt": "Antibodies start attaching to the surface of a bacterium. Name two processes that could likely happen next and how antibody binding stimulates them.",
+     "points": 2,
+     "topic": "h",
+     "rubric": [
+      {
+       "text": "Phagocytosis (opsonization): bound antibodies act as opsonins; phagocytes' Fc receptors bind them, so the bacterium is engulfed and destroyed",
+       "pts": 1
+      },
+      {
+       "text": "Complement activation leading to lysis by the membrane attack complex: C1 (C1q) binds the antibody and starts the classical cascade, forming MACs that insert into the membrane",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "1) Phagocytosis: antibodies act as opsonins; phagocytes bind their Fc regions and engulf and destroy the bacterium. 2) Cell lysis by the membrane attack complex: C1 binds the bound antibodies and starts the classical complement cascade, ending in MACs that punch holes in the bacterial membrane. (Neutralization and agglutination are also reasonable.)",
+     "answerSource": "key",
+     "explanation": "Antibodies mark microbes for destruction by phagocytes and complement. (The key writes 'CL1'; it means C1.)"
+    },
+    {
+     "id": "i7",
+     "num": "I7",
+     "type": "multi",
+     "prompt": "This/these immunoglobulin(s) can be membrane bound: (Select all that apply)",
+     "points": 1,
+     "topic": "h",
+     "choices": [
+      "IgA",
+      "IgD",
+      "IgM",
+      "IgE",
+      "IgG"
+     ],
+     "answers": [
+      1,
+      2
+     ],
+     "answerSource": "key",
+     "explanation": "Naive B cells carry IgM and IgD as their B cell receptors, which is the key's answer. (Strictly, class-switched memory B cells also carry membrane IgG, IgA or IgE.)"
+    },
+    {
+     "id": "i8",
+     "num": "I8",
+     "type": "mc",
+     "prompt": "Which of the following antibody classes is active against helminths?",
+     "points": 1,
+     "topic": "h",
+     "choices": [
+      "IgM",
+      "IgD",
+      "IgG",
+      "IgE",
+      "IgA"
+     ],
+     "answer": 3,
+     "answerSource": "key",
+     "explanation": "IgE coats parasitic worms and triggers eosinophils and mast cells to attack them."
+    },
+    {
+     "id": "i9",
+     "num": "I9",
+     "type": "mc",
+     "prompt": "Which of the following antibody classes is able to cross the placenta?",
+     "points": 1,
+     "topic": "h",
+     "choices": [
+      "IgM",
+      "IgD",
+      "IgG",
+      "IgE",
+      "IgA"
+     ],
+     "answer": 2,
+     "answerSource": "key",
+     "explanation": "IgG is actively transported across the placenta by the FcRn receptor, giving the fetus passive immunity."
+    },
+    {
+     "id": "i10",
+     "num": "I10",
+     "type": "mc",
+     "prompt": "Which of the following antibody classes is involved in mucosal immunity?",
+     "points": 1,
+     "topic": "h",
+     "choices": [
+      "IgM",
+      "IgD",
+      "IgG",
+      "IgE",
+      "IgA"
+     ],
+     "answer": 4,
+     "answerSource": "key",
+     "explanation": "Secretory IgA (a dimer) is transported across mucosal epithelia into secretions."
+    },
+    {
+     "id": "i11",
+     "num": "I11",
+     "type": "mc",
+     "prompt": "Which of the following molecules functions as an opsonin in the complement system?",
+     "points": 1,
+     "topic": "g",
+     "choices": [
+      "C1q",
+      "C1 INH",
+      "C3b",
+      "DAF",
+      "C5 convertase"
+     ],
+     "answer": 2,
+     "answerSource": "key",
+     "explanation": "C3b coats microbes and is recognized by complement receptors on phagocytes."
+    },
+    {
+     "id": "i12",
+     "num": "I12",
+     "type": "mc",
+     "prompt": "The presence of which complement component initiates the assembly of the membrane attack complex (MAC)?",
+     "points": 1,
+     "topic": "g",
+     "choices": [
+      "C5b",
+      "C6",
+      "C7",
+      "C8",
+      "C9"
+     ],
+     "answer": 0,
+     "answerSource": "key",
+     "explanation": "Cleavage of C5 produces C5b, which recruits C6, C7, C8 and many C9 molecules to form the MAC."
+    },
+    {
+     "id": "i13",
+     "num": "I13",
+     "type": "mc",
+     "prompt": "The cytokine IL-2 principally functions in which of the following processes?",
+     "points": 1,
+     "topic": "h",
+     "choices": [
+      "Activation of eosinophils",
+      "Activation of macrophages",
+      "Immunoglobulin class switching to IgA",
+      "T-cell proliferation"
+     ],
+     "answer": 3,
+     "answerSource": "key",
+     "explanation": "IL-2 is the main T cell growth factor that drives clonal expansion of activated T cells."
+    },
+    {
+     "id": "i14",
+     "num": "I14",
+     "type": "mc",
+     "prompt": "The presence of which of the following cytokines leads to the degradation of viral RNA within cells?",
+     "points": 1,
+     "topic": "g",
+     "choices": [
+      "IL-2",
+      "IL-6",
+      "IFN-α",
+      "TGF-β"
+     ],
+     "answer": 2,
+     "answerSource": "key",
+     "explanation": "Type I interferons (IFN-α/β) induce antiviral proteins such as RNase L that degrade viral RNA."
+    },
+    {
+     "id": "i15",
+     "num": "I15",
+     "type": "mc",
+     "prompt": "Which of the following cytokines is the defining cytokine secreted by Th1 cells?",
+     "points": 1,
+     "topic": "h",
+     "choices": [
+      "IL-17",
+      "IL-21",
+      "IL-4",
+      "IFN-γ",
+      "IL-22"
+     ],
+     "answer": 3,
+     "answerSource": "key",
+     "explanation": "Th1 cells are defined by IFN-γ, which activates macrophages; IL-4 is Th2 and IL-17/IL-22 are Th17."
+    },
+    {
+     "id": "i16a",
+     "num": "I16a",
+     "type": "mc",
+     "prompt": "Match this stage of leukocyte adhesion to the proteins that regulate it: rolling",
+     "points": 1,
+     "topic": "g",
+     "choices": [
+      "Integrins",
+      "Selectins",
+      "Chemokines"
+     ],
+     "answer": 1,
+     "answerSource": "key",
+     "explanation": "Selectins on endothelium loosely bind leukocytes, making them roll along the vessel wall."
+    },
+    {
+     "id": "i16b",
+     "num": "I16b",
+     "type": "mc",
+     "prompt": "Match this stage of leukocyte adhesion to the proteins that regulate it: activation",
+     "points": 1,
+     "topic": "g",
+     "choices": [
+      "Integrins",
+      "Selectins",
+      "Chemokines"
+     ],
+     "answer": 2,
+     "answerSource": "key",
+     "explanation": "Chemokines on the endothelium activate the rolling leukocyte and its integrins."
+    },
+    {
+     "id": "i16c",
+     "num": "I16c",
+     "type": "mc",
+     "prompt": "Match this stage of leukocyte adhesion to the proteins that regulate it: arrest/adhesion",
+     "points": 1,
+     "topic": "g",
+     "choices": [
+      "Integrins",
+      "Selectins",
+      "Chemokines"
+     ],
+     "answer": 0,
+     "answerSource": "key",
+     "explanation": "Activated integrins bind ICAM/VCAM tightly, stopping the leukocyte (firm adhesion)."
+    },
+    {
+     "id": "i17",
+     "num": "I17",
+     "type": "mc",
+     "prompt": "Which of the following surface receptors utilizes a zeta (ζ) chain in signal transduction?",
+     "points": 1,
+     "topic": "h",
+     "choices": [
+      "PD-1",
+      "CTLA-4",
+      "TCR",
+      "BCR"
+     ],
+     "answer": 2,
+     "answerSource": "key",
+     "explanation": "The TCR complex signals through CD3 and the ζ (zeta) chains, whose ITAMs are phosphorylated after antigen binding; the BCR uses Igα/Igβ."
+    },
+    {
+     "id": "i18",
+     "num": "I18",
+     "type": "mc",
+     "prompt": "In the development of B cells, at what stage does D to J rearrangement occur?",
+     "points": 1,
+     "topic": "h",
+     "choices": [
+      "Pro-B cell",
+      "Small Pre-B cell",
+      "Mature B cell",
+      "Large Pre-B cell"
+     ],
+     "answer": 0,
+     "answerSource": "key",
+     "explanation": "Heavy chain D-J and then V-DJ rearrangement happen at the pro-B cell stage; light chain rearrangement follows in small pre-B cells."
+    },
+    {
+     "id": "i19",
+     "num": "I19",
+     "type": "mc",
+     "prompt": "In which zone of a lymph node germinal center would a B-cell undergoing somatic hypermutation be found?",
+     "points": 1,
+     "topic": "h",
+     "choices": [
+      "Dark zone",
+      "Light zone",
+      "Mantle zone",
+      "Marginal zone"
+     ],
+     "answer": 0,
+     "answerSource": "key",
+     "explanation": "Centroblasts proliferate and undergo somatic hypermutation in the dark zone, then are selected in the light zone."
+    },
+    {
+     "id": "i20",
+     "num": "I20",
+     "type": "mc",
+     "prompt": "In the development of T cells, an overly strong response to class II MHC presenting peptide would result in…",
+     "points": 1,
+     "topic": "h",
+     "choices": [
+      "Differentiation into a mature CD4+ T cell",
+      "Differentiation into a mature CD8+ T cell",
+      "Apoptosis of the developing T cell by negative selection",
+      "Apoptosis of the developing T cell by positive selection"
+     ],
+     "answer": 2,
+     "answerSource": "key",
+     "explanation": "Thymocytes that bind self peptide-MHC too strongly are deleted by negative selection to prevent autoimmunity."
+    },
+    {
+     "id": "i21",
+     "num": "I21",
+     "type": "mc",
+     "prompt": "Which MHC class presents antigens to CD4+ T cells?",
+     "points": 1,
+     "topic": "h",
+     "choices": [
+      "MHC I",
+      "MHC II"
+     ],
+     "answer": 1,
+     "answerSource": "key",
+     "explanation": "CD4 binds MHC class II, which presents extracellular (endocytosed) antigens."
+    },
+    {
+     "id": "i22",
+     "num": "I22",
+     "type": "mc",
+     "prompt": "An antigen in the cytosol of a dendritic cell would be processed and presented to which MHC class?",
+     "points": 1,
+     "topic": "h",
+     "choices": [
+      "MHC I",
+      "MHC II"
+     ],
+     "answer": 0,
+     "answerSource": "key",
+     "explanation": "Cytosolic proteins are degraded by the proteasome and loaded onto MHC class I in the ER."
+    },
+    {
+     "id": "i23",
+     "num": "I23",
+     "type": "mc",
+     "prompt": "Which MHC class contains β2-microglobulin as part of its structure?",
+     "points": 1,
+     "topic": "h",
+     "choices": [
+      "MHC I",
+      "MHC II"
+     ],
+     "answer": 0,
+     "answerSource": "key",
+     "explanation": "MHC class I is an α chain associated with β2-microglobulin; class II has α and β chains."
+    },
+    {
+     "id": "i24",
+     "num": "I24",
+     "type": "mc",
+     "prompt": "The invariant chain (CD74) is involved in antigen presentation on which MHC class?",
+     "points": 1,
+     "topic": "h",
+     "choices": [
+      "MHC I",
+      "MHC II"
+     ],
+     "answer": 1,
+     "answerSource": "key",
+     "explanation": "The invariant chain blocks the class II groove in the ER and directs MHC II to endosomes, where it is replaced by peptide."
+    },
+    {
+     "id": "i25",
+     "num": "I25",
+     "type": "mc",
+     "prompt": "Which of the following is an example of a Type I hypersensitivity reaction?",
+     "points": 1,
+     "topic": "i",
+     "choices": [
+      "Asthma",
+      "Poison Ivy rash",
+      "Serum sickness",
+      "Goodpasture syndrome"
+     ],
+     "answer": 0,
+     "answerSource": "key",
+     "explanation": "Allergic asthma is IgE/mast cell mediated (type I). Poison ivy is type IV, serum sickness type III and Goodpasture type II."
+    },
+    {
+     "id": "i26",
+     "num": "I26",
+     "type": "mc",
+     "prompt": "Which of the following viruses causes depletion of CD4+ T-cells?",
+     "points": 1,
+     "topic": "i",
+     "choices": [
+      "Human papillomavirus (HPV)",
+      "Herpes zoster virus (HZV)",
+      "Epstein Barr virus (EBV)",
+      "Human immunodeficiency virus (HIV)"
+     ],
+     "answer": 3,
+     "answerSource": "key",
+     "explanation": "HIV infects CD4+ T cells through CD4 and CCR5/CXCR4 and depletes them."
+    },
+    {
+     "id": "i27",
+     "num": "I27",
+     "type": "mc",
+     "prompt": "Chronic granulomatous disease (CGD) is a rare primary immune deficiency disorder characterized by a loss-of-function mutation in which enzyme critical to phagocyte activity?",
+     "points": 1,
+     "topic": "i",
+     "choices": [
+      "iNOS (inducible nitric oxide synthase)",
+      "Arginase",
+      "NADPH oxidase",
+      "Neutrophil elastase"
+     ],
+     "answer": 2,
+     "answerSource": "key",
+     "explanation": "Without NADPH oxidase, phagocytes cannot make the respiratory burst (superoxide) to kill catalase-positive organisms."
+    },
+    {
+     "id": "i28",
+     "num": "I28",
+     "type": "mc",
+     "prompt": "X-linked hyper-IgM syndrome is caused by a loss-of-function mutation in which protein critical to B-cell class switching?",
+     "points": 1,
+     "topic": "i",
+     "choices": [
+      "CD40L",
+      "AICDA",
+      "CD40",
+      "UDG"
+     ],
+     "answer": 0,
+     "answerSource": "key",
+     "explanation": "The X-linked form is caused by defective CD40 ligand on T cells; without CD40L-CD40 signaling, B cells cannot class switch from IgM."
+    },
+    {
+     "id": "i29",
+     "num": "I29",
+     "type": "mc",
+     "prompt": "Which of the following immunodeficiency disorders presents as a decrease in all serum immunoglobulin isotypes and reduction in B-cell population?",
+     "points": 1,
+     "topic": "i",
+     "choices": [
+      "X-linked SCID",
+      "X-linked agammaglobulinemia",
+      "Common variable immunodeficiency",
+      "DiGeorge Syndrome"
+     ],
+     "answer": 1,
+     "answerSource": "key",
+     "explanation": "In X-linked (Bruton) agammaglobulinemia, a BTK defect blocks B cell maturation, so B cells and all immunoglobulins are very low."
+    },
+    {
+     "id": "i30",
+     "num": "I30",
+     "type": "mc",
+     "prompt": "In IPEX syndrome, the differentiation and maturation of which of the following cell populations is affected?",
+     "points": 1,
+     "topic": "i",
+     "choices": [
+      "CD4+ T-cells",
+      "CD8+ T-cells",
+      "Regulatory T-cells (T-regs)",
+      "γδ T-cells"
+     ],
+     "answer": 2,
+     "answerSource": "key",
+     "explanation": "IPEX is caused by FOXP3 mutations; FOXP3 is the master transcription factor of regulatory T cells."
+    }
+   ]
+  }
+ ]
+}
