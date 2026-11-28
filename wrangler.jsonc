@@ -1,0 +1,9 @@
+// Cloudflare Workers config: serves the static site in ./site (no server code).
+// Deploys run `npx wrangler deploy` on every push to main.
+{
+  "name": "scioly-app",
+  "compatibility_date": "2025-06-01",
+  "assets": {
+    "directory": "./site"
+  }
+}
