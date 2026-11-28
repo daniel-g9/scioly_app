@@ -67,7 +67,8 @@ shortly after each change. Signing in merges this browser's progress with the ac
 progress carries a timestamp, so two devices merge cleanly (the newest change wins; attempts are kept
 from both). Free Supabase projects pause after a week with no activity; un-pause from the dashboard.
 
-## Deploying (Cloudflare Pages)
+## Deploying (Cloudflare)
 
-Workers & Pages → Create → Pages → Connect to Git → pick this repo. Framework preset: None,
-build command: empty, build output directory: `site`. Every push to `main` redeploys.
+Hosted on Cloudflare Workers, connected to this GitHub repo. `wrangler.jsonc` tells it to serve
+`site/` as static files. Build command: empty. Deploy command: `npx wrangler deploy`.
+Every push to `main` redeploys.
