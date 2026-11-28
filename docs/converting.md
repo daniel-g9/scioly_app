@@ -69,6 +69,13 @@ By type:
   singular/plural and common alternate spellings (`["dissolved oxygen", "DO", "O2", "oxygen"]`). Matching is forgiving
   about case, articles and small typos, but it can't know synonyms.
 - `numeric`: `value`, `tol` (how far off still counts; follow the key's rounding or about 2%), optional `unit`.
+- `cipher` (Codebusters decoding): `ciphertext` (the encrypted text, shown in a fixed-width block; keep its
+  original spacing/grouping), `answer` (the decoded plaintext, or the keyword/key phrase when that's what's asked).
+  Grading counts letter errors only (spaces, punctuation, case and accents ignored) and follows the rules:
+  2 free errors for plaintext, then `penalty` (default 100) test points off per error; for keyword/key-phrase
+  and cryptarithm answers set `"freeErrors": 0`. Use the test's point values (e.g. 250, 400). Put hints, cribs and
+  keys in `prompt`. Questions that ask for something other than a decoding (e.g. "what is the shift?") use the
+  normal types.
 - `free` (explain / describe / show work): `rubric` (list of `{"text", "pts"}` that adds up to `points`),
   `modelAnswer` (a complete answer a student could compare against). Students grade themselves against the rubric,
   so each rubric line should be one checkable idea.

@@ -1,5 +1,5 @@
 import { $, esc, fmt, r1, pct, fmtTime, fmtDate, colorFor, shuffle, LET, blank, ring, spark, historyChart, toast, burst } from "./util.js";
-import { pts, respScore, answerText, yourText } from "./grading.js";
+import { pts, respScore, answerText, yourText, cipherErrors } from "./grading.js";
 import { Store, isStarred, liveProgress } from "./store.js";
 import { Sync, initSync, signIn, signUp, signOut, syncNow, flush } from "./sync.js";
 import { QKEY, loadCatalog, loadEvent } from "./data.js";
@@ -15,7 +15,7 @@ let streak = 0;
 
 Store.load();
 
-const chosen = () => Store.d.profile.events.filter(id => CAT.byId[id]);
+const chosen = () => Store.d.profile.events.filter(id => CAT.byId[id]?.kind === "written");
 const TOPICS = () => D.topics;
 
 async function switchEvent(id) {
@@ -164,7 +164,7 @@ function viewPick() {
     const on = sel.has(e.id), can = e.kind === "written";
     return `<button class="pickcard ${on ? "on" : ""}" data-act="picktoggle" data-ev="${e.id}" ${can ? "" : "disabled"}>
       <span class="ic">${e.icon || "📘"}</span>
-      <span style="min-width:0"><b>${esc(e.name)}</b><span>${!can ? (e.kind === "build" ? "Build event, no written test" : "Hands-on, no written test") : e.tests ? `${e.tests} tests · ${e.questions.toLocaleString()} questions` : "No tests added yet"}</span></span>
+      <span style="min-width:0"><b>${esc(e.name)}</b><span>${!can ? ({ build: "Build event, no written test", lab: "Lab event, not included" }[e.kind] || "Hands-on, no written test") : e.tests ? `${e.tests} tests · ${e.questions.toLocaleString()} questions` : "No tests added yet"}</span></span>
       ${can ? `<span class="ck">${on ? "✓" : ""}</span>` : ""}</button>`;
   };
   return `<div class="pickwrap">
@@ -173,7 +173,7 @@ function viewPick() {
     <p class="muted" style="margin:0">Pick your events and switch between them from the top of the page. You can change this any time.</p>
     ${first && Sync.enabled && !Sync.user ? `<div class="needs" style="background:var(--brandsoft)"><span>Already have an account? Sign in and your events and progress come with you.</span><button class="btn btn-sm btn-primary" data-act="account">Sign in</button></div>` : ""}
     <div class="pickgrid">${written.map(cardHTML).join("")}</div>
-    <p class="picksub">Build and hands-on events</p>
+    <p class="picksub">Build, lab and hands-on events</p>
     <div class="pickgrid">${other.map(cardHTML).join("")}</div>
     <div class="stickyfoot"><span class="muted">${sel.size} event${sel.size === 1 ? "" : "s"} selected</span>
       <div style="display:flex;gap:10px">${first ? `<button class="btn btn-ghost" data-act="import">Import a backup</button>` : `<button class="btn btn-ghost" data-act="pickcancel">Cancel</button>`}
@@ -518,7 +518,8 @@ function viewQuiz() {
       <div class="navgrid">${s.items.map((k, i) => { const qq = D.qby[k], rr = s.resp[k]; let c = "";
         if (rr && rr.done && !exam) { const x = respScore(qq, rr); c = x == null ? "ans" : x >= 1 ? "ok" : x <= 0 ? "no" : "part"; }
         else if (rr && (rr.done || !blank(rr.v))) c = "ans";
-        return `<button class="nq ${c} ${i === s.idx ? "cur" : ""} ${isStarred(E, k) ? "flag" : ""}" data-act="goto" data-i="${i}" title="${esc(T[qq.topic] || "")}">${esc(s.kind === "test" ? qq.num : i + 1)}</button>`; }).join("")}</div>
+        const lbl = String(s.kind === "test" ? qq.num : i + 1);
+        return `<button class="nq ${c} ${i === s.idx ? "cur" : ""} ${isStarred(E, k) ? "flag" : ""} ${lbl.length > 3 ? "wide" : ""}" data-act="goto" data-i="${i}" title="${esc(lbl + (T[qq.topic] ? " · " + T[qq.topic] : ""))}">${esc(lbl)}</button>`; }).join("")}</div>
       <div class="legend">${exam ? `<span><i style="background:var(--brandsoft)"></i>Answered</span>` : `<span><i style="background:var(--good)"></i>Right</span><span><i style="background:var(--mid)"></i>Partial</span><span><i style="background:var(--bad)"></i>Wrong</span>`}<span><i style="background:var(--accent);border-radius:50%"></i>Starred</span></div>
       ${exam ? `<div class="navscore"><b>${answeredN}</b> / ${n} answered</div>` : `<div class="navscore"><b>${r1(t.earned)}</b> <span class="muted">/ ${r1(s.items.filter(k => s.resp[k] && s.resp[k].done).reduce((a, k) => a + pts(D.qby[k]), 0))} pts so far</span>${t.pending ? `<div class="faint" style="font-size:12px">${t.pending} written answer(s) awaiting self-grade</div>` : ""}</div>`}
     </aside>
@@ -536,6 +537,7 @@ function viewQuiz() {
         ${sec.context ? `<details class="ctx" ${q.context ? "" : "open"}><summary>Section info</summary><div style="margin-top:6px">${fmt(sec.context)}</div></details>` : ""}
         ${q.context ? `<div class="ctx">${fmt(q.context)}</div>` : ""}
         <div class="prompt">${fmt(q.prompt)}</div>
+        ${q.ciphertext ? `<pre class="ctext">${esc(q.ciphertext)}</pre>` : ""}
         ${q.img && q.img.length ? `<div class="figs">${q.img.map(src => `<img src="${esc(src)}" alt="Figure for question ${esc(q.num)}" data-act="zoom" loading="lazy">`).join("")}</div>` : ""}
         <div class="answerzone">${answerUI(q, r, exam)}</div>
         ${done && !exam ? feedback(q, r, sc) : ""}
@@ -562,6 +564,7 @@ function answerUI(q, r, exam) {
   const cls = done ? ((respScore(q, r) || 0) >= 1 ? "right" : "wrong") : "";
   if (q.type === "short") return `<input class="inp ${cls}" id="ans" data-autofocus autocomplete="off" spellcheck="false" placeholder="Type your answer…" value="${esc(r.v ?? "")}" ${done ? "readonly" : ""}>`;
   if (q.type === "numeric") return `<div class="inrow"><input class="inp ${cls}" id="ans" data-autofocus inputmode="decimal" autocomplete="off" placeholder="Enter a number (e.g. 12.5 or 3.2e-4)" value="${esc(r.v ?? "")}" ${done ? "readonly" : ""}>${q.unit ? `<span class="unit">${esc(q.unit)}</span>` : ""}</div>`;
+  if (q.type === "cipher") return `<textarea class="inp cipher ${cls}" id="ans" data-autofocus spellcheck="false" autocomplete="off" placeholder="Type the decoded ${q.freeErrors === 0 ? "keyword" : "message"}. Spaces and punctuation don't matter." ${done ? "readonly" : ""}>${esc(r.v ?? "")}</textarea>`;
   if (q.type === "free") return `<textarea class="inp" id="ans" data-autofocus placeholder="Write your answer. You'll compare it against the grading rubric after you submit." ${done ? "readonly" : ""}>${esc(r.v ?? "")}</textarea>`;
   return "";
 }
@@ -589,9 +592,12 @@ function feedback(q, r, sc) {
   const ok = sc >= 1, part = sc > 0 && sc < 1;
   const cls = ok ? "ok" : part ? "part" : "no";
   const head = ok ? ["🎉", ["Correct!", "Nice!", "Exactly right!", "Nailed it!"][Math.random() * 4 | 0]] : part ? ["◐", `Partially correct (${r1(sc * pts(q))}/${pts(q)} pts)`] : ["✕", blank(r.v) ? "Skipped" : "Not quite"];
-  const canOverride = (q.type === "short" || q.type === "numeric") && !blank(r.v);
+  const canOverride = (q.type === "short" || q.type === "numeric" || q.type === "cipher") && !blank(r.v);
+  const errLine = q.type === "cipher" && !blank(r.v) ? (() => { const e = cipherErrors(r.v, q.answer), f = q.freeErrors ?? 2;
+    return `<p>${e} error${e === 1 ? "" : "s"} · ${f ? `up to ${f} allowed for full credit` : "an exact match is needed"}, then ${q.penalty ?? 100} points off per error.</p>`; })() : "";
   return `<div class="fb ${cls}"><h4>${head[0]} ${head[1]}</h4>
-    ${!ok || q.type === "short" || q.type === "numeric" || q.type === "multi" ? `<p>${ok ? "Answer" : "Correct answer"}: <span class="ans">${esc(answerText(q))}</span></p>` : ""}
+    ${errLine}
+    ${!ok || q.type === "short" || q.type === "numeric" || q.type === "multi" || q.type === "cipher" ? `<p>${ok ? "Answer" : "Correct answer"}: <span class="ans">${esc(answerText(q))}</span></p>` : ""}
     ${exp}${sourceLine(q)}
     ${canOverride ? `<div style="margin-top:8px">${r.override != null ? `<button class="linkbtn" data-act="override" data-v="clear">Undo manual grade</button>` : ok ? `<button class="linkbtn" data-act="override" data-v="0">Actually, mark me wrong</button>` : `<button class="linkbtn" data-act="override" data-v="1">My answer means the same thing, count it as correct</button>`}</div>` : ""}
   </div>`;

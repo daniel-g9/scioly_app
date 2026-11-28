@@ -1,0 +1,1367 @@
+{
+ "id": "mvso25",
+ "title": "Monta Vista Invitational 2025",
+ "tournament": "Monta Vista (MVSO) Invitational",
+ "year": 2025,
+ "division": "C",
+ "timeLimit": 50,
+ "officialKey": true,
+ "notes": "Answers are from the official Scilympiad key (written by Bryan Fu). Two key answers were corrected (16: ABI band grouping; 49: the key's 'a and b only' changed to A and C), and Question 61 is split into three 1-point parts.",
+ "skipped": [],
+ "sections": [
+  {
+   "title": "Remote Sensing Concepts",
+   "questions": [
+    {
+     "id": "q1",
+     "num": "1",
+     "type": "mc",
+     "prompt": "What is the primary distinction between active and passive remote sensing systems?",
+     "choices": [
+      "Passive sensors transmit energy to the target.",
+      "Active sensors rely on solar radiation.",
+      "Passive sensors use radar wavelengths.",
+      "Active sensors emit energy and detect its reflection."
+     ],
+     "answer": 3,
+     "points": 1,
+     "topic": "a",
+     "answerSource": "key",
+     "explanation": "Active sensors (radar, lidar) supply their own illumination and measure what comes back; passive sensors record reflected sunlight or emitted radiation."
+    },
+    {
+     "id": "q2",
+     "num": "2",
+     "type": "mc",
+     "prompt": "What does LIDAR technology measure to determine surface elevation?",
+     "choices": [
+      "The angle of the laser beam.",
+      "The return time of a light pulse.",
+      "The number of photons scattered",
+      "The laser's power output.",
+      "All of the above",
+      "None of the above"
+     ],
+     "answer": 1,
+     "points": 1,
+     "topic": "a",
+     "answerSource": "key",
+     "explanation": "Lidar ranging uses the two-way travel time of a laser pulse: distance = c·t/2, which gives the height of the surface."
+    },
+    {
+     "id": "q3",
+     "num": "3",
+     "type": "mc",
+     "prompt": "What is radar altimetry best for observing?",
+     "choices": [
+      "Agartha",
+      "Ocean surface height",
+      "Vegetation index.",
+      "Soil texture"
+     ],
+     "answer": 1,
+     "points": 1,
+     "topic": "a",
+     "answerSource": "key",
+     "explanation": "Radar altimeters (e.g. Jason, Sentinel-6) time nadir microwave pulses to measure sea surface height to within a few centimeters."
+    },
+    {
+     "id": "q4",
+     "num": "4",
+     "type": "mc",
+     "prompt": "What is doppler radar used for observing?",
+     "choices": [
+      "The motion of precipitation.",
+      "Temperature of precipitation",
+      "Surface albedo",
+      "Color of precipitation"
+     ],
+     "answer": 0,
+     "points": 1,
+     "topic": "a",
+     "answerSource": "key",
+     "explanation": "The Doppler frequency shift of the returned signal reveals the velocity of precipitation particles toward or away from the radar."
+    },
+    {
+     "id": "q5",
+     "num": "5",
+     "type": "mc",
+     "prompt": "When electromagnetic radiation passes through the atmosphere, attenuation occurs due to:",
+     "choices": [
+      "The Earth's rotation.",
+      "Magnetic flux.",
+      "Reflection at the surface",
+      "Scattering and absorption."
+     ],
+     "answer": 3,
+     "points": 1,
+     "topic": "a",
+     "answerSource": "key",
+     "explanation": "Atmospheric attenuation is the combined loss of energy from scattering (gas molecules, aerosols) and absorption (H₂O, CO₂, O₃, etc.)."
+    },
+    {
+     "id": "q6",
+     "num": "6",
+     "type": "mc",
+     "prompt": "What does the refractive index of the atmosphere affect?",
+     "choices": [
+      "Air temperature.",
+      "Energy flux.",
+      "Light bending.",
+      "Cloud cover."
+     ],
+     "answer": 2,
+     "points": 1,
+     "topic": "a",
+     "answerSource": "key",
+     "explanation": "Refraction is the bending of light as it passes through layers with different refractive indices (density)."
+    },
+    {
+     "id": "q7",
+     "num": "7",
+     "type": "mc",
+     "prompt": "What can spectroscopy tell us?",
+     "choices": [
+      "Reflectivity of clouds",
+      "Orbital altitude",
+      "Wavelength patterns",
+      "Magnetic anomalies"
+     ],
+     "answer": 2,
+     "points": 1,
+     "topic": "a",
+     "answerSource": "key",
+     "explanation": "Spectroscopy splits radiation by wavelength, revealing the patterns of emission and absorption that identify materials and gases."
+    },
+    {
+     "id": "q8",
+     "num": "8",
+     "type": "mc",
+     "prompt": "What does the emission spectrum of a gas show?",
+     "choices": [
+      "Bright lines at specific wavelengths.",
+      "A continuous rainbow of light.",
+      "Only reflected energy.",
+      "Dark absorption bands at specific wavelengths."
+     ],
+     "answer": 0,
+     "points": 1,
+     "topic": "a",
+     "answerSource": "key",
+     "explanation": "A hot, low-density gas emits only at the wavelengths of its electron transitions, producing bright emission lines."
+    },
+    {
+     "id": "q9",
+     "num": "9",
+     "type": "mc",
+     "prompt": "An absorption feature in a spectral graph indicates:",
+     "choices": [
+      "Enhanced emission overall.",
+      "Energy loss at certain wavelengths.",
+      "Detector interference and inaccurate data.",
+      "None of the above"
+     ],
+     "answer": 1,
+     "points": 1,
+     "topic": "a",
+     "answerSource": "key",
+     "explanation": "An absorption feature is a dip where a material or gas absorbs energy at specific wavelengths."
+    },
+    {
+     "id": "q10",
+     "num": "10",
+     "type": "mc",
+     "prompt": "What scattering mechanism is responsible for the sky's blue color?",
+     "choices": [
+      "Brillouin",
+      "Debye",
+      "Raman",
+      "Oppenheimer",
+      "None of the above."
+     ],
+     "answer": 4,
+     "points": 1,
+     "topic": "a",
+     "answerSource": "key",
+     "explanation": "The blue sky is caused by Rayleigh scattering (intensity ∝ 1/λ⁴) by gas molecules, which is not listed."
+    },
+    {
+     "id": "q11",
+     "num": "11",
+     "type": "mc",
+     "prompt": "Which factor most limits low Earth orbit (LEO) satellite lifetime?",
+     "choices": [
+      "Orbital resonance",
+      "Solar radiation pressure",
+      "Atmospheric drag",
+      "Earth's magnetic field strength"
+     ],
+     "answer": 2,
+     "points": 1,
+     "topic": "b",
+     "answerSource": "key",
+     "explanation": "Residual atmosphere at LEO altitudes causes drag that gradually lowers the orbit until the satellite reenters."
+    },
+    {
+     "id": "q12",
+     "num": "12",
+     "type": "mc",
+     "prompt": "A geosynchronous satellite that is not geostationary has what distinguishing characteristic?",
+     "choices": [
+      "It changes altitude daily",
+      "It maintains zero inclination",
+      "It passes over the poles",
+      "It oscillates north and south in the sky each day"
+     ],
+     "answer": 3,
+     "points": 1,
+     "topic": "b",
+     "answerSource": "key",
+     "explanation": "A geosynchronous orbit with nonzero inclination has a 24-hour period but its ground track traces a north-south figure-eight (analemma) each day."
+    },
+    {
+     "id": "q13",
+     "num": "13",
+     "type": "mc",
+     "prompt": "Low Earth orbits are favored for imaging because:",
+     "choices": [
+      "They provide a constant ground track",
+      "They allow higher spatial resolution",
+      "They minimize orbital decay",
+      "They are unaffected by drag"
+     ],
+     "answer": 1,
+     "points": 1,
+     "topic": "b",
+     "answerSource": "key",
+     "explanation": "Being closer to the surface means each detector element covers a smaller ground area, giving finer spatial resolution."
+    },
+    {
+     "id": "q14",
+     "num": "14",
+     "type": "mc",
+     "prompt": "Which property allows polar orbiting satellites to view the entire Earth surface over time?",
+     "choices": [
+      "The rotation of the Earth",
+      "Their large orbital radius",
+      "Eccentricity variations",
+      "Constant angular velocity"
+     ],
+     "answer": 0,
+     "points": 1,
+     "topic": "b",
+     "answerSource": "key",
+     "explanation": "The orbit plane stays (nearly) fixed while Earth rotates beneath it, so each successive pass covers a strip farther west."
+    },
+    {
+     "id": "q15",
+     "num": "15",
+     "type": "mc",
+     "prompt": "Which of the following statements about radar altimeters is TRUE?",
+     "choices": [
+      "They require sunlight to operate",
+      "They can penetrate clouds",
+      "They can only operate in clear-sky conditions",
+      "They are limited to visible wavelengths"
+     ],
+     "answer": 1,
+     "points": 1,
+     "topic": "a",
+     "answerSource": "key",
+     "explanation": "Radar altimeters are active microwave sensors, so they work day or night and microwaves pass through clouds."
+    },
+    {
+     "id": "q16",
+     "num": "16",
+     "type": "mc",
+     "prompt": "Which of the following combinations correctly groups GOES-R ABI spectral bands by function?",
+     "choices": [
+      "Bands 1–6: visible/NIR; Bands 7–16: IR",
+      "Bands 1–3: IR; Bands 4–10: visible; Bands 11–16: NIR",
+      "Bands 1–10: thermal; Bands 11–16: shortwave",
+      "Bands 1–8: visible/NIR; Bands 9–16: IR"
+     ],
+     "answer": 0,
+     "points": 1,
+     "topic": "a",
+     "answerSource": "corrected",
+     "explanation": "The key marked D, but ABI bands 1–6 (0.47–2.24 μm) are the visible and near-IR reflective bands and bands 7–16 (3.9–13.3 μm) are IR; bands 7 and 8 are shortwave and water-vapor IR, not visible/NIR. Corrected to A."
+    },
+    {
+     "id": "q17",
+     "num": "17",
+     "type": "mc",
+     "prompt": "Which GOES-R ABI band is specifically used for aerosol and dust detection?",
+     "choices": [
+      "Band 2",
+      "Band 4",
+      "Band 7",
+      "Band 11"
+     ],
+     "answer": 3,
+     "points": 1,
+     "topic": "a",
+     "answerSource": "key",
+     "explanation": "Per the key, Band 11 (8.4 μm 'cloud-top phase' IR band) is used with other IR bands to detect dust and SO₂. (Band 1, 0.47 μm, is also used for aerosols over land, but it isn't a choice.)"
+    },
+    {
+     "id": "q18",
+     "num": "18",
+     "type": "mc",
+     "prompt": "Which scanning strategy enables the GOES ABI to provide simultaneous coverage of both hemispheric and regional scenes?",
+     "choices": [
+      "Push-broom scanning with fixed mirrors",
+      "Step-stare imaging across two detectors",
+      "Flex-mode scanning and dynamic sector allocation",
+      "Time-delay integration scanning with two mirrors"
+     ],
+     "answer": 2,
+     "points": 1,
+     "topic": "a",
+     "answerSource": "key",
+     "explanation": "ABI's flex mode interleaves full disk, CONUS and mesoscale sector scans in the same timeline."
+    },
+    {
+     "id": "q19",
+     "num": "19",
+     "type": "mc",
+     "prompt": "The MODIS instrument aboard Aqua operates in which type of orbit, and how does this affect observation timing?",
+     "choices": [
+      "Geostationary orbit; observes same region continuously",
+      "Sun-synchronous orbit; ensures consistent local solar time observations",
+      "Polar orbit; variable local times each pass",
+      "Medium Earth orbit; revisits every 12 hours"
+     ],
+     "answer": 1,
+     "points": 1,
+     "topic": "b",
+     "answerSource": "key",
+     "explanation": "Aqua is in a sun-synchronous near-polar orbit (about 1:30 pm ascending), so it crosses each latitude at the same local solar time."
+    },
+    {
+     "id": "q20",
+     "num": "20",
+     "type": "mc",
+     "prompt": "MODIS uses multiple spatial resolutions (250 m, 500 m, and 1 km) for its spectral bands primarily to:",
+     "choices": [
+      "Match Landsat's 30m resolution",
+      "Trade-offs between radiometric sensitivity and swath width",
+      "Allow fusion with radar data for elevation modeling",
+      "Minimize onboard storage requirements"
+     ],
+     "answer": 1,
+     "points": 1,
+     "topic": "b",
+     "answerSource": "key",
+     "explanation": "Larger pixels collect more energy, so bands needing high radiometric sensitivity use 1 km pixels while a few bright-target bands get 250 m, all over the same wide swath."
+    },
+    {
+     "id": "q21",
+     "num": "21",
+     "type": "mc",
+     "prompt": "Which combination of MODIS bands is most useful for cloud optical thickness and droplet size retrievals?",
+     "choices": [
+      "0.65 µm and 2.1 µm",
+      "1.38 µm and 11 µm",
+      "3.9 µm and 6.7 µm",
+      "0.47 µm and 1.24 µm"
+     ],
+     "answer": 0,
+     "points": 1,
+     "topic": "c",
+     "answerSource": "key",
+     "explanation": "The Nakajima-King method pairs a non-absorbing visible band (0.65 μm, sensitive to optical thickness) with an absorbing shortwave-IR band (2.1 μm, sensitive to droplet size)."
+    },
+    {
+     "id": "q22",
+     "num": "22",
+     "type": "mc",
+     "prompt": "Which human activity most significantly disrupts the natural nitrogen cycle?",
+     "choices": [
+      "Logging and deforestation",
+      "Haber–Bosch process",
+      "Groundwater pumping",
+      "Urban heat island formation"
+     ],
+     "answer": 1,
+     "points": 1,
+     "topic": "d",
+     "answerSource": "key",
+     "explanation": "Haber-Bosch fixes atmospheric N₂ into ammonia for fertilizer, roughly doubling the natural rate of nitrogen fixation."
+    },
+    {
+     "id": "q23",
+     "num": "23",
+     "type": "mc",
+     "prompt": "Why does JASON use both Ku-band and C-band altimetry?",
+     "choices": [
+      "To improve spatial resolution",
+      "To correct for ionospheric delay",
+      "To reduce radar speckle",
+      "To detect sea ice edges"
+     ],
+     "answer": 1,
+     "points": 1,
+     "topic": "a",
+     "answerSource": "key",
+     "explanation": "Ionospheric delay depends on frequency, so comparing the two frequencies lets the delay be calculated and removed."
+    },
+    {
+     "id": "q24",
+     "num": "24",
+     "type": "mc",
+     "prompt": "Which of the following is a typical El Niño impact on western South America?",
+     "choices": [
+      "Cold coastal waters",
+      "Increased rainfall",
+      "Reduced river flow",
+      "Stronger trade winds"
+     ],
+     "answer": 1,
+     "points": 1,
+     "topic": "d",
+     "answerSource": "key",
+     "explanation": "During El Niño, warm water off Peru and Ecuador fuels convection and heavy rain and flooding along the normally dry coast."
+    },
+    {
+     "id": "q25",
+     "num": "25",
+     "type": "mc",
+     "prompt": "El Niño disrupts marine ecosystems primarily by:",
+     "choices": [
+      "Increasing oxygen levels",
+      "Increasing upwelling intensity",
+      "Reducing nutrient availability",
+      "Cooling surface waters"
+     ],
+     "answer": 2,
+     "points": 1,
+     "topic": "d",
+     "answerSource": "key",
+     "explanation": "Weakened trade winds and a deeper thermocline suppress upwelling of cold, nutrient-rich water, collapsing plankton and fisheries."
+    },
+    {
+     "id": "q26",
+     "num": "26",
+     "type": "mc",
+     "prompt": "ENSO affects regions far from the Pacific through:",
+     "choices": [
+      "Oceanic Kelvin waves only",
+      "Atmospheric teleconnections",
+      "Local convection changes",
+      "Monsoon winds"
+     ],
+     "answer": 1,
+     "points": 1,
+     "topic": "d",
+     "answerSource": "key",
+     "explanation": "Shifts in tropical Pacific convection change the global atmospheric circulation (teleconnections), affecting weather far away."
+    },
+    {
+     "id": "q27",
+     "num": "27",
+     "type": "mc",
+     "prompt": "Which oceanic region is most critical for monitoring ENSO development?",
+     "choices": [
+      "North Pacific",
+      "Central equatorial Pacific",
+      "Southern Ocean",
+      "Arabian Sea"
+     ],
+     "answer": 1,
+     "points": 1,
+     "topic": "d",
+     "answerSource": "key",
+     "explanation": "ENSO is defined by sea surface temperature anomalies in the central/east-central equatorial Pacific (Niño 3.4 region)."
+    }
+   ]
+  },
+  {
+   "title": "Satellites and Image Interpretation",
+   "questions": [
+    {
+     "id": "q28",
+     "num": "28",
+     "type": "mc",
+     "prompt": "What does \"XCO₂\" represent in these maps?",
+     "choices": [
+      "Surface average dry-air mole fraction of CO₂",
+      "Tropospheric average dry-air mole fraction of CO₂",
+      "Column-averaged dry-air mole fraction of CO₂",
+      "Overall atmospheric CO₂ concentrations"
+     ],
+     "answer": 2,
+     "points": 1,
+     "topic": "c",
+     "answerSource": "key",
+     "explanation": "XCO₂ is the column-averaged dry-air mole fraction of CO₂, retrieved from reflected sunlight in CO₂ and O₂ absorption bands.",
+     "figures": [
+      {
+       "page": 6,
+       "imgs": [
+        "p6i1"
+       ]
+      }
+     ],
+     "context": "Use the figure (monthly maps of XCO₂, October 2015 to March 2016) to answer Questions 28-32."
+    },
+    {
+     "id": "q29",
+     "num": "29",
+     "type": "mc",
+     "prompt": "Which satellite most likely collected the XCO₂ data shown in the figure?",
+     "choices": [
+      "MODIS",
+      "OCO-2",
+      "Aqua",
+      "JASON"
+     ],
+     "answer": 1,
+     "points": 1,
+     "topic": "c",
+     "answerSource": "key",
+     "explanation": "The Orbiting Carbon Observatory-2 (launched 2014) is dedicated to measuring XCO₂; these maps are from its first years.",
+     "figures": [
+      {
+       "page": 6,
+       "imgs": [
+        "p6i1"
+       ]
+      }
+     ],
+     "context": "Use the figure (monthly maps of XCO₂, October 2015 to March 2016) to answer Questions 28-32."
+    },
+    {
+     "id": "q30",
+     "num": "30",
+     "type": "mc",
+     "prompt": "During January–March 2016, which hemisphere shows higher XCO₂ levels?",
+     "choices": [
+      "Northern Hemisphere",
+      "Southern Hemisphere",
+      "Equatorial zone only",
+      "Need more information"
+     ],
+     "answer": 0,
+     "points": 1,
+     "topic": "c",
+     "answerSource": "key",
+     "explanation": "The 01/2016 to 03/2016 maps are red and orange across the north; the Northern Hemisphere has most fossil-fuel emissions and dormant vegetation in winter.",
+     "figures": [
+      {
+       "page": 6,
+       "imgs": [
+        "p6i1"
+       ]
+      }
+     ],
+     "context": "Use the figure (monthly maps of XCO₂, October 2015 to March 2016) to answer Questions 28-32."
+    },
+    {
+     "id": "q31",
+     "num": "31",
+     "type": "mc",
+     "prompt": "Between October 2015 and March 2016, global mean XCO₂ values show what general trend?",
+     "choices": [
+      "Steady decrease",
+      "Steady increase",
+      "Fluctuation without trend",
+      "Sharp drop in February"
+     ],
+     "answer": 1,
+     "points": 1,
+     "topic": "c",
+     "answerSource": "key",
+     "explanation": "The maps shift from mostly blue/green in October to mostly orange/red by March, a steady increase (seasonal buildup plus long-term growth).",
+     "figures": [
+      {
+       "page": 6,
+       "imgs": [
+        "p6i1"
+       ]
+      }
+     ],
+     "context": "Use the figure (monthly maps of XCO₂, October 2015 to March 2016) to answer Questions 28-32."
+    },
+    {
+     "id": "q32",
+     "num": "32",
+     "type": "mc",
+     "prompt": "The observed seasonal change of CO₂ in northern winter is mainly due to:",
+     "choices": [
+      "Oceanic absorption increase",
+      "Plant photosynthesis increase",
+      "Plant photosynthesis reduced",
+      "Volcanic emissions"
+     ],
+     "answer": 2,
+     "points": 1,
+     "topic": "d",
+     "answerSource": "key",
+     "explanation": "In northern winter, photosynthesis drops while respiration and decomposition continue, so CO₂ builds up until spring green-up.",
+     "figures": [
+      {
+       "page": 6,
+       "imgs": [
+        "p6i1"
+       ]
+      }
+     ],
+     "context": "Use the figure (monthly maps of XCO₂, October 2015 to March 2016) to answer Questions 28-32."
+    },
+    {
+     "id": "q33",
+     "num": "33",
+     "type": "mc",
+     "prompt": "What is being measured in the top image?",
+     "choices": [
+      "amount of reflected energy",
+      "amount of outgoing energy",
+      "areas experiencing cooling",
+      "areas experiencing warming"
+     ],
+     "answer": 0,
+     "points": 1,
+     "topic": "e",
+     "answerSource": "key",
+     "explanation": "The top map shows reflected shortwave (sunlight) flux; bright clouds and ice reflect the most.",
+     "figures": [
+      {
+       "page": 7,
+       "imgs": [
+        "p7i1"
+       ]
+      },
+      {
+       "page": 7,
+       "imgs": [
+        "p7i2"
+       ]
+      }
+     ],
+     "context": "Use the two global maps (top: scale 16–1053 W/m²; bottom: scale 67–387 W/m²) for Questions 33-37."
+    },
+    {
+     "id": "q34",
+     "num": "34",
+     "type": "mc",
+     "prompt": "What is being measured in the bottom image?",
+     "choices": [
+      "amount of reflected energy",
+      "amount of outgoing energy",
+      "areas experiencing cooling",
+      "areas experiencing warming"
+     ],
+     "answer": 1,
+     "points": 1,
+     "topic": "e",
+     "answerSource": "key",
+     "explanation": "The bottom map shows outgoing longwave radiation: warm, cloud-free regions emit the most, cold high cloud tops the least.",
+     "figures": [
+      {
+       "page": 7,
+       "imgs": [
+        "p7i1"
+       ]
+      },
+      {
+       "page": 7,
+       "imgs": [
+        "p7i2"
+       ]
+      }
+     ],
+     "context": "Use the two global maps (top: scale 16–1053 W/m²; bottom: scale 67–387 W/m²) for Questions 33-37."
+    },
+    {
+     "id": "q35",
+     "num": "35",
+     "type": "mc",
+     "prompt": "What part of the spectrum was used to form the bottom images?",
+     "choices": [
+      "Visible",
+      "Infrared",
+      "Microwave",
+      "Radio"
+     ],
+     "answer": 1,
+     "points": 1,
+     "topic": "a",
+     "answerSource": "key",
+     "explanation": "Outgoing longwave (thermal) radiation emitted by Earth is infrared.",
+     "figures": [
+      {
+       "page": 7,
+       "imgs": [
+        "p7i1"
+       ]
+      },
+      {
+       "page": 7,
+       "imgs": [
+        "p7i2"
+       ]
+      }
+     ],
+     "context": "Use the two global maps (top: scale 16–1053 W/m²; bottom: scale 67–387 W/m²) for Questions 33-37."
+    },
+    {
+     "id": "q36",
+     "num": "36",
+     "type": "mc",
+     "prompt": "Which instrument took this image?",
+     "choices": [
+      "MODIS",
+      "ATMS",
+      "CERES",
+      "CrIS"
+     ],
+     "answer": 2,
+     "points": 1,
+     "topic": "a",
+     "answerSource": "key",
+     "explanation": "CERES (Clouds and the Earth's Radiant Energy System) measures reflected shortwave and emitted longwave flux at the top of the atmosphere.",
+     "figures": [
+      {
+       "page": 7,
+       "imgs": [
+        "p7i1"
+       ]
+      },
+      {
+       "page": 7,
+       "imgs": [
+        "p7i2"
+       ]
+      }
+     ],
+     "context": "Use the two global maps (top: scale 16–1053 W/m²; bottom: scale 67–387 W/m²) for Questions 33-37."
+    },
+    {
+     "id": "q37",
+     "num": "37",
+     "type": "mc",
+     "prompt": "What type of scanner is this instrument?",
+     "choices": [
+      "across-track",
+      "along-track",
+      "Rotating Azumith Plane",
+      "all of the above"
+     ],
+     "answer": 3,
+     "points": 1,
+     "topic": "a",
+     "answerSource": "key",
+     "explanation": "CERES scanners can operate in cross-track, along-track and rotating azimuth plane (RAP) modes.",
+     "figures": [
+      {
+       "page": 7,
+       "imgs": [
+        "p7i1"
+       ]
+      },
+      {
+       "page": 7,
+       "imgs": [
+        "p7i2"
+       ]
+      }
+     ],
+     "context": "Use the two global maps (top: scale 16–1053 W/m²; bottom: scale 67–387 W/m²) for Questions 33-37."
+    },
+    {
+     "id": "q38",
+     "num": "38",
+     "type": "free",
+     "prompt": "The above image was captured by GOES-16 band 4. Was this image collected during the day, at night, or potentially both? Why?",
+     "points": 2,
+     "rubric": [
+      {
+       "text": "Daytime only",
+       "pts": 1
+      },
+      {
+       "text": "Band 4 (1.37 μm 'cirrus' band) is a reflective near-IR band, so it needs sunlight",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Daytime only. ABI band 4 is the 1.37 μm cirrus band, which records reflected sunlight rather than emitted thermal energy, so it shows nothing useful at night.",
+     "topic": "c",
+     "answerSource": "key",
+     "explanation": "Band 4 is a reflected-solar (near-IR) band, so images like this one, showing cloud detail, can only be made in daylight.",
+     "figures": [
+      {
+       "page": 8,
+       "imgs": [
+        "p8i1"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "q39",
+     "num": "39",
+     "type": "mc",
+     "prompt": "What is the most prevalent greenhouse gas in the earth's atmosphere?",
+     "choices": [
+      "Carbon Dioxide",
+      "Water Vapor",
+      "Methane",
+      "Ozone"
+     ],
+     "answer": 1,
+     "points": 1,
+     "topic": "e",
+     "answerSource": "key",
+     "explanation": "Water vapor is the most abundant greenhouse gas and contributes the most to the natural greenhouse effect."
+    },
+    {
+     "id": "q40",
+     "num": "40",
+     "type": "mc",
+     "prompt": "The albedo of the earth's surface is only about 4%, yet the combined albedo of the earth and the atmosphere is higher. Which set of conditions below best explains why this is so?",
+     "choices": [
+      "high albedo of clouds, low albedo of water",
+      "high albedo of clouds, high albedo of water",
+      "low albedo of clouds, low albedo of water",
+      "low albedo of clouds, high albedo of water"
+     ],
+     "answer": 0,
+     "points": 1,
+     "topic": "e",
+     "answerSource": "key",
+     "explanation": "Most of the surface is ocean, which is dark (low albedo), but bright clouds reflect a lot of sunlight, raising the planetary albedo to about 30%."
+    },
+    {
+     "id": "q41",
+     "num": "41",
+     "type": "short",
+     "prompt": "What instrument took this image?",
+     "accept": [
+      "CloudSat",
+      "Cloud Profiling Radar",
+      "CPR",
+      "CloudSat CPR"
+     ],
+     "points": 1,
+     "topic": "c",
+     "answerSource": "key",
+     "explanation": "The vertical reflectivity curtain is a CloudSat Cloud Profiling Radar (94 GHz) cross-section.",
+     "figures": [
+      {
+       "page": 9,
+       "imgs": [
+        "p9i1"
+       ]
+      }
+     ],
+     "context": "Use the image (a vertical radar cross-section, height 0–20 km) for Questions 41-45."
+    },
+    {
+     "id": "q42",
+     "num": "42",
+     "type": "short",
+     "prompt": "What does this image represent?",
+     "accept": [
+      "a tropical cyclone",
+      "hurricane",
+      "tropical storm",
+      "cyclone",
+      "typhoon"
+     ],
+     "points": 1,
+     "topic": "c",
+     "answerSource": "key",
+     "explanation": "The tall, deep convective towers on both sides of a narrow clear gap (the eye) show a cross-section through a tropical cyclone.",
+     "figures": [
+      {
+       "page": 9,
+       "imgs": [
+        "p9i1"
+       ]
+      }
+     ],
+     "context": "Use the image (a vertical radar cross-section, height 0–20 km) for Questions 41-45."
+    },
+    {
+     "id": "q43",
+     "num": "43",
+     "type": "short",
+     "prompt": "What do the blue areas towards the top of this image represent?",
+     "accept": [
+      "cloud ice",
+      "ice",
+      "ice crystals",
+      "ice particles"
+     ],
+     "points": 2,
+     "topic": "c",
+     "answerSource": "key",
+     "explanation": "Weak reflectivity high in the cloud (cold upper levels) comes from small ice crystals in the anvil.",
+     "figures": [
+      {
+       "page": 9,
+       "imgs": [
+        "p9i1"
+       ]
+      }
+     ],
+     "context": "Use the image (a vertical radar cross-section, height 0–20 km) for Questions 41-45."
+    },
+    {
+     "id": "q44",
+     "num": "44",
+     "type": "free",
+     "prompt": "What do the red colors in the image represent?",
+     "points": 2,
+     "rubric": [
+      {
+       "text": "The strongest reflected radar energy (highest reflectivity), i.e. large amounts of water / heavy rain",
+       "pts": 2
+      }
+     ],
+     "modelAnswer": "The red areas are where the most radar energy is reflected back: large concentrations of liquid water and big drops, meaning heavy rainfall.",
+     "topic": "c",
+     "answerSource": "key",
+     "explanation": "Radar reflectivity increases with the size and number of drops, so red marks the most intense returns from heavy rain.",
+     "figures": [
+      {
+       "page": 9,
+       "imgs": [
+        "p9i1"
+       ]
+      }
+     ],
+     "context": "Use the image (a vertical radar cross-section, height 0–20 km) for Questions 41-45."
+    },
+    {
+     "id": "q45",
+     "num": "45",
+     "type": "short",
+     "prompt": "What does the red circle in the image represent?",
+     "accept": [
+      "eye",
+      "the eye of the hurricane",
+      "eye of the storm",
+      "hurricane eye"
+     ],
+     "points": 2,
+     "topic": "c",
+     "answerSource": "key",
+     "explanation": "The narrow gap with little or no cloud between the eyewall towers is the eye of the storm.",
+     "figures": [
+      {
+       "page": 9,
+       "imgs": [
+        "p9i1"
+       ]
+      }
+     ],
+     "context": "Use the image (a vertical radar cross-section, height 0–20 km) for Questions 41-45."
+    },
+    {
+     "id": "q46",
+     "num": "46",
+     "type": "mc",
+     "prompt": "What does the color red indicate in this image?",
+     "choices": [
+      "many small aerosols",
+      "few small aerosols",
+      "many large aerosols",
+      "few large aerosols"
+     ],
+     "answer": 0,
+     "points": 1,
+     "topic": "c",
+     "answerSource": "key",
+     "explanation": "On the legend, color intensity increases with aerosol optical depth (more particles) and red corresponds to the 'small' particle size fraction.",
+     "figures": [
+      {
+       "page": 10,
+       "imgs": [
+        "p10i1"
+       ]
+      }
+     ],
+     "context": "Use the image (aerosol optical depth and particle size fraction, December 8-12, 2004) for Questions 46-51."
+    },
+    {
+     "id": "q47",
+     "num": "47",
+     "type": "mc",
+     "prompt": "What gas is often a secondary indicator of high aerosol concentration? (And can help scientists determine the source of aerosols.)",
+     "choices": [
+      "Water",
+      "Methane",
+      "Carbon Monoxide",
+      "Nitrogen"
+     ],
+     "answer": 2,
+     "points": 1,
+     "topic": "c",
+     "answerSource": "key",
+     "explanation": "Carbon monoxide comes from incomplete combustion, so high CO alongside aerosols points to fires or pollution (e.g. MOPITT data).",
+     "figures": [
+      {
+       "page": 10,
+       "imgs": [
+        "p10i1"
+       ]
+      }
+     ],
+     "context": "Use the image (aerosol optical depth and particle size fraction, December 8-12, 2004) for Questions 46-51."
+    },
+    {
+     "id": "q48",
+     "num": "48",
+     "type": "mc",
+     "prompt": "What information could give also you a hint about the source of aerosols?",
+     "choices": [
+      "time of year",
+      "size of the particles",
+      "location of the particles",
+      "all of the above"
+     ],
+     "answer": 3,
+     "points": 1,
+     "topic": "c",
+     "answerSource": "key",
+     "explanation": "Season (burning or dust season), particle size (small = smoke/pollution, large = dust/sea salt) and location all help identify aerosol sources.",
+     "figures": [
+      {
+       "page": 10,
+       "imgs": [
+        "p10i1"
+       ]
+      }
+     ],
+     "context": "Use the image (aerosol optical depth and particle size fraction, December 8-12, 2004) for Questions 46-51."
+    },
+    {
+     "id": "q49",
+     "num": "49",
+     "type": "multi",
+     "prompt": "The source of aerosols in Africa in the image above is the burning of vegetation to clear new land for crop planting. In general, this practice can encompass what is referred to as slash-and-burn agriculture. Which of the following are negative consequences of this practice? (Select all that apply.)",
+     "choices": [
+      "Desertification",
+      "drastically increased rainfall",
+      "decrease in soil nutrient content",
+      "a and b only"
+     ],
+     "answers": [
+      0,
+      2
+     ],
+     "points": 1,
+     "topic": "d",
+     "answerSource": "corrected",
+     "context": "Use the image (aerosol optical depth and particle size fraction, December 8-12, 2004) for Questions 46-51.",
+     "figures": [
+      {
+       "page": 10,
+       "imgs": [
+        "p10i1"
+       ]
+      }
+     ],
+     "explanation": "The key marked D ('a and b only'), but slash-and-burn does not drastically increase rainfall. Its negative consequences are desertification/land degradation and loss of soil nutrients (A and C); the key's 'b' was probably meant to be 'c'."
+    },
+    {
+     "id": "q50",
+     "num": "50",
+     "type": "mc",
+     "prompt": "Sulfur aerosols:",
+     "choices": [
+      "can result in global dimming",
+      "can result in global cooling",
+      "are only released into the atmosphere in large quantities by humans",
+      "a and b only"
+     ],
+     "answer": 3,
+     "points": 1,
+     "topic": "e",
+     "answerSource": "key",
+     "explanation": "Sulfate aerosols reflect sunlight (dimming and cooling), but volcanoes also release large amounts, so C is false."
+    },
+    {
+     "id": "q51",
+     "num": "51",
+     "type": "mc",
+     "prompt": "Black carbon is an aerosol that can:",
+     "choices": [
+      "decrease the albedo of the atmosphere",
+      "decrease the albedo of ice",
+      "result in surface cooling",
+      "all of the above"
+     ],
+     "answer": 3,
+     "points": 1,
+     "topic": "e",
+     "answerSource": "key",
+     "explanation": "Black carbon absorbs sunlight (darkening the atmosphere), darkens snow and ice when deposited, and shades the surface beneath it, cooling it while warming the air."
+    }
+   ]
+  },
+  {
+   "title": "Calculation Questions",
+   "questions": [
+    {
+     "id": "q52",
+     "num": "52",
+     "type": "numeric",
+     "prompt": "A pulse of light is sent down from a sensor (using lidar) toward Earth. The sensor is orbiting the earth from a distance of approximately 80 km. The pulse is intended to measure the height of a mountain. If the pulse takes .0005 seconds to reach the mountain and get back (to the sensor), how high is the mountain (take the speed of light to be 3 x 10^5 km/s)?",
+     "value": 5.0,
+     "tol": 0.1,
+     "points": 1,
+     "topic": "a",
+     "answerSource": "key",
+     "explanation": "One-way distance = (3×10⁵ km/s × 0.0005 s)/2 = 75 km, so the mountain is 80 − 75 = 5.0 km high.",
+     "unit": "km"
+    },
+    {
+     "id": "q53",
+     "num": "53",
+     "type": "numeric",
+     "prompt": "A geostationary satellite is orbiting the earth at a height of 6R above the surface of the earth, R being the radius of the earth. Calculate the time period of another satellite at a height of 2.5R from the surface of earth. (Answer in hours.)",
+     "value": 8.49,
+     "tol": 0.1,
+     "points": 4,
+     "topic": "b",
+     "answerSource": "key",
+     "explanation": "Kepler's third law: T ∝ r^(3/2). Orbital radii are 7R and 3.5R, so T = 24 h × (3.5/7)^(3/2) = 24/(2√2) = 6√2 ≈ 8.49 h.",
+     "unit": "hours"
+    },
+    {
+     "id": "q54",
+     "num": "54",
+     "type": "short",
+     "prompt": "Based on the above figure, what is the scanning configuration of the system?",
+     "accept": [
+      "whiskbroom",
+      "across-track scanning",
+      "whisk broom",
+      "across-track",
+      "cross-track scanning",
+      "whiskbroom scanner"
+     ],
+     "points": 2,
+     "topic": "a",
+     "answerSource": "key",
+     "explanation": "The scan lines run perpendicular to the flight direction across the swath, built up by a scanning mirror: an across-track (whiskbroom) scanner, like Landsat's MSS/TM.",
+     "figures": [
+      {
+       "page": 12,
+       "imgs": [
+        "p12i1"
+       ]
+      }
+     ],
+     "context": "The figure shows a satellite mapping geometry: altitude = 705 km, orbit direction N to S, scan width = 480 m, swath width = 185 km, ground resolution = 30 m. Use it for Questions 54-58."
+    },
+    {
+     "id": "q55",
+     "num": "55",
+     "type": "short",
+     "prompt": "What type of orbit is the satellite most likely in?",
+     "accept": [
+      "sun-synchronous polar orbit",
+      "polar orbit",
+      "sun-synchronous",
+      "near-polar orbit",
+      "polar",
+      "near polar"
+     ],
+     "points": 2,
+     "topic": "b",
+     "answerSource": "key",
+     "explanation": "A 705 km altitude with a north-to-south track is the Landsat-style near-polar sun-synchronous orbit.",
+     "figures": [
+      {
+       "page": 12,
+       "imgs": [
+        "p12i1"
+       ]
+      }
+     ],
+     "context": "The figure shows a satellite mapping geometry: altitude = 705 km, orbit direction N to S, scan width = 480 m, swath width = 185 km, ground resolution = 30 m. Use it for Questions 54-58."
+    },
+    {
+     "id": "q56",
+     "num": "56",
+     "type": "numeric",
+     "prompt": "How many pixels does each scan line have?",
+     "value": 6167,
+     "tol": 10,
+     "points": 2,
+     "topic": "b",
+     "answerSource": "key",
+     "explanation": "Pixels per line = swath width / ground resolution = 185,000 m / 30 m ≈ 6167.",
+     "unit": "pixels",
+     "figures": [
+      {
+       "page": 12,
+       "imgs": [
+        "p12i1"
+       ]
+      }
+     ],
+     "context": "The figure shows a satellite mapping geometry: altitude = 705 km, orbit direction N to S, scan width = 480 m, swath width = 185 km, ground resolution = 30 m. Use it for Questions 54-58."
+    },
+    {
+     "id": "q57",
+     "num": "57",
+     "type": "numeric",
+     "prompt": "Calculate the sensor's IFOV in mrad.",
+     "value": 0.0426,
+     "tol": 0.001,
+     "points": 2,
+     "topic": "b",
+     "answerSource": "key",
+     "explanation": "IFOV = ground resolution / altitude = 30 m / 705,000 m = 4.26×10⁻⁵ rad = 0.0426 mrad.",
+     "unit": "mrad",
+     "figures": [
+      {
+       "page": 12,
+       "imgs": [
+        "p12i1"
+       ]
+      }
+     ],
+     "context": "The figure shows a satellite mapping geometry: altitude = 705 km, orbit direction N to S, scan width = 480 m, swath width = 185 km, ground resolution = 30 m. Use it for Questions 54-58."
+    },
+    {
+     "id": "q58",
+     "num": "58",
+     "type": "numeric",
+     "prompt": "Calculate the sensor's FOV in rad.",
+     "value": 0.26,
+     "tol": 0.01,
+     "points": 2,
+     "topic": "b",
+     "answerSource": "key",
+     "explanation": "FOV = 2·arctan((185/2)/705) = 2·arctan(0.131) ≈ 0.26 rad (about the same as swath/altitude = 185/705).",
+     "unit": "rad",
+     "figures": [
+      {
+       "page": 12,
+       "imgs": [
+        "p12i1"
+       ]
+      }
+     ],
+     "context": "The figure shows a satellite mapping geometry: altitude = 705 km, orbit direction N to S, scan width = 480 m, swath width = 185 km, ground resolution = 30 m. Use it for Questions 54-58."
+    },
+    {
+     "id": "q59",
+     "num": "59",
+     "type": "numeric",
+     "prompt": "Given that the temperature of the atmosphere increases by 6 K due to higher greenhouse gas concentrations, calculate the new radiation intensity absorbed by Earth's surface.",
+     "value": 402,
+     "tol": 3,
+     "points": 4,
+     "topic": "e",
+     "answerSource": "key",
+     "explanation": "Solar part: (1 − 0.28)(344) = 248 W/m². Atmospheric part: eσT⁴ = 0.72 × 5.67×10⁻⁸ × (248 K)⁴ = 154 W/m². Total = 402 W/m².",
+     "unit": "W/m²",
+     "figures": [
+      {
+       "page": 13,
+       "imgs": [
+        "p13i1"
+       ]
+      }
+     ],
+     "context": "The figure shows a simple energy balance climate model in which the atmosphere and the Earth's surface are treated as two bodies. The Earth's surface receives both solar radiation and radiation emitted from the atmosphere. Assume that the Earth's surface is a perfect blackbody.\nCurrent mean temperature of the atmosphere = 242 K\nCurrent mean temperature of the Earth's surface = 288 K\nSolar intensity per unit area at the top of the atmosphere = 344 W m⁻²\nEmissivity of the atmosphere, e = 0.72\nAlbedo of the atmosphere, a = 0.28"
+    },
+    {
+     "id": "q60",
+     "num": "60",
+     "type": "numeric",
+     "prompt": "Calculate the increase in temperature on the Earth's surface.",
+     "value": 2,
+     "tol": 0.5,
+     "points": 4,
+     "topic": "e",
+     "answerSource": "key",
+     "explanation": "New surface temperature from σT⁴ = 402 W/m²: T = (402/5.67×10⁻⁸)^(1/4) ≈ 290 K, so the increase is 290 − 288 = 2 K.",
+     "unit": "K",
+     "figures": [
+      {
+       "page": 13,
+       "imgs": [
+        "p13i1"
+       ]
+      }
+     ],
+     "context": "The figure shows a simple energy balance climate model in which the atmosphere and the Earth's surface are treated as two bodies. The Earth's surface receives both solar radiation and radiation emitted from the atmosphere. Assume that the Earth's surface is a perfect blackbody.\nCurrent mean temperature of the atmosphere = 242 K\nCurrent mean temperature of the Earth's surface = 288 K\nSolar intensity per unit area at the top of the atmosphere = 344 W m⁻²\nEmissivity of the atmosphere, e = 0.72\nAlbedo of the atmosphere, a = 0.28"
+    },
+    {
+     "id": "q61a",
+     "num": "61",
+     "type": "numeric",
+     "prompt": "Final carbon stored in the atmosphere?",
+     "value": 900,
+     "tol": 1,
+     "points": 1,
+     "topic": "d",
+     "answerSource": "key",
+     "explanation": "Atmosphere gets 30% of 500 = 150 GtC: 750 + 150 = 900 GtC.",
+     "unit": "GtC",
+     "figures": [
+      {
+       "page": 14,
+       "imgs": [
+        "p14i1"
+       ]
+      }
+     ],
+     "context": "The Earth's carbon cycle is illustrated in the figure (storage in GtC: atmosphere 750, vegetation 610, soils 1,580, sediments 150). If anthropogenic activity disturbs the carbon stored in the soils and 500 GtC is released into the atmosphere, calculate the final carbon values for atmosphere, vegetation and ocean sediments, respectively. Given that 30% is absorbed by the atmosphere, 27% by vegetation, and the remainder by ocean sediments."
+    },
+    {
+     "id": "q61b",
+     "num": "61",
+     "type": "numeric",
+     "prompt": "Final carbon stored in vegetation?",
+     "value": 745,
+     "tol": 1,
+     "points": 1,
+     "topic": "d",
+     "answerSource": "key",
+     "explanation": "Vegetation gets 27% of 500 = 135 GtC: 610 + 135 = 745 GtC.",
+     "unit": "GtC",
+     "figures": [
+      {
+       "page": 14,
+       "imgs": [
+        "p14i1"
+       ]
+      }
+     ],
+     "context": "The Earth's carbon cycle is illustrated in the figure (storage in GtC: atmosphere 750, vegetation 610, soils 1,580, sediments 150). If anthropogenic activity disturbs the carbon stored in the soils and 500 GtC is released into the atmosphere, calculate the final carbon values for atmosphere, vegetation and ocean sediments, respectively. Given that 30% is absorbed by the atmosphere, 27% by vegetation, and the remainder by ocean sediments."
+    },
+    {
+     "id": "q61c",
+     "num": "61",
+     "type": "numeric",
+     "prompt": "Final carbon stored in ocean sediments?",
+     "value": 365,
+     "tol": 1,
+     "points": 1,
+     "topic": "d",
+     "answerSource": "key",
+     "explanation": "Sediments get the remaining 43% of 500 = 215 GtC: 150 + 215 = 365 GtC.",
+     "unit": "GtC",
+     "figures": [
+      {
+       "page": 14,
+       "imgs": [
+        "p14i1"
+       ]
+      }
+     ],
+     "context": "The Earth's carbon cycle is illustrated in the figure (storage in GtC: atmosphere 750, vegetation 610, soils 1,580, sediments 150). If anthropogenic activity disturbs the carbon stored in the soils and 500 GtC is released into the atmosphere, calculate the final carbon values for atmosphere, vegetation and ocean sediments, respectively. Given that 30% is absorbed by the atmosphere, 27% by vegetation, and the remainder by ocean sediments."
+    }
+   ]
+  }
+ ]
+}

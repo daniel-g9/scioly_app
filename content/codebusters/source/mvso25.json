@@ -1,0 +1,335 @@
+{
+ "id": "mvso25",
+ "title": "Monta Vista Invitational 2025",
+ "tournament": "Monta Vista (MVSO) Invitational",
+ "year": 2025,
+ "division": "C",
+ "timeLimit": 50,
+ "officialKey": true,
+ "notes": "2025-26 Monta Vista (MVSO) Invitational, Toebes version. Answers are from the official key. The two Hill cipher questions were left out because Hill isn't in the 2027 rules, and the timed-question and special bonuses aren't scored.",
+ "skipped": [
+  {
+   "num": "6",
+   "reason": "Hill cipher isn't in the 2027 rules"
+  },
+  {
+   "num": "25",
+   "reason": "Hill cipher isn't in the 2027 rules"
+  },
+  {
+   "num": "Timed bonus",
+   "reason": "timing bonus and special-bonus (star) points aren't scored here"
+  }
+ ],
+ "sections": [
+  {
+   "title": "Codebusters",
+   "questions": [
+    {
+     "id": "qtimed",
+     "num": "Timed",
+     "type": "cipher",
+     "prompt": "Decrypt this Aristocrat. (On the real test this was the timed question.)",
+     "points": 277,
+     "topic": "a",
+     "ciphertext": "R SCCD DCQBCNCQRGK JHRYBV HT WPG YWOMV MCIJOBC R PJGV VW JIIWHDFRBL HT YQCJH.",
+     "answer": "I KEEP PERSEVERING AMIDST MY OWN DOUBT BECAUSE I WANT TO ACCOMPLISH MY DREAM.",
+     "answerSource": "key",
+     "explanation": "Aristocrat (random alphabet). The lone letter R is I or A; C is the most common letter (E), and R SCCD fits I KEEP."
+    },
+    {
+     "id": "q1",
+     "num": "1",
+     "type": "cipher",
+     "prompt": "Decrypt this Porta cipher. The 28th through 34th cipher characters (CXVRJVD) decode to REMINDS.",
+     "points": 249,
+     "topic": "e",
+     "ciphertext": "KYWHT CAVEP RTNUS NIEPC ZTMQF AWCXV RJVDS NFWBW XSFDM LXCAV XMRUF FWS",
+     "answer": "THE WAY WE WALKED ALONG THE SHORE REMINDS ME OF THE JOURNEY WE FOLLOWED",
+     "answerSource": "key",
+     "explanation": "Porta with keyword SILENT. Use the crib CXVRJVD = REMINDS to recover the key letters at those positions, then extend the repeating key."
+    },
+    {
+     "id": "q2",
+     "num": "2",
+     "type": "cipher",
+     "prompt": "A phrase has been encoded using the Complete Columnar cipher. The quote has BRIDGE somewhere in it.",
+     "points": 210,
+     "topic": "h",
+     "ciphertext": "DACAV HADAR SINEN SRNML AJNIG IIDYE ATSTL NEGOW NHTTI TSEIN YUOTI DDSOR ITAKI EBAMU",
+     "answer": "AND I SAY THAT I JUST CANNOT TAKE IT LIVING IN THE SIDES ABRIDGED AND SO I AM MY OWN RULER",
+     "answerSource": "key",
+     "explanation": "Complete columnar with 7 columns (70 letters = 7 columns of 10). Cut the ciphertext into 10-letter columns and arrange them so BRIDGE reads across."
+    },
+    {
+     "id": "q3",
+     "num": "3",
+     "type": "cipher",
+     "prompt": "Solve this Aristocrat. You are told that the cipher contains PATH.",
+     "points": 221,
+     "topic": "a",
+     "ciphertext": "BSG NEBS MGETP XKC BK BHK FSKZFGP: E JEYTGI KY E WZGMT. TKI'B BGMM UG HSZFS KIG XKC BSZIQ ZP DGBBGY.",
+     "answer": "THE PATH LEADS YOU TO TWO CHOICES: A GARDEN OR A FIELD. DON'T TELL ME WHICH ONE YOU THINK IS BETTER.",
+     "answerSource": "key",
+     "explanation": "Aristocrat. NEBS = PATH (and BSG = THE), which gives T, H, A and P; E alone is the word A."
+    },
+    {
+     "id": "q4",
+     "num": "4",
+     "type": "cipher",
+     "prompt": "Solve this cryptarithm (subtraction). What do the values 1304 7389 25396 decode to?",
+     "points": 204,
+     "topic": "i",
+     "ciphertext": "BRIDGE - SWEET = TEXT\n\nDecode: 1304 7389 25396",
+     "answer": "BIRD WIGS EXIST",
+     "answerSource": "key",
+     "explanation": "103482 - 97226 = 6256, so B=1, R=0, I=3, D=4, G=8, E=2, S=9, W=7, T=6, X=5. Start with B=1 and S=9 (a 6-digit minus 5-digit giving 4 digits).",
+     "freeErrors": 0
+    },
+    {
+     "id": "q5",
+     "num": "5",
+     "type": "cipher",
+     "prompt": "Decode this Aristocrat. It uses a K1 alphabet.",
+     "points": 240,
+     "topic": "a",
+     "ciphertext": "APHUPFTSKJ ACHCBGKZ SMBGFFGHIFX NTDQ CHJ ZQCBO CS SMK RTGAOKZS ZGIMS LPB C VCX PTS PL CH THAPDLPBSCEFK ABGZGZ.",
+     "answer": "CONVOLUTED CANARIES THRILLINGLY JUMP AND SPARK AT THE QUICKEST SIGHT FOR A WAY OUT OF AN UNCOMFORTABLE CRISIS.",
+     "answerSource": "key",
+     "explanation": "K1 Aristocrat; the plaintext alphabet is keyed with SCRAMBLING. C alone is A, SMK is THE."
+    },
+    {
+     "id": "q7",
+     "num": "7",
+     "type": "cipher",
+     "prompt": "Decode this Aristocrat.",
+     "points": 298,
+     "topic": "a",
+     "ciphertext": "UBEXA KBE TMTH SNRFSPT KBEH CTRZJTH SNSCRCSPF R VTHBZSBED ITRH VHBN R DJBHC DCBHK HTRXXK UTXX?",
+     "answer": "WOULD YOU EVER IMAGINE YOUR TEACHER IMITATING A FEROCIOUS BEAR FROM A SHORT STORY REALLY WELL?",
+     "answerSource": "key",
+     "explanation": "Aristocrat. R alone is A, KBE/KBEH = YOU/YOUR, and the doubled letters in HTRXXK UTXX suggest REALLY WELL."
+    },
+    {
+     "id": "q8",
+     "num": "8",
+     "type": "cipher",
+     "prompt": "Decode this Checkerboard cipher. The 32nd through 37th cipher units (AL OL AE OO BL AB) decode to OFTHIS.",
+     "points": 752,
+     "topic": "g",
+     "ciphertext": "AB OO BL VB VB\nOB BE BL VE BW\nBL AE AB OW BL\nBW OO AE BL AB\nOB OB AE OO OB\nEE OE EO AL VW\nAE AL OL AE OO\nBL AB BO OE BE\nAW VE OB AB AB\nBW OW AL EE BL\nVE BW BL VE VB\nEO OL OE AO OB",
+     "answer": "SHIMMERING ITS LIGHT I SEE THE WAY OUT OF THIS DARKNESS GLOWING IN MY FACE",
+     "answerSource": "key",
+     "explanation": "Checkerboard (row/column keywords and Polybius key unknown). Use the crib OFTHIS to fill part of the 5x5 square, then grow it from likely words such as THE and SHIMMERING."
+    },
+    {
+     "id": "q9",
+     "num": "9",
+     "type": "cipher",
+     "prompt": "Decode this Patristocrat. It uses a K1 alphabet. You are told that the cipher contains TRACT.",
+     "points": 654,
+     "topic": "a",
+     "ciphertext": "VQCCM ALPPM PQAQR PNEQS NLANM NJPFS SLPPM PQAQR PNEQS NLANM NJCQM AMPQA QRPNE QSNLA NMNJN LQEPQ ELQEL MUMSQ NMBA",
+     "answer": "HAPPINESS IS AN ABSTRACT ENTITY. SUCCESS IS AN ABSTRACT ENTITY. PAIN IS AN ABSTRACT ENTITY. TEARS ARE A REIFICATION.",
+     "answerSource": "key",
+     "explanation": "K1 Patristocrat. The block QAQRPNEQSNLANMNJ appears three times: it is AN ABSTRACT ENTITY, which the TRACT crib (NEQSN = TRACT) confirms."
+    },
+    {
+     "id": "q10",
+     "num": "10",
+     "type": "cipher",
+     "prompt": "Decode this Checkerboard cipher. The Polybius key is FRAGMENTS.",
+     "points": 193,
+     "topic": "g",
+     "ciphertext": "EL PI WI EI WL\nWI WE WL EI EL\nPL PI PR EI WE\nSI WL SN EL EN\nWN EN WL EN PI\nSR WL EL PI SR\nEE WI SE SL PI\nPI WN WR SN PL\nPL SE SN SR WL\nEE WI WN EE SR\nWL SL PI SI WE\nPI SR WL WE EN\nPI TI WL SI WE",
+     "answer": "CONDENSED CLOUDS REACH THE HOMECOMING FOOTBALL GAME IN TIME FOR SOME SHOWERS",
+     "answerSource": "key",
+     "explanation": "Checkerboard: build the 5x5 square from FRAGMENTS; the row keyword uses letters E, P, S, T, W and the column keyword I, E, L, N, R (find their order from common words)."
+    },
+    {
+     "id": "q11",
+     "num": "11",
+     "type": "cipher",
+     "prompt": "Decode this Spanish Xenocrypt. It uses a K2 alphabet.",
+     "points": 453,
+     "topic": "b",
+     "ciphertext": "EUF PNSNRNOEI JUOZJ JR XWJSF BB C EU WPW C EU FSWZ JP YEJ FSGWP ONJUJU JR OJSF IJR FSWZ.",
+     "answer": "UNA SIMILITUD ENTRE EL POEMA XX Y UN OSO Y UN AMOR ES QUE AMBOS TIENEN EL TEMA DEL AMOR.",
+     "answerSource": "key",
+     "explanation": "K2 Spanish Xenocrypt. C alone is Y; JR is EL; EUF / EU are UNA / UN."
+    },
+    {
+     "id": "q12",
+     "num": "12",
+     "type": "cipher",
+     "prompt": "Decode this Checkerboard cipher. The Polybius key is DIPLOMACY.",
+     "points": 230,
+     "topic": "g",
+     "ciphertext": "OE HE HY RR CE\nHR RK OK HE EE\nOP EE HE RR HK\nCE RP OR RY OP\nEK RY EP RR OP\nRK CY HP OP ER\nOK CE HR OK CE\nCP CE RK CK CE\nOY OP",
+     "answer": "FABRICS HAVE VARYING TEXTURE, SOME WHICH I DISLIKE",
+     "answerSource": "key",
+     "explanation": "Checkerboard: build the 5x5 square from DIPLOMACY; the row keyword letters are C, E, H, O, R and the column keyword letters E, K, P, R, Y."
+    },
+    {
+     "id": "q13",
+     "num": "13",
+     "type": "cipher",
+     "prompt": "Decode this Spanish Xenocrypt. It uses a K1 alphabet.",
+     "points": 575,
+     "topic": "b",
+     "ciphertext": "WRÑQ RAVOC PXQBFE TQITQ GOQ HQÑXSX OC ÑEBSE ÑEBFAQPE QC OC CXJQA PHQXCPR QC FHEYQÑP IQZRX.",
+     "answer": "HACE ALGUN TIEMPO DESDE QUE RECIBI UN COMBO COMPLETO EN UN NIVEL TREINTA EN PROJECT SEKAI.",
+     "answerSource": "key",
+     "explanation": "K1 Spanish Xenocrypt. Q is E (most common); GOQ = QUE and OC = UN are good starting words."
+    },
+    {
+     "id": "q14",
+     "num": "14",
+     "type": "cipher",
+     "prompt": "Decode this Nihilist Substitution cipher. Keyword: ISEULT. Polybius key: PHRASEMAKER.",
+     "points": 217,
+     "topic": "f",
+     "ciphertext": "78 28 42 66 50\n59 86 29 75 79\n76 77 68 56 34\n57 89 88 46 37\n55 70 77 59 59\n49 56 80 49 88\n68 57 62 60 69\n89 56 26 63 90\n79 58 75 46 36\n70 49 57 55 37\n42",
+     "answer": "TREES SWAYING IN RHYTHMIC OSCILLATIONS JUMP OUT AND SCARE ME",
+     "answerSource": "key",
+     "explanation": "Nihilist: build the Polybius square from PHRASEMAKER, subtract the square value of the repeating keyword ISEULT from each number, and read the remaining coordinates."
+    },
+    {
+     "id": "q15",
+     "num": "15",
+     "type": "cipher",
+     "prompt": "Decode this Aristocrat. It uses a K2 alphabet.",
+     "points": 374,
+     "topic": "a",
+     "ciphertext": "WUKWGRAA DTUNIXPL NRPPKT UN WHADH QAO UIN RUIKT GKKPHI UH GLLUIUAH IA AHXC TGEUHS IDA KAHNAHGHI NAZHLN.",
+     "answer": "KICKAPOO WHISTLED SPEECH IS KNOWN FOR ITS PITCH ACCENT IN ADDITION TO ONLY HAVING TWO CONSONANT SOUNDS.",
+     "answerSource": "key",
+     "explanation": "K2 Aristocrat (the keyword HARMONIZED shows up in the cipher alphabet). Short words UN, IA, UIN suggest IS, TO, ITS."
+    },
+    {
+     "id": "q16",
+     "num": "16",
+     "type": "cipher",
+     "prompt": "Solve this cryptarithm (addition). What do the values 2361 8457904 decode to?",
+     "points": 247,
+     "topic": "i",
+     "ciphertext": "BIRTH + BEAR + BEAR = DEPORT\n\nDecode: 2361 8457904",
+     "answer": "PAID BROTHER",
+     "answerSource": "key",
+     "explanation": "86479 + 8034 + 8034 = 102547: D=1 (the carry into the 6th digit), E=0, then work column by column. A=3, B=8, H=9, I=6, O=5, P=2, R=4, T=7.",
+     "freeErrors": 0
+    },
+    {
+     "id": "q17",
+     "num": "17",
+     "type": "cipher",
+     "prompt": "This Aristocrat uses a K1 alphabet. Solve it and give the K1 keyword that was used to encode it (only the keyword is graded).",
+     "points": 364,
+     "topic": "a",
+     "ciphertext": "YKB YZABZSZE KBPB WX YM BXYZFDWXK Z YWVB IPZVB WC SKWGK YKB NZXY NBPIBGY WX PBXBPRBH.",
+     "answer": "MISTAKENLY",
+     "answerSource": "key",
+     "explanation": "The plaintext is THE TAKEAWAY HERE IS TO ESTABLISH A TIME FRAME IN WHICH THE PAST PERFECT IS RESERVED. Writing the plaintext letters under the cipher alphabet A-Z shows the K1 keyword MISTAKENLY.",
+     "freeErrors": 0
+    },
+    {
+     "id": "q18",
+     "num": "18",
+     "type": "cipher",
+     "prompt": "Decode this Nihilist Substitution cipher. Keyword: PAGES. Polybius key: CLIPBOARD.",
+     "points": 223,
+     "topic": "f",
+     "ciphertext": "58 74 53 49 88\n26 34 47 46 66\n27 63 64 47 67\n27 47 43 69 56\n65 47 75 56 55\n36 66 76 50 84\n27 63 64 50 65\n25 55 53 69 76\n39 45 53 70 87",
+     "answer": "TWO DULL BORING ADJECTIVES FLATTENING EACH OTHER OUT",
+     "answerSource": "key",
+     "explanation": "Nihilist: Polybius square from CLIPBOARD; subtract the square value of the repeating keyword PAGES from each number."
+    },
+    {
+     "id": "q19",
+     "num": "19",
+     "type": "cipher",
+     "prompt": "This Aristocrat uses a K3 alphabet. Solve it and give the K3 keyword that was used to encode it (only the keyword is graded).",
+     "points": 415,
+     "topic": "a",
+     "ciphertext": "PWJ ENGL PWNP INQQJU MOJE PWJ QRWMMD GL AWGRW QPBUJLPQ DMLVJU HME HEJJUMZ ANQ PENIIJU GLPM UJQPEBRPGML.",
+     "answer": "LIFEBOATS",
+     "answerSource": "key",
+     "explanation": "The plaintext is THE RAIN THAT PASSED OVER THE SCHOOL IN WHICH STUDENTS LONGED FOR FREEDOM WAS TRAPPED INTO DESTRUCTION. In a K3 both alphabets use the same keyed alphabet (shifted); lining up the letters gives LIFEBOATS.",
+     "freeErrors": 0
+    },
+    {
+     "id": "q20",
+     "num": "20",
+     "type": "cipher",
+     "prompt": "Decode this Baconian cipher. Hint: the symbols for the A text can be sorted from the symbols of the B text based on a certain property.",
+     "points": 415,
+     "topic": "c",
+     "ciphertext": "kqhxfghxkfhqfgkqhkkgxkqxgfkqkhxgkqfgkqgkkhgqgqkqhf",
+     "answer": "HOW ITS SAID",
+     "answerSource": "key",
+     "explanation": "Baconian, 50 symbols = 10 letters. g, k and q stand for A and f, h and x stand for B (AABBB = H, ABBAB = O, ...). Group in fives and decode."
+    },
+    {
+     "id": "q21",
+     "num": "21",
+     "type": "cipher",
+     "prompt": "Decode this Patristocrat. It uses a K2 alphabet. You are told that the cipher contains RUGGED.",
+     "points": 609,
+     "topic": "a",
+     "ciphertext": "YURQS UCQIR YEDQV IDTQB YQLIN QFHQO NQPIE ZQNUZ QIVGS SQPLZ QVUOL BUBPU CUPGL YUINU OHQEH YQOLB BENIQ QZNEP ENTLN UBLZQ VUOL",
+     "answer": "LIFE GIVES FLOWERS WHEN LEAST EXPECTED SOMETIMES. RUGGED AMERICAN INDIVIDUALISTIC PEOPLE CANNOT SEEM TO DO THAT IN AMERICA.",
+     "answerSource": "key",
+     "explanation": "K2 Patristocrat (keyword BEHAVING). Find the doubled-letter pattern for RUGGED (VGSSQP), then E (Q) and the repeated AMERICA."
+    },
+    {
+     "id": "q22",
+     "num": "22",
+     "type": "cipher",
+     "prompt": "Decode this Nihilist Substitution cipher. The keyword is 5 letters long. The 30th through 41st cipher units (98 83 95 46 35 86 86 85 35 46 80 74) decode to NDTHECHILLYB.",
+     "points": 679,
+     "topic": "f",
+     "ciphertext": "102 79 24 36 106\n73 56 23 47 76\n64 58 32 35 67\n92 99 52 65 89\n94 85 45 57 106\n65 86 36 44 98\n83 95 46 35 86\n86 85 35 46 80\n74 56 24 35 110\n64",
+     "answer": "THE STARRY MESMERIZING NIGHT SKY AND THE CHILLY BREEZE",
+     "answerSource": "key",
+     "explanation": "Nihilist with unknown keys. Split numbers into 5 columns (keyword length 5); the crib tells you which numbers stand for the same letter in each column, which pins down the key digits and the Polybius square."
+    },
+    {
+     "id": "q23",
+     "num": "23",
+     "type": "cipher",
+     "prompt": "Decode this Porta cipher. Keyword: VIDEO.",
+     "points": 235,
+     "topic": "e",
+     "ciphertext": "ELBMKJDMXMSVE VUJYSCYN ZM P VXBYTM EWFTG VVTE ADJAEPZVR UHH FOLXOASCL",
+     "answer": "OPPORTUNITIES GATHERED IN A BASKET OFTEN LEFT UNNOTICED FOR WANDERERS",
+     "answerSource": "key",
+     "explanation": "Porta with keyword VIDEO repeated under the letters (word spaces kept). Each key letter pair (UV, IJ, CD, EF, OP) selects a row of the Porta table."
+    },
+    {
+     "id": "q24",
+     "num": "24",
+     "type": "cipher",
+     "prompt": "Decode this Baconian cipher (each letter of the words below is an A or a B). You are told that the deciphered text starts with WHAT.",
+     "points": 326,
+     "topic": "c",
+     "ciphertext": "EDGAR STONE BARRY NICER IS NEW CARRY USING IT WAS MIGHT JUMBO ELBOW CYCLE IT WAS LANDS I HEAR IT TOO COUCH CHALK IN WAY CRUEL CLASS TO LET JULES MAKES STEEP DELAY PLACE OCCUR DEBTS IN THE AREAS",
+     "answer": "WHAT HAVE YOU BEEN DOING ALL THIS TIME",
+     "answerSource": "key",
+     "explanation": "Baconian with word disguise. WHAT = BABAA AABBB AAAAA BAABA tells you which letters are A (A, B, C, D, I, J, K, L, R, S, T, Y) and which are B (E, G, H, M, N, O, P, U, W); ignore spaces and decode in groups of 5."
+    },
+    {
+     "id": "q26",
+     "num": "26",
+     "type": "cipher",
+     "prompt": "Decode this Aristocrat.",
+     "points": 306,
+     "topic": "a",
+     "ciphertext": "NDG OHRIF EBTQW KTY MHPXGL UIBTZZ NDG KRGVL UWL RWNT NDG HWFWTQW. WTN PHID VUC UDGUL.",
+     "answer": "THE QUICK BROWN FOX JUMPED ACROSS THE FIELD AND INTO THE UNKNOWN. NOT MUCH LAY AHEAD.",
+     "answerSource": "key",
+     "explanation": "Aristocrat. NDG appears three times (THE); NDG OHRIF EBTQW KTY suggests the famous THE QUICK BROWN FOX."
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,1656 @@
+{
+ "id": "rsoi26",
+ "title": "Rickards Invitational 2025",
+ "tournament": "Rickards (RSOI) Invitational, Florida State",
+ "year": 2025,
+ "division": "C",
+ "timeLimit": 50,
+ "officialKey": true,
+ "notes": "Written by Eric Liu (WMHS); answers come from the official Scilympiad key, whose free-response answers are brief, so the model answers here are expanded. Four key answers were corrected (Q27, Q28, Q69, Q73). Some select-all questions are opinion-heavy; read the explanations.",
+ "skipped": [],
+ "sections": [
+  {
+   "title": "Regulation, replication and chromatin",
+   "questions": [
+    {
+     "id": "q1",
+     "num": "1",
+     "type": "multi",
+     "points": 3,
+     "topic": "e",
+     "answerSource": "key",
+     "prompt": "Iron is a very important trace element in your body, notably used in the production of hemoglobin. However, it must be regulated closely to prevent conditions like hemochromatosis from occurring. Imagine a system where intestinal cells have a genetic regulatory system that codes for ferritin and transferrin. Transferrin transports iron to cells in the body and ferritin sequesters iron and eventually gets lost in the intestine. Assume all mRNAs for these proteins have the iron regulatory sequence (IRE), which is bound by the iron response protein (IRP). This protein is deactivated by binding of iron. Use your discretion for regulatory mechanisms. Select all of the following that would make evolutionary sense (or just select what is true).",
+     "choices": [
+      "The transferrin IRE is located on the 5′ end of the transcript, allowing low iron to promote transcription.",
+      "In an IRE knockout strain in high iron conditions, transferrin would be mostly produced.",
+      "In an IRE knockout strain in low iron conditions, ferritin would be mostly produced.",
+      "In an IRE knockout and a hyperactive IRP in low iron conditions, transferrin would be mostly produced.",
+      "In a strain of mice with a hypomorph IRE, they would have a higher risk of hemochromatosis."
+     ],
+     "answers": [
+      2,
+      4
+     ],
+     "explanation": "IREs act on translation or mRNA stability, not transcription, and an IRE at the 5′ end blocks translation when IRP binds, so A is wrong. With no IRE, IRP cannot repress ferritin translation (5′ IRE) or stabilize transferrin-type mRNA (3′ IRE), so ferritin dominates regardless of iron (C true; B and D false, since IRP has nothing to bind). The key also counts E: a weak IRE breaks the iron feedback loop, which the writer links to iron overload."
+    },
+    {
+     "id": "q2",
+     "num": "2",
+     "type": "multi",
+     "points": 3,
+     "topic": "d",
+     "answerSource": "key",
+     "prompt": "DNA replication and transcription in eukaryotes and prokaryotes have some major differences. Select all of the following that are true.",
+     "choices": [
+      "In prokaryotes, the primosome produces a primer made out of RNA and DNA, unlike the eukaryotic primosome which only makes a primer out of RNA.",
+      "DNA ligase in prokaryotes is powered by ATP, while in eukaryotes and archaea, it is powered by NADPH.",
+      "To remove Okazaki fragments, eukaryotes use DNA polymerase epsilon on the lagging strand to push off the primers and cut it with flap endonuclease.",
+      "To remove Okazaki fragments, prokaryotes use DNA polymerase I to cut in the 3′ to 5′ direction and remove the Okazaki fragment, then replicating over the gap in DNA.",
+      "RNA polymerase in prokaryotes and eukaryotes both use the beta subunits for catalytic activity, while the other subunits are for other functions."
+     ],
+     "answers": [
+      4
+     ],
+     "explanation": "A is backwards: bacterial primase makes all-RNA primers, while eukaryotic pol α-primase makes RNA-DNA primers. B is wrong: bacterial ligase uses NAD⁺ and eukaryotic ligase uses ATP. C is wrong: pol δ (not ε) does strand displacement on the lagging strand. D is wrong: pol I removes primers with its 5′→3′ exonuclease. The β/β′ subunits (and their eukaryotic homologs) form the catalytic center."
+    },
+    {
+     "id": "q3",
+     "num": "3",
+     "type": "multi",
+     "points": 3,
+     "topic": "c",
+     "answerSource": "key",
+     "prompt": "Nothing in biology makes sense except in the light of evolution. Everything (most stuff), from plasmalogens in heart tissue that sustain it under heavy oxidative stress to the fine structure of a neuron, has been shaped through evolution. Plasmids will also make sense in the light of evolution. Select all of the following that are true.",
+     "choices": [
+      "F factors promote their own genes by containing genes that allow for their own replication and transmission into other bacteria, allowing their genes to be passed on through generations.",
+      "Col plasmids kill all other bacteria around them including other Col plasmid containing bacteria to make sure their host is able to proliferate and survive.",
+      "Virulence plasmids turn their host pathogenic so they can outcompete and spread themselves.",
+      "R plasmids provide antibiotic resistance to their bacterial host so they can become pathogenic and kill their host organism.",
+      "Transposons are similar to plasmids in which they both may provide some benefit to their host, but as a side effect of making it so they are not selected against."
+     ],
+     "answers": [
+      0,
+      2,
+      4
+     ],
+     "explanation": "F factors carry tra genes for their own conjugative transfer, virulence plasmids help their hosts (and so themselves) spread, and transposons/plasmids can carry beneficial genes that keep them from being selected against. Col plasmids also carry an immunity gene, so they do not kill bacteria carrying the same Col plasmid (B false). R plasmids give resistance so the host survives antibiotics, not to make it pathogenic (D false)."
+    },
+    {
+     "id": "q4",
+     "num": "4",
+     "type": "multi",
+     "points": 3,
+     "topic": "d",
+     "answerSource": "key",
+     "prompt": "At the oriC of a bacterial chromosome, there are three important sequences: the 5 DnaA boxes, GATC methylation sites, and the AT rich region. Select all of the statements that are true.",
+     "choices": [
+      "The DnaA boxes need to bind to GTP bound DnaA proteins.",
+      "The GATC methylation sites are required to be unmethylated for replication to occur to prevent excessive replication.",
+      "In a mutant bacteria which has the AT rich region deviate from the consensus region, the time it takes for it to replicate decreases due to decreased attractions.",
+      "Because S adenosyl methyltransferase has an electrophilic methyl group due to a positive sulfur, cytosine requires activation by DNA methyltransferase to act as a nucleophile.",
+      "DnaA recruits a helicase to assist with unwinding the DNA strands."
+     ],
+     "answers": [
+      3,
+      4
+     ],
+     "explanation": "DnaA binds ATP, not GTP (A false). Newly replicated, hemimethylated GATC sites are sequestered by SeqA to block re-initiation; full methylation is needed to fire, so B is false. Moving the AT-rich region away from consensus makes unwinding harder and slows initiation (C false). SAM's methyl is electrophilic (positively charged sulfur) and the methyltransferase activates cytosine by covalent attack at C6, and DnaA loads DnaB helicase (with DnaC)."
+    },
+    {
+     "id": "q5",
+     "num": "5",
+     "type": "multi",
+     "points": 3,
+     "topic": "e",
+     "answerSource": "key",
+     "prompt": "The lactose operon is really funny. Zen Keng thinks he knows the lactose operon. Select all of the statements that are true.",
+     "choices": [
+      "When glucose metabolizing enzymes are shut down in a bacteria, the lactose operon will be active when exposed to lactose.",
+      "If an adenylyl cyclase inhibitor is added to a bacterial medium, the lactose operon will transcribe with low affinity.",
+      "If a merozygote lacI+/- strain with lacY- and lacI- on the main chromosome had their genetic material combined with a strain with lacP-, the lactose operon will be active.",
+      "The affinity for the repressor to the operator site is higher in low glucose concentrations than high glucose concentrations.",
+      "The repressor binds to all three operator sites, and removal of any will decrease the effect of inhibition."
+     ],
+     "answers": [
+      2,
+      3
+     ],
+     "explanation": "Not in the 2027 rules. The key accepts C (functional copies of each element are present across the combined genomes, so the operon can be expressed) and D. A is false because shutting down glucose metabolism does not by itself lower glucose or raise cAMP, and B is false because without adenylyl cyclase there is no cAMP and CAP cannot activate transcription."
+    },
+    {
+     "id": "q6",
+     "num": "6",
+     "type": "multi",
+     "points": 2,
+     "topic": "d",
+     "answerSource": "key",
+     "prompt": "Tautomerization is pretty bad. Select all of the following that are true.",
+     "choices": [
+      "Tautomerization involves the shifting of a double bond and a methyl group.",
+      "One favorable tautomerization is a keto to enol group, forming a stable enol.",
+      "Tautomeric base pairing rules are AG and TC.",
+      "Tautomerization must happen during replication to cause mutations."
+     ],
+     "answers": [
+      3
+     ],
+     "explanation": "Tautomerization shifts a hydrogen (proton) and a double bond, not a methyl group (A false). The keto and amino forms are the stable ones; enol and imino forms are rare (B false). Rare tautomers pair A–C and G–T (C false). A tautomer only causes a mutation if it exists while the base is being copied, so it is fixed in the next round of replication."
+    },
+    {
+     "id": "q7",
+     "num": "7",
+     "type": "free",
+     "points": 1,
+     "topic": "e",
+     "answerSource": "key",
+     "prompt": "What is the structure of a zinc finger motif?",
+     "rubric": [
+      {
+       "text": "Two (or three) antiparallel β-strands (β-sheet) plus an α-helix, held together by a zinc ion coordinated by Cys/His residues",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "A small ββα fold: two antiparallel β-strands and an α-helix, stabilized by a Zn²⁺ ion coordinated by cysteines and histidines (e.g. Cys₂His₂).",
+     "explanation": "The zinc ion holds the small domain together; the α-helix is the part that reads DNA."
+    },
+    {
+     "id": "q8",
+     "num": "8",
+     "type": "short",
+     "points": 1,
+     "topic": "e",
+     "answerSource": "key",
+     "prompt": "What part of a DNA helix does the zinc finger motif recognize?",
+     "accept": [
+      "major groove",
+      "the major groove",
+      "bases in the major groove"
+     ],
+     "explanation": "The zinc finger's α-helix inserts into the major groove, where base edges can be read (about 3 bp per finger)."
+    },
+    {
+     "id": "q9",
+     "num": "9",
+     "type": "short",
+     "points": 1,
+     "topic": "e",
+     "answerSource": "key",
+     "prompt": "What is the main role of leucine zippers in protein interactions?",
+     "accept": [
+      "dimerization",
+      "dimerize",
+      "forming dimers",
+      "protein dimerization",
+      "allow two proteins to dimerize"
+     ],
+     "explanation": "Leucine zippers are coiled-coil helices with leucines every seventh residue that let two transcription factors (e.g. Fos/Jun) dimerize."
+    },
+    {
+     "id": "q10",
+     "num": "10",
+     "type": "free",
+     "points": 2,
+     "topic": "e",
+     "answerSource": "key",
+     "prompt": "How does cAMP cause change in gene regulation? Be specific about protein-protein interactions and the normal state vs the activated state.",
+     "rubric": [
+      {
+       "text": "cAMP activates PKA, which phosphorylates CREB (cAMP response element binding protein) bound to CRE sequences",
+       "pts": 1
+      },
+      {
+       "text": "CREB is bound to DNA in both states, but only phosphorylated CREB recruits CBP (CREB-binding protein/p300), which activates RNA polymerase/transcription",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "cAMP binds the regulatory subunits of protein kinase A, freeing the catalytic subunits, which enter the nucleus and phosphorylate CREB. CREB sits on cAMP response elements (CRE) even in the normal state but is inactive. Once phosphorylated, CREB binds the coactivator CBP/p300, which acetylates histones and contacts the transcription machinery, activating RNA polymerase II.",
+     "explanation": "The switch is a phosphorylation that changes CREB's protein partners, not its DNA binding."
+    },
+    {
+     "id": "q11",
+     "num": "11",
+     "type": "multi",
+     "points": 2,
+     "topic": "e",
+     "answerSource": "key",
+     "prompt": "Histones are pretty cool. Select all of the following that are true.",
+     "choices": [
+      "H1.0 is a histone involved in histone compaction and gene repression.",
+      "H2A.Z and H3 are the core histones found near transcriptional start sites.",
+      "spH2B is the core histone in sperm cell DNA.",
+      "macroH2A is found in X chromosomes.",
+      "H3.3 is involved in gene repression."
+     ],
+     "answers": [
+      0
+     ],
+     "explanation": "Linker histone H1.0 compacts chromatin and represses genes. The variants near transcription start sites are H2A.Z and H3.3 (not canonical H3), and H3.3 marks active genes. Sperm DNA is mostly packed by protamines. macroH2A is enriched on the inactive X, so D is arguable, but the key counts only A."
+    },
+    {
+     "id": "q12",
+     "num": "12",
+     "type": "free",
+     "points": 2,
+     "topic": "e",
+     "answerSource": "key",
+     "prompt": "Describe how CpG methylation decreases transcription.",
+     "rubric": [
+      {
+       "text": "Methylated CpGs are bound by methyl-CpG-binding proteins (e.g. MeCP2, MBD proteins)",
+       "pts": 1
+      },
+      {
+       "text": "These recruit repressors/histone deacetylases that condense chromatin (or methylation directly blocks transcription factor binding), preventing transcription",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Methylation of cytosines in CpG islands near promoters attracts methyl-CpG-binding proteins (MeCP2, MBDs), which recruit histone deacetylases and other corepressors that compact chromatin. Methyl groups can also directly block transcription factors from binding their sites.",
+     "explanation": "CpG methylation silences genes mainly by recruiting repressive complexes."
+    },
+    {
+     "id": "q13",
+     "num": "13",
+     "type": "free",
+     "points": 2,
+     "topic": "e",
+     "answerSource": "key",
+     "prompt": "Oh no! You accidentally knock out the CAF1 protein in a mouse. Ignoring all the questions that raises, including how, why, and why isn't this mouse dead, explain how this is detrimental to the mouse for gene expression.",
+     "rubric": [
+      {
+       "text": "CAF-1 (chromatin assembly factor 1) deposits histones H3/H4 onto newly replicated DNA; without it nucleosomes are not reassembled",
+       "pts": 1
+      },
+      {
+       "text": "Exposed DNA allows transcription to start at random/cryptic sites and loss of silenced chromatin, giving bad transcripts and misregulated genes",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "CAF-1 loads H3/H4 onto DNA behind the replication fork (via PCNA). Without it, newly replicated DNA is not properly packaged into nucleosomes, so chromatin states and epigenetic silencing are lost and RNA polymerase can start transcription from cryptic, random sites, producing aberrant transcripts.",
+     "explanation": "Nucleosomes normally hide cryptic promoters and carry epigenetic marks; losing histone deposition disrupts both."
+    },
+    {
+     "id": "q14",
+     "num": "14",
+     "type": "free",
+     "points": 5,
+     "topic": "d",
+     "answerSource": "key",
+     "prompt": "DNA pol III has a couple subunits. List the functions of the following subunits: alpha, epsilon, theta, beta, gamma.",
+     "rubric": [
+      {
+       "text": "α: polymerase activity (5′→3′ DNA synthesis)",
+       "pts": 1
+      },
+      {
+       "text": "ε: 3′→5′ exonuclease proofreading",
+       "pts": 1
+      },
+      {
+       "text": "θ: stimulates/stabilizes ε proofreading",
+       "pts": 1
+      },
+      {
+       "text": "β: sliding clamp (processivity)",
+       "pts": 1
+      },
+      {
+       "text": "γ: part of the clamp loader (loads β onto DNA)",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "α synthesizes DNA (polymerase); ε is the 3′→5′ proofreading exonuclease; θ stimulates ε's proofreading; β forms the sliding clamp that keeps the polymerase on DNA; γ is part of the clamp loader (γ complex) that loads β onto primed DNA.",
+     "explanation": "The key says α 'does transcription', meaning DNA synthesis; α, ε and θ form the core polymerase."
+    },
+    {
+     "id": "q15",
+     "num": "15",
+     "type": "short",
+     "points": 1,
+     "topic": "d",
+     "answerSource": "key",
+     "prompt": "You observe a mouse with increased DNA catenanes and you wonder why this is occurring. You find out that Zeng Ken knocked out a random gene in the mouse. What did this gene code?",
+     "accept": [
+      "topoisomerase",
+      "topoisomerase II",
+      "topo II",
+      "type II topoisomerase",
+      "topoisomerase IIA"
+     ],
+     "explanation": "Catenanes (interlinked DNA circles or sister chromatids) are separated by type II topoisomerases, which pass one double strand through another."
+    },
+    {
+     "id": "q16",
+     "num": "16",
+     "type": "free",
+     "points": 2,
+     "topic": "d",
+     "answerSource": "key",
+     "prompt": "What determines the origin of replication in animals (generally) and what determines the origin of replication in bacteria?",
+     "rubric": [
+      {
+       "text": "Animals: chromatin context (histone modifications/nucleosome positioning, open chromatin), not a defined DNA sequence",
+       "pts": 1
+      },
+      {
+       "text": "Bacteria: a specific DNA sequence (oriC with DnaA boxes and an AT-rich region)",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "In animals, origins are not defined by a consensus sequence; ORC binding is determined by chromatin features such as histone modifications and nucleosome-free regions. In bacteria, the origin is a specific DNA sequence, oriC, recognized by DnaA.",
+     "explanation": "The key's answer is 'histones; sequences'."
+    },
+    {
+     "id": "q17",
+     "num": "17",
+     "type": "free",
+     "points": 3,
+     "topic": "d",
+     "answerSource": "key",
+     "prompt": "What does the origin recognition complex do?",
+     "rubric": [
+      {
+       "text": "ORC binds replication origins",
+       "pts": 1
+      },
+      {
+       "text": "Recruits Cdc6 and Cdt1",
+       "pts": 1
+      },
+      {
+       "text": "Which load the MCM helicase, forming the pre-replication complex (origin licensing)",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "ORC is a six-subunit complex that binds origins of replication and acts as a platform for the pre-replication complex: it recruits Cdc6 and Cdt1, which load the MCM2-7 helicase onto DNA in G1, licensing the origin to fire in S phase.",
+     "explanation": "ORC is the eukaryotic counterpart of DnaA: it marks where replication can begin."
+    }
+   ]
+  },
+  {
+   "title": "Codons",
+   "context": "Codons are pretty cool. The following IUPAC ambiguity codes might be useful for this section: N = any base (A, U, G, or C), Y = a pyrimidine, R = a purine. (The test printed 'U = a purine', a typo for R.) The figures show amino acid groups by codon pattern (molar volume vs. hydropathy index) and the genetic code drawn as a 3D cube (axes = 1st, 2nd and 3rd codon positions).",
+   "questions": [
+    {
+     "id": "q18",
+     "num": "18",
+     "type": "free",
+     "points": 2,
+     "topic": "e",
+     "answerSource": "key",
+     "prompt": "Why does mutation at the third codon position often result in changes that do not affect protein structure?",
+     "rubric": [
+      {
+       "text": "The code is redundant (degenerate): many amino acids have several codons differing only at the third base",
+       "pts": 1
+      },
+      {
+       "text": "Wobble pairing at the third position lets one tRNA read several codons, so many third-position changes are silent",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "The genetic code is degenerate: most amino acids are encoded by codons that differ only at the third position, and wobble base pairing lets the same tRNA read them. So many third-position mutations are silent, or swap to a very similar amino acid.",
+     "explanation": "Redundancy is concentrated at the third position."
+    },
+    {
+     "id": "q19",
+     "num": "19",
+     "type": "free",
+     "points": 2,
+     "topic": "e",
+     "answerSource": "key",
+     "prompt": "If a mutation changes a codon from NUN to NCN, will the protein remain functional as normal? Assume that the change occurs at the 2nd position only.",
+     "figures": [
+      {
+       "page": 6,
+       "imgs": [
+        "p6i1",
+        "p6i2"
+       ]
+      }
+     ],
+     "rubric": [
+      {
+       "text": "Probably not: NUN codons encode hydrophobic amino acids while NCN codons encode small, more hydrophilic ones",
+       "pts": 1
+      },
+      {
+       "text": "This hydropathy shift is large enough to likely disrupt protein folding/function",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Likely not. A U in the second position gives hydrophobic amino acids (Phe, Leu, Ile, Met, Val), while C in the second position gives small polar ones (Ser, Pro, Thr, Ala). On the figure, NUN and NCN are far apart on the hydropathy axis, so the change is likely to disrupt the protein.",
+     "explanation": "The second codon position largely determines hydrophobicity."
+    },
+    {
+     "id": "q20",
+     "num": "20",
+     "type": "free",
+     "points": 3,
+     "topic": "e",
+     "answerSource": "key",
+     "prompt": "Which codon position will cause the most “radical” changes when mutated? Justify your answer with data from the figures.",
+     "figures": [
+      {
+       "page": 6,
+       "imgs": [
+        "p6i1",
+        "p6i2"
+       ]
+      }
+     ],
+     "rubric": [
+      {
+       "text": "The 2nd position",
+       "pts": 1
+      },
+      {
+       "text": "Changing the 2nd base moves between groups with very different hydropathy (e.g. NUN hydrophobic vs NAN/NCN hydrophilic), as shown in the figure",
+       "pts": 1
+      },
+      {
+       "text": "The 1st and especially 3rd positions have more redundancy/similar amino acids",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "The second position. In the hydropathy figure, the groups defined by the second base (NUN, NCN, NAN, NGN) are spread widely, so a second-position change often turns a hydrophobic amino acid into a hydrophilic one. The cube shows the 1st and 3rd positions have more redundancy, with neighbors often coding the same or similar amino acids.",
+     "explanation": "The key gives 1 point for the answer and 1 each for the hydropathy and redundancy reasoning."
+    },
+    {
+     "id": "q21",
+     "num": "21",
+     "type": "free",
+     "points": 5,
+     "topic": "e",
+     "answerSource": "key",
+     "prompt": "Consider the following 2 amino acids: amino acid A is encoded by YUR/CUN and amino acid B is encoded by UCN/AGY. For each base position, determine the amino acid that is the most resistant to mutation (say equal if they're very similar/the same), and briefly justify your answer for each. Also, determine which amino acids A and B actually correspond to.",
+     "figures": [
+      {
+       "page": 6,
+       "imgs": [
+        "p6i1",
+        "p6i2"
+       ]
+      }
+     ],
+     "rubric": [
+      {
+       "text": "1st base: amino acid A",
+       "pts": 1
+      },
+      {
+       "text": "Justification: A tolerates C or U at the 1st position (CUN and UUR), while B's codon families (UCN vs AGY) differ in more than the 1st base",
+       "pts": 1
+      },
+      {
+       "text": "2nd base: amino acid A, because its codons always have U there while B switches between C and G (pyrimidine to purine)",
+       "pts": 1
+      },
+      {
+       "text": "3rd base: equal (or A), with justification that both have 4-fold degenerate families (CUN, UCN)",
+       "pts": 1
+      },
+      {
+       "text": "A = leucine and B = serine (both needed)",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "1st base: A is more resistant; CUN and UUR codons let C↔U changes at the first position keep leucine. 2nd base: A, since every A codon has U in the second position, while B's codons use C (UCN) or G (AGY). 3rd base: about equal, since CUN and UCN are each fully degenerate at the third position (A also accepted). A is leucine and B is serine.",
+     "explanation": "Leucine (UUR, CUN) and serine (UCN, AGY) are the two 6-codon amino acids, but leucine's codons are more tightly clustered."
+    },
+    {
+     "id": "q22",
+     "num": "22",
+     "type": "free",
+     "points": 3,
+     "topic": "e",
+     "answerSource": "key",
+     "prompt": "In terms of the graph with the hydropathy index, how might codons become biased in an organism that lives in very high temperatures? Explain.",
+     "figures": [
+      {
+       "page": 6,
+       "imgs": [
+        "p6i1"
+       ]
+      }
+     ],
+     "rubric": [
+      {
+       "text": "High temperature denatures/destabilizes proteins",
+       "pts": 1
+      },
+      {
+       "text": "So codons would be biased toward hydrophobic amino acids (NUN or NGN codons), which stabilize the protein core",
+       "pts": 2
+      }
+     ],
+     "modelAnswer": "High temperatures destabilize protein folding, so thermophiles favor amino acids that strengthen the hydrophobic core. Codon usage would shift toward NUN (and NGN) codons, which code for hydrophobic amino acids on the hydropathy plot.",
+     "explanation": "Stronger hydrophobic packing helps thermophile proteins resist heat."
+    },
+    {
+     "id": "q23",
+     "num": "23",
+     "type": "mc",
+     "points": 3,
+     "topic": "e",
+     "answerSource": "key",
+     "prompt": "Mutations at which codon positions can cause charge reversal of the amino acid encoded?",
+     "figures": [
+      {
+       "page": 6,
+       "imgs": [
+        "p6i2"
+       ]
+      }
+     ],
+     "choices": [
+      "1st",
+      "2nd",
+      "3rd",
+      "More than one of the above",
+      "None of the above"
+     ],
+     "answer": 0,
+     "explanation": "Negative Asp/Glu (GAN) and positive Lys (AAR) or His (CAY) differ only at the first position (e.g. GAA Glu → AAA Lys). No single 2nd- or 3rd-position change turns a negative amino acid into a positive one."
+    },
+    {
+     "id": "q24",
+     "num": "24",
+     "type": "numeric",
+     "points": 3,
+     "topic": "c",
+     "answerSource": "key",
+     "prompt": "Assume that as a certain species is evolving, a single nucleotide base substitution in a codon occurs with equal probability in each codon. If the average molar volume difference between adjacent codons is 15, and across the entire cube it is 50, calculate the fraction of mutations that are conservative. A conservative mutation will be defined as having a molar volume change of ≤ 20.",
+     "figures": [
+      {
+       "page": 6,
+       "imgs": [
+        "p6i2"
+       ]
+      }
+     ],
+     "value": 0.75,
+     "tol": 0.01,
+     "explanation": "The key's answer is 1 − (15/20) = 0.75. The question does not say what distribution is assumed, so take this as the writer's intended method."
+    },
+    {
+     "id": "q25",
+     "num": "25",
+     "type": "numeric",
+     "points": 3,
+     "topic": "c",
+     "answerSource": "key",
+     "prompt": "Using the same situation as before, how much does this code reduce mutation (effects) compared to one that is random? (Answer as a fraction.)",
+     "value": 0.7,
+     "tol": 0.01,
+     "explanation": "The key compares the average change between adjacent codons with the average across the whole cube: 1 − 15/50 = 0.7, i.e. the real code cuts the average change by 70% compared with a random code."
+    }
+   ]
+  },
+  {
+   "title": "Genetics, chromosomes and nucleic acid structure",
+   "questions": [
+    {
+     "id": "q26",
+     "num": "26",
+     "type": "multi",
+     "points": 5,
+     "topic": "a",
+     "answerSource": "key",
+     "prompt": "When crossing different strains of mice, you achieve the following table of phenotypes. There are 4 genes that control color. Based on the data, select all of the statements that are true.",
+     "context": "Cross | F1 | F2\nAaBbCCDD × AaBbCCDD | All blue | 1B : 1Y : 2R\naaBBCCDD × aaBBCcDd | All red | 1B : 1W : 2R\naaBbccDD × aabbccDD | All blue | 1B : 1Y\naaBBccDD × aaBBccDd | All blue | 1B : 1W\naabbccdd × aabbccdd | All white | All white\n(B = blue, Y = yellow, R = red, W = white)",
+     "figures": [
+      {
+       "page": 8,
+       "imgs": [
+        "p8i1"
+       ]
+      }
+     ],
+     "choices": [
+      "There is one synthetic pathway for the pigment.",
+      "When all genes are functional, the only pigment produced is blue.",
+      "Yellow is dominant to red.",
+      "If you did a heterozygous cross, the chance of obtaining a yellow mouse is 15/64.",
+      "The probability of obtaining a white mouse in a heterozygous cross is ¼"
+     ],
+     "answers": [
+      2,
+      3
+     ],
+     "explanation": "The key marks C and D. The F1/F2 patterns point to more than one pathway and more than one pigment, so A and B are false. Work out the epistatic relationships from the table to check the 15/64 yellow figure for AaBbCcDd × AaBbCcDd."
+    },
+    {
+     "id": "q27",
+     "num": "27",
+     "type": "multi",
+     "points": 5,
+     "topic": "f",
+     "answerSource": "corrected",
+     "prompt": "Zen Keng is doing restriction digests on an unknown plasmid with restriction enzymes ihateIV and microbemissionVII. When run on the gel with a restriction enzyme with only one cutting site, Zen gets a band at 8.1 kb. When run with ihateIV only, he gets two bands, one at 6.3 kb and one at 0.9 kb. When run with microbemissionVII, three bands appear at 5.6 kb, 2.2 kb, and 0.3 kb. When cut with both, he gets a gel with one band at 3.3 kb, one band at 2.2 kb, one band at 0.9 kb, one band at 0.3 kb, and one band at 0.5 kb. Select all the following statements that are true.",
+     "choices": [
+      "There are 2 ihateIV cut sites.",
+      "There are 3 microbemissionVII cut sites.",
+      "Only one of the ihateIV segments is cut by microbemissionVII",
+      "These results are consistent with an error in the data."
+     ],
+     "answers": [
+      1,
+      2
+     ],
+     "explanation": "The plasmid is 8.1 kb, but the ihateIV bands add to only 7.2 kb, so the 0.9 kb band is a doublet: three ihateIV sites (6.3 + 0.9 + 0.9). The three microbemissionVII bands add to 8.1, so there are 3 sites. In the double digest, 3.3 + 2.2 + 0.3 + 0.5 = 6.3 while both 0.9 fragments stay intact, so only the 6.3 kb ihateIV segment is cut and C is true. The official key marked only B; C was added as a correction."
+    },
+    {
+     "id": "q28",
+     "num": "28",
+     "type": "free",
+     "points": 5,
+     "topic": "f",
+     "answerSource": "corrected",
+     "prompt": "Describe the plasmid (from the previous question) by explaining the relative orientations of each cut site.",
+     "context": "Plasmid 8.1 kb. ihateIV alone: 6.3, 0.9 kb. microbemissionVII alone: 5.6, 2.2, 0.3 kb. Both: 3.3, 2.2, 0.9, 0.3, 0.5 kb.",
+     "rubric": [
+      {
+       "text": "Three ihateIV sites; the two 0.9 kb fragments are adjacent (three ihateIV sites in a row, 0.9 kb apart)",
+       "pts": 1
+      },
+      {
+       "text": "Three microbemissionVII sites",
+       "pts": 1
+      },
+      {
+       "text": "All three ihateIV sites lie inside the 5.6 kb microbemissionVII fragment, with one microbemissionVII site 0.5 kb from one end of the ihateIV cluster",
+       "pts": 1
+      },
+      {
+       "text": "A microbemissionVII site 3.3 kb from the other end of the ihateIV cluster",
+       "pts": 1
+      },
+      {
+       "text": "The remaining microbemissionVII site splits the rest of the plasmid into 2.2 kb and 0.3 kb (both uncut by ihateIV)",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Going around the circle: M1 –0.5– I1 –0.9– I2 –0.9– I3 –3.3– M2 –2.2– M3 –0.3– back to M1 (the 2.2 and 0.3 pieces can be in either order). That gives ihateIV fragments of 0.9, 0.9 and 0.5 + 0.3 + 2.2 + 3.3 = 6.3; microbemissionVII fragments of 0.5 + 0.9 + 0.9 + 3.3 = 5.6, 2.2 and 0.3; and double-digest fragments 0.5, 0.9, 0.9, 3.3, 2.2 and 0.3.",
+     "explanation": "The key says there are three ihateIV sites with the 0.9 pieces adjacent and three microbemissionVII sites, but it places the 0.3 kb piece next to a 0.9 kb fragment, which would not leave the 0.3 kb microbemissionVII fragment uncut. The map above fits every digest."
+    },
+    {
+     "id": "q29",
+     "num": "29",
+     "type": "multi",
+     "points": 3,
+     "topic": "a",
+     "answerSource": "key",
+     "prompt": "A researcher investigates the chromosomal arrangement of four loci (A, B, C, and D) in Neurospora crassa, a model fungus. They perform the cross a b c d × A B C D. From 500 dissected asci, the loci A and B recombination data is collected. It is evident that 52% have only undergone one crossover. For the rest of the asci, ¼ of them have no parental combinations. From separate pairwise crosses, the following recombination frequencies are observed:\n• A–C = 25%\n• B–C = 15%",
+     "choices": [
+      "A and B are genetically linked.",
+      "The recombination frequency between A and B is between 26% and 36%.",
+      "The pairwise differences aren't consistent with the ordering A–C–B due to slight discrepancies in recombination frequencies.",
+      "The meiotic divisions undergone by the spores of N. crassa cannot be inferred by their spatial positions relative to other spores, as N. crassa asci are arranged circularly.",
+      "Consider locus A and locus D. A 2-strand double crossover tends to produce an ascus with no PD, a 3-strand double crossover tends to produce an ascus with 4 PD, and a 4-strand double crossover tends to produce an ascus with all PD."
+     ],
+     "answers": [
+      0
+     ],
+     "explanation": "Single crossovers give tetratypes (half the spores recombinant) and 12% of asci are NPD, so RF ≈ ½(52%) + 12% = 38%: under 50% (linked) but outside 26–36%. 25% + 15% = 40% ≈ 38% fits A–C–B, with the gap explained by double crossovers. Neurospora asci are linear (ordered), and a 2-strand double crossover gives all-parental while a 4-strand one gives NPD, so E is reversed."
+    },
+    {
+     "id": "q30",
+     "num": "30",
+     "type": "mc",
+     "points": 3,
+     "topic": "b",
+     "answerSource": "key",
+     "prompt": "Which of the following are characteristics of the centromeres on chromosomes?",
+     "choices": [
+      "Bacteria contain many modified histones on the centromeres of their chromosomes",
+      "Histones are acetylated with lysine at centromeres.",
+      "Centromeres are associated with coding DNA.",
+      "H3 histones are replaced by CENP-A at centromeres.",
+      "Centromeres are destroyed via nuclease activity to trigger the apoptotic cascade."
+     ],
+     "answer": 3,
+     "explanation": "Centromeric nucleosomes use the H3 variant CENP-A, which marks where the kinetochore assembles. Bacteria lack histones and centromeres, and centromeres are mostly repetitive, noncoding heterochromatin."
+    },
+    {
+     "id": "q31",
+     "num": "31",
+     "type": "free",
+     "points": 3,
+     "topic": "d",
+     "answerSource": "key",
+     "prompt": "What are the 4 properties of genetic material that allow it to serve its function?",
+     "rubric": [
+      {
+       "text": "Information/variability: it can store a large amount of variable information",
+       "pts": 1
+      },
+      {
+       "text": "Replication and heritability: it is copied accurately and transmitted to offspring",
+       "pts": 1
+      },
+      {
+       "text": "Expression/mutation: it can be expressed as phenotype and can change (mutate), allowing evolution (the key gives credit even without the mutation part)",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Genetic material must (1) carry variable, complex information, (2) replicate faithfully, (3) be inherited (transmitted to offspring), and (4) be able to mutate, providing variation for evolution. It must also be expressed to produce phenotypes.",
+     "explanation": "The key lists variability, heritability, ability to replicate, and mutation."
+    },
+    {
+     "id": "q32",
+     "num": "32",
+     "type": "short",
+     "points": 3,
+     "topic": "d",
+     "answerSource": "key",
+     "prompt": "What type of bond is formed between a nucleotide's base and its sugar called?",
+     "accept": [
+      "N-β-glycosidic bond",
+      "N-beta-glycosyl bond",
+      "N-glycosidic bond",
+      "glycosidic bond",
+      "beta glycosidic bond",
+      "N-glycosyl bond"
+     ],
+     "explanation": "The base's nitrogen (N1 of pyrimidines, N9 of purines) bonds to the 1′ carbon of the sugar through a β-N-glycosidic bond."
+    },
+    {
+     "id": "q33",
+     "num": "33",
+     "type": "free",
+     "points": 3,
+     "topic": "d",
+     "answerSource": "key",
+     "prompt": "Describe the structure of B and Z DNA and list the conditions where Z DNA formation would be favorable.",
+     "rubric": [
+      {
+       "text": "B-DNA: right-handed, about 10–11 bp per turn",
+       "pts": 1
+      },
+      {
+       "text": "Z-DNA: left-handed, zigzag backbone, about 12 bp per turn",
+       "pts": 1
+      },
+      {
+       "text": "Z-DNA favored by high salt, alternating purine-pyrimidine (CG repeats, CpG islands), cytosine methylation, negative supercoiling, or Z-DNA-binding proteins",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "B-DNA is the standard right-handed double helix with about 10.5 bp per turn and distinct major and minor grooves. Z-DNA is a left-handed helix with a zigzag backbone and about 12 bp per turn. Z-DNA formation is favored by alternating purine-pyrimidine sequences (especially CG repeats), high salt, cytosine methylation, negative supercoiling, and Z-DNA-binding proteins.",
+     "explanation": "Negative supercoiling and methylated CG repeats help stabilize the left-handed form."
+    },
+    {
+     "id": "q34",
+     "num": "34",
+     "type": "short",
+     "points": 1,
+     "topic": "d",
+     "answerSource": "key",
+     "prompt": "What are the pairing rules for triplex bonding (AT and GC)?",
+     "accept": [
+      "TAT and CGC",
+      "T-A-T and C-G-C",
+      "T·A-T and C⁺·G-C",
+      "TAT, CGC",
+      "T-AT and C-GC"
+     ],
+     "explanation": "In a triplex, a third strand binds by Hoogsteen pairing: T pairs with an A·T pair (T·A-T) and protonated C⁺ pairs with a G·C pair (C⁺·G-C)."
+    },
+    {
+     "id": "q35",
+     "num": "35",
+     "type": "free",
+     "points": 1,
+     "topic": "d",
+     "answerSource": "key",
+     "prompt": "Describe the general mechanisms by which topoisomerases relax supercoiling.",
+     "rubric": [
+      {
+       "text": "Cut one or both strands (covalent enzyme-DNA intermediate), pass a strand through or let it rotate, then reseal the break",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Topoisomerases cut one strand (type I) or both strands (type II) of DNA, forming a transient covalent bond to the DNA, pass another strand through the break (or let the cut strand rotate), and then religate it, changing the linking number.",
+     "explanation": "The key's answer: cut, loop, repair."
+    },
+    {
+     "id": "q36",
+     "num": "36",
+     "type": "free",
+     "points": 2,
+     "topic": "d",
+     "answerSource": "key",
+     "prompt": "Describe the difference between topoisomerase IA/IB and IIA in terms of function and mechanism of action.",
+     "rubric": [
+      {
+       "text": "Type IA/IB cut one strand and do single-strand passage (or rotation), relaxing supercoils without ATP",
+       "pts": 1
+      },
+      {
+       "text": "Type IIA cuts both strands and passes a double strand through (ATP-dependent), relieving (positive) supercoils and decatenating DNA",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Topoisomerases IA and IB make a single-strand break: IA passes the other strand through the break (strand passage) and IB lets the cut strand rotate (controlled rotation). Neither needs ATP, and each changes the linking number by 1 per event. Type IIA makes a double-strand break and passes another double helix through it using ATP, changing the linking number by 2; it relieves positive supercoils ahead of forks and unlinks catenanes.",
+     "explanation": "Single-strand breaks for type I, double-strand breaks for type II."
+    },
+    {
+     "id": "q37",
+     "num": "37",
+     "type": "free",
+     "points": 1,
+     "topic": "b",
+     "answerSource": "key",
+     "prompt": "What is the difference between point and regional centromeres?",
+     "rubric": [
+      {
+       "text": "Point centromeres are defined by a short specific DNA sequence (e.g. budding yeast, ~125 bp); regional centromeres are large, repetitive regions defined epigenetically by CENP-A chromatin",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Point centromeres (as in S. cerevisiae) are short, defined DNA sequences that bind one microtubule. Regional centromeres (most eukaryotes) span kilobases to megabases of repetitive DNA and are specified epigenetically by CENP-A-containing chromatin.",
+     "explanation": "The key's answer: point has a defined sequence, regional is histone-defined."
+    },
+    {
+     "id": "q38",
+     "num": "38",
+     "type": "free",
+     "points": 2,
+     "topic": "d",
+     "answerSource": "key",
+     "prompt": "What is the difference between the solenoid and zigzag packing models for histones (the 30 nm fiber)?",
+     "rubric": [
+      {
+       "text": "Solenoid: one-start helix where consecutive nucleosomes sit next to each other in a compact coil (~6 per turn), with bent linker DNA",
+       "pts": 1
+      },
+      {
+       "text": "Zigzag: two-start helix where linker DNA runs straight back and forth so alternate nucleosomes (i and i+2) stack",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "In the solenoid model, the nucleosome chain coils into a one-start helix where neighboring nucleosomes contact each other and linker DNA bends around the inside. In the zigzag model, straight linker DNA zigzags between two stacks of nucleosomes (a two-start helix), so every other nucleosome is in contact.",
+     "explanation": "The models differ in which nucleosomes contact each other and whether linker DNA bends."
+    },
+    {
+     "id": "q39",
+     "num": "39",
+     "type": "free",
+     "points": 2,
+     "topic": "d",
+     "answerSource": "key",
+     "prompt": "How do RNA primers get removed in eukaryotes and how is this different from RNA primer removal in prokaryotes? What if RNA primers are very long in eukaryotes?",
+     "rubric": [
+      {
+       "text": "Eukaryotes: pol δ extends the next fragment and displaces the primer into a flap, which flap endonuclease (FEN1) cuts; prokaryotes: DNA pol I removes the primer with its 5′→3′ exonuclease (with RNase H) and fills the gap",
+       "pts": 1
+      },
+      {
+       "text": "Long flaps (coated by RPA) are cut by Dna2 nuclease/helicase before FEN1 finishes",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "In eukaryotes, DNA polymerase δ runs into the previous Okazaki fragment and displaces its RNA primer into a 5′ flap, which FEN1 cleaves; ligase seals the nick. In prokaryotes, DNA polymerase I removes the primer with its 5′→3′ exonuclease (nick translation, helped by RNase H) while filling in with DNA. If the flap is long, it gets coated by RPA and is first trimmed by the Dna2 helicase/nuclease.",
+     "explanation": "The key's 'DNA helicase 2' refers to Dna2."
+    },
+    {
+     "id": "q40",
+     "num": "40",
+     "type": "free",
+     "points": 2,
+     "topic": "d",
+     "answerSource": "key",
+     "prompt": "What does MCM helicase do?",
+     "rubric": [
+      {
+       "text": "MCM2-7 is loaded onto origins in G1 as part of the pre-RC (replication licensing)",
+       "pts": 1
+      },
+      {
+       "text": "Activated as the CMG helicase in S phase, it unwinds DNA at the replication fork",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "MCM2-7 is the replicative helicase of eukaryotes. It is loaded onto origins in G1 by ORC, Cdc6 and Cdt1, which licenses them; in S phase it joins Cdc45 and GINS (the CMG complex) and unwinds DNA ahead of the fork. Loading only once per cycle ensures each origin fires once.",
+     "explanation": "The key's answer is 'replication licensing'."
+    },
+    {
+     "id": "q41",
+     "num": "41",
+     "type": "free",
+     "points": 2,
+     "topic": "d",
+     "answerSource": "key",
+     "prompt": "What happens during polymerase switch and would you expect this to happen on the leading or the lagging strand?",
+     "rubric": [
+      {
+       "text": "Pol α-primase (which makes the RNA-DNA primer) is replaced by a processive polymerase (pol δ)",
+       "pts": 1
+      },
+      {
+       "text": "Happens mostly on the lagging strand (once per Okazaki fragment)",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "After pol α-primase makes a short RNA-DNA primer, RFC loads PCNA and the low-fidelity, low-processivity pol α is swapped for pol δ (pol ε on the leading strand). This switch happens repeatedly on the lagging strand, once for every Okazaki fragment.",
+     "explanation": "The key says lagging strand, swapping pol α for pol δ."
+    }
+   ]
+  },
+  {
+   "title": "Transcription, RNA processing and translation",
+   "questions": [
+    {
+     "id": "q42",
+     "num": "42",
+     "type": "free",
+     "points": 2,
+     "topic": "e",
+     "answerSource": "key",
+     "prompt": "Describe the functions of each subunit in prokaryotic RNA polymerase.",
+     "rubric": [
+      {
+       "text": "α (two copies): assembles the enzyme/binds regulators and UP elements; β and β′: catalytic core (β binds NTPs, β′ binds the DNA template)",
+       "pts": 1
+      },
+      {
+       "text": "ω: helps assemble/stabilize the enzyme (β′); σ: recognizes the promoter and starts transcription",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "α₂ assembles the core and contacts activators and UP elements; β and β′ form the catalytic active site (β binds NTPs, β′ holds the DNA template); ω helps fold and assemble β′; σ binds the core to form the holoenzyme and recognizes the −35/−10 promoter.",
+     "explanation": "Core = α₂ββ′ω; adding σ gives the holoenzyme."
+    },
+    {
+     "id": "q43",
+     "num": "43",
+     "type": "free",
+     "points": 2,
+     "topic": "e",
+     "answerSource": "key",
+     "prompt": "What RNA polymerase subunit recognizes promoter sequences and what motif allows it to?",
+     "rubric": [
+      {
+       "text": "Sigma (σ) factor",
+       "pts": 1
+      },
+      {
+       "text": "Helix-turn-helix motif",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "The σ factor recognizes the promoter; its region 4 uses a helix-turn-helix motif to bind the −35 element (region 2 reads −10).",
+     "explanation": "The recognition helix of the HTH sits in the major groove."
+    },
+    {
+     "id": "q44",
+     "num": "44",
+     "type": "free",
+     "points": 3,
+     "topic": "e",
+     "answerSource": "key",
+     "prompt": "Describe the difference between rho-dependent termination and rho-independent termination and the different DNA sequences that they rely on.",
+     "rubric": [
+      {
+       "text": "Rho-dependent: Rho binds a C-rich rut site on the RNA and acts as an ATP-dependent helicase that chases RNA polymerase",
+       "pts": 1
+      },
+      {
+       "text": "Rho catches the paused polymerase (pause sites, often a hairpin) and unwinds the RNA-DNA hybrid, releasing the transcript",
+       "pts": 1
+      },
+      {
+       "text": "Rho-independent (intrinsic): a GC-rich inverted repeat forms a hairpin followed by a U-rich stretch (A-rich template), and the polymerase dissociates on its own",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Rho-dependent termination needs the Rho protein, which binds the rut site (C-rich, G-poor) on the RNA and moves along it as an ATP-driven helicase; when the polymerase pauses, Rho unwinds the RNA-DNA hybrid and releases it. Rho-independent termination needs only the sequence: a GC-rich inverted repeat makes a hairpin that pauses the polymerase, and a following run of U's (weak A-U pairing) lets the transcript fall off.",
+     "explanation": "One needs a protein helicase; the other relies only on a hairpin plus weak U-A pairing."
+    },
+    {
+     "id": "q45",
+     "num": "45",
+     "type": "free",
+     "points": 2,
+     "topic": "e",
+     "answerSource": "key",
+     "prompt": "What is the difference between the three main eukaryotic RNA polymerases in terms of what they transcribe, and which is the most active?",
+     "rubric": [
+      {
+       "text": "Pol I: large rRNAs (28S, 18S, 5.8S); Pol II: mRNA (and most snRNAs/miRNAs); Pol III: tRNA, 5S rRNA, U6 snRNA",
+       "pts": 1
+      },
+      {
+       "text": "RNA Pol I is the most active",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "RNA polymerase I transcribes the large rRNA precursor (28S, 18S, 5.8S) in the nucleolus; RNA polymerase II transcribes mRNAs and most snRNAs and miRNAs; RNA polymerase III transcribes tRNAs, 5S rRNA and other small RNAs. Pol I is the most active, since rRNA makes up most of the cell's RNA.",
+     "explanation": "The key's answer is 'RNA pol I' for the most active."
+    },
+    {
+     "id": "q46",
+     "num": "46",
+     "type": "free",
+     "points": 2,
+     "topic": "e",
+     "answerSource": "key",
+     "prompt": "What is the order of transcription factor binding to the promoter and what is the function of each one?",
+     "rubric": [
+      {
+       "text": "Order: TFIID, TFIIB, TFIIF (with Pol II), TFIIE, TFIIH",
+       "pts": 1
+      },
+      {
+       "text": "Functions: TFIID (TBP) binds the TATA box and bends DNA; TFIIB recruits Pol II/TFIIF; TFIIE recruits TFIIH; TFIIH unwinds DNA (helicase) and phosphorylates the Pol II CTD to release it",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "TFIID (via TBP) binds the TATA box first and bends the DNA; TFIIB binds next and positions the start site; TFIIF brings in RNA polymerase II; TFIIE binds and recruits TFIIH; TFIIH uses its helicase to open the promoter and its kinase to phosphorylate Ser5 of the Pol II CTD, releasing the polymerase into elongation.",
+     "explanation": "The key's order is D-B-F-E-H."
+    },
+    {
+     "id": "q47",
+     "num": "47",
+     "type": "free",
+     "points": 2,
+     "topic": "e",
+     "answerSource": "key",
+     "prompt": "How does the Mediator protein affect RNA polymerase, and how does this differ between enhancers and silencers?",
+     "rubric": [
+      {
+       "text": "Mediator bridges regulatory proteins and RNA Pol II, regulating its activity (e.g. TFIIH phosphorylation of the CTD)",
+       "pts": 1
+      },
+      {
+       "text": "Activators at enhancers work through Mediator to increase transcription; repressors at silencers work through it to decrease transcription",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Mediator is a large coactivator complex that connects transcription factors on distant enhancers or silencers to RNA polymerase II, affecting preinitiation complex assembly and TFIIH's phosphorylation of the CTD. Activators bound at enhancers use Mediator to stimulate transcription; repressors at silencers use it to inhibit transcription.",
+     "explanation": "Mediator relays signals from regulatory DNA to the polymerase."
+    },
+    {
+     "id": "q48",
+     "num": "48",
+     "type": "free",
+     "points": 2,
+     "topic": "e",
+     "answerSource": "key",
+     "prompt": "Define processing of RNA and give two examples of it.",
+     "rubric": [
+      {
+       "text": "Definition: modifications that turn a primary transcript into a mature, functional RNA",
+       "pts": 1
+      },
+      {
+       "text": "Two valid examples: cleavage of precursor rRNA (or tRNA) into pieces, 5′ capping, splicing, 3′ polyadenylation, RNA editing, base modification",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "RNA processing is the set of modifications that convert a primary transcript into mature RNA. Examples: cleavage of the 45S pre-rRNA into 18S, 5.8S and 28S rRNA; 5′ capping; splicing out introns; 3′ cleavage and polyadenylation.",
+     "explanation": "The key focuses on cutting transcripts into pieces (e.g. eukaryotic rRNA) and accepts other valid examples."
+    },
+    {
+     "id": "q49",
+     "num": "49",
+     "type": "free",
+     "points": 3,
+     "topic": "e",
+     "answerSource": "key",
+     "prompt": "Define polyA tailing of RNA, how it happens in eukaryotes, and when it occurs in bacteria.",
+     "rubric": [
+      {
+       "text": "Definition: adding a string of adenine nucleotides to the 3′ end of an RNA",
+       "pts": 1
+      },
+      {
+       "text": "Eukaryotes: the AAUAAA signal is recognized (CPSF/CstF), the pre-mRNA is cleaved, and poly(A) polymerase adds ~200 A's (without a template)",
+       "pts": 1
+      },
+      {
+       "text": "Bacteria: polyadenylation marks RNAs for degradation",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "PolyA tailing adds a stretch of A's to the 3′ end of an RNA. In eukaryotes, CPSF recognizes the AAUAAA signal and CstF a downstream GU-rich element; the pre-mRNA is cleaved and poly(A) polymerase adds ~200 A's without a template, which PABP binds to stabilize the mRNA and help translation. In bacteria, short poly(A) tails are added to target RNAs for degradation.",
+     "explanation": "The same modification stabilizes eukaryotic mRNA but promotes decay in bacteria."
+    },
+    {
+     "id": "q50",
+     "num": "50",
+     "type": "free",
+     "points": 3,
+     "topic": "e",
+     "answerSource": "key",
+     "prompt": "Describe the mechanisms of action of group I and II introns and describe the role of maturases in this type of splicing.",
+     "rubric": [
+      {
+       "text": "Group I: an external guanosine's 3′-OH attacks the 5′ splice site; the freed exon 3′-OH then attacks the 3′ splice site, joining the exons and releasing a linear intron",
+       "pts": 1
+      },
+      {
+       "text": "Group II: the 2′-OH of a branch-point adenosine in the intron attacks the 5′ splice site, forming a lariat; the exon 3′-OH then attacks the 3′ splice site",
+       "pts": 1
+      },
+      {
+       "text": "Maturases (often intron-encoded proteins) help the intron RNA fold into its active structure, speeding self-splicing",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Both are self-splicing ribozymes using two transesterifications. In group I introns, a free guanosine nucleotide binds and its 3′-OH attacks the 5′ splice site; the released 5′ exon's 3′-OH then attacks the 3′ splice site, joining the exons and releasing a linear intron. In group II introns, a bulged adenosine's 2′-OH at the branch point attacks the 5′ splice site, making a lariat, and the exon then attacks the 3′ splice site (like the spliceosome). Maturases are proteins, often encoded in the intron, that stabilize the intron's active fold and promote efficient splicing.",
+     "explanation": "The key's wording is loose; group I uses an exogenous guanosine, group II uses a branch-point adenosine."
+    },
+    {
+     "id": "q51",
+     "num": "51",
+     "type": "free",
+     "points": 3,
+     "topic": "e",
+     "answerSource": "key",
+     "prompt": "How many subunits (snRNPs) are in the spliceosome? What is the function of each one, and which ones do the catalytic processing that splices the RNA?",
+     "rubric": [
+      {
+       "text": "Five snRNPs: U1, U2, U4, U5, U6",
+       "pts": 1
+      },
+      {
+       "text": "U1 binds the 5′ splice site; U2 binds the branch point; U5 holds the exons/intron ends; U4 pairs with and regulates U6",
+       "pts": 1
+      },
+      {
+       "text": "U2 and U6 form the catalytic core",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Five snRNPs: U1 binds the 5′ splice site; U2 pairs with the branch point; U4 pairs with U6 and holds it inactive until it is released; U5 holds the two exons in place; U6 replaces U1 at the 5′ splice site and, with U2, forms the catalytic RNA core.",
+     "explanation": "The spliceosome is a ribozyme: the U2/U6 RNAs do the chemistry."
+    },
+    {
+     "id": "q52",
+     "num": "52",
+     "type": "free",
+     "points": 3,
+     "topic": "e",
+     "answerSource": "key",
+     "prompt": "Describe the process of capping of RNA. Give ALL valid examples of this happening.",
+     "rubric": [
+      {
+       "text": "RNA triphosphatase removes the 5′ terminal phosphate; guanylyltransferase adds GMP in a 5′-5′ triphosphate linkage",
+       "pts": 1
+      },
+      {
+       "text": "Guanine-N7 methyltransferase methylates the guanine (m⁷G cap; further 2′-O methylation possible)",
+       "pts": 1
+      },
+      {
+       "text": "Examples: RNA Pol II transcripts such as pre-mRNAs and most snRNAs (and miRNA precursors)",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Capping happens co-transcriptionally on RNA Pol II transcripts: RNA triphosphatase removes the γ-phosphate from the 5′ end, guanylyltransferase transfers GMP from GTP (releasing pyrophosphate) to make a 5′-5′ triphosphate bridge, and guanine-7-methyltransferase adds a methyl from SAM to N7 of the guanine; the first nucleotides may also be 2′-O-methylated. Examples: pre-mRNAs, Pol II-transcribed snRNAs (U1, U2, U4, U5, later hypermethylated), and pri-miRNAs.",
+     "explanation": "The cap protects the 5′ end and helps splicing, export and translation."
+    },
+    {
+     "id": "q53",
+     "num": "53",
+     "type": "free",
+     "points": 1,
+     "topic": "e",
+     "answerSource": "key",
+     "prompt": "What is the start codon and what amino acid does it code for?",
+     "rubric": [
+      {
+       "text": "AUG; methionine (N-formylmethionine in bacteria)",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "AUG, which codes for methionine (fMet as the initiator in bacteria).",
+     "explanation": "AUG is both the start signal and the codon for internal methionines."
+    },
+    {
+     "id": "q54",
+     "num": "54",
+     "type": "free",
+     "points": 1,
+     "topic": "e",
+     "answerSource": "key",
+     "prompt": "What two codons code for selenocysteine and pyrrolysine respectively? How do ribosomes know when to insert selenocysteine?",
+     "rubric": [
+      {
+       "text": "UGA (selenocysteine) and UAG (pyrrolysine); a SECIS element (selenocysteine insertion sequence stem-loop) in the mRNA signals insertion",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Selenocysteine is coded by UGA and pyrrolysine by UAG (normally stop codons). A SECIS stem-loop in the mRNA recruits a special elongation factor (SelB/eEFSec) carrying Sec-tRNA, so UGA is read as selenocysteine instead of stop.",
+     "explanation": "The SECIS element recodes UGA."
+    },
+    {
+     "id": "q55",
+     "num": "55",
+     "type": "free",
+     "points": 2,
+     "topic": "e",
+     "answerSource": "key",
+     "prompt": "Cade Cunningham is investigating the cis regulation of a gene, which would inhibit it. He creates a merozygote, where the plasmid has the cis regulatory element and the genome has the knockout version. He finds out that the gene is not expressed. Is this consistent with the type of regulation and why?",
+     "rubric": [
+      {
+       "text": "No, it is not consistent",
+       "pts": 1
+      },
+      {
+       "text": "A cis element only acts on the DNA molecule it is on; the plasmid's element cannot compensate for (repress) the genomic copy lacking the element, so the genomic gene should still be expressed",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "No. Cis-acting elements only affect genes on the same DNA molecule. The genomic gene lacks the inhibitory element, so the plasmid copy of the element cannot act on it in trans; the genomic gene should be expressed (constitutively). Seeing no expression suggests trans-acting regulation instead.",
+     "explanation": "Cis elements cannot be complemented by a second copy elsewhere."
+    },
+    {
+     "id": "q56",
+     "num": "56",
+     "type": "free",
+     "points": 3,
+     "topic": "e",
+     "answerSource": "key",
+     "prompt": "Cade Cunningham then decides to synthesize the protein product of this gene with cell-free protein synthesis. Name 3 materials other than ribosomes, mRNA, and excess tRNA (with amino acids attached) that are needed for this system to function correctly.",
+     "rubric": [
+      {
+       "text": "Any 3 of: initiation factors, elongation factors, release factors, GTP (or ATP/energy regeneration system), Mg²⁺/buffer salts (1 point each)",
+       "pts": 3
+      }
+     ],
+     "modelAnswer": "Initiation factors, elongation factors (EF-Tu, EF-G), release factors, and GTP as an energy source (also Mg²⁺ and an energy-regeneration system).",
+     "explanation": "Translation needs protein factors for each stage and GTP to power them."
+    },
+    {
+     "id": "q57",
+     "num": "57",
+     "type": "numeric",
+     "points": 3,
+     "topic": "e",
+     "answerSource": "key",
+     "prompt": "His mRNA is 963 nucleotides long. How much GTP is needed to translate this protein fully from start to finish?",
+     "value": 645,
+     "tol": 3,
+     "unit": "GTP",
+     "explanation": "The key counts 963/3 = 321 codons × 2 GTP (EF-Tu delivery and EF-G translocation) + 2 for initiation + 1 for termination = 645. Other bookkeeping (e.g. not counting the stop codon as elongation) gives slightly different totals."
+    }
+   ]
+  },
+  {
+   "title": "Biotechnology",
+   "questions": [
+    {
+     "id": "q58",
+     "num": "58",
+     "type": "short",
+     "points": 1,
+     "topic": "f",
+     "answerSource": "key",
+     "prompt": "Give an example of an organic chemical used to extract DNA from samples.",
+     "accept": [
+      "phenol",
+      "chloroform",
+      "phenol-chloroform",
+      "isoamyl alcohol",
+      "phenol:chloroform:isoamyl alcohol",
+      "ethanol",
+      "isopropanol"
+     ],
+     "explanation": "Phenol-chloroform (with isoamyl alcohol) extraction separates proteins into the organic phase while DNA stays in the aqueous phase."
+    },
+    {
+     "id": "q59",
+     "num": "59",
+     "type": "free",
+     "points": 2,
+     "topic": "f",
+     "answerSource": "key",
+     "prompt": "Provide two advantages and two disadvantages of using organic chemicals in extraction of DNA from samples compared to other extraction methods.",
+     "rubric": [
+      {
+       "text": "Two advantages: high purity/yield, removes a wide range of contaminants, works on many sample types, cheap",
+       "pts": 1
+      },
+      {
+       "text": "Two disadvantages: toxic/hazardous chemicals, labor-intensive/time-consuming, needs expertise, variable between users, hard to automate",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Advantages: high-purity, high-yield DNA; removes many contaminants (proteins, lipids); works on many sample types; relatively inexpensive. Disadvantages: phenol and chloroform are toxic; it is labor-intensive and needs skill; results vary between users; it is hard to automate.",
+     "explanation": "Organic extraction gives clean DNA at the cost of safety and convenience."
+    },
+    {
+     "id": "q60",
+     "num": "60",
+     "type": "free",
+     "points": 3,
+     "topic": "f",
+     "answerSource": "key",
+     "prompt": "What is the protocol for northern blotting? Give general steps; answers CAN vary.",
+     "rubric": [
+      {
+       "text": "Purify RNA and separate it by size on a denaturing (e.g. formaldehyde) agarose gel",
+       "pts": 1
+      },
+      {
+       "text": "Transfer to a nitrocellulose/nylon membrane and fix it (UV crosslinking or baking)",
+       "pts": 1
+      },
+      {
+       "text": "Hybridize with a labeled probe complementary to the target RNA, wash, and visualize",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Extract and purify RNA; run it on a denaturing agarose gel to separate by size; transfer it by capillary or vacuum blotting onto a nylon or nitrocellulose membrane; fix it with UV crosslinking or baking; block and hybridize with a labeled DNA/RNA probe for the target; wash off unbound probe and detect by autoradiography or chemiluminescence.",
+     "explanation": "A northern blot is a Southern blot for RNA."
+    },
+    {
+     "id": "q61",
+     "num": "61",
+     "type": "free",
+     "points": 2,
+     "topic": "f",
+     "answerSource": "key",
+     "prompt": "Why is northern blotting no longer (commonly) used?",
+     "rubric": [
+      {
+       "text": "RNA is unstable and easily degraded during the procedure",
+       "pts": 1
+      },
+      {
+       "text": "Faster, more sensitive and quantitative methods (RT-qPCR, microarrays, RNA-seq) have replaced it",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "RNA is easily degraded by RNases during the long procedure, the method needs a lot of RNA, is slow and only semi-quantitative, and RT-qPCR and RNA-seq are faster, more sensitive and more accurate.",
+     "explanation": "The key cites RNA degradation and better modern methods."
+    },
+    {
+     "id": "q62",
+     "num": "62",
+     "type": "free",
+     "points": 2,
+     "topic": "d",
+     "answerSource": "key",
+     "prompt": "How does RNA degradation differ from DNA degradation and what functional group explains this phenomenon?",
+     "rubric": [
+      {
+       "text": "RNA self-cleaves: the 2′-OH attacks the neighboring phosphorus, forming a 2′,3′-cyclic phosphate and breaking the backbone (DNA lacks this and is much more stable)",
+       "pts": 1
+      },
+      {
+       "text": "The functional group is the 2′ hydroxyl group of ribose",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "RNA's 2′-OH can act as a nucleophile and attack the adjacent phosphodiester phosphorus (especially under basic conditions), forming a 2′,3′-cyclic phosphate and cleaving the chain. DNA lacks the 2′-OH, so it is far more resistant to hydrolysis.",
+     "explanation": "The key calls RNA degradation 'cyclic' because of the cyclic phosphate intermediate."
+    },
+    {
+     "id": "q63",
+     "num": "63",
+     "type": "multi",
+     "points": 2,
+     "topic": "f",
+     "answerSource": "key",
+     "prompt": "Select ALL the following that are true regarding DNA sequencing technology.",
+     "choices": [
+      "Sanger sequencing produces longer reads than Illumina",
+      "Capillary electrophoresis in Sanger sequencing is unable to distinguish between DNA molecules at the single-nucleotide resolution",
+      "Sanger sequencing uses Taq polymerase",
+      "Sanger sequencing is more suitable for smaller DNA fragments than Illumina"
+     ],
+     "answers": [
+      0,
+      2,
+      3
+     ],
+     "explanation": "Sanger reads are ~800–1000 bases vs. ~150–300 for Illumina, cycle sequencing uses a thermostable (Taq-derived) polymerase, and Sanger suits single short targets. Capillary electrophoresis resolves single-nucleotide length differences, which is how Sanger works."
+    },
+    {
+     "id": "q64",
+     "num": "64",
+     "type": "free",
+     "points": 2,
+     "topic": "f",
+     "answerSource": "key",
+     "prompt": "Explain how the structure of ddNTPs allows them to function as “chain-terminating nucleotides” in Sanger sequencing.",
+     "rubric": [
+      {
+       "text": "ddNTPs lack the 3′-OH group (H at both 2′ and 3′)",
+       "pts": 1
+      },
+      {
+       "text": "Without a 3′-OH, no phosphodiester bond can form with the next nucleotide, so elongation stops",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Dideoxynucleotides have no hydroxyl at the 3′ carbon. Once a polymerase adds one, there is no 3′-OH to attack the next dNTP's α-phosphate, so no further phosphodiester bond can form and the chain ends.",
+     "explanation": "No 3′-OH, no elongation."
+    },
+    {
+     "id": "q65",
+     "num": "65",
+     "type": "free",
+     "points": 3,
+     "topic": "f",
+     "answerSource": "key",
+     "prompt": "The following chromatogram is obtained from a failed Sanger sequencing run. Based on the image, what is the cause of this failure? What tells you this?",
+     "figures": [
+      {
+       "page": 15,
+       "imgs": [
+        "p15i1"
+       ]
+      }
+     ],
+     "rubric": [
+      {
+       "text": "Cause: secondary structure (e.g. a hairpin) in the template",
+       "pts": 1
+      },
+      {
+       "text": "Evidence: good-quality peaks followed by an abrupt stop in signal",
+       "pts": 1
+      },
+      {
+       "text": "Notes the GC-rich (G/C) region right before the stop, which forms stable secondary structure",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Secondary structure in the template. The trace has clean, high-quality peaks and then the signal drops off abruptly right after a G/C-rich stretch, where a stable hairpin blocks the polymerase.",
+     "explanation": "The key says an answer that points out the abrupt stop should be enough."
+    },
+    {
+     "id": "q66",
+     "num": "66",
+     "type": "mc",
+     "points": 3,
+     "topic": "f",
+     "answerSource": "key",
+     "prompt": "Yo croski, we fam in the 6ix, but answer my mans biotechnology question, bruv. Which one of the following experimental questions can PCR or a PCR-utilizing technique NOT answer?",
+     "choices": [
+      "What is the change in expression of the Crodie gene after exposure to ethanol?",
+      "What miRNAs regulate expression of the Crodie gene?",
+      "What miRNAs are present in cancer cells after Crodie knockout?",
+      "What is the methylation level of the Crodie gene in hepatocytes?"
+     ],
+     "answer": 1,
+     "explanation": "RT-qPCR measures expression (A), miRNA RT-PCR or panels detect which miRNAs are present (C), and bisulfite PCR or methylation-specific PCR measures methylation (D). Finding which miRNAs regulate a gene needs functional experiments (reporter assays, knockdowns), not just amplification."
+    },
+    {
+     "id": "q67",
+     "num": "67",
+     "type": "short",
+     "points": 3,
+     "topic": "f",
+     "answerSource": "key",
+     "prompt": "Order the following steps of Illumina sequencing:\n1. DNA denaturation\n2. Laser recording and emission detection\n3. Bridge amplification\n4. Addition of dNTPs and fluorophore\n5. Adaptor attachment\nWrite the step numbers in the order they happen (e.g. 1, 2, 3, 4, 5).",
+     "accept": [
+      "5, 3, 1, 4, 2",
+      "5,3,1,4,2",
+      "5 3 1 4 2",
+      "53142",
+      "5-3-1-4-2"
+     ],
+     "explanation": "Adaptors are ligated to the library fragments (5), clusters are made by bridge amplification on the flow cell (3), the clusters are denatured to single strands (1), fluorescent reversible-terminator dNTPs are added (4), and a laser reads the emitted color each cycle (2). No partial credit."
+    },
+    {
+     "id": "q68",
+     "num": "68",
+     "type": "free",
+     "points": 3,
+     "topic": "f",
+     "answerSource": "key",
+     "prompt": "Explain the technique of tagmentation to generate DNA libraries for next-generation sequencing. What advantage does it have over traditional sonication?",
+     "rubric": [
+      {
+       "text": "A transposase (Tn5) loaded with adapters inserts into DNA",
+       "pts": 1
+      },
+      {
+       "text": "Fragmenting and tagging the DNA with adapters happen simultaneously in one enzymatic step",
+       "pts": 1
+      },
+      {
+       "text": "Advantage: faster, fewer steps (no separate end repair/ligation), less input DNA, more consistent than sonication",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Tagmentation uses a hyperactive Tn5 transposase loaded with sequencing adapters. It cuts the DNA and attaches the adapters to the fragment ends at the same time, after which a short PCR adds indexes. Compared with sonication followed by end repair and adapter ligation, it is much faster, needs less input DNA and hands-on time, and gives consistent results.",
+     "explanation": "Tagmentation combines fragmentation and adapter tagging in one transposase step."
+    },
+    {
+     "id": "q69",
+     "num": "69",
+     "type": "multi",
+     "points": 3,
+     "topic": "f",
+     "answerSource": "corrected",
+     "prompt": "John wants to know the change in expression of the gene SSBSG in a line of HeLa cells after treatment with the drug Employmentone. Therefore, he decides to run an RT-qPCR. When he looks at his results graph on his samples, he sees that his Ct value is above 30. Select all the following that could NOT have caused this result.",
+     "choices": [
+      "John used SYBR Green in the probe, which can bind to primer-dimers",
+      "John forgot to add DMSO",
+      "John forgot to add DNase to his mixture",
+      "Too high dNTP levels"
+     ],
+     "answers": [
+      0,
+      2
+     ],
+     "explanation": "A high Ct means the signal appeared late (little amplifiable target or poor amplification). SYBR Green binding primer-dimers adds signal and lowers Ct, and skipping DNase leaves genomic DNA that also adds template and lowers Ct, so neither can cause a high Ct. Excess dNTPs chelate Mg²⁺ and inhibit the polymerase, and leaving out DMSO can hurt amplification of GC-rich targets, so both could raise Ct. The official key marked A, B and D; this was corrected to A and C."
+    },
+    {
+     "id": "q70",
+     "num": "70",
+     "type": "multi",
+     "points": 2,
+     "topic": "f",
+     "answerSource": "key",
+     "prompt": "John reads a little more about PCR and RT-qPCR in order to troubleshoot. Which of the following is (are) correct statements regarding RT-qPCR and PCR in general?",
+     "choices": [
+      "PCR utilizes single-stranded DNA primers complementary to the 5′ ends",
+      "The RT in RT-qPCR stands for reverse-transcriptase.",
+      "Pfu DNA polymerase is advantageous because it has 3′→5′ exonuclease activity",
+      "TaqMan probe quencher activity increases as more DNA synthesis happens"
+     ],
+     "answers": [
+      2
+     ],
+     "explanation": "Pfu's 3′→5′ proofreading exonuclease gives much higher fidelity than Taq. Primers bind the 3′ ends of the template strands, RT stands for reverse transcription (the key rejects 'reverse-transcriptase'), and in TaqMan the probe is cleaved during synthesis, separating reporter from quencher, so quenching decreases."
+    },
+    {
+     "id": "q71",
+     "num": "71",
+     "type": "free",
+     "points": 2,
+     "topic": "f",
+     "answerSource": "key",
+     "context": "John reruns his samples using RT-qPCR and gets the following graph. The green represents the relative fluorescence units (RFU) from HeLa cells without treatment of Employmentone. The black represents the RFU of a housekeeping gene. The red represents the RFU from HeLa cells with treatment of Employmentone.",
+     "figures": [
+      {
+       "page": 17,
+       "imgs": [
+        "p17i1"
+       ]
+      }
+     ],
+     "prompt": "What is the purpose of the housekeeping gene in this study?",
+     "rubric": [
+      {
+       "text": "It is a control/reference gene with constant expression",
+       "pts": 1
+      },
+      {
+       "text": "Used to normalize for differences in RNA amount, RT efficiency or loading between samples",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "The housekeeping gene is an internal control that is expressed at a steady level regardless of treatment, so it is used to normalize the target gene's Ct for differences in starting RNA, RT efficiency and pipetting.",
+     "explanation": "Normalizing to a reference gene is the basis of the ΔCt calculation."
+    },
+    {
+     "id": "q72",
+     "num": "72",
+     "type": "free",
+     "points": 2,
+     "topic": "f",
+     "answerSource": "key",
+     "context": "John reruns his samples using RT-qPCR and gets the following graph. The green represents the relative fluorescence units (RFU) from HeLa cells without treatment of Employmentone. The black represents the RFU of a housekeeping gene. The red represents the RFU from HeLa cells with treatment of Employmentone.",
+     "figures": [
+      {
+       "page": 17,
+       "imgs": [
+        "p17i1"
+       ]
+      }
+     ],
+     "prompt": "Using the ΔΔCt method, find the change in gene expression. Show all work for full credit.",
+     "rubric": [
+      {
+       "text": "Reads Ct values (treated ≈ 30, untreated ≈ 18, housekeeping ≈ 24) and computes ΔCt(treated) = 30 − 24 = 6 and ΔCt(untreated) = 18 − 24 = −6",
+       "pts": 1
+      },
+      {
+       "text": "ΔΔCt = 6 − (−6) = 12 (fold change 2^−12 ≈ 0.00024)",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "ΔCt(treated) = Ct(treated) − Ct(housekeeping) = 30 − 24 = 6. ΔCt(untreated) = 18 − 24 = −6. ΔΔCt = ΔCt(treated) − ΔCt(untreated) = 6 − (−6) = 12. Fold change = 2^−ΔΔCt = 2^−12 ≈ 1/4096.",
+     "explanation": "The key stops at ΔΔCt = 12. Converting to relative expression with 2^−ΔΔCt shows the treated cells have about 4096-fold less SSBSG mRNA."
+    },
+    {
+     "id": "q73",
+     "num": "73",
+     "type": "free",
+     "points": 2,
+     "topic": "f",
+     "answerSource": "corrected",
+     "prompt": "Conclude whether Employmentone increases or decreases expression of SSBSG and justify using your answer to the previous question.",
+     "figures": [
+      {
+       "page": 17,
+       "imgs": [
+        "p17i1"
+       ]
+      }
+     ],
+     "rubric": [
+      {
+       "text": "Employmentone decreases SSBSG expression",
+       "pts": 1
+      },
+      {
+       "text": "Justification: positive ΔΔCt (12) means the treated sample needed more cycles to reach threshold, so fold change 2^−12 < 1 (less starting mRNA)",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "It decreases expression. ΔΔCt = +12 means the treated sample crossed the threshold 12 cycles later relative to the housekeeping gene, so it started with less SSBSG mRNA; relative expression = 2^−12 ≈ 0.00024 of the untreated level.",
+     "explanation": "The official key said a positive ΔΔCt means expression increases, but a higher Ct means less starting template (the red treated curve rises last), so the answer was corrected to 'decreases'."
+    }
+   ]
+  }
+ ]
+}

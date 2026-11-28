@@ -7,7 +7,7 @@ Exit code 1 if any test has errors.
 import json, os, re, sys
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-TYPES = {"mc", "multi", "short", "numeric", "free"}
+TYPES = {"mc", "multi", "short", "numeric", "free", "cipher"}
 
 def prep_dir_for(ev, file_rel):
     slug = re.sub(r"\.[^.]+$", "", file_rel.replace("/", "-"))
@@ -92,6 +92,11 @@ def check(ev, path, topics, manifest):
                 a = q.get("accept")
                 if not (isinstance(a, list) and a and all(str(x).strip() for x in a)):
                     errs.append(f"{where}: short answer needs a non-empty accept list")
+            if ty == "cipher":
+                if not str(q.get("answer") or "").strip():
+                    errs.append(f"{where}: cipher needs the decoded plaintext (or keyword) in 'answer'")
+                if q.get("freeErrors") not in (None, 0, 2) or not isinstance(q.get("penalty", 100), (int, float)):
+                    warns.append(f"{where}: unusual freeErrors/penalty (rules: 2 free for plaintext, 0 for keywords; 100 per error)")
             if ty == "numeric":
                 if not isinstance(q.get("value"), (int, float)):
                     errs.append(f"{where}: numeric value missing")

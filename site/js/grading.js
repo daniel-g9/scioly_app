@@ -33,6 +33,16 @@ export function matchShort(input, accept) {
   return false;
 }
 
+/* Codebusters: compare letters only (case, spaces, punctuation and accents ignored; Ñ kept for xenocrypts). */
+const cipherLetters = s => String(s ?? "").toUpperCase().replace(/Ñ/g, "\u0001").normalize("NFD")
+  .replace(/[\u0300-\u036f]/g, "").replace(/\u0001/g, "Ñ").replace(/[^A-ZÑ]/g, "");
+export function cipherErrors(input, answer) { return lev(cipherLetters(input), cipherLetters(answer)); }
+/* Official scoring: `freeErrors` errors allowed (2 for plaintext, 0 for keywords), then `penalty` points off per error. */
+export function cipherScore(q, v) {
+  const e = cipherErrors(v, q.answer), free = q.freeErrors ?? 2, pen = q.penalty ?? 100, P = pts(q);
+  return Math.max(0, P - pen * Math.max(0, e - free)) / P;
+}
+
 export function parseNum(s) {
   s = String(s ?? "").trim().replace(/,/g, "").replace(/\s+/g, "").replace(/[−–]/g, "-");
   let m = s.match(/^([-+]?\d*\.?\d+)(?:[x×*]10\^?([-+]?\d+))?/i);
@@ -54,6 +64,7 @@ export function autoGrade(q, v) {
     case "short": return matchShort(v, q.accept) ? 1 : 0;
     case "numeric": { const x = parseNum(v); return isFinite(x) && Math.abs(x - q.value) <= (q.tol || Math.abs(q.value) * 0.02) + 1e-12 ? 1 : 0; }
     case "free": return null;
+    case "cipher": return cipherScore(q, v);
   }
   return 0;
 }
@@ -72,6 +83,7 @@ export function answerText(q) {
     case "short": return q.accept[0] + (q.accept.length > 1 ? "  (also accepted: " + q.accept.slice(1).join(", ") + ")" : "");
     case "numeric": return q.value + (q.unit ? " " + q.unit : "") + "  (±" + q.tol + ")";
     case "free": return q.modelAnswer || "";
+    case "cipher": return q.answer;
   }
 }
 

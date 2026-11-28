@@ -1,0 +1,3534 @@
+{
+ "id": "rsoi26",
+ "title": "Rickards Invitational 2025",
+ "tournament": "Rickards (RSOI) Invitational, Florida State",
+ "year": 2025,
+ "division": "C",
+ "timeLimit": 50,
+ "officialKey": true,
+ "notes": "Answers are from the official key, with two fixes: Q22 (Tollens', Fehling's, Barfoed's and Seliwanoff's tests also tell sucrose from glucose) and a typo in Q23. This was a written test with no wet lab; the crime write-up's evidence results are summarized next to the question. Multi-part questions are split so each piece can be graded.",
+ "sections": [
+  {
+   "title": "Section I: Qualitative Analysis",
+   "context": "Ten solid samples were collected from the staff-only Academy Kitchen and the Refreshments Table and tested (NR = no reaction):\n# | Location | pH | Flame color | Water | HCl | Iodine | NaOH | Benedict's\n1 | Academy Kitchen | 7 | Orange-red | Soluble | NR | NR | NR | NR\n2 | Academy Kitchen | 7 | Red | Soluble | NR | NR | NR | NR\n3 | Academy Kitchen | 7-8 | Orange-red | Insoluble | Bubbles | NR | NR | NR\n4 | Academy Kitchen | 8 | Orange-yellow | Soluble | Bubbles | NR | NR | NR\n5 | Refreshments Table | 7-8 | Red-orange | Insoluble | NR | NR | NR | NR\n6 | Refreshments Table | 6-7 | No color | Soluble | NR | NR | NR | NR\n7 | Refreshments Table | 8 | Orange-yellow | Soluble | NR | NR | NR | NR\n8 | Refreshments Table | 7 | No color | Soluble | NR | NR | NR | Orange when heated\n9 | Refreshments Table | 4 | Green | Soluble | Bubbles | NR | NR | NR\n10 | Refreshments Table | 6-7 | No color | Insoluble | NR | Black | NR | NR",
+   "questions": [
+    {
+     "id": "q1a",
+     "num": "1a",
+     "type": "short",
+     "prompt": "Identify solid 1.",
+     "points": 4.5,
+     "topic": "a",
+     "answerSource": "key",
+     "explanation": "Orange-red flame = calcium; it is soluble and neutral with no reactions, which fits calcium nitrate (calcium carbonate and sulfate are insoluble).",
+     "accept": [
+      "calcium nitrate"
+     ]
+    },
+    {
+     "id": "q1b",
+     "num": "1b",
+     "type": "short",
+     "prompt": "Give the chemical formula of solid 1 (calcium nitrate).",
+     "points": 2,
+     "topic": "a",
+     "answerSource": "key",
+     "explanation": "Calcium nitrate is Ca(NO₃)₂.",
+     "accept": [
+      "Ca(NO3)2",
+      "Ca(NO₃)₂"
+     ]
+    },
+    {
+     "id": "q2a",
+     "num": "2a",
+     "type": "short",
+     "prompt": "Identify solid 2.",
+     "points": 4.5,
+     "topic": "a",
+     "answerSource": "key",
+     "explanation": "A crimson red flame means lithium, and lithium chloride is the soluble, neutral lithium powder.",
+     "accept": [
+      "lithium chloride"
+     ]
+    },
+    {
+     "id": "q2b",
+     "num": "2b",
+     "type": "short",
+     "prompt": "Give the chemical formula of solid 2 (lithium chloride).",
+     "points": 2,
+     "topic": "a",
+     "answerSource": "key",
+     "explanation": "Lithium chloride is LiCl.",
+     "accept": [
+      "LiCl"
+     ]
+    },
+    {
+     "id": "q3a",
+     "num": "3a",
+     "type": "short",
+     "prompt": "Identify solid 3.",
+     "points": 4.5,
+     "topic": "a",
+     "answerSource": "key",
+     "explanation": "Orange-red flame = calcium; insoluble and fizzes with HCl (CO₂ released from the carbonate).",
+     "accept": [
+      "calcium carbonate"
+     ]
+    },
+    {
+     "id": "q3b",
+     "num": "3b",
+     "type": "short",
+     "prompt": "Give the chemical formula of solid 3 (calcium carbonate).",
+     "points": 2,
+     "topic": "a",
+     "answerSource": "key",
+     "explanation": "Calcium carbonate is CaCO₃.",
+     "accept": [
+      "CaCO3",
+      "CaCO₃"
+     ]
+    },
+    {
+     "id": "q4a",
+     "num": "4a",
+     "type": "short",
+     "prompt": "Identify solid 4.",
+     "points": 4.5,
+     "topic": "a",
+     "answerSource": "key",
+     "explanation": "Yellow-orange flame = sodium; soluble, slightly basic (pH 8) and bubbles with HCl, so it is sodium bicarbonate.",
+     "accept": [
+      "sodium hydrogen carbonate",
+      "sodium bicarbonate",
+      "baking soda",
+      "sodium hydrogencarbonate"
+     ]
+    },
+    {
+     "id": "q4b",
+     "num": "4b",
+     "type": "short",
+     "prompt": "Give the chemical formula of solid 4 (sodium hydrogen carbonate).",
+     "points": 2,
+     "topic": "a",
+     "answerSource": "key",
+     "explanation": "Sodium hydrogen carbonate is NaHCO₃.",
+     "accept": [
+      "NaHCO3",
+      "NaHCO₃"
+     ]
+    },
+    {
+     "id": "q5a",
+     "num": "5a",
+     "type": "short",
+     "prompt": "Identify solid 5.",
+     "points": 4.5,
+     "topic": "a",
+     "answerSource": "key",
+     "explanation": "Calcium flame and insoluble, but no fizzing with HCl, so it is the sulfate rather than the carbonate.",
+     "accept": [
+      "calcium sulfate",
+      "calcium sulphate"
+     ]
+    },
+    {
+     "id": "q5b",
+     "num": "5b",
+     "type": "short",
+     "prompt": "Give the chemical formula of solid 5 (calcium sulfate).",
+     "points": 2,
+     "topic": "a",
+     "answerSource": "key",
+     "explanation": "Calcium sulfate is CaSO₄.",
+     "accept": [
+      "CaSO4",
+      "CaSO₄"
+     ]
+    },
+    {
+     "id": "q6a",
+     "num": "6a",
+     "type": "short",
+     "prompt": "Identify solid 6.",
+     "points": 4.5,
+     "topic": "a",
+     "answerSource": "key",
+     "explanation": "No flame color (organic), soluble, and Benedict's negative: a non-reducing sugar, sucrose.",
+     "accept": [
+      "sucrose",
+      "table sugar"
+     ]
+    },
+    {
+     "id": "q6b",
+     "num": "6b",
+     "type": "short",
+     "prompt": "Give the chemical formula of solid 6 (sucrose).",
+     "points": 2,
+     "topic": "a",
+     "answerSource": "key",
+     "explanation": "Sucrose is C₁₂H₂₂O₁₁.",
+     "accept": [
+      "C12H22O11",
+      "C₁₂H₂₂O₁₁"
+     ]
+    },
+    {
+     "id": "q7a",
+     "num": "7a",
+     "type": "short",
+     "prompt": "Identify solid 7.",
+     "points": 4.5,
+     "topic": "a",
+     "answerSource": "key",
+     "explanation": "Sodium flame, soluble, slightly basic (pH 8) but no fizzing with HCl, so it is sodium acetate rather than sodium bicarbonate.",
+     "accept": [
+      "sodium acetate"
+     ]
+    },
+    {
+     "id": "q7b",
+     "num": "7b",
+     "type": "short",
+     "prompt": "Give the chemical formula of solid 7 (sodium acetate).",
+     "points": 2,
+     "topic": "a",
+     "answerSource": "key",
+     "explanation": "Sodium acetate is NaC₂H₃O₂.",
+     "accept": [
+      "NaC2H3O2",
+      "NaC₂H₃O₂",
+      "CH3COONa",
+      "NaCH3COO",
+      "C2H3NaO2",
+      "CH₃COONa"
+     ]
+    },
+    {
+     "id": "q8a",
+     "num": "8a",
+     "type": "short",
+     "prompt": "Identify solid 8.",
+     "points": 4.5,
+     "topic": "a",
+     "answerSource": "key",
+     "explanation": "No flame color, soluble, and positive Benedict's test (orange when heated): a reducing sugar, glucose.",
+     "accept": [
+      "glucose",
+      "dextrose"
+     ]
+    },
+    {
+     "id": "q8b",
+     "num": "8b",
+     "type": "short",
+     "prompt": "Give the chemical formula of solid 8 (glucose).",
+     "points": 2,
+     "topic": "a",
+     "answerSource": "key",
+     "explanation": "Glucose is C₆H₁₂O₆.",
+     "accept": [
+      "C6H12O6",
+      "C₆H₁₂O₆"
+     ]
+    },
+    {
+     "id": "q9a",
+     "num": "9a",
+     "type": "short",
+     "prompt": "Identify solid 9.",
+     "points": 4.5,
+     "topic": "a",
+     "answerSource": "key",
+     "explanation": "Green flame from boron and an acidic pH of 4 identify boric acid.",
+     "accept": [
+      "boric acid"
+     ]
+    },
+    {
+     "id": "q9b",
+     "num": "9b",
+     "type": "short",
+     "prompt": "Give the chemical formula of solid 9 (boric acid).",
+     "points": 2,
+     "topic": "a",
+     "answerSource": "key",
+     "explanation": "Boric acid is H₃BO₃.",
+     "accept": [
+      "H3BO3",
+      "H₃BO₃",
+      "B(OH)3"
+     ]
+    },
+    {
+     "id": "q10a",
+     "num": "10a",
+     "type": "short",
+     "prompt": "Identify solid 10.",
+     "points": 4.5,
+     "topic": "a",
+     "answerSource": "key",
+     "explanation": "Iodine turns blue-black only with starch; it is also insoluble with no flame color.",
+     "accept": [
+      "cornstarch",
+      "corn starch",
+      "starch"
+     ]
+    },
+    {
+     "id": "q10b",
+     "num": "10b",
+     "type": "short",
+     "prompt": "Give the chemical formula of solid 10 (cornstarch).",
+     "points": 2,
+     "topic": "a",
+     "answerSource": "key",
+     "explanation": "Cornstarch is C₂₇H₄₈O₂₀.",
+     "accept": [
+      "C27H48O20",
+      "C₂₇H₄₈O₂₀",
+      "(C6H10O5)n"
+     ]
+    },
+    {
+     "id": "q11",
+     "num": "11",
+     "type": "free",
+     "prompt": "In the baking world, sodium bicarbonate is a leavening agent: vital to the formation of light and airy food textures. Enid's bread loaf recipe currently includes sodium bicarbonate. Should she add an acidic substance into her bread loaf recipe to make it more airy? Why or why not?",
+     "points": 4,
+     "topic": "a",
+     "answerSource": "key",
+     "explanation": "On heating alone, 2 NaHCO₃ → Na₂CO₃ + H₂O + CO₂ releases only half the carbon as CO₂; with acid, NaHCO₃ + H⁺ → Na⁺ + H₂O + CO₂ releases all of it.",
+     "rubric": [
+      {
+       "text": "Yes",
+       "pts": 1
+      },
+      {
+       "text": "Sodium bicarbonate is a base",
+       "pts": 1
+      },
+      {
+       "text": "Adding an acid causes an acid-base reaction with the bicarbonate",
+       "pts": 1
+      },
+      {
+       "text": "The acid-base reaction produces more CO₂ (about twice as much) than heat decomposition of sodium bicarbonate alone",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Yes. Sodium bicarbonate is a base, so adding an acid causes an acid-base reaction that releases CO₂. This produces more CO₂ (about twice as much) than heating sodium bicarbonate alone, so the bread rises more and is airier."
+    },
+    {
+     "id": "q12",
+     "num": "12",
+     "type": "short",
+     "prompt": "Balance the following chemical equation. Give the four coefficients in order.\n__ Na + __ NaNO₃ → __ Na₂O + __ N₂",
+     "points": 3,
+     "topic": "a",
+     "answerSource": "key",
+     "explanation": "10 Na + 2 NaNO₃ → 6 Na₂O + N₂. Check: Na 12 = 12, N 2 = 2, O 6 = 6.",
+     "accept": [
+      "10, 2, 6, 1",
+      "10 2 6 1",
+      "10,2,6,1",
+      "10; 2; 6; 1"
+     ]
+    },
+    {
+     "id": "q13",
+     "num": "13",
+     "type": "short",
+     "prompt": "Balance the following chemical equation. Give the four coefficients in order.\n__ Al(OH)₃ + __ H₂CO₃ → __ Al₂(CO₃)₃ + __ H₂O",
+     "points": 3,
+     "topic": "a",
+     "answerSource": "key",
+     "explanation": "2 Al(OH)₃ + 3 H₂CO₃ → Al₂(CO₃)₃ + 6 H₂O. Check: Al 2 = 2, C 3 = 3, H 12 = 12, O 15 = 15.",
+     "accept": [
+      "2, 3, 1, 6",
+      "2 3 1 6",
+      "2,3,1,6",
+      "2; 3; 1; 6"
+     ]
+    },
+    {
+     "id": "q14",
+     "num": "14",
+     "type": "free",
+     "prompt": "What are antacids? Explain their chemical mechanism.",
+     "points": 4,
+     "topic": "a",
+     "answerSource": "key",
+     "explanation": "For example, CaCO₃ + 2 HCl → CaCl₂ + H₂O + CO₂: the base reacts with excess HCl, raising stomach pH.",
+     "rubric": [
+      {
+       "text": "Over-the-counter medications that relieve heartburn/indigestion",
+       "pts": 2
+      },
+      {
+       "text": "They contain alkaline (basic) ions/compounds",
+       "pts": 1
+      },
+      {
+       "text": "which neutralize stomach acid (HCl)",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Antacids are over-the-counter medicines that relieve heartburn and indigestion. Their basic (alkaline) ions, such as carbonate, bicarbonate or hydroxide, neutralize stomach acid."
+    },
+    {
+     "id": "q15",
+     "num": "15",
+     "type": "multi",
+     "prompt": "Which of the following Forensics powders are antacids? Select all that apply.",
+     "points": 2,
+     "topic": "a",
+     "answerSource": "key",
+     "explanation": "Sodium hydrogen carbonate (baking soda) and calcium carbonate (e.g. Tums) are bases that neutralize stomach acid. Magnesium sulfate (Epsom salt) is a laxative, not an antacid.",
+     "choices": [
+      "Glucose",
+      "Sodium hydrogen carbonate",
+      "Calcium carbonate",
+      "Sucrose",
+      "Calcium sulfate",
+      "Magnesium sulfate"
+     ],
+     "answers": [
+      1,
+      2
+     ]
+    },
+    {
+     "id": "q16",
+     "num": "16",
+     "type": "short",
+     "prompt": "Which part of those chemicals (sodium hydrogen carbonate and calcium carbonate) makes it an antacid?",
+     "points": 1,
+     "topic": "a",
+     "answerSource": "key",
+     "explanation": "The carbonate (or bicarbonate) ion is the base that reacts with H⁺ from stomach acid to make water and CO₂.",
+     "accept": [
+      "carbonate ion",
+      "carbonate",
+      "CO₃²⁻",
+      "CO3 2-",
+      "bicarbonate/carbonate ion",
+      "the carbonate group"
+     ]
+    },
+    {
+     "id": "q17",
+     "num": "17",
+     "type": "free",
+     "prompt": "What powder(s) and reagent(s) used in this event are associated with Milk of Magnesia?",
+     "points": 4,
+     "topic": "a",
+     "answerSource": "key",
+     "explanation": "Milk of Magnesia is a suspension of magnesium hydroxide, Mg(OH)₂, which is the white precipitate formed when MgSO₄ is tested with NaOH.",
+     "rubric": [
+      {
+       "text": "Magnesium sulfate (MgSO₄)",
+       "pts": 2
+      },
+      {
+       "text": "Sodium hydroxide (NaOH)",
+       "pts": 2
+      }
+     ],
+     "modelAnswer": "Magnesium sulfate (MgSO₄) and sodium hydroxide (NaOH)."
+    },
+    {
+     "id": "q18",
+     "num": "18",
+     "type": "mc",
+     "prompt": "Is Milk of Magnesia acidic or basic? Does it have a relatively low or high hydronium ion concentration?",
+     "points": 2,
+     "topic": "a",
+     "answerSource": "key",
+     "explanation": "Milk of Magnesia (Mg(OH)₂) is basic (pH about 10.5), and basic solutions have a low H₃O⁺ concentration.",
+     "choices": [
+      "Acidic. High hydronium ion concentration.",
+      "Acidic. Low hydronium ion concentration.",
+      "Basic. High hydronium ion concentration.",
+      "Basic. Low hydronium ion concentration."
+     ],
+     "answer": 3
+    },
+    {
+     "id": "q19",
+     "num": "19",
+     "type": "free",
+     "prompt": "The Nevermore Academy curriculum may define the flame test as magic (or even Pyrochromancy), but it certainly isn't. Describe and explain the atomic-level process for how the flame test works.",
+     "points": 4,
+     "topic": "a",
+     "answerSource": "key",
+     "explanation": "The energy gap ΔE between levels sets the photon's wavelength (E = hc/λ), and the gaps are unique to each element.",
+     "rubric": [
+      {
+       "text": "Heating the metal salt gives energy that excites electrons to a higher energy level",
+       "pts": 1
+      },
+      {
+       "text": "When the electrons fall back to the ground state they release the energy as light",
+       "pts": 1
+      },
+      {
+       "text": "The color of light emitted is different for each element",
+       "pts": 1
+      },
+      {
+       "text": "because each element's atomic structure (energy levels) determines which wavelengths are absorbed/released",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Heat from the flame excites the metal ions' electrons to higher energy levels. When the electrons fall back to their ground state, they release the energy as light. Each element has different energy level spacings, so it emits specific wavelengths, giving a characteristic color."
+    },
+    {
+     "id": "q20",
+     "num": "20",
+     "type": "numeric",
+     "prompt": "What is the speed of red light in a vacuum in meters/second?",
+     "points": 2,
+     "topic": "a",
+     "answerSource": "key",
+     "explanation": "All light travels at c ≈ 3.00 × 10⁸ m/s (exactly 299,792,458 m/s) in a vacuum, whatever its color.",
+     "value": 300000000.0,
+     "tol": 1000000.0,
+     "unit": "m/s"
+    },
+    {
+     "id": "q21a",
+     "num": "21a",
+     "type": "mc",
+     "prompt": "Compared to red light, violet light has ______ wavelengths.",
+     "points": 1,
+     "topic": "a",
+     "answerSource": "key",
+     "explanation": "Violet is at the short-wavelength end of the visible spectrum (about 400 nm vs about 700 nm for red).",
+     "choices": [
+      "shorter",
+      "longer"
+     ],
+     "answer": 0
+    },
+    {
+     "id": "q21b",
+     "num": "21b",
+     "type": "mc",
+     "prompt": "Compared to red light, violet light has ______ energy.",
+     "points": 1,
+     "topic": "a",
+     "answerSource": "key",
+     "explanation": "Photon energy is E = hc/λ, so the shorter wavelength of violet light means more energy.",
+     "choices": [
+      "more",
+      "less"
+     ],
+     "answer": 0
+    },
+    {
+     "id": "q22",
+     "num": "22",
+     "type": "multi",
+     "prompt": "Which of the following chemical analysis tests differentiate sucrose from glucose?",
+     "points": 2,
+     "topic": "a",
+     "answerSource": "corrected",
+     "explanation": "Key corrected: the key lists only Benedict's test. Glucose is a reducing sugar and sucrose isn't, so Tollens', Fehling's and Barfoed's tests also distinguish them the same way, and Seliwanoff's test (for ketoses) turns red quickly with sucrose's fructose but not with glucose. Only the Solvay process (an industrial way to make sodium carbonate) isn't a sugar test.",
+     "choices": [
+      "Tollens' Test",
+      "Seliwanoff's Test",
+      "Benedict's Test",
+      "Solvay Process",
+      "Barfoed's Test",
+      "Fehling's Test"
+     ],
+     "answers": [
+      0,
+      1,
+      2,
+      4,
+      5
+     ]
+    },
+    {
+     "id": "q23",
+     "num": "23",
+     "type": "free",
+     "prompt": "Describe the chemical-structural differences between glucose and sucrose.",
+     "points": 4,
+     "topic": "a",
+     "answerSource": "corrected",
+     "explanation": "Key corrected: the key says sucrose is made of 'a glucose and a sucrose', an obvious typo; sucrose is glucose + fructose. Because both anomeric carbons are tied up in the bond, sucrose is non-reducing.",
+     "rubric": [
+      {
+       "text": "Glucose is a monosaccharide (single sugar unit)",
+       "pts": 1.5
+      },
+      {
+       "text": "Sucrose is a disaccharide",
+       "pts": 1.5
+      },
+      {
+       "text": "Sucrose is made of one glucose and one fructose joined together",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Glucose is a monosaccharide (a single six-carbon sugar ring, C₆H₁₂O₆). Sucrose is a disaccharide (C₁₂H₂₂O₁₁) made of a glucose and a fructose joined by a glycosidic bond."
+    },
+    {
+     "id": "q24",
+     "num": "24",
+     "type": "free",
+     "prompt": "Briefly explain what cobalt blue glass is used for in flame testing.",
+     "points": 4,
+     "topic": "a",
+     "answerSource": "key",
+     "explanation": "Sodium's bright yellow emission hides weaker colors; the blue glass absorbs it.",
+     "rubric": [
+      {
+       "text": "It filters out (absorbs) yellow light",
+       "pts": 2
+      },
+      {
+       "text": "from sodium contamination",
+       "pts": 2
+      }
+     ],
+     "modelAnswer": "Cobalt blue glass filters out the yellow light from sodium contamination, so the flame color of other ions (like potassium) can be seen."
+    },
+    {
+     "id": "q25",
+     "num": "25",
+     "type": "free",
+     "prompt": "What are the 3 main components of Benedict's Solution?",
+     "points": 3,
+     "topic": "a",
+     "answerSource": "key",
+     "explanation": "Copper(II) sulfate supplies the blue Cu²⁺ that reducing sugars reduce to red Cu₂O; sodium carbonate makes it alkaline and sodium citrate keeps the copper dissolved.",
+     "rubric": [
+      {
+       "text": "Sodium carbonate",
+       "pts": 1
+      },
+      {
+       "text": "Sodium citrate",
+       "pts": 1
+      },
+      {
+       "text": "Copper(II) sulfate (pentahydrate)",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Sodium carbonate, sodium citrate, and copper(II) sulfate pentahydrate."
+    }
+   ]
+  },
+  {
+   "title": "Section II: Hairs",
+   "questions": [
+    {
+     "id": "q26a",
+     "num": "26a",
+     "type": "short",
+     "prompt": "Identify hair 1.",
+     "points": 4,
+     "topic": "c",
+     "answerSource": "key",
+     "context": "Four hair samples that did not match any of the staff members were collected from the Academy Kitchen. Microscopic images of each sample were taken.",
+     "figures": [
+      {
+       "page": 9,
+       "imgs": [
+        "p9i1"
+       ]
+      }
+     ],
+     "explanation": "Human hair has a medulla that is narrow and absent, fragmented or interrupted; here the dark medulla appears in broken segments, an interrupted pattern.",
+     "accept": [
+      "human",
+      "brown human hair",
+      "human hair",
+      "brown human"
+     ]
+    },
+    {
+     "id": "q26b",
+     "num": "26b",
+     "type": "short",
+     "prompt": "Hair 1 (human (brown hair)): what type of medulla pattern is shown?",
+     "points": 1,
+     "topic": "c",
+     "answerSource": "key",
+     "context": "Four hair samples that did not match any of the staff members were collected from the Academy Kitchen. Microscopic images of each sample were taken.",
+     "figures": [
+      {
+       "page": 9,
+       "imgs": [
+        "p9i1"
+       ]
+      }
+     ],
+     "explanation": "Human hair has a medulla that is narrow and absent, fragmented or interrupted; here the dark medulla appears in broken segments, an interrupted pattern.",
+     "accept": [
+      "interrupted",
+      "intermittent",
+      "interrupted medulla"
+     ]
+    },
+    {
+     "id": "q27a",
+     "num": "27a",
+     "type": "short",
+     "prompt": "Identify hair 2.",
+     "points": 4,
+     "topic": "c",
+     "answerSource": "key",
+     "context": "Four hair samples that did not match any of the staff members were collected from the Academy Kitchen. Microscopic images of each sample were taken.",
+     "figures": [
+      {
+       "page": 9,
+       "imgs": [
+        "p9i2"
+       ]
+      }
+     ],
+     "explanation": "Squirrel hair has a ladder-like medulla, with cells stacked across the shaft like rungs, as seen here.",
+     "accept": [
+      "squirrel",
+      "squirrel hair"
+     ]
+    },
+    {
+     "id": "q27b",
+     "num": "27b",
+     "type": "short",
+     "prompt": "Hair 2 (squirrel): what type of medulla pattern is shown?",
+     "points": 1,
+     "topic": "c",
+     "answerSource": "key",
+     "context": "Four hair samples that did not match any of the staff members were collected from the Academy Kitchen. Microscopic images of each sample were taken.",
+     "figures": [
+      {
+       "page": 9,
+       "imgs": [
+        "p9i2"
+       ]
+      }
+     ],
+     "explanation": "Squirrel hair has a ladder-like medulla, with cells stacked across the shaft like rungs, as seen here.",
+     "accept": [
+      "ladder",
+      "ladder medulla",
+      "uniserial ladder",
+      "multiserial ladder"
+     ]
+    },
+    {
+     "id": "q28a",
+     "num": "28a",
+     "type": "short",
+     "prompt": "Identify hair 3.",
+     "points": 4,
+     "topic": "c",
+     "answerSource": "key",
+     "context": "Four hair samples that did not match any of the staff members were collected from the Academy Kitchen. Microscopic images of each sample were taken.",
+     "figures": [
+      {
+       "page": 9,
+       "imgs": [
+        "p9i3"
+       ]
+      }
+     ],
+     "explanation": "Cow hair has a wide, continuous medulla running the length of the shaft, seen here as the solid dark band.",
+     "accept": [
+      "cow",
+      "cattle",
+      "cow hair",
+      "bovine"
+     ]
+    },
+    {
+     "id": "q28b",
+     "num": "28b",
+     "type": "short",
+     "prompt": "Hair 3 (cow): what type of medulla pattern is shown?",
+     "points": 1,
+     "topic": "c",
+     "answerSource": "key",
+     "context": "Four hair samples that did not match any of the staff members were collected from the Academy Kitchen. Microscopic images of each sample were taken.",
+     "figures": [
+      {
+       "page": 9,
+       "imgs": [
+        "p9i3"
+       ]
+      }
+     ],
+     "explanation": "Cow hair has a wide, continuous medulla running the length of the shaft, seen here as the solid dark band.",
+     "accept": [
+      "continuous",
+      "continuous medulla"
+     ]
+    },
+    {
+     "id": "q29a",
+     "num": "29a",
+     "type": "short",
+     "prompt": "Identify hair 4.",
+     "points": 4,
+     "topic": "c",
+     "answerSource": "key",
+     "context": "Four hair samples that did not match any of the staff members were collected from the Academy Kitchen. Microscopic images of each sample were taken.",
+     "figures": [
+      {
+       "page": 9,
+       "imgs": [
+        "p9i4"
+       ]
+      }
+     ],
+     "explanation": "Bat hair has distinctive stacked crown-like (coronal) scales that give the shaft a jagged outline. (Some references call bat scales spinous; the key says coronal.)",
+     "accept": [
+      "bat",
+      "bat hair"
+     ]
+    },
+    {
+     "id": "q29b",
+     "num": "29b",
+     "type": "short",
+     "prompt": "Hair 4 (bat): what type of cuticle scale pattern is shown?",
+     "points": 1,
+     "topic": "c",
+     "answerSource": "key",
+     "context": "Four hair samples that did not match any of the staff members were collected from the Academy Kitchen. Microscopic images of each sample were taken.",
+     "figures": [
+      {
+       "page": 9,
+       "imgs": [
+        "p9i4"
+       ]
+      }
+     ],
+     "explanation": "Bat hair has distinctive stacked crown-like (coronal) scales that give the shaft a jagged outline. (Some references call bat scales spinous; the key says coronal.)",
+     "accept": [
+      "coronal",
+      "coronal scales",
+      "crown"
+     ]
+    },
+    {
+     "id": "q30",
+     "num": "30",
+     "type": "free",
+     "prompt": "What are the 3 parts of the hair shaft from innermost to outermost?",
+     "points": 2.5,
+     "topic": "c",
+     "answerSource": "key",
+     "explanation": "The medulla is the central core, the cortex holds the pigment and makes up most of the shaft, and the cuticle is the outer layer of scales.",
+     "rubric": [
+      {
+       "text": "Medulla",
+       "pts": 0.5
+      },
+      {
+       "text": "Cortex",
+       "pts": 0.5
+      },
+      {
+       "text": "Cuticle",
+       "pts": 0.5
+      },
+      {
+       "text": "Correct order: medulla → cortex → cuticle",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Medulla (innermost), cortex, cuticle (outermost)."
+    },
+    {
+     "id": "q31a",
+     "num": "31A",
+     "type": "short",
+     "prompt": "Label A on the diagram of a typical hair follicle.",
+     "points": 1,
+     "topic": "c",
+     "answerSource": "key",
+     "figures": [
+      {
+       "page": 10,
+       "imgs": [
+        "p10i1"
+       ]
+      }
+     ],
+     "explanation": "A is the epidermis.",
+     "accept": [
+      "epidermis"
+     ]
+    },
+    {
+     "id": "q31b",
+     "num": "31B",
+     "type": "short",
+     "prompt": "Label B on the diagram of a typical hair follicle.",
+     "points": 1,
+     "topic": "c",
+     "answerSource": "key",
+     "figures": [
+      {
+       "page": 10,
+       "imgs": [
+        "p10i1"
+       ]
+      }
+     ],
+     "explanation": "B is the dermis.",
+     "accept": [
+      "dermis"
+     ]
+    },
+    {
+     "id": "q31c",
+     "num": "31C",
+     "type": "short",
+     "prompt": "Label C on the diagram of a typical hair follicle.",
+     "points": 1,
+     "topic": "c",
+     "answerSource": "key",
+     "figures": [
+      {
+       "page": 10,
+       "imgs": [
+        "p10i1"
+       ]
+      }
+     ],
+     "explanation": "C is the papilla.",
+     "accept": [
+      "papilla",
+      "dermal papilla",
+      "hair papilla"
+     ]
+    },
+    {
+     "id": "q31d",
+     "num": "31D",
+     "type": "short",
+     "prompt": "Label D on the diagram of a typical hair follicle.",
+     "points": 1,
+     "topic": "c",
+     "answerSource": "key",
+     "figures": [
+      {
+       "page": 10,
+       "imgs": [
+        "p10i1"
+       ]
+      }
+     ],
+     "explanation": "D is the hair shaft.",
+     "accept": [
+      "hair shaft",
+      "shaft",
+      "hair"
+     ]
+    },
+    {
+     "id": "q31e",
+     "num": "31E",
+     "type": "short",
+     "prompt": "Label E on the diagram of a typical hair follicle.",
+     "points": 1,
+     "topic": "c",
+     "answerSource": "key",
+     "figures": [
+      {
+       "page": 10,
+       "imgs": [
+        "p10i1"
+       ]
+      }
+     ],
+     "explanation": "E is the sebaceous gland.",
+     "accept": [
+      "sebaceous gland",
+      "oil gland",
+      "sebaceous"
+     ]
+    },
+    {
+     "id": "q31f",
+     "num": "31F",
+     "type": "short",
+     "prompt": "Label F on the diagram of a typical hair follicle.",
+     "points": 1,
+     "topic": "c",
+     "answerSource": "key",
+     "figures": [
+      {
+       "page": 10,
+       "imgs": [
+        "p10i1"
+       ]
+      }
+     ],
+     "explanation": "F is the arrector pili muscle.",
+     "accept": [
+      "arrector pili muscle",
+      "arrector pili",
+      "erector pili",
+      "arrector pili muscles"
+     ]
+    },
+    {
+     "id": "q31g",
+     "num": "31G",
+     "type": "short",
+     "prompt": "Label G on the diagram of a typical hair follicle.",
+     "points": 1,
+     "topic": "c",
+     "answerSource": "key",
+     "figures": [
+      {
+       "page": 10,
+       "imgs": [
+        "p10i1"
+       ]
+      }
+     ],
+     "explanation": "G is the bulge.",
+     "accept": [
+      "bulge",
+      "bulge region",
+      "hair bulge",
+      "follicle bulge"
+     ]
+    },
+    {
+     "id": "q32a",
+     "num": "32a",
+     "type": "short",
+     "prompt": "What type of reaction occurs when hair is bleached?",
+     "points": 2,
+     "topic": "c",
+     "answerSource": "key",
+     "explanation": "Bleach (usually hydrogen peroxide) is an oxidizing agent; bleaching is an oxidation (redox) reaction.",
+     "accept": [
+      "redox",
+      "oxidation",
+      "oxidation-reduction",
+      "oxidation reduction",
+      "oxidation reaction"
+     ]
+    },
+    {
+     "id": "q32b",
+     "num": "32b",
+     "type": "short",
+     "prompt": "What compound is broken down in the bleaching process that alters hair color?",
+     "points": 1,
+     "topic": "c",
+     "answerSource": "key",
+     "explanation": "The oxidizer breaks down melanin, the pigment in the cortex, which lightens the hair.",
+     "accept": [
+      "melanin"
+     ]
+    },
+    {
+     "id": "q33",
+     "num": "33",
+     "type": "mc",
+     "prompt": "On average, how long does it take for hair to grow 1 centimeter?",
+     "points": 1.5,
+     "topic": "c",
+     "answerSource": "key",
+     "explanation": "Scalp hair grows about 1 cm (roughly half an inch) per month.",
+     "choices": [
+      "Half a month",
+      "1 month",
+      "2 months",
+      "3 months"
+     ],
+     "answer": 1
+    },
+    {
+     "id": "q34",
+     "num": "34",
+     "type": "free",
+     "prompt": "How long is the catagen phase of hair growth? Approximately what percent of hair is in the anagen phase at any given time?",
+     "points": 3,
+     "topic": "c",
+     "answerSource": "key",
+     "explanation": "Anagen lasts years, so most hairs are growing; catagen is a short transition before the telogen (resting) phase.",
+     "rubric": [
+      {
+       "text": "Catagen lasts about 10-14 days (2-3 weeks)",
+       "pts": 1.5
+      },
+      {
+       "text": "About 85-90% of hairs are in anagen",
+       "pts": 1.5
+      }
+     ],
+     "modelAnswer": "The catagen (transition) phase lasts about 10-14 days, and about 85-90% of scalp hairs are in the anagen (growth) phase at any time."
+    },
+    {
+     "id": "q35a",
+     "num": "35a",
+     "type": "short",
+     "prompt": "What is the name of the scalp disorder that causes thinning or shedding of the hair by making it enter the telogen phase prematurely?",
+     "points": 2,
+     "topic": "c",
+     "answerSource": "key",
+     "explanation": "Telogen effluvium: stress, illness or other shocks push many hairs into the resting (telogen) phase early, and they shed a few months later.",
+     "accept": [
+      "telogen effluvium"
+     ]
+    },
+    {
+     "id": "q35b",
+     "num": "35b",
+     "type": "short",
+     "prompt": "Who discovered telogen effluvium?",
+     "points": 1,
+     "topic": "c",
+     "answerSource": "key",
+     "explanation": "Dermatologist Albert Kligman described telogen effluvium in 1961.",
+     "accept": [
+      "Albert Kligman",
+      "Kligman",
+      "Albert M. Kligman"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Section III: Fibers",
+   "questions": [
+    {
+     "id": "q36a",
+     "num": "36a",
+     "type": "short",
+     "prompt": "Identify fiber 1 (collected from the Academy Kitchen).",
+     "points": 4,
+     "topic": "c",
+     "answerSource": "key",
+     "context": "Four fiber samples were collected from the crime scene and a microscopic analysis was conducted.",
+     "figures": [
+      {
+       "page": 12,
+       "imgs": [
+        "p12i1"
+       ]
+      }
+     ],
+     "explanation": "Flat, ribbon-like fibers with twists (convolutions) are cotton, a plant fiber.",
+     "accept": [
+      "cotton"
+     ]
+    },
+    {
+     "id": "q36b",
+     "num": "36b",
+     "type": "mc",
+     "prompt": "Fiber 1 (cotton): is this an animal, plant, or synthetic fiber?",
+     "points": 1,
+     "topic": "c",
+     "answerSource": "key",
+     "figures": [
+      {
+       "page": 12,
+       "imgs": [
+        "p12i1"
+       ]
+      }
+     ],
+     "explanation": "Cotton is a plant fiber.",
+     "choices": [
+      "Animal",
+      "Plant",
+      "Synthetic"
+     ],
+     "answer": 1
+    },
+    {
+     "id": "q37a",
+     "num": "37a",
+     "type": "short",
+     "prompt": "Identify fiber 2 (collected from the Academy Kitchen).",
+     "points": 4,
+     "topic": "c",
+     "answerSource": "key",
+     "context": "Four fiber samples were collected from the crime scene and a microscopic analysis was conducted.",
+     "figures": [
+      {
+       "page": 12,
+       "box": [
+        0.31,
+        0.44,
+        0.59,
+        0.605
+       ]
+      }
+     ],
+     "explanation": "Smooth, uniform rod-like fibers with no surface features are synthetic; the key identifies them as polyester.",
+     "accept": [
+      "polyester",
+      "PET",
+      "polyethylene terephthalate"
+     ]
+    },
+    {
+     "id": "q37b",
+     "num": "37b",
+     "type": "mc",
+     "prompt": "Fiber 2 (polyester): is this an animal, plant, or synthetic fiber?",
+     "points": 1,
+     "topic": "c",
+     "answerSource": "key",
+     "figures": [
+      {
+       "page": 12,
+       "box": [
+        0.31,
+        0.44,
+        0.59,
+        0.605
+       ]
+      }
+     ],
+     "explanation": "Polyester is a synthetic fiber.",
+     "choices": [
+      "Animal",
+      "Plant",
+      "Synthetic"
+     ],
+     "answer": 2
+    },
+    {
+     "id": "q38a",
+     "num": "38a",
+     "type": "short",
+     "prompt": "Identify fiber 3 (collected from the Refreshments Table).",
+     "points": 4,
+     "topic": "c",
+     "answerSource": "key",
+     "context": "Four fiber samples were collected from the crime scene and a microscopic analysis was conducted.",
+     "figures": [
+      {
+       "page": 12,
+       "imgs": [
+        "p12i3"
+       ]
+      }
+     ],
+     "explanation": "Fine, smooth, glossy filaments in bundles with no scales are silk, an animal (protein) fiber.",
+     "accept": [
+      "silk"
+     ]
+    },
+    {
+     "id": "q38b",
+     "num": "38b",
+     "type": "mc",
+     "prompt": "Fiber 3 (silk): is this an animal, plant, or synthetic fiber?",
+     "points": 1,
+     "topic": "c",
+     "answerSource": "key",
+     "figures": [
+      {
+       "page": 12,
+       "imgs": [
+        "p12i3"
+       ]
+      }
+     ],
+     "explanation": "Silk is an animal fiber.",
+     "choices": [
+      "Animal",
+      "Plant",
+      "Synthetic"
+     ],
+     "answer": 0
+    },
+    {
+     "id": "q39a",
+     "num": "39a",
+     "type": "short",
+     "prompt": "Identify fiber 4 (collected from the Refreshments Table).",
+     "points": 4,
+     "topic": "c",
+     "answerSource": "key",
+     "context": "Four fiber samples were collected from the crime scene and a microscopic analysis was conducted.",
+     "figures": [
+      {
+       "page": 13,
+       "imgs": [
+        "p13i1"
+       ]
+      }
+     ],
+     "explanation": "Smooth, glass-like round filaments in this micrograph are nylon, a synthetic fiber.",
+     "accept": [
+      "nylon"
+     ]
+    },
+    {
+     "id": "q39b",
+     "num": "39b",
+     "type": "mc",
+     "prompt": "Fiber 4 (nylon): is this an animal, plant, or synthetic fiber?",
+     "points": 1,
+     "topic": "c",
+     "answerSource": "key",
+     "figures": [
+      {
+       "page": 13,
+       "imgs": [
+        "p13i1"
+       ]
+      }
+     ],
+     "explanation": "Nylon is a synthetic fiber.",
+     "choices": [
+      "Animal",
+      "Plant",
+      "Synthetic"
+     ],
+     "answer": 2
+    },
+    {
+     "id": "q40a",
+     "num": "40a",
+     "type": "short",
+     "prompt": "In the late 1870s, Hilaire de Chardonnet worked with Louis Pasteur to remedy the pandemic hitting French silkworms. After failing to clean up a spill in the darkroom, Chardonnet discovered a compound that could potentially replace silk. What was this compound?",
+     "points": 2,
+     "topic": "c",
+     "answerSource": "key",
+     "explanation": "The dried spill left nitrocellulose fibers; Chardonnet developed them into 'Chardonnet silk', the first artificial silk (an early rayon).",
+     "accept": [
+      "nitrocellulose",
+      "cellulose nitrate",
+      "Chardonnet silk"
+     ]
+    },
+    {
+     "id": "q40b",
+     "num": "40b",
+     "type": "short",
+     "prompt": "What spilled chemical led to Chardonnet's discovery of an artificial silk?",
+     "points": 2,
+     "topic": "c",
+     "answerSource": "key",
+     "explanation": "He spilled collodion (a solution of nitrocellulose in ether and alcohol) used in photography; as it dried it formed long fibers.",
+     "accept": [
+      "collodion"
+     ]
+    },
+    {
+     "id": "q41",
+     "num": "41",
+     "type": "free",
+     "prompt": "What are the 2 main components of silk? When processed for commercial use, which component of silk is typically removed? And, what is the name of that process?",
+     "points": 4,
+     "topic": "c",
+     "answerSource": "key",
+     "explanation": "Removing sericin, usually by boiling in soapy water, leaves the soft, lustrous fibroin filaments.",
+     "rubric": [
+      {
+       "text": "Fibroin",
+       "pts": 1
+      },
+      {
+       "text": "Sericin",
+       "pts": 1
+      },
+      {
+       "text": "Sericin is removed",
+       "pts": 1
+      },
+      {
+       "text": "The process is degumming",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Silk is made of fibroin and sericin. Sericin (the gummy coating) is removed in a process called degumming."
+    },
+    {
+     "id": "q42",
+     "num": "42",
+     "type": "mc",
+     "prompt": "Nylon is characterized by which of the following functional groups?",
+     "points": 2,
+     "topic": "c",
+     "answerSource": "key",
+     "explanation": "Nylons are polyamides: their monomers are linked by amide (–CO–NH–) bonds.",
+     "choices": [
+      "Nitrile",
+      "Ester",
+      "Amine",
+      "Amide",
+      "Imine",
+      "Ketone"
+     ],
+     "answer": 3
+    },
+    {
+     "id": "q43",
+     "num": "43",
+     "type": "free",
+     "prompt": "What plant and part of that plant are each of the plant fibers (cotton and linen) from?",
+     "points": 4,
+     "topic": "c",
+     "answerSource": "key",
+     "explanation": "Cotton is a seed-hair fiber and linen is a bast (stem) fiber.",
+     "rubric": [
+      {
+       "text": "Cotton comes from the cotton plant",
+       "pts": 1
+      },
+      {
+       "text": "specifically the boll (seed case / protective case around the seeds)",
+       "pts": 1
+      },
+      {
+       "text": "Linen comes from the flax plant",
+       "pts": 1
+      },
+      {
+       "text": "specifically the stem (bast)",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Cotton comes from the cotton plant's boll (the protective case around the seeds). Linen comes from the stem of the flax plant."
+    },
+    {
+     "id": "q44",
+     "num": "44",
+     "type": "free",
+     "prompt": "What fiber is the process of mercerization most commonly done with? Who invented mercerization and when?",
+     "points": 3,
+     "topic": "c",
+     "answerSource": "key",
+     "explanation": "Mercerization treats cotton with sodium hydroxide, which swells the fibers and makes them stronger, more lustrous and easier to dye.",
+     "rubric": [
+      {
+       "text": "Cotton",
+       "pts": 1
+      },
+      {
+       "text": "John Mercer",
+       "pts": 1
+      },
+      {
+       "text": "1844",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Cotton. Mercerization was invented by John Mercer in 1844."
+    },
+    {
+     "id": "q45",
+     "num": "45",
+     "type": "multi",
+     "prompt": "Which Forensics fibers does sodium hypochlorite dissolve? Select all that apply.",
+     "points": 2,
+     "topic": "c",
+     "answerSource": "key",
+     "explanation": "Sodium hypochlorite (bleach) dissolves protein (animal) fibers, so silk and wool dissolve, while cellulose and synthetic fibers do not.",
+     "choices": [
+      "Cotton",
+      "Nylon",
+      "Silk",
+      "Spandex",
+      "Wool",
+      "Linen"
+     ],
+     "answers": [
+      2,
+      4
+     ]
+    },
+    {
+     "id": "q46",
+     "num": "46",
+     "type": "mc",
+     "prompt": "What specific property is Spandex best known for?",
+     "points": 1,
+     "topic": "c",
+     "answerSource": "key",
+     "explanation": "Spandex (elastane) can stretch to several times its length and spring back, so it is known for elasticity.",
+     "choices": [
+      "Breathability",
+      "Elasticity",
+      "High absorbency",
+      "Durability under UV light"
+     ],
+     "answer": 1
+    }
+   ]
+  },
+  {
+   "title": "Section IV: Plastics",
+   "context": "Four plastic samples were collected from the Academy Kitchen, with density and flame tests conducted (densities in g/mL):\n# | Corn oil (0.90) | 46% v/v isopropyl alcohol (0.93) | Distilled H₂O (1.00) | 10% NaCl solution (1.07) | Saturated NaCl solution (1.20) | Flame test color\n1 | Sink | Sink | Sink | Sink | Sink | Yellow + green\n2 | Float | Float | Float | Float | Float | Yellow + blue\n3 | Sink | Sink | Sink | Sink | Sink | Yellow\n4 | Sink | Sink | Sink | Float | Float | Yellow",
+   "questions": [
+    {
+     "id": "q47a",
+     "num": "47a",
+     "type": "short",
+     "prompt": "Identify plastic 1.",
+     "points": 4.5,
+     "topic": "b",
+     "answerSource": "key",
+     "explanation": "Density above 1.20 g/mL and a green flame (copper halide/chlorine) identify PVC.",
+     "accept": [
+      "PVC",
+      "polyvinyl chloride",
+      "poly(vinyl chloride)",
+      "V"
+     ]
+    },
+    {
+     "id": "q47b",
+     "num": "47b",
+     "type": "short",
+     "prompt": "Give the monomer formula of plastic 1 (PVC).",
+     "points": 1.5,
+     "topic": "b",
+     "answerSource": "key",
+     "explanation": "The PVC monomer is C₂H₃Cl.",
+     "accept": [
+      "C2H3Cl",
+      "C₂H₃Cl",
+      "CH2=CHCl",
+      "CH2CHCl"
+     ]
+    },
+    {
+     "id": "q47c",
+     "num": "47c",
+     "type": "short",
+     "prompt": "Give the recycling code of plastic 1 (PVC).",
+     "points": 0.5,
+     "topic": "b",
+     "answerSource": "key",
+     "explanation": "PVC has recycling code 3.",
+     "accept": [
+      "3"
+     ]
+    },
+    {
+     "id": "q48a",
+     "num": "48a",
+     "type": "short",
+     "prompt": "Identify plastic 2.",
+     "points": 4.5,
+     "topic": "b",
+     "answerSource": "key",
+     "explanation": "It floats even in corn oil (density below 0.90 g/mL) and burns with a blue-and-yellow flame, which fits polypropylene.",
+     "accept": [
+      "PP",
+      "polypropylene"
+     ]
+    },
+    {
+     "id": "q48b",
+     "num": "48b",
+     "type": "short",
+     "prompt": "Give the monomer formula of plastic 2 (PP).",
+     "points": 1.5,
+     "topic": "b",
+     "answerSource": "key",
+     "explanation": "The PP monomer is C₃H₆.",
+     "accept": [
+      "C3H6",
+      "C₃H₆",
+      "CH2=CHCH3"
+     ]
+    },
+    {
+     "id": "q48c",
+     "num": "48c",
+     "type": "short",
+     "prompt": "Give the recycling code of plastic 2 (PP).",
+     "points": 0.5,
+     "topic": "b",
+     "answerSource": "key",
+     "explanation": "PP has recycling code 5.",
+     "accept": [
+      "5"
+     ]
+    },
+    {
+     "id": "q49a",
+     "num": "49a",
+     "type": "short",
+     "prompt": "Identify plastic 3.",
+     "points": 4.5,
+     "topic": "b",
+     "answerSource": "key",
+     "explanation": "Density above 1.20 g/mL with an ordinary yellow (no green) flame: PETE (about 1.38 g/mL).",
+     "accept": [
+      "PETE",
+      "PET",
+      "polyethylene terephthalate",
+      "poly(ethylene terephthalate)"
+     ]
+    },
+    {
+     "id": "q49b",
+     "num": "49b",
+     "type": "short",
+     "prompt": "Give the monomer formula of plastic 3 (PETE).",
+     "points": 1.5,
+     "topic": "b",
+     "answerSource": "key",
+     "explanation": "The PETE monomer is C₁₀H₈O₄.",
+     "accept": [
+      "C10H8O4",
+      "C₁₀H₈O₄"
+     ]
+    },
+    {
+     "id": "q49c",
+     "num": "49c",
+     "type": "short",
+     "prompt": "Give the recycling code of plastic 3 (PETE).",
+     "points": 0.5,
+     "topic": "b",
+     "answerSource": "key",
+     "explanation": "PETE has recycling code 1.",
+     "accept": [
+      "1"
+     ]
+    },
+    {
+     "id": "q50a",
+     "num": "50a",
+     "type": "short",
+     "prompt": "Identify plastic 4.",
+     "points": 4.5,
+     "topic": "b",
+     "answerSource": "key",
+     "explanation": "Sinks in water but floats in 10% NaCl: density between 1.00 and 1.07 g/mL, which fits polystyrene (about 1.05 g/mL).",
+     "accept": [
+      "PS",
+      "polystyrene"
+     ]
+    },
+    {
+     "id": "q50b",
+     "num": "50b",
+     "type": "short",
+     "prompt": "Give the monomer formula of plastic 4 (PS).",
+     "points": 1.5,
+     "topic": "b",
+     "answerSource": "key",
+     "explanation": "The PS monomer is C₈H₈.",
+     "accept": [
+      "C8H8",
+      "C₈H₈",
+      "C6H5CH=CH2",
+      "styrene"
+     ]
+    },
+    {
+     "id": "q50c",
+     "num": "50c",
+     "type": "short",
+     "prompt": "Give the recycling code of plastic 4 (PS).",
+     "points": 0.5,
+     "topic": "b",
+     "answerSource": "key",
+     "explanation": "PS has recycling code 6.",
+     "accept": [
+      "6"
+     ]
+    },
+    {
+     "id": "q51",
+     "num": "51",
+     "type": "multi",
+     "prompt": "Which of the following functional groups can be found in a polycarbonate monomer? Select all that apply.",
+     "points": 3,
+     "topic": "b",
+     "answerSource": "key",
+     "explanation": "Polycarbonate is made from bisphenol A (two phenol groups on aromatic rings) linked by carbonate ester groups (–O–CO–O–).",
+     "choices": [
+      "Phenol",
+      "Halide",
+      "Aromatic rings",
+      "Carbonate ester",
+      "Ketone",
+      "Amine"
+     ],
+     "answers": [
+      0,
+      2,
+      3
+     ]
+    },
+    {
+     "id": "q52",
+     "num": "52",
+     "type": "multi",
+     "prompt": "Which 2 recycling codes are recycled the most?",
+     "points": 2,
+     "topic": "b",
+     "answerSource": "key",
+     "explanation": "Codes 1 (PETE, e.g. drink bottles) and 2 (HDPE, e.g. milk jugs) are the most widely recycled plastics.",
+     "choices": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6"
+     ],
+     "answers": [
+      0,
+      1
+     ]
+    },
+    {
+     "id": "q53",
+     "num": "53",
+     "type": "mc",
+     "prompt": "Consider the visual representations of tacticity below. What does diagram A represent? Diagram B? Diagram C?",
+     "points": 2,
+     "topic": "b",
+     "answerSource": "key",
+     "figures": [
+      {
+       "page": 16,
+       "imgs": [
+        "p16i1"
+       ]
+      }
+     ],
+     "explanation": "In (a) the side groups alternate sides (syndiotactic), in (b) they are all on the same side (isotactic), and in (c) they are arranged randomly (atactic).",
+     "choices": [
+      "Syndiotacticity, Syndiotacticity, Isotacticity",
+      "Syndiotacticity, Syndiotacticity, Atacticity",
+      "Atacticity, Isotacticity, Syndiotacticity",
+      "Isotacticity, Atacticity, Syndiotacticity",
+      "Syndiotacticity, Isotacticity, Atacticity",
+      "Atacticity, Syndiotacticity, Isotacticity"
+     ],
+     "answer": 4
+    },
+    {
+     "id": "q54",
+     "num": "54",
+     "type": "free",
+     "prompt": "What is the difference between addition and condensation polymerization? Categorize all 8 Forensics plastics based on their polymerization method.",
+     "points": 6,
+     "topic": "b",
+     "answerSource": "key",
+     "explanation": "The vinyl-type plastics polymerize by opening C=C double bonds; polyesters such as PETE and polycarbonate form by linking functional groups and releasing a small molecule (water, methanol or HCl/phenol).",
+     "rubric": [
+      {
+       "text": "Addition polymerization: monomers join without producing a by-product",
+       "pts": 1
+      },
+      {
+       "text": "Condensation polymerization: monomers join and release a by-product such as water",
+       "pts": 1
+      },
+      {
+       "text": "LDPE: addition",
+       "pts": 0.5
+      },
+      {
+       "text": "HDPE: addition",
+       "pts": 0.5
+      },
+      {
+       "text": "PVC: addition",
+       "pts": 0.5
+      },
+      {
+       "text": "PP: addition",
+       "pts": 0.5
+      },
+      {
+       "text": "PS: addition",
+       "pts": 0.5
+      },
+      {
+       "text": "PMMA: addition",
+       "pts": 0.5
+      },
+      {
+       "text": "PETE: condensation",
+       "pts": 0.5
+      },
+      {
+       "text": "PC: condensation",
+       "pts": 0.5
+      }
+     ],
+     "modelAnswer": "Addition polymerization joins monomers (usually through C=C double bonds) without making a by-product; condensation polymerization joins monomers while releasing a small molecule such as water. Addition: LDPE, HDPE, PVC, PP, PS, PMMA. Condensation: PETE, PC."
+    },
+    {
+     "id": "q55",
+     "num": "55",
+     "type": "short",
+     "prompt": "Which Forensics plastics are thermosetting plastics?",
+     "points": 2,
+     "topic": "b",
+     "answerSource": "key",
+     "explanation": "None. All eight Forensics plastics (PETE, HDPE, PVC, LDPE, PP, PS, PMMA, PC) are thermoplastics: they soften when heated and can be remolded.",
+     "accept": [
+      "none",
+      "none of them",
+      "no forensics plastics",
+      "zero"
+     ]
+    },
+    {
+     "id": "q56",
+     "num": "56",
+     "type": "free",
+     "prompt": "What does it mean when a polymer is amorphous? Which Forensics plastics are amorphous?",
+     "points": 3.5,
+     "topic": "b",
+     "answerSource": "key",
+     "explanation": "Amorphous plastics tend to be transparent and soften gradually over a range of temperatures instead of having a sharp melting point.",
+     "rubric": [
+      {
+       "text": "Amorphous: the molecular chains are arranged in a random, disordered, tangled way (no crystalline order)",
+       "pts": 2
+      },
+      {
+       "text": "PS",
+       "pts": 0.5
+      },
+      {
+       "text": "PMMA",
+       "pts": 0.5
+      },
+      {
+       "text": "PC",
+       "pts": 0.5
+      }
+     ],
+     "modelAnswer": "An amorphous polymer has its chains arranged randomly and tangled, with no ordered crystalline regions. Amorphous Forensics plastics: PS, PMMA and PC."
+    }
+   ]
+  },
+  {
+   "title": "Section V: Chromatography",
+   "context": "The ink on the Ricksane-ium baggie label (CS) was analyzed via paper chromatography with a solvent of isopropyl alcohol. The favorite writing utensils of each of the 5 suspects (A Wednesday, B Enid, C Xavier, D Bianca, E Tyler) were also analyzed via paper chromatography with the same solvent. Use the ruler in the figure; the origin line is at 0.7 cm.",
+   "questions": [
+    {
+     "id": "q57",
+     "num": "57",
+     "type": "numeric",
+     "prompt": "Consider the CS sample. How far did the purple dye travel?",
+     "points": 2,
+     "topic": "d",
+     "answerSource": "key",
+     "figures": [
+      {
+       "page": 17,
+       "imgs": [
+        "p17i1"
+       ]
+      }
+     ],
+     "explanation": "The purple spot is at about 3.5 cm and the origin line at 0.7 cm, so it traveled 3.5 − 0.7 = 2.8 cm.",
+     "value": 2.8,
+     "tol": 0.15,
+     "unit": "cm"
+    },
+    {
+     "id": "q58cs",
+     "num": "58-CS",
+     "type": "numeric",
+     "prompt": "Calculate the Rf of the blue dye for sample CS.",
+     "points": 3.5,
+     "topic": "d",
+     "answerSource": "key",
+     "figures": [
+      {
+       "page": 17,
+       "imgs": [
+        "p17i1"
+       ]
+      }
+     ],
+     "explanation": "Rf = (distance traveled by the dye) / (distance traveled by the solvent), both measured from the origin at 0.7 cm: (2.75 − 0.7) / (3.6 − 0.7) ≈ 0.706.",
+     "value": 0.706,
+     "tol": 0.025
+    },
+    {
+     "id": "q58a",
+     "num": "58-A",
+     "type": "numeric",
+     "prompt": "Calculate the Rf of the blue dye for sample A.",
+     "points": 3.5,
+     "topic": "d",
+     "answerSource": "key",
+     "figures": [
+      {
+       "page": 17,
+       "imgs": [
+        "p17i1"
+       ]
+      }
+     ],
+     "explanation": "Rf = (distance traveled by the dye) / (distance traveled by the solvent), both measured from the origin at 0.7 cm: (3.3 − 0.7) / (5.2 − 0.7) ≈ 0.578.",
+     "value": 0.578,
+     "tol": 0.025
+    },
+    {
+     "id": "q58b",
+     "num": "58-B",
+     "type": "numeric",
+     "prompt": "Calculate the Rf of the blue dye for sample B.",
+     "points": 3.5,
+     "topic": "d",
+     "answerSource": "key",
+     "figures": [
+      {
+       "page": 17,
+       "imgs": [
+        "p17i1"
+       ]
+      }
+     ],
+     "explanation": "Rf = (distance traveled by the dye) / (distance traveled by the solvent), both measured from the origin at 0.7 cm: (2.7 − 0.7) / (5.2 − 0.7) ≈ 0.444.",
+     "value": 0.444,
+     "tol": 0.025
+    },
+    {
+     "id": "q58c",
+     "num": "58-C",
+     "type": "numeric",
+     "prompt": "Calculate the Rf of the blue dye for sample C.",
+     "points": 3.5,
+     "topic": "d",
+     "answerSource": "key",
+     "figures": [
+      {
+       "page": 17,
+       "imgs": [
+        "p17i1"
+       ]
+      }
+     ],
+     "explanation": "Rf = (distance traveled by the dye) / (distance traveled by the solvent), both measured from the origin at 0.7 cm: (3.5 − 0.7) / (5.2 − 0.7) ≈ 0.622.",
+     "value": 0.622,
+     "tol": 0.025
+    },
+    {
+     "id": "q58d",
+     "num": "58-D",
+     "type": "numeric",
+     "prompt": "Calculate the Rf of the blue dye for sample D.",
+     "points": 3.5,
+     "topic": "d",
+     "answerSource": "key",
+     "figures": [
+      {
+       "page": 17,
+       "imgs": [
+        "p17i1"
+       ]
+      }
+     ],
+     "explanation": "Rf = (distance traveled by the dye) / (distance traveled by the solvent), both measured from the origin at 0.7 cm: (2.8 − 0.7) / (5.2 − 0.7) ≈ 0.467.",
+     "value": 0.467,
+     "tol": 0.025
+    },
+    {
+     "id": "q58e",
+     "num": "58-E",
+     "type": "numeric",
+     "prompt": "Calculate the Rf of the blue dye for sample E.",
+     "points": 3.5,
+     "topic": "d",
+     "answerSource": "key",
+     "figures": [
+      {
+       "page": 17,
+       "imgs": [
+        "p17i1"
+       ]
+      }
+     ],
+     "explanation": "Rf = (distance traveled by the dye) / (distance traveled by the solvent), both measured from the origin at 0.7 cm: (3.8 − 0.7) / (5.2 − 0.7) ≈ 0.689.",
+     "value": 0.689,
+     "tol": 0.025
+    },
+    {
+     "id": "q59",
+     "num": "59",
+     "type": "mc",
+     "prompt": "Which suspect, if any, wrote the label?",
+     "points": 3,
+     "topic": "d",
+     "answerSource": "key",
+     "figures": [
+      {
+       "page": 17,
+       "imgs": [
+        "p17i1"
+       ]
+      }
+     ],
+     "explanation": "The CS blue dye Rf (about 0.71) is closest to sample E's (about 0.69), so the ink matches Tyler Galpin's pen.",
+     "choices": [
+      "Wednesday Addams",
+      "Enid Sinclair",
+      "Xavier Thorpe",
+      "Bianca Barclay",
+      "Tyler Galpin",
+      "None of them"
+     ],
+     "answer": 4
+    },
+    {
+     "id": "q60",
+     "num": "60",
+     "type": "mc",
+     "prompt": "Which colored dye is the most nonpolar in this scenario?",
+     "points": 2,
+     "topic": "d",
+     "answerSource": "key",
+     "figures": [
+      {
+       "page": 17,
+       "imgs": [
+        "p17i1"
+       ]
+      }
+     ],
+     "explanation": "Key's reasoning: isopropyl alcohol is treated as a polar solvent, so the dye that travels farthest (purple) is the most polar and the dye that travels least (red) the most nonpolar. Note that by the usual normal-phase reasoning (polar paper as the stationary phase) the opposite is often argued, so check what your event supervisor expects.",
+     "choices": [
+      "Purple",
+      "Blue",
+      "Red",
+      "They are all the same polarity.",
+      "None of them have polarity",
+      "Purple and Red."
+     ],
+     "answer": 2
+    },
+    {
+     "id": "q61",
+     "num": "61",
+     "type": "mc",
+     "prompt": "Which colored dye is the most polar in this scenario?",
+     "points": 2,
+     "topic": "d",
+     "answerSource": "key",
+     "figures": [
+      {
+       "page": 17,
+       "imgs": [
+        "p17i1"
+       ]
+      }
+     ],
+     "explanation": "Key's reasoning: isopropyl alcohol is treated as a polar solvent, so the dye that travels farthest (purple) is the most polar and the dye that travels least (red) the most nonpolar. Note that by the usual normal-phase reasoning (polar paper as the stationary phase) the opposite is often argued, so check what your event supervisor expects.",
+     "choices": [
+      "Blue",
+      "Purple",
+      "Red",
+      "They are all the same polarity.",
+      "None of them have polarity",
+      "Purple and Red."
+     ],
+     "answer": 1
+    },
+    {
+     "id": "q62",
+     "num": "62",
+     "type": "short",
+     "prompt": "What are the units for Rf?",
+     "points": 2,
+     "topic": "d",
+     "answerSource": "key",
+     "explanation": "Rf is a ratio of two distances (cm/cm), so the units cancel and it has no units.",
+     "accept": [
+      "none",
+      "no units",
+      "unitless",
+      "dimensionless"
+     ]
+    },
+    {
+     "id": "q63",
+     "num": "63",
+     "type": "mc",
+     "prompt": "What is the difference between normal and reverse phase chromatography?",
+     "points": 2,
+     "topic": "d",
+     "answerSource": "key",
+     "explanation": "Normal-phase chromatography uses a polar stationary phase (like silica) with a less polar mobile phase; reverse-phase uses a nonpolar stationary phase (like C18) with a polar mobile phase.",
+     "choices": [
+      "In normal-phase, stationary phase is polar. In reverse-phase, stationary phase is non-polar.",
+      "In normal-phase, mobile phase is polar. In reverse-phase, mobile phase is non-polar.",
+      "In normal-phase, stationary and mobile phase are the same polarity. In reverse-phase, stationary and mobile phase have different polarities.",
+      "In normal-phase, stationary and mobile phase have different polarities. In reverse-phase, stationary and mobile phase are the same polarity.",
+      "No differences between them."
+     ],
+     "answer": 0
+    },
+    {
+     "id": "q64",
+     "num": "64",
+     "type": "mc",
+     "prompt": "Which of the following compounds is not an appropriate stationary phase for thin-layer chromatography?",
+     "points": 2,
+     "topic": "d",
+     "answerSource": "key",
+     "explanation": "Hexane is a liquid solvent (sometimes used in the mobile phase); silica gel, alumina and cellulose are solid coatings used on TLC plates.",
+     "choices": [
+      "Silica gel",
+      "Alumina",
+      "Cellulose",
+      "Hexane"
+     ],
+     "answer": 3
+    },
+    {
+     "id": "q65",
+     "num": "65",
+     "type": "free",
+     "prompt": "What is the most common element or compound used for the mobile phase in gas chromatography? What is the biggest reason for this?",
+     "points": 4,
+     "topic": "d",
+     "answerSource": "key",
+     "explanation": "The carrier gas only moves the analytes through the column, so it must not react; helium (also nitrogen or hydrogen) is used.",
+     "rubric": [
+      {
+       "text": "Helium",
+       "pts": 2
+      },
+      {
+       "text": "Because it is inert (doesn't react with the sample)",
+       "pts": 1
+      },
+      {
+       "text": "because it has a full valence electron shell",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Helium, because it is an inert gas: with a full valence shell it won't react with the samples or the column."
+    },
+    {
+     "id": "q66",
+     "num": "66",
+     "type": "mc",
+     "prompt": "What is the physical state of the analyte in gas chromatography?",
+     "points": 1,
+     "topic": "d",
+     "answerSource": "key",
+     "explanation": "In GC the sample is vaporized and carried through the column as a gas.",
+     "choices": [
+      "Solid",
+      "Liquid",
+      "Gas",
+      "Plasma",
+      "None of the above."
+     ],
+     "answer": 2
+    },
+    {
+     "id": "q67",
+     "num": "67",
+     "type": "mc",
+     "prompt": "True or false: Gas chromatography does not involve heating any substances.",
+     "points": 1,
+     "topic": "d",
+     "answerSource": "key",
+     "explanation": "False. The injector heats the sample to vaporize it, and the column is held in a heated oven.",
+     "choices": [
+      "True",
+      "False"
+     ],
+     "answer": 1
+    }
+   ]
+  },
+  {
+   "title": "Section VI: Mass Spectrometry",
+   "context": "The chemical trace found on the outside of the \"Ricksane-ium\" baggie was analyzed via mass spectrometry. The results are shown in the figure.",
+   "questions": [
+    {
+     "id": "q68",
+     "num": "68",
+     "type": "numeric",
+     "prompt": "Determine the base peak (give its m/z value).",
+     "points": 4.5,
+     "topic": "d",
+     "answerSource": "key",
+     "figures": [
+      {
+       "page": 20,
+       "imgs": [
+        "p20i1"
+       ]
+      }
+     ],
+     "explanation": "The base peak is the tallest peak in the spectrum (100% abundance), at m/z = 50.",
+     "value": 50,
+     "tol": 0.5,
+     "unit": "m/z"
+    },
+    {
+     "id": "q69",
+     "num": "69",
+     "type": "numeric",
+     "prompt": "Estimate the molar mass of this compound.",
+     "points": 4.5,
+     "topic": "d",
+     "answerSource": "key",
+     "figures": [
+      {
+       "page": 20,
+       "imgs": [
+        "p20i1"
+       ]
+      }
+     ],
+     "explanation": "The molecular ion peak is the peak at the highest m/z, 183, so the molar mass is about 183 g/mol (the key does not accept amu as the unit).",
+     "value": 183,
+     "tol": 0.5,
+     "unit": "g/mol"
+    },
+    {
+     "id": "q70a",
+     "num": "70a",
+     "type": "short",
+     "prompt": "Determine the identity of this compound.",
+     "points": 4,
+     "topic": "d",
+     "answerSource": "key",
+     "context": "Suspects: A Wednesday Addams, B Enid Sinclair, C Xavier Thorpe, D Bianca Barclay, E Tyler Galpin. Chemicals named in the suspect descriptions include glutaraldehyde (C₅H₈O₂), charcoal (C₇H₄O), caffeine (C₈H₁₀N₄O₂) and saccharin (C₇H₅NO₃S).",
+     "figures": [
+      {
+       "page": 20,
+       "imgs": [
+        "p20i1"
+       ]
+      }
+     ],
+     "explanation": "Saccharin (C₇H₅NO₃S) has a molar mass of 183 g/mol, matching the molecular ion; it also links to Tyler's saccharin-sweetened punch.",
+     "accept": [
+      "saccharin"
+     ]
+    },
+    {
+     "id": "q70b",
+     "num": "70b",
+     "type": "short",
+     "prompt": "Give the chemical formula of the compound identified from the mass spectrum (saccharin).",
+     "points": 2,
+     "topic": "d",
+     "answerSource": "key",
+     "explanation": "Saccharin is C₇H₅NO₃S: 7(12) + 5(1) + 14 + 3(16) + 32 = 183 g/mol.",
+     "accept": [
+      "C7H5NO3S",
+      "C₇H₅NO₃S"
+     ]
+    },
+    {
+     "id": "q71",
+     "num": "71",
+     "type": "free",
+     "prompt": "What are the 3 parts of a mass spectrometer?",
+     "points": 3,
+     "topic": "d",
+     "answerSource": "key",
+     "explanation": "The sample is ionized, the ions are separated by mass-to-charge ratio in the analyzer, and the detector records their abundance.",
+     "rubric": [
+      {
+       "text": "Ionizer (ion source)",
+       "pts": 1
+      },
+      {
+       "text": "Mass analyzer",
+       "pts": 1
+      },
+      {
+       "text": "Detector",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Ionizer (ion source), mass analyzer, and detector."
+    },
+    {
+     "id": "q72a",
+     "num": "72a",
+     "type": "numeric",
+     "prompt": "Find the percent abundance of Rickardium-457.",
+     "points": 1,
+     "topic": "d",
+     "answerSource": "key",
+     "context": "A new element named Rickardium has just been discovered. Testing shows that it has an average atomic mass of 459.18 amu and 3 isotopes: Rickardium-457, Rickardium-459, and Rickardium-460. Rickardium-459 is 3 times more abundant than Rickardium-457 in the sample.",
+     "explanation": "Let x = fraction of Rd-457, so Rd-459 = 3x and Rd-460 = 1 − 4x. 457x + 459(3x) + 460(1 − 4x) = 459.18 → 460 − 6x = 459.18 → x = 0.1367. So 13.67% Rd-457, 41.00% Rd-459, 45.33% Rd-460.",
+     "value": 13.67,
+     "tol": 0.1,
+     "unit": "%"
+    },
+    {
+     "id": "q72b",
+     "num": "72b",
+     "type": "numeric",
+     "prompt": "Find the percent abundance of Rickardium-459.",
+     "points": 1,
+     "topic": "d",
+     "answerSource": "key",
+     "context": "A new element named Rickardium has just been discovered. Testing shows that it has an average atomic mass of 459.18 amu and 3 isotopes: Rickardium-457, Rickardium-459, and Rickardium-460. Rickardium-459 is 3 times more abundant than Rickardium-457 in the sample.",
+     "explanation": "Let x = fraction of Rd-457, so Rd-459 = 3x and Rd-460 = 1 − 4x. 457x + 459(3x) + 460(1 − 4x) = 459.18 → 460 − 6x = 459.18 → x = 0.1367. So 13.67% Rd-457, 41.00% Rd-459, 45.33% Rd-460.",
+     "value": 41.0,
+     "tol": 0.2,
+     "unit": "%"
+    },
+    {
+     "id": "q72c",
+     "num": "72c",
+     "type": "numeric",
+     "prompt": "Find the percent abundance of Rickardium-460.",
+     "points": 1,
+     "topic": "d",
+     "answerSource": "key",
+     "context": "A new element named Rickardium has just been discovered. Testing shows that it has an average atomic mass of 459.18 amu and 3 isotopes: Rickardium-457, Rickardium-459, and Rickardium-460. Rickardium-459 is 3 times more abundant than Rickardium-457 in the sample.",
+     "explanation": "Let x = fraction of Rd-457, so Rd-459 = 3x and Rd-460 = 1 − 4x. 457x + 459(3x) + 460(1 − 4x) = 459.18 → 460 − 6x = 459.18 → x = 0.1367. So 13.67% Rd-457, 41.00% Rd-459, 45.33% Rd-460.",
+     "value": 45.33,
+     "tol": 0.15,
+     "unit": "%"
+    },
+    {
+     "id": "q73",
+     "num": "73",
+     "type": "free",
+     "prompt": "In 1912, a scientist improved Wilhelm Wien's 1899 experiment that separated ions based on their charge-to-mass ratio (z/m). This scientist proved that atoms of the same element can have different masses. Who was this scientist? What gas did they use for the described experiment? Describe in one word what they discovered.",
+     "points": 3,
+     "topic": "d",
+     "answerSource": "key",
+     "explanation": "Thomson's positive-ray apparatus showed two parabolas for neon (neon-20 and neon-22), the first evidence of stable isotopes.",
+     "rubric": [
+      {
+       "text": "J. J. Thomson",
+       "pts": 1
+      },
+      {
+       "text": "Neon gas",
+       "pts": 1
+      },
+      {
+       "text": "Isotopes",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "J. J. Thomson; neon; isotopes."
+    },
+    {
+     "id": "q74",
+     "num": "74",
+     "type": "free",
+     "prompt": "What is the difference between hard and soft ionization?",
+     "points": 4,
+     "topic": "d",
+     "answerSource": "key",
+     "explanation": "Electron ionization is the classic hard method; electrospray and MALDI are soft methods used for large molecules.",
+     "rubric": [
+      {
+       "text": "Hard ionization uses high energy",
+       "pts": 1
+      },
+      {
+       "text": "and causes lots of fragmentation",
+       "pts": 1
+      },
+      {
+       "text": "Soft ionization uses low energy",
+       "pts": 1
+      },
+      {
+       "text": "and causes little fragmentation (molecular ion stays intact)",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Hard ionization uses high-energy techniques that cause a lot of fragmentation; soft ionization uses low-energy techniques that cause little fragmentation, so the molecular ion is usually seen."
+    },
+    {
+     "id": "q75",
+     "num": "75",
+     "type": "mc",
+     "prompt": "Is electron ionization (EI) considered hard or soft ionization?",
+     "points": 2,
+     "topic": "d",
+     "answerSource": "key",
+     "explanation": "EI bombards molecules with 70 eV electrons, which causes extensive fragmentation, so it is hard ionization.",
+     "choices": [
+      "Hard ionization",
+      "Soft ionization"
+     ],
+     "answer": 0
+    },
+    {
+     "id": "q76",
+     "num": "76",
+     "type": "mc",
+     "prompt": "Are lighter or heavier ions deflected by the magnetic force to a greater degree?",
+     "points": 2,
+     "topic": "d",
+     "answerSource": "key",
+     "explanation": "For the same charge and speed, lighter ions have less momentum, so the magnetic field bends them more (smaller radius r = mv/qB).",
+     "choices": [
+      "Lighter ions",
+      "Heavier ions"
+     ],
+     "answer": 0
+    }
+   ]
+  },
+  {
+   "title": "Section VII: Fingerprints",
+   "questions": [
+    {
+     "id": "q77",
+     "num": "77",
+     "type": "short",
+     "prompt": "Identify fingerprint 1 (found on the Ricksane-ium baggie).",
+     "points": 3.5,
+     "topic": "e",
+     "answerSource": "key",
+     "context": "Five analyzable fingerprint samples were found at the crime scene (the test says four, but shows five). Assume all of the prints were from the right hand.",
+     "figures": [
+      {
+       "page": 22,
+       "imgs": [
+        "p22i1"
+       ]
+      }
+     ],
+     "explanation": "A whorl pattern with a small circular core inside a loop-like outer pattern is a central pocket loop whorl.",
+     "accept": [
+      "central pocket loop whorl",
+      "central pocket whorl",
+      "central pocket loop"
+     ]
+    },
+    {
+     "id": "q78",
+     "num": "78",
+     "type": "short",
+     "prompt": "Identify fingerprint 2 (found on the Ricksane-ium baggie).",
+     "points": 3.5,
+     "topic": "e",
+     "answerSource": "key",
+     "context": "Five analyzable fingerprint samples were found at the crime scene (the test says four, but shows five). Assume all of the prints were from the right hand.",
+     "figures": [
+      {
+       "page": 22,
+       "imgs": [
+        "p22i2"
+       ]
+      }
+     ],
+     "explanation": "Ridges enter and leave on the same side, toward the little-finger (ulnar) side for a right hand: an ulnar loop.",
+     "accept": [
+      "ulnar loop",
+      "loop"
+     ]
+    },
+    {
+     "id": "q79",
+     "num": "79",
+     "type": "short",
+     "prompt": "Identify fingerprint 3 (found on the Refreshments Table).",
+     "points": 3.5,
+     "topic": "e",
+     "answerSource": "key",
+     "context": "Five analyzable fingerprint samples were found at the crime scene (the test says four, but shows five). Assume all of the prints were from the right hand.",
+     "figures": [
+      {
+       "page": 22,
+       "imgs": [
+        "p22i3"
+       ]
+      }
+     ],
+     "explanation": "Ridges rise in a sharp upthrust (spike) in the center without recurving: a tented arch.",
+     "accept": [
+      "tented arch"
+     ]
+    },
+    {
+     "id": "q80",
+     "num": "80",
+     "type": "short",
+     "prompt": "Identify fingerprint 4 (found on the Refreshments Table).",
+     "points": 3.5,
+     "topic": "e",
+     "answerSource": "key",
+     "context": "Five analyzable fingerprint samples were found at the crime scene (the test says four, but shows five). Assume all of the prints were from the right hand.",
+     "figures": [
+      {
+       "page": 22,
+       "imgs": [
+        "p22i4"
+       ]
+      }
+     ],
+     "explanation": "Two loops curling around each other in an S-shape form a double loop whorl.",
+     "accept": [
+      "double loop whorl",
+      "double loop",
+      "double whorl"
+     ]
+    },
+    {
+     "id": "q81",
+     "num": "81",
+     "type": "short",
+     "prompt": "Identify fingerprint 5 (found on the Refreshments Table).",
+     "points": 3.5,
+     "topic": "e",
+     "answerSource": "key",
+     "context": "Five analyzable fingerprint samples were found at the crime scene (the test says four, but shows five). Assume all of the prints were from the right hand.",
+     "figures": [
+      {
+       "page": 23,
+       "imgs": [
+        "p23i1"
+       ]
+      }
+     ],
+     "explanation": "Ridges flow from one side to the other with a gentle rise in the middle: a plain arch.",
+     "accept": [
+      "plain arch",
+      "arch"
+     ]
+    },
+    {
+     "id": "q82",
+     "num": "82",
+     "type": "numeric",
+     "prompt": "Edmond Locard, \"The Sherlock Holmes of France\", suggested that to declare a fingerprint a match, _____ or more points (minutiae) must match. What number goes in the blank?",
+     "points": 2,
+     "topic": "e",
+     "answerSource": "key",
+     "explanation": "Locard's tripartite rule said that 12 or more matching minutiae give a certain identification.",
+     "value": 12,
+     "tol": 0
+    },
+    {
+     "id": "q83",
+     "num": "83",
+     "type": "short",
+     "prompt": "What other vital forensic science principle did Edmond Locard theorize?",
+     "points": 2,
+     "topic": "e",
+     "answerSource": "key",
+     "explanation": "Locard's exchange principle: every contact leaves a trace, since the perpetrator both brings something to the scene and takes something away.",
+     "accept": [
+      "Locard's exchange principle",
+      "exchange principle",
+      "every contact leaves a trace",
+      "Locard's principle"
+     ]
+    },
+    {
+     "id": "q84",
+     "num": "84",
+     "type": "mc",
+     "prompt": "How many fingerprint profiles, on average, are added to IAFIS each day?",
+     "points": 2,
+     "topic": "e",
+     "answerSource": "key",
+     "explanation": "According to the key, about 63,000 fingerprint records were added to the FBI's IAFIS each day.",
+     "choices": [
+      "7000",
+      "460",
+      "63000",
+      "1200",
+      "500000"
+     ],
+     "answer": 2
+    },
+    {
+     "id": "q85",
+     "num": "85",
+     "type": "free",
+     "prompt": "One way to develop latent fingerprints is by using ninhydrin. Does ninhydrin development work best on porous or nonporous surfaces? Give 2 examples of surfaces ninhydrin development works best on.",
+     "points": 3,
+     "topic": "e",
+     "answerSource": "key",
+     "explanation": "Ninhydrin reacts with amino acids, which soak into porous materials and stay there; on nonporous surfaces they are easily wiped away.",
+     "rubric": [
+      {
+       "text": "Porous surfaces",
+       "pts": 1
+      },
+      {
+       "text": "One example: paper, cardboard or unfinished wood",
+       "pts": 1
+      },
+      {
+       "text": "A second, different example from that list",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Porous surfaces, such as paper and cardboard (also unfinished wood)."
+    },
+    {
+     "id": "q86",
+     "num": "86",
+     "type": "free",
+     "prompt": "How does ninhydrin development chemically work?",
+     "points": 3,
+     "topic": "e",
+     "answerSource": "key",
+     "explanation": "The amino acids in latent print residue are absorbed into paper, so the purple color outlines the ridges.",
+     "rubric": [
+      {
+       "text": "Ninhydrin reacts with primary and secondary amino groups",
+       "pts": 1
+      },
+      {
+       "text": "of the amino acids in sweat residue",
+       "pts": 1
+      },
+      {
+       "text": "to form a purple product, Ruhemann's purple",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Ninhydrin reacts with the amino groups of amino acids in sweat residue to form a purple compound called Ruhemann's purple."
+    },
+    {
+     "id": "q87",
+     "num": "87",
+     "type": "free",
+     "prompt": "In 1933, William Hamm, the president of the Theodore Hamm Brewing Company, was kidnapped by 4 masked men after leaving his office in St. Paul, MN. The kidnappers had Hamm write ransom notes which were then used to collect a sum of $100,000. Investigators found fingerprints on the ransom notes and developed them via the silver nitrate technique. Explain how the silver nitrate development technique chemically works.",
+     "points": 3,
+     "topic": "e",
+     "answerSource": "key",
+     "explanation": "Ag⁺ + Cl⁻ → AgCl; light reduces the AgCl to dark metallic silver, so the print becomes visible.",
+     "rubric": [
+      {
+       "text": "Sweat contains chloride ions (salt, NaCl)",
+       "pts": 1
+      },
+      {
+       "text": "which react with the silver ions in silver nitrate",
+       "pts": 1
+      },
+      {
+       "text": "to form silver chloride (AgCl), a white precipitate (which darkens in light)",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Sweat residue contains chloride ions from salt. They react with the Ag⁺ in silver nitrate to form silver chloride (AgCl), a white precipitate that turns dark when exposed to light, revealing the ridges."
+    },
+    {
+     "id": "q88",
+     "num": "88",
+     "type": "mc",
+     "prompt": "Fingerprints are made up of ___ % water.",
+     "points": 1.5,
+     "topic": "e",
+     "answerSource": "key",
+     "explanation": "Latent print residue is about 95-99% water, with the rest being salts, amino acids and oils, which is why prints dry out over time.",
+     "choices": [
+      "100",
+      "95",
+      "85",
+      "70",
+      "50",
+      "25"
+     ],
+     "answer": 1
+    },
+    {
+     "id": "q89",
+     "num": "89",
+     "type": "short",
+     "prompt": "On which layer of the epidermis are fingerprints formed?",
+     "points": 2,
+     "topic": "e",
+     "answerSource": "key",
+     "explanation": "Fingerprint ridges form in the stratum basale (basal layer), the deepest layer of the epidermis next to the dermis, which is why they grow back the same after minor injuries.",
+     "accept": [
+      "stratum basale",
+      "basal layer",
+      "basale",
+      "stratum germinativum"
+     ]
+    },
+    {
+     "id": "q90",
+     "num": "90",
+     "type": "short",
+     "prompt": "Calculate the Henry Classification for a record of ten fingerprints made up of 8 loops and 2 arches.",
+     "points": 2,
+     "topic": "e",
+     "answerSource": "key",
+     "explanation": "Henry primary classification only counts whorls (plus 1 on the top and bottom). With no whorls, it is (0 + 1)/(0 + 1) = 1/1.",
+     "accept": [
+      "1/1",
+      "1 / 1",
+      "1 over 1"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Section VIII: DNA",
+   "questions": [
+    {
+     "id": "q91",
+     "num": "91",
+     "type": "mc",
+     "prompt": "Which suspect matches the sample found at the crime scene?",
+     "points": 4.5,
+     "topic": "e",
+     "answerSource": "key",
+     "context": "Traces of DNA were found on the \"Ricksane-ium\" baggie. The results of the DNA analysis are shown (L = ladder, CS = crime scene, A-E = suspects: A Wednesday, B Enid, C Xavier, D Bianca, E Tyler).",
+     "figures": [
+      {
+       "page": 25,
+       "imgs": [
+        "p25i1"
+       ]
+      }
+     ],
+     "explanation": "Every band in the CS lane lines up with a band in lane E, so the DNA matches Tyler Galpin.",
+     "choices": [
+      "Wednesday Addams",
+      "Enid Sinclair",
+      "Xavier Thorpe",
+      "Bianca Barclay",
+      "Tyler Galpin",
+      "None of them"
+     ],
+     "answer": 4
+    },
+    {
+     "id": "q92",
+     "num": "92",
+     "type": "short",
+     "prompt": "What method of separation was used above?",
+     "points": 3,
+     "topic": "e",
+     "answerSource": "key",
+     "context": "Traces of DNA were found on the \"Ricksane-ium\" baggie. The results of the DNA analysis are shown (L = ladder, CS = crime scene, A-E = suspects: A Wednesday, B Enid, C Xavier, D Bianca, E Tyler).",
+     "figures": [
+      {
+       "page": 25,
+       "imgs": [
+        "p25i1"
+       ]
+      }
+     ],
+     "explanation": "The bands in lanes of a gel show gel electrophoresis, which separates DNA fragments by size.",
+     "accept": [
+      "gel electrophoresis",
+      "electrophoresis",
+      "agarose gel electrophoresis",
+      "DNA electrophoresis"
+     ]
+    },
+    {
+     "id": "q93",
+     "num": "93",
+     "type": "short",
+     "prompt": "What is Column L typically called when analyzing DNA with this method?",
+     "points": 2,
+     "topic": "e",
+     "answerSource": "key",
+     "figures": [
+      {
+       "page": 25,
+       "imgs": [
+        "p25i1"
+       ]
+      }
+     ],
+     "explanation": "Lane L is a DNA (allele) ladder: fragments of known size used to estimate the size of the sample bands.",
+     "accept": [
+      "DNA ladder",
+      "allele ladder",
+      "allelic ladder",
+      "ladder",
+      "molecular weight marker",
+      "size standard"
+     ]
+    },
+    {
+     "id": "q94",
+     "num": "94",
+     "type": "free",
+     "prompt": "Fill in the blanks. The method above separates molecules by applying an ______ current to a gel matrix to separate them based on ______ and ______.",
+     "points": 3,
+     "topic": "e",
+     "answerSource": "key",
+     "explanation": "DNA is negatively charged (phosphate backbone), so it moves toward the positive electrode, and smaller fragments move faster through the gel.",
+     "rubric": [
+      {
+       "text": "electric current",
+       "pts": 1
+      },
+      {
+       "text": "charge",
+       "pts": 1
+      },
+      {
+       "text": "size",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "An electric current; charge and size."
+    },
+    {
+     "id": "q95",
+     "num": "95",
+     "type": "free",
+     "prompt": "What are the 4 DNA nucleotides? Which ones pair together?",
+     "points": 3,
+     "topic": "e",
+     "answerSource": "key",
+     "explanation": "A purine always pairs with a pyrimidine: A–T with two hydrogen bonds and G–C with three.",
+     "rubric": [
+      {
+       "text": "Adenine",
+       "pts": 0.5
+      },
+      {
+       "text": "Thymine",
+       "pts": 0.5
+      },
+      {
+       "text": "Guanine",
+       "pts": 0.5
+      },
+      {
+       "text": "Cytosine",
+       "pts": 0.5
+      },
+      {
+       "text": "A pairs with T",
+       "pts": 0.5
+      },
+      {
+       "text": "G pairs with C",
+       "pts": 0.5
+      }
+     ],
+     "modelAnswer": "Adenine, thymine, guanine and cytosine. A pairs with T, and G pairs with C."
+    },
+    {
+     "id": "q96",
+     "num": "96",
+     "type": "free",
+     "prompt": "What are the 3 main components of a nucleotide?",
+     "points": 1.5,
+     "topic": "e",
+     "answerSource": "key",
+     "explanation": "The sugar and phosphate form the backbone; the bases carry the genetic information.",
+     "rubric": [
+      {
+       "text": "Phosphate group",
+       "pts": 0.5
+      },
+      {
+       "text": "Pentose (5-carbon) sugar, deoxyribose in DNA",
+       "pts": 0.5
+      },
+      {
+       "text": "Nitrogenous base",
+       "pts": 0.5
+      }
+     ],
+     "modelAnswer": "A phosphate group, a pentose sugar (deoxyribose in DNA) and a nitrogenous base."
+    },
+    {
+     "id": "q97",
+     "num": "97",
+     "type": "free",
+     "prompt": "What are the 3 stages of PCR? What temperature does each roughly occur at?",
+     "points": 3,
+     "topic": "e",
+     "answerSource": "key",
+     "explanation": "Heat separates the strands, cooling lets primers bind, and Taq polymerase copies the DNA at its optimum of about 72 °C.",
+     "rubric": [
+      {
+       "text": "Denaturation",
+       "pts": 0.5
+      },
+      {
+       "text": "at about 95 °C",
+       "pts": 0.5
+      },
+      {
+       "text": "Annealing",
+       "pts": 0.5
+      },
+      {
+       "text": "at about 50-65 °C",
+       "pts": 0.5
+      },
+      {
+       "text": "Extension (elongation)",
+       "pts": 0.5
+      },
+      {
+       "text": "at about 72 °C",
+       "pts": 0.5
+      }
+     ],
+     "modelAnswer": "Denaturation at about 95 °C, annealing at about 50-65 °C, and extension (elongation) at about 72 °C."
+    },
+    {
+     "id": "q98",
+     "num": "98",
+     "type": "numeric",
+     "prompt": "If you start with 3 double strands of DNA, how many copies will you have after 7 PCR cycles?",
+     "points": 2,
+     "topic": "e",
+     "answerSource": "key",
+     "explanation": "Each cycle doubles the DNA: 3 × 2⁷ = 3 × 128 = 384 double-stranded copies.",
+     "value": 384,
+     "tol": 0
+    },
+    {
+     "id": "q99",
+     "num": "99",
+     "type": "numeric",
+     "prompt": "If you start with 2 double strands of DNA, how many single strands will you have after 9 PCR cycles?",
+     "points": 2,
+     "topic": "e",
+     "answerSource": "key",
+     "explanation": "2 × 2⁹ = 1024 double strands, and each has 2 single strands: 2048.",
+     "value": 2048,
+     "tol": 0
+    },
+    {
+     "id": "q100",
+     "num": "100",
+     "type": "numeric",
+     "prompt": "DNA found in an abandoned getaway car turned positive for the DNA markers FGA 24,24, TH01 6,8, and D16S539 11,12. If the respective frequencies of these DNA markers in a normal population are 3.6%, 6.8%, and 8.9%, how many people in a population of 3,000,000 people could match this profile?",
+     "points": 2,
+     "topic": "e",
+     "answerSource": "key",
+     "explanation": "Multiply the frequencies (product rule): 0.036 × 0.068 × 0.089 × 3,000,000 ≈ 653 people.",
+     "value": 653,
+     "tol": 1.5,
+     "unit": "people"
+    }
+   ]
+  },
+  {
+   "title": "Section IX: Glass Analysis",
+   "questions": [
+    {
+     "id": "q101",
+     "num": "101",
+     "type": "numeric",
+     "prompt": "Based on the results, what is the refractive index of the glass sample?",
+     "points": 4,
+     "topic": "f",
+     "answerSource": "key",
+     "context": "Small bits of glass were found at the bottom of the punch bowl. Investigators analyzed one of the bits using light: a ray in air at 50° from the normal enters the glass sample and makes an angle of 59.68° with the surface inside the glass (see figure).",
+     "figures": [
+      {
+       "page": 27,
+       "imgs": [
+        "p27i1"
+       ]
+      }
+     ],
+     "explanation": "The 59.68° is measured from the surface, so the angle of refraction is 90° − 59.68° = 30.32°. Snell's law: (1.0003)(sin 50°) = n(sin 30.32°), so n ≈ 1.518.",
+     "value": 1.518,
+     "tol": 0.005
+    },
+    {
+     "id": "q102",
+     "num": "102",
+     "type": "mc",
+     "prompt": "Based on the refractive index of the glass sample, what is the identity of the glass sample?",
+     "points": 2,
+     "topic": "f",
+     "answerSource": "key",
+     "context": "Small bits of glass were found at the bottom of the punch bowl. Investigators analyzed one of the bits using light: a ray in air at 50° from the normal enters the glass sample and makes an angle of 59.68° with the surface inside the glass (see figure).",
+     "explanation": "Soda-lime glass has n ≈ 1.51-1.52. Fused silica (1.46) and borosilicate (1.47) are lower; lead and flint glass are higher (1.55+).",
+     "choices": [
+      "Fused silica glass",
+      "Borosilicate glass",
+      "Soda-lime glass",
+      "Lead glass",
+      "Flint glass"
+     ],
+     "answer": 2
+    },
+    {
+     "id": "q103",
+     "num": "103",
+     "type": "multi",
+     "prompt": "Based on the identity of the glass sample (soda-lime glass), who may this glass evidence incriminate?",
+     "points": 3,
+     "topic": "f",
+     "answerSource": "key",
+     "context": "Suspect A, Wednesday Addams. Fingerprint: double loop whorl. Blood: AB−. Does macabre lab experiments (e.g. radioactive oobleck); embalms animals including squirrels with glutaraldehyde (C₅H₈O₂); PMMA display cases. Wore a black wool cardigan over a cotton dress; black hair. Seen hovering near the refreshments before the blackout.\nSuspect B, Enid Sinclair. Fingerprint: radial loop. Blood: O+. Avid baker (frosted cupcakes); keeps a cow in her dorm, which displeased Weems. White apron, blonde hair covered in ingredients. Wore a polyester rainbow sweater and PS plastic charm bracelets. Brought her own cupcakes to the refreshment table just before the chaos.\nSuspect C, Xavier Thorpe. Fingerprint: tented arch. Blood: A+. Paints and sketches with graphite and charcoal (C₇H₄O); Weems found his anti-Weems art. Glass-blows soda-lime glass vases; dorm full of plants with LDPE ornaments. Blonde. Wore a denim jacket and sneakers. Claimed to be sketching, but was seen walking toward the refreshment table at the blackout.\nSuspect D, Bianca Barclay. Fingerprint: accidental whorl. Blood: B−. Carries a makeup bag, a caffeinated drink (C₈H₁₀N₄O₂) and a pill bottle of antacids; fascinated with circuits (breadboarding, wiring). Wore a silk gown; slick black hair. Had a tense exchange with Weems; says she was \"just dancing\".\nSuspect E, Tyler Galpin. Fingerprint: ulnar loop. Blood: O−. Teacher's pet; got an F and sent to Weems' office over a bat experiment. Sports: dorm has sports equipment, pill bottles of performance supplements and fireworks. Sips from a soda-lime glass \"good-luck punch jar\" sweetened with saccharin (C₇H₅NO₃S). Wore a cotton jacket and polyester shirt. Brunette (per the key).",
+     "explanation": "Soda-lime glass links to Xavier (glass-blows soda-lime vases), Tyler (soda-lime good-luck punch jar) and, per the key, Bianca (mirrors in her makeup bag are usually soda-lime glass).",
+     "choices": [
+      "Wednesday Addams",
+      "Enid Sinclair",
+      "Xavier Thorpe",
+      "Bianca Barclay",
+      "Tyler Galpin"
+     ],
+     "answers": [
+      2,
+      3,
+      4
+     ]
+    },
+    {
+     "id": "q104",
+     "num": "104",
+     "type": "numeric",
+     "prompt": "Based on the refractive index of the glass sample calculated in Question 101, what is the speed of light inside the glass sample?",
+     "points": 3,
+     "topic": "f",
+     "answerSource": "key",
+     "explanation": "n = c/v, so v = c/n = (3.00 × 10⁸ m/s)/1.518 ≈ 1.98 × 10⁸ m/s.",
+     "value": 197600000.0,
+     "tol": 1000000.0,
+     "unit": "m/s"
+    },
+    {
+     "id": "q105",
+     "num": "105",
+     "type": "numeric",
+     "prompt": "What is the speed of green light in a vacuum?",
+     "points": 2,
+     "topic": "f",
+     "answerSource": "key",
+     "explanation": "All colors of light travel at c ≈ 3.00 × 10⁸ m/s in a vacuum.",
+     "value": 300000000.0,
+     "tol": 1000000.0,
+     "unit": "m/s"
+    },
+    {
+     "id": "q106",
+     "num": "106",
+     "type": "free",
+     "prompt": "What is the composition of soda-lime glass? ___% silica, ___% soda, ___% lime, and ___% other materials such as MgO or Al₂O₃.",
+     "points": 2,
+     "topic": "f",
+     "answerSource": "key",
+     "explanation": "Soda (Na₂O) lowers silica's melting point and lime (CaO) makes the glass insoluble in water.",
+     "rubric": [
+      {
+       "text": "About 70% silica",
+       "pts": 0.5
+      },
+      {
+       "text": "About 15% soda",
+       "pts": 0.5
+      },
+      {
+       "text": "About 9% lime",
+       "pts": 0.5
+      },
+      {
+       "text": "About 6% other materials",
+       "pts": 0.5
+      }
+     ],
+     "modelAnswer": "About 70% silica, 15% soda, 9% lime and 6% other materials."
+    },
+    {
+     "id": "q107",
+     "num": "107",
+     "type": "short",
+     "prompt": "What is the chemical formula for the component in borosilicate glass that makes it resistant to thermal shock?",
+     "points": 2,
+     "topic": "f",
+     "answerSource": "key",
+     "explanation": "Boron trioxide (B₂O₃) gives borosilicate glass a low coefficient of thermal expansion, so it resists cracking when heated or cooled quickly.",
+     "accept": [
+      "B2O3",
+      "B₂O₃",
+      "boron trioxide",
+      "boric oxide"
+     ]
+    },
+    {
+     "id": "q108",
+     "num": "108",
+     "type": "free",
+     "prompt": "What is the 3R Rule?",
+     "points": 3,
+     "topic": "f",
+     "answerSource": "key",
+     "explanation": "Looking at the edge of a radial crack, the stress lines meet the side opposite the impact at 90°, which lets investigators tell which side a window was hit from.",
+     "rubric": [
+      {
+       "text": "Radial fractures",
+       "pts": 1
+      },
+      {
+       "text": "form right angles",
+       "pts": 1
+      },
+      {
+       "text": "on the reverse side of the impact",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Radial cracks form a right angle on the reverse side of the force (the side opposite the impact)."
+    }
+   ]
+  },
+  {
+   "title": "Section X: Ballistics",
+   "questions": [
+    {
+     "id": "q109",
+     "num": "109",
+     "type": "mc",
+     "prompt": "Which suspect's gun matches the bullet from the crime scene?",
+     "points": 3,
+     "topic": "f",
+     "answerSource": "key",
+     "context": "A bullet was found in a dusty corner near the refreshments table, though no one heard any shots fired that night. Guns that could fire the same type of bullet were found in the belongings of 3 suspects. The picture shows striations from the crime scene bullet and from test bullets fired from the guns of (A) Enid, (B) Tyler and (C) Wednesday.",
+     "figures": [
+      {
+       "page": 29,
+       "imgs": [
+        "p29i1"
+       ]
+      }
+     ],
+     "explanation": "The striation pattern of the crime scene bullet lines up best with test bullet C, which came from Wednesday's gun.",
+     "choices": [
+      "Wednesday Addams",
+      "Enid Sinclair",
+      "Xavier Thorpe",
+      "Bianca Barclay",
+      "Tyler Galpin",
+      "None of the above"
+     ],
+     "answer": 0
+    },
+    {
+     "id": "q110",
+     "num": "110",
+     "type": "mc",
+     "prompt": "What is the name of the United States' national forensic database relating to ballistics that is used by law enforcement?",
+     "points": 2,
+     "topic": "f",
+     "answerSource": "key",
+     "explanation": "NIBIN, the National Integrated Ballistics Information Network, stores digital images of fired bullets and cartridge cases for comparison.",
+     "choices": [
+      "United States Guns and Bullets Repository",
+      "National Integrated Ballistics Information Network",
+      "National Striations and Casing Database",
+      "NIST Ballistics Toolmark Database"
+     ],
+     "answer": 1
+    },
+    {
+     "id": "q111",
+     "num": "111",
+     "type": "mc",
+     "prompt": "The NIBIN database is managed by which agency?",
+     "points": 2,
+     "topic": "f",
+     "answerSource": "key",
+     "explanation": "NIBIN is run by the ATF (Bureau of Alcohol, Tobacco, Firearms and Explosives).",
+     "choices": [
+      "NIH",
+      "NIJ",
+      "ATF",
+      "DEA",
+      "FWS",
+      "FBI"
+     ],
+     "answer": 2
+    }
+   ]
+  },
+  {
+   "title": "Section XI: Blood",
+   "questions": [
+    {
+     "id": "q112",
+     "num": "112",
+     "type": "short",
+     "prompt": "What is the ABO-Rh blood type of the evidence sample?",
+     "points": 3,
+     "topic": "e",
+     "answerSource": "key",
+     "context": "A minute speck of blood was found on the side of a table in the Academy Kitchen. The blood typing test results are shown (anti-A, anti-B, anti-D and control wells).",
+     "figures": [
+      {
+       "page": 31,
+       "imgs": [
+        "p31i1"
+       ]
+      }
+     ],
+     "explanation": "None of the wells (anti-A, anti-B, anti-D) show clumping (agglutination), so the blood has no A, B or Rh(D) antigens: type O negative.",
+     "accept": [
+      "O-",
+      "O−",
+      "O negative",
+      "O neg"
+     ]
+    },
+    {
+     "id": "q113",
+     "num": "113",
+     "type": "mc",
+     "prompt": "Which suspect do you think the speck of blood in the Academy Kitchen came from?",
+     "points": 2,
+     "topic": "e",
+     "answerSource": "key",
+     "context": "Blood types: Weems A+, Wednesday AB−, Enid O+, Xavier A+, Bianca B−, Tyler O−.",
+     "explanation": "The sample is O−, and Tyler Galpin is the only suspect with type O− blood.",
+     "choices": [
+      "Wednesday Addams",
+      "Enid Sinclair",
+      "Xavier Thorpe",
+      "Bianca Barclay",
+      "Tyler Galpin",
+      "None"
+     ],
+     "answer": 4
+    },
+    {
+     "id": "q114",
+     "num": "114",
+     "type": "numeric",
+     "prompt": "A blood stain found not at the crime scene has a width of 2.13 cm and a length of 2.32 cm. What is the angle of impact in degrees to the nearest whole number?",
+     "points": 2,
+     "topic": "e",
+     "answerSource": "key",
+     "explanation": "Angle of impact = arcsin(width/length) = arcsin(2.13/2.32) = arcsin(0.918) ≈ 67°.",
+     "value": 67,
+     "tol": 0.5,
+     "unit": "°"
+    },
+    {
+     "id": "q115",
+     "num": "115",
+     "type": "numeric",
+     "prompt": "Consider the blood stain in Question 114 (impact angle about 67°). If the horizontal distance from the source point to the impact site was 1 meter, how high above the ground was the source point in meters? Assume the blood droplet traveled in a straight line.",
+     "points": 2,
+     "topic": "e",
+     "answerSource": "key",
+     "explanation": "tan θ = height/distance, so height = 1 m × tan 67° ≈ 2.36 m. (The printed test refers to 'Question 120', a typo for 114.)",
+     "value": 2.36,
+     "tol": 0.05,
+     "unit": "m"
+    },
+    {
+     "id": "q116",
+     "num": "116",
+     "type": "mc",
+     "prompt": "If a blood donor has type A+, can their blood be safely given to someone with type B−?",
+     "points": 1,
+     "topic": "e",
+     "answerSource": "key",
+     "explanation": "No. A B− recipient has anti-A antibodies, and as an Rh− person can make anti-D, so A+ blood would be attacked.",
+     "choices": [
+      "Yes",
+      "No"
+     ],
+     "answer": 1
+    },
+    {
+     "id": "q117",
+     "num": "117",
+     "type": "mc",
+     "prompt": "If a blood donor has type O−, can their blood be safely given to someone with type AB−?",
+     "points": 1,
+     "topic": "e",
+     "answerSource": "key",
+     "explanation": "Yes. O− red cells have no A, B or Rh(D) antigens, so O− is the universal donor.",
+     "choices": [
+      "Yes",
+      "No"
+     ],
+     "answer": 0
+    },
+    {
+     "id": "q118",
+     "num": "118",
+     "type": "short",
+     "prompt": "What is the medical term for the condition that occurs when a person receives an incompatible blood type during a transfusion?",
+     "points": 1,
+     "topic": "e",
+     "answerSource": "key",
+     "explanation": "A hemolytic transfusion reaction: the recipient's antibodies attack and destroy (lyse) the donor's red blood cells.",
+     "accept": [
+      "hemolytic transfusion reaction",
+      "acute hemolytic transfusion reaction",
+      "transfusion reaction",
+      "haemolytic transfusion reaction",
+      "hemolytic reaction"
+     ]
+    },
+    {
+     "id": "q119",
+     "num": "119",
+     "type": "free",
+     "prompt": "The parents of a child have the blood types A− and B−. What blood types can that child NOT have?",
+     "points": 2,
+     "topic": "e",
+     "answerSource": "key",
+     "explanation": "Both parents are Rh− (dd), so the child must be Rh−. A (AO or AA) × B (BO or BB) can produce A, B, AB or O, so all four ABO types are possible, but only as negative.",
+     "rubric": [
+      {
+       "text": "A+",
+       "pts": 0.5
+      },
+      {
+       "text": "B+",
+       "pts": 0.5
+      },
+      {
+       "text": "AB+",
+       "pts": 0.5
+      },
+      {
+       "text": "O+",
+       "pts": 0.5
+      }
+     ],
+     "modelAnswer": "The child cannot be any Rh-positive type: A+, B+, AB+ or O+."
+    },
+    {
+     "id": "q120",
+     "num": "120",
+     "type": "free",
+     "prompt": "How does the Kastle-Meyer test work? Fill in the blanks: The iron found in the ______ of red blood cells catalyzes the ______ reaction between ______ and ______. This creates a ______ product, indicating the possible presence of blood.",
+     "points": 2.5,
+     "topic": "e",
+     "answerSource": "key",
+     "explanation": "The heme acts like a peroxidase: it uses H₂O₂ to oxidize colorless reduced phenolphthalin to pink phenolphthalein. It is a presumptive test only.",
+     "rubric": [
+      {
+       "text": "hemoglobin",
+       "pts": 0.5
+      },
+      {
+       "text": "oxidation-reduction (redox) reaction",
+       "pts": 0.5
+      },
+      {
+       "text": "hydrogen peroxide",
+       "pts": 0.5
+      },
+      {
+       "text": "phenolphthalein (reduced form, phenolphthalin)",
+       "pts": 0.5
+      },
+      {
+       "text": "pink",
+       "pts": 0.5
+      }
+     ],
+     "modelAnswer": "The iron in the hemoglobin of red blood cells catalyzes the oxidation-reduction reaction between hydrogen peroxide and phenolphthalein. This creates a pink product, indicating the possible presence of blood."
+    },
+    {
+     "id": "q121",
+     "num": "121",
+     "type": "multi",
+     "prompt": "What type of evidence is blood type? Select all that apply.",
+     "points": 1.5,
+     "topic": "e",
+     "answerSource": "key",
+     "explanation": "Blood type is class evidence (many people share it), biological evidence, and circumstantial (it suggests but doesn't prove guilt). It can't identify one individual.",
+     "choices": [
+      "Class",
+      "Individual",
+      "Trace",
+      "Biological",
+      "Expert",
+      "Circumstantial"
+     ],
+     "answers": [
+      0,
+      3,
+      5
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Section XII: Analysis Write-Up",
+   "questions": [
+    {
+     "id": "q122",
+     "num": "122",
+     "type": "free",
+     "prompt": "Address all the pieces of evidence that you've been given. Using the identification results done in previous sections, which suspect(s) does each specific piece of evidence point towards as guilty? Explain connections between specific evidence and suspects. Is that evidence admissible? Is it individual or class evidence? Discuss motives and where each piece of evidence was collected from. Finally, claim who you believe without a doubt killed Principal Larissa Weems. Make sure to discuss why that suspect is guilty and why all others are innocent.\n(Reminder: assume that all evidence from the Academy Kitchen has been cleared from belonging to any member of the Academy Staff.)",
+     "points": 194.0,
+     "topic": "g",
+     "answerSource": "key",
+     "context": "Crime scene: At Nevermore Academy's Rave'N Dance, the lights went out for under a minute at 10:42 pm. When they came back on, Principal Larissa Weems had collapsed near the refreshment table, next to a half-eaten cupcake and a spilled punch bowl that tested positive for Ricksane-ium (C₂₀H₂₅N₃O). Evidence was collected from the staff-only Academy Kitchen and from the Refreshments Table. All staff alibis checked out and no evidence traces back to staff. Under a fridge in the kitchen was a plastic baggie with a sticky note reading \"Ricksane-ium\"; it carried fingerprints, DNA and a trace of an unknown chemical.\nVictim: Principal Larissa Weems. Fingerprint: plain arch. Blood: A+. Wore a silk blouse and wool skirt; her hand was cut by her lead crystal punch glass. A strict, disliked principal.\n\nSuspect A, Wednesday Addams. Fingerprint: double loop whorl. Blood: AB−. Does macabre lab experiments (e.g. radioactive oobleck); embalms animals including squirrels with glutaraldehyde (C₅H₈O₂); PMMA display cases. Wore a black wool cardigan over a cotton dress; black hair. Seen hovering near the refreshments before the blackout.\nSuspect B, Enid Sinclair. Fingerprint: radial loop. Blood: O+. Avid baker (frosted cupcakes); keeps a cow in her dorm, which displeased Weems. White apron, blonde hair covered in ingredients. Wore a polyester rainbow sweater and PS plastic charm bracelets. Brought her own cupcakes to the refreshment table just before the chaos.\nSuspect C, Xavier Thorpe. Fingerprint: tented arch. Blood: A+. Paints and sketches with graphite and charcoal (C₇H₄O); Weems found his anti-Weems art. Glass-blows soda-lime glass vases; dorm full of plants with LDPE ornaments. Blonde. Wore a denim jacket and sneakers. Claimed to be sketching, but was seen walking toward the refreshment table at the blackout.\nSuspect D, Bianca Barclay. Fingerprint: accidental whorl. Blood: B−. Carries a makeup bag, a caffeinated drink (C₈H₁₀N₄O₂) and a pill bottle of antacids; fascinated with circuits (breadboarding, wiring). Wore a silk gown; slick black hair. Had a tense exchange with Weems; says she was \"just dancing\".\nSuspect E, Tyler Galpin. Fingerprint: ulnar loop. Blood: O−. Teacher's pet; got an F and sent to Weems' office over a bat experiment. Sports: dorm has sports equipment, pill bottles of performance supplements and fireworks. Sips from a soda-lime glass \"good-luck punch jar\" sweetened with saccharin (C₇H₅NO₃S). Wore a cotton jacket and polyester shirt. Brunette (per the key).\n\nEvidence results (from the earlier sections):\nPowders - Academy Kitchen: 1 calcium nitrate, 2 lithium chloride, 3 calcium carbonate, 4 sodium hydrogen carbonate. Refreshments Table: 5 calcium sulfate, 6 sucrose, 7 sodium acetate, 8 glucose, 9 boric acid, 10 cornstarch.\nHairs (Academy Kitchen): 1 brown human, 2 squirrel, 3 cow, 4 bat.\nFibers: 1 cotton (kitchen), 2 polyester (kitchen), 3 silk (refreshments table), 4 nylon (refreshments table).\nPlastics (Academy Kitchen): 1 PVC, 2 PP, 3 PETE, 4 PS.\nChromatography of the baggie label ink: matches suspect E's pen.\nMass spectrum of the trace on the baggie: saccharin.\nFingerprints: 1 central pocket loop whorl (baggie), 2 ulnar loop (baggie), 3 tented arch (table), 4 double loop whorl (table), 5 plain arch (table).\nDNA on the baggie: matches suspect E.\nGlass in the punch bowl: n = 1.518, soda-lime glass.\nBullet in a dusty corner near the refreshments table: matches Wednesday's gun (guns also found with Enid and Tyler); no shots were heard and no gunshot injury was reported.\nBlood speck in the Academy Kitchen: O−.",
+     "explanation": "Tyler Galpin is guilty: the poison baggie hidden in the staff-only kitchen carries his DNA, his ulnar loop print, his pen's ink and saccharin from his punch, and the kitchen blood is his O− type. The key gives points for every evidence item (ID, location/admissibility, class vs individual, suspect links) and for motives; it does not award points for references to the TV show.",
+     "rubric": [
+      {
+       "text": "Powder 1, calcium nitrate (ID 1): found in the Academy Kitchen, so admissible (1); class evidence (0.5); links Xavier (fertilizer for plants) and Tyler (fireworks) (1.5 each)",
+       "pts": 5.5
+      },
+      {
+       "text": "Powder 2, lithium chloride (ID 1): Academy Kitchen, admissible (1); class (0.5); links Wednesday (chemical experiments), Tyler (fireworks) and Bianca (batteries for circuits) (1.5 each)",
+       "pts": 7
+      },
+      {
+       "text": "Powder 3, calcium carbonate (ID 1): Academy Kitchen, admissible (1); class (0.5); links Bianca (antacids) and Tyler (calcium supplements) (1.5 each)",
+       "pts": 5.5
+      },
+      {
+       "text": "Powder 4, sodium hydrogen carbonate (ID 1): Academy Kitchen, admissible (1); class (0.5); links Enid (baking soda), Tyler (cleaning sports equipment) and Bianca (antacids) (1.5 each)",
+       "pts": 7
+      },
+      {
+       "text": "Powder 5, calcium sulfate (ID 1): Refreshments Table, inadmissible since it could be there even if not the culprit (1); class (0.5); links Xavier (sculpture/fertilizer) (1.5)",
+       "pts": 4
+      },
+      {
+       "text": "Powder 6, sucrose (ID 1): Refreshments Table, inadmissible (1); class (0.5); links Enid (sugar for baking) and Bianca (humectant in cosmetics) (1.5 each)",
+       "pts": 5.5
+      },
+      {
+       "text": "Powder 7, sodium acetate (ID 1): Refreshments Table, inadmissible (1); class (0.5); links Enid (food additive) and Bianca (buffer in cosmetics) (1.5 each)",
+       "pts": 5.5
+      },
+      {
+       "text": "Powder 8, glucose (ID 1): Refreshments Table, inadmissible (1); class (0.5); links no one (1.5)",
+       "pts": 4
+      },
+      {
+       "text": "Powder 9, boric acid (ID 1): Refreshments Table, inadmissible (1); class (0.5); links Xavier (flux in glass-making) and Bianca (cosmetic antiseptic) (1.5 each)",
+       "pts": 5.5
+      },
+      {
+       "text": "Powder 10, cornstarch (ID 1): Refreshments Table, inadmissible (1); class (0.5); links Enid (food thickener) and Wednesday (oobleck) (1.5 each)",
+       "pts": 5.5
+      },
+      {
+       "text": "Hair 1, brown human (ID 1): Academy Kitchen, admissible (1); class (0.5); links Tyler (brunette) (1.5)",
+       "pts": 4
+      },
+      {
+       "text": "Hair 2, squirrel (ID 1): Academy Kitchen, admissible (1); class (0.5); links Wednesday (preserves squirrels) (1.5)",
+       "pts": 4
+      },
+      {
+       "text": "Hair 3, cow (ID 1): Academy Kitchen, admissible (1); class (0.5); links Enid (owns a cow) (1.5)",
+       "pts": 4
+      },
+      {
+       "text": "Hair 4, bat (ID 1): Academy Kitchen, admissible (1); class (0.5); links Tyler (bat experiments) (1.5)",
+       "pts": 4
+      },
+      {
+       "text": "Fiber 1, cotton (ID 1): Academy Kitchen, admissible (1); class (0.5); links Tyler (jacket), Wednesday (dress) and Xavier (denim jacket) (1.5 each)",
+       "pts": 7
+      },
+      {
+       "text": "Fiber 2, polyester (ID 1): Academy Kitchen, admissible (1); class (0.5); links Enid (sweater) and Tyler (shirt) (1.5 each)",
+       "pts": 5.5
+      },
+      {
+       "text": "Fiber 3, silk (ID 1): Refreshments Table, inadmissible (1); class (0.5); links the victim Weems (blouse) and Bianca (gown) (1.5 each)",
+       "pts": 5.5
+      },
+      {
+       "text": "Fiber 4, nylon (ID 1): Refreshments Table, inadmissible (1); class (0.5); links no one (1.5)",
+       "pts": 4
+      },
+      {
+       "text": "Plastic 1, PVC (ID 1): Academy Kitchen, admissible (1); class (0.5); links Bianca (wire insulation for circuits) (1.5)",
+       "pts": 4
+      },
+      {
+       "text": "Plastic 2, PP (ID 1): Academy Kitchen, admissible (1); class (0.5); links Tyler (supplement pill bottles) and Bianca (antacid pill bottle) (1.5 each)",
+       "pts": 5.5
+      },
+      {
+       "text": "Plastic 3, PETE (ID 1): Academy Kitchen, admissible (1); class (0.5); links no one (1.5)",
+       "pts": 4
+      },
+      {
+       "text": "Plastic 4, PS (ID 1): Academy Kitchen, admissible (1); class (0.5); links Enid (PS charm bracelets) (1.5)",
+       "pts": 4
+      },
+      {
+       "text": "Chromatography: blue-dye Rf values for CS, A, B, C, D, E (0.5 each, 3 total); CS is closest to E, Tyler (2); class evidence (2); admissible, on the baggie (1)",
+       "pts": 8
+      },
+      {
+       "text": "Mass spec: trace on the baggie is saccharin (2); links Tyler (1.5), who sweetens his good-luck punch with saccharin (1.5); class evidence (2); admissible (1)",
+       "pts": 8
+      },
+      {
+       "text": "Print 1, central pocket loop whorl (ID 1): on the baggie, admissible (1); type is class evidence (0.5); matches no one (1.5)",
+       "pts": 4
+      },
+      {
+       "text": "Print 2, ulnar loop (ID 1): on the baggie, admissible (1); class (0.5); matches Tyler (1.5)",
+       "pts": 4
+      },
+      {
+       "text": "Print 3, tented arch (ID 1): Refreshments Table, inadmissible (1); class (0.5); matches Xavier (1.5)",
+       "pts": 4
+      },
+      {
+       "text": "Print 4, double loop whorl (ID 1): Refreshments Table, inadmissible (1); class (0.5); matches Wednesday (1.5)",
+       "pts": 4
+      },
+      {
+       "text": "Print 5, plain arch (ID 1): Refreshments Table, inadmissible (1); class (0.5); matches Principal Weems (1.5)",
+       "pts": 4
+      },
+      {
+       "text": "DNA on the baggie matches Tyler (2); individual evidence (2); admissible (1)",
+       "pts": 5
+      },
+      {
+       "text": "Glass: n = 1.518 (1), soda-lime glass (1); links Xavier (vases), Bianca (makeup mirrors) and Tyler (punch jar) (1.5 each); class evidence (2); inadmissible since many people handled the punch (1)",
+       "pts": 9.5
+      },
+      {
+       "text": "Ballistics: crime scene bullet matches sample C (1), Wednesday's gun (1); found in a dusty corner near the refreshments table (1); no shots fired that night (1) and no gunshot injuries (1), so inadmissible/no proven link to the crime (2 total for those two points); individual evidence (2); guns also found with Enid, Tyler and Wednesday, possible violent tendencies (1 per person, 3)",
+       "pts": 12
+      },
+      {
+       "text": "Blood: speck is O− (1), matching Tyler (2); Academy Kitchen, admissible (1); class evidence (2)",
+       "pts": 6
+      },
+      {
+       "text": "Motives: an accurate, plausible motive or 'right place, right time' for each of the 5 suspects (3 each)",
+       "pts": 15
+      }
+     ],
+     "modelAnswer": "Tyler Galpin killed Principal Weems. The strongest evidence is on the Ricksane-ium baggie hidden in the staff-only Academy Kitchen, which only the culprit could have left: the DNA on it matches Tyler (individual evidence), one of its fingerprints is an ulnar loop (Tyler's pattern), the label ink matches Tyler's pen (Rf of blue dye ≈ 0.71 vs 0.69), and the chemical trace on it is saccharin, which Tyler uses to sweeten his good-luck punch. The O− blood speck in the kitchen matches only Tyler. Other kitchen evidence also points to him: brown human hair (brunette), bat hair (his bat experiment), cotton and polyester fibers (his jacket and shirt), PP (supplement pill bottles), calcium nitrate and lithium chloride (fireworks), calcium carbonate (supplements) and sodium bicarbonate (cleaning sports gear). Motive: Weems failed him and sent him to her office over the bat experiment, humiliating the teacher's pet.\nThe others are innocent: kitchen evidence linked to Wednesday (squirrel hair, LiCl, cotton), Enid (cow hair, baking soda, polyester, PS charms) and Bianca (PVC wiring, PP pill bottle, antacids) is class evidence only, and none of them matches the baggie's DNA, print or ink. Refreshments Table evidence (powders 5-10, silk and nylon, prints 3-5 of Xavier, Wednesday and Weems, and the soda-lime glass) is inadmissible because many people were at the table. The bullet matches Wednesday's gun, but no shots were heard and Weems had no gunshot wound, so it can't be linked to the crime. The central pocket loop whorl on the baggie matches no suspect. Each suspect had a motive (Wednesday hovering near the punch, Enid's cow, Xavier's anti-Weems art, Bianca's argument), but only Tyler is tied to the poison baggie by individual evidence."
+    }
+   ]
+  }
+ ]
+}

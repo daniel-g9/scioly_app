@@ -250,3 +250,6 @@ canvas#fx{position:fixed;inset:0;pointer-events:none;z-index:70}
 .upfiles input{position:absolute;inset:0;opacity:0;cursor:pointer}
 .uplist{display:grid;gap:8px;margin-top:10px}
 .uprow{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:10px 12px;border-radius:11px;background:var(--bg2);font-size:14px}
+.ctext{font:600 15.5px/1.75 ui-monospace,"Cascadia Mono",Consolas,monospace;background:var(--bg2);border-radius:12px;padding:12px 14px;margin:0 0 16px;white-space:pre-wrap;word-break:break-word;letter-spacing:.08em}
+textarea.inp.cipher{font-family:ui-monospace,"Cascadia Mono",Consolas,monospace;text-transform:uppercase;letter-spacing:.06em;min-height:110px}
+.nq.wide{grid-column:span 2;font-size:11px;padding:0 4px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}

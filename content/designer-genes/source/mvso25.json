@@ -1,0 +1,837 @@
+{
+ "id": "mvso25",
+ "title": "Monta Vista Invitational 2025",
+ "tournament": "Monta Vista (MVSO) Invitational",
+ "year": 2025,
+ "division": "C",
+ "timeLimit": 50,
+ "officialKey": true,
+ "notes": "Answers come from the official Scilympiad key. One key answer was corrected (Q14: euchromatin, not heterochromatin, is the loose, active form). Multi-part free-response questions (10, 32, 35, 40) are split into parts. Section 4 includes operon questions that are not in the 2027 rules.",
+ "skipped": [],
+ "sections": [
+  {
+   "title": "Section 1: The Ideas of Mendel",
+   "questions": [
+    {
+     "id": "q1",
+     "num": "1",
+     "type": "short",
+     "points": 1,
+     "topic": "a",
+     "answerSource": "key",
+     "prompt": "Mendel's Law of ______ states that every individual organism contains two alleles for each trait and they separate during meiosis.",
+     "accept": [
+      "segregation",
+      "law of segregation"
+     ],
+     "explanation": "The Law of Segregation says the two alleles of each gene separate into different gametes during meiosis, so each gamete carries only one."
+    },
+    {
+     "id": "q2",
+     "num": "2",
+     "type": "mc",
+     "points": 1,
+     "topic": "a",
+     "answerSource": "key",
+     "prompt": "During Mendel's experiments, he idealized a 3:1 ratio between dominant and recessive phenotypes. But in a dihybrid cross, he found a ratio of:",
+     "choices": [
+      "3:1",
+      "1:1:1:1",
+      "3:1:1:3",
+      "9:3:3:1"
+     ],
+     "answer": 3,
+     "explanation": "A dihybrid cross (AaBb × AaBb) with independent assortment gives 9 A_B_ : 3 A_bb : 3 aaB_ : 1 aabb."
+    },
+    {
+     "id": "q3",
+     "num": "3",
+     "type": "mc",
+     "points": 1,
+     "topic": "a",
+     "answerSource": "key",
+     "prompt": "In Labrador retrievers, coat color is determined by two genes:\nGene B = pigment color (B = black, b = brown)\nGene E = pigment deposition (E = allows color, e = no pigment → yellow)\nWhat is the expected phenotypic ratio when two heterozygotes (BbEe × BbEe) are crossed?",
+     "choices": [
+      "9 black : 3 brown : 4 yellow",
+      "12 black : 3 brown : 1 yellow",
+      "9 brown : 3 yellow : 4 black",
+      "15 black : 1 yellow"
+     ],
+     "answer": 0,
+     "explanation": "This is recessive epistasis: every ee dog is yellow regardless of B. B_E_ = 9 black, bbE_ = 3 brown, and _ _ee = 3 + 1 = 4 yellow."
+    },
+    {
+     "id": "q4",
+     "num": "4",
+     "type": "mc",
+     "points": 1,
+     "topic": "a",
+     "answerSource": "key",
+     "prompt": "Which statement best describes the implication of epistasis for genetic studies?",
+     "choices": [
+      "It supports Mendel's law of segregation but not independent assortment.",
+      "It shows that some traits are controlled by environmental factors only.",
+      "It demonstrates that genes can interact in pathways, modifying Mendelian ratios.",
+      "It implies that only dominant alleles are expressed."
+     ],
+     "answer": 2,
+     "explanation": "Epistasis happens when one gene masks or modifies another, usually because they act in the same pathway, which changes ratios like 9:3:3:1 into 9:3:4, 9:7, 12:3:1, etc."
+    }
+   ]
+  },
+  {
+   "title": "Section 2: The two M cycles",
+   "questions": [
+    {
+     "id": "q5",
+     "num": "5",
+     "type": "mc",
+     "points": 1,
+     "topic": "b",
+     "answerSource": "key",
+     "prompt": "True or false: The main purpose of meiosis is to produce genetically identical cells.",
+     "choices": [
+      "True",
+      "False"
+     ],
+     "answer": 1,
+     "explanation": "False. Meiosis produces genetically different haploid gametes (through crossing over and independent assortment). Mitosis produces identical cells."
+    },
+    {
+     "id": "q6",
+     "num": "6",
+     "type": "mc",
+     "points": 1,
+     "topic": "b",
+     "answerSource": "key",
+     "prompt": "True or false: Crossing over occurs during prophase I of meiosis.",
+     "choices": [
+      "True",
+      "False"
+     ],
+     "answer": 0,
+     "explanation": "True. Homologous chromosomes pair (synapsis) and exchange segments at chiasmata during prophase I."
+    },
+    {
+     "id": "q7",
+     "num": "7",
+     "type": "mc",
+     "points": 1,
+     "topic": "b",
+     "answerSource": "key",
+     "prompt": "True or false: Spindle fibers are unique to meiosis.",
+     "choices": [
+      "True",
+      "False"
+     ],
+     "answer": 1,
+     "explanation": "False. Spindle fibers (microtubules) move chromosomes in both mitosis and meiosis."
+    },
+    {
+     "id": "q8",
+     "num": "8",
+     "type": "mc",
+     "points": 1,
+     "topic": "b",
+     "answerSource": "key",
+     "prompt": "If nondisjunction occurs during Meiosis I, what happens?",
+     "choices": [
+      "Two gametes are normal, two abnormal",
+      "All gametes are abnormal",
+      "No effect",
+      "Results in polyploidy"
+     ],
+     "answer": 1,
+     "explanation": "If homologs fail to separate in meiosis I, two cells get both homologs (n+1) and two get none (n−1), so all four gametes are abnormal. Nondisjunction in meiosis II gives two normal and two abnormal."
+    },
+    {
+     "id": "q9",
+     "num": "9",
+     "type": "mc",
+     "points": 1,
+     "topic": "b",
+     "answerSource": "key",
+     "prompt": "Which of the following events occurs in both mitosis and meiosis II?",
+     "choices": [
+      "Separation of homologous chromosomes",
+      "Separation of sister chromatids",
+      "Crossing over",
+      "Synapsis"
+     ],
+     "answer": 1,
+     "explanation": "Sister chromatids separate at anaphase of mitosis and anaphase II. Homolog separation, synapsis and crossing over happen only in meiosis I."
+    },
+    {
+     "id": "q10a",
+     "num": "10a",
+     "type": "free",
+     "points": 1,
+     "topic": "b",
+     "answerSource": "key",
+     "context": "A 35-year-old woman undergoes prenatal genetic screening. The doctor performs a karyotype on fetal cells and finds 47 chromosomes, including three copies of chromosome 21.",
+     "prompt": "Explain what error during meiosis could have caused this result.",
+     "rubric": [
+      {
+       "text": "Nondisjunction: chromosome 21 homologs (anaphase I) or sister chromatids (anaphase II) failed to separate",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Nondisjunction during meiosis: in anaphase I or anaphase II, the copies of chromosome 21 failed to separate properly, so one gamete received an extra chromosome 21.",
+     "explanation": "Trisomy comes from a gamete with an extra chromosome, which is produced when chromosomes fail to separate (nondisjunction) during meiosis I or II."
+    },
+    {
+     "id": "q10b",
+     "num": "10b",
+     "type": "free",
+     "points": 1,
+     "topic": "b",
+     "answerSource": "key",
+     "context": "A 35-year-old woman undergoes prenatal genetic screening. The doctor performs a karyotype on fetal cells and finds 47 chromosomes, including three copies of chromosome 21.",
+     "prompt": "Identify the name of this condition and describe how it affects chromosome number in the gamete and zygote.",
+     "rubric": [
+      {
+       "text": "Down syndrome (trisomy 21); one gamete had 24 chromosomes (two copies of 21), giving a zygote with 47 (three copies of 21)",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Down syndrome (trisomy 21). One gamete carried two copies of chromosome 21 (24 chromosomes instead of 23), so after fertilization by a normal gamete the zygote had three copies of chromosome 21 (47 total).",
+     "explanation": "An n+1 gamete (24 chromosomes) fused with a normal n gamete (23) gives a 2n+1 zygote (47)."
+    },
+    {
+     "id": "q10c",
+     "num": "10c",
+     "type": "free",
+     "points": 1,
+     "topic": "b",
+     "answerSource": "key",
+     "context": "A 35-year-old woman undergoes prenatal genetic screening. The doctor performs a karyotype on fetal cells and finds 47 chromosomes, including three copies of chromosome 21.",
+     "prompt": "Describe how this error differs from a mutation that occurs during mitosis.",
+     "rubric": [
+      {
+       "text": "Meiotic error is in the gamete, so every cell of the offspring is affected; a mitotic error affects only the descendants of one somatic cell (mosaic) and is not inherited",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "A meiotic nondisjunction is present in the gamete, so every cell of the resulting individual carries the extra chromosome. A mitotic error happens in one body cell, so only that cell's descendants are affected (mosaicism) and it is not passed to offspring.",
+     "explanation": "Errors in gametes are copied into every cell of the embryo; errors in somatic mitosis affect only one cell lineage."
+    }
+   ]
+  },
+  {
+   "title": "Section 3: The Depths of DNA",
+   "questions": [
+    {
+     "id": "q11",
+     "num": "11",
+     "type": "mc",
+     "points": 1,
+     "topic": "d",
+     "answerSource": "key",
+     "prompt": "The sugar in DNA lacks which functional group found in RNA?",
+     "choices": [
+      "3′-OH",
+      "2′-OH",
+      "5′-OH",
+      "Carbonyl group"
+     ],
+     "answer": 1,
+     "explanation": "Deoxyribose has H instead of OH at the 2′ carbon; ribose has a 2′-OH."
+    },
+    {
+     "id": "q12",
+     "num": "12",
+     "type": "mc",
+     "points": 1,
+     "topic": "d",
+     "answerSource": "key",
+     "prompt": "The 5′ end of a DNA strand is characterized by a:",
+     "choices": [
+      "Free hydroxyl group on carbon 3′",
+      "Free phosphate on carbon 5′",
+      "Nitrogenous base",
+      "Deoxyribose"
+     ],
+     "answer": 1,
+     "explanation": "The 5′ end has a free phosphate attached to the 5′ carbon; the 3′ end has a free 3′-OH."
+    },
+    {
+     "id": "q13",
+     "num": "13",
+     "type": "free",
+     "points": 2,
+     "topic": "d",
+     "answerSource": "key",
+     "prompt": "Explain the formation of phosphodiester bonds.",
+     "rubric": [
+      {
+       "text": "A phosphate links the 3′ carbon (3′-OH) of one sugar to the 5′ carbon of the next sugar through two ester bonds (condensation reaction)",
+       "pts": 1
+      },
+      {
+       "text": "This creates the continuous sugar-phosphate backbone of DNA/RNA (in replication, the 3′-OH attacks the incoming nucleotide's α-phosphate, releasing pyrophosphate)",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "A phosphodiester bond forms when a phosphate group forms ester bonds with hydroxyl groups on two sugars: the 3′-OH of one nucleotide's sugar and the 5′ carbon of the next. During synthesis, the 3′-OH of the growing strand attacks the α-phosphate of an incoming dNTP, releasing pyrophosphate. Repeated bonds make the sugar-phosphate backbone.",
+     "explanation": "Each phosphodiester link joins 3′ to 5′, which is why nucleic acid strands have direction."
+    },
+    {
+     "id": "q14",
+     "num": "14",
+     "type": "mc",
+     "points": 1,
+     "topic": "d",
+     "answerSource": "corrected",
+     "prompt": "Which of the following levels of DNA organization is the loosest and most transcriptionally active?",
+     "choices": [
+      "Chromosome",
+      "Heterochromatin",
+      "Euchromatin",
+      "Nucleosome"
+     ],
+     "answer": 2,
+     "explanation": "Euchromatin is loosely packed and accessible to transcription machinery. The official key marked heterochromatin, which is the tightly packed, mostly silent form, so the answer was corrected."
+    },
+    {
+     "id": "q15",
+     "num": "15",
+     "type": "mc",
+     "points": 1,
+     "topic": "d",
+     "answerSource": "key",
+     "prompt": "DNA in nucleosomes is wrapped around:",
+     "choices": [
+      "Histone octamers",
+      "Actin filaments",
+      "RNA particles",
+      "Ribosomes"
+     ],
+     "answer": 0,
+     "explanation": "About 147 bp of DNA wraps around an octamer of two each of H2A, H2B, H3 and H4."
+    },
+    {
+     "id": "q16",
+     "num": "16",
+     "type": "short",
+     "points": 1,
+     "topic": "d",
+     "answerSource": "key",
+     "prompt": "A point mutation changing an A→G in the third position of a codon but coding for the same amino acid is called a ____ mutation. (Hint: the answer is 1 word)",
+     "accept": [
+      "silent",
+      "synonymous"
+     ],
+     "explanation": "A silent (synonymous) mutation changes the codon but not the amino acid, thanks to redundancy at the third (wobble) position."
+    },
+    {
+     "id": "q17",
+     "num": "17",
+     "type": "short",
+     "points": 1,
+     "topic": "d",
+     "answerSource": "key",
+     "prompt": "A mutation that converts a codon for an amino acid into a stop codon is a ___ mutation.",
+     "accept": [
+      "nonsense"
+     ],
+     "explanation": "Nonsense mutations create a premature stop codon (UAA, UAG or UGA)."
+    },
+    {
+     "id": "q18",
+     "num": "18",
+     "type": "free",
+     "points": 2,
+     "topic": "d",
+     "answerSource": "key",
+     "prompt": "Why is the mutation in the previous question (a nonsense mutation) so harmful? What's an example of its effect?",
+     "rubric": [
+      {
+       "text": "Translation stops early, giving a truncated, usually nonfunctional protein (and the mRNA may be destroyed by nonsense-mediated decay)",
+       "pts": 1
+      },
+      {
+       "text": "Gives a valid example, e.g. Duchenne muscular dystrophy or cystic fibrosis (G542X)",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "The premature stop codon ends translation early, so the protein is truncated and usually nonfunctional; the mRNA is often degraded by nonsense-mediated decay. Example: nonsense mutations in the dystrophin gene cause Duchenne muscular dystrophy; some cystic fibrosis cases come from nonsense mutations in CFTR.",
+     "explanation": "Losing everything after the stop codon usually removes essential domains of the protein."
+    },
+    {
+     "id": "q19",
+     "num": "19",
+     "type": "mc",
+     "points": 1,
+     "topic": "d",
+     "answerSource": "key",
+     "prompt": "Which of the following can cause DNA damage?",
+     "choices": [
+      "X-rays",
+      "Gamma rays",
+      "Chemical exposures",
+      "All of the above"
+     ],
+     "answer": 3,
+     "explanation": "Ionizing radiation (X-rays, gamma rays) causes strand breaks, and many chemicals (alkylating agents, intercalators) modify bases."
+    },
+    {
+     "id": "q20",
+     "num": "20",
+     "type": "mc",
+     "points": 2,
+     "topic": "d",
+     "answerSource": "key",
+     "prompt": "Pyrimidine dimers are a type of DNA damage caused by:",
+     "choices": [
+      "Bacterial toxins",
+      "UV radiation",
+      "Errors in DNA replication during S phase",
+      "Ionization"
+     ],
+     "answer": 1,
+     "explanation": "UV light covalently links adjacent pyrimidines (usually thymines) into cyclobutane dimers."
+    },
+    {
+     "id": "q21",
+     "num": "21",
+     "type": "mc",
+     "points": 1,
+     "topic": "d",
+     "answerSource": "key",
+     "prompt": "Which DNA repair mechanism specifically removes and replaces incorrectly paired bases that escape proofreading during replication?",
+     "choices": [
+      "Nucleotide excision repair (NER)",
+      "Mismatch repair (MMR)",
+      "Base excision repair (BER)",
+      "Homologous recombination (HR)"
+     ],
+     "answer": 1,
+     "explanation": "Mismatch repair (MutS/MutL/MutH in E. coli) fixes replication mismatches, recognizing the new strand (by hemimethylation in E. coli)."
+    },
+    {
+     "id": "q22",
+     "num": "22",
+     "type": "mc",
+     "points": 1,
+     "topic": "d",
+     "answerSource": "key",
+     "prompt": "Nucleotide excision repair (NER) primarily fixes which type of DNA damage?",
+     "choices": [
+      "Double-stranded breaks from X-rays",
+      "Thymine dimers",
+      "Depurination from loss of bases",
+      "Mispairs from replication"
+     ],
+     "answer": 1,
+     "explanation": "NER removes bulky, helix-distorting lesions such as thymine dimers by cutting out a short oligonucleotide around them."
+    },
+    {
+     "id": "q23",
+     "num": "23",
+     "type": "mc",
+     "points": 1,
+     "topic": "d",
+     "answerSource": "key",
+     "prompt": "True or false: DNA polymerase can synthesize new DNA strands in both the 5′→3′ and 3′→5′ directions.",
+     "choices": [
+      "True",
+      "False"
+     ],
+     "answer": 1,
+     "explanation": "False. DNA polymerase only adds nucleotides to a 3′-OH, so synthesis is always 5′→3′ (which is why the lagging strand is made in Okazaki fragments)."
+    },
+    {
+     "id": "q24",
+     "num": "24",
+     "type": "mc",
+     "points": 1,
+     "topic": "d",
+     "answerSource": "key",
+     "prompt": "True or false: Hydrogen bonds between complementary bases stabilize the DNA double helix.",
+     "choices": [
+      "True",
+      "False"
+     ],
+     "answer": 0,
+     "explanation": "True. A–T pairs form 2 hydrogen bonds and G–C pairs form 3 (base stacking also contributes)."
+    }
+   ]
+  },
+  {
+   "title": "Section 4: How the prokaryotes do it",
+   "questions": [
+    {
+     "id": "q25",
+     "num": "25",
+     "type": "mc",
+     "points": 1,
+     "topic": "e",
+     "answerSource": "key",
+     "prompt": "Which enzyme catalyzes transcription in prokaryotes?",
+     "choices": [
+      "DNA polymerase III",
+      "RNA polymerase",
+      "Ligase",
+      "Reverse transcriptase"
+     ],
+     "answer": 1,
+     "explanation": "Bacteria have a single RNA polymerase that transcribes all genes."
+    },
+    {
+     "id": "q26",
+     "num": "26",
+     "type": "mc",
+     "points": 1,
+     "topic": "e",
+     "answerSource": "key",
+     "prompt": "The σ (sigma) factor in bacterial RNA polymerase is responsible for:",
+     "choices": [
+      "Elongation",
+      "Termination",
+      "Ribosome binding",
+      "Promoter recognition and initiation"
+     ],
+     "answer": 3,
+     "explanation": "Sigma recognizes the −35 and −10 promoter elements and helps start transcription, then is released."
+    },
+    {
+     "id": "q27",
+     "num": "27",
+     "type": "mc",
+     "points": 1,
+     "topic": "e",
+     "answerSource": "key",
+     "prompt": "True or false: The lac operon is activated when lactose is present and glucose is low.",
+     "choices": [
+      "True",
+      "False"
+     ],
+     "answer": 0,
+     "explanation": "Not in the 2027 rules. True: lactose (allolactose) removes the repressor, and low glucose raises cAMP so CAP-cAMP activates transcription."
+    },
+    {
+     "id": "q28",
+     "num": "28",
+     "type": "mc",
+     "points": 1,
+     "topic": "e",
+     "answerSource": "key",
+     "prompt": "True or false: In the trp operon, tryptophan acts as an inducer.",
+     "choices": [
+      "True",
+      "False"
+     ],
+     "answer": 1,
+     "explanation": "Not in the 2027 rules. False: tryptophan is a corepressor; it binds the trp repressor and lets it bind the operator to shut the operon off."
+    },
+    {
+     "id": "q29",
+     "num": "29",
+     "type": "mc",
+     "points": 1,
+     "topic": "e",
+     "answerSource": "key",
+     "prompt": "True or false: In prokaryotes, transcription and translation can occur simultaneously.",
+     "choices": [
+      "True",
+      "False"
+     ],
+     "answer": 0,
+     "explanation": "True. Bacteria have no nucleus, so ribosomes can start translating an mRNA while it is still being transcribed."
+    },
+    {
+     "id": "q30",
+     "num": "30",
+     "type": "mc",
+     "points": 1,
+     "topic": "e",
+     "answerSource": "key",
+     "prompt": "True or false: Riboswitches are regulatory RNA segments that can bind metabolites and alter gene expression.",
+     "choices": [
+      "True",
+      "False"
+     ],
+     "answer": 0,
+     "explanation": "True. A riboswitch in an mRNA's 5′ UTR changes shape when it binds a metabolite, affecting transcription termination or translation."
+    },
+    {
+     "id": "q31",
+     "num": "31",
+     "type": "mc",
+     "points": 1,
+     "topic": "e",
+     "answerSource": "key",
+     "prompt": "True or false: The Shine-Dalgarno sequence is found on the 3′ end of mRNA.",
+     "choices": [
+      "True",
+      "False"
+     ],
+     "answer": 1,
+     "explanation": "False. The Shine-Dalgarno sequence is in the 5′ UTR, a few bases upstream of the start codon, where it pairs with 16S rRNA."
+    },
+    {
+     "id": "q32a",
+     "num": "32a",
+     "type": "short",
+     "points": 1,
+     "topic": "e",
+     "answerSource": "key",
+     "prompt": "The codon that signals the start of translation is usually __________.",
+     "accept": [
+      "AUG",
+      "ATG"
+     ],
+     "explanation": "AUG is the start codon in almost all genes."
+    },
+    {
+     "id": "q32b",
+     "num": "32b",
+     "type": "short",
+     "points": 1,
+     "topic": "e",
+     "answerSource": "key",
+     "prompt": "The start codon (AUG) codes for the amino acid __________. (Full amino acid name)",
+     "accept": [
+      "methionine",
+      "N-formylmethionine",
+      "formylmethionine"
+     ],
+     "explanation": "AUG codes for methionine (N-formylmethionine at the start of bacterial proteins)."
+    },
+    {
+     "id": "q33",
+     "num": "33",
+     "type": "short",
+     "points": 1,
+     "topic": "e",
+     "answerSource": "key",
+     "prompt": "The sequence on bacterial mRNA that helps the ribosome identify the correct start codon is the __________ sequence.",
+     "accept": [
+      "Shine-Dalgarno",
+      "Shine Dalgarno",
+      "ribosome binding site",
+      "RBS"
+     ],
+     "explanation": "The Shine-Dalgarno sequence base-pairs with the 3′ end of 16S rRNA, positioning the ribosome at the start codon."
+    },
+    {
+     "id": "q34",
+     "num": "34",
+     "type": "short",
+     "points": 1,
+     "topic": "e",
+     "answerSource": "key",
+     "prompt": "The DNA sequence where a repressor binds to block transcription in an operon is called the __________.",
+     "accept": [
+      "operator"
+     ],
+     "explanation": "Not in the 2027 rules. The repressor binds the operator, which overlaps or sits next to the promoter, blocking RNA polymerase."
+    },
+    {
+     "id": "q35a",
+     "num": "35a",
+     "type": "free",
+     "points": 1,
+     "topic": "e",
+     "answerSource": "key",
+     "prompt": "Describe the roles of the lac repressor (LacI) and the CAP-cAMP complex in regulating the lac operon.",
+     "rubric": [
+      {
+       "text": "LacI binds the operator and blocks transcription (released when allolactose binds it); CAP-cAMP binds near the promoter and activates transcription when glucose is low",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "LacI is a repressor that binds the operator and blocks transcription unless allolactose (from lactose) binds it and releases it. When glucose is low, cAMP rises and binds CAP; CAP-cAMP binds next to the promoter and helps RNA polymerase bind, strongly activating transcription.",
+     "explanation": "Not in the 2027 rules. The lac operon has negative control (LacI) and positive control (CAP-cAMP)."
+    },
+    {
+     "id": "q35b",
+     "num": "35b",
+     "type": "free",
+     "points": 1,
+     "topic": "e",
+     "answerSource": "key",
+     "prompt": "Explain what happens to lac operon transcription when lactose is present but glucose is high.",
+     "rubric": [
+      {
+       "text": "Repressor is inactivated by lactose, but high glucose means low cAMP, so CAP is inactive and transcription is low",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Lactose (allolactose) inactivates the repressor, but high glucose keeps cAMP low, so CAP-cAMP does not form and cannot activate the promoter. Transcription happens only at a low level (catabolite repression).",
+     "explanation": "Not in the 2027 rules. Both conditions (repressor off and CAP-cAMP on) are needed for strong expression."
+    },
+    {
+     "id": "q35c",
+     "num": "35c",
+     "type": "free",
+     "points": 1,
+     "topic": "e",
+     "answerSource": "key",
+     "prompt": "Predict the effect of a mutation that deletes the operator region of the lac operon and explain why.",
+     "rubric": [
+      {
+       "text": "Without an operator the repressor cannot bind, so the operon is always on (constitutive expression)",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "With no operator, LacI has nowhere to bind, so the operon is transcribed constitutively, even without lactose (still subject to CAP-cAMP levels).",
+     "explanation": "Not in the 2027 rules. This is the classic O^c (operator-constitutive) mutation."
+    }
+   ]
+  },
+  {
+   "title": "Section 5: The Techniques",
+   "questions": [
+    {
+     "id": "q36",
+     "num": "36",
+     "type": "mc",
+     "points": 1,
+     "topic": "f",
+     "answerSource": "key",
+     "prompt": "During the denaturation step of PCR, which bonds are broken?",
+     "choices": [
+      "Covalent bonds between sugars and phosphates",
+      "Hydrogen bonds between complementary bases",
+      "Disulfide bonds in proteins",
+      "Amino acid peptide bonds"
+     ],
+     "answer": 1,
+     "explanation": "Heating to ~95 °C breaks the hydrogen bonds holding the two strands together; the covalent backbone stays intact."
+    },
+    {
+     "id": "q37",
+     "num": "37",
+     "type": "mc",
+     "points": 1,
+     "topic": "f",
+     "answerSource": "key",
+     "prompt": "What is the typical temperature range for the denaturation step in PCR?",
+     "choices": [
+      "40–50 °C",
+      "94–98 °C",
+      "25–30 °C",
+      "55–65 °C"
+     ],
+     "answer": 1,
+     "explanation": "Denaturation is done at about 94–98 °C; 55–65 °C is typical for annealing."
+    },
+    {
+     "id": "q38",
+     "num": "38",
+     "type": "mc",
+     "points": 1,
+     "topic": "f",
+     "answerSource": "key",
+     "prompt": "Which enzyme is used in PCR due to its heat stability?",
+     "choices": [
+      "DNA polymerase III",
+      "RNA polymerase",
+      "Taq polymerase",
+      "Ligase"
+     ],
+     "answer": 2,
+     "explanation": "Taq polymerase survives the repeated 95 °C denaturation steps."
+    },
+    {
+     "id": "q39",
+     "num": "39",
+     "type": "short",
+     "points": 1,
+     "topic": "f",
+     "answerSource": "key",
+     "prompt": "Where does that previously mentioned enzyme (Taq polymerase) come from?",
+     "accept": [
+      "Thermus aquaticus",
+      "T. aquaticus",
+      "thermophilic bacterium",
+      "hot spring bacteria",
+      "a thermophilic bacterium from hot springs"
+     ],
+     "explanation": "Taq comes from Thermus aquaticus, a thermophilic bacterium first found in Yellowstone hot springs."
+    },
+    {
+     "id": "q40a",
+     "num": "40a",
+     "type": "free",
+     "points": 1,
+     "topic": "f",
+     "answerSource": "key",
+     "prompt": "Describe the role of temperature in each step of the PCR cycle (denaturation, annealing, and extension).",
+     "rubric": [
+      {
+       "text": "Denaturation ~95 °C separates strands; annealing ~50–65 °C lets primers bind; extension ~72 °C is Taq's optimum for synthesis",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Denaturation (~95 °C) breaks hydrogen bonds to separate the strands. Annealing (~50–65 °C) is cool enough for primers to bind their complementary target sequences. Extension (~72 °C) is the optimum temperature for Taq polymerase to extend the primers.",
+     "explanation": "Each temperature is chosen for one job: melting, primer binding, or polymerase activity."
+    },
+    {
+     "id": "q40b",
+     "num": "40b",
+     "type": "free",
+     "points": 1,
+     "topic": "f",
+     "answerSource": "key",
+     "prompt": "Explain how Sanger sequencing uses modified nucleotides to determine DNA sequence.",
+     "rubric": [
+      {
+       "text": "ddNTPs lack a 3′-OH and stop elongation; fragments ending at each base (labeled with 4 dyes) are separated by size to read the sequence",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Sanger sequencing adds a small amount of dideoxynucleotides (ddNTPs), which lack a 3′-OH, so the chain stops wherever one is incorporated. Each ddNTP carries a different fluorescent dye; separating the fragments by size (capillary electrophoresis) and reading the dye at each length gives the sequence.",
+     "explanation": "Chain termination at every position produces a ladder whose last base is identified by color."
+    },
+    {
+     "id": "q40c",
+     "num": "40c",
+     "type": "free",
+     "points": 1,
+     "topic": "f",
+     "answerSource": "key",
+     "prompt": "Identify one biological question/idea that can be answered using PCR, and one that can be answered using Sanger sequencing.",
+     "rubric": [
+      {
+       "text": "A valid PCR use (detect a pathogen, amplify forensic DNA, test for a genetic disease allele) and a valid Sanger use (determine a gene's exact sequence, confirm a mutation)",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "PCR: Is a pathogen's DNA present in a patient sample? (or amplify forensic DNA, detect a disease allele). Sanger sequencing: What is the exact nucleotide sequence of this gene, or does this patient carry a specific point mutation?",
+     "explanation": "PCR answers presence/amount questions; sequencing answers exact-sequence questions."
+    },
+    {
+     "id": "q41",
+     "num": "41",
+     "type": "numeric",
+     "points": 1,
+     "topic": "f",
+     "answerSource": "key",
+     "prompt": "How many copies of DNA are theoretically produced after 5 PCR cycles (starting from 1 molecule)? (Just put in a number as your answer, for instance '67')",
+     "value": 32,
+     "tol": 0,
+     "explanation": "Each cycle doubles the DNA: 2⁵ = 32 copies."
+    },
+    {
+     "id": "q42",
+     "num": "42",
+     "type": "mc",
+     "points": 1,
+     "topic": "f",
+     "answerSource": "key",
+     "prompt": "PCR is commonly used to:",
+     "choices": [
+      "Detect pathogens",
+      "Amplify DNA for cloning",
+      "Analyze genetic mutations",
+      "All of the above"
+     ],
+     "answer": 3,
+     "explanation": "PCR is used for diagnostics, cloning, mutation analysis, forensics and much more."
+    }
+   ]
+  }
+ ]
+}

@@ -160,7 +160,12 @@ def main():
         prev = {e["id"]: e for e in json.load(open(counts_path, encoding="utf8"))["events"]}
     for e in catalog["events"]:
         has_src = os.path.isdir(os.path.join(CONTENT, e["id"], "source"))
-        if has_src and (not args or e["id"] in args):
+        if e.get("kind") != "written":   # lab/hands-on/build events aren't published, even if converted
+            for stale in (os.path.join(SITE, "data", f"{e['id']}.json"), os.path.join(SITE, "img", e["id"])):
+                if os.path.isfile(stale): os.remove(stale)
+                elif os.path.isdir(stale): shutil.rmtree(stale)
+            e["tests"], e["questions"] = 0, 0
+        elif has_src and (not args or e["id"] in args):
             e["tests"], e["questions"] = build_event(e["id"], clean)
         else:
             p = prev.get(e["id"], {})

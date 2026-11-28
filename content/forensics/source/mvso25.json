@@ -1,0 +1,673 @@
+{
+ "id": "mvso25",
+ "title": "Monta Vista Invitational 2025",
+ "tournament": "Monta Vista (MVSO) Invitational",
+ "year": 2025,
+ "division": "C",
+ "timeLimit": 50,
+ "officialKey": true,
+ "notes": "Answers are from the official key (one corrected: the opposite of vulcanization is devulcanization). Only the theory questions are included: the evidence identification questions and the crime analysis depended on an online evidence packet and supplemental report (Google Docs) that aren't in the file.",
+ "skipped": [
+  {
+   "num": "1-10",
+   "reason": "powder identification: the test results were in an online evidence packet (Google Doc) that isn't in the file"
+  },
+  {
+   "num": "11-14",
+   "reason": "plastic identification: evidence was in the online evidence packet, not in the file"
+  },
+  {
+   "num": "15-18",
+   "reason": "hair identification: images were in the online evidence packet, not in the file"
+  },
+  {
+   "num": "19-22",
+   "reason": "fiber identification: images were in the online evidence packet, not in the file"
+  },
+  {
+   "num": "23-28",
+   "reason": "fingerprint identification: prints were in the online evidence packet, not in the file"
+  },
+  {
+   "num": "29",
+   "reason": "DNA match: the gel was in the online evidence packet, not in the file"
+  },
+  {
+   "num": "30-31",
+   "reason": "blood spatter: images were in the online evidence packet, not in the file"
+  },
+  {
+   "num": "32-33",
+   "reason": "chromatography Rf values and ink match: chromatograms were in the online evidence packet, not in the file"
+  },
+  {
+   "num": "34",
+   "reason": "mass spectrum identification: spectrum was in the online evidence packet, not in the file"
+  },
+  {
+   "num": "59",
+   "reason": "crime analysis essay (222 pts): depends on the online supplemental report and evidence packet, and its grading key is a separate Google Doc that isn't in the file"
+  }
+ ],
+ "sections": [
+  {
+   "title": "Theory Questions",
+   "questions": [
+    {
+     "id": "q35",
+     "num": "35",
+     "type": "free",
+     "prompt": "What three compounds make up Benedict's Reagent?",
+     "points": 3,
+     "topic": "a",
+     "answerSource": "key",
+     "explanation": "Benedict's reagent is copper(II) sulfate in an alkaline sodium carbonate solution, with sodium citrate keeping the Cu²⁺ in solution. Reducing sugars reduce the blue Cu²⁺ to a brick-red Cu₂O precipitate.",
+     "rubric": [
+      {
+       "text": "Sodium carbonate (Na₂CO₃)",
+       "pts": 1
+      },
+      {
+       "text": "Sodium citrate (Na₃C₆H₅O₇)",
+       "pts": 1
+      },
+      {
+       "text": "Copper(II) sulfate (pentahydrate), CuSO₄·5H₂O",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Sodium carbonate, sodium citrate and copper(II) sulfate pentahydrate (the copper sulfate makes it blue)."
+    },
+    {
+     "id": "q36",
+     "num": "36",
+     "type": "free",
+     "prompt": "Name two sugars that can be tested with Benedict's Reagent.",
+     "points": 2,
+     "topic": "a",
+     "answerSource": "key",
+     "explanation": "Benedict's reagent detects reducing sugars: all monosaccharides and reducing disaccharides like maltose and lactose. Sucrose is not a reducing sugar, so it does not count.",
+     "rubric": [
+      {
+       "text": "One reducing sugar: glucose, fructose, galactose, maltose or lactose",
+       "pts": 1
+      },
+      {
+       "text": "A second, different reducing sugar from that list",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Glucose and fructose (also accepted: galactose, maltose, lactose)."
+    },
+    {
+     "id": "q37",
+     "num": "37",
+     "type": "free",
+     "prompt": "How does cobalt blue glass work in flame tests?",
+     "points": 3,
+     "topic": "a",
+     "answerSource": "key",
+     "explanation": "Sodium contamination is almost everywhere and its yellow emission swamps fainter colors such as potassium's lilac. Viewing through cobalt glass removes the yellow so the other color is visible.",
+     "rubric": [
+      {
+       "text": "Sodium (a common contaminant) gives an intense yellow flame",
+       "pts": 1
+      },
+      {
+       "text": "The blue glass acts as a filter that absorbs the yellow light",
+       "pts": 1
+      },
+      {
+       "text": "Other wavelengths still pass through, so the color of other ions (e.g. potassium's violet) can be seen",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Sodium ions produce high-intensity yellow light that can mask other colors. Cobalt blue glass is a filter that absorbs the yellow light while letting other wavelengths through, so the colors from the rest of the sample can still be seen."
+    },
+    {
+     "id": "q38",
+     "num": "38",
+     "type": "free",
+     "prompt": "What is the primary difference between paramagnetism and diamagnetism?",
+     "points": 2,
+     "topic": "a",
+     "answerSource": "key",
+     "explanation": "Unpaired electron spins align with an applied field (attraction); when every electron is paired, only a weak induced opposing field remains (repulsion).",
+     "rubric": [
+      {
+       "text": "Paramagnetic substances have unpaired electrons (weakly attracted to a magnet)",
+       "pts": 1
+      },
+      {
+       "text": "Diamagnetic substances have all electrons paired (weakly repelled)",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Paramagnetism involves unpaired electrons, so the substance is weakly attracted to a magnetic field; diamagnetic substances have all electrons paired and are weakly repelled."
+    },
+    {
+     "id": "q39",
+     "num": "39",
+     "type": "free",
+     "prompt": "What is the difference between a thermoset and thermoplastic?",
+     "points": 2,
+     "topic": "b",
+     "answerSource": "key",
+     "explanation": "The difference comes from cross-linking: thermosets form a rigid covalent network, while thermoplastic chains are held by weaker forces that loosen with heat.",
+     "rubric": [
+      {
+       "text": "Thermosets set/cure permanently when heated and cannot be remelted",
+       "pts": 1
+      },
+      {
+       "text": "Thermoplastics soften and become moldable when heated and can be reshaped (no permanent curing)",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Thermosets cure permanently when heated (cross-links form) and cannot be remelted. Thermoplastics don't undergo curing; they become moldable when heated past a certain point and can be reshaped repeatedly."
+    },
+    {
+     "id": "q40",
+     "num": "40",
+     "type": "free",
+     "prompt": "What is vulcanization? What is the opposite process called?",
+     "points": 3,
+     "topic": "b",
+     "answerSource": "corrected",
+     "explanation": "Key corrected: the key gave 'vitrification' for the opposite process, but vitrification means turning something into glass. Breaking the sulfur cross-links to reverse vulcanization is called devulcanization.",
+     "rubric": [
+      {
+       "text": "Heating a polymer (rubber) with sulfur",
+       "pts": 1
+      },
+      {
+       "text": "This forms cross-links (sulfur bridges) between polymer chains",
+       "pts": 1
+      },
+      {
+       "text": "The opposite process is devulcanization",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Vulcanization is heating rubber (a polymer) with sulfur so that sulfur cross-links form between the chains, making it stronger and more elastic. The opposite process is devulcanization."
+    },
+    {
+     "id": "q41",
+     "num": "41",
+     "type": "free",
+     "prompt": "What plastic are bank notes made out of? What are the steps the named plastic goes through to become a bank note?",
+     "points": 5,
+     "topic": "b",
+     "answerSource": "key",
+     "explanation": "Polymer bank notes are made from clear biaxially-oriented polypropylene film. Opacifying leaves clear windows as security features; overcoating protects the printed note.",
+     "rubric": [
+      {
+       "text": "Polypropylene (PP; biaxially oriented PP film)",
+       "pts": 1
+      },
+      {
+       "text": "Opacifying (coating with an opaque ink layer)",
+       "pts": 1
+      },
+      {
+       "text": "Sheeting (cutting into sheets)",
+       "pts": 1
+      },
+      {
+       "text": "Printing",
+       "pts": 1
+      },
+      {
+       "text": "Overcoating (protective varnish layer)",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Polypropylene (PP). The film is opacified, cut into sheets, printed, and then overcoated with a protective varnish."
+    },
+    {
+     "id": "q42",
+     "num": "42",
+     "type": "free",
+     "prompt": "What is the Beilstein Test (what happens to PVC specifically)? What does it test for?",
+     "points": 3,
+     "topic": "b",
+     "answerSource": "key",
+     "explanation": "Copper halides are volatile and emit green light in a flame, so a green flash means the plastic contains Cl, Br or I. PVC is the only chlorine-containing plastic in the event.",
+     "rubric": [
+      {
+       "text": "A copper-wire flame test: the sample is touched to a hot copper wire and put back in the flame",
+       "pts": 1
+      },
+      {
+       "text": "PVC gives a green flame (from a copper halide such as CuCl₂)",
+       "pts": 1
+      },
+      {
+       "text": "It tests for halogens (organic halides)",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "The Beilstein test is a copper wire flame test. PVC turns the flame green because the chlorine forms a copper halide (CuCl₂). It tests for organic halides (halogens)."
+    },
+    {
+     "id": "q43",
+     "num": "43",
+     "type": "free",
+     "prompt": "What is the difference between bast fibers and seed-hair fibers? Categorize linen and cotton into these types.",
+     "points": 3,
+     "topic": "c",
+     "answerSource": "key",
+     "explanation": "Plant fibers are grouped by the part of the plant they come from: stem (bast), seed (seed hair) or leaf.",
+     "rubric": [
+      {
+       "text": "Bast fibers come from the stem of the plant",
+       "pts": 1
+      },
+      {
+       "text": "Seed-hair fibers are collected from seeds or seed cases (bolls)",
+       "pts": 1
+      },
+      {
+       "text": "Linen is a bast fiber; cotton is a seed-hair fiber",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Bast fibers come from plant stems (linen, from flax). Seed-hair fibers come from seeds or seed cases (cotton, from the boll)."
+    },
+    {
+     "id": "q44",
+     "num": "44",
+     "type": "free",
+     "prompt": "What is the name for a monomer of Nylon 6? Write down the chemical formula too.",
+     "points": 3,
+     "topic": "c",
+     "answerSource": "key",
+     "explanation": "Nylon 6 is made by ring-opening polymerization of a single monomer, ε-caprolactam, which is why it has one number (6 carbons) instead of two like nylon 6,6.",
+     "rubric": [
+      {
+       "text": "Caprolactam (ε-caprolactam)",
+       "pts": 2
+      },
+      {
+       "text": "C₆H₁₁NO",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Caprolactam, C₆H₁₁NO."
+    },
+    {
+     "id": "q45",
+     "num": "45",
+     "type": "free",
+     "prompt": "What proteins is silk made of?",
+     "points": 2,
+     "topic": "c",
+     "answerSource": "key",
+     "explanation": "Silk filaments are fibroin protein coated with a gummy protein, sericin, which is usually removed (degumming) in processing.",
+     "rubric": [
+      {
+       "text": "Fibroin",
+       "pts": 1
+      },
+      {
+       "text": "Sericin",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Fibroin and sericin."
+    },
+    {
+     "id": "q46",
+     "num": "46",
+     "type": "free",
+     "prompt": "Describe the molecular structure of a strand of hair. Include the protein it's made of, amino acids, helix type, and bonds.",
+     "points": 5,
+     "topic": "c",
+     "answerSource": "key",
+     "explanation": "The many disulfide (S–S) cross-links from cysteine are what make hair strong and are the bonds broken and reformed in perms.",
+     "rubric": [
+      {
+       "text": "Made of the protein keratin",
+       "pts": 1
+      },
+      {
+       "text": "Amino acids: high in cysteine (also alanine, leucine, arginine)",
+       "pts": 1
+      },
+      {
+       "text": "Forms an alpha (α) helix",
+       "pts": 1
+      },
+      {
+       "text": "The helix is right-handed",
+       "pts": 1
+      },
+      {
+       "text": "Chains are linked by disulfide bonds (between cysteines)",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Hair is made of keratin, which is rich in cysteine (and alanine, leucine and arginine). Keratin chains form a right-handed α-helix, and chains are held together by disulfide bonds between cysteine residues."
+    },
+    {
+     "id": "q47",
+     "num": "47",
+     "type": "free",
+     "prompt": "List the scale types of all five hairs in Forensics (human, squirrel, horse, cow, bat).",
+     "points": 5,
+     "topic": "c",
+     "answerSource": "key",
+     "explanation": "Imbricate (flat, overlapping) scales are typical of humans and large mammals; coronal (crown-like) and spinous (petal-like, pointed) scales are found on small animals. Note: reference sheets differ for bat and squirrel (some list bat as coronal, as the RSOI 2026 key does).",
+     "rubric": [
+      {
+       "text": "Human: imbricate",
+       "pts": 1
+      },
+      {
+       "text": "Squirrel: coronal",
+       "pts": 1
+      },
+      {
+       "text": "Horse: imbricate",
+       "pts": 1
+      },
+      {
+       "text": "Cow: imbricate",
+       "pts": 1
+      },
+      {
+       "text": "Bat: spinous",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Human = imbricate; squirrel = coronal; horse = imbricate; cow = imbricate; bat = spinous."
+    },
+    {
+     "id": "q48",
+     "num": "48",
+     "type": "free",
+     "prompt": "Describe the purpose of affinity chromatography.",
+     "points": 3,
+     "topic": "d",
+     "answerSource": "key",
+     "explanation": "Only the target molecule binds tightly to the ligand on the column; everything else washes through, and the target is then released.",
+     "rubric": [
+      {
+       "text": "It is a purification/separation technique",
+       "pts": 1
+      },
+      {
+       "text": "Based on a specific binding interaction (e.g. antibody–antigen, enzyme–substrate)",
+       "pts": 1
+      },
+      {
+       "text": "Used for proteins/enzymes, hormones, antibodies or nucleic acids",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Affinity chromatography is used to purify enzymes, hormones, antibodies, nucleic acids and specific proteins, by using a specific binding interaction between the molecule and a ligand fixed to the stationary phase."
+    },
+    {
+     "id": "q49",
+     "num": "49",
+     "type": "free",
+     "prompt": "What does the degrees of unsaturation equal to?",
+     "points": 3,
+     "topic": "d",
+     "answerSource": "key",
+     "explanation": "Each ring or double bond removes 2 H compared with the saturated formula; halogens count like H and each N adds one extra H.",
+     "rubric": [
+      {
+       "text": "Number of rings + number of double bonds (triple bonds count as 2)",
+       "pts": 1
+      },
+      {
+       "text": "Formula: DoU = C − H/2 + N/2 − X/2 + 1",
+       "pts": 1
+      },
+      {
+       "text": "X is the number of halogens",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Degrees of unsaturation = rings + π bonds = C − H/2 + N/2 − X/2 + 1, where X is the number of halogens."
+    },
+    {
+     "id": "q50",
+     "num": "50",
+     "type": "free",
+     "prompt": "What are the three types of fingerprints? What kind of print is left behind when you type on the keyboard?",
+     "points": 4,
+     "topic": "e",
+     "answerSource": "key",
+     "explanation": "Latent prints are invisible residues of sweat and oil, patent prints are visible (made in blood, ink, etc.), and plastic prints are 3-D impressions in a soft material. Keyboard prints are invisible oil/sweat residue.",
+     "rubric": [
+      {
+       "text": "Latent",
+       "pts": 1
+      },
+      {
+       "text": "Patent",
+       "pts": 1
+      },
+      {
+       "text": "Plastic",
+       "pts": 1
+      },
+      {
+       "text": "Typing on a keyboard leaves latent prints",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Latent, patent and plastic. Typing leaves latent prints."
+    },
+    {
+     "id": "q51",
+     "num": "51",
+     "type": "free",
+     "prompt": "On what surface can DFO be used? What does it react with?",
+     "points": 2,
+     "topic": "e",
+     "answerSource": "key",
+     "explanation": "DFO (1,8-diazafluoren-9-one) is like ninhydrin: it reacts with amino acids absorbed into paper, giving a print that fluoresces under green light.",
+     "rubric": [
+      {
+       "text": "Porous surfaces (e.g. paper)",
+       "pts": 1
+      },
+      {
+       "text": "Reacts with amino acids",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Porous surfaces; it reacts with amino acids in the print residue."
+    },
+    {
+     "id": "q52a",
+     "num": "52",
+     "type": "numeric",
+     "prompt": "Knowing that in a DNA strand 30% is adenine and 20% is cytosine, what is the percentage of guanine?",
+     "points": 1,
+     "topic": "e",
+     "answerSource": "key",
+     "explanation": "Guanine pairs with cytosine, so %G = %C = 20%.",
+     "value": 20,
+     "tol": 0,
+     "unit": "%"
+    },
+    {
+     "id": "q52b",
+     "num": "52",
+     "type": "numeric",
+     "prompt": "Knowing that in a DNA strand 30% is adenine and 20% is cytosine, what is the percentage of thymine?",
+     "points": 1,
+     "topic": "e",
+     "answerSource": "key",
+     "explanation": "Thymine pairs with adenine, so %T = %A = 30%.",
+     "value": 30,
+     "tol": 0,
+     "unit": "%"
+    },
+    {
+     "id": "q52c",
+     "num": "52",
+     "type": "short",
+     "prompt": "What rule did you use to find the percentages of guanine and thymine?",
+     "points": 1,
+     "topic": "e",
+     "answerSource": "key",
+     "explanation": "Chargaff's rule: in double-stranded DNA, A = T and G = C.",
+     "accept": [
+      "Chargaff's rule",
+      "Chargaff's rules",
+      "Chargaff",
+      "base pairing rule",
+      "complementary base pairing"
+     ]
+    },
+    {
+     "id": "q53a",
+     "num": "53",
+     "type": "numeric",
+     "prompt": "A light ray hits a piece of glass at an incident angle of 45° in air and has an angle of 23.5° after going through the glass. What is the index of refraction (IOR) of the glass?",
+     "points": 2,
+     "topic": "f",
+     "answerSource": "key",
+     "explanation": "Snell's law: n = sin 45° / sin 23.5° = 0.707 / 0.399 ≈ 1.77.",
+     "value": 1.77,
+     "tol": 0.02
+    },
+    {
+     "id": "q53b",
+     "num": "53",
+     "type": "short",
+     "prompt": "A light ray hits a piece of glass at an incident angle of 45° in air and has an angle of 23.5° after going through the glass (IOR ≈ 1.77). What kind of material is it made of?",
+     "points": 2,
+     "topic": "f",
+     "answerSource": "key",
+     "explanation": "An index of about 1.77 matches sapphire (corundum, Al₂O₃), well above ordinary glass (about 1.5).",
+     "accept": [
+      "sapphire",
+      "corundum",
+      "aluminum oxide",
+      "Al₂O₃",
+      "Al2O3"
+     ]
+    },
+    {
+     "id": "q54",
+     "num": "54",
+     "type": "free",
+     "prompt": "What is the Becke Line test? If the piece of glass from the previous question (IOR ≈ 1.77) were submerged in water, what would happen?",
+     "points": 4,
+     "topic": "f",
+     "answerSource": "key",
+     "explanation": "Light is concentrated on the higher-index side of the boundary. If the glass and liquid had equal indices the line (and the glass edge) would disappear.",
+     "rubric": [
+      {
+       "text": "A technique (optical mineralogy/microscopy) that compares the refractive indices of two materials",
+       "pts": 1
+      },
+      {
+       "text": "A bright halo (the Becke line) appears at the boundary",
+       "pts": 1
+      },
+      {
+       "text": "The line moves toward/is in the material with the higher refractive index (when the focus is raised)",
+       "pts": 1
+      },
+      {
+       "text": "In water (n = 1.33), the line would move into the glass, since the glass has the higher IOR",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "The Becke line test is a microscope technique that determines the relative refractive index of two materials: a bright line forms at the boundary and moves into the material with the higher index as the focus is raised. Since the glass (1.77) has a higher IOR than water (1.33), the line would move into the glass."
+    },
+    {
+     "id": "q55",
+     "num": "55",
+     "type": "free",
+     "prompt": "Name three beetles that show up in the Bloat Stage of a corpse.",
+     "points": 3,
+     "topic": "f",
+     "answerSource": "key",
+     "explanation": "During bloat, predatory beetles such as rove and clown beetles arrive to feed on fly eggs and maggots, along with other beetles attracted to the decomposing body.",
+     "rubric": [
+      {
+       "text": "One of: rove, dung, checkered, clown (hister) beetle",
+       "pts": 1
+      },
+      {
+       "text": "A second, different beetle from the list",
+       "pts": 1
+      },
+      {
+       "text": "A third, different beetle from the list",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Rove beetles, dung beetles and clown beetles (checkered beetles also accepted)."
+    },
+    {
+     "id": "q56",
+     "num": "56",
+     "type": "free",
+     "prompt": "What is the post mortem interval?",
+     "points": 2,
+     "topic": "f",
+     "answerSource": "key",
+     "explanation": "PMI is what investigators estimate from rigor, livor and algor mortis, insect evidence and decomposition stage.",
+     "rubric": [
+      {
+       "text": "The time that has elapsed since death (until the body is examined)",
+       "pts": 2
+      }
+     ],
+     "modelAnswer": "The time interval between a person's death and the examination of the body; the time that has elapsed since an individual died."
+    },
+    {
+     "id": "q57",
+     "num": "57",
+     "type": "free",
+     "prompt": "What are the inner wall and outer wall of pollen made out of?",
+     "points": 2,
+     "topic": "f",
+     "answerSource": "key",
+     "explanation": "Sporopollenin is extremely resistant to decay, which is why pollen survives as trace evidence for a long time.",
+     "rubric": [
+      {
+       "text": "Inner wall (intine): cellulose",
+       "pts": 1
+      },
+      {
+       "text": "Outer wall (exine): sporopollenin",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "The inner wall (intine) is cellulose; the outer wall (exine) is sporopollenin."
+    },
+    {
+     "id": "q58",
+     "num": "58",
+     "type": "numeric",
+     "prompt": "The blood droplet in the picture has a width of 9 mm and a length of 18 mm. Find the angle the droplet made when it hit the ground.",
+     "points": 2,
+     "topic": "e",
+     "answerSource": "key",
+     "figures": [
+      {
+       "page": 9,
+       "imgs": [
+        "p9i1"
+       ]
+      }
+     ],
+     "explanation": "Impact angle = arcsin(width/length) = arcsin(9/18) = arcsin(0.5) = 30°.",
+     "value": 30,
+     "tol": 1,
+     "unit": "°"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,2803 @@
+{
+ "id": "mvso25",
+ "title": "Monta Vista Invitational 2025",
+ "tournament": "Monta Vista (MVSO) Invitational",
+ "year": 2025,
+ "division": "C",
+ "timeLimit": 50,
+ "officialKey": true,
+ "notes": "Answers are from the official Scilympiad key. Two key answers were corrected (Q42 rock count, Q65 Petoskey stone) and Q62 was adjusted (both curves are liquidus lines). Specimens are photos; specimen 4D (labradorite) is never asked for directly.",
+ "skipped": [
+  {
+   "num": "107",
+   "reason": "end-of-test survey (\"Did you like the test?\"), not a question"
+  }
+ ],
+ "sections": [
+  {
+   "title": "Station 1: Spot the Difference",
+   "questions": [
+    {
+     "id": "q1",
+     "num": "1",
+     "type": "short",
+     "prompt": "Identify specimen 1A.",
+     "points": 1,
+     "topic": "a",
+     "answerSource": "key",
+     "accept": [
+      "calcite",
+      "Iceland spar",
+      "optical calcite"
+     ],
+     "explanation": "A clear rhombohedral cleavage block is calcite; this optically clear variety is Iceland spar.",
+     "figures": [
+      {
+       "page": 2,
+       "box": [
+        0.075,
+        0.08,
+        0.294,
+        0.222
+       ]
+      }
+     ]
+    },
+    {
+     "id": "q2",
+     "num": "2",
+     "type": "short",
+     "prompt": "Specimen 1A has a specific name because of its optical properties. What is that name?",
+     "points": 1,
+     "topic": "a",
+     "answerSource": "key",
+     "accept": [
+      "Iceland spar",
+      "optical calcite",
+      "Iceland spar calcite"
+     ],
+     "explanation": "Transparent calcite that shows strong double refraction is called Iceland spar (optical calcite).",
+     "figures": [
+      {
+       "page": 2,
+       "box": [
+        0.075,
+        0.08,
+        0.294,
+        0.222
+       ]
+      }
+     ]
+    },
+    {
+     "id": "q3",
+     "num": "3",
+     "type": "short",
+     "prompt": "What is the diaphaneity of this (specific) specimen (1A)?",
+     "points": 1,
+     "topic": "a",
+     "answerSource": "key",
+     "accept": [
+      "transparent"
+     ],
+     "explanation": "Iceland spar is transparent: you can see objects clearly through it, which is how its double refraction is seen.",
+     "figures": [
+      {
+       "page": 2,
+       "box": [
+        0.075,
+        0.08,
+        0.294,
+        0.222
+       ]
+      }
+     ]
+    },
+    {
+     "id": "q4",
+     "num": "4",
+     "type": "short",
+     "prompt": "Under polarized light, this crystal (1A) can produce multiple colors. What is this effect called?",
+     "points": 2,
+     "topic": "a",
+     "answerSource": "key",
+     "accept": [
+      "birefringence",
+      "double refraction"
+     ],
+     "explanation": "Calcite is strongly birefringent: light splits into two rays with different refractive indices, giving a double image and interference colors under polarized light.",
+     "figures": [
+      {
+       "page": 2,
+       "box": [
+        0.075,
+        0.08,
+        0.294,
+        0.222
+       ]
+      }
+     ]
+    },
+    {
+     "id": "q5",
+     "num": "5",
+     "type": "short",
+     "prompt": "Identify specimen 1B.",
+     "points": 1,
+     "topic": "a",
+     "answerSource": "key",
+     "accept": [
+      "ulexite"
+     ],
+     "explanation": "White, fibrous ulexite with polished ends transmits images along its fibers.",
+     "figures": [
+      {
+       "page": 2,
+       "box": [
+        0.326,
+        0.08,
+        0.554,
+        0.222
+       ]
+      }
+     ]
+    },
+    {
+     "id": "q6",
+     "num": "6",
+     "type": "short",
+     "prompt": "What is a common nickname for specimen 1B?",
+     "points": 1,
+     "topic": "a",
+     "answerSource": "key",
+     "accept": [
+      "TV rock",
+      "television rock",
+      "TV stone",
+      "television stone"
+     ],
+     "explanation": "Ulexite's parallel fibers act like optical fibers and project an image onto the top surface, so it is called 'TV rock'.",
+     "figures": [
+      {
+       "page": 2,
+       "box": [
+        0.326,
+        0.08,
+        0.554,
+        0.222
+       ]
+      }
+     ]
+    },
+    {
+     "id": "q7",
+     "num": "7",
+     "type": "free",
+     "prompt": "What is one common use of specimen 1B?",
+     "points": 2,
+     "topic": "a",
+     "answerSource": "key",
+     "rubric": [
+      {
+       "text": "Gives a valid use, e.g. a boron source for fiberglass and heat-resistant borosilicate glass, borax/detergents, or (as a byproduct) a paper filler/coating",
+       "pts": 2
+      }
+     ],
+     "modelAnswer": "Ulexite is a boron ore, used to make fiberglass insulation and heat-resistant borosilicate glass.",
+     "explanation": "Ulexite (NaCaB₅O₆(OH)₆·5H₂O) is mined as a source of boron, mainly for glass and fiberglass.",
+     "figures": [
+      {
+       "page": 2,
+       "box": [
+        0.326,
+        0.08,
+        0.554,
+        0.222
+       ]
+      }
+     ]
+    },
+    {
+     "id": "q8",
+     "num": "8",
+     "type": "mc",
+     "prompt": "Specimen 1B does not dissolve in water.",
+     "points": 1,
+     "topic": "a",
+     "answerSource": "key",
+     "choices": [
+      "True",
+      "False"
+     ],
+     "answer": 1,
+     "explanation": "False: ulexite is a hydrated borate and is slightly soluble in water (more so in hot water).",
+     "figures": [
+      {
+       "page": 2,
+       "box": [
+        0.326,
+        0.08,
+        0.554,
+        0.222
+       ]
+      }
+     ]
+    },
+    {
+     "id": "q9",
+     "num": "9",
+     "type": "short",
+     "prompt": "Identify specimen 1C.",
+     "points": 1,
+     "topic": "a",
+     "answerSource": "key",
+     "accept": [
+      "selenite",
+      "selenite gypsum"
+     ],
+     "explanation": "Clear, colorless, bladed crystals of gypsum are the variety selenite.",
+     "figures": [
+      {
+       "page": 2,
+       "box": [
+        0.063,
+        0.232,
+        0.304,
+        0.366
+       ]
+      }
+     ]
+    },
+    {
+     "id": "q10",
+     "num": "10",
+     "type": "short",
+     "prompt": "What is the crystal system of specimen 1C?",
+     "points": 1,
+     "topic": "a",
+     "answerSource": "key",
+     "accept": [
+      "monoclinic"
+     ],
+     "explanation": "Gypsum (selenite) crystallizes in the monoclinic system.",
+     "figures": [
+      {
+       "page": 2,
+       "box": [
+        0.063,
+        0.232,
+        0.304,
+        0.366
+       ]
+      }
+     ]
+    },
+    {
+     "id": "q11",
+     "num": "11",
+     "type": "free",
+     "prompt": "What distinguishes this specific variety (specimen 1C) from other varieties of the same mineral?",
+     "points": 2,
+     "topic": "a",
+     "answerSource": "key",
+     "rubric": [
+      {
+       "text": "Selenite is the transparent/clear crystalline variety of gypsum",
+       "pts": 1
+      },
+      {
+       "text": "Contrasts with satin spar (fibrous, silky) and/or alabaster (fine-grained massive)",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Selenite is the transparent, well-crystallized variety of gypsum, as opposed to satin spar (the fibrous, silky variety) and alabaster (the fine-grained massive variety).",
+     "explanation": "Gypsum varieties are named by habit and clarity: selenite (clear crystals), satin spar (fibrous), alabaster (massive).",
+     "figures": [
+      {
+       "page": 2,
+       "box": [
+        0.063,
+        0.232,
+        0.304,
+        0.366
+       ]
+      }
+     ]
+    },
+    {
+     "id": "q12",
+     "num": "12",
+     "type": "free",
+     "prompt": "Name one common use of this mineral (specimen 1C).",
+     "points": 2,
+     "topic": "a",
+     "answerSource": "key",
+     "rubric": [
+      {
+       "text": "Gives a valid use of gypsum, e.g. plaster of Paris, drywall/plaster, cement production, ornamental carving, window panes, mineral collecting",
+       "pts": 2
+      }
+     ],
+     "modelAnswer": "Gypsum is used to make plaster of Paris and drywall, and is added to cement to control setting.",
+     "explanation": "Heating gypsum drives off water to make plaster of Paris, its biggest use (drywall, plaster, cement additive).",
+     "figures": [
+      {
+       "page": 2,
+       "box": [
+        0.063,
+        0.232,
+        0.304,
+        0.366
+       ]
+      }
+     ]
+    },
+    {
+     "id": "q13",
+     "num": "13",
+     "type": "short",
+     "prompt": "Identify specimen 1D.",
+     "points": 1,
+     "topic": "a",
+     "answerSource": "key",
+     "accept": [
+      "dolomite"
+     ],
+     "explanation": "Saddle-shaped, pearly rhombohedral crystals are typical of dolomite.",
+     "figures": [
+      {
+       "page": 2,
+       "box": [
+        0.333,
+        0.232,
+        0.548,
+        0.366
+       ]
+      }
+     ]
+    },
+    {
+     "id": "q14",
+     "num": "14",
+     "type": "short",
+     "prompt": "What is the crystal system of specimen 1D?",
+     "points": 1,
+     "topic": "a",
+     "answerSource": "key",
+     "accept": [
+      "trigonal",
+      "hexagonal (trigonal)",
+      "rhombohedral"
+     ],
+     "explanation": "Dolomite, CaMg(CO₃)₂, is trigonal (rhombohedral class of the hexagonal family).",
+     "figures": [
+      {
+       "page": 2,
+       "box": [
+        0.333,
+        0.232,
+        0.548,
+        0.366
+       ]
+      }
+     ]
+    },
+    {
+     "id": "q15",
+     "num": "15",
+     "type": "free",
+     "prompt": "How does specimen 1D form?",
+     "points": 2,
+     "topic": "d",
+     "answerSource": "key",
+     "rubric": [
+      {
+       "text": "Mg-rich water/groundwater (or brine) reacts with calcite/aragonite in limestone or lime mud",
+       "pts": 1
+      },
+      {
+       "text": "Magnesium replaces some calcium (dolomitization)",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "By dolomitization: magnesium-rich groundwater or brine moves through limestone or lime mud and gradually replaces some of the calcium in calcite with magnesium.",
+     "explanation": "Most dolomite is secondary, formed when Mg-rich fluids alter calcium carbonate sediments.",
+     "figures": [
+      {
+       "page": 2,
+       "box": [
+        0.333,
+        0.232,
+        0.548,
+        0.366
+       ]
+      }
+     ]
+    },
+    {
+     "id": "q16",
+     "num": "16",
+     "type": "short",
+     "prompt": "Order the specimens in this station from hardest to least hard.",
+     "points": 1,
+     "topic": "a",
+     "answerSource": "key",
+     "accept": [
+      "DABC",
+      "D A B C",
+      "D, A, B, C",
+      "D > A > B > C",
+      "D-A-B-C"
+     ],
+     "explanation": "Dolomite (3.5-4) > calcite (3) > ulexite (~2.5) > selenite/gypsum (2).",
+     "figures": [
+      {
+       "page": 2,
+       "imgs": [
+        "p2i1"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "q17",
+     "num": "17",
+     "type": "multi",
+     "prompt": "Which of the specimens react with hydrochloric acid (HCl)?",
+     "points": 1,
+     "topic": "a",
+     "answerSource": "key",
+     "choices": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "answers": [
+      0,
+      3
+     ],
+     "explanation": "The carbonates react: calcite (A) fizzes readily and dolomite (D) fizzes weakly (when powdered). Ulexite and gypsum do not effervesce.",
+     "figures": [
+      {
+       "page": 2,
+       "imgs": [
+        "p2i1"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Station 2: Speed ID",
+   "questions": [
+    {
+     "id": "q18",
+     "num": "18",
+     "type": "short",
+     "prompt": "Identify specimen 2A.",
+     "points": 1,
+     "topic": "a",
+     "answerSource": "key",
+     "accept": [
+      "magnesite"
+     ],
+     "explanation": "Magnesite (MgCO₃) shown as pale, pinkish-white crystals.",
+     "figures": [
+      {
+       "page": 4,
+       "box": [
+        0.08,
+        0.521,
+        0.215,
+        0.616
+       ]
+      }
+     ]
+    },
+    {
+     "id": "q19",
+     "num": "19",
+     "type": "short",
+     "prompt": "Identify specimen 2B.",
+     "points": 1,
+     "topic": "a",
+     "answerSource": "key",
+     "accept": [
+      "lepidolite"
+     ],
+     "explanation": "Lepidolite is the lilac-purple lithium mica, here as a thick book.",
+     "figures": [
+      {
+       "page": 4,
+       "box": [
+        0.237,
+        0.521,
+        0.38,
+        0.616
+       ]
+      }
+     ]
+    },
+    {
+     "id": "q20",
+     "num": "20",
+     "type": "short",
+     "prompt": "Identify specimen 2C.",
+     "points": 1,
+     "topic": "a",
+     "answerSource": "key",
+     "accept": [
+      "pyromorphite"
+     ],
+     "explanation": "Pyromorphite forms barrel-shaped hexagonal prisms, here in a brownish color.",
+     "figures": [
+      {
+       "page": 4,
+       "box": [
+        0.403,
+        0.521,
+        0.538,
+        0.616
+       ]
+      }
+     ]
+    },
+    {
+     "id": "q21",
+     "num": "21",
+     "type": "short",
+     "prompt": "Identify specimen 2D.",
+     "points": 1,
+     "topic": "a",
+     "answerSource": "key",
+     "accept": [
+      "willemite"
+     ],
+     "explanation": "Willemite (Zn₂SiO₄), known for its bright green fluorescence, here as bladed crystals on matrix.",
+     "figures": [
+      {
+       "page": 4,
+       "box": [
+        0.073,
+        0.617,
+        0.222,
+        0.709
+       ]
+      }
+     ]
+    },
+    {
+     "id": "q22",
+     "num": "22",
+     "type": "short",
+     "prompt": "Identify specimen 2E.",
+     "points": 1,
+     "topic": "c",
+     "answerSource": "key",
+     "accept": [
+      "gabbro"
+     ],
+     "explanation": "Gabbro is a coarse-grained, dark, mafic intrusive rock of plagioclase and pyroxene.",
+     "figures": [
+      {
+       "page": 4,
+       "box": [
+        0.233,
+        0.617,
+        0.383,
+        0.705
+       ]
+      }
+     ]
+    },
+    {
+     "id": "q23",
+     "num": "23",
+     "type": "short",
+     "prompt": "Identify specimen 2F.",
+     "points": 1,
+     "topic": "a",
+     "answerSource": "key",
+     "accept": [
+      "celestite",
+      "celestine"
+     ],
+     "explanation": "Pale blue tabular crystals are typical of celestite (SrSO₄).",
+     "figures": [
+      {
+       "page": 4,
+       "box": [
+        0.403,
+        0.617,
+        0.538,
+        0.705
+       ]
+      }
+     ]
+    },
+    {
+     "id": "q24",
+     "num": "24",
+     "type": "short",
+     "prompt": "Identify specimen 2G.",
+     "points": 1,
+     "topic": "e",
+     "answerSource": "key",
+     "accept": [
+      "garnet schist",
+      "garnet mica schist"
+     ],
+     "explanation": "Dark garnet porphyroblasts in a foliated, micaceous matrix make a garnet schist.",
+     "figures": [
+      {
+       "page": 4,
+       "box": [
+        0.092,
+        0.71,
+        0.202,
+        0.798
+       ]
+      }
+     ]
+    },
+    {
+     "id": "q25",
+     "num": "25",
+     "type": "short",
+     "prompt": "Identify specimen 2H.",
+     "points": 1,
+     "topic": "a",
+     "answerSource": "key",
+     "accept": [
+      "dioptase"
+     ],
+     "explanation": "Dioptase forms vivid emerald-green to blue-green crystals.",
+     "figures": [
+      {
+       "page": 4,
+       "box": [
+        0.236,
+        0.71,
+        0.38,
+        0.798
+       ]
+      }
+     ]
+    },
+    {
+     "id": "q26",
+     "num": "26",
+     "type": "short",
+     "prompt": "Identify specimen 2I.",
+     "points": 1,
+     "topic": "a",
+     "answerSource": "key",
+     "accept": [
+      "opal",
+      "fire opal"
+     ],
+     "explanation": "Translucent orange-red opal with a glassy/conchoidal look is fire opal.",
+     "figures": [
+      {
+       "page": 4,
+       "box": [
+        0.397,
+        0.71,
+        0.543,
+        0.801
+       ]
+      }
+     ]
+    },
+    {
+     "id": "q27",
+     "num": "27",
+     "type": "short",
+     "prompt": "Identify specimen 2J.",
+     "points": 1,
+     "topic": "a",
+     "answerSource": "key",
+     "accept": [
+      "graphite"
+     ],
+     "explanation": "Graphite is black, soft and greasy with a metallic luster.",
+     "figures": [
+      {
+       "page": 6,
+       "box": [
+        0.07,
+        0.092,
+        0.21,
+        0.185
+       ]
+      }
+     ]
+    },
+    {
+     "id": "q28",
+     "num": "28",
+     "type": "short",
+     "prompt": "Identify specimen 2K.",
+     "points": 1,
+     "topic": "d",
+     "answerSource": "key",
+     "accept": [
+      "chert"
+     ],
+     "explanation": "Chert is a dense microcrystalline quartz rock with a waxy luster and conchoidal fracture.",
+     "figures": [
+      {
+       "page": 6,
+       "box": [
+        0.239,
+        0.092,
+        0.347,
+        0.185
+       ]
+      }
+     ]
+    },
+    {
+     "id": "q29",
+     "num": "29",
+     "type": "short",
+     "prompt": "Identify specimen 2L.",
+     "points": 1,
+     "topic": "c",
+     "answerSource": "key",
+     "accept": [
+      "syenite"
+     ],
+     "explanation": "Syenite is a coarse-grained intrusive rock dominated by alkali feldspar with little or no quartz.",
+     "figures": [
+      {
+       "page": 6,
+       "box": [
+        0.382,
+        0.092,
+        0.515,
+        0.185
+       ]
+      }
+     ]
+    },
+    {
+     "id": "q30",
+     "num": "30",
+     "type": "short",
+     "prompt": "Identify specimen 2M.",
+     "points": 1,
+     "topic": "a",
+     "answerSource": "key",
+     "accept": [
+      "turquoise"
+     ],
+     "explanation": "Turquoise is the sky-blue to blue-green copper aluminum phosphate.",
+     "figures": [
+      {
+       "page": 6,
+       "box": [
+        0.076,
+        0.187,
+        0.204,
+        0.279
+       ]
+      }
+     ]
+    },
+    {
+     "id": "q31",
+     "num": "31",
+     "type": "short",
+     "prompt": "Identify specimen 2N.",
+     "points": 1,
+     "topic": "e",
+     "answerSource": "key",
+     "accept": [
+      "phyllite"
+     ],
+     "explanation": "Phyllite is a fine-grained foliated metamorphic rock with a silky sheen, between slate and schist.",
+     "figures": [
+      {
+       "page": 6,
+       "box": [
+        0.221,
+        0.187,
+        0.368,
+        0.279
+       ]
+      }
+     ]
+    },
+    {
+     "id": "q32",
+     "num": "32",
+     "type": "short",
+     "prompt": "Identify specimen 2O.",
+     "points": 1,
+     "topic": "a",
+     "answerSource": "key",
+     "accept": [
+      "chalcopyrite"
+     ],
+     "explanation": "Tarnished chalcopyrite shows iridescent blue-purple-gold 'peacock' colors.",
+     "figures": [
+      {
+       "page": 6,
+       "box": [
+        0.382,
+        0.187,
+        0.515,
+        0.279
+       ]
+      }
+     ]
+    },
+    {
+     "id": "q33",
+     "num": "33",
+     "type": "short",
+     "prompt": "Identify specimen 2P.",
+     "points": 1,
+     "topic": "a",
+     "answerSource": "key",
+     "accept": [
+      "prehnite"
+     ],
+     "explanation": "The key identifies this specimen as prehnite.",
+     "figures": [
+      {
+       "page": 6,
+       "box": [
+        0.07,
+        0.279,
+        0.21,
+        0.368
+       ]
+      }
+     ]
+    },
+    {
+     "id": "q34",
+     "num": "34",
+     "type": "short",
+     "prompt": "Identify specimen 2Q.",
+     "points": 1,
+     "topic": "a",
+     "answerSource": "key",
+     "accept": [
+      "muscovite"
+     ],
+     "explanation": "Muscovite is a light-colored mica with a pearly luster that splits into thin sheets.",
+     "figures": [
+      {
+       "page": 6,
+       "box": [
+        0.227,
+        0.279,
+        0.362,
+        0.368
+       ]
+      }
+     ]
+    },
+    {
+     "id": "q35",
+     "num": "35",
+     "type": "short",
+     "prompt": "Identify specimen 2R.",
+     "points": 1,
+     "topic": "d",
+     "answerSource": "key",
+     "accept": [
+      "lignite",
+      "brown coal"
+     ],
+     "explanation": "Lignite is low-rank (brown) coal, a sedimentary rock of compressed plant matter.",
+     "figures": [
+      {
+       "page": 6,
+       "box": [
+        0.382,
+        0.279,
+        0.515,
+        0.364
+       ]
+      }
+     ]
+    },
+    {
+     "id": "q36",
+     "num": "36",
+     "type": "short",
+     "prompt": "Identify specimen 2S.",
+     "points": 1,
+     "topic": "a",
+     "answerSource": "key",
+     "accept": [
+      "stibnite"
+     ],
+     "explanation": "Stibnite forms metallic gray, elongated striated prisms.",
+     "figures": [
+      {
+       "page": 7,
+       "box": [
+        0.076,
+        0.342,
+        0.213,
+        0.439
+       ]
+      }
+     ]
+    },
+    {
+     "id": "q37",
+     "num": "37",
+     "type": "short",
+     "prompt": "Identify specimen 2T.",
+     "points": 1,
+     "topic": "a",
+     "answerSource": "key",
+     "accept": [
+      "pyrite"
+     ],
+     "explanation": "Pyrite forms brassy striated cubes.",
+     "figures": [
+      {
+       "page": 7,
+       "box": [
+        0.245,
+        0.342,
+        0.377,
+        0.439
+       ]
+      }
+     ]
+    },
+    {
+     "id": "q38",
+     "num": "38",
+     "type": "short",
+     "prompt": "Identify specimen 2U.",
+     "points": 1,
+     "topic": "d",
+     "answerSource": "key",
+     "accept": [
+      "diatomite"
+     ],
+     "explanation": "Diatomite is a light, white to cream, porous sedimentary rock made of diatom shells.",
+     "figures": [
+      {
+       "page": 7,
+       "box": [
+        0.412,
+        0.342,
+        0.544,
+        0.441
+       ]
+      }
+     ]
+    },
+    {
+     "id": "q39",
+     "num": "39",
+     "type": "short",
+     "prompt": "Identify specimen 2V.",
+     "points": 1,
+     "topic": "c",
+     "answerSource": "key",
+     "accept": [
+      "pumice"
+     ],
+     "explanation": "Pumice is a light-colored, highly vesicular volcanic glass that can float.",
+     "figures": [
+      {
+       "page": 7,
+       "box": [
+        0.079,
+        0.445,
+        0.206,
+        0.535
+       ]
+      }
+     ]
+    },
+    {
+     "id": "q40",
+     "num": "40",
+     "type": "short",
+     "prompt": "Identify specimen 2W.",
+     "points": 1,
+     "topic": "a",
+     "answerSource": "key",
+     "accept": [
+      "calcite"
+     ],
+     "explanation": "Pale scalenohedral ('dogtooth') crystals are calcite.",
+     "figures": [
+      {
+       "page": 7,
+       "box": [
+        0.245,
+        0.445,
+        0.377,
+        0.535
+       ]
+      }
+     ]
+    },
+    {
+     "id": "q41",
+     "num": "41",
+     "type": "short",
+     "prompt": "Identify specimen 2X.",
+     "points": 1,
+     "topic": "e",
+     "answerSource": "key",
+     "accept": [
+      "slate"
+     ],
+     "explanation": "Slate is a dark, fine-grained foliated rock with slaty cleavage.",
+     "figures": [
+      {
+       "page": 7,
+       "box": [
+        0.412,
+        0.445,
+        0.544,
+        0.532
+       ]
+      }
+     ]
+    },
+    {
+     "id": "q42",
+     "num": "42",
+     "type": "numeric",
+     "prompt": "How many rocks were at Station 2 (specimens 2A-2X)? (only enter a number)",
+     "points": 1,
+     "topic": "f",
+     "answerSource": "corrected",
+     "value": 9,
+     "tol": 0,
+     "explanation": "Using the key's own identifications, the rocks are gabbro (2E), garnet schist (2G), chert (2K), syenite (2L), phyllite (2N), lignite (2R), diatomite (2U), pumice (2V) and slate (2X) = 9; the rest are minerals or a mineraloid (opal). The official key says 7, which doesn't match its own IDs.",
+     "figures": [
+      {
+       "page": 4,
+       "imgs": [
+        "p4i1"
+       ]
+      },
+      {
+       "page": 6,
+       "imgs": [
+        "p6i1"
+       ]
+      },
+      {
+       "page": 7,
+       "imgs": [
+        "p7i1"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Station 3: Color or Colour?",
+   "questions": [
+    {
+     "id": "q43",
+     "num": "43",
+     "type": "short",
+     "prompt": "All of these specimens (3A-3F) represent one mineral. What is this mineral?",
+     "points": 1,
+     "topic": "a",
+     "answerSource": "key",
+     "accept": [
+      "beryl"
+     ],
+     "explanation": "Heliodor, goshenite, aquamarine, morganite, emerald and red beryl are all color varieties of beryl, Be₃Al₂Si₆O₁₈.",
+     "figures": [
+      {
+       "page": 8,
+       "imgs": [
+        "p8i1"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "q44",
+     "num": "44",
+     "type": "free",
+     "prompt": "However, these are all varieties of this mineral (with specific names). Name the varieties of specimens 3A-3C, respectively.",
+     "points": 3,
+     "topic": "a",
+     "answerSource": "key",
+     "rubric": [
+      {
+       "text": "3A: heliodor (yellow)",
+       "pts": 1
+      },
+      {
+       "text": "3B: goshenite (colorless)",
+       "pts": 1
+      },
+      {
+       "text": "3C: aquamarine (pale blue)",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "3A heliodor, 3B goshenite, 3C aquamarine.",
+     "explanation": "Beryl varieties are named by color: yellow heliodor, colorless goshenite, blue aquamarine.",
+     "figures": [
+      {
+       "page": 8,
+       "imgs": [
+        "p8i1"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "q45",
+     "num": "45",
+     "type": "free",
+     "prompt": "Name the varieties of specimens 3D-3F, respectively.",
+     "points": 3,
+     "topic": "a",
+     "answerSource": "key",
+     "rubric": [
+      {
+       "text": "3D: morganite (pink/peach)",
+       "pts": 1
+      },
+      {
+       "text": "3E: emerald (green)",
+       "pts": 1
+      },
+      {
+       "text": "3F: red beryl / bixbite",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "3D morganite, 3E emerald, 3F red beryl (bixbite).",
+     "explanation": "Pink-orange beryl is morganite, green is emerald, and red beryl is also called bixbite.",
+     "figures": [
+      {
+       "page": 8,
+       "imgs": [
+        "p8i1"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "q46",
+     "num": "46",
+     "type": "free",
+     "prompt": "How can one mineral have a variety of colors? Briefly list what gives each specific variety its color.",
+     "points": 4.0,
+     "topic": "b",
+     "answerSource": "key",
+     "rubric": [
+      {
+       "text": "Trace-element impurities (chromophores) change the mineral's color",
+       "pts": 1
+      },
+      {
+       "text": "3A heliodor: Fe³⁺",
+       "pts": 0.5
+      },
+      {
+       "text": "3B goshenite: no chromophore (colorless)",
+       "pts": 0.5
+      },
+      {
+       "text": "3C aquamarine: Fe²⁺",
+       "pts": 0.5
+      },
+      {
+       "text": "3D morganite: Mn²⁺",
+       "pts": 0.5
+      },
+      {
+       "text": "3E emerald: Cr³⁺ (and/or V³⁺)",
+       "pts": 0.5
+      },
+      {
+       "text": "3F red beryl: Mn³⁺",
+       "pts": 0.5
+      }
+     ],
+     "modelAnswer": "Small amounts of impurity ions in the crystal absorb certain wavelengths of light. Heliodor: Fe³⁺; goshenite: none (pure, colorless); aquamarine: Fe²⁺; morganite: Mn²⁺; emerald: Cr³⁺ (or V³⁺); red beryl: Mn³⁺.",
+     "explanation": "Beryl is allochromatic: pure beryl is colorless, and trace transition-metal ions produce its colored varieties.",
+     "figures": [
+      {
+       "page": 8,
+       "imgs": [
+        "p8i1"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "q47",
+     "num": "47",
+     "type": "mc",
+     "prompt": "Where was the largest crystal of this mineral found?",
+     "points": 1,
+     "topic": "a",
+     "answerSource": "key",
+     "choices": [
+      "Utah",
+      "Afghanistan",
+      "Maine",
+      "Madagascar",
+      "Colombia",
+      "Louvre"
+     ],
+     "answer": 3,
+     "explanation": "The largest known beryl crystal (about 18 m long, ~380 tonnes) was found at Malakialina, Madagascar.",
+     "figures": [
+      {
+       "page": 8,
+       "imgs": [
+        "p8i1"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "q48",
+     "num": "48",
+     "type": "mc",
+     "prompt": "Speaking of the Louvre, there was a recent heist (October 19, 2025). Which specimen from this station composed the majority of Empress Marie Louise's stolen jewelry?",
+     "points": 0.5,
+     "topic": "a",
+     "answerSource": "key",
+     "choices": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F"
+     ],
+     "answer": 4,
+     "explanation": "Empress Marie-Louise's stolen necklace and earrings were set with emeralds (and diamonds); emerald is specimen 3E.",
+     "figures": [
+      {
+       "page": 8,
+       "imgs": [
+        "p8i1"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "q49",
+     "num": "49",
+     "type": "mc",
+     "prompt": "What state is this mineral the state mineral of?",
+     "points": 1,
+     "topic": "a",
+     "answerSource": "key",
+     "choices": [
+      "Vermont",
+      "Oregon",
+      "South Carolina",
+      "New Hampshire",
+      "New York",
+      "Plasma (the somewhat controversial fourth state)"
+     ],
+     "answer": 3,
+     "explanation": "Beryl is New Hampshire's state mineral.",
+     "figures": [
+      {
+       "page": 8,
+       "imgs": [
+        "p8i1"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "q50",
+     "num": "50",
+     "type": "mc",
+     "prompt": "This mineral cannot be scratched by a steel nail.",
+     "points": 1,
+     "topic": "a",
+     "answerSource": "key",
+     "choices": [
+      "True",
+      "False"
+     ],
+     "answer": 0,
+     "explanation": "True: beryl's hardness is 7.5-8, harder than a steel nail (~5.5).",
+     "figures": [
+      {
+       "page": 8,
+       "imgs": [
+        "p8i1"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Station 4: Let's Revisit Geometry",
+   "questions": [
+    {
+     "id": "q51",
+     "num": "51",
+     "type": "short",
+     "prompt": "Identify specimen 4A.",
+     "points": 1,
+     "topic": "a",
+     "answerSource": "key",
+     "accept": [
+      "olivine",
+      "peridot"
+     ],
+     "explanation": "A transparent olive-green crystal is olivine (gem variety peridot).",
+     "figures": [
+      {
+       "page": 10,
+       "box": [
+        0.068,
+        0.183,
+        0.276,
+        0.329
+       ]
+      }
+     ]
+    },
+    {
+     "id": "q52",
+     "num": "52",
+     "type": "short",
+     "prompt": "Identify specimen 4B.",
+     "points": 1,
+     "topic": "a",
+     "answerSource": "key",
+     "accept": [
+      "albite"
+     ],
+     "explanation": "Albite is the white/colorless sodium plagioclase, NaAlSi₃O₈, here as platy crystals.",
+     "figures": [
+      {
+       "page": 10,
+       "box": [
+        0.306,
+        0.183,
+        0.553,
+        0.329
+       ]
+      }
+     ]
+    },
+    {
+     "id": "q53",
+     "num": "53",
+     "type": "short",
+     "prompt": "Identify specimen 4C.",
+     "points": 1,
+     "topic": "a",
+     "answerSource": "key",
+     "accept": [
+      "orthoclase",
+      "orthoclase feldspar"
+     ],
+     "explanation": "Orthoclase is the potassium feldspar, KAlSi₃O₈, typically cream to pink with blocky cleavage.",
+     "figures": [
+      {
+       "page": 10,
+       "box": [
+        0.064,
+        0.338,
+        0.278,
+        0.482
+       ]
+      }
+     ]
+    },
+    {
+     "id": "q54",
+     "num": "54",
+     "type": "mc",
+     "prompt": "One specimen in this station is not like the others. Which specimen is this?",
+     "points": 1,
+     "topic": "b",
+     "answerSource": "key",
+     "choices": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "none of the above"
+     ],
+     "answer": 0,
+     "explanation": "A (olivine) is a nesosilicate; B (albite), C (orthoclase) and D (labradorite) are all feldspars (tectosilicates).",
+     "figures": [
+      {
+       "page": 10,
+       "imgs": [
+        "p10i1"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "q55",
+     "num": "55",
+     "type": "free",
+     "prompt": "What is the etymology of specimen 4B?",
+     "points": 1,
+     "topic": "a",
+     "answerSource": "key",
+     "rubric": [
+      {
+       "text": "From the Latin 'albus', meaning white",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Albite comes from the Latin albus, meaning white, for its usual color.",
+     "explanation": "Albite is named for its typical white color (Latin albus).",
+     "figures": [
+      {
+       "page": 10,
+       "box": [
+        0.306,
+        0.183,
+        0.553,
+        0.329
+       ]
+      }
+     ]
+    },
+    {
+     "id": "q56",
+     "num": "56",
+     "type": "free",
+     "prompt": "Label the chemical formula that is supposed to replace A, B, C, respectively, in Figure 1.",
+     "points": 3,
+     "topic": "b",
+     "answerSource": "key",
+     "rubric": [
+      {
+       "text": "A: KAlSi₃O₈ (orthoclase / K-feldspar)",
+       "pts": 1
+      },
+      {
+       "text": "B: NaAlSi₃O₈ (albite)",
+       "pts": 1
+      },
+      {
+       "text": "C: CaAl₂Si₂O₈ (anorthite)",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "A = KAlSi₃O₈, B = NaAlSi₃O₈, C = CaAl₂Si₂O₈.",
+     "explanation": "Figure 1 is the feldspar ternary diagram, whose corners are the end members orthoclase (K), albite (Na) and anorthite (Ca).",
+     "figures": [
+      {
+       "page": 11,
+       "imgs": [
+        "p11i1"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "q57",
+     "num": "57",
+     "type": "free",
+     "prompt": "Write the corresponding number in the diagram (Figure 1) for each specimen (letter) in this station that belongs in the diagram.",
+     "points": 3,
+     "topic": "b",
+     "answerSource": "key",
+     "rubric": [
+      {
+       "text": "B (albite): 3",
+       "pts": 1
+      },
+      {
+       "text": "C (orthoclase): 1",
+       "pts": 1
+      },
+      {
+       "text": "D (labradorite): 6",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "B (albite) = 3, C (orthoclase) = 1, D (labradorite) = 6.",
+     "explanation": "Albite sits at the Na corner (field 3), orthoclase in the alkali-feldspar field along the K-Na edge (1), and labradorite (An50-70) in plagioclase field 6.",
+     "figures": [
+      {
+       "page": 11,
+       "imgs": [
+        "p11i1"
+       ]
+      },
+      {
+       "page": 10,
+       "imgs": [
+        "p10i1"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "q58",
+     "num": "58",
+     "type": "free",
+     "prompt": "Describe what region D in the diagram (Figure 1) represents.",
+     "points": 3,
+     "topic": "b",
+     "answerSource": "key",
+     "rubric": [
+      {
+       "text": "Miscibility gap",
+       "pts": 1
+      },
+      {
+       "text": "Compositions where no single homogeneous feldspar is stable; two (or more) separate phases exist instead",
+       "pts": 2
+      }
+     ],
+     "modelAnswer": "Region D is the miscibility gap: compositions in this region do not form a single feldspar; instead two or more separate phases exist.",
+     "explanation": "Feldspars with lots of both K and Ca cannot mix in one crystal structure, so there is a large gap in solid solution.",
+     "figures": [
+      {
+       "page": 11,
+       "imgs": [
+        "p11i1"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "q59",
+     "num": "59",
+     "type": "free",
+     "prompt": "(Un)surprisingly, the other specimen (not used in the diagram) also forms a solid solution series. What are the two end members of this solid solution series?",
+     "points": 2,
+     "topic": "b",
+     "answerSource": "key",
+     "rubric": [
+      {
+       "text": "Forsterite (Mg₂SiO₄)",
+       "pts": 1
+      },
+      {
+       "text": "Fayalite (Fe₂SiO₄)",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Forsterite (Mg₂SiO₄) and fayalite (Fe₂SiO₄).",
+     "explanation": "Olivine is a complete solid solution between Mg-rich forsterite and Fe-rich fayalite.",
+     "figures": [
+      {
+       "page": 10,
+       "box": [
+        0.068,
+        0.183,
+        0.276,
+        0.329
+       ]
+      }
+     ]
+    },
+    {
+     "id": "q60",
+     "num": "60",
+     "type": "free",
+     "prompt": "What two elements does the solid solution series shift between?",
+     "points": 2,
+     "topic": "b",
+     "answerSource": "key",
+     "rubric": [
+      {
+       "text": "Magnesium (Mg)",
+       "pts": 1
+      },
+      {
+       "text": "Iron (Fe)",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Magnesium and iron (Mg²⁺ and Fe²⁺).",
+     "explanation": "Mg²⁺ and Fe²⁺ have similar size and the same charge, so they substitute freely in olivine."
+    },
+    {
+     "id": "q61",
+     "num": "61",
+     "type": "short",
+     "prompt": "What does point E in Figure 2 represent? (label it)",
+     "points": 2,
+     "topic": "b",
+     "answerSource": "key",
+     "accept": [
+      "eutectic point",
+      "eutectic",
+      "eutectic temperature"
+     ],
+     "explanation": "E is the eutectic: the lowest temperature at which liquid can exist, where both solids crystallize together.",
+     "figures": [
+      {
+       "page": 12,
+       "imgs": [
+        "p12i1"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "q62",
+     "num": "62",
+     "type": "free",
+     "prompt": "What do the left and right curved lines in Figure 2 represent, respectively?",
+     "points": 2,
+     "topic": "b",
+     "answerSource": "corrected",
+     "rubric": [
+      {
+       "text": "Left curve: liquidus (the liquidus for crystallization of the left-hand end member)",
+       "pts": 1
+      },
+      {
+       "text": "Right curve: also a liquidus (for the right-hand end member); the solidus is the horizontal line through E",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Both curves are liquidus lines: above them everything is liquid; crossing the left curve one end-member crystal begins to form, crossing the right curve the other one does. The horizontal line through E is the solidus.",
+     "explanation": "Corrected: the official key says 'liquidus, solidus', but in a binary eutectic diagram both curved lines are liquidus curves and the solidus is the horizontal eutectic line.",
+     "figures": [
+      {
+       "page": 12,
+       "imgs": [
+        "p12i1"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "q63",
+     "num": "63",
+     "type": "free",
+     "prompt": "What occurs below the horizontal line near the bottom of the graph (Figure 2) and why?",
+     "points": 4,
+     "topic": "b",
+     "answerSource": "key",
+     "rubric": [
+      {
+       "text": "Everything is solid: diopside and anorthite (both minerals) crystallize together/coexist",
+       "pts": 2
+      },
+      {
+       "text": "Because below the eutectic temperature no liquid is stable; the solid is a fixed-ratio mixture of the two minerals",
+       "pts": 2
+      }
+     ],
+     "modelAnswer": "Below the eutectic (solidus) line the system is completely solid: diopside and anorthite crystallize simultaneously at the eutectic, because below that temperature liquid is no longer stable and the solid is a mixture of the two minerals in a fixed ratio.",
+     "explanation": "The horizontal line is the solidus at the eutectic temperature; below it only the two solid phases exist.",
+     "figures": [
+      {
+       "page": 12,
+       "imgs": [
+        "p12i1"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "q64",
+     "num": "64",
+     "type": "short",
+     "prompt": "What is this diagram (Figure 2) known as? (be specific)",
+     "points": 1,
+     "topic": "b",
+     "answerSource": "key",
+     "accept": [
+      "binary phase diagram",
+      "binary eutectic phase diagram",
+      "binary eutectic diagram",
+      "temperature-composition phase diagram",
+      "eutectic phase diagram"
+     ],
+     "explanation": "It plots temperature against composition for a two-component system with a eutectic (e.g. diopside-anorthite).",
+     "figures": [
+      {
+       "page": 12,
+       "imgs": [
+        "p12i1"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Station 5: No More Images (For Now)",
+   "context": "Identify the mineral that matches each description.",
+   "questions": [
+    {
+     "id": "q65",
+     "num": "65",
+     "type": "short",
+     "prompt": "The state stone of Michigan is a fossil, but it is also a rock that is mostly composed of _______________.",
+     "points": 1,
+     "topic": "a",
+     "answerSource": "corrected",
+     "accept": [
+      "calcite",
+      "calcium carbonate",
+      "CaCO₃"
+     ],
+     "explanation": "Corrected: the key says 'agate', but Michigan's state stone is the Petoskey stone, a fossil colonial coral (Hexagonaria) in limestone, mostly composed of calcite."
+    },
+    {
+     "id": "q66",
+     "num": "66",
+     "type": "short",
+     "prompt": "_______________ is a reference mineral for the Mohs hardness scale and is used in the making of refractory materials.",
+     "points": 1,
+     "topic": "a",
+     "answerSource": "key",
+     "accept": [
+      "corundum"
+     ],
+     "explanation": "Corundum (Al₂O₃) is 9 on the Mohs scale and is used in abrasives and refractories."
+    },
+    {
+     "id": "q67",
+     "num": "67",
+     "type": "short",
+     "prompt": "_______________ is commonly found as inclusions in quartz and creates asterism in sapphires and rubies.",
+     "points": 1,
+     "topic": "a",
+     "answerSource": "key",
+     "accept": [
+      "rutile"
+     ],
+     "explanation": "Needles of rutile (TiO₂) form rutilated quartz and the 'silk' that causes star sapphires and rubies."
+    },
+    {
+     "id": "q68",
+     "num": "68",
+     "type": "short",
+     "prompt": "People used to make kohl with _______________ until they realized it was toxic and could cause poisoning.",
+     "points": 1,
+     "topic": "a",
+     "answerSource": "key",
+     "accept": [
+      "galena"
+     ],
+     "explanation": "Galena (PbS), a lead ore, was ground for kohl eye cosmetic; the lead causes poisoning."
+    },
+    {
+     "id": "q69",
+     "num": "69",
+     "type": "short",
+     "prompt": "The oldest mineral known on Earth is _______________. It is also naturally radioactive because of its trace amounts of uranium and thorium.",
+     "points": 1,
+     "topic": "a",
+     "answerSource": "key",
+     "accept": [
+      "zircon"
+     ],
+     "explanation": "Detrital zircons from the Jack Hills, Australia, are ~4.4 billion years old; their U and Th make them ideal for dating."
+    }
+   ]
+  },
+  {
+   "title": "Station 6: Theory and ID",
+   "questions": [
+    {
+     "id": "q70",
+     "num": "70",
+     "type": "short",
+     "prompt": "Identify specimen 6A.",
+     "points": 1,
+     "topic": "a",
+     "answerSource": "key",
+     "accept": [
+      "augite"
+     ],
+     "explanation": "Augite is a dark green to black pyroxene forming stubby prismatic crystals.",
+     "figures": [
+      {
+       "page": 14,
+       "box": [
+        0.092,
+        0.087,
+        0.266,
+        0.205
+       ]
+      }
+     ]
+    },
+    {
+     "id": "q71",
+     "num": "71",
+     "type": "short",
+     "prompt": "Identify specimen 6B.",
+     "points": 1,
+     "topic": "a",
+     "answerSource": "key",
+     "accept": [
+      "calcite"
+     ],
+     "explanation": "The key identifies 6B as calcite.",
+     "figures": [
+      {
+       "page": 14,
+       "box": [
+        0.297,
+        0.087,
+        0.482,
+        0.205
+       ]
+      }
+     ]
+    },
+    {
+     "id": "q72",
+     "num": "72",
+     "type": "short",
+     "prompt": "Identify specimen 6C.",
+     "points": 1,
+     "topic": "a",
+     "answerSource": "key",
+     "accept": [
+      "muscovite"
+     ],
+     "explanation": "Muscovite forms pseudo-hexagonal 'books' of pale mica.",
+     "figures": [
+      {
+       "page": 14,
+       "box": [
+        0.08,
+        0.211,
+        0.277,
+        0.321
+       ]
+      }
+     ]
+    },
+    {
+     "id": "q73",
+     "num": "73",
+     "type": "short",
+     "prompt": "Identify specimen 6D.",
+     "points": 1,
+     "topic": "a",
+     "answerSource": "key",
+     "accept": [
+      "kyanite"
+     ],
+     "explanation": "Kyanite forms blue bladed crystals.",
+     "figures": [
+      {
+       "page": 14,
+       "box": [
+        0.302,
+        0.211,
+        0.478,
+        0.321
+       ]
+      }
+     ]
+    },
+    {
+     "id": "q74",
+     "num": "74",
+     "type": "short",
+     "prompt": "Identify specimen 6E.",
+     "points": 1,
+     "topic": "a",
+     "answerSource": "key",
+     "accept": [
+      "aragonite"
+     ],
+     "explanation": "Radiating white acicular sprays are typical of aragonite.",
+     "figures": [
+      {
+       "page": 14,
+       "box": [
+        0.082,
+        0.327,
+        0.276,
+        0.452
+       ]
+      }
+     ]
+    },
+    {
+     "id": "q75",
+     "num": "75",
+     "type": "short",
+     "prompt": "Identify specimen 6F.",
+     "points": 1,
+     "topic": "a",
+     "answerSource": "key",
+     "accept": [
+      "olivine",
+      "peridot"
+     ],
+     "explanation": "Green, glassy olivine crystals.",
+     "figures": [
+      {
+       "page": 14,
+       "box": [
+        0.299,
+        0.327,
+        0.481,
+        0.452
+       ]
+      }
+     ]
+    },
+    {
+     "id": "q76",
+     "num": "76",
+     "type": "short",
+     "prompt": "There are two minerals in this station that are polymorphs. List their letters in alphabetical order.",
+     "points": 1,
+     "topic": "b",
+     "answerSource": "key",
+     "accept": [
+      "B, E",
+      "BE",
+      "B E",
+      "B and E"
+     ],
+     "explanation": "Calcite (B) and aragonite (E) are both CaCO₃ with different crystal structures (trigonal vs. orthorhombic).",
+     "figures": [
+      {
+       "page": 14,
+       "imgs": [
+        "p14i1"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "q77",
+     "num": "77",
+     "type": "short",
+     "prompt": "Which (of the two polymorphs) is more stable currently?",
+     "points": 1,
+     "topic": "b",
+     "answerSource": "key",
+     "accept": [
+      "B",
+      "calcite",
+      "B (calcite)"
+     ],
+     "explanation": "Calcite is the stable CaCO₃ polymorph at Earth-surface conditions; aragonite slowly converts to calcite.",
+     "figures": [
+      {
+       "page": 14,
+       "imgs": [
+        "p14i1"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "q78",
+     "num": "78",
+     "type": "free",
+     "prompt": "Which mineral characterizes our modern seas and why?",
+     "points": 3,
+     "topic": "b",
+     "answerSource": "key",
+     "rubric": [
+      {
+       "text": "Aragonite (E)",
+       "pts": 1
+      },
+      {
+       "text": "Modern seawater has a high Mg/Ca ratio",
+       "pts": 1
+      },
+      {
+       "text": "Mg inhibits calcite precipitation, so aragonite precipitates more easily (e.g., in shells)",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Aragonite (E). Today's seawater has a high Mg/Ca ratio; magnesium interferes with calcite growth, so aragonite (and high-Mg calcite) precipitates more easily, and many organisms build aragonite shells: we live in an 'aragonite sea'.",
+     "explanation": "Earth alternates between 'calcite seas' and 'aragonite seas' depending on seawater Mg/Ca; the modern ocean is an aragonite sea.",
+     "figures": [
+      {
+       "page": 14,
+       "imgs": [
+        "p14i1"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "q79",
+     "num": "79",
+     "type": "free",
+     "prompt": "Speaking of polymorphs, one of the specimens at this station is a metamorphic index mineral along with its two polymorphs. Name these two polymorphs in alphabetical order.",
+     "points": 3.0,
+     "topic": "e",
+     "answerSource": "key",
+     "rubric": [
+      {
+       "text": "Andalusite",
+       "pts": 1.5
+      },
+      {
+       "text": "Sillimanite",
+       "pts": 1.5
+      }
+     ],
+     "modelAnswer": "Andalusite, sillimanite (the polymorphs of kyanite, Al₂SiO₅).",
+     "explanation": "Kyanite (6D), andalusite and sillimanite are the three Al₂SiO₅ polymorphs, each stable at different pressure-temperature conditions."
+    },
+    {
+     "id": "q80",
+     "num": "80",
+     "type": "free",
+     "prompt": "A, B, C in Figure 3 represent this mineral and its polymorphs. Label the diagram (A, B, C respectively).",
+     "points": 3,
+     "topic": "e",
+     "answerSource": "key",
+     "rubric": [
+      {
+       "text": "A (high pressure): kyanite",
+       "pts": 1
+      },
+      {
+       "text": "B (low pressure): andalusite",
+       "pts": 1
+      },
+      {
+       "text": "C (high temperature): sillimanite",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "A kyanite, B andalusite, C sillimanite.",
+     "explanation": "Kyanite is the dense high-pressure polymorph, andalusite the low-pressure one, and sillimanite the high-temperature one.",
+     "figures": [
+      {
+       "page": 15,
+       "imgs": [
+        "p15i1"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "q81",
+     "num": "81",
+     "type": "free",
+     "prompt": "What is the triple point of these three minerals (temperature and pressure)?",
+     "points": 2,
+     "topic": "e",
+     "answerSource": "key",
+     "rubric": [
+      {
+       "text": "Pressure about 4.2 kbar (≈0.4 GPa; accept ~3.8-4.5 kbar)",
+       "pts": 1
+      },
+      {
+       "text": "Temperature about 530 °C (accept ~500-550 °C)",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "About 4.2 kbar and 530 °C.",
+     "explanation": "The Al₂SiO₅ triple point is roughly 4 kbar and 500-550 °C (Holdaway's 1971 value is 3.8 kbar, 501 °C; the key uses 4.2 kbar, 530 °C).",
+     "figures": [
+      {
+       "page": 15,
+       "imgs": [
+        "p15i1"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "q82",
+     "num": "82",
+     "type": "free",
+     "prompt": "Going back, what are metamorphic index minerals?",
+     "points": 2,
+     "topic": "e",
+     "answerSource": "key",
+     "rubric": [
+      {
+       "text": "Minerals that form only in a certain range of temperature/pressure, so they indicate the degree (grade) of metamorphism a rock has experienced",
+       "pts": 2
+      }
+     ],
+     "modelAnswer": "Minerals whose presence shows the pressure-temperature conditions, i.e. the grade of metamorphism, a rock reached (e.g. chlorite, biotite, garnet, staurolite, kyanite, sillimanite).",
+     "explanation": "Each index mineral appears at a characteristic metamorphic grade, so mapping them reveals metamorphic zones."
+    },
+    {
+     "id": "q83",
+     "num": "83",
+     "type": "free",
+     "prompt": "Another important diagram is Bowen's Reaction Series (Figure 4). Label the diagram. If there are minerals in the diagram that are specimens at this station, include the letter of the specimen as well.",
+     "points": 6.0,
+     "topic": "c",
+     "answerSource": "key",
+     "rubric": [
+      {
+       "text": "1: olivine",
+       "pts": 0.5
+      },
+      {
+       "text": "1 = specimen F",
+       "pts": 0.5
+      },
+      {
+       "text": "2: pyroxene",
+       "pts": 0.5
+      },
+      {
+       "text": "2 = specimen A (augite)",
+       "pts": 0.5
+      },
+      {
+       "text": "3: amphibole",
+       "pts": 0.5
+      },
+      {
+       "text": "4: biotite",
+       "pts": 0.5
+      },
+      {
+       "text": "5: Ca-rich plagioclase",
+       "pts": 0.5
+      },
+      {
+       "text": "6: Na-rich plagioclase",
+       "pts": 0.5
+      },
+      {
+       "text": "7: orthoclase / potassium feldspar",
+       "pts": 0.5
+      },
+      {
+       "text": "8: muscovite",
+       "pts": 0.5
+      },
+      {
+       "text": "8 = specimen C",
+       "pts": 0.5
+      },
+      {
+       "text": "9: quartz",
+       "pts": 0.5
+      }
+     ],
+     "modelAnswer": "1 olivine (F), 2 pyroxene (A), 3 amphibole, 4 biotite, 5 Ca-rich plagioclase, 6 Na-rich plagioclase, 7 orthoclase (K-feldspar), 8 muscovite (C), 9 quartz.",
+     "explanation": "Bowen's series: the discontinuous branch (olivine → pyroxene → amphibole → biotite) and continuous branch (Ca- to Na-plagioclase) converge on K-feldspar, muscovite and quartz.",
+     "figures": [
+      {
+       "page": 16,
+       "imgs": [
+        "p16i1"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "q84",
+     "num": "84",
+     "type": "free",
+     "prompt": "What are the two branches of this series called?",
+     "points": 2,
+     "topic": "c",
+     "answerSource": "key",
+     "rubric": [
+      {
+       "text": "Discontinuous series (left branch: olivine to biotite)",
+       "pts": 1
+      },
+      {
+       "text": "Continuous series (right branch: plagioclase)",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "The discontinuous branch (olivine, pyroxene, amphibole, biotite) and the continuous branch (plagioclase from Ca-rich to Na-rich).",
+     "explanation": "In the discontinuous branch each step is a new mineral structure; in the continuous branch plagioclase composition changes gradually.",
+     "figures": [
+      {
+       "page": 16,
+       "imgs": [
+        "p16i1"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "q85",
+     "num": "85",
+     "type": "short",
+     "prompt": "This series follows the same pattern as another series that can predict the weathering rate of common igneous minerals. What is the name of this series?",
+     "points": 2,
+     "topic": "f",
+     "answerSource": "key",
+     "accept": [
+      "Goldich dissolution series",
+      "Goldich series",
+      "Goldich stability series",
+      "Goldich weathering series"
+     ],
+     "explanation": "The Goldich dissolution series: minerals that crystallize first (hottest) in Bowen's series weather fastest, and quartz weathers slowest."
+    },
+    {
+     "id": "q86",
+     "num": "86",
+     "type": "free",
+     "prompt": "Which mineral (name) is the slowest to weather and how long (approximately) does it take?",
+     "points": 2,
+     "topic": "f",
+     "answerSource": "key",
+     "rubric": [
+      {
+       "text": "Quartz",
+       "pts": 1
+      },
+      {
+       "text": "About 10^8.5 years (hundreds of millions of years) for a grain to dissolve",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Quartz; on the order of 10^8.5 years.",
+     "explanation": "Quartz forms last and at the lowest temperature in Bowen's series, so it is most stable at Earth's surface and dissolves extremely slowly."
+    },
+    {
+     "id": "q87",
+     "num": "87",
+     "type": "free",
+     "prompt": "Some of the specimens in this station belong to the silicate family. Name the silicate structures for the silicate specimens in this station.",
+     "points": 4,
+     "topic": "b",
+     "answerSource": "key",
+     "rubric": [
+      {
+       "text": "6A augite: inosilicate, single chain (0.5 credit for just 'inosilicate')",
+       "pts": 1
+      },
+      {
+       "text": "6C muscovite: phyllosilicate (sheet)",
+       "pts": 1
+      },
+      {
+       "text": "6D kyanite: nesosilicate",
+       "pts": 1
+      },
+      {
+       "text": "6F olivine: nesosilicate",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "6A augite: single-chain inosilicate; 6C muscovite: phyllosilicate; 6D kyanite: nesosilicate; 6F olivine: nesosilicate. (Calcite and aragonite are carbonates.)",
+     "explanation": "Silicates are classified by how SiO₄ tetrahedra link: isolated (neso), chains (ino), sheets (phyllo).",
+     "figures": [
+      {
+       "page": 14,
+       "imgs": [
+        "p14i1"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "q88",
+     "num": "88",
+     "type": "free",
+     "prompt": "What is the difference between single-chain and double-chain inosilicates? Give examples of both.",
+     "points": 4,
+     "topic": "b",
+     "answerSource": "key",
+     "rubric": [
+      {
+       "text": "Single chain: each tetrahedron shares two oxygens, forming one chain (Si₂O₆ / SiO₃ unit)",
+       "pts": 1
+      },
+      {
+       "text": "Single-chain example: a pyroxene such as augite",
+       "pts": 1
+      },
+      {
+       "text": "Double chain: two chains linked side by side, tetrahedra sharing two or three oxygens alternately (Si₄O₁₁ unit)",
+       "pts": 1
+      },
+      {
+       "text": "Double-chain example: an amphibole such as hornblende, tremolite or actinolite",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "In single-chain inosilicates each SiO₄ tetrahedron shares two oxygens with neighbors, making a single chain (Si₂O₆), e.g. pyroxenes like augite. In double-chain inosilicates two chains are cross-linked, with tetrahedra alternately sharing two and three oxygens (Si₄O₁₁), e.g. amphiboles like hornblende or tremolite.",
+     "explanation": "The extra linkage in double chains changes cleavage angles: ~90° in pyroxenes vs. ~56°/124° in amphiboles."
+    }
+   ]
+  },
+  {
+   "title": "Station 7: Almost There!",
+   "questions": [
+    {
+     "id": "q89",
+     "num": "89",
+     "type": "short",
+     "prompt": "Identify specimen 7A.",
+     "points": 1,
+     "topic": "c",
+     "answerSource": "key",
+     "accept": [
+      "pegmatite",
+      "granite pegmatite"
+     ],
+     "explanation": "Pegmatite is a very coarse-grained felsic intrusive rock with large crystals.",
+     "figures": [
+      {
+       "page": 18,
+       "box": [
+        0.075,
+        0.08,
+        0.255,
+        0.201
+       ]
+      }
+     ]
+    },
+    {
+     "id": "q90",
+     "num": "90",
+     "type": "short",
+     "prompt": "Identify specimen 7B.",
+     "points": 1,
+     "topic": "d",
+     "answerSource": "key",
+     "accept": [
+      "oolitic limestone",
+      "oolite"
+     ],
+     "explanation": "Oolitic limestone is made of small round carbonate ooids.",
+     "figures": [
+      {
+       "page": 18,
+       "box": [
+        0.287,
+        0.08,
+        0.474,
+        0.201
+       ]
+      }
+     ]
+    },
+    {
+     "id": "q91",
+     "num": "91",
+     "type": "short",
+     "prompt": "Identify specimen 7C.",
+     "points": 1,
+     "topic": "c",
+     "answerSource": "key",
+     "accept": [
+      "syenite"
+     ],
+     "explanation": "The key identifies 7C as syenite, a coarse-grained alkali-feldspar intrusive rock.",
+     "figures": [
+      {
+       "page": 18,
+       "box": [
+        0.065,
+        0.207,
+        0.264,
+        0.32
+       ]
+      }
+     ]
+    },
+    {
+     "id": "q92",
+     "num": "92",
+     "type": "short",
+     "prompt": "Identify specimen 7D.",
+     "points": 1,
+     "topic": "e",
+     "answerSource": "key",
+     "accept": [
+      "quartzite"
+     ],
+     "explanation": "Quartzite is metamorphosed quartz sandstone; it breaks through grains, not around them.",
+     "figures": [
+      {
+       "page": 18,
+       "box": [
+        0.29,
+        0.207,
+        0.47,
+        0.32
+       ]
+      }
+     ]
+    },
+    {
+     "id": "q93",
+     "num": "93",
+     "type": "short",
+     "prompt": "Identify specimen 7E.",
+     "points": 1,
+     "topic": "d",
+     "answerSource": "key",
+     "accept": [
+      "chert"
+     ],
+     "explanation": "Chert is a dense microcrystalline quartz rock with conchoidal fracture.",
+     "figures": [
+      {
+       "page": 18,
+       "box": [
+        0.067,
+        0.325,
+        0.264,
+        0.454
+       ]
+      }
+     ]
+    },
+    {
+     "id": "q94",
+     "num": "94",
+     "type": "short",
+     "prompt": "Identify specimen 7F.",
+     "points": 1,
+     "topic": "e",
+     "answerSource": "key",
+     "accept": [
+      "phyllite"
+     ],
+     "explanation": "Phyllite is a fine-grained foliated rock with a silky sheen.",
+     "figures": [
+      {
+       "page": 18,
+       "box": [
+        0.288,
+        0.325,
+        0.474,
+        0.454
+       ]
+      }
+     ]
+    },
+    {
+     "id": "q95",
+     "num": "95",
+     "type": "multi",
+     "prompt": "Which of the specimens from this station are igneous?",
+     "points": 1,
+     "topic": "c",
+     "answerSource": "key",
+     "choices": [
+      "7A",
+      "7B",
+      "7C",
+      "7D",
+      "7E",
+      "7F"
+     ],
+     "answers": [
+      0,
+      2
+     ],
+     "explanation": "Pegmatite (7A) and syenite (7C) crystallized from magma.",
+     "figures": [
+      {
+       "page": 18,
+       "imgs": [
+        "p18i1"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "q96",
+     "num": "96",
+     "type": "free",
+     "prompt": "For the specimen(s) you selected above, list their textures and whether they are intrusive or extrusive.",
+     "points": 2.0,
+     "topic": "c",
+     "answerSource": "key",
+     "rubric": [
+      {
+       "text": "7A: phaneritic (pegmatitic)",
+       "pts": 0.5
+      },
+      {
+       "text": "7A: intrusive",
+       "pts": 0.5
+      },
+      {
+       "text": "7C: phaneritic",
+       "pts": 0.5
+      },
+      {
+       "text": "7C: intrusive",
+       "pts": 0.5
+      }
+     ],
+     "modelAnswer": "7A pegmatite: phaneritic (very coarse, pegmatitic), intrusive. 7C syenite: phaneritic, intrusive.",
+     "explanation": "Visible crystals mean slow cooling underground, so both are intrusive.",
+     "figures": [
+      {
+       "page": 18,
+       "imgs": [
+        "p18i1"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "q97",
+     "num": "97",
+     "type": "short",
+     "prompt": "Specimen 7G is a specific variety of an igneous rock. Name this variety.",
+     "points": 1,
+     "topic": "c",
+     "answerSource": "key",
+     "accept": [
+      "snowflake obsidian"
+     ],
+     "explanation": "Black volcanic glass with white 'snowflake' spots is snowflake obsidian.",
+     "figures": [
+      {
+       "page": 19,
+       "imgs": [
+        "p19i1"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "q98",
+     "num": "98",
+     "type": "free",
+     "prompt": "How does this variety (7G) form?",
+     "points": 2,
+     "topic": "c",
+     "answerSource": "key",
+     "rubric": [
+      {
+       "text": "The white 'snowflakes' are radial clusters of cristobalite",
+       "pts": 1
+      },
+      {
+       "text": "Formed by partial crystallization (devitrification) of the volcanic glass",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "The white 'snowflakes' are spherulites of cristobalite that grew as the obsidian glass partially crystallized (devitrified).",
+     "explanation": "Obsidian is unstable glass; over time crystals of cristobalite nucleate and grow in radiating clusters.",
+     "figures": [
+      {
+       "page": 19,
+       "imgs": [
+        "p19i1"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "q99",
+     "num": "99",
+     "type": "multi",
+     "prompt": "Which of the specimens from this station are sedimentary?",
+     "points": 1,
+     "topic": "d",
+     "answerSource": "key",
+     "choices": [
+      "7A",
+      "7B",
+      "7C",
+      "7D",
+      "7E",
+      "7F"
+     ],
+     "answers": [
+      1,
+      4
+     ],
+     "explanation": "Oolitic limestone (7B) and chert (7E) are sedimentary rocks.",
+     "figures": [
+      {
+       "page": 18,
+       "imgs": [
+        "p18i1"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "q100",
+     "num": "100",
+     "type": "free",
+     "prompt": "What were the environments of formation for the specimen(s) you selected above?",
+     "points": 2,
+     "topic": "d",
+     "answerSource": "key",
+     "rubric": [
+      {
+       "text": "7B oolitic limestone: warm, shallow marine water",
+       "pts": 1
+      },
+      {
+       "text": "7E chert: deep marine (silica from siliceous organisms)",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "7B oolitic limestone: warm, shallow, agitated marine water where ooids roll and grow. 7E chert: deep marine settings, from silica-rich ooze of diatoms/radiolarians.",
+     "explanation": "Ooids need warm, shallow, wave-agitated seas; bedded chert forms from siliceous ooze in deep water."
+    },
+    {
+     "id": "q101",
+     "num": "101",
+     "type": "multi",
+     "prompt": "Which of the specimens from this station are metamorphic?",
+     "points": 1,
+     "topic": "e",
+     "answerSource": "key",
+     "choices": [
+      "7A",
+      "7B",
+      "7C",
+      "7D",
+      "7E",
+      "7F"
+     ],
+     "answers": [
+      3,
+      5
+     ],
+     "explanation": "Quartzite (7D) and phyllite (7F) are metamorphic.",
+     "figures": [
+      {
+       "page": 18,
+       "imgs": [
+        "p18i1"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "q102",
+     "num": "102",
+     "type": "free",
+     "prompt": "What are the protoliths of the specimen(s) you selected above?",
+     "points": 2,
+     "topic": "e",
+     "answerSource": "key",
+     "rubric": [
+      {
+       "text": "7D quartzite: quartz sandstone",
+       "pts": 1
+      },
+      {
+       "text": "7F phyllite: shale/mudstone (pelite)",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "7D quartzite: quartz sandstone; 7F phyllite: shale (pelite).",
+     "explanation": "Quartzite is recrystallized quartz sandstone; phyllite is low-to-medium-grade metamorphosed shale (shale → slate → phyllite → schist)."
+    },
+    {
+     "id": "q103",
+     "num": "103",
+     "type": "short",
+     "prompt": "What is the name of the above diagram (Figure 5)? Be specific.",
+     "points": 1,
+     "topic": "e",
+     "answerSource": "key",
+     "accept": [
+      "metamorphic facies diagram",
+      "metamorphic facies",
+      "metamorphic facies chart",
+      "facies diagram"
+     ],
+     "explanation": "It shows the pressure-temperature fields of metamorphic facies (zeolite, prehnite-pumpellyite, blueschist, eclogite, greenschist, amphibolite, granulite, hornfels...).",
+     "figures": [
+      {
+       "page": 21,
+       "imgs": [
+        "p21i1"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "q104",
+     "num": "104",
+     "type": "free",
+     "prompt": "What type of metamorphism do 1 and 2 in the diagram usually go through? What is their environment of formation?",
+     "points": 2,
+     "topic": "e",
+     "answerSource": "key",
+     "rubric": [
+      {
+       "text": "Burial metamorphism",
+       "pts": 1
+      },
+      {
+       "text": "Relatively low temperature and low pressure",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Fields 1 and 2 (zeolite and prehnite-pumpellyite facies) form by burial metamorphism at relatively low temperature and pressure.",
+     "explanation": "These lowest-grade facies develop when sediments and volcanics are buried deeply in basins.",
+     "figures": [
+      {
+       "page": 21,
+       "imgs": [
+        "p21i1"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "q105",
+     "num": "105",
+     "type": "free",
+     "prompt": "Why is there a gap on the left side of the diagram?",
+     "points": 1,
+     "topic": "e",
+     "answerSource": "key",
+     "rubric": [
+      {
+       "text": "Those conditions (very high pressure at very low temperature) do not occur on Earth",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Because those pressure-temperature combinations (high pressure at very low temperature) are impossible / not reached on Earth: no geothermal gradient is that cold.",
+     "explanation": "Even the coldest geothermal gradients (subduction zones) don't reach that region of P-T space.",
+     "figures": [
+      {
+       "page": 21,
+       "imgs": [
+        "p21i1"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "q106",
+     "num": "106",
+     "type": "short",
+     "prompt": "List the sequence of numbers that would correspond to a subduction zone. (no spaces)",
+     "points": 1,
+     "topic": "e",
+     "answerSource": "key",
+     "accept": [
+      "1234",
+      "1-2-3-4",
+      "1,2,3,4"
+     ],
+     "explanation": "Subduction follows a low-temperature, high-pressure path: zeolite (1) → prehnite-pumpellyite (2) → blueschist (3) → eclogite (4).",
+     "figures": [
+      {
+       "page": 21,
+       "imgs": [
+        "p21i1"
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
