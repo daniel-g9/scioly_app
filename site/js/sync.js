@@ -30,8 +30,11 @@ const setStatus = (s, err = null) => { Sync.status = s; Sync.error = err; if (s 
 const serial = fn => (busy = busy.then(fn, fn));   // one network operation at a time
 
 function setUser(u) {
-  Sync.user = u ? { id: u.id, email: u.email, name: u.user_metadata?.name || u.email.split("@")[0] } : null;
+  const same = Sync.user && u && Sync.user.id === u.id;
+  Sync.user = u ? { id: u.id, email: u.email, name: u.user_metadata?.name || u.email.split("@")[0], admin: same ? Sync.user.admin : false } : null;
+  if (u && !same) sb.rpc("is_admin").then(({ data }) => { if (Sync.user?.id === u.id && data) { Sync.user.admin = true; emit(); } });
 }
+export const client = () => sb;
 
 export async function initSync() {
   if (!Sync.enabled) { Sync.ready = true; return; }

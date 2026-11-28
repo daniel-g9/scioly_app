@@ -3,6 +3,7 @@ import { pts, respScore, answerText, yourText } from "./grading.js";
 import { Store, isStarred, liveProgress } from "./store.js";
 import { Sync, initSync, signIn, signUp, signOut, syncNow, flush } from "./sync.js";
 import { QKEY, loadCatalog, loadEvent } from "./data.js";
+import { submitUpload, listUploads, setUploadStatus, fileUrl, ACCEPT, MAX_BYTES } from "./uploads.js";
 
 /* =================== state =================== */
 let CAT = null;          // event catalog
@@ -221,7 +222,7 @@ function viewHome() {
   const title = `<div class="eyebrow" style="margin-top:18px">Science Olympiad · Division C · ${CAT.season}</div>
     <h1>${esc(ev.name)}${ev.subtitle ? " · " + esc(ev.subtitle) : ""}</h1>`;
   if (!TESTS.length) return heroHTML(title + `<p>No practice tests have been added for this event yet.</p>`) +
-    `<main class="wrap"><div class="panel empty" style="margin-top:-40px;position:relative;z-index:2"><div style="font-size:40px">${ev.icon || "📘"}</div><h2 style="font-family:var(--serif)">Tests coming soon</h2><p>Once tests for ${esc(ev.name)} are converted they'll show up here, and your progress will be tracked the same way as your other events.</p></div></main>`;
+    `<main class="wrap"><div class="panel empty" style="margin-top:-40px;position:relative;z-index:2"><div style="font-size:40px">${ev.icon || "📘"}</div><h2 style="font-family:var(--serif)">Tests coming soon</h2><p>Once tests for ${esc(ev.name)} are converted they'll show up here, and your progress will be tracked the same way as your other events.</p>${Sync.enabled ? `<button class="btn btn-primary" data-act="upopen" style="margin-top:6px">＋ Upload a ${esc(ev.name)} test</button>` : ""}</div></main>`;
 
   const g = globalStats(), tm = topicMastery(), missed = missedKeys().length;
   const flags = Object.keys(E.flags).filter(k => D.qby[k] && isStarred(E, k)).length;
@@ -265,6 +266,7 @@ function viewHome() {
     </div>
     <div class="sechead"><div><h2>Tests</h2><span class="muted" style="font-size:13.5px">${list.length} shown</span></div>
       <div class="tools">
+        ${Sync.enabled ? `<button class="btn btn-ghost" data-act="upopen" title="Send us a test to add">＋ Add a test</button>` : ""}
         <input class="search" id="search" placeholder="Search tournaments…" value="${esc(f.q)}">
         <select class="sel" id="fkey"><option value="all">All tests</option><option value="official" ${f.key === "official" ? "selected" : ""}>Official answer key</option><option value="claude" ${f.key === "claude" ? "selected" : ""}>Claude-written answers</option><option value="new" ${f.key === "new" ? "selected" : ""}>Not attempted</option></select>
         <select class="sel" id="fsort"><option value="recent">Recently taken</option><option value="best" ${f.sort === "best" ? "selected" : ""}>Best score</option><option value="worst" ${f.sort === "worst" ? "selected" : ""}>Lowest score</option><option value="name" ${f.sort === "name" ? "selected" : ""}>Name</option><option value="size" ${f.sort === "size" ? "selected" : ""}>Most questions</option></select>
@@ -367,6 +369,7 @@ function modalAccount() {
       <h2>${esc(u.name)}</h2>
       <p class="muted" style="margin:2px 0 14px">${esc(u.email)}</p>
       <p style="font-size:14px;background:var(--bg2);padding:10px 12px;border-radius:10px;margin:0">Your events and progress sync to this account, so you can pick up on any device.<br><span class="faint" id="syncline">${syncLine()}</span></p>
+      ${u.admin ? `<button class="btn btn-ghost" data-act="upadmin" style="width:100%;justify-content:center;margin-top:12px">📥 Uploaded tests</button>` : ""}
       <div class="mfoot"><button class="btn btn-ghost" data-act="signout">Sign out</button><button class="btn btn-ghost" data-act="syncnow">Sync now</button><button class="btn btn-primary" data-act="close">Done</button></div></div></div>`;
     const up = A.mode === "signup";
     return `<div class="overlay" data-act="close"><div class="modal" data-stop>
@@ -408,6 +411,90 @@ function afterSyncedData(force) {
   if (D) E = Store.ev(D.id);
   if (S.view === "home" || S.view === "pick" || S.view === "results") render();
   else if (S.view === "quiz") { const b = $(".acctbtn"); if (b) b.outerHTML = accountBtn(); }
+}
+
+/* ---------- uploads ---------- */
+const evName = id => CAT.byId[id]?.name || id;
+const fmtSize = b => b > 1048576 ? (b / 1048576).toFixed(1) + " MB" : Math.max(1, Math.round(b / 1024)) + " KB";
+const statusPill = st => st === "converted" ? `<span class="pill key">✓ Added</span>` : st === "rejected" ? `<span class="pill">Not added</span>` : `<span class="pill warn">Waiting</span>`;
+
+function modalUpload() {
+  return () => {
+    const U = S.up;
+    if (!Sync.user) return `<div class="overlay" data-act="close"><div class="modal" data-stop>
+      <h2>Add a test</h2><p class="muted">Sign in first so we know who sent it, and you can see when it's been added.</p>
+      <div class="mfoot"><button class="btn btn-ghost" data-act="close">Cancel</button><button class="btn btn-primary" data-act="account">Sign in</button></div></div></div>`;
+    if (U.done) return `<div class="overlay" data-act="close"><div class="modal" data-stop>
+      <div style="font-size:40px">📬</div><h2>Thanks!</h2>
+      <p class="muted">Your ${esc(evName(U.ev))} test was uploaded. It'll show up on the site once it's been converted. You can check its status here any time.</p>
+      <div class="mfoot"><button class="btn btn-ghost" data-act="upagain">Upload another</button><button class="btn btn-primary" data-act="close">Done</button></div></div></div>`;
+    const written = CAT.events.filter(e => e.kind === "written").sort((a, b) => a.name.localeCompare(b.name));
+    const files = U.files || [];
+    return `<div class="overlay" data-act="close"><div class="modal" data-stop>
+      <h2>Add a test</h2>
+      <p class="muted" style="margin:2px 0 14px">Upload a past tournament test and we'll turn it into a practice test. Include the answer key if you have it.</p>
+      <form id="upform" style="display:grid;gap:10px">
+        <label class="upl">Event<select class="inp" id="upEv">${written.map(e => `<option value="${e.id}" ${e.id === U.ev ? "selected" : ""}>${esc(e.name)}</option>`).join("")}</select></label>
+        <div style="display:grid;grid-template-columns:1fr 110px;gap:10px">
+          <label class="upl">Tournament<input class="inp" id="upTour" placeholder="e.g. MIT Invitational" value="${esc(U.tournament)}"></label>
+          <label class="upl">Year<input class="inp" id="upYear" inputmode="numeric" placeholder="2025" value="${esc(U.year)}"></label>
+        </div>
+        <label class="upl">Files<span class="upfiles"><span class="btn btn-ghost btn-sm">Choose files</span><span class="faint">${files.length ? files.map(f => esc(f.name) + " (" + fmtSize(f.size) + ")").join(", ") : "PDF, Word or images · up to 50 MB each"}</span><input type="file" id="upFiles" accept="${ACCEPT}" multiple></span></label>
+        <label class="upl">Notes <span class="faint" style="font-weight:400">(optional)</span><textarea class="inp" id="upNotes" style="min-height:70px" placeholder="e.g. the key is the second file, or pages 3-4 are missing">${esc(U.notes)}</textarea></label>
+        ${U.err ? `<div class="fb no" style="margin:0;padding:10px 12px"><p style="margin:0">${esc(U.err)}</p></div>` : ""}
+        <div class="mfoot" style="margin-top:4px"><button class="btn btn-ghost" type="button" data-act="close">Cancel</button><button class="btn btn-primary" type="submit" ${U.busy || !files.length ? "disabled" : ""}>${U.busy ? esc(U.busy) : "Upload"}</button></div>
+      </form>
+      ${myUploadsHTML()}
+    </div></div>`;
+  };
+}
+function myUploadsHTML() {
+  const L = S.myUploads;
+  if (L === undefined || (L && !L.length)) return "";
+  if (L === null) return `<p class="faint" style="font-size:13px;margin-top:16px">Loading your uploads…</p>`;
+  return `<div style="margin-top:20px;border-top:1px solid var(--line);padding-top:14px"><b style="font-size:14px">Your uploads</b>
+    <div class="uplist">${L.map(x => `<div class="uprow"><div><b>${esc(evName(x.event))}</b> · ${esc(x.tournament || "Untitled")}${x.year ? " " + x.year : ""}<div class="faint" style="font-size:12.5px">${fmtDate(Date.parse(x.created_at))} · ${x.files.length} file${x.files.length === 1 ? "" : "s"}</div></div>${statusPill(x.status)}</div>`).join("")}</div></div>`;
+}
+async function loadMyUploads() {
+  S.myUploads = null; render();
+  try { S.myUploads = await listUploads({ mine: true }); } catch (e) { S.myUploads = undefined; }
+  if (S.up) render();
+}
+async function doUpload() {
+  const U = S.up;
+  U.err = ""; U.busy = "Uploading…"; render();
+  try {
+    await submitUpload({ event: U.ev, tournament: U.tournament.trim(), year: U.year.trim(), notes: U.notes.trim(), files: U.files },
+      msg => { U.busy = msg; const b = document.querySelector('#upform [type=submit]'); if (b) b.textContent = msg; });
+    U.done = true; U.busy = false; render();
+    listUploads({ mine: true }).then(L => { S.myUploads = L; }).catch(() => {});
+  } catch (e) { U.err = e.message; U.busy = false; render(); }
+}
+
+function modalUploadsAdmin() {
+  return () => {
+    const L = S.adminUploads, f = S.adminFilter || "pending";
+    const rows = (L || []).filter(x => f === "all" || x.status === f);
+    const n = st => (L || []).filter(x => x.status === st).length;
+    return `<div class="overlay" data-act="close"><div class="modal" data-stop style="max-width:680px">
+      <h2>📥 Uploaded tests</h2>
+      <p class="muted" style="margin:2px 0 10px">To convert the waiting ones, open Claude Code in this project and say <b>"convert the new uploads"</b>.</p>
+      <div class="chips">${[["pending", "Waiting · " + n("pending")], ["converted", "Added · " + n("converted")], ["rejected", "Not added · " + n("rejected")], ["all", "All"]].map(([k, l]) => `<button class="chip ${f === k ? "on" : ""}" data-act="upfilter" data-f="${k}">${l}</button>`).join("")}</div>
+      ${L == null ? `<div class="loading" style="padding:30px"><div class="spinner"></div></div>` : !rows.length ? `<div class="empty">Nothing here.</div>` :
+        `<div class="uplist">${rows.map(x => `<div class="uprow" style="align-items:flex-start"><div style="min-width:0">
+          <b>${esc(evName(x.event))}</b> · ${esc(x.tournament || "Untitled")}${x.year ? " " + x.year : ""} ${statusPill(x.status)}
+          <div class="faint" style="font-size:12.5px">From ${esc(x.uploader || "unknown")} · ${fmtDate(Date.parse(x.created_at))}</div>
+          ${x.notes ? `<div style="font-size:13.5px;margin-top:4px">“${esc(x.notes)}”</div>` : ""}
+          <div style="display:flex;flex-wrap:wrap;gap:6px;margin-top:6px">${x.files.map(fl => `<button class="chip" data-act="upfile" data-path="${esc(fl.path)}">📄 ${esc(fl.name)} <span class="faint">${fmtSize(fl.size)}</span></button>`).join("")}</div></div>
+          <div style="display:flex;flex-direction:column;gap:6px;flex:none">${x.status !== "converted" ? `<button class="btn btn-ghost btn-sm" data-act="upstatus" data-id="${x.id}" data-st="converted">Mark added</button>` : ""}${x.status !== "rejected" ? `<button class="btn btn-ghost btn-sm" data-act="upstatus" data-id="${x.id}" data-st="rejected">Not adding</button>` : ""}${x.status !== "pending" ? `<button class="btn btn-ghost btn-sm" data-act="upstatus" data-id="${x.id}" data-st="pending">Back to waiting</button>` : ""}</div>
+        </div>`).join("")}</div>`}
+      <div class="mfoot"><button class="btn btn-primary" data-act="close">Done</button></div></div></div>`;
+  };
+}
+async function loadAdminUploads() {
+  S.adminUploads = null; render();
+  try { S.adminUploads = await listUploads(); } catch (e) { S.adminUploads = []; toast("Couldn't load uploads: " + e.message); }
+  render();
 }
 
 /* ---------- quiz ---------- */
@@ -570,7 +657,7 @@ document.addEventListener("click", e => {
   const a = el.dataset.act, s = S.sess;
   switch (a) {
     case "reload": location.reload(); break;
-    case "close": S.modal = null; render(); break;
+    case "close": S.modal = null; S.up = null; render(); break;
     case "theme": { const d = document.documentElement; d.dataset.theme = isDark() ? "light" : "dark"; Store.d.settings.theme = d.dataset.theme; Store.save(); render(); break; }
     case "settings": S.modal = modalSettings(); render(); break;
 
@@ -579,6 +666,16 @@ document.addEventListener("click", e => {
     case "authmode": S.auth.mode = el.dataset.m; S.auth.err = ""; render(); $(S.auth.mode === "signup" ? "#aname" : "#aemail")?.focus(); break;
     case "signout": if (confirm("Sign out? Your progress stays saved in your account.")) signOut(); break;
     case "syncnow": syncNow(); break;
+
+    /* uploads */
+    case "upopen": S.up = { ev: D?.id || chosen()[0], tournament: "", year: "", notes: "", files: [], busy: false, err: "", done: false };
+      S.modal = modalUpload(); S.myUploads = undefined; render(); if (Sync.user) loadMyUploads(); break;
+    case "upagain": S.up = { ...S.up, tournament: "", year: "", notes: "", files: [], done: false, err: "" }; render(); break;
+    case "upadmin": S.adminFilter = "pending"; S.modal = modalUploadsAdmin(); loadAdminUploads(); break;
+    case "upfilter": S.adminFilter = el.dataset.f; render(); break;
+    case "upfile": { const w = window.open("about:blank", "_blank"); fileUrl(el.dataset.path).then(u => { if (w) w.location = u; else location.href = u; }).catch(err => { w?.close(); toast("Couldn't open file: " + err.message); }); break; }
+    case "upstatus": { const x = S.adminUploads.find(r => r.id === el.dataset.id); const old = x.status; x.status = el.dataset.st; render();
+      setUploadStatus(x.id, x.status).catch(err => { x.status = old; render(); toast("Couldn't update: " + err.message); }); break; }
 
     /* events */
     case "switch": if (el.dataset.ev !== D.id) switchEvent(el.dataset.ev); break;
@@ -663,13 +760,22 @@ document.addEventListener("click", e => {
 
 document.addEventListener("submit", e => {
   if (e.target.id === "authform") { e.preventDefault(); if (!S.auth.busy) submitAuth(); }
+  if (e.target.id === "upform") { e.preventDefault(); if (!S.up.busy && S.up.files.length) doUpload(); }
 });
 
 document.addEventListener("input", e => {
   if (e.target.id === "search") { S.filter.q = e.target.value; const pos = e.target.selectionStart; render(); const i = $("#search"); i.focus(); i.setSelectionRange(pos, pos); }
   if (e.target.id === "ans" && S.sess) { R().v = e.target.value; }
+  if (S.up && { upTour: 1, upYear: 1, upNotes: 1 }[e.target.id]) S.up[{ upTour: "tournament", upYear: "year", upNotes: "notes" }[e.target.id]] = e.target.value;
 });
 document.addEventListener("change", e => {
+  if (e.target.id === "upEv") S.up.ev = e.target.value;
+  if (e.target.id === "upFiles") {
+    const picked = [...e.target.files], big = picked.filter(f => f.size > MAX_BYTES);
+    S.up.files = picked.filter(f => f.size <= MAX_BYTES);
+    S.up.err = big.length ? big.map(f => f.name).join(", ") + (big.length > 1 ? " are" : " is") + " over 50 MB and was skipped." : "";
+    render();
+  }
   if (e.target.id === "fsort") { S.filter.sort = e.target.value; render(); }
   if (e.target.id === "fkey") { S.filter.key = e.target.value; render(); }
   if (e.target.id === "mixUnseen") { S.mixOpts.unseen = e.target.checked; render(); }

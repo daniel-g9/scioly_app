@@ -72,3 +72,15 @@ from both). Free Supabase projects pause after a week with no activity; un-pause
 Hosted on Cloudflare Workers, connected to this GitHub repo. `wrangler.jsonc` tells it to serve
 `site/` as static files. Build command: empty. Deploy command: `npx wrangler deploy`.
 Every push to `main` redeploys.
+
+## Test uploads
+
+Signed-in teammates can upload tests from any event page ("＋ Add a test"). Files go to a private
+Supabase storage bucket and show up for admins under the account menu → 📥 Uploaded tests.
+Uploaders see their own uploads and whether each one has been added.
+
+- Make someone an admin (Supabase SQL Editor):
+  `insert into public.admins (user_id) select id from auth.users where email = '...';`
+- Converting: put `SUPABASE_URL` and `SUPABASE_SECRET_KEY` in `.env` (git-ignored), then
+  `python tools/uploads.py fetch` downloads waiting uploads to `content/<event>/raw/uploads/<id>/`.
+  After converting, `python tools/uploads.py mark <id> converted` (or `rejected`).
