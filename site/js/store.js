@@ -4,10 +4,16 @@
  *   { v: 1,
  *     settings: { theme },
  *     profile:  { events: [eventId...], current: eventId, t },
- *     ev: { [eventId]: { attempts: {testId|__mix|__review: [...]}, progress: {testId: session},
- *                        qstats: {"tid|qid": {n,sum,last,t}}, flags: {"tid|qid": ts} } } }
+ *     ev: { [eventId]: { attempts: {testId|__mix|__review: [...]}, progress: {testId: session | {gone: ts}},
+ *                        qstats: {"tid|qid": {n,sum,last,t}}, flags: {"tid|qid": ts},
+ *                        resetAt?: ts } } }
  *
- * Every write goes through save(), which also tells listeners (Phase 2 hooks cloud sync in here).
+ * Everything carries a timestamp so two devices' copies can be merged (see mergeBucket):
+ *   flags: positive ts = starred, negative ts = un-starred at |ts|
+ *   progress: {gone: ts} = test finished or discarded at ts
+ *   resetAt: anything older than this was wiped by "reset progress"
+ *
+ * Every write goes through save(), which also tells listeners (sync.js pushes to the cloud from there).
  */
 const SKEY = "scioly-c-v1";
 const listeners = new Set();
@@ -41,7 +47,8 @@ export const Store = {
     p.t = Date.now();
     this.save();
   },
-  setCurrent(id) { this.d.profile.current = id; this.d.profile.t = Date.now(); this.save(); },
+  // which event is open is per-device, so it doesn't bump profile.t
+  setCurrent(id) { this.d.profile.current = id; this.save(); },
 
   /* Accepts a backup from this site, or one exported from the old Dynamic Planet app. */
   importBackup(obj) {
@@ -61,24 +68,60 @@ export const Store = {
     throw new Error("not a backup");
   },
 
-  resetEvent(id) { delete this.d.ev[id]; this.save(); },
+  resetEvent(id) { this.d.ev[id] = { resetAt: Date.now() }; this.save(); },
+  resetAll() {
+    const now = Date.now();
+    for (const id of Object.keys(this.d.ev)) this.d.ev[id] = { resetAt: now };
+    this.d.profile = { events: [], current: null, t: now };
+    this.save();
+  },
 };
 
-/* Union attempts by id; newest wins for qstats/progress; flags are unioned. */
+/* helpers for the timestamped fields */
+export const isStarred = (bucket, k) => (bucket.flags[k] || 0) > 0;
+export const liveProgress = (bucket, tid) => { const p = bucket.progress[tid]; return p && !p.gone ? p : null; };
+const progStamp = p => p.gone || p.saved || p.start || 0;
+const qstatStamp = st => st.t || 0;
+
+/* Merge another copy of an event bucket into `into` (in place, so references to it stay valid).
+ * Attempts are unioned by id; for everything else the newest timestamp wins. */
 export function mergeBucket(into, from) {
+  into.attempts ||= {}; into.progress ||= {}; into.qstats ||= {}; into.flags ||= {};
   for (const [k, list] of Object.entries(from.attempts || {})) {
     const cur = into.attempts[k] ||= [];
-    const ids = new Set(cur.map(a => a.id));
-    list.forEach(a => { if (!ids.has(a.id)) cur.push(a); });
+    const byId = new Map(cur.map(a => [a.id, a]));
+    // an attempt can be updated after the fact (self-grading); keep the copy with more grading done
+    list.forEach(a => { const c = byId.get(a.id); if (!c) cur.push(a); else if ((a.pending ?? 0) < (c.pending ?? 0)) Object.assign(c, a); });
     cur.sort((a, b) => a.date - b.date);
   }
   for (const [k, st] of Object.entries(from.qstats || {})) {
     const cur = into.qstats[k];
-    if (!cur || (st.t || 0) > (cur.t || 0)) into.qstats[k] = st;
+    if (!cur || qstatStamp(st) > qstatStamp(cur)) into.qstats[k] = st;
   }
   for (const [k, s] of Object.entries(from.progress || {})) {
     const cur = into.progress[k];
-    if (!cur || (s.saved || s.start || 0) > (cur.saved || cur.start || 0)) into.progress[k] = s;
+    if (!cur || progStamp(s) > progStamp(cur)) into.progress[k] = s;
   }
-  Object.assign(into.flags, from.flags || {});
+  for (const [k, ts] of Object.entries(from.flags || {})) {
+    if (Math.abs(ts) > Math.abs(into.flags[k] || 0)) into.flags[k] = ts;
+  }
+  const reset = Math.max(into.resetAt || 0, from.resetAt || 0);
+  if (reset) {
+    into.resetAt = reset;
+    for (const k of Object.keys(into.attempts)) { into.attempts[k] = into.attempts[k].filter(a => a.date > reset); if (!into.attempts[k].length) delete into.attempts[k]; }
+    for (const [k, st] of Object.entries(into.qstats)) if (qstatStamp(st) <= reset) delete into.qstats[k];
+    for (const [k, p] of Object.entries(into.progress)) if (progStamp(p) <= reset) delete into.progress[k];
+    for (const [k, ts] of Object.entries(into.flags)) if (Math.abs(ts) <= reset) delete into.flags[k];
+  }
+  return into;
+}
+
+/* Profile: the copy whose event list was changed most recently wins. */
+export function mergeProfile(into, from) {
+  if (from && (from.t || 0) > (into.t || 0)) {
+    into.events = from.events || [];
+    into.t = from.t;
+  }
+  if (!into.events.includes(into.current)) into.current = into.events[0] || null;
+  return into;
 }

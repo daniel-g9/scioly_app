@@ -51,3 +51,23 @@ Each test JSON has `sections[].questions[]`. Each question has `id`, `num`, `typ
 
 Figures are given as `figures: [{page, box: [x0,y0,x1,y1]}]` (fractions of the page) or
 `{page, imgs: ["p3i1"]}` (embedded images), or `{media: "image3.png"}` for images pulled from a .docx.
+
+## Accounts and sync (Supabase)
+
+Accounts are optional: with `site/js/config.js` empty, the site runs with progress saved only in the browser.
+To turn them on:
+
+1. Create a free project at supabase.com.
+2. Authentication → Sign In / Providers → Email: turn **off** "Confirm email".
+3. SQL Editor → paste `supabase/schema.sql` → Run.
+4. Project Settings → API: put the Project URL and the anon public key in `site/js/config.js`.
+
+How sync works (`site/js/sync.js`): the browser's copy is used while you work and pushed to the cloud
+shortly after each change. Signing in merges this browser's progress with the account's. Every piece of
+progress carries a timestamp, so two devices merge cleanly (the newest change wins; attempts are kept
+from both). Free Supabase projects pause after a week with no activity; un-pause from the dashboard.
+
+## Deploying (Cloudflare Pages)
+
+Workers & Pages → Create → Pages → Connect to Git → pick this repo. Framework preset: None,
+build command: empty, build output directory: `site`. Every push to `main` redeploys.

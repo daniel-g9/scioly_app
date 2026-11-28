@@ -241,3 +241,5 @@ canvas#fx{position:fixed;inset:0;pointer-events:none;z-index:70}
 .spinner{width:34px;height:34px;border-radius:50%;border:3px solid var(--line);border-top-color:var(--brand);animation:spin .8s linear infinite;margin:0 auto 14px}
 @keyframes spin{to{transform:rotate(360deg)}}
 @media (max-width:600px){.wrap{padding:0 16px}.hero{padding-top:20px}.stat b{font-size:22px}}
+.acctbtn{position:relative;font-weight:700;font-size:15px}
+.acctbtn i{position:absolute;right:-2px;bottom:-2px;width:11px;height:11px;border-radius:50%;border:2px solid var(--h2,#0b6e8a)}

@@ -1,6 +1,7 @@
 import { $, esc, fmt, r1, pct, fmtTime, fmtDate, colorFor, shuffle, LET, blank, ring, spark, historyChart, toast, burst } from "./util.js";
 import { pts, respScore, answerText, yourText } from "./grading.js";
-import { Store } from "./store.js";
+import { Store, isStarred, liveProgress } from "./store.js";
+import { Sync, initSync, signIn, signUp, signOut, syncNow, flush } from "./sync.js";
 import { QKEY, loadCatalog, loadEvent } from "./data.js";
 
 /* =================== state =================== */
@@ -49,7 +50,7 @@ function persist() {
   const s = S.sess; if (!s) return;
   const bucket = Store.ev(s.ev);
   if (s.kind === "test" && !s.finished) { s.saved = Date.now(); bucket.progress[s.tid] = s; }
-  else if (s.kind === "test") delete bucket.progress[s.tid];
+  else if (s.kind === "test") bucket.progress[s.tid] = { gone: Date.now() };
   Store.save();
 }
 function startTick() {
@@ -169,6 +170,7 @@ function viewPick() {
     <div class="faint" style="font-size:12.5px;letter-spacing:.14em;text-transform:uppercase;font-weight:600">Science Olympiad · Division C · ${CAT.season}</div>
     <h1>${first ? "Which events are you doing?" : "Edit your events"}</h1>
     <p class="muted" style="margin:0">Pick your events and switch between them from the top of the page. You can change this any time.</p>
+    ${first && Sync.enabled && !Sync.user ? `<div class="needs" style="background:var(--brandsoft)"><span>Already have an account? Sign in and your events and progress come with you.</span><button class="btn btn-sm btn-primary" data-act="account">Sign in</button></div>` : ""}
     <div class="pickgrid">${written.map(cardHTML).join("")}</div>
     <p class="picksub">Build and hands-on events</p>
     <div class="pickgrid">${other.map(cardHTML).join("")}</div>
@@ -202,7 +204,7 @@ function heroHTML(inner) {
       <div class="evbar"><div class="evtabs">${chosen().map(id => { const e = CAT.byId[id];
         return `<button class="evtab ${id === D.id ? "on" : ""}" data-act="switch" data-ev="${id}">${e.icon || ""} ${esc(e.name)}</button>`; }).join("")}
         <button class="evtab add" data-act="pickopen" title="Add or remove events">＋ Events</button></div></div>
-      <div style="display:flex;gap:8px;flex:none"><button class="iconbtn" data-act="theme" title="Toggle theme">${isDark() ? "☀️" : "🌙"}</button><button class="iconbtn" data-act="settings" title="Data & settings">⚙️</button></div>
+      <div style="display:flex;gap:8px;flex:none">${accountBtn()}<button class="iconbtn" data-act="theme" title="Toggle theme">${isDark() ? "☀️" : "🌙"}</button><button class="iconbtn" data-act="settings" title="Data & settings">⚙️</button></div>
     </div>
     ${inner}
   </div>
@@ -222,7 +224,7 @@ function viewHome() {
     `<main class="wrap"><div class="panel empty" style="margin-top:-40px;position:relative;z-index:2"><div style="font-size:40px">${ev.icon || "📘"}</div><h2 style="font-family:var(--serif)">Tests coming soon</h2><p>Once tests for ${esc(ev.name)} are converted they'll show up here, and your progress will be tracked the same way as your other events.</p></div></main>`;
 
   const g = globalStats(), tm = topicMastery(), missed = missedKeys().length;
-  const flags = Object.keys(E.flags).filter(k => D.qby[k]).length;
+  const flags = Object.keys(E.flags).filter(k => D.qby[k] && isStarred(E, k)).length;
   const f = S.filter;
   let list = TESTS.filter(t => !f.q || (t.title + " " + (t.tournament || "") + " " + (t.year || "")).toLowerCase().includes(f.q.toLowerCase()));
   if (f.key === "official") list = list.filter(t => t.officialKey === true);
@@ -268,12 +270,12 @@ function viewHome() {
         <select class="sel" id="fsort"><option value="recent">Recently taken</option><option value="best" ${f.sort === "best" ? "selected" : ""}>Best score</option><option value="worst" ${f.sort === "worst" ? "selected" : ""}>Lowest score</option><option value="name" ${f.sort === "name" ? "selected" : ""}>Name</option><option value="size" ${f.sort === "size" ? "selected" : ""}>Most questions</option></select>
       </div></div>
     <div class="grid">${list.map(card).join("") || `<div class="empty">No tests match.</div>`}</div>
-    <footer><span>Progress is saved in this browser. Use ⚙️ to back it up.</span><span>Answers marked <span class="pill ai">Claude</span> were worked out by Claude where no official key existed.</span></footer>
+    <footer><span>${Sync.user ? "Progress syncs to your account across devices." : Sync.enabled ? "Progress is saved in this browser. Sign in to sync it across devices." : "Progress is saved in this browser. Use ⚙️ to back it up."}</span><span>Answers marked <span class="pill ai">Claude</span> were worked out by Claude where no official key existed.</span></footer>
   </main>`;
 }
 function card(t) {
   const a = E.attempts[t.id] || [], best = a.length ? Math.max(...a.map(x => x.pct)) : null, lastA = a.at(-1);
-  const prog = E.progress[t.id];
+  const prog = liveProgress(E, t.id);
   const keyPill = t.officialKey === true ? `<span class="pill key">✓ Official key</span>` : t.officialKey === "partial" ? `<span class="pill warn">Partial key</span>` : `<span class="pill ai">Claude answers</span>`;
   return `<button class="tcard" data-act="open" data-tid="${t.id}">
     ${prog ? `<span class="pill warn resume">● In progress</span>` : ""}
@@ -285,7 +287,7 @@ function card(t) {
 
 /* ---------- modals ---------- */
 function modalStart(t) {
-  const prog = E.progress[t.id], a = E.attempts[t.id] || [];
+  const prog = liveProgress(E, t.id), a = E.attempts[t.id] || [];
   S.startOpts ||= { mode: "practice", shuffle: false };
   const o = S.startOpts, T = TOPICS();
   const topicsIn = [...new Set(t.qs.map(q => q.topic))].filter(Boolean).sort();
@@ -342,13 +344,79 @@ function modalSettings() {
     <div class="mfoot"><button class="btn btn-primary" data-act="close">Done</button></div></div></div>`;
 }
 
+/* ---------- account ---------- */
+function accountBtn() {
+  if (!Sync.enabled) return "";
+  const u = Sync.user;
+  const dot = !u ? "" : Sync.status === "error" ? "var(--bad)" : Sync.status === "offline" ? "var(--mid)" : Sync.status === "syncing" ? "var(--accent)" : "var(--good)";
+  return `<button class="iconbtn acctbtn" data-act="account" title="${u ? "Account: " + esc(u.name) : "Sign in"}">${u ? esc(u.name.slice(0, 1).toUpperCase()) : "👤"}${dot ? `<i style="background:${dot}"></i>` : ""}</button>`;
+}
+function syncLine() {
+  const s = Sync.status;
+  if (s === "syncing") return "Syncing…";
+  if (s === "offline") return "Offline. Changes are saved here and will sync when you're back online.";
+  if (s === "error") return "Sync problem: " + esc(Sync.error || "unknown error");
+  if (Sync.lastSync) return "Synced " + (Date.now() - Sync.lastSync < 60000 ? "just now" : "at " + new Date(Sync.lastSync).toLocaleTimeString([], { hour: "numeric", minute: "2-digit" }));
+  return "";
+}
+function modalAccount() {
+  S.auth ||= { mode: "signin", email: "", name: "", err: "", busy: false };
+  return () => {
+    const u = Sync.user, A = S.auth;
+    if (u) return `<div class="overlay" data-act="close"><div class="modal" data-stop>
+      <h2>${esc(u.name)}</h2>
+      <p class="muted" style="margin:2px 0 14px">${esc(u.email)}</p>
+      <p style="font-size:14px;background:var(--bg2);padding:10px 12px;border-radius:10px;margin:0">Your events and progress sync to this account, so you can pick up on any device.<br><span class="faint" id="syncline">${syncLine()}</span></p>
+      <div class="mfoot"><button class="btn btn-ghost" data-act="signout">Sign out</button><button class="btn btn-ghost" data-act="syncnow">Sync now</button><button class="btn btn-primary" data-act="close">Done</button></div></div></div>`;
+    const up = A.mode === "signup";
+    return `<div class="overlay" data-act="close"><div class="modal" data-stop>
+      <h2>${up ? "Create an account" : "Sign in"}</h2>
+      <p class="muted" style="margin:2px 0 14px">${up ? "Your progress in this browser moves into the new account." : "Your events and progress will sync to this device."}</p>
+      <form id="authform" style="display:grid;gap:10px">
+        ${up ? `<input class="inp" id="aname" placeholder="Your name" autocomplete="name" value="${esc(A.name)}" required>` : ""}
+        <input class="inp" id="aemail" type="email" placeholder="Email" autocomplete="email" value="${esc(A.email)}" required>
+        <input class="inp" id="apass" type="password" placeholder="Password (6+ characters)" autocomplete="${up ? "new-password" : "current-password"}" minlength="6" required>
+        ${A.err ? `<div class="fb no" style="margin:0;padding:10px 12px"><p style="margin:0">${esc(A.err)}</p></div>` : ""}
+        <button class="btn btn-primary" type="submit" style="justify-content:center" ${A.busy ? "disabled" : ""}>${A.busy ? "Please wait…" : up ? "Create account" : "Sign in"}</button>
+      </form>
+      <p style="text-align:center;font-size:14px;margin:14px 0 0">${up ? `Already have an account? <button class="linkbtn" data-act="authmode" data-m="signin">Sign in</button>` : `New here? <button class="linkbtn" data-act="authmode" data-m="signup">Create an account</button>`}</p>
+    </div></div>`;
+  };
+}
+async function submitAuth() {
+  const A = S.auth, up = A.mode === "signup";
+  A.email = $("#aemail").value.trim(); if (up) A.name = $("#aname").value.trim();
+  const pw = $("#apass").value;
+  A.err = ""; A.busy = true; render();
+  try {
+    if (up) await signUp(A.email, pw, A.name); else await signIn(A.email, pw);
+    S.auth = null; S.modal = null;
+    toast(up ? "Account created ✓" : "Signed in ✓");
+    afterSyncedData(true);
+  } catch (e) {
+    A.err = e.message; A.busy = false; render();
+    $("#apass")?.focus();
+  }
+}
+/* New data arrived from the cloud: refresh whatever is on screen without interrupting a test. */
+function afterSyncedData(force) {
+  const evs = chosen();
+  if (S.view === "pick" && evs.length && (force || !S.modal)) {
+    switchEvent(evs.includes(Store.d.profile.current) ? Store.d.profile.current : evs[0]); return;
+  }
+  if (D && evs.length && !evs.includes(D.id) && S.view !== "quiz") { switchEvent(evs[0]); return; }
+  if (D) E = Store.ev(D.id);
+  if (S.view === "home" || S.view === "pick" || S.view === "results") render();
+  else if (S.view === "quiz") { const b = $(".acctbtn"); if (b) b.outerHTML = accountBtn(); }
+}
+
 /* ---------- quiz ---------- */
 function viewQuiz() {
   const s = S.sess, q = curQ(), r = R(), n = s.items.length, T = TOPICS();
   const t = sessTotals(s), exam = isExam(s);
   const sec = D.test[q.tid].sections[q.si] || {};
   const done = r.done, sc = respScore(q, r);
-  const flagged = !!E.flags[QKEY(q)];
+  const flagged = isStarred(E, QKEY(q));
   const answeredN = s.items.filter(k => { const x = s.resp[k]; return x && (x.done || !blank(x.v)); }).length;
   return `
   <div class="qtop"><div class="wrap">
@@ -363,7 +431,7 @@ function viewQuiz() {
       <div class="navgrid">${s.items.map((k, i) => { const qq = D.qby[k], rr = s.resp[k]; let c = "";
         if (rr && rr.done && !exam) { const x = respScore(qq, rr); c = x == null ? "ans" : x >= 1 ? "ok" : x <= 0 ? "no" : "part"; }
         else if (rr && (rr.done || !blank(rr.v))) c = "ans";
-        return `<button class="nq ${c} ${i === s.idx ? "cur" : ""} ${E.flags[k] ? "flag" : ""}" data-act="goto" data-i="${i}" title="${esc(T[qq.topic] || "")}">${esc(s.kind === "test" ? qq.num : i + 1)}</button>`; }).join("")}</div>
+        return `<button class="nq ${c} ${i === s.idx ? "cur" : ""} ${isStarred(E, k) ? "flag" : ""}" data-act="goto" data-i="${i}" title="${esc(T[qq.topic] || "")}">${esc(s.kind === "test" ? qq.num : i + 1)}</button>`; }).join("")}</div>
       <div class="legend">${exam ? `<span><i style="background:var(--brandsoft)"></i>Answered</span>` : `<span><i style="background:var(--good)"></i>Right</span><span><i style="background:var(--mid)"></i>Partial</span><span><i style="background:var(--bad)"></i>Wrong</span>`}<span><i style="background:var(--accent);border-radius:50%"></i>Starred</span></div>
       ${exam ? `<div class="navscore"><b>${answeredN}</b> / ${n} answered</div>` : `<div class="navscore"><b>${r1(t.earned)}</b> <span class="muted">/ ${r1(s.items.filter(k => s.resp[k] && s.resp[k].done).reduce((a, k) => a + pts(D.qby[k]), 0))} pts so far</span>${t.pending ? `<div class="faint" style="font-size:12px">${t.pending} written answer(s) awaiting self-grade</div>` : ""}</div>`}
     </aside>
@@ -506,6 +574,12 @@ document.addEventListener("click", e => {
     case "theme": { const d = document.documentElement; d.dataset.theme = isDark() ? "light" : "dark"; Store.d.settings.theme = d.dataset.theme; Store.save(); render(); break; }
     case "settings": S.modal = modalSettings(); render(); break;
 
+    /* account */
+    case "account": S.auth = null; S.modal = modalAccount(); render(); $("#aemail")?.focus(); break;
+    case "authmode": S.auth.mode = el.dataset.m; S.auth.err = ""; render(); $(S.auth.mode === "signup" ? "#aname" : "#aemail")?.focus(); break;
+    case "signout": if (confirm("Sign out? Your progress stays saved in your account.")) signOut(); break;
+    case "syncnow": syncNow(); break;
+
     /* events */
     case "switch": if (el.dataset.ev !== D.id) switchEvent(el.dataset.ev); break;
     case "pickopen": S.pickSel = new Set(chosen()); S.view = "pick"; S.modal = null; render(); scrollTo(0, 0); break;
@@ -526,8 +600,8 @@ document.addEventListener("click", e => {
     case "setmode": S.startOpts.mode = el.dataset.mode; render(); break;
     case "start": { const t = D.test[el.dataset.tid]; S.startOpts.shuffle = $("#optShuffle").checked;
       newSession({ kind: "test", tid: t.id, title: t.title, mode: S.startOpts.mode, qs: S.startOpts.shuffle ? shuffle(t.qs) : t.qs, limit: t.timeLimit || 50 }); break; }
-    case "resume": { const p = E.progress[el.dataset.tid]; p.ev ||= D.id; S.sess = p; S.modal = null; S.view = "quiz"; startTick(); render(); break; }
-    case "discard": if (confirm("Discard your saved progress on this test?")) { delete E.progress[el.dataset.tid]; Store.save(); S.modal = modalStart(D.test[el.dataset.tid]); render(); } break;
+    case "resume": { const p = liveProgress(E, el.dataset.tid); if (!p) break; p.ev ||= D.id; S.sess = p; S.modal = null; S.view = "quiz"; startTick(); render(); break; }
+    case "discard": if (confirm("Discard your saved progress on this test?")) { E.progress[el.dataset.tid] = { gone: Date.now() }; Store.save(); S.modal = modalStart(D.test[el.dataset.tid]); render(); } break;
     case "drill": S.modal = modalMix(el.dataset.topic); render(); break;
     case "mixopen": S.modal = modalMix(); render(); break;
     case "mixtopic": { const k = el.dataset.topic, T = S.mixOpts.topics; T.has(k) ? T.delete(k) : T.add(k); render(); break; }
@@ -538,7 +612,7 @@ document.addEventListener("click", e => {
       const all = o.topics.size === Object.keys(TOPICS()).length;
       newSession({ kind: "mix", title: "Mixed practice · " + (all ? "All topics" : [...o.topics].sort().join(", ")), mode: o.mode, qs, limit: Math.max(5, Math.round(qs.length * 0.75)) }); break; }
     case "review": { const ks = shuffle(missedKeys()).slice(0, 40); if (!ks.length) break; newSession({ kind: "review", title: "Review · missed questions", mode: "practice", qs: ks.map(k => D.qby[k]) }); break; }
-    case "flagged": { const ks = Object.keys(E.flags).filter(k => D.qby[k]); if (!ks.length) break; newSession({ kind: "review", title: "Starred questions", mode: "practice", qs: ks.map(k => D.qby[k]) }); break; }
+    case "flagged": { const ks = Object.keys(E.flags).filter(k => D.qby[k] && isStarred(E, k)); if (!ks.length) break; newSession({ kind: "review", title: "Starred questions", mode: "practice", qs: ks.map(k => D.qby[k]) }); break; }
     case "home": persist(); clearInterval(tick); S.view = "home"; S.modal = null; render(); scrollTo(0, 0); break;
 
     /* answering */
@@ -555,7 +629,7 @@ document.addEventListener("click", e => {
     case "prev": readInput(); go(s.idx - 1); break;
     case "goto": readInput(); go(+el.dataset.i); break;
     case "finish": readInput(); finish(false); break;
-    case "flag": { const k = QKEY(curQ()); E.flags[k] ? delete E.flags[k] : E.flags[k] = Date.now(); Store.save(); render(); break; }
+    case "flag": { const k = QKEY(curQ()); E.flags[k] = isStarred(E, k) ? -Date.now() : Date.now(); Store.save(); render(); break; }
     case "rub": case "rubnone": {
       const q = curQ(), r = R(); const had = r.rub != null && r.gradedOnce;
       r.rub ||= q.rubric.map(() => false);
@@ -583,8 +657,12 @@ document.addEventListener("click", e => {
       const l = document.createElement("a"); l.href = u; l.download = "scioly-progress-" + new Date().toISOString().slice(0, 10) + ".json"; l.click(); setTimeout(() => URL.revokeObjectURL(u), 1000); break; }
     case "import": $("#importFile").click(); break;
     case "reset": if (confirm(`Delete all saved ${D.ev.name} scores and progress? This can't be undone.`)) { Store.resetEvent(D.id); E = Store.ev(D.id); S.modal = null; render(); } break;
-    case "resetall": if (confirm("Delete ALL saved scores, progress and event choices? This can't be undone.")) { const th = Store.d.settings; Store.d = { settings: th }; Store.load(); Store.save(); location.reload(); } break;
+    case "resetall": if (confirm("Delete ALL saved scores, progress and event choices? This can't be undone.")) { Store.resetAll(); (Sync.user ? flush() : Promise.resolve()).then(() => location.reload()); } break;
   }
+});
+
+document.addEventListener("submit", e => {
+  if (e.target.id === "authform") { e.preventDefault(); if (!S.auth.busy) submitAuth(); }
 });
 
 document.addEventListener("input", e => {
@@ -639,7 +717,17 @@ window.addEventListener("beforeunload", () => { if (S.view === "quiz") { readInp
   render();
   try { CAT = await loadCatalog(); }
   catch (e) { S.view = "error"; S.error = e.message; render(); return; }
+  Sync.onChange(dataChanged => {
+    if (dataChanged) afterSyncedData();
+    else { const b = $(".acctbtn"); if (b) b.outerHTML = accountBtn(); const l = $("#syncline"); if (l) l.innerHTML = syncLine(); }
+  });
+  const syncing = initSync();   // runs in the background; local progress shows right away
   const evs = chosen();
-  if (!evs.length) { S.pickSel = new Set(); S.view = "pick"; render(); return; }
+  if (!evs.length) {
+    await syncing;               // a signed-in user on a fresh browser gets their events from the cloud
+    S.pickSel = new Set(); S.view = "pick";
+    if (chosen().length) afterSyncedData(true); else render();
+    return;
+  }
   switchEvent(evs.includes(Store.d.profile.current) ? Store.d.profile.current : evs[0]);
 })();
