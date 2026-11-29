@@ -1,0 +1,1306 @@
+{
+ "id": "ucso26",
+ "title": "UChicago Invitational 2026",
+ "tournament": "University of Chicago Invitational",
+ "year": 2026,
+ "division": "C",
+ "timeLimit": 50,
+ "officialKey": true,
+ "notes": "Answers and point values come from the official key (multiple choice answers were marked in bold). The test header says \"2025 University of Chicago Science Olympiad Invitational\", but it ran in January 2026 (2025-26 season). The vaccine trial table (Section 2 question 10) was printed blank on the test, so that fill-in was left out and the key's numbers are shown for the follow-up questions; Section 3 is based on a measles case-control article, summarized in the section text.",
+ "skipped": [
+  {
+   "num": "II-10",
+   "reason": "9-point 2x2 fill-in for the vaccine trial: the table was printed blank on the test (no data given); the key's numbers are shown with questions II-11 to II-13 instead"
+  }
+ ],
+ "sections": [
+  {
+   "title": "Section 1: Multiple Choice & Matching",
+   "questions": [
+    {
+     "id": "q1",
+     "num": "1",
+     "type": "mc",
+     "prompt": "Which of the following individuals was a Scottish physician who carried out one of the first controlled clinical trials, which established citrus fruits as a cure for scurvy?",
+     "points": 1,
+     "topic": "a",
+     "choices": [
+      "James Lind",
+      "William Farr",
+      "William Withering",
+      "John Gaunt"
+     ],
+     "answer": 0,
+     "answerSource": "key",
+     "explanation": "James Lind's 1747 trial on sailors with scurvy compared six treatments and found that citrus fruits cured the disease, one of the first controlled clinical trials."
+    },
+    {
+     "id": "q2",
+     "num": "2",
+     "type": "mc",
+     "prompt": "Based on the following scenario, identify which type of outbreak is occurring:\nThe city of Chicago reports repeated increases in cases of gastrointestinal illness over 7 weeks. Investigation reveals that all affected individuals consumed food from the same distributor, and that contamination only occurs when a specific processing machine occasionally malfunctions.",
+     "points": 1,
+     "topic": "c",
+     "choices": [
+      "Intermittent common source outbreak",
+      "Point source outbreak",
+      "Propagated outbreak",
+      "Continuous common source outbreak"
+     ],
+     "answer": 0,
+     "answerSource": "key",
+     "explanation": "One common source (the distributor) causes the cases, but exposure only happens now and then, when the machine malfunctions, giving repeated irregular peaks: an intermittent common source outbreak."
+    },
+    {
+     "id": "q3",
+     "num": "3",
+     "type": "mc",
+     "prompt": "PulseNet is most analogous to which of the following mechanisms:",
+     "points": 1,
+     "topic": "b",
+     "choices": [
+      "A plagiarism-detection algorithm that identifies identical text across independent papers",
+      "A census that counts individuals to estimate population trends",
+      "A weather model that forecasts storms based on atmospheric conditions",
+      "A pharmacologist systematically testing a drug's effects across multiple patient groups"
+     ],
+     "answer": 0,
+     "answerSource": "key",
+     "explanation": "PulseNet compares DNA fingerprints (now whole-genome sequences) of foodborne bacteria from labs across the country to find matching isolates in cases that seem unrelated, just as plagiarism software finds identical text in independent papers."
+    },
+    {
+     "id": "q4",
+     "num": "4",
+     "type": "mc",
+     "prompt": "Participants in a study changing their behavior because they know they are being watched constitutes which of the following types of biases?",
+     "points": 1,
+     "topic": "d",
+     "choices": [
+      "Harper effect",
+      "Pygmalion effect",
+      "Hawthorne effect",
+      "Lauderdale effect"
+     ],
+     "answer": 2,
+     "answerSource": "key",
+     "explanation": "The Hawthorne effect is when subjects change their behavior because they know they are being observed. (The Pygmalion effect is when others' expectations change performance.)"
+    },
+    {
+     "id": "q5",
+     "num": "5",
+     "type": "mc",
+     "prompt": "A vaccine substantially reduces the probability that infected individuals develop clinically apparent disease, but does not prevent infection or viral replication. After widespread vaccination, a diagnostic test for the disease shows a lower sensitivity when evaluated in the general population, while its specificity remains unchanged. Which of the following best explains this observation?",
+     "points": 1,
+     "topic": "e",
+     "choices": [
+      "Vaccinated individuals are more likely to delay testing until symptoms worsen",
+      "Vaccination leads to milder infections with pathogen levels below the test's detection limit",
+      "Vaccine-induced antibodies interfere with the test's ability to bind its target",
+      "Vaccinated individuals clear the infection before mounting a detectable immune response"
+     ],
+     "answer": 1,
+     "answerSource": "key",
+     "explanation": "Sensitivity falls when more truly infected people test negative. Milder infections in vaccinated people can carry less pathogen than the test can detect, producing false negatives without changing results in the uninfected (specificity)."
+    },
+    {
+     "id": "q6",
+     "num": "6",
+     "type": "multi",
+     "prompt": "After exposure to a risk factor, what distribution should a disease's incubation period follow? (Select all that apply)",
+     "points": 1,
+     "topic": "a",
+     "choices": [
+      "Uniform distribution",
+      "Normal distribution",
+      "Log-normal distribution",
+      "Exponential distribution"
+     ],
+     "answers": [
+      1,
+      2
+     ],
+     "answerSource": "key",
+     "explanation": "Incubation periods are classically right-skewed and follow a log-normal distribution (Sartwell's law), which looks normal when plotted on a log time scale. The key also marks the normal distribution, so both are accepted here, but log-normal is the textbook answer."
+    },
+    {
+     "id": "q7",
+     "num": "7",
+     "type": "mc",
+     "prompt": "The image below is an example of a:",
+     "points": 1,
+     "topic": "d",
+     "choices": [
+      "Sufficient/component cause model",
+      "Graph model",
+      "Bipartite graph",
+      "Directed Acyclic graph"
+     ],
+     "answer": 3,
+     "answerSource": "key",
+     "explanation": "Nodes connected by one-way arrows, with no path that loops back to where it started, form a directed acyclic graph (DAG). Epidemiologists use DAGs to map causal assumptions.",
+     "figures": [
+      {
+       "media": "image2.png"
+      }
+     ]
+    },
+    {
+     "id": "q8",
+     "num": "8",
+     "type": "mc",
+     "prompt": "Which of the following did John Snow use during the cholera epidemic?",
+     "points": 1,
+     "topic": "a",
+     "choices": [
+      "Line listing",
+      "Spot map",
+      "Subdivided table",
+      "SNP mapping"
+     ],
+     "answer": 1,
+     "answerSource": "key",
+     "explanation": "In 1854 John Snow plotted cholera deaths on a spot map of Soho, showing that they clustered around the Broad Street pump."
+    },
+    {
+     "id": "q9",
+     "num": "9",
+     "type": "mc",
+     "prompt": "Which of the following scenarios would increase the herd immunity threshold for a contagious disease in a population?",
+     "points": 1,
+     "topic": "e",
+     "choices": [
+      "A lower R0",
+      "Partial immunity in population due to cross-reactive vaccines",
+      "A higher R0",
+      "A lower Re/R"
+     ],
+     "answer": 2,
+     "answerSource": "key",
+     "explanation": "The herd immunity threshold is 1 - 1/R0, so a more contagious disease (higher R0) needs a larger immune fraction to stop spread."
+    },
+    {
+     "id": "q10",
+     "num": "10",
+     "type": "mc",
+     "prompt": "An individual who has fully recovered from Hepatitis B but is still able to transmit the illness to others for a long period of time can be referred to as what epidemiological term?",
+     "points": 1,
+     "topic": "a",
+     "choices": [
+      "Convalescent Carrier",
+      "Incubatory Carrier",
+      "Transient Carrier",
+      "Sequela Carrier"
+     ],
+     "answer": 0,
+     "answerSource": "key",
+     "explanation": "A convalescent carrier has recovered from the illness but keeps shedding the agent. An incubatory carrier transmits before symptoms start."
+    },
+    {
+     "id": "q11",
+     "num": "11",
+     "type": "mc",
+     "prompt": "What is one way you can effectively and directly control the mode of transmission in the chain of infection?",
+     "points": 1,
+     "topic": "f",
+     "choices": [
+      "Wound care",
+      "Screening",
+      "Sanitization",
+      "Chemoprophylaxis"
+     ],
+     "answer": 2,
+     "answerSource": "key",
+     "explanation": "Sanitization (cleaning and disinfecting) breaks the mode-of-transmission link by removing the agent from hands, surfaces and objects. Chemoprophylaxis protects the host, and screening finds cases."
+    },
+    {
+     "id": "q12",
+     "num": "12",
+     "type": "mc",
+     "prompt": "What sort of bias causes hospital cases/controls in a case-control study to be systematically different because there is a greater chance of exposure to risk and disease in the hospitalized population?",
+     "points": 1,
+     "topic": "d",
+     "choices": [
+      "Berkson's Bias",
+      "Lead Time Bias",
+      "Attrition Bias",
+      "Overdiagnosis Bias"
+     ],
+     "answer": 0,
+     "answerSource": "key",
+     "explanation": "Berkson's bias is a selection bias in hospital-based case-control studies: hospitalized people differ from the general population in their exposures and diseases."
+    },
+    {
+     "id": "q13",
+     "num": "13",
+     "type": "mc",
+     "prompt": "In the midst of an outbreak or epidemic, epidemiologists often track seasonal trends in the number of people searching for symptoms (ex. cough, cold, fever) online. What sort of surveillance is this?",
+     "points": 1,
+     "topic": "b",
+     "choices": [
+      "Sentinel surveillance",
+      "Syndromic surveillance",
+      "Active surveillance",
+      "Passive surveillance"
+     ],
+     "answer": 1,
+     "answerSource": "key",
+     "explanation": "Syndromic surveillance tracks symptoms or health-related behaviors (web searches, ER complaints, drug sales) before diagnoses are confirmed, to detect outbreaks early."
+    },
+    {
+     "id": "q14",
+     "num": "14",
+     "type": "mc",
+     "prompt": "Which of the following is NOT an assumption of the SIR Model for the Spread of Disease?",
+     "points": 1,
+     "topic": "e",
+     "choices": [
+      "Constant population growth",
+      "Constant rate of transmission",
+      "Constant rate of removal",
+      "Well-mixed population"
+     ],
+     "answer": 0,
+     "answerSource": "key",
+     "explanation": "The basic SIR model assumes a fixed (closed) population with no births or deaths, constant transmission and removal rates, and random mixing. Population growth is not part of it."
+    },
+    {
+     "id": "q15",
+     "num": "15",
+     "type": "mc",
+     "prompt": "In the Rothman Causal Pie Model, what are all the individual factors referred to?",
+     "points": 1,
+     "topic": "d",
+     "choices": [
+      "Pathway Causes",
+      "Necessary Causes",
+      "Sufficient Causes",
+      "Component Causes"
+     ],
+     "answer": 3,
+     "answerSource": "key",
+     "explanation": "Each slice of Rothman's causal pie is a component cause. A complete pie is a sufficient cause, and a component found in every pie is a necessary cause."
+    },
+    {
+     "id": "q16",
+     "num": "16",
+     "type": "mc",
+     "prompt": "What are the four major determinants of disease, ordered from least to most important?",
+     "points": 1,
+     "topic": "a",
+     "choices": [
+      "Health Behaviors, Medical Care, Social/Societal Characteristics, Genes and Biology",
+      "Medical Care, Social/Societal Characteristics, Health Behaviors, Genes and Biology",
+      "Health Behaviors, Social/Societal Characteristics, Medical Care, Genes and Biology",
+      "Social/Societal Characteristics, Health Behaviors, Medical Care, Genes and Biology"
+     ],
+     "answer": 3,
+     "answerSource": "key",
+     "explanation": "This is the order the key gives. Sources rank the determinants of health differently (many rank social factors and behaviors as the largest contributors), so treat this as the test writer's convention."
+    },
+    {
+     "id": "q17",
+     "num": "17",
+     "type": "mc",
+     "prompt": "What disease is the top cause of all foodborne illnesses in the U.S. annually?",
+     "points": 1,
+     "topic": "a",
+     "choices": [
+      "Campylobacter",
+      "Norovirus",
+      "Salmonella",
+      "E. coli"
+     ],
+     "answer": 1,
+     "answerSource": "key",
+     "explanation": "CDC estimates that norovirus causes the most foodborne illnesses in the U.S. each year (about 5.5 million). Salmonella leads in hospitalizations and deaths."
+    },
+    {
+     "id": "q18",
+     "num": "18",
+     "type": "mc",
+     "prompt": "What type of immunity can be developed from antibodies received from the mother during pregnancy?",
+     "points": 1,
+     "topic": "a",
+     "choices": [
+      "Artificial active immunity",
+      "Natural active immunity",
+      "Innate immunity",
+      "Passive natural immunity",
+      "Passive artificial immunity",
+      "Herd immunity"
+     ],
+     "answer": 3,
+     "answerSource": "key",
+     "explanation": "The baby receives maternal antibodies across the placenta instead of making them (passive), and they arrive naturally rather than by injection: passive natural immunity."
+    },
+    {
+     "id": "q19",
+     "num": "19",
+     "type": "mc",
+     "prompt": "Match the term to its definition: Pathogenicity",
+     "points": 1,
+     "topic": "a",
+     "choices": [
+      "An experiment used to evaluate interventions without randomization",
+      "Monitoring potentially exposed people to detect early symptoms of disease",
+      "Proportion of people without disease that are correctly identified by screening test/case definition as not having disease",
+      "Proportion of people who are infected and develop clinical disease after exposure to the causative agent",
+      "Proportion of people with clinical disease who become severely ill or die after becoming infected",
+      "Proportion of people with disease that are correctly identified by screening test/case definition",
+      "Systematic collection, analysis, interpretation, and dissemination of health data on an ongoing basis to control and prevent disease in the community"
+     ],
+     "answer": 3,
+     "answerSource": "key",
+     "explanation": "Pathogenicity is the ability of an agent to cause clinical disease in the people it infects."
+    },
+    {
+     "id": "q20",
+     "num": "20",
+     "type": "mc",
+     "prompt": "Match the term to its definition: Quasi-experiment",
+     "points": 1,
+     "topic": "d",
+     "choices": [
+      "An experiment used to evaluate interventions without randomization",
+      "Monitoring potentially exposed people to detect early symptoms of disease",
+      "Proportion of people without disease that are correctly identified by screening test/case definition as not having disease",
+      "Proportion of people who are infected and develop clinical disease after exposure to the causative agent",
+      "Proportion of people with clinical disease who become severely ill or die after becoming infected",
+      "Proportion of people with disease that are correctly identified by screening test/case definition",
+      "Systematic collection, analysis, interpretation, and dissemination of health data on an ongoing basis to control and prevent disease in the community"
+     ],
+     "answer": 0,
+     "answerSource": "key",
+     "explanation": "A quasi-experiment tests an intervention like an experiment does, but without random assignment."
+    },
+    {
+     "id": "q21",
+     "num": "21",
+     "type": "mc",
+     "prompt": "Match the term to its definition: Sensitivity",
+     "points": 1,
+     "topic": "e",
+     "choices": [
+      "An experiment used to evaluate interventions without randomization",
+      "Monitoring potentially exposed people to detect early symptoms of disease",
+      "Proportion of people without disease that are correctly identified by screening test/case definition as not having disease",
+      "Proportion of people who are infected and develop clinical disease after exposure to the causative agent",
+      "Proportion of people with clinical disease who become severely ill or die after becoming infected",
+      "Proportion of people with disease that are correctly identified by screening test/case definition",
+      "Systematic collection, analysis, interpretation, and dissemination of health data on an ongoing basis to control and prevent disease in the community"
+     ],
+     "answer": 5,
+     "answerSource": "key",
+     "explanation": "Sensitivity is the proportion of people with the disease whom the test correctly calls positive."
+    },
+    {
+     "id": "q22",
+     "num": "22",
+     "type": "mc",
+     "prompt": "Match the term to its definition: Specificity",
+     "points": 1,
+     "topic": "e",
+     "choices": [
+      "An experiment used to evaluate interventions without randomization",
+      "Monitoring potentially exposed people to detect early symptoms of disease",
+      "Proportion of people without disease that are correctly identified by screening test/case definition as not having disease",
+      "Proportion of people who are infected and develop clinical disease after exposure to the causative agent",
+      "Proportion of people with clinical disease who become severely ill or die after becoming infected",
+      "Proportion of people with disease that are correctly identified by screening test/case definition",
+      "Systematic collection, analysis, interpretation, and dissemination of health data on an ongoing basis to control and prevent disease in the community"
+     ],
+     "answer": 2,
+     "answerSource": "key",
+     "explanation": "Specificity is the proportion of people without the disease whom the test correctly calls negative."
+    },
+    {
+     "id": "q23",
+     "num": "23",
+     "type": "mc",
+     "prompt": "Match the term to its definition: Public Health Surveillance",
+     "points": 1,
+     "topic": "b",
+     "choices": [
+      "An experiment used to evaluate interventions without randomization",
+      "Monitoring potentially exposed people to detect early symptoms of disease",
+      "Proportion of people without disease that are correctly identified by screening test/case definition as not having disease",
+      "Proportion of people who are infected and develop clinical disease after exposure to the causative agent",
+      "Proportion of people with clinical disease who become severely ill or die after becoming infected",
+      "Proportion of people with disease that are correctly identified by screening test/case definition",
+      "Systematic collection, analysis, interpretation, and dissemination of health data on an ongoing basis to control and prevent disease in the community"
+     ],
+     "answer": 6,
+     "answerSource": "key",
+     "explanation": "This is CDC's definition of public health surveillance: ongoing, systematic collection, analysis, interpretation and dissemination of health data."
+    },
+    {
+     "id": "q24",
+     "num": "24",
+     "type": "mc",
+     "prompt": "Match the term to its definition: Medical Surveillance",
+     "points": 1,
+     "topic": "b",
+     "choices": [
+      "An experiment used to evaluate interventions without randomization",
+      "Monitoring potentially exposed people to detect early symptoms of disease",
+      "Proportion of people without disease that are correctly identified by screening test/case definition as not having disease",
+      "Proportion of people who are infected and develop clinical disease after exposure to the causative agent",
+      "Proportion of people with clinical disease who become severely ill or die after becoming infected",
+      "Proportion of people with disease that are correctly identified by screening test/case definition",
+      "Systematic collection, analysis, interpretation, and dissemination of health data on an ongoing basis to control and prevent disease in the community"
+     ],
+     "answer": 1,
+     "answerSource": "key",
+     "explanation": "Medical surveillance monitors potentially exposed people for early signs of disease, without restricting their movement as quarantine would."
+    },
+    {
+     "id": "q25",
+     "num": "25",
+     "type": "mc",
+     "prompt": "Match the term to its definition: Virulence",
+     "points": 1,
+     "topic": "a",
+     "choices": [
+      "An experiment used to evaluate interventions without randomization",
+      "Monitoring potentially exposed people to detect early symptoms of disease",
+      "Proportion of people without disease that are correctly identified by screening test/case definition as not having disease",
+      "Proportion of people who are infected and develop clinical disease after exposure to the causative agent",
+      "Proportion of people with clinical disease who become severely ill or die after becoming infected",
+      "Proportion of people with disease that are correctly identified by screening test/case definition",
+      "Systematic collection, analysis, interpretation, and dissemination of health data on an ongoing basis to control and prevent disease in the community"
+     ],
+     "answer": 4,
+     "answerSource": "key",
+     "explanation": "Virulence is the proportion of clinical cases that become severely ill or die."
+    },
+    {
+     "id": "q26",
+     "num": "26",
+     "type": "mc",
+     "prompt": "Classify the pathogenic agent causing this disease as a Bacteria (B), Virus (V), Helminth (H), or Parasite (P): Giardia",
+     "points": 1,
+     "topic": "a",
+     "choices": [
+      "Bacteria",
+      "Virus",
+      "Helminth",
+      "Parasite (protozoan)"
+     ],
+     "answer": 3,
+     "answerSource": "key",
+     "explanation": "Giardia lamblia (G. duodenalis) is a single-celled protozoan parasite spread by contaminated water."
+    },
+    {
+     "id": "q27",
+     "num": "27",
+     "type": "mc",
+     "prompt": "Classify the pathogenic agent causing this disease as a Bacteria (B), Virus (V), Helminth (H), or Parasite (P): Measles",
+     "points": 1,
+     "topic": "a",
+     "choices": [
+      "Bacteria",
+      "Virus",
+      "Helminth",
+      "Parasite (protozoan)"
+     ],
+     "answer": 1,
+     "answerSource": "key",
+     "explanation": "Measles is caused by the measles virus, a paramyxovirus (genus Morbillivirus)."
+    },
+    {
+     "id": "q28",
+     "num": "28",
+     "type": "mc",
+     "prompt": "Classify the pathogenic agent causing this disease as a Bacteria (B), Virus (V), Helminth (H), or Parasite (P): Shigella",
+     "points": 1,
+     "topic": "a",
+     "choices": [
+      "Bacteria",
+      "Virus",
+      "Helminth",
+      "Parasite (protozoan)"
+     ],
+     "answer": 0,
+     "answerSource": "key",
+     "explanation": "Shigella is a Gram-negative bacterium that causes shigellosis (bacillary dysentery)."
+    },
+    {
+     "id": "q29",
+     "num": "29",
+     "type": "mc",
+     "prompt": "Classify the pathogenic agent causing this disease as a Bacteria (B), Virus (V), Helminth (H), or Parasite (P): Cryptosporidiosis",
+     "points": 1,
+     "topic": "a",
+     "choices": [
+      "Bacteria",
+      "Virus",
+      "Helminth",
+      "Parasite (protozoan)"
+     ],
+     "answer": 3,
+     "answerSource": "key",
+     "explanation": "Cryptosporidiosis is caused by Cryptosporidium, a chlorine-resistant protozoan parasite."
+    },
+    {
+     "id": "q30",
+     "num": "30",
+     "type": "mc",
+     "prompt": "Classify the pathogenic agent causing this disease as a Bacteria (B), Virus (V), Helminth (H), or Parasite (P): Legionella",
+     "points": 1,
+     "topic": "a",
+     "choices": [
+      "Bacteria",
+      "Virus",
+      "Helminth",
+      "Parasite (protozoan)"
+     ],
+     "answer": 0,
+     "answerSource": "key",
+     "explanation": "Legionella pneumophila is a bacterium that grows in water systems and causes Legionnaires' disease."
+    },
+    {
+     "id": "q31",
+     "num": "31",
+     "type": "mc",
+     "prompt": "Classify the pathogenic agent causing this disease as a Bacteria (B), Virus (V), Helminth (H), or Parasite (P): Tapeworm",
+     "points": 1,
+     "topic": "a",
+     "choices": [
+      "Bacteria",
+      "Virus",
+      "Helminth",
+      "Parasite (protozoan)"
+     ],
+     "answer": 2,
+     "answerSource": "key",
+     "explanation": "Tapeworms (cestodes such as Taenia) are parasitic worms, i.e. helminths."
+    },
+    {
+     "id": "q32",
+     "num": "32",
+     "type": "mc",
+     "prompt": "Classify the pathogenic agent causing this disease as a Bacteria (B), Virus (V), Helminth (H), or Parasite (P): Bronchitis",
+     "points": 1,
+     "topic": "a",
+     "choices": [
+      "Bacteria",
+      "Virus",
+      "Helminth",
+      "Parasite (protozoan)"
+     ],
+     "answer": 1,
+     "answerSource": "key",
+     "explanation": "Most acute bronchitis is caused by respiratory viruses (influenza, rhinovirus, RSV and others), so the key says virus."
+    },
+    {
+     "id": "q33",
+     "num": "33",
+     "type": "mc",
+     "prompt": "Classify the pathogenic agent causing this disease as a Bacteria (B), Virus (V), Helminth (H), or Parasite (P): Dengue Fever",
+     "points": 1,
+     "topic": "a",
+     "choices": [
+      "Bacteria",
+      "Virus",
+      "Helminth",
+      "Parasite (protozoan)"
+     ],
+     "answer": 1,
+     "answerSource": "key",
+     "explanation": "Dengue is caused by dengue virus, a flavivirus spread by Aedes mosquitoes."
+    },
+    {
+     "id": "q34",
+     "num": "34",
+     "type": "mc",
+     "prompt": "Classify the pathogenic agent causing this disease as a Bacteria (B), Virus (V), Helminth (H), or Parasite (P): African Sleeping Sickness",
+     "points": 1,
+     "topic": "a",
+     "choices": [
+      "Bacteria",
+      "Virus",
+      "Helminth",
+      "Parasite (protozoan)"
+     ],
+     "answer": 3,
+     "answerSource": "key",
+     "explanation": "African trypanosomiasis is caused by the protozoan parasite Trypanosoma brucei, spread by tsetse flies."
+    },
+    {
+     "id": "q35",
+     "num": "35",
+     "type": "mc",
+     "prompt": "Classify the pathogenic agent causing this disease as a Bacteria (B), Virus (V), Helminth (H), or Parasite (P): Botulism",
+     "points": 1,
+     "topic": "a",
+     "choices": [
+      "Bacteria",
+      "Virus",
+      "Helminth",
+      "Parasite (protozoan)"
+     ],
+     "answer": 0,
+     "answerSource": "key",
+     "explanation": "Botulism is caused by a toxin made by the bacterium Clostridium botulinum."
+    }
+   ]
+  },
+  {
+   "title": "Section 2: Calculations and Interpretation",
+   "context": "Data adapted from: Nicole Mamelle. 1999. \"Mediterranean Diet, Traditional Risk Factors, and the Rate of Cardiovascular Complications After Myocardial Infarction.\" Circulation 99 (6): 779-85.\nThe \"Mediterranean Diet\" has received much attention in the medical literature and the lay press for its benefits regarding cardiovascular disease outcomes. This section uses data drawn from the seminal 1999 randomized controlled trial published in Circulation that first epidemiologically demonstrated the benefits of this diet on cardiovascular disease. Participants were randomized to the experimental group (the Mediterranean Diet) and a control group (the Western Diet).\n204 individuals were included in the control group (Western diet), and 219 people were included in the experimental group (Mediterranean diet). One outcome of interest was a cardiac Composite Outcome (all-cause mortality, heart failure, stroke, pulmonary or peripheral embolism). 90 people in the control group had this Composite Outcome, and 27 people in the experimental group had this Composite Outcome.",
+   "questions": [
+    {
+     "id": "s2q1",
+     "num": "II-1",
+     "type": "mc",
+     "prompt": "In this study, participants were randomized to the experimental group (the Mediterranean Diet) and a control group (the Western Diet). What form of prevention is diet?",
+     "points": 1,
+     "topic": "f",
+     "choices": [
+      "Primordial prevention",
+      "Primary prevention",
+      "Secondary prevention",
+      "Tertiary prevention",
+      "Quaternary prevention"
+     ],
+     "answer": 1,
+     "answerSource": "key",
+     "explanation": "The key treats a healthy diet as primary prevention: changing a risk factor to prevent disease before it occurs. (Strictly, the real trial enrolled people who had already had a heart attack, which would make it secondary prevention of further events, but the question as written expects primary.)"
+    },
+    {
+     "id": "s2q2",
+     "num": "II-2",
+     "type": "free",
+     "prompt": "What measure of association - odds ratio or relative risk - is most appropriate for this type of study? Why?",
+     "points": 2,
+     "topic": "d",
+     "rubric": [
+      {
+       "text": "Relative risk (risk ratio)",
+       "pts": 1
+      },
+      {
+       "text": "Because the groups have defined denominators, so attack rates (risks) can be compared; odds ratios are for case-control studies without a known population denominator",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Relative risk. A randomized trial follows defined groups, so we know the denominators and can calculate and compare the risk of the outcome in each group. The odds ratio is for case-control studies, where the size of the population the cases came from is unknown.",
+     "answerSource": "key",
+     "explanation": "Cohort studies and trials measure incidence directly, so the risk ratio is the natural measure."
+    },
+    {
+     "id": "s2q3",
+     "num": "II-3",
+     "type": "free",
+     "prompt": "Using this information, fill out a 2x2 table (rows: Western Diet (control), Mediterranean Diet (experimental), Total; columns: Composite Outcome, No Composite Outcome, Total).",
+     "points": 9,
+     "topic": "e",
+     "rubric": [
+      {
+       "text": "Western, outcome = 90",
+       "pts": 1
+      },
+      {
+       "text": "Western, no outcome = 114",
+       "pts": 1
+      },
+      {
+       "text": "Western total = 204",
+       "pts": 1
+      },
+      {
+       "text": "Mediterranean, outcome = 27",
+       "pts": 1
+      },
+      {
+       "text": "Mediterranean, no outcome = 192",
+       "pts": 1
+      },
+      {
+       "text": "Mediterranean total = 219",
+       "pts": 1
+      },
+      {
+       "text": "Total with outcome = 117",
+       "pts": 1
+      },
+      {
+       "text": "Total without outcome = 306",
+       "pts": 1
+      },
+      {
+       "text": "Grand total = 423",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": " | Composite Outcome | No Composite Outcome | Total\nWestern Diet (control) | 90 | 114 | 204\nMediterranean Diet (experimental) | 27 | 192 | 219\nTotal | 117 | 306 | 423",
+     "answerSource": "key",
+     "explanation": "Subtract the outcomes from each group size (204 - 90 = 114, 219 - 27 = 192), then add up the columns."
+    },
+    {
+     "id": "s2q4a",
+     "num": "II-4a",
+     "type": "numeric",
+     "prompt": "Calculate the attack rate of the Outcome for the Western Diet group (as a decimal).",
+     "points": 2,
+     "topic": "e",
+     "value": 0.44,
+     "tol": 0.005,
+     "answerSource": "key",
+     "explanation": "AR = 90/204 = 0.441 (0.44)."
+    },
+    {
+     "id": "s2q4b",
+     "num": "II-4b",
+     "type": "numeric",
+     "prompt": "Calculate the attack rate of the Outcome for the Mediterranean Diet group (as a decimal).",
+     "points": 2,
+     "topic": "e",
+     "value": 0.12,
+     "tol": 0.005,
+     "answerSource": "key",
+     "explanation": "AR = 27/219 = 0.123 (0.12)."
+    },
+    {
+     "id": "s2q5a",
+     "num": "II-5a",
+     "type": "numeric",
+     "prompt": "Calculate the relative risk of the Composite Outcome for the Mediterranean Diet compared with the Western Diet.",
+     "points": 1,
+     "topic": "e",
+     "value": 0.27,
+     "tol": 0.015,
+     "answerSource": "key",
+     "explanation": "RR = AR(Mediterranean)/AR(Western) = 0.12/0.44 = 0.27 using the rounded attack rates (0.123/0.441 = 0.28 unrounded)."
+    },
+    {
+     "id": "s2q5b",
+     "num": "II-5b",
+     "type": "free",
+     "prompt": "Interpret this relative risk.",
+     "points": 1,
+     "topic": "e",
+     "rubric": [
+      {
+       "text": "People on the Mediterranean diet were about 0.27 times as likely (about 73% less likely) to have the Composite Outcome as those on the Western diet",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Individuals on the Mediterranean diet were 0.27 times as likely to experience the Composite Outcome as those on a standard Western diet, so the diet was protective.",
+     "answerSource": "key",
+     "explanation": "An RR below 1 means the exposure (here, the diet) is linked to lower risk."
+    },
+    {
+     "id": "s2q6",
+     "num": "II-6",
+     "type": "mc",
+     "prompt": "This study was a randomized controlled trial. Does this mean that causality can be inferred?",
+     "points": 1,
+     "topic": "d",
+     "choices": [
+      "Yes",
+      "No"
+     ],
+     "answer": 0,
+     "answerSource": "key",
+     "explanation": "Randomization balances known and unknown confounders between the groups, so an RCT is the strongest design for inferring that the intervention caused the difference (chance and bias still have to be considered)."
+    },
+    {
+     "id": "s2q7",
+     "num": "II-7",
+     "type": "free",
+     "prompt": "Fill in the 2x2 table (rows: Positive Test Result, Negative Test Result, Total; columns: Diseased, Not Diseased). Round values to the nearest whole number (hint: the total number of participants should add up to 800).",
+     "points": 6,
+     "topic": "e",
+     "rubric": [
+      {
+       "text": "Positive & diseased (TP) = 237",
+       "pts": 1
+      },
+      {
+       "text": "Positive & not diseased (FP) = 28",
+       "pts": 1
+      },
+      {
+       "text": "Negative & diseased (FN) = 135",
+       "pts": 1
+      },
+      {
+       "text": "Negative & not diseased (TN) = 400",
+       "pts": 1
+      },
+      {
+       "text": "Total diseased = 372",
+       "pts": 1
+      },
+      {
+       "text": "Total not diseased = 428",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": " | Diseased | Not Diseased\nPositive Test Result | 237 | 28\nNegative Test Result | 135 | 400\nTotal | 372 | 428",
+     "answerSource": "key",
+     "explanation": "Diseased = TP/sensitivity = 237/0.6371 = 372, so FN = 135. Not diseased = 800 - 372 = 428; TN = 0.9346 x 428 = 400 and FP = 28.",
+     "context": "You are a lead epidemiologist in the CDC, and a recent outbreak of the UChicago Virus is terrorizing your community. Your team has run a preliminary trial of a diagnostic test with 800 total volunteers: sensitivity 63.71%, specificity 93.46%, and 237 true positives."
+    },
+    {
+     "id": "s2q8",
+     "num": "II-8",
+     "type": "numeric",
+     "prompt": "Calculate the Negative Predictive Value of the test to the nearest tenth of a percentage.",
+     "points": 2,
+     "topic": "e",
+     "value": 74.8,
+     "tol": 0.2,
+     "answerSource": "key",
+     "explanation": "NPV = TN/(TN + FN) = 400/(400 + 135) = 74.8%.",
+     "unit": "%",
+     "context": "You are a lead epidemiologist in the CDC, and a recent outbreak of the UChicago Virus is terrorizing your community. Your team has run a preliminary trial of a diagnostic test with 800 total volunteers: sensitivity 63.71%, specificity 93.46%, and 237 true positives."
+    },
+    {
+     "id": "s2q9",
+     "num": "II-9",
+     "type": "numeric",
+     "prompt": "Calculate the Positive Predictive Value of the test to the nearest tenth of a percentage.",
+     "points": 2,
+     "topic": "e",
+     "value": 89.4,
+     "tol": 0.2,
+     "answerSource": "key",
+     "explanation": "PPV = TP/(TP + FP) = 237/(237 + 28) = 89.4%.",
+     "unit": "%",
+     "context": "You are a lead epidemiologist in the CDC, and a recent outbreak of the UChicago Virus is terrorizing your community. Your team has run a preliminary trial of a diagnostic test with 800 total volunteers: sensitivity 63.71%, specificity 93.46%, and 237 true positives."
+    },
+    {
+     "id": "s2q11",
+     "num": "II-11",
+     "type": "free",
+     "prompt": "What is the difference between effectiveness and efficacy, and how is it applicable here?",
+     "points": 3,
+     "topic": "f",
+     "rubric": [
+      {
+       "text": "Effectiveness: how well an intervention works in real-world (field) conditions",
+       "pts": 1
+      },
+      {
+       "text": "Efficacy: how well it works under ideal, controlled conditions",
+       "pts": 1
+      },
+      {
+       "text": "Applied here: this trial shows efficacy-type results; real-world effectiveness would likely be lower (more exposures, less ideal conditions)",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Efficacy is how well the vaccine works under ideal, controlled conditions such as a trial; effectiveness is how well it works in the field. Real-world effectiveness is likely to be lower than this preliminary trial suggests, because people outside a trial face more exposures and less ideal conditions.",
+     "answerSource": "key",
+     "explanation": "Trials estimate efficacy; field studies estimate effectiveness.",
+     "context": "Your team has also completed a first vaccine trial with a different group of volunteers:\n | Sick (Acquired UChicago Virus) | Healthy | Total\nVaccine | 7 | 187 | 194\nPlacebo | 147 | 13 | 160\nTotal | 154 | 200 | 354\n(The printed test left this table blank; these numbers come from the answer key.)"
+    },
+    {
+     "id": "s2q12",
+     "num": "II-12",
+     "type": "numeric",
+     "prompt": "Calculate the vaccine coverage to the nearest tenth of a percentage.",
+     "points": 2,
+     "topic": "f",
+     "value": 54.8,
+     "tol": 0.2,
+     "answerSource": "key",
+     "explanation": "Coverage = vaccinated/total = 194/354 = 54.8%.",
+     "unit": "%",
+     "context": "Your team has also completed a first vaccine trial with a different group of volunteers:\n | Sick (Acquired UChicago Virus) | Healthy | Total\nVaccine | 7 | 187 | 194\nPlacebo | 147 | 13 | 160\nTotal | 154 | 200 | 354\n(The printed test left this table blank; these numbers come from the answer key.)"
+    },
+    {
+     "id": "s2q13",
+     "num": "II-13",
+     "type": "numeric",
+     "prompt": "Calculate the vaccine effectiveness to the nearest tenth of a percentage.",
+     "points": 2,
+     "topic": "e",
+     "value": 96.1,
+     "tol": 0.3,
+     "answerSource": "key",
+     "explanation": "Risk unvaccinated = 147/160 = 0.919; risk vaccinated = 7/194 = 0.036. VE = (0.919 - 0.036)/0.919 = 96.1%.",
+     "unit": "%",
+     "context": "Your team has also completed a first vaccine trial with a different group of volunteers:\n | Sick (Acquired UChicago Virus) | Healthy | Total\nVaccine | 7 | 187 | 194\nPlacebo | 147 | 13 | 160\nTotal | 154 | 200 | 354\n(The printed test left this table blank; these numbers come from the answer key.)"
+    }
+   ]
+  },
+  {
+   "title": "Section 3: Case Study (Measles in Merseyside)",
+   "context": "Case Study 1: Hungerford D, Cleary P, Ghebrehewet S, Keenan A, Vivancos R. \"Risk Factors for Transmission of Measles during an Outbreak: Matched Case-Control Study.\" Journal of Hospital Infection 86(2):138-43, 2014. Key passages:\nBackground: In 2012, an outbreak of measles occurred in Merseyside, UK with 359 confirmed cases by 30 June (compared with an average of nine confirmed cases per year over the previous five years). Numerous cases reported visits to healthcare and social settings. Measles is a highly infectious systemic viral disease spread by airborne transmission.\nIntroduction: After the single-dose measles vaccine was introduced in 1968 and the combined MMR vaccine in 1988, measles cases fell. After a 1998 paper (later discredited and retracted) linked MMR to autism, vaccination coverage in England declined, reaching as low as 80% in 2003/2004. In recent years coverage increased again (92% in 2011), but this coincided with an increase in measles cases.\nMethods: In April 2012, a retrospective matched case-control study was conducted. A case was defined as a person living in Merseyside with microbiological confirmation of measles (oral fluid/blood test immunoglobulin M positive or polymerase chain reaction positive) between 1 January and 14 March 2012 with no history of vaccination within six weeks of diagnosis. Cases were excluded if they had travelled outside the UK in the two months before onset. Controls were asymptomatic persons (no history of fever and rash) with no travel outside the UK in the two months before onset in the matched case, selected at random and matched by general medical practice and age (within one year). Fifty-five cases were selected at random; data on exposures in the two weeks before illness, including attendance at healthcare settings, were collected by telephone interview. Exact conditional logistic regression gave matched odds ratios (mOR), 95% confidence intervals and P-values; two-sided P-values < 0.05 were considered significant.\nResults: Forty-two cases and 42 matched controls were interviewed (Table I). On univariate analysis, cases were more likely to have attended an emergency department (mOR 6.0, 95% CI 1.3-55.2, P = 0.01), been admitted to hospital (mOR 8.2, 95% CI 1.2-inf, P = 0.03), had contact with a measles case, and been incompletely vaccinated for age. Multivariate analysis found three factors independently associated with measles infection: incomplete/partial vaccination for age (adjusted odds ratio (aOR) 22.1, 95% CI 3.8-inf, P < 0.001), under age for routine vaccination (aOR 20.4, 95% CI 2.0-inf, P = 0.009) and hospital admission (aOR 20.2, 95% CI 1.4-inf, P = 0.025) (Figure 1).\nStrengths and limitations: General medical practice was used as a proxy for area of residence and because it allowed rapid identification of age-matched controls. Recall bias could have been an issue because participants recalled events up to three months earlier. The small sample size explains the wide confidence intervals.\nConclusions: The findings highlight the importance of timely vaccination of eligible individuals, early diagnosis, timely isolation of cases, strict infection control in healthcare settings, healthcare worker immunity, and catch-up MMR campaigns.",
+   "questions": [
+    {
+     "id": "s3q1",
+     "num": "III-1",
+     "type": "mc",
+     "prompt": "What type of study is this?",
+     "points": 1,
+     "topic": "d",
+     "choices": [
+      "Prospective",
+      "Case control",
+      "Cohort",
+      "Ecological",
+      "Cross-sectional"
+     ],
+     "answer": 1,
+     "answerSource": "key",
+     "explanation": "Measles cases were compared with matched controls who did not have measles, looking back at their exposures: a (retrospective, matched) case-control study.",
+     "figures": [
+      {
+       "src": 2,
+       "page": 3,
+       "box": [
+        0.04,
+        0.625,
+        0.95,
+        0.94
+       ]
+      }
+     ]
+    },
+    {
+     "id": "s3q2",
+     "num": "III-2",
+     "type": "mc",
+     "prompt": "In the introduction, the authors discuss the changing vaccination rate in England. What form of prevention is vaccination?",
+     "points": 1,
+     "topic": "f",
+     "choices": [
+      "Primordial prevention",
+      "Primary prevention",
+      "Secondary prevention",
+      "Tertiary prevention",
+      "Quaternary prevention"
+     ],
+     "answer": 1,
+     "answerSource": "key",
+     "explanation": "Vaccination prevents infection from occurring in healthy people, which is primary prevention."
+    },
+    {
+     "id": "s3q3",
+     "num": "III-3",
+     "type": "free",
+     "prompt": "The American Academy of Pediatrics estimates that the vaccination level required for herd immunity is 92% for measles. What does herd immunity mean, and why does it work? Who is protected in herd immunity - the immunized, the not immunized, both, or neither?",
+     "points": 2,
+     "topic": "f",
+     "rubric": [
+      {
+       "text": "Herd immunity works because immunizing a large enough share of the population breaks the chain of transmission",
+       "pts": 1
+      },
+      {
+       "text": "Both are protected: the immunized directly, and the non-immunized indirectly",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Herd immunity is protection of a whole community when a critical mass of it is immune. Because an infected person rarely meets a susceptible one, the chain of transmission breaks and the disease can't spread. Both the immunized and the non-immunized (such as infants too young to be vaccinated) are protected.",
+     "answerSource": "key",
+     "explanation": "Indirect protection of the unvaccinated is the defining feature of herd immunity."
+    },
+    {
+     "id": "s3q4a",
+     "num": "III-4a",
+     "type": "numeric",
+     "prompt": "Calculate the R0 value for measles based on a 92% herd immunity threshold.",
+     "points": 1,
+     "topic": "e",
+     "value": 12.5,
+     "tol": 0.1,
+     "answerSource": "key",
+     "explanation": "HIT = 1 - 1/R0, so 0.92 = 1 - 1/R0, 1/R0 = 0.08, and R0 = 12.5."
+    },
+    {
+     "id": "s3q4b",
+     "num": "III-4b",
+     "type": "free",
+     "prompt": "What does R0 mean? Interpret the R0 value you calculated.",
+     "points": 2,
+     "topic": "e",
+     "rubric": [
+      {
+       "text": "R0 is the average number of secondary cases produced by one infectious person in a fully susceptible population",
+       "pts": 1
+      },
+      {
+       "text": "An R0 of 12.5 means one measles case would be expected to infect about 12.5 others",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "R0, the basic reproduction number, measures how contagious a disease is: the average number of new cases one infected person causes in a completely susceptible population. Here one person with measles would be expected to infect about 12.5 others, which makes measles extremely contagious.",
+     "answerSource": "key",
+     "explanation": "An R0 above 1 means an infection can spread; measles' very high R0 is why its herd immunity threshold is so high."
+    },
+    {
+     "id": "s3q5",
+     "num": "III-5",
+     "type": "free",
+     "prompt": "Name two advantages and two disadvantages of a case control study.",
+     "points": 4,
+     "topic": "d",
+     "rubric": [
+      {
+       "text": "Advantage 1 (any of: good for rare diseases, can study multiple exposures, good for long latent periods, quick/inexpensive, some temporality)",
+       "pts": 1
+      },
+      {
+       "text": "Advantage 2 (a different one from the list)",
+       "pts": 1
+      },
+      {
+       "text": "Disadvantage 1 (any of: recall bias, selection bias especially in choosing controls, poor for rare exposures, studies only one outcome, can't calculate incidence/risk)",
+       "pts": 1
+      },
+      {
+       "text": "Disadvantage 2 (a different one from the list)",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Advantages: efficient for rare diseases, and can examine many exposures at once (also good for long latency periods, and relatively quick and cheap). Disadvantages: prone to recall bias and to selection bias in choosing controls, and poor for rare exposures (also can't directly measure incidence).",
+     "answerSource": "key",
+     "explanation": "Starting from outcome status makes case-control studies efficient but prone to bias in reporting exposures and choosing controls."
+    },
+    {
+     "id": "s3q6",
+     "num": "III-6",
+     "type": "free",
+     "prompt": "Why was a case control study appropriate here?",
+     "points": 2,
+     "topic": "d",
+     "rubric": [
+      {
+       "text": "Measles is rare / there is no defined population denominator",
+       "pts": 1
+      },
+      {
+       "text": "One disease of interest with many possible exposures to examine",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Measles is rare and there was no defined population (denominator) to follow, and the investigators wanted to examine one disease with many possible exposures, such as healthcare and community settings.",
+     "answerSource": "key",
+     "explanation": "Case-control designs suit rare outcomes and checking many exposures quickly during an outbreak."
+    },
+    {
+     "id": "s3q7",
+     "num": "III-7",
+     "type": "free",
+     "prompt": "What was the case definition for this study?",
+     "points": 4,
+     "topic": "c",
+     "rubric": [
+      {
+       "text": "Place: a person living in Merseyside",
+       "pts": 1
+      },
+      {
+       "text": "Lab: microbiological confirmation of measles (IgM positive oral fluid/blood test or PCR positive)",
+       "pts": 1
+      },
+      {
+       "text": "Time: between 1 January and 14 March 2012",
+       "pts": 1
+      },
+      {
+       "text": "Inclusion criterion: no history of vaccination within six weeks of diagnosis",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "A person living in Merseyside with microbiological confirmation of measles (oral fluid/blood test IgM positive or PCR positive) between 1 January and 14 March 2012, with no history of vaccination within six weeks of diagnosis.",
+     "answerSource": "key",
+     "explanation": "A good case definition specifies person, place, time and clinical/lab criteria. The vaccination rule excludes positive tests caused by a recent vaccine dose."
+    },
+    {
+     "id": "s3q8",
+     "num": "III-8",
+     "type": "free",
+     "prompt": "What two factors were controls matched to cases based on? Name two reasons why each factor may have been chosen.",
+     "points": 4,
+     "topic": "d",
+     "rubric": [
+      {
+       "text": "Age (within one year)",
+       "pts": 1
+      },
+      {
+       "text": "General medical practice",
+       "pts": 1
+      },
+      {
+       "text": "Two reasons for age (e.g. vaccination status depends on age, disease severity, degree/type of exposure), 0.5 each",
+       "pts": 1
+      },
+      {
+       "text": "Two reasons for general practice (e.g. proxy for area of residence/environment, similar socioeconomic status, similar healthcare/screening practices, quick identification of controls), 0.5 each",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Controls were matched on age (within one year) and general medical practice. Age was chosen because vaccination status, exposure settings and susceptibility depend strongly on age. General practice served as a proxy for where people live (similar environment and socioeconomic status, similar healthcare practices) and made controls quick to identify.",
+     "answerSource": "key",
+     "explanation": "Matching on likely confounders makes cases and controls comparable, so differences in exposure are easier to interpret."
+    },
+    {
+     "id": "s3q9",
+     "num": "III-9",
+     "type": "free",
+     "prompt": "There were 42 cases and 42 controls. 22 cases were not vaccinated, and 6 controls were not appropriately vaccinated for their age. Fill out a 2x2 table (rows: Vaccinated, Not Vaccinated; columns: Case, Control).",
+     "points": 4,
+     "topic": "e",
+     "rubric": [
+      {
+       "text": "Vaccinated cases = 20",
+       "pts": 1
+      },
+      {
+       "text": "Vaccinated controls = 36",
+       "pts": 1
+      },
+      {
+       "text": "Not vaccinated cases = 22",
+       "pts": 1
+      },
+      {
+       "text": "Not vaccinated controls = 6",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": " | Case | Control\nVaccinated | 20 | 36\nNot Vaccinated | 22 | 6",
+     "answerSource": "key",
+     "explanation": "Vaccinated cases = 42 - 22 = 20; vaccinated controls = 42 - 6 = 36."
+    },
+    {
+     "id": "s3q10",
+     "num": "III-10",
+     "type": "numeric",
+     "prompt": "Calculate the odds ratio for vaccination (vaccinated vs. not vaccinated).",
+     "points": 2,
+     "topic": "e",
+     "value": 0.15,
+     "tol": 0.01,
+     "answerSource": "key",
+     "explanation": "OR = (20/22)/(36/6) = 0.909/6 = 0.15 (equivalently 20 x 6 / (22 x 36) = 120/792)."
+    },
+    {
+     "id": "s3q11",
+     "num": "III-11",
+     "type": "free",
+     "prompt": "Interpret this odds ratio.",
+     "points": 2,
+     "topic": "e",
+     "rubric": [
+      {
+       "text": "The odds of measles among vaccinated people were about 0.15 times the odds among unvaccinated people",
+       "pts": 1
+      },
+      {
+       "text": "So vaccination was protective (about 85% lower odds)",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "The odds of contracting measles when vaccinated were 0.15 times the odds of contracting measles when unvaccinated, so vaccination was strongly protective.",
+     "answerSource": "key",
+     "explanation": "An OR below 1 indicates a protective exposure."
+    },
+    {
+     "id": "s3q12a",
+     "num": "III-12a",
+     "type": "free",
+     "prompt": "Which three exposures were significantly associated with having contracted measles?",
+     "points": 3,
+     "topic": "c",
+     "rubric": [
+      {
+       "text": "Incomplete/partial vaccination for age",
+       "pts": 1
+      },
+      {
+       "text": "Under age (too young) for routine vaccination",
+       "pts": 1
+      },
+      {
+       "text": "Hospital admission",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Incomplete/partial vaccination for age, being under age for routine vaccination, and hospital admission.",
+     "answerSource": "key",
+     "explanation": "These three stayed significant in the multivariate model (aOR 22.1, 20.4 and 20.2).",
+     "figures": [
+      {
+       "src": 2,
+       "page": 4,
+       "box": [
+        0.04,
+        0.075,
+        0.96,
+        0.46
+       ]
+      }
+     ]
+    },
+    {
+     "id": "s3q12b",
+     "num": "III-12b",
+     "type": "short",
+     "prompt": "What measure of association was used to determine this?",
+     "points": 1,
+     "topic": "d",
+     "accept": [
+      "odds ratio",
+      "adjusted odds ratio",
+      "aOR",
+      "OR",
+      "matched odds ratio",
+      "mOR"
+     ],
+     "answerSource": "key",
+     "explanation": "Case-control studies use the odds ratio; the multivariate model gave adjusted (matched) odds ratios."
+    },
+    {
+     "id": "s3q12c",
+     "num": "III-12c",
+     "type": "free",
+     "prompt": "How did we know that these were statistically significant (what value did they use)?",
+     "points": 1,
+     "topic": "e",
+     "rubric": [
+      {
+       "text": "P-value < 0.05 (or the 95% confidence interval does not include 1)",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Their P-values were below 0.05 (equivalently, their 95% confidence intervals did not include 1.0).",
+     "answerSource": "key",
+     "explanation": "The study set two-sided P < 0.05 as the significance level."
+    },
+    {
+     "id": "s3q13",
+     "num": "III-13",
+     "type": "free",
+     "prompt": "What public health strategies could be implemented to prevent an outbreak like this again? Name three.",
+     "points": 3,
+     "topic": "f",
+     "rubric": [
+      {
+       "text": "Strategy 1 (any reasonable one, e.g. vaccination / catch-up MMR campaigns)",
+       "pts": 1
+      },
+      {
+       "text": "Strategy 2 (e.g. education about vaccination and staying home when sick)",
+       "pts": 1
+      },
+      {
+       "text": "Strategy 3 (e.g. contact tracing and isolation of cases, infection control in hospitals, healthcare worker immunization, less crowding, better surveillance)",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Increase timely MMR vaccination with catch-up campaigns; educate the public about vaccination and staying home when sick; isolate cases early, trace contacts, and strengthen infection control and healthcare worker immunity in hospitals. Better surveillance would also help.",
+     "answerSource": "key",
+     "explanation": "Any reasonable strategy earns credit; the authors stress vaccination, early diagnosis and isolation, and hospital infection control."
+    }
+   ]
+  }
+ ]
+}

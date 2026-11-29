@@ -1,0 +1,2489 @@
+{
+ "id": "utatx25",
+ "title": "UT Austin Invitational 2025",
+ "tournament": "UT Austin Invitational",
+ "year": 2025,
+ "division": "C",
+ "timeLimit": 50,
+ "officialKey": true,
+ "notes": "Answers and point values come from the official key (the test is worth 240 points). The vocabulary word bank has 30 terms, so those are typed answers. The chi-square answers accept both the exact values (0.17, 8.51) and the key's rounded ones (0.18, 8.53). The CDC director question reflects October 2025.",
+ "skipped": [],
+ "sections": [
+  {
+   "title": "Vocabulary",
+   "context": "Match each definition with a word from this word bank (type the word):\nA: Sporadic | B: Endemic | C: Virulence | D: Random Error | E: Primary Case | F: Area Map | G: Environment | H: Systematic Error | I: Placebo Effect | J: Spot Map | K: Iatrogenic | L: Secondary Case | M: Hyperendemic | N: Cluster | O: Herd Immunity | P: Double-Blind | Q: Confounding Error | R: Morbidity | S: Pathogenicity | T: Mortality | U: Fomite | V: Index Case | W: Host | X: Infectivity | Y: Agent | Z: Outbreak | AB: Vector | AC: Epidemic | AD: Nosocomial | AE: Pandemic",
+   "questions": [
+    {
+     "id": "v1",
+     "num": "V-1",
+     "type": "short",
+     "prompt": "A disease that occurs infrequently and irregularly.",
+     "points": 1,
+     "topic": "a",
+     "accept": [
+      "sporadic"
+     ],
+     "answerSource": "key",
+     "explanation": "Sporadic means occurring infrequently and irregularly."
+    },
+    {
+     "id": "v2",
+     "num": "V-2",
+     "type": "short",
+     "prompt": "The constant presence of a disease or infectious agent within a given geographic area or population group; may also refer to the usual prevalence of a given disease within such area or group.",
+     "points": 1,
+     "topic": "a",
+     "accept": [
+      "endemic"
+     ],
+     "answerSource": "key",
+     "explanation": "Endemic is the constant presence, or usual prevalence, of a disease in an area."
+    },
+    {
+     "id": "v3",
+     "num": "V-3",
+     "type": "short",
+     "prompt": "A disease that is constantly present at a high incidence and/or prevalence rate.",
+     "points": 1,
+     "topic": "a",
+     "accept": [
+      "hyperendemic"
+     ],
+     "answerSource": "key",
+     "explanation": "Hyperendemic means persistently present at a high level."
+    },
+    {
+     "id": "v4",
+     "num": "V-4",
+     "type": "short",
+     "prompt": "The occurrence of more cases of disease than expected in a given area or among a specific group of people over a particular period of time.",
+     "points": 1,
+     "topic": "a",
+     "accept": [
+      "epidemic",
+      "outbreak"
+     ],
+     "answerSource": "key",
+     "explanation": "This is CDC's definition of an epidemic. (An outbreak means the same thing but is usually used for a more limited area, so it is accepted too.)"
+    },
+    {
+     "id": "v5",
+     "num": "V-5",
+     "type": "short",
+     "prompt": "An aggregation of cases of a disease or other health-related condition, particularly cancer and birth defects, which are closely grouped in time and place.",
+     "points": 1,
+     "topic": "a",
+     "accept": [
+      "cluster"
+     ],
+     "answerSource": "key",
+     "explanation": "A cluster is a group of cases close together in time and place, whether or not more than expected."
+    },
+    {
+     "id": "v6",
+     "num": "V-6",
+     "type": "short",
+     "prompt": "An epidemic occurring over a very wide area (several countries or continents) and usually affecting a large proportion of the population.",
+     "points": 1,
+     "topic": "a",
+     "accept": [
+      "pandemic"
+     ],
+     "answerSource": "key",
+     "explanation": "A pandemic is an epidemic that spreads across several countries or continents."
+    },
+    {
+     "id": "v7",
+     "num": "V-7",
+     "type": "short",
+     "prompt": "A beneficial health outcome resulting from a person's anticipation that an intervention will help.",
+     "points": 1,
+     "topic": "d",
+     "accept": [
+      "placebo effect",
+      "placebo"
+     ],
+     "answerSource": "key",
+     "explanation": "The placebo effect is improvement caused by the expectation of benefit rather than the treatment itself."
+    },
+    {
+     "id": "v8",
+     "num": "V-8",
+     "type": "short",
+     "prompt": "A type of clinical trial in which neither the participants nor the researcher knows which treatment or intervention participants are receiving until the clinical trial is over.",
+     "points": 1,
+     "topic": "d",
+     "accept": [
+      "double-blind",
+      "double blind",
+      "double-blind trial",
+      "double blinded"
+     ],
+     "answerSource": "key",
+     "explanation": "In a double-blind trial neither participants nor investigators know the assignments, which prevents bias in reporting and assessment."
+    },
+    {
+     "id": "v9",
+     "num": "V-9",
+     "type": "short",
+     "prompt": "An inanimate object that may be contaminated with microorganisms and serves in their transmission.",
+     "points": 1,
+     "topic": "a",
+     "accept": [
+      "fomite",
+      "fomites"
+     ],
+     "answerSource": "key",
+     "explanation": "Fomites are contaminated inanimate objects such as doorknobs or towels."
+    },
+    {
+     "id": "v10",
+     "num": "V-10",
+     "type": "short",
+     "prompt": "Relating to an illness acquired in a hospital.",
+     "points": 1,
+     "topic": "a",
+     "accept": [
+      "nosocomial"
+     ],
+     "answerSource": "key",
+     "explanation": "Nosocomial (hospital-acquired) infections are acquired in a healthcare facility."
+    },
+    {
+     "id": "v11",
+     "num": "V-11",
+     "type": "short",
+     "prompt": "Relating to illness caused by medical examination or treatment.",
+     "points": 1,
+     "topic": "a",
+     "accept": [
+      "iatrogenic"
+     ],
+     "answerSource": "key",
+     "explanation": "Iatrogenic illness is caused by medical examination or treatment."
+    },
+    {
+     "id": "v12",
+     "num": "V-12",
+     "type": "short",
+     "prompt": "A factor, such as a microorganism, chemical substance, or form of radiation, whose presence, excessive presence, or (in deficiency diseases) relative absence is essential for the occurrence of a disease.",
+     "points": 1,
+     "topic": "a",
+     "accept": [
+      "agent"
+     ],
+     "answerSource": "key",
+     "explanation": "The agent is the factor essential for the disease to occur, part of the epidemiologic triad."
+    },
+    {
+     "id": "v13",
+     "num": "V-13",
+     "type": "short",
+     "prompt": "An extrinsic factor (geology, climate, insects, sanitation, health services, etc.) which affects the agent and the opportunity for exposure.",
+     "points": 1,
+     "topic": "a",
+     "accept": [
+      "environment"
+     ],
+     "answerSource": "key",
+     "explanation": "Environment is the triad's extrinsic factor that brings agent and host together."
+    },
+    {
+     "id": "v14",
+     "num": "V-14",
+     "type": "short",
+     "prompt": "A person or other living organism that can be infected by an infectious agent under natural conditions.",
+     "points": 1,
+     "topic": "a",
+     "accept": [
+      "host"
+     ],
+     "answerSource": "key",
+     "explanation": "The host is the person or animal that can be infected."
+    },
+    {
+     "id": "v15",
+     "num": "V-15",
+     "type": "short",
+     "prompt": "The first person who acquires the disease from exposure.",
+     "points": 1,
+     "topic": "c",
+     "accept": [
+      "primary case"
+     ],
+     "answerSource": "key",
+     "explanation": "The primary case is the person who first got the disease and brought it into the population; the index case is the first one noticed by investigators."
+    },
+    {
+     "id": "v16",
+     "num": "V-16",
+     "type": "short",
+     "prompt": "The first case brought to the attention of professionals.",
+     "points": 1,
+     "topic": "c",
+     "accept": [
+      "index case"
+     ],
+     "answerSource": "key",
+     "explanation": "The index case is the first case that comes to the attention of health authorities; it may not be the primary case."
+    },
+    {
+     "id": "v17",
+     "num": "V-17",
+     "type": "short",
+     "prompt": "Occurs when there is a difference between the true value and the observed value.",
+     "points": 1,
+     "topic": "d",
+     "accept": [
+      "systematic error",
+      "bias"
+     ],
+     "answerSource": "key",
+     "explanation": "The key matches this to systematic error (bias), a consistent difference between observed and true values."
+    },
+    {
+     "id": "v18",
+     "num": "V-18",
+     "type": "short",
+     "prompt": "The result of fluctuations around a true value due to sampling variability and can occur with data collection, coding, transfer, or analysis of data.",
+     "points": 1,
+     "topic": "d",
+     "accept": [
+      "random error"
+     ],
+     "answerSource": "key",
+     "explanation": "Random error is chance variation around the true value, reduced by larger samples."
+    },
+    {
+     "id": "v19",
+     "num": "V-19",
+     "type": "short",
+     "prompt": "Occurs when the effects of two risk factors are mixed in the occurrence of the health-related event under study.",
+     "points": 1,
+     "topic": "d",
+     "accept": [
+      "confounding error",
+      "confounding"
+     ],
+     "answerSource": "key",
+     "explanation": "Confounding is the mixing of the effect of the exposure with the effect of another risk factor."
+    },
+    {
+     "id": "v20",
+     "num": "V-20",
+     "type": "short",
+     "prompt": "A map that indicates the location of each case of a rare disease or outbreak by a place that is potentially relevant to the health event being investigated, such as where each case lived or worked.",
+     "points": 1,
+     "topic": "c",
+     "accept": [
+      "spot map"
+     ],
+     "answerSource": "key",
+     "explanation": "A spot map plots each case's location; area maps show rates by region."
+    },
+    {
+     "id": "v21",
+     "num": "V-21",
+     "type": "short",
+     "prompt": "The resistance of a group to invasion and spread of an infectious agent, based on the resistance to infection of a high proportion of individual members of the group.",
+     "points": 1,
+     "topic": "f",
+     "accept": [
+      "herd immunity",
+      "community immunity"
+     ],
+     "answerSource": "key",
+     "explanation": "Herd immunity is group resistance to spread because most members are immune."
+    },
+    {
+     "id": "v22",
+     "num": "V-22",
+     "type": "short",
+     "prompt": "Any departure, subjective or objective, from a state of physiological or psychological well-being.",
+     "points": 1,
+     "topic": "a",
+     "accept": [
+      "morbidity"
+     ],
+     "answerSource": "key",
+     "explanation": "Morbidity is any departure from well-being, i.e. illness."
+    },
+    {
+     "id": "v23",
+     "num": "V-23",
+     "type": "short",
+     "prompt": "The proportion of persons with clinical disease who, after becoming infected, become severely ill or die.",
+     "points": 1,
+     "topic": "a",
+     "accept": [
+      "virulence"
+     ],
+     "answerSource": "key",
+     "explanation": "Virulence is the proportion of clinical cases that become severely ill or die."
+    },
+    {
+     "id": "v24",
+     "num": "V-24",
+     "type": "short",
+     "prompt": "The proportion of persons infected, after exposure to a causative agent, who then develop clinical disease.",
+     "points": 1,
+     "topic": "a",
+     "accept": [
+      "pathogenicity"
+     ],
+     "answerSource": "key",
+     "explanation": "Pathogenicity is the proportion of infected people who develop clinical disease."
+    },
+    {
+     "id": "v25",
+     "num": "V-25",
+     "type": "short",
+     "prompt": "The proportion of persons exposed to a causative agent who become infected by an infectious disease.",
+     "points": 1,
+     "topic": "a",
+     "accept": [
+      "infectivity"
+     ],
+     "answerSource": "key",
+     "explanation": "Infectivity is the proportion of exposed people who become infected."
+    }
+   ]
+  },
+  {
+   "title": "Acronyms",
+   "questions": [
+    {
+     "id": "ac1",
+     "num": "A-1",
+     "type": "short",
+     "prompt": "Write the full form of the acronym: NHANES",
+     "points": 2,
+     "topic": "b",
+     "accept": [
+      "National Health and Nutrition Examination Survey"
+     ],
+     "answerSource": "key",
+     "explanation": "NHANES, run by NCHS, combines interviews and physical exams to assess the health and nutrition of U.S. adults and children."
+    },
+    {
+     "id": "ac2",
+     "num": "A-2",
+     "type": "short",
+     "prompt": "Write the full form of the acronym: CDC",
+     "points": 2,
+     "topic": "a",
+     "accept": [
+      "Centers for Disease Control and Prevention"
+     ],
+     "answerSource": "key",
+     "explanation": "The CDC is the U.S. national public health agency (named Communicable Disease Center when founded in 1946)."
+    },
+    {
+     "id": "ac3",
+     "num": "A-3",
+     "type": "short",
+     "prompt": "Write the full form of the acronym: SHEA",
+     "points": 2,
+     "topic": "a",
+     "accept": [
+      "Society for Healthcare Epidemiology of America"
+     ],
+     "answerSource": "key",
+     "explanation": "SHEA is the professional society for healthcare epidemiology and infection prevention."
+    },
+    {
+     "id": "ac4",
+     "num": "A-4",
+     "type": "short",
+     "prompt": "Write the full form of the acronym: NCHS",
+     "points": 2,
+     "topic": "b",
+     "accept": [
+      "National Center for Health Statistics"
+     ],
+     "answerSource": "key",
+     "explanation": "NCHS, part of CDC, is the main U.S. health statistics agency (vital statistics, NHANES)."
+    }
+   ]
+  },
+  {
+   "title": "Epidemiological History",
+   "questions": [
+    {
+     "id": "h1",
+     "num": "H-1",
+     "type": "mc",
+     "prompt": "Match the pandemic to the years it happened: Russian Flu",
+     "points": 1,
+     "topic": "a",
+     "choices": [
+      "1347-1351",
+      "1817-1923",
+      "1855",
+      "2009",
+      "2014-2016",
+      "2002-2004",
+      "1889-1890"
+     ],
+     "answer": 6,
+     "answerSource": "key",
+     "explanation": "The 'Russian flu' pandemic spread worldwide in 1889-1890."
+    },
+    {
+     "id": "h2",
+     "num": "H-2",
+     "type": "mc",
+     "prompt": "Match the pandemic to the years it happened: Cholera",
+     "points": 1,
+     "topic": "a",
+     "choices": [
+      "1347-1351",
+      "1817-1923",
+      "1855",
+      "2009",
+      "2014-2016",
+      "2002-2004",
+      "1889-1890"
+     ],
+     "answer": 1,
+     "answerSource": "key",
+     "explanation": "The seven cholera pandemics of the 1800s-1900s are spanned in the key by 1817-1923 (the first six pandemics)."
+    },
+    {
+     "id": "h3",
+     "num": "H-3",
+     "type": "mc",
+     "prompt": "Match the pandemic to the years it happened: Ebola",
+     "points": 1,
+     "topic": "a",
+     "choices": [
+      "1347-1351",
+      "1817-1923",
+      "1855",
+      "2009",
+      "2014-2016",
+      "2002-2004",
+      "1889-1890"
+     ],
+     "answer": 4,
+     "answerSource": "key",
+     "explanation": "The West African Ebola epidemic lasted from 2014 to 2016."
+    },
+    {
+     "id": "h4",
+     "num": "H-4",
+     "type": "mc",
+     "prompt": "Match the pandemic to the years it happened: SARS",
+     "points": 1,
+     "topic": "a",
+     "choices": [
+      "1347-1351",
+      "1817-1923",
+      "1855",
+      "2009",
+      "2014-2016",
+      "2002-2004",
+      "1889-1890"
+     ],
+     "answer": 5,
+     "answerSource": "key",
+     "explanation": "SARS emerged in southern China in late 2002 and was contained by 2004."
+    },
+    {
+     "id": "h5",
+     "num": "H-5",
+     "type": "mc",
+     "prompt": "Match the pandemic to the years it happened: Bubonic Plague",
+     "points": 1,
+     "topic": "a",
+     "choices": [
+      "1347-1351",
+      "1817-1923",
+      "1855",
+      "2009",
+      "2014-2016",
+      "2002-2004",
+      "1889-1890"
+     ],
+     "answer": 0,
+     "answerSource": "key",
+     "explanation": "The Black Death swept Europe in 1347-1351."
+    },
+    {
+     "id": "h6",
+     "num": "H-6",
+     "type": "mc",
+     "prompt": "Match the pandemic to the years it happened: Swine Flu",
+     "points": 1,
+     "topic": "a",
+     "choices": [
+      "1347-1351",
+      "1817-1923",
+      "1855",
+      "2009",
+      "2014-2016",
+      "2002-2004",
+      "1889-1890"
+     ],
+     "answer": 3,
+     "answerSource": "key",
+     "explanation": "The H1N1 'swine flu' pandemic began in 2009."
+    },
+    {
+     "id": "h7",
+     "num": "H-7",
+     "type": "mc",
+     "prompt": "Match the pandemic to the years it happened: The Third Plague",
+     "points": 1,
+     "topic": "a",
+     "choices": [
+      "1347-1351",
+      "1817-1923",
+      "1855",
+      "2009",
+      "2014-2016",
+      "2002-2004",
+      "1889-1890"
+     ],
+     "answer": 2,
+     "answerSource": "key",
+     "explanation": "The third plague pandemic began in Yunnan, China, in 1855 and later spread worldwide."
+    },
+    {
+     "id": "h8",
+     "num": "H-8",
+     "type": "mc",
+     "prompt": "Who is the current director of the CDC? (as of the October 2025 tournament)",
+     "points": 1,
+     "topic": "a",
+     "choices": [
+      "Rochelle P. Walensky",
+      "Jim O'Neil",
+      "Susan Monarez",
+      "Robert R. Redfield"
+     ],
+     "answer": 1,
+     "answerSource": "key",
+     "explanation": "After Susan Monarez was removed in August 2025, Deputy HHS Secretary Jim O'Neil became acting CDC director, which he was at the time of the tournament. This answer can change, so check the current director."
+    },
+    {
+     "id": "h9",
+     "num": "H-9",
+     "type": "mc",
+     "prompt": "Who was the first person to publicly and successfully demonstrate the use of ether anesthesia for surgery?",
+     "points": 1,
+     "topic": "a",
+     "choices": [
+      "Kiyoshi Shiga",
+      "Anton van Leeuwenhoek",
+      "John Graunt",
+      "William T. G. Morton"
+     ],
+     "answer": 3,
+     "answerSource": "key",
+     "explanation": "Dentist William T. G. Morton demonstrated ether anesthesia publicly at Massachusetts General Hospital in 1846."
+    },
+    {
+     "id": "h10",
+     "num": "H-10",
+     "type": "mc",
+     "prompt": "Who is the father of epidemiology?",
+     "points": 1,
+     "topic": "a",
+     "choices": [
+      "John Graunt",
+      "John Dalton",
+      "John Snow",
+      "John Gordon"
+     ],
+     "answer": 2,
+     "answerSource": "key",
+     "explanation": "John Snow, for his 1854 cholera investigations, is usually called the father of modern epidemiology."
+    },
+    {
+     "id": "h11",
+     "num": "H-11",
+     "type": "mc",
+     "prompt": "Which of the following was the first antibiotic created in 1928?",
+     "points": 1,
+     "topic": "a",
+     "choices": [
+      "Amoxicillin",
+      "Oxacillin",
+      "Ampicillin",
+      "Penicillin"
+     ],
+     "answer": 3,
+     "answerSource": "key",
+     "explanation": "Alexander Fleming discovered penicillin in 1928."
+    },
+    {
+     "id": "h12",
+     "num": "H-12",
+     "type": "mc",
+     "prompt": "Who is considered the father of surveillance for his work in the collection and analysis of Britain's mortality data?",
+     "points": 1,
+     "topic": "b",
+     "choices": [
+      "Louis Pasteur",
+      "John Graunt",
+      "William Farr",
+      "Joseph Goldberger"
+     ],
+     "answer": 2,
+     "answerSource": "key",
+     "explanation": "William Farr built Britain's system for collecting, analyzing and reporting vital statistics, earning him the title father of modern surveillance. (John Graunt first analyzed the Bills of Mortality in the 1600s.)"
+    },
+    {
+     "id": "h13",
+     "num": "H-13",
+     "type": "mc",
+     "prompt": "The first formal, large-scale human experiment was a trial for which vaccine?",
+     "points": 1,
+     "topic": "a",
+     "choices": [
+      "Polio",
+      "Smallpox",
+      "Rabies",
+      "Typhoid"
+     ],
+     "answer": 0,
+     "answerSource": "key",
+     "explanation": "The 1954 Francis Field Trial of Salk's polio vaccine enrolled about 1.8 million children, the first large-scale formal human experiment."
+    },
+    {
+     "id": "h14",
+     "num": "H-14",
+     "type": "mc",
+     "prompt": "Which of the following diseases was the CDC established to combat the spread of?",
+     "points": 1,
+     "topic": "a",
+     "choices": [
+      "Tuberculosis",
+      "Malaria",
+      "Polio",
+      "Salmonella"
+     ],
+     "answer": 1,
+     "answerSource": "key",
+     "explanation": "The CDC began in 1946 in Atlanta as the Communicable Disease Center, growing out of the wartime Malaria Control in War Areas program."
+    }
+   ]
+  },
+  {
+   "title": "Koch's Postulates",
+   "questions": [
+    {
+     "id": "k1",
+     "num": "K-1",
+     "type": "free",
+     "prompt": "Explain the significance of the postulate \"The cultured microorganism should cause disease when introduced into a healthy organism\" in 1-2 sentences.",
+     "points": 3,
+     "topic": "d",
+     "rubric": [
+      {
+       "text": "It shows the microorganism actually causes the disease (not just associated with it)",
+       "pts": 2
+      },
+      {
+       "text": "It confirms the organism is a pathogen able to infect and harm a healthy host",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "It proves that the specific microorganism is responsible for the disease, confirming it as a pathogen that can infect and cause harm in a healthy host, not just something found alongside the disease.",
+     "answerSource": "key",
+     "explanation": "Causing disease in a healthy host is the experimental step that moves from association to causation."
+    },
+    {
+     "id": "k2",
+     "num": "K-2",
+     "type": "free",
+     "prompt": "A team of researchers is investigating the outbreak of a respiratory illness in a town. They find an unknown bacterium present in the individuals who have the disease, but do not find it in healthy individuals in the town. However, the scientists are unable to grow this bacterium in the lab. Write the complete postulate that is not being satisfied in this investigation.",
+     "points": 3.0,
+     "topic": "d",
+     "rubric": [
+      {
+       "text": "The microorganism must be isolated from a diseased organism",
+       "pts": 1.5
+      },
+      {
+       "text": "...and grown in pure culture",
+       "pts": 1.5
+      }
+     ],
+     "modelAnswer": "The microorganism must be isolated from a diseased organism and grown in pure culture.",
+     "answerSource": "key",
+     "explanation": "This is Koch's second postulate. The first (found in all diseased, not in healthy individuals) is satisfied."
+    },
+    {
+     "id": "k3",
+     "num": "K-3",
+     "type": "free",
+     "prompt": "An epidemiologist is studying Salmonella, related to an outbreak at a new restaurant in town. They were able to isolate the Salmonella from the food that was eaten by a majority of the diseased individuals. Write 2-3 sentences on the next steps the epidemiologist should take to fulfill the remaining postulates.",
+     "points": 3.0,
+     "topic": "d",
+     "rubric": [
+      {
+       "text": "Introduce the isolated (cultured) Salmonella into a healthy host and show it causes the disease (third postulate)",
+       "pts": 1.5
+      },
+      {
+       "text": "Re-isolate the Salmonella from the newly infected host and confirm it is identical to the original (fourth postulate)",
+       "pts": 1.5
+      }
+     ],
+     "modelAnswer": "The epidemiologist should introduce the isolated, cultured Salmonella into a healthy host and confirm it causes the same disease. Then they should re-isolate the Salmonella from that new host and confirm it is the same as the original organism.",
+     "answerSource": "key",
+     "explanation": "These are Koch's third and fourth postulates."
+    }
+   ]
+  },
+  {
+   "title": "Surveillance",
+   "questions": [
+    {
+     "id": "sv1",
+     "num": "S-1",
+     "type": "free",
+     "prompt": "Write the steps in order in the Public Health Surveillance Process.",
+     "points": 2,
+     "topic": "b",
+     "rubric": [
+      {
+       "text": "Data collection, data analysis, data interpretation (in order)",
+       "pts": 1
+      },
+      {
+       "text": "Data dissemination, link to action (in order)",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "1. Data collection 2. Data analysis 3. Data interpretation 4. Data dissemination 5. Link to action",
+     "answerSource": "key",
+     "explanation": "Surveillance only matters when its data lead to action."
+    },
+    {
+     "id": "sv2",
+     "num": "S-2",
+     "type": "free",
+     "prompt": "In 1-2 sentences, describe the purpose of Surveillance.",
+     "points": 2,
+     "topic": "b",
+     "rubric": [
+      {
+       "text": "Provides and interprets health data",
+       "pts": 1
+      },
+      {
+       "text": "...to guide prevention and control of disease",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Public health surveillance provides and interprets data to guide the prevention and control of disease.",
+     "answerSource": "key",
+     "explanation": "Surveillance is information for action."
+    },
+    {
+     "id": "sv3",
+     "num": "S-3",
+     "type": "short",
+     "prompt": "Identify the type of surveillance being described: Following a hazardous chemical spill, workers in the affected area were monitored for 72 hours for any symptoms of chemical exposure.",
+     "points": 2,
+     "topic": "b",
+     "accept": [
+      "medical surveillance",
+      "medical"
+     ],
+     "answerSource": "key",
+     "explanation": "Monitoring potentially exposed people for symptoms, without restricting their movement, is medical surveillance."
+    },
+    {
+     "id": "sv4",
+     "num": "S-4",
+     "type": "short",
+     "prompt": "Identify the type of surveillance being described: A hospital's laboratory automatically forwards all positive test results for COVID-19 to the state health agency. This is part of the state's routine reporting requirements.",
+     "points": 2,
+     "topic": "b",
+     "accept": [
+      "passive surveillance",
+      "passive"
+     ],
+     "answerSource": "key",
+     "explanation": "Routine reports sent in by providers or labs, without the health department asking, are passive surveillance."
+    },
+    {
+     "id": "sv5",
+     "num": "S-5",
+     "type": "short",
+     "prompt": "Identify the type of surveillance being described: After identifying a case of a new, highly contagious flu strain, health department officials call all hospitals and clinics daily for one week to ask specifically about patients with similar symptoms.",
+     "points": 2,
+     "topic": "b",
+     "accept": [
+      "active surveillance",
+      "active"
+     ],
+     "answerSource": "key",
+     "explanation": "When the health department reaches out to providers to look for cases, it is active surveillance."
+    },
+    {
+     "id": "sv6",
+     "num": "S-6",
+     "type": "short",
+     "prompt": "Identify the type of surveillance being described: A public health official receives an alert when a hospital's emergency room reports a spike in the number of patients reporting respiratory symptoms, a pattern that doesn't align with the usual seasonal flu trends.",
+     "points": 2,
+     "topic": "b",
+     "accept": [
+      "syndromic surveillance",
+      "syndromic"
+     ],
+     "answerSource": "key",
+     "explanation": "Tracking symptom patterns (such as ER chief complaints) before diagnoses are confirmed is syndromic surveillance."
+    },
+    {
+     "id": "sv7",
+     "num": "S-7",
+     "type": "short",
+     "prompt": "Identify the type of surveillance being described: A person who was in contact with a confirmed case of a communicable disease checks their temperature daily and reports any symptoms to a nurse for two weeks.",
+     "points": 2,
+     "topic": "b",
+     "accept": [
+      "medical surveillance",
+      "medical"
+     ],
+     "answerSource": "key",
+     "explanation": "Watching an exposed contact for early symptoms, without restricting movement, is medical surveillance."
+    },
+    {
+     "id": "sv8",
+     "num": "S-8",
+     "type": "short",
+     "prompt": "Identify the type of surveillance being described: A group of large hospitals has been chosen by health officials to conduct annual surveys to analyze the prevalence of a disease in their areas. These hospitals provide data that is used for public health policies, even though they only represent a fraction of hospitals in their state.",
+     "points": 2,
+     "topic": "b",
+     "accept": [
+      "sentinel surveillance",
+      "sentinel"
+     ],
+     "answerSource": "key",
+     "explanation": "A selected subset of reporting sites that provides high-quality data is sentinel surveillance."
+    },
+    {
+     "id": "sv9",
+     "num": "S-9",
+     "type": "short",
+     "prompt": "Identify the type of surveillance being described: A system that monitors pharmacy sales reports an unusual increase in the purchase of over-the-counter cough and cold medication, prompting an investigation into a potential outbreak.",
+     "points": 2,
+     "topic": "b",
+     "accept": [
+      "syndromic surveillance",
+      "syndromic"
+     ],
+     "answerSource": "key",
+     "explanation": "Using indirect indicators like over-the-counter drug sales to spot outbreaks early is syndromic surveillance."
+    }
+   ]
+  },
+  {
+   "title": "Natural History of Disease",
+   "context": "The key requires exact CDC terms for this section.",
+   "questions": [
+    {
+     "id": "nhA",
+     "num": "N-A",
+     "type": "short",
+     "prompt": "Fill in the missing part of the natural history of disease timeline: box A",
+     "points": 1,
+     "topic": "a",
+     "accept": [
+      "Stage of Susceptibility",
+      "susceptibility",
+      "susceptible stage"
+     ],
+     "answerSource": "key",
+     "explanation": "Before exposure, a person is in the stage of susceptibility.",
+     "figures": [
+      {
+       "page": 6,
+       "imgs": [
+        "p6i1"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "nhB",
+     "num": "N-B",
+     "type": "short",
+     "prompt": "Fill in the missing part of the natural history of disease timeline: box B",
+     "points": 1,
+     "topic": "a",
+     "accept": [
+      "Pathologic Changes",
+      "pathologic change",
+      "pathological changes"
+     ],
+     "answerSource": "key",
+     "explanation": "During subclinical disease, pathologic changes begin after exposure, before symptoms appear.",
+     "figures": [
+      {
+       "page": 6,
+       "imgs": [
+        "p6i1"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "nhC",
+     "num": "N-C",
+     "type": "short",
+     "prompt": "Fill in the missing part of the natural history of disease timeline: box C",
+     "points": 1,
+     "topic": "a",
+     "accept": [
+      "Usual Time of Diagnosis",
+      "time of diagnosis",
+      "diagnosis"
+     ],
+     "answerSource": "key",
+     "explanation": "Shortly after symptom onset, during clinical disease, is the usual time of diagnosis.",
+     "figures": [
+      {
+       "page": 6,
+       "imgs": [
+        "p6i1"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "nhD",
+     "num": "N-D",
+     "type": "short",
+     "prompt": "Fill in the missing part of the natural history of disease timeline: box D",
+     "points": 1,
+     "topic": "a",
+     "accept": [
+      "Stage of Recovery, Disability, or Death",
+      "recovery, disability, or death",
+      "stage of recovery disability or death",
+      "recovery disability death"
+     ],
+     "answerSource": "key",
+     "explanation": "The final stage is recovery, disability or death.",
+     "figures": [
+      {
+       "page": 6,
+       "imgs": [
+        "p6i1"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Hill's Criteria",
+   "questions": [
+    {
+     "id": "hc1",
+     "num": "HC-1",
+     "type": "mc",
+     "prompt": "Which of Hill's criteria does this describe? The association is replicated in different settings and using different methods.",
+     "points": 2,
+     "topic": "d",
+     "choices": [
+      "Strength",
+      "Coherence",
+      "Analogy",
+      "Consistency",
+      "Specificity",
+      "Plausibility",
+      "Experiment",
+      "Biological Gradient",
+      "Temporality"
+     ],
+     "answer": 3,
+     "answerSource": "key",
+     "explanation": "Consistency: the same association is found by different studies, places and methods."
+    },
+    {
+     "id": "hc2",
+     "num": "HC-2",
+     "type": "mc",
+     "prompt": "Which of Hill's criteria does this describe? The cause and effect have a 1:1 relationship.",
+     "points": 2,
+     "topic": "d",
+     "choices": [
+      "Strength",
+      "Coherence",
+      "Analogy",
+      "Consistency",
+      "Specificity",
+      "Plausibility",
+      "Experiment",
+      "Biological Gradient",
+      "Temporality"
+     ],
+     "answer": 4,
+     "answerSource": "key",
+     "explanation": "Specificity: one cause leads to one effect."
+    },
+    {
+     "id": "hc3",
+     "num": "HC-3",
+     "type": "mc",
+     "prompt": "Which of Hill's criteria does this describe? An increasing amount of exposure to the agent increases disease risk.",
+     "points": 2,
+     "topic": "d",
+     "choices": [
+      "Strength",
+      "Coherence",
+      "Analogy",
+      "Consistency",
+      "Specificity",
+      "Plausibility",
+      "Experiment",
+      "Biological Gradient",
+      "Temporality"
+     ],
+     "answer": 7,
+     "answerSource": "key",
+     "explanation": "Biological gradient (dose-response): more exposure, more risk."
+    },
+    {
+     "id": "hc4",
+     "num": "HC-4",
+     "type": "mc",
+     "prompt": "Which of Hill's criteria does this describe? Exposure always precedes effect.",
+     "points": 2,
+     "topic": "d",
+     "choices": [
+      "Strength",
+      "Coherence",
+      "Analogy",
+      "Consistency",
+      "Specificity",
+      "Plausibility",
+      "Experiment",
+      "Biological Gradient",
+      "Temporality"
+     ],
+     "answer": 8,
+     "answerSource": "key",
+     "explanation": "Temporality: the cause must come before the effect; it is the only essential criterion."
+    },
+    {
+     "id": "hc5",
+     "num": "HC-5",
+     "type": "mc",
+     "prompt": "Which of Hill's criteria does this describe? Similar relationships have been observed in other contexts.",
+     "points": 2,
+     "topic": "d",
+     "choices": [
+      "Strength",
+      "Coherence",
+      "Analogy",
+      "Consistency",
+      "Specificity",
+      "Plausibility",
+      "Experiment",
+      "Biological Gradient",
+      "Temporality"
+     ],
+     "answer": 2,
+     "answerSource": "key",
+     "explanation": "Analogy: similar causes have produced similar effects elsewhere."
+    },
+    {
+     "id": "hc6",
+     "num": "HC-6",
+     "type": "mc",
+     "prompt": "Which of Hill's criteria does this describe? The relationship is consistent with biological principles.",
+     "points": 2,
+     "topic": "d",
+     "choices": [
+      "Strength",
+      "Coherence",
+      "Analogy",
+      "Consistency",
+      "Specificity",
+      "Plausibility",
+      "Experiment",
+      "Biological Gradient",
+      "Temporality"
+     ],
+     "answer": 5,
+     "answerSource": "key",
+     "explanation": "Plausibility: a biologically sensible mechanism exists."
+    },
+    {
+     "id": "hc7",
+     "num": "HC-7",
+     "type": "mc",
+     "prompt": "Which of Hill's criteria does this describe? The condition can be prevented or induced by controlling conditions.",
+     "points": 2,
+     "topic": "d",
+     "choices": [
+      "Strength",
+      "Coherence",
+      "Analogy",
+      "Consistency",
+      "Specificity",
+      "Plausibility",
+      "Experiment",
+      "Biological Gradient",
+      "Temporality"
+     ],
+     "answer": 6,
+     "answerSource": "key",
+     "explanation": "Experiment: changing the exposure changes the outcome."
+    },
+    {
+     "id": "hc8",
+     "num": "HC-8",
+     "type": "mc",
+     "prompt": "Which of Hill's criteria does this describe? The relationship is compatible with current theory and practice.",
+     "points": 2,
+     "topic": "d",
+     "choices": [
+      "Strength",
+      "Coherence",
+      "Analogy",
+      "Consistency",
+      "Specificity",
+      "Plausibility",
+      "Experiment",
+      "Biological Gradient",
+      "Temporality"
+     ],
+     "answer": 1,
+     "answerSource": "key",
+     "explanation": "Coherence: the association fits existing knowledge of the disease."
+    },
+    {
+     "id": "hc9",
+     "num": "HC-9",
+     "type": "mc",
+     "prompt": "Which of Hill's criteria does this describe? There is high correlation between variables.",
+     "points": 2,
+     "topic": "d",
+     "choices": [
+      "Strength",
+      "Coherence",
+      "Analogy",
+      "Consistency",
+      "Specificity",
+      "Plausibility",
+      "Experiment",
+      "Biological Gradient",
+      "Temporality"
+     ],
+     "answer": 0,
+     "answerSource": "key",
+     "explanation": "Strength: a large association (high relative risk or correlation) is less likely to be due to bias."
+    },
+    {
+     "id": "hc10",
+     "num": "HC-10",
+     "type": "mc",
+     "prompt": "Which aspect of Hill's criteria does this scenario describe? People who smoke cigarettes more often are significantly more likely to develop cancer.",
+     "points": 2,
+     "topic": "d",
+     "choices": [
+      "Strength",
+      "Coherence",
+      "Analogy",
+      "Consistency",
+      "Specificity",
+      "Plausibility",
+      "Experiment",
+      "Biological Gradient",
+      "Temporality"
+     ],
+     "answer": 0,
+     "answerSource": "key",
+     "explanation": "The key calls this strength of association (smokers are much more likely to get cancer). Because it says 'more often', it could also be read as dose-response, but the key uses H only for the next scenario."
+    },
+    {
+     "id": "hc11",
+     "num": "HC-11",
+     "type": "mc",
+     "prompt": "Which aspect of Hill's criteria does this scenario describe? The death rate from lung cancer rises linearly with the number of cigarettes smoked daily.",
+     "points": 2,
+     "topic": "d",
+     "choices": [
+      "Strength",
+      "Coherence",
+      "Analogy",
+      "Consistency",
+      "Specificity",
+      "Plausibility",
+      "Experiment",
+      "Biological Gradient",
+      "Temporality"
+     ],
+     "answer": 7,
+     "answerSource": "key",
+     "explanation": "Risk rising with dose is a biological gradient."
+    },
+    {
+     "id": "hc12",
+     "num": "HC-12",
+     "type": "mc",
+     "prompt": "Which aspect of Hill's criteria does this scenario describe? A retrospective and prospective study on smoking produce similar results.",
+     "points": 2,
+     "topic": "d",
+     "choices": [
+      "Strength",
+      "Coherence",
+      "Analogy",
+      "Consistency",
+      "Specificity",
+      "Plausibility",
+      "Experiment",
+      "Biological Gradient",
+      "Temporality"
+     ],
+     "answer": 3,
+     "answerSource": "key",
+     "explanation": "Different study designs giving the same result is consistency."
+    },
+    {
+     "id": "hc13",
+     "num": "HC-13",
+     "type": "mc",
+     "prompt": "Which aspect of Hill's criteria does this scenario describe? Mesothelioma is almost exclusively caused by asbestos exposure, and rarely by any other factor.",
+     "points": 2,
+     "topic": "d",
+     "choices": [
+      "Strength",
+      "Coherence",
+      "Analogy",
+      "Consistency",
+      "Specificity",
+      "Plausibility",
+      "Experiment",
+      "Biological Gradient",
+      "Temporality"
+     ],
+     "answer": 4,
+     "answerSource": "key",
+     "explanation": "One cause linked to one disease is specificity."
+    },
+    {
+     "id": "hc14",
+     "num": "HC-14",
+     "type": "mc",
+     "prompt": "Which aspect of Hill's criteria does this scenario describe? Lung cancer develops later in life for someone who smoked for years as a teenager.",
+     "points": 2,
+     "topic": "d",
+     "choices": [
+      "Strength",
+      "Coherence",
+      "Analogy",
+      "Consistency",
+      "Specificity",
+      "Plausibility",
+      "Experiment",
+      "Biological Gradient",
+      "Temporality"
+     ],
+     "answer": 8,
+     "answerSource": "key",
+     "explanation": "Exposure (teen smoking) comes before the disease: temporality."
+    },
+    {
+     "id": "hc15",
+     "num": "HC-15",
+     "type": "mc",
+     "prompt": "Which aspect of Hill's criteria does this scenario describe? Carcinogens in tobacco smoke can damage DNA, causing mutations that may lead to cancer.",
+     "points": 2,
+     "topic": "d",
+     "choices": [
+      "Strength",
+      "Coherence",
+      "Analogy",
+      "Consistency",
+      "Specificity",
+      "Plausibility",
+      "Experiment",
+      "Biological Gradient",
+      "Temporality"
+     ],
+     "answer": 5,
+     "answerSource": "key",
+     "explanation": "A known biological mechanism makes the link plausible."
+    }
+   ]
+  },
+  {
+   "title": "Bias",
+   "questions": [
+    {
+     "id": "b1",
+     "num": "B-1",
+     "type": "short",
+     "prompt": "Name the specific type of bias described: In a 10-year weight loss trial, participants who fail to lose weight are more likely to drop out.",
+     "points": 2,
+     "topic": "d",
+     "accept": [
+      "attrition bias",
+      "loss to follow-up bias",
+      "loss to follow-up",
+      "attrition",
+      "withdrawal bias"
+     ],
+     "answerSource": "key",
+     "explanation": "When dropouts differ systematically from those who stay, it is attrition (loss-to-follow-up) bias."
+    },
+    {
+     "id": "b2",
+     "num": "B-2",
+     "type": "short",
+     "prompt": "Name the specific type of bias described: A study comparing factory workers to the general population finds workers have lower overall mortality, partly because only relatively healthy people can maintain employment.",
+     "points": 2,
+     "topic": "d",
+     "accept": [
+      "healthy worker effect",
+      "healthy worker bias"
+     ],
+     "answerSource": "key",
+     "explanation": "Employed people are healthier than the general population, which includes the sick and disabled: the healthy worker effect."
+    },
+    {
+     "id": "b3",
+     "num": "B-3",
+     "type": "short",
+     "prompt": "Name the specific type of bias described: A treatment appears more effective overall, but when results are broken down by age group, the treatment is less effective in both younger and older patients.",
+     "points": 2,
+     "topic": "d",
+     "accept": [
+      "Simpson's paradox",
+      "Simpsons paradox"
+     ],
+     "answerSource": "key",
+     "explanation": "A trend that reverses when data are split into subgroups is Simpson's paradox, caused by confounding from unequal group sizes."
+    },
+    {
+     "id": "b4",
+     "num": "B-4",
+     "type": "short",
+     "prompt": "Name the specific type of bias described: Parents of children with leukemia are more likely to remember pesticide exposure in the home than parents of healthy children.",
+     "points": 2,
+     "topic": "d",
+     "accept": [
+      "recall bias"
+     ],
+     "answerSource": "key",
+     "explanation": "Cases (or their parents) search their memories harder than controls do: recall bias."
+    },
+    {
+     "id": "b5",
+     "num": "B-5",
+     "type": "short",
+     "prompt": "Name the specific type of bias described: When asked about alcohol consumption in a survey, college students underreport drinking because they want to appear more responsible.",
+     "points": 2,
+     "topic": "d",
+     "accept": [
+      "social desirability bias",
+      "social desirability",
+      "reporting bias"
+     ],
+     "answerSource": "key",
+     "explanation": "Answering in the way that seems socially acceptable is social desirability (reporting) bias."
+    },
+    {
+     "id": "b6",
+     "num": "B-6",
+     "type": "short",
+     "prompt": "Name the specific type of bias described: A study finds an association between coffee drinking and heart disease, but the true risk factor is smoking, which is more common among coffee drinkers.",
+     "points": 2,
+     "topic": "d",
+     "accept": [
+      "confounding",
+      "confounding bias",
+      "confounder"
+     ],
+     "answerSource": "key",
+     "explanation": "Smoking is linked to both coffee drinking and heart disease, so it confounds the association."
+    },
+    {
+     "id": "b7",
+     "num": "B-7",
+     "type": "short",
+     "prompt": "Name the specific type of bias described: A cancer screening test appears to improve survival time, but patients only seem to live longer because their disease is diagnosed earlier, not because they actually survive longer.",
+     "points": 2,
+     "topic": "d",
+     "accept": [
+      "lead time bias",
+      "lead-time bias",
+      "lead time"
+     ],
+     "answerSource": "key",
+     "explanation": "Earlier diagnosis adds 'survival time' without delaying death: lead-time bias."
+    },
+    {
+     "id": "b8",
+     "num": "B-8",
+     "type": "short",
+     "prompt": "Name the specific type of bias described: A cancer screening program detects more slow-growing tumors than fast-growing ones, making it seem as if screened patients have better outcomes, even if screening does not improve mortality.",
+     "points": 2,
+     "topic": "d",
+     "accept": [
+      "length time bias",
+      "length-time bias",
+      "length bias"
+     ],
+     "answerSource": "key",
+     "explanation": "Screening catches more slow, less deadly tumors, which makes outcomes look better: length-time bias."
+    },
+    {
+     "id": "b9",
+     "num": "B-9",
+     "type": "short",
+     "prompt": "Name the specific type of bias described: Researchers conduct a study on exercise habits and heart disease but recruit participants only from a local fitness club.",
+     "points": 2,
+     "topic": "d",
+     "accept": [
+      "selection bias",
+      "sampling bias",
+      "volunteer bias"
+     ],
+     "answerSource": "key",
+     "explanation": "A non-representative study population (fitness club members) creates selection bias."
+    }
+   ]
+  },
+  {
+   "title": "Epidemic Patterns",
+   "questions": [
+    {
+     "id": "ep1",
+     "num": "E-1",
+     "type": "short",
+     "prompt": "Name the specific epidemic pattern described: A group of persons are all exposed to an infectious agent or a toxin from the same source.",
+     "points": 2,
+     "topic": "c",
+     "accept": [
+      "common source",
+      "common-source outbreak",
+      "common source epidemic"
+     ],
+     "answerSource": "key",
+     "explanation": "Exposure of a group to the same source defines a common-source outbreak."
+    },
+    {
+     "id": "ep2",
+     "num": "E-2",
+     "type": "short",
+     "prompt": "Name the specific epidemic pattern described: A group is exposed over a relatively brief period and becomes ill within one incubation period.",
+     "points": 2,
+     "topic": "c",
+     "accept": [
+      "point source",
+      "point common source",
+      "point-source outbreak"
+     ],
+     "answerSource": "key",
+     "explanation": "Brief exposure with all cases within one incubation period is a point-source outbreak."
+    },
+    {
+     "id": "ep3",
+     "num": "E-3",
+     "type": "short",
+     "prompt": "Name the specific epidemic pattern described: Patients are exposed to an infectious agent over a period of time, resulting in a flat and wide epi-curve.",
+     "points": 2,
+     "topic": "c",
+     "accept": [
+      "continuous common source",
+      "continuous",
+      "continuous source"
+     ],
+     "answerSource": "key",
+     "explanation": "Prolonged exposure to the source gives a plateau-shaped curve: continuous common source."
+    },
+    {
+     "id": "ep4",
+     "num": "E-4",
+     "type": "short",
+     "prompt": "Name the specific epidemic pattern described: Transmission between patients occurs, resulting in more than one incubation period with multiple peaks on an epi-curve.",
+     "points": 2,
+     "topic": "c",
+     "accept": [
+      "propagated",
+      "propagated outbreak",
+      "progressive source",
+      "person-to-person"
+     ],
+     "answerSource": "key",
+     "explanation": "Person-to-person spread gives successive peaks one incubation period apart: a propagated outbreak."
+    },
+    {
+     "id": "ep5",
+     "num": "E-5",
+     "type": "short",
+     "prompt": "Name the specific epidemic pattern described: The level of exposure to an agent naturally fluctuates, resulting in multiple, irregular waves in cases on an epi-curve.",
+     "points": 2,
+     "topic": "c",
+     "accept": [
+      "intermittent common source",
+      "intermittent",
+      "intermittent source"
+     ],
+     "answerSource": "key",
+     "explanation": "Exposure that starts and stops gives irregular peaks: intermittent common source."
+    },
+    {
+     "id": "ep6",
+     "num": "E-6",
+     "type": "short",
+     "prompt": "Name the specific epidemic pattern described: A pattern that has characteristics of both common-source and propagated epidemics.",
+     "points": 2,
+     "topic": "c",
+     "accept": [
+      "mixed",
+      "mixed epidemic",
+      "mixed outbreak"
+     ],
+     "answerSource": "key",
+     "explanation": "A common-source outbreak followed by person-to-person spread is a mixed epidemic."
+    },
+    {
+     "id": "ep7",
+     "num": "E-7",
+     "type": "short",
+     "prompt": "Name the epidemic pattern shown in this epi-curve.",
+     "points": 2,
+     "topic": "c",
+     "accept": [
+      "continuous common source",
+      "continuous",
+      "continuous source"
+     ],
+     "answerSource": "key",
+     "explanation": "Cases keep coming over several weeks after the water main breaks and stop only after the boil water order and chlorination, typical of a continuous common source (contaminated water).",
+     "figures": [
+      {
+       "page": 9,
+       "imgs": [
+        "p9i1"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "ep8",
+     "num": "E-8",
+     "type": "short",
+     "prompt": "Name the epidemic pattern shown in this epi-curve.",
+     "points": 2,
+     "topic": "c",
+     "accept": [
+      "point common source",
+      "point source",
+      "point-source with secondary cases"
+     ],
+     "answerSource": "key",
+     "explanation": "A tight single peak after a presumed index (food handler) case shows a point source, with a few later secondary cases.",
+     "figures": [
+      {
+       "page": 9,
+       "imgs": [
+        "p9i2"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "ep9",
+     "num": "E-9",
+     "type": "short",
+     "prompt": "Name the epidemic pattern shown in this epi-curve.",
+     "points": 2,
+     "topic": "c",
+     "accept": [
+      "propagated",
+      "propagated outbreak",
+      "progressive source",
+      "person-to-person"
+     ],
+     "answerSource": "key",
+     "explanation": "Successive, increasingly large waves over several months indicate person-to-person (propagated) spread; this is CDC's measles example.",
+     "figures": [
+      {
+       "page": 9,
+       "imgs": [
+        "p9i3"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Types of Studies",
+   "questions": [
+    {
+     "id": "st1",
+     "num": "T-1",
+     "type": "short",
+     "prompt": "Name the type of study being described: Randomly assigns participants to an experimental group or a control group.",
+     "points": 2,
+     "topic": "d",
+     "accept": [
+      "randomized controlled trial",
+      "RCT",
+      "randomized control trial",
+      "random controlled trial",
+      "clinical trial",
+      "experimental study"
+     ],
+     "answerSource": "key",
+     "explanation": "Random assignment to intervention and control groups defines a randomized controlled trial."
+    },
+    {
+     "id": "st2",
+     "num": "T-2",
+     "type": "short",
+     "prompt": "Name the type of study being described: Enrollment into the study is based on the presence or absence of disease.",
+     "points": 2,
+     "topic": "d",
+     "accept": [
+      "case-control",
+      "case control study",
+      "case-control study"
+     ],
+     "answerSource": "key",
+     "explanation": "Case-control studies enroll people based on whether they have the disease."
+    },
+    {
+     "id": "st3",
+     "num": "T-3",
+     "type": "short",
+     "prompt": "Name the type of study being described: Looks backwards and examines exposures to suspected risk or protection factors in relation to an outcome that is established at the start of the study.",
+     "points": 2,
+     "topic": "d",
+     "accept": [
+      "retrospective",
+      "retrospective study",
+      "retrospective cohort study",
+      "retrospective cohort"
+     ],
+     "answerSource": "key",
+     "explanation": "Looking back from an outcome that has already happened is a retrospective study (CDC's wording)."
+    },
+    {
+     "id": "st4",
+     "num": "T-4",
+     "type": "short",
+     "prompt": "Name the type of study being described: Follows over time groups of individuals who are alike in many ways but differ by a certain characteristic.",
+     "points": 2,
+     "topic": "d",
+     "accept": [
+      "prospective cohort",
+      "cohort",
+      "cohort study",
+      "prospective cohort study"
+     ],
+     "answerSource": "key",
+     "explanation": "Following groups that differ by exposure over time is a (prospective) cohort study."
+    },
+    {
+     "id": "st5",
+     "num": "T-5",
+     "type": "short",
+     "prompt": "Name the type of study being described: Situations where nature is allowed to take its course.",
+     "points": 2,
+     "topic": "d",
+     "accept": [
+      "observational",
+      "observational study",
+      "natural experiment"
+     ],
+     "answerSource": "key",
+     "explanation": "In observational studies the investigator doesn't assign exposures; nature takes its course."
+    },
+    {
+     "id": "st6",
+     "num": "T-6",
+     "type": "short",
+     "prompt": "Name the type of study being described: A group of people is observed, or certain information is collected, at a single point in time or over a short period of time.",
+     "points": 2,
+     "topic": "d",
+     "accept": [
+      "cross-sectional",
+      "cross sectional study",
+      "prevalence study",
+      "cross-sectional survey"
+     ],
+     "answerSource": "key",
+     "explanation": "A snapshot at one point in time is a cross-sectional study."
+    }
+   ]
+  },
+  {
+   "title": "Screening Test",
+   "context": "178 people consume sashimi at a restaurant and are tested for a new disease called Anahani. 49 people have positive results, and of these, 11 are false positives. Out of the negative results, 102 are true negatives.\nThe key's points: 3 per question; here each calculation is 2 points and its interpretation 1 point.",
+   "questions": [
+    {
+     "id": "sc1",
+     "num": "SC-1",
+     "type": "numeric",
+     "prompt": "Calculate the sensitivity. Provide your answer as a percent.",
+     "points": 2,
+     "topic": "e",
+     "value": 58.46,
+     "tol": 0.1,
+     "answerSource": "key",
+     "explanation": "TP = 49 - 11 = 38; negatives = 129, so FN = 129 - 102 = 27. Sensitivity = 38/(38 + 27) = 58.46%.",
+     "unit": "%"
+    },
+    {
+     "id": "sc1b",
+     "num": "SC-1b",
+     "type": "free",
+     "prompt": "Explain what the sensitivity result means in 1 sentence.",
+     "points": 1,
+     "topic": "e",
+     "rubric": [
+      {
+       "text": "A person who has the disease has a 58.46% chance of testing positive",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "A sensitivity of 58.46% means a person who has Anahani has a 58.46% chance of testing positive.",
+     "answerSource": "key",
+     "explanation": "Sensitivity describes the test's performance among people with the disease."
+    },
+    {
+     "id": "sc2",
+     "num": "SC-2",
+     "type": "numeric",
+     "prompt": "Calculate the specificity. Provide your answer as a percent.",
+     "points": 2,
+     "topic": "e",
+     "value": 90.27,
+     "tol": 0.1,
+     "answerSource": "key",
+     "explanation": "Specificity = TN/(TN + FP) = 102/(102 + 11) = 90.27%.",
+     "unit": "%"
+    },
+    {
+     "id": "sc2b",
+     "num": "SC-2b",
+     "type": "free",
+     "prompt": "Explain what the specificity result means in 1 sentence.",
+     "points": 1,
+     "topic": "e",
+     "rubric": [
+      {
+       "text": "A person without the disease has a 90.27% chance of testing negative",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "A specificity of 90.27% means a person without Anahani has a 90.27% chance of testing negative.",
+     "answerSource": "key",
+     "explanation": "Specificity describes the test's performance among people without the disease."
+    },
+    {
+     "id": "sc3",
+     "num": "SC-3",
+     "type": "numeric",
+     "prompt": "Calculate the positive predictive value. Provide your answer as a percent.",
+     "points": 2,
+     "topic": "e",
+     "value": 77.55,
+     "tol": 0.1,
+     "answerSource": "key",
+     "explanation": "PPV = TP/(TP + FP) = 38/49 = 77.55%.",
+     "unit": "%"
+    },
+    {
+     "id": "sc3b",
+     "num": "SC-3b",
+     "type": "free",
+     "prompt": "Explain what the positive predictive value means in 1 sentence.",
+     "points": 1,
+     "topic": "e",
+     "rubric": [
+      {
+       "text": "A person with a positive result has a 77.55% chance of actually having the disease",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "A PPV of 77.55% means a person who tests positive has a 77.55% chance of actually having Anahani.",
+     "answerSource": "key",
+     "explanation": "Predictive values describe what a test result means for the person tested."
+    },
+    {
+     "id": "sc4",
+     "num": "SC-4",
+     "type": "numeric",
+     "prompt": "Calculate the negative predictive value. Provide your answer as a percent.",
+     "points": 2,
+     "topic": "e",
+     "value": 79.07,
+     "tol": 0.1,
+     "answerSource": "key",
+     "explanation": "NPV = TN/(TN + FN) = 102/129 = 79.07%.",
+     "unit": "%"
+    },
+    {
+     "id": "sc4b",
+     "num": "SC-4b",
+     "type": "free",
+     "prompt": "Explain what the negative predictive value means in 1 sentence.",
+     "points": 1,
+     "topic": "e",
+     "rubric": [
+      {
+       "text": "A person with a negative result has a 79.07% chance of truly not having the disease",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "An NPV of 79.07% means a person who tests negative has a 79.07% chance of truly not having Anahani.",
+     "answerSource": "key",
+     "explanation": "Predictive values depend on prevalence as well as on the test."
+    },
+    {
+     "id": "sc5",
+     "num": "SC-5",
+     "type": "numeric",
+     "prompt": "Calculate the prevalence of disease. Provide your answer as a percent.",
+     "points": 3,
+     "topic": "e",
+     "value": 36.52,
+     "tol": 0.1,
+     "answerSource": "key",
+     "explanation": "Prevalence = (TP + FN)/total = 65/178 = 36.52%.",
+     "unit": "%"
+    },
+    {
+     "id": "sc6",
+     "num": "SC-6",
+     "type": "free",
+     "prompt": "In 1 sentence each, define false positives and false negatives.",
+     "points": 3.0,
+     "topic": "e",
+     "rubric": [
+      {
+       "text": "False positive: the test says a person has the disease when they actually do not",
+       "pts": 1.5
+      },
+      {
+       "text": "False negative: the test says a person does not have the disease when they actually do",
+       "pts": 1.5
+      }
+     ],
+     "modelAnswer": "A false positive is a test result showing disease in a person who doesn't have it. A false negative is a result showing no disease in a person who does have it.",
+     "answerSource": "key",
+     "explanation": "False positives lower specificity and PPV; false negatives lower sensitivity and NPV."
+    }
+   ]
+  },
+  {
+   "title": "Case Study #1",
+   "context": "Remember that interview from the beginning of the test? You aced it! The director wants to meet with you personally, so a train ticket from your hometown of Boston is sent to your email, and you depart early the next day for Washington DC.\nYou have a nice lunch on the train, watching the sights and enjoying the ride, drinking your matcha, listening to Clairo, your tote bag with your Labubu clipped on sitting on the seat beside you.\nMysteriously, around 2 hours after lunch at 2:30 pm on September 29th, 2025, fellow passengers started raising concerns about nausea, vomiting, headache, and dizziness!\n(After question 1) You interview people about the foods they consume, including people who feel sick and those who don't, and create the following table.\nLunch Item | Sick | Not Sick\nBurger | 6 | 11\nSalad | 3 | 20\nPasta | 16 | 15\nWrap | 7 | 19\nBaked Potato | 3 | 13",
+   "questions": [
+    {
+     "id": "c1q1",
+     "num": "CS1-1",
+     "type": "free",
+     "prompt": "Write a case definition for this outbreak.",
+     "points": 3,
+     "topic": "c",
+     "rubric": [
+      {
+       "text": "Place: passengers on the train from Boston to Washington DC",
+       "pts": 1
+      },
+      {
+       "text": "Time: September 29th, 2025 (onset about 2:30 pm, ~2 hours after lunch)",
+       "pts": 1
+      },
+      {
+       "text": "Symptoms: nausea, vomiting, headache, and/or dizziness",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "A passenger on the Boston-to-Washington DC train who developed nausea, vomiting, headache or dizziness on September 29th, 2025, after lunch was served on board.",
+     "answerSource": "key",
+     "explanation": "A case definition needs place, time and clinical criteria."
+    },
+    {
+     "id": "c1q2",
+     "num": "CS1-2",
+     "type": "short",
+     "prompt": "What type of study is this?",
+     "points": 1,
+     "topic": "d",
+     "accept": [
+      "retrospective cohort study",
+      "retrospective cohort",
+      "cohort study",
+      "cohort"
+     ],
+     "answerSource": "key",
+     "explanation": "Everyone on the train (a defined group) is classified by what they ate and whether they got sick, after the fact: a retrospective cohort study."
+    },
+    {
+     "id": "c1q3",
+     "num": "CS1-3",
+     "type": "free",
+     "prompt": "Name two benefits and two drawbacks of this type of study.",
+     "points": 4,
+     "topic": "d",
+     "rubric": [
+      {
+       "text": "Benefit 1 (e.g. can calculate incidence/attack rates, gives an accurate relative risk, less bias, can study multiple outcomes)",
+       "pts": 1
+      },
+      {
+       "text": "Benefit 2 (a different one)",
+       "pts": 1
+      },
+      {
+       "text": "Drawback 1 (e.g. long, costly, may need large samples, not suitable for rare diseases, loss to follow-up)",
+       "pts": 1
+      },
+      {
+       "text": "Drawback 2 (a different one)",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Benefits: can calculate incidence directly and give an accurate relative risk; can study multiple outcomes. Drawbacks: (prospective) cohorts are long and costly, need large samples, aren't suited to rare diseases, and lose people to follow-up.",
+     "answerSource": "key",
+     "explanation": "Any reasonable advantages and disadvantages earn credit."
+    },
+    {
+     "id": "c1q4",
+     "num": "CS1-4",
+     "type": "free",
+     "prompt": "Is calculating an odds ratio or a relative risk more appropriate for this study? Explain in 1 sentence.",
+     "points": 2,
+     "topic": "d",
+     "rubric": [
+      {
+       "text": "Relative risk",
+       "pts": 1
+      },
+      {
+       "text": "Because the cohort design lets you calculate the incidence (attack rate) of illness in exposed and unexposed groups directly",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Relative risk, because a cohort design lets us calculate the incidence of illness directly in the exposed and unexposed groups.",
+     "answerSource": "key",
+     "explanation": "Known denominators make attack rates and risk ratios possible."
+    },
+    {
+     "id": "c1q5a",
+     "num": "CS1-5a",
+     "type": "numeric",
+     "prompt": "Calculate the relative risk for the Burger.",
+     "points": 2,
+     "topic": "e",
+     "value": 1.17,
+     "tol": 0.01,
+     "answerSource": "key",
+     "explanation": "Assume each passenger ate one item, so for each food the 'did not eat' group is everyone else in the table (35 sick, 78 not sick, 113 total). RR = (6/17)/(29/96) = 0.353/0.302 = 1.17.",
+     "context": "Assume each passenger ate one item, so for each food the 'did not eat' group is everyone else in the table (35 sick, 78 not sick, 113 total)."
+    },
+    {
+     "id": "c1q5b",
+     "num": "CS1-5b",
+     "type": "numeric",
+     "prompt": "Calculate the relative risk for the Salad.",
+     "points": 2,
+     "topic": "e",
+     "value": 0.37,
+     "tol": 0.01,
+     "answerSource": "key",
+     "explanation": "Assume each passenger ate one item, so for each food the 'did not eat' group is everyone else in the table (35 sick, 78 not sick, 113 total). RR = (3/23)/(32/90) = 0.130/0.356 = 0.37.",
+     "context": "Assume each passenger ate one item, so for each food the 'did not eat' group is everyone else in the table (35 sick, 78 not sick, 113 total)."
+    },
+    {
+     "id": "c1q5c",
+     "num": "CS1-5c",
+     "type": "numeric",
+     "prompt": "Calculate the relative risk for the Pasta.",
+     "points": 2,
+     "topic": "e",
+     "value": 2.23,
+     "tol": 0.01,
+     "answerSource": "key",
+     "explanation": "Assume each passenger ate one item, so for each food the 'did not eat' group is everyone else in the table (35 sick, 78 not sick, 113 total). RR = (16/31)/(19/82) = 0.516/0.232 = 2.23.",
+     "context": "Assume each passenger ate one item, so for each food the 'did not eat' group is everyone else in the table (35 sick, 78 not sick, 113 total)."
+    },
+    {
+     "id": "c1q5d",
+     "num": "CS1-5d",
+     "type": "numeric",
+     "prompt": "Calculate the relative risk for the Wrap.",
+     "points": 2,
+     "topic": "e",
+     "value": 0.84,
+     "tol": 0.01,
+     "answerSource": "key",
+     "explanation": "Assume each passenger ate one item, so for each food the 'did not eat' group is everyone else in the table (35 sick, 78 not sick, 113 total). RR = (7/26)/(28/87) = 0.269/0.322 = 0.84.",
+     "context": "Assume each passenger ate one item, so for each food the 'did not eat' group is everyone else in the table (35 sick, 78 not sick, 113 total)."
+    },
+    {
+     "id": "c1q5e",
+     "num": "CS1-5e",
+     "type": "numeric",
+     "prompt": "Calculate the relative risk for the Baked Potato.",
+     "points": 2,
+     "topic": "e",
+     "value": 0.57,
+     "tol": 0.01,
+     "answerSource": "key",
+     "explanation": "Assume each passenger ate one item, so for each food the 'did not eat' group is everyone else in the table (35 sick, 78 not sick, 113 total). RR = (3/16)/(32/97) = 0.188/0.330 = 0.57.",
+     "context": "Assume each passenger ate one item, so for each food the 'did not eat' group is everyone else in the table (35 sick, 78 not sick, 113 total)."
+    },
+    {
+     "id": "c1q6a",
+     "num": "CS1-6a",
+     "type": "numeric",
+     "prompt": "Calculate the Chi-Square test statistic for the Burger data.",
+     "points": 4,
+     "topic": "e",
+     "value": 0.17,
+     "tol": 0.02,
+     "answerSource": "key",
+     "explanation": "2x2: ate burger 6 sick/11 not; did not eat 29/67 (N = 113). Chi-square = N(ad - bc)^2/[(a+b)(c+d)(a+c)(b+d)] = 113(402 - 319)^2/(17 x 96 x 35 x 78) = 0.17. The key gives 0.18 (rounding in expected counts); both are accepted.",
+     "context": "Assume each passenger ate one item, so for each food the 'did not eat' group is everyone else in the table (35 sick, 78 not sick, 113 total)."
+    },
+    {
+     "id": "c1q6b",
+     "num": "CS1-6b",
+     "type": "numeric",
+     "prompt": "Calculate the Chi-Square test statistic for the Pasta data.",
+     "points": 4,
+     "topic": "e",
+     "value": 8.51,
+     "tol": 0.05,
+     "answerSource": "key",
+     "explanation": "2x2: ate pasta 16 sick/15 not; did not eat 19/63 (N = 113). Chi-square = 113(1008 - 285)^2/(31 x 82 x 35 x 78) = 8.51 (the key gives 8.53 from rounding). This is above 3.84, so the association is significant at p < 0.05.",
+     "context": "Assume each passenger ate one item, so for each food the 'did not eat' group is everyone else in the table (35 sick, 78 not sick, 113 total)."
+    },
+    {
+     "id": "c1q7",
+     "num": "CS1-7",
+     "type": "short",
+     "prompt": "What food has most likely caused this outbreak? Explain in 1 sentence.",
+     "points": 1,
+     "topic": "c",
+     "accept": [
+      "pasta"
+     ],
+     "answerSource": "key",
+     "explanation": "Pasta has the highest relative risk (2.23) and a significant chi-square, so it is the most likely vehicle."
+    },
+    {
+     "id": "c1q8",
+     "num": "CS1-8",
+     "type": "short",
+     "prompt": "What type of bias most likely influenced this study?",
+     "points": 1,
+     "topic": "d",
+     "accept": [
+      "recall bias",
+      "recall"
+     ],
+     "answerSource": "key",
+     "explanation": "Passengers had to remember what they ate, and sick people may remember differently from well people: recall bias."
+    },
+    {
+     "id": "c1q9",
+     "num": "CS1-9",
+     "type": "free",
+     "prompt": "Name 3 strategies to prevent future infections.",
+     "points": 6,
+     "topic": "f",
+     "rubric": [
+      {
+       "text": "Strategy 1 (e.g. proper handwashing by food handlers)",
+       "pts": 2
+      },
+      {
+       "text": "Strategy 2 (e.g. proper cooking temperatures)",
+       "pts": 2
+      },
+      {
+       "text": "Strategy 3 (e.g. prevent cross-contamination, proper refrigeration temperatures, other reasonable)",
+       "pts": 2
+      }
+     ],
+     "modelAnswer": "Make food handlers wash their hands properly; cook food to proper temperatures; prevent cross-contamination and keep food refrigerated at safe temperatures.",
+     "answerSource": "key",
+     "explanation": "Any reasonable food-safety strategy earns credit."
+    }
+   ]
+  },
+  {
+   "title": "Case Study #2",
+   "context": "After the news of your great work on the train case, you have officially been hired as a field epidemiologist for the CDC! You travel to Austin, TX, to investigate reports from urgent care facilities of patients experiencing cough, fever, nausea, and congestion. You review the profiles of 10 cases that checked into Bevo Urgent Care in the last month.\nLabel | Date of Onset | Age | Gender | Location of Residence | Symptoms | Lab Result\na | 09/30/2025 | 30 | M | Round Rock, TX | Cough, Fever, Headache, Congestion, Vomiting | Negative\nb | 10/12/2025 | 43 | F | Round Rock, TX | Cough, Fever, Nausea, Congestion | Pending\nc | 10/12/2025 | 23 | F | Austin, TX | Cough, Fever, Nausea, Congestion, Hearing Loss | Positive\nd | 10/13/2025 | 26 | M | Buda, TX | Cough, Nausea, Cramps, Fever, Headache, Hearing Loss | Pending\ne | 10/15/2025 | 56 | F | Austin, TX | Fever, Nausea, Diarrhea | Negative\nf | 10/16/2025 | 34 | M | Pflugerville, TX | Cough, Fever, Constipation | N/A\ng | 10/20/2025 | 19 | M | Round Rock, TX | Cough, Fever, Nausea, Headache, Congestion | N/A\nh | 10/21/2025 | 31 | M | Buda, TX | Cough, Fever, Nausea, Congestion, Hearing Loss | Positive\ni | 10/22/2025 | 22 | F | Austin, TX | Cough, Fever, Nausea, Headache, Loss of Taste | Pending\nj | 10/22/2025 | 47 | F | Manor, TX | Fever, Headache, Fatigue | N/A\n(After question 6) After receiving test results from many of the cases, you find that the outbreak resulted from Hookem virus, a disease that is transmitted by close proximity to infected people who are coughing, sneezing, or talking.",
+   "questions": [
+    {
+     "id": "c2q1",
+     "num": "CS2-1",
+     "type": "short",
+     "prompt": "What type of chart is shown above?",
+     "points": 1,
+     "topic": "c",
+     "accept": [
+      "line list",
+      "line listing"
+     ],
+     "answerSource": "key",
+     "explanation": "A table with one row per case and columns for characteristics is a line list."
+    },
+    {
+     "id": "c2q2",
+     "num": "CS2-2",
+     "type": "free",
+     "prompt": "What information would be needed to consider this an outbreak?",
+     "points": 2,
+     "topic": "c",
+     "rubric": [
+      {
+       "text": "Whether there are more cases than expected",
+       "pts": 1
+      },
+      {
+       "text": "i.e. the typical (baseline) rate of this illness in the area for comparison",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "We need to know whether the number of cases is higher than expected, which means knowing the usual (baseline) rate of this illness in the area.",
+     "answerSource": "key",
+     "explanation": "An outbreak means more cases than expected."
+    },
+    {
+     "id": "c2q3",
+     "num": "CS2-3",
+     "type": "short",
+     "prompt": "What type of surveillance was used?",
+     "points": 2,
+     "topic": "b",
+     "accept": [
+      "syndromic surveillance",
+      "syndromic"
+     ],
+     "answerSource": "key",
+     "explanation": "Urgent care facilities reported patients by symptom pattern (cough, fever, nausea, congestion) before a diagnosis: syndromic surveillance."
+    },
+    {
+     "id": "c2q4",
+     "num": "CS2-4",
+     "type": "free",
+     "prompt": "Write a case definition for this scenario.",
+     "points": 3,
+     "topic": "c",
+     "rubric": [
+      {
+       "text": "Location: Austin area",
+       "pts": 1
+      },
+      {
+       "text": "Symptoms: cough, fever, nausea, and congestion",
+       "pts": 1
+      },
+      {
+       "text": "Time: October 2025",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "A person living in the Austin, TX area with cough, fever, nausea and congestion, with onset in October 2025.",
+     "answerSource": "key",
+     "explanation": "Person/place, time and clinical criteria."
+    },
+    {
+     "id": "c2q5",
+     "num": "CS2-5",
+     "type": "short",
+     "prompt": "What is the next step for an outbreak investigation, assuming the previous steps were completed? Include both the step number and name.",
+     "points": 2,
+     "topic": "c",
+     "accept": [
+      "Step 5: Find cases systematically and record information",
+      "find cases systematically and record information",
+      "find cases systematically",
+      "step 5 find cases systematically",
+      "case finding"
+     ],
+     "answerSource": "key",
+     "explanation": "After constructing a working case definition (step 4), CDC's step 5 is to find cases systematically and record information."
+    },
+    {
+     "id": "c2q6a",
+     "num": "CS2-6a",
+     "type": "mc",
+     "prompt": "Label case a as Confirmed, Probable, Suspected, or Not a Case.",
+     "points": 0.5,
+     "topic": "c",
+     "choices": [
+      "Confirmed",
+      "Probable",
+      "Suspected (possible)",
+      "Not a case"
+     ],
+     "answer": 3,
+     "answerSource": "key",
+     "explanation": "Onset 9/30 is before October, and the lab result is negative."
+    },
+    {
+     "id": "c2q6b",
+     "num": "CS2-6b",
+     "type": "mc",
+     "prompt": "Label case b as Confirmed, Probable, Suspected, or Not a Case.",
+     "points": 0.5,
+     "topic": "c",
+     "choices": [
+      "Confirmed",
+      "Probable",
+      "Suspected (possible)",
+      "Not a case"
+     ],
+     "answer": 1,
+     "answerSource": "key",
+     "explanation": "Meets the clinical case definition, but the lab result is still pending."
+    },
+    {
+     "id": "c2q6c",
+     "num": "CS2-6c",
+     "type": "mc",
+     "prompt": "Label case c as Confirmed, Probable, Suspected, or Not a Case.",
+     "points": 0.5,
+     "topic": "c",
+     "choices": [
+      "Confirmed",
+      "Probable",
+      "Suspected (possible)",
+      "Not a case"
+     ],
+     "answer": 0,
+     "answerSource": "key",
+     "explanation": "Lab positive."
+    },
+    {
+     "id": "c2q6d",
+     "num": "CS2-6d",
+     "type": "mc",
+     "prompt": "Label case d as Confirmed, Probable, Suspected, or Not a Case.",
+     "points": 0.5,
+     "topic": "c",
+     "choices": [
+      "Confirmed",
+      "Probable",
+      "Suspected (possible)",
+      "Not a case"
+     ],
+     "answer": 1,
+     "answerSource": "key",
+     "explanation": "Clinically compatible, lab pending."
+    },
+    {
+     "id": "c2q6e",
+     "num": "CS2-6e",
+     "type": "mc",
+     "prompt": "Label case e as Confirmed, Probable, Suspected, or Not a Case.",
+     "points": 0.5,
+     "topic": "c",
+     "choices": [
+      "Confirmed",
+      "Probable",
+      "Suspected (possible)",
+      "Not a case"
+     ],
+     "answer": 3,
+     "answerSource": "key",
+     "explanation": "Lab negative, and the symptoms don't match."
+    },
+    {
+     "id": "c2q6f",
+     "num": "CS2-6f",
+     "type": "mc",
+     "prompt": "Label case f as Confirmed, Probable, Suspected, or Not a Case.",
+     "points": 0.5,
+     "topic": "c",
+     "choices": [
+      "Confirmed",
+      "Probable",
+      "Suspected (possible)",
+      "Not a case"
+     ],
+     "answer": 2,
+     "answerSource": "key",
+     "explanation": "Only some symptoms and no lab result; the key calls this 'possible' (suspected)."
+    },
+    {
+     "id": "c2q6g",
+     "num": "CS2-6g",
+     "type": "mc",
+     "prompt": "Label case g as Confirmed, Probable, Suspected, or Not a Case.",
+     "points": 0.5,
+     "topic": "c",
+     "choices": [
+      "Confirmed",
+      "Probable",
+      "Suspected (possible)",
+      "Not a case"
+     ],
+     "answer": 1,
+     "answerSource": "key",
+     "explanation": "Meets the clinical definition, but has no lab result."
+    },
+    {
+     "id": "c2q6h",
+     "num": "CS2-6h",
+     "type": "mc",
+     "prompt": "Label case h as Confirmed, Probable, Suspected, or Not a Case.",
+     "points": 0.5,
+     "topic": "c",
+     "choices": [
+      "Confirmed",
+      "Probable",
+      "Suspected (possible)",
+      "Not a case"
+     ],
+     "answer": 0,
+     "answerSource": "key",
+     "explanation": "Lab positive."
+    },
+    {
+     "id": "c2q6i",
+     "num": "CS2-6i",
+     "type": "mc",
+     "prompt": "Label case i as Confirmed, Probable, Suspected, or Not a Case.",
+     "points": 0.5,
+     "topic": "c",
+     "choices": [
+      "Confirmed",
+      "Probable",
+      "Suspected (possible)",
+      "Not a case"
+     ],
+     "answer": 1,
+     "answerSource": "key",
+     "explanation": "Clinically compatible, lab pending."
+    },
+    {
+     "id": "c2q6j",
+     "num": "CS2-6j",
+     "type": "mc",
+     "prompt": "Label case j as Confirmed, Probable, Suspected, or Not a Case.",
+     "points": 0.5,
+     "topic": "c",
+     "choices": [
+      "Confirmed",
+      "Probable",
+      "Suspected (possible)",
+      "Not a case"
+     ],
+     "answer": 2,
+     "answerSource": "key",
+     "explanation": "Few matching symptoms and no lab result; the key calls this 'possible' (suspected)."
+    },
+    {
+     "id": "c2q7",
+     "num": "CS2-7",
+     "type": "short",
+     "prompt": "What is the most likely mode of transmission of Hookem virus?",
+     "points": 2,
+     "topic": "a",
+     "accept": [
+      "droplet",
+      "droplet-borne",
+      "droplet transmission",
+      "respiratory droplets",
+      "droplet spread",
+      "direct droplet spread"
+     ],
+     "answerSource": "key",
+     "explanation": "Close-range spread by coughing, sneezing or talking is droplet transmission (a type of direct transmission)."
+    },
+    {
+     "id": "c2q8",
+     "num": "CS2-8",
+     "type": "free",
+     "prompt": "Define the Basic Reproduction Number (R0).",
+     "points": 2,
+     "topic": "e",
+     "rubric": [
+      {
+       "text": "The average number of secondary cases one infected individual causes",
+       "pts": 1
+      },
+      {
+       "text": "in a fully susceptible population",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "R0 is the average number of new infections caused by one infected individual in a completely susceptible population.",
+     "answerSource": "key",
+     "explanation": "R0 measures a disease's inherent contagiousness."
+    },
+    {
+     "id": "c2q9",
+     "num": "CS2-9",
+     "type": "free",
+     "prompt": "Define herd immunity.",
+     "points": 2,
+     "topic": "f",
+     "rubric": [
+      {
+       "text": "Protection of a population from spread",
+       "pts": 1
+      },
+      {
+       "text": "when a high enough proportion is immune that transmission declines (the herd immunity threshold)",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Herd immunity is when a large enough proportion of the population is immune that the disease can't keep spreading, which indirectly protects susceptible people.",
+     "answerSource": "key",
+     "explanation": "The key defines the threshold: the proportion immune needed for spread to decline."
+    },
+    {
+     "id": "c2q10",
+     "num": "CS2-10",
+     "type": "numeric",
+     "prompt": "Assume a Basic Reproduction Number of 4. What is the herd immunity threshold? Express your answer as a decimal to two places.",
+     "points": 3,
+     "topic": "e",
+     "value": 0.75,
+     "tol": 0.005,
+     "answerSource": "key",
+     "explanation": "HIT = 1 - 1/R0 = 1 - 1/4 = 0.75."
+    },
+    {
+     "id": "c2q11",
+     "num": "CS2-11",
+     "type": "numeric",
+     "prompt": "If the proportion of the population that is immune is 0.50, what is the effective reproductive number? (R0 = 4)",
+     "points": 3,
+     "topic": "e",
+     "value": 2,
+     "tol": 0.01,
+     "answerSource": "key",
+     "explanation": "Re = R0 x (1 - proportion immune) = 4 x 0.5 = 2."
+    },
+    {
+     "id": "c2q12",
+     "num": "CS2-12",
+     "type": "numeric",
+     "prompt": "Assuming that vaccination is 90% effective, calculate the adjusted herd immunity threshold. Express your answer as a decimal to two places.",
+     "points": 3,
+     "topic": "e",
+     "value": 0.83,
+     "tol": 0.005,
+     "answerSource": "key",
+     "explanation": "Vaccination coverage needed = HIT / VE = 0.75/0.90 = 0.83."
+    }
+   ]
+  }
+ ]
+}

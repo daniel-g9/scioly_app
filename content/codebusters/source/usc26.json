@@ -1,0 +1,399 @@
+{
+  "id": "usc26",
+  "title": "USC Invitational 2026",
+  "tournament": "USC Invitational",
+  "year": 2026,
+  "division": "C",
+  "timeLimit": 50,
+  "officialKey": true,
+  "notes": "USC Invitational 2026 (2025-26 season). Answers are from the official key, checked by decoding each cipher. The three Hill cipher questions were left out because Hill isn't in the 2027 rules, and the timed-question and special bonuses aren't scored.",
+  "skipped": [
+    {
+      "num": "6",
+      "reason": "Hill cipher isn't in the 2027 rules"
+    },
+    {
+      "num": "16",
+      "reason": "Hill cipher isn't in the 2027 rules"
+    },
+    {
+      "num": "22",
+      "reason": "Hill cipher isn't in the 2027 rules"
+    },
+    {
+      "num": "Timed bonus",
+      "reason": "timing bonus and special-bonus points aren't scored here"
+    }
+  ],
+  "sections": [
+    {
+      "title": "Codebusters",
+      "questions": [
+        {
+          "id": "qtimed",
+          "num": "Timed",
+          "type": "cipher",
+          "prompt": "Decode this Aristocrat. (On the real test this was the timed question.)",
+          "points": 240,
+          "topic": "a",
+          "ciphertext": "OYZT HDMCOBS ZRS BRMDCPZAB TDCP YBZLLZYBO, BIBR XH\nYKXRAO HZEE ZVZPY DIBP YKB MDCPOB DH YKXO YBOY!",
+          "answer": "STAY FOCUSED AND ENCOURAGE YOUR TEAMMATES, EVEN IF THINGS FALL APART OVER THE COURSE OF THIS TEST!",
+          "answerSource": "key",
+          "explanation": "Aristocrat. YKB = THE, B is E; YKXO YBOY! at the end is THIS TEST!, and ZRS = AND."
+        },
+        {
+          "id": "q1",
+          "num": "1",
+          "type": "cipher",
+          "prompt": "Decode this Complete Columnar Transposition cipher. The quote contains the word VILLAGE.",
+          "points": 232,
+          "topic": "h",
+          "ciphertext": "FNEAU SAPAE EIOSK URELA ERHXR RHWHT IGTTI HBPTX\nSNVTF SEETG DGNCD LAARL BDEEE ETECA LA",
+          "answer": "AFTER A STRANGER ENTERED THE VILLAGE WITH A BUNCH OF BEDS, CATS SPREAD LIKE THE PLAGUE.",
+          "answerSource": "key",
+          "explanation": "Complete columnar with 9 columns (72 letters = 9 columns of 8, the last 2 letters are X padding). Cut the ciphertext into 8-letter columns and order them so VILLAGE reads across."
+        },
+        {
+          "id": "q2",
+          "num": "2",
+          "type": "cipher",
+          "prompt": "Decode this 5x5 Checkerboard cipher that was encoded using the Polybius key BUFFALO.",
+          "points": 258,
+          "topic": "g",
+          "ciphertext": "OS MY CS OS CS\nCS CY OY CA IA\nHE OA HY CA OE\nMS HA OA HY OA\nCY HY CS CA OA\nHA MA HA OA OS\nOE CY OS",
+          "answer": "CLICKING MY PET MOUSE TEN TIMES A SECOND.",
+          "answerSource": "key",
+          "explanation": "Checkerboard: 5x5 square from BUFFALO (BUFALOCDE...), row keyword MOCHI and column keyword ESSAY. ESSAY has two Ss, so a pair ending in S can be either of two neighbouring letters (CS is I or K); short words such as MY and TEN, and context, settle them."
+        },
+        {
+          "id": "q3",
+          "num": "3",
+          "type": "cipher",
+          "prompt": "Decode this Aristocrat cipher. The writer mentioned the I-5 freeway?",
+          "points": 217,
+          "topic": "a",
+          "ciphertext": "ALTB XKAL D GOSB, GFBQB YBQB GYA MOV TOGOBW OL\nWAXGFBQL TDPONAQLOD: GFB PDOZMDTR ALB DLZ PAW\nDLVBPBW.",
+          "answer": "ONCE UPON A TIME, THERE WERE TWO BIG CITIES IN SOUTHERN CALIFORNIA: THE LAIDBACK ONE AND LOS ANGELES.",
+          "answerSource": "key",
+          "explanation": "Aristocrat. ALTB XKAL D GOSB is the fairy-tale opening ONCE UPON A TIME; GFB = THE, and DLVBPBW (ANGELES) completes LOS ANGELES."
+        },
+        {
+          "id": "q4",
+          "num": "4",
+          "type": "cipher",
+          "prompt": "Decode this Porta cipher. The letters MOJDYW (4th to 9th characters) decode to SHOULD.",
+          "points": 253,
+          "topic": "e",
+          "ciphertext": "DUIMOJDY WADAOWLN VVVOWTVP TYOXXBYR VBPJHAZG XZULPVZN H",
+          "answer": "WHY SHOULDN'T THE PACIFIC BE CALLED THE COMPOSITE MERIDIAN?",
+          "answerSource": "key",
+          "explanation": "Porta with keyword MAGNOLIA (8 letters). The SHOULD crib gives the key-letter pairs for positions 4-9 (N, O, L, I, A, M); test key lengths until the pairs repeat consistently, then fill in the missing ones from words like WHY and PACIFIC."
+        },
+        {
+          "id": "q5",
+          "num": "5",
+          "type": "cipher",
+          "prompt": "Decode this Patristocrat cipher that was encoded with a K2 alphabet. The last word is HOURS.",
+          "points": 507,
+          "topic": "a",
+          "ciphertext": "FRNWB WRBEW HIGWR IHFGR DPGYE PSWKZ PHWGR PFWKZ\nPEWRH ZWDFI FWPHQ FQDWQ FRGHR FHQMI BIGHP EIGZR\nEMZRI DF",
+          "answer": "SOME PEOPLE TUNE OUT SNORING LIKE WHITE NOISE, WHILE OTHERS USE IT AS A REASON TO STAY UP UNTIL UNHOLY HOURS.",
+          "answerSource": "key",
+          "explanation": "K2 Patristocrat. HOURS fixes the last five letters (Z = H, R = O, I = U, D = R, F = S). W is E, and WKZ (E WH) appears twice, in LIKE WHITE and NOISE, WHILE."
+        },
+        {
+          "id": "q7",
+          "num": "7",
+          "type": "cipher",
+          "prompt": "Decode this Baconian cipher (each letter of the words is an A or a B). The words DELTA SCOPE BONES SIREN (9th to 12th characters) decode to FIRE.",
+          "points": 335,
+          "topic": "c",
+          "ciphertext": "SEEMS PUPPY FOOLS POOLS SUGAR DATED SAKES DIARY DELTA\nSCOPE BONES SIREN DRIVE SCOUT PRIOR PIANO ENJOY STORM\nIRONY METER SIZED MUSIC COURT GUEST THREW BUNCH MINOR\nSTEEL EMPTY HOPES ADORE ZEBRA EXTRA PIOUS CYCLE",
+          "answer": "CATCHING FIRE LIKE A DISASTROUS BIRTHDAY.",
+          "answerSource": "key",
+          "explanation": "Baconian word disguise: the alphabet is split into alternating runs, ABC = B, DE = A, FGH = B, IJ = A, KLM = B, NOP = A, QR = B, STU = A, VW = B, XYZ = A. The crib FIRE = AABAB ABAAA BAAAA AABAA shows which letters are which; each 5-letter word is one plaintext letter."
+        },
+        {
+          "id": "q8",
+          "num": "8",
+          "type": "cipher",
+          "prompt": "Decode this Spanish Aristocrat cipher that was encoded using a K1 alphabet.",
+          "points": 393,
+          "topic": "b",
+          "ciphertext": "RB EOMOHD WIR UDQVRQOVD O UYRQ OCDH VR HDBRVOV EOGO\nFIR HIH TGDÑOH VRZOGOQ VR OHIHSOG OB EITBYUD.",
+          "answer": "EL PAYASO FUE CONDENADO A CIEN AÑOS DE SOLEDAD PARA QUE SUS BROMAS DEJARAN DE ASUSTAR AL PÚBLICO.",
+          "answerSource": "key",
+          "explanation": "K1 Spanish Xenocrypt. O alone is A, VR (twice) is DE, and UYRQ OCDH VR HDBRVOV is the book title CIEN AÑOS DE SOLEDAD."
+        },
+        {
+          "id": "q9",
+          "num": "9",
+          "type": "cipher",
+          "prompt": "Solve this Aristocrat cipher that sounds like a To Be Continued meme.",
+          "points": 241,
+          "topic": "a",
+          "ciphertext": "FM DHJLI YZY J OKFHLOJVNI RDHA JA ZAGZOZENH FJA RZID\nJ NKNNZXKX JAY J QLHHA YZAKOJVL DKKYZH XKXXHY KVI KW\nIDH EVODHO.",
+          "answer": "MY HEART DID A SOMERSAULT WHEN AN INVISIBLE MAN WITH A LOLLIPOP AND A GREEN DINOSAUR HOODIE POPPED OUT OF THE BUSHES.",
+          "answerSource": "key",
+          "explanation": "Aristocrat. J alone is A, IDH = THE, and the repeated letters in NKNNZXKX (LOLLIPOP) and XKXXHY (POPPED) break it open."
+        },
+        {
+          "id": "q10",
+          "num": "10",
+          "type": "cipher",
+          "prompt": "Decode this Nihilist Substitution cipher that was encoded using a (non-Polybius) key that was 6 letters long. The 19th to 31st characters decode to BELOVED SINGER.",
+          "points": 338,
+          "topic": "f",
+          "ciphertext": "65 56 56 56 47 68   65 86 25 37 33 77   74 68 34 45 34 47\n64 68 48 27 73 50   52 65 25 33 54 50   84 95 38 33 66 49\n56 88 34 56 65 79",
+          "answer": "CARTER CRIED WHEN HIS BELOVED SINGER WENT COUNTRY.",
+          "answerSource": "key",
+          "explanation": "Nihilist with a 6-letter keyword. Line the crib up with numbers 19-31; numbers in the same column (same key letter) that stand for the same plaintext letter must match, and the differences between letters give the Polybius coordinates. Then fill in the rest."
+        },
+        {
+          "id": "q11",
+          "num": "11",
+          "type": "cipher",
+          "prompt": "Decode this Complete Columnar Transposition cipher. The word CRUNCHY appears in the plaintext.",
+          "points": 274,
+          "topic": "h",
+          "ciphertext": "SGFTN ADSAN TAFVS ICYSY LMLGO IUERG TOLYE WEIIL\nCPAHC RITRN CYHEY AEENH RNFNU ROUFU NR",
+          "answer": "FOR SERVING INSUFFICIENTLY CRUNCHY GRAPES TODAY, YOU SHALL FACE MY UNRELENTING WRATH.",
+          "answerSource": "key",
+          "explanation": "Complete columnar with 6 columns (72 letters = 6 columns of 12). Cut the ciphertext into 12-letter columns and order them so CRUNCHY reads across."
+        },
+        {
+          "id": "q12",
+          "num": "12",
+          "type": "cipher",
+          "prompt": "Decode this Aristocrat that was encoded using a K2 alphabet with an 8-letter key. What keyword was used? (Only the keyword is graded.)",
+          "points": 262,
+          "topic": "a",
+          "ciphertext": "PH'G XTGQ HA YAFZXH HSX VAWX QAJ FTI QXGHXFWTQ, UJH\nSTFW HA YAFZXH HSX LAQ AY YNQPIZ T EPHX YAF HSX\nYPFGH HPDX.",
+          "answer": "SPLENDID",
+          "answerSource": "key",
+          "explanation": "The plaintext is: IT'S EASY TO FORGET THE CODE YOU RAN YESTERDAY, BUT HARD TO FORGET THE JOY OF FLYING A KITE FOR THE FIRST TIME. Writing the cipher letters under the plain alphabet A-Z shows the K2 keyword SPLENDID (keyed alphabet SPLENDI...).",
+          "freeErrors": 0
+        },
+        {
+          "id": "q13",
+          "num": "13",
+          "type": "cipher",
+          "prompt": "Decode this Aristocrat cipher about inspired aerobic exercise.",
+          "points": 226,
+          "topic": "a",
+          "ciphertext": "RGJ CORGWE MEWRJ BPBJ QRWEPJQ, WBJ IWE JCKG IAPZGR WI QRCPEQ\nGJ GCS RW KAPHD WBKJ GPQ CNCERHJBR'Q JAJLCRWE DEWYJ.",
+          "answer": "THE AUTHOR WROTE NINE STORIES, ONE FOR EACH FLIGHT OF STAIRS HE HAD TO CLIMB ONCE HIS APARTMENT'S ELEVATOR BROKE.",
+          "answerSource": "key",
+          "explanation": "Aristocrat. RGJ = THE, J is E; WBJ IWE JCKG (ONE FOR EACH) and the possessive CNCERHJBR'Q (APARTMENT'S) help."
+        },
+        {
+          "id": "q14",
+          "num": "14",
+          "type": "cipher",
+          "prompt": "Decode this Fractionated Morse cipher. The plaintext ends with the word HABITS, with two Xs as padding.",
+          "points": 351,
+          "topic": "d",
+          "ciphertext": "I A U A R B S A A P C\nV W O N O B A R C D A N L V B L\nS A S L L N D A D T R L N D A B R C",
+          "answer": "PEDESTRIAN ROUTINES BUILD RELIABLE HABITS.",
+          "answerSource": "key",
+          "explanation": "Fractionated Morse with keyword KELVIN (table starts K = ..., E = ..-, L = ..x, V = .-., I = .--, N = .-x). Write HABITS plus the xx padding in Morse and line it up with the last cipher letters to start the table."
+        },
+        {
+          "id": "q15",
+          "num": "15",
+          "type": "cipher",
+          "prompt": "Decode this Baconian cipher.",
+          "points": 180,
+          "topic": "c",
+          "ciphertext": "CDCCCCCDCDCDDCDDCCDDCDDCCCCCDDCDDDCCCCCCDCCCCCCCCC\nCCCDDCDCCCDCCCDCCDCCCDCCCCDDCCCDCDDDCDDCCCCCDCCDCC\nCDCDCCDDCDDCCDDCCDCCCCCDDCDCCCCCCCCDCDDDDCDDDDCCDD\nCDCCCCDDCCDCDDCCDCDCDCCCD",
+          "answer": "I FOUND PARADISE IN MY BELOVED JAZZ VINYLS.",
+          "answerSource": "key",
+          "explanation": "Baconian: C stands for A and D stands for B. Group the 175 letters in fives (ABAAA = I, AABAB = F, ...)."
+        },
+        {
+          "id": "q17",
+          "num": "17",
+          "type": "cipher",
+          "prompt": "Decode this Aristocrat cipher. Some words have been replaced with their homophones (e.g., no and know).",
+          "points": 324,
+          "topic": "a",
+          "ciphertext": "YI LDZOM YJDSAZAN SJDMZAO NEUO RBOI MJ HDSI RBOA EIO\nBOEST MBOO CJDAT JH NGECC QSEXZAN ZA YI XZMKBOA.",
+          "answer": "MY QUIET MOURNING ROUTINE GAVE WHEY TO FURY WHEN AYE HEARD THEE SOUND OF GLASS BRAKING IN MY KITCHEN.",
+          "answerSource": "key",
+          "explanation": "Aristocrat. YI = MY (twice) and ZA = IN; the homophones are MOURNING, WHEY, AYE, THEE and BRAKING, so expect odd spellings."
+        },
+        {
+          "id": "q18",
+          "num": "18",
+          "type": "cipher",
+          "prompt": "Decode this Checkerboard cipher. The 6th through 15th characters (UO MO AJ UE AK AE AK SJ AE SO) correspond to GASLITINTO.",
+          "points": 333,
+          "topic": "g",
+          "ciphertext": "MJ MR AO MO AJ\nUO MO AJ UE AK\nAE AK SJ AE SO\nAO MR MO SR AK\nSJ UO MO AE AK\nMO SR MO MK EE\nAR MJ SO AK AR\nMR",
+          "answer": "HE WAS GASLIT INTO WEARING A TIARA BY CHOICE.",
+          "answerSource": "key",
+          "explanation": "Checkerboard with unknown keys. The GASLITINTO crib gives MO = A, AK = I, AE = T and so on; rows and columns of the square are shared, so known pairs help place new letters. HE WAS at the start and TIARA follow."
+        },
+        {
+          "id": "q19",
+          "num": "19",
+          "type": "cipher",
+          "prompt": "Solve this cryptarithm (base 10 square root: OLD is the square root of WISDOM, worked by long division) and decode 364 7658 9056 (three words).",
+          "points": 359,
+          "topic": "i",
+          "ciphertext": "Square root (base 10):\n\n     O L D\n   _______\n  v WISDOM\n    LO\n    ---\n    WSD\n    LOM\n    ----\n     EEOM\n     EEOM\n     ----\n\nDecode: 364 7658 9056",
+          "answer": "LOW DOSE MISO",
+          "answerSource": "key",
+          "explanation": "637 x 637 = 405769, so O=6, L=3, D=7, W=4, I=0, S=5, M=9, and E=8 (the last step is 1267 x 7 = 8869 = EEOM). LO = 36 = 6 squared, WSD = 457, LOM = 123 x 3 = 369. 364 = LOW, 7658 = DOSE, 9056 = MISO.",
+          "freeErrors": 0
+        },
+        {
+          "id": "q20",
+          "num": "20",
+          "type": "cipher",
+          "prompt": "Decode this Spanish Aristocrat cipher that was encoded using a K2 alphabet.",
+          "points": 364,
+          "topic": "b",
+          "ciphertext": "PQBIEQB PQ OEQ CW VQNCLAT BQ TZFWPT PQ LILSLN ZL\nQBDERL, CW CLCL QBDLML ÑTCT LSEL ILNL ÑVTÑTZLDQ.",
+          "answer": "DESPUÉS DE QUE MI HERMANO SE OLVIDÓ DE APAGAR LA ESTUFA, MI MAMÁ ESTABA COMO AGUA PARA CHOCOLATE.",
+          "answerSource": "key",
+          "explanation": "K2 Spanish Xenocrypt. PQ (twice) is DE, L is A and Q is E; CW is MI, and LSEL ILNL is AGUA PARA from the title COMO AGUA PARA CHOCOLATE."
+        },
+        {
+          "id": "q21",
+          "num": "21",
+          "type": "cipher",
+          "prompt": "Decode this Aristocrat cipher about an enjoyable pastime.",
+          "points": 276,
+          "topic": "a",
+          "ciphertext": "EQ O JVZP DZMCKGHEJV WEITEQA IVIIEMQ, E ROQOAVC HM\nGOHGT HYVQHP-HYM YEUC IOURMQ OUMQA OQ KQZKUP ZEJVZ.",
+          "answer": "IN A VERY PRODUCTIVE FISHING SESSION, I MANAGED TO CATCH TWENTY-TWO WILD SALMON ALONG AN UNRULY RIVER.",
+          "answerSource": "key",
+          "explanation": "Aristocrat. O and E stand alone (A and I); IVIIEMQ has the SESSION pattern, and HYVQHP-HYM is TWENTY-TWO."
+        },
+        {
+          "id": "q23",
+          "num": "23",
+          "type": "cipher",
+          "prompt": "Decode this Baconian cipher. The first character is S.",
+          "points": 282,
+          "topic": "c",
+          "ciphertext": "SĂŇĎŴICH ŠĂŇĎWÎĈĤ ŠĂNĎŴICĤ SAŇĎWICĤ SĂŇĎŴÎCĤ SĂŇDŴÎCH\nSĂŇĎŴIĈH SAŇDŴICH ŠĂNĎŴÎĈH SAŇĎWIĈH SĂNDWIĈĤ SĂNĎWICH\nŠAŇĎŴICH SAŇĎWÎCH SAŇDWICH ŠANĎŴÎCĤ ŠĂŇDWICH SAŇĎWIĈĤ\nŠĂŇĎŴICH SANĎWICH ŠAŇDWIĈH SĂŇĎŴICH SAŇĎWIĈĤ ŠĂŇDWI",
+          "answer": "SAD TURNOUT FOR MY CYPRESS GROWING CHALLENGE",
+          "answerSource": "key",
+          "explanation": "Baconian, one symbol per letter of SANDWICH. A v-shaped mark (caron or breve: Š Ă Ň Ď) means A and a circumflex (Ŵ Î Ĉ Ĥ) means B; an unmarked letter is the opposite of its position's mark, so plain S, A, N, D are B and plain W, I, C, H are A. S = BAAAB checks the first group."
+        },
+        {
+          "id": "q24",
+          "num": "24",
+          "type": "cipher",
+          "prompt": "Decode this Patristocrat cipher that was encoded using the K1 alphabet. The plaintext contains the word DUBIOUS.",
+          "points": 481,
+          "topic": "a",
+          "ciphertext": "XJKCW HFZWJ KVCTF ZTNXJ VLSJW ZKHGX EWXFF KCWZL\nYTHLJ AXJCT HUVCH TVWJJ HGPPH LUBWS YSHKC WSJNH\nLFZUK CXMWK H",
+          "answer": "AS THE OLDEST CHILD, I WAS CURSED TO MAKE ALL THE DUBIOUS FASHION CHOICES SO MY YOUNGER BROTHERS WOULDN'T HAVE TO.",
+          "answerSource": "key",
+          "explanation": "K1 Patristocrat. DUBIOUS is ZLYTHLJ (the two Ls are the two Us); KCW = THE appears three times, W is E and H is O."
+        },
+        {
+          "id": "q25",
+          "num": "25",
+          "type": "cipher",
+          "prompt": "Decode this Aristocrat cipher that was encoded using a K3 alphabet with a 10-letter key (two words). What keyword was used? (Only the keyword is graded.)",
+          "points": 377,
+          "topic": "a",
+          "ciphertext": "LVA WAZ VB R JHRNP GRKP, HPROL ZV KVBGHVBZ R\nZPHHCJEP BPI IVHEO: DPRE WHPWRHRZCVB RBO KVVUCBQ GVH\nLVAHYPEG!",
+          "answer": "ANIMAL FARM",
+          "answerSource": "key",
+          "explanation": "The plaintext is: YOU PUT ON A BRAVE FACE, READY TO CONFRONT A TERRIBLE NEW WORLD: MEAL PREPARATION AND COOKING FOR YOURSELF! In a K3 both alphabets are the same keyed alphabet (ANIMLFRBCD...) shifted; chaining the letter pairs rebuilds it and gives ANIMAL FARM.",
+          "freeErrors": 0
+        },
+        {
+          "id": "q26",
+          "num": "26",
+          "type": "cipher",
+          "prompt": "Decode this Baconian cipher. The first character is W.",
+          "points": 256,
+          "topic": "c",
+          "ciphertext": "TURAOEUMNCPATROEUAMNOCPETURAMNCOPTEUAROEUMNAOCEPTR\nMUNCAOPETRUAMOENUAOCEUPATOEUAOERUAOEMUNAOCEUAOPTEU\nAOERUAMNOCEPUTAOEURMAOEUNACOPEUTRAMONCEPUAOTREUMAO\nEUANCOEUAOEPTUAOREUAOMENCUAOEUAPOTERUAOM",
+          "answer": "WHY DO MY ENZYMES FAIL IN COLD-BLOODED ANIMALS?",
+          "answerSource": "key",
+          "explanation": "Baconian with letters as symbols: the vowels A, E, O, U stand for A and the consonants C, M, N, P, R, T stand for B. W = BABAA checks the first five letters (TURAO). Group in fives and decode."
+        },
+        {
+          "id": "q27",
+          "num": "27",
+          "type": "cipher",
+          "prompt": "Decode this Aristocrat cipher that was encoded using a K2 alphabet.",
+          "points": 238,
+          "topic": "a",
+          "ciphertext": "VAG'F IWF MAHD XQDN KSFZWD QKQM! KZWG FZW EHG EGWQRE AJWD\nFZW ZADSOAG, MAH EZAHIV QIEA DSEW QGV ZQDJWEF MAHD KZWQF.",
+          "answer": "DON'T LET YOUR FARM WITHER AWAY! WHEN THE SUN SNEAKS OVER THE HORIZON, YOU SHOULD ALSO RISE AND HARVEST YOUR WHEAT.",
+          "answerSource": "key",
+          "explanation": "Aristocrat (K2). FZW = THE (twice), W is E; VAG'F is DON'T and MAHD (YOUR) appears twice."
+        },
+        {
+          "id": "q28",
+          "num": "28",
+          "type": "cipher",
+          "prompt": "Decode this Fractionated Morse cipher. The plaintext ends with the word DISPLAYS, with F = ... (three dots).",
+          "points": 328,
+          "topic": "d",
+          "ciphertext": "D T C Q S F Q O A T V B L F Q\nP L L H H A H I O B J V Z O A B\nS U X V T T A D T C P V K F",
+          "answer": "PLEASE HEED THE WARNINGS ON THE ART DISPLAYS.",
+          "answerSource": "key",
+          "explanation": "Fractionated Morse with keyword FRAUDSTER (table starts F = ..., R = ..-, A = ..x, U = .-., D = .--). Line DISPLAYS up with the last cipher letters, then THE and HEED appear."
+        },
+        {
+          "id": "q29",
+          "num": "29",
+          "type": "cipher",
+          "prompt": "Decode this Porta cipher that was encoded using the key TENDER.",
+          "points": 202,
+          "topic": "e",
+          "ciphertext": "RUIMND KWOEDQ ZTITAV IPWWDZ APMQNG JTLFML QTIQTV E",
+          "answer": "IF ONLY THIS SIDE OF PARADISE WAS CLOSER TO THE OCEAN!",
+          "answerSource": "key",
+          "explanation": "Porta with keyword TENDER repeated over the ciphertext (6-letter groups line up with the key); each key letter picks a row of the Porta table."
+        },
+        {
+          "id": "q30",
+          "num": "30",
+          "type": "cipher",
+          "prompt": "Decode this Nihilist Substitution cipher that was encoded using the keyword SIREN and Polybius key CORNELL.",
+          "points": 236,
+          "topic": "f",
+          "ciphertext": "84 48 26 40 26   56 68 46 29 45   67 45 27 60 58\n86 66 27 50 68   74 46 35 69 46   55 47 37 37 26\n67 87 56 58 29   97",
+          "answer": "PERFORMING DONUTS IN MY GRAY HONDA ODYSSEY.",
+          "answerSource": "key",
+          "explanation": "Nihilist: build the Polybius square from CORNELL, subtract the square value of the repeating keyword SIREN (5 columns, matching the groups of 5) from each number, and read off the letters."
+        },
+        {
+          "id": "q31",
+          "num": "31",
+          "type": "cipher",
+          "prompt": "Decode this Aristocrat cipher that sounds like an absurd Mad Libs round.",
+          "points": 361,
+          "topic": "a",
+          "ciphertext": "VAHHFMW SEQVPKSSC FBKR RIMAH KMHSKKQ EQFRK, MFMKHKKM\nRSKEYC VEMREQ SFQGKR KEHFMW DAFBC, AMAQAEZ REFGIMQ\nFM BNFZF KYVEMEREQ.",
+          "answer": "PUTTING RASPBERRY ICED DONUT ENTREES ASIDE, NINETEEN DREAMY PANDAS RISKED EATING JUICY, UNUSUAL DAIKONS IN CHILI EMPANADAS.",
+          "answerSource": "key",
+          "explanation": "Aristocrat. K is E; the double letters in VAHHFMW (PUTTING), KMHSKKQ (ENTREES) and MFMKHKKM (NINETEEN) are the way in."
+        },
+        {
+          "id": "q32",
+          "num": "32",
+          "type": "cipher",
+          "prompt": "Solve this cryptarithm (base 10 addition) for 4821 986580703 (two words).",
+          "points": 287,
+          "topic": "i",
+          "ciphertext": "BIRDS + DYES = YELLOW\n\nDecode: 4821 986580703",
+          "answer": "WIRY BIODIESEL",
+          "answerSource": "key",
+          "explanation": "98257 + 5107 = 103364, so B=9, I=8, R=2, D=5, S=7, Y=1, E=0, L=3, O=6, W=4. Y must be 1 (the carry into the sixth digit) and then E=0, B=9. 4821 = WIRY, 986580703 = BIODIESEL.",
+          "freeErrors": 0
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1734 @@
+{
+ "id": "ucso26",
+ "title": "UChicago Invitational 2026",
+ "tournament": "University of Chicago Invitational",
+ "year": 2026,
+ "division": "C",
+ "timeLimit": 50,
+ "officialKey": true,
+ "notes": "Written by Richard Song. The header says \"2025 University of Chicago Science Olympiad Invitational\", but it ran in January 2026 (2025-26 season). Answers come from the official key; Q2d, Q14c and Q22b were tie breakers. In Q8c, two species pairs tie for closest, so both are accepted.",
+ "skipped": [],
+ "sections": [
+  {
+   "title": "1. D. melanogaster Me to the Moon",
+   "questions": [
+    {
+     "id": "q1a",
+     "num": "1a",
+     "type": "numeric",
+     "points": 1,
+     "topic": "c",
+     "answerSource": "key",
+     "context": "For the fruit fly D. melanogaster, a mutation in the vestigial gene will cause wing development to fail. Mutant alleles of vestigial are recessive to the wildtype allele. Suppose that in a population of flies in the lab, 64% of the flies have normal wings. Assume that the population is in Hardy-Weinberg equilibrium.",
+     "prompt": "What is the frequency of the normal wings allele?",
+     "value": 0.4,
+     "tol": 0.01,
+     "explanation": "Vestigial is recessive, so the 36% vestigial flies are q² = 0.36, giving q = 0.6 for the vestigial allele and p = 1 − 0.6 = 0.4 for the normal allele."
+    },
+    {
+     "id": "q1b",
+     "num": "1b",
+     "type": "numeric",
+     "points": 2,
+     "topic": "c",
+     "answerSource": "key",
+     "context": "For the fruit fly D. melanogaster, a mutation in the vestigial gene will cause wing development to fail. Mutant alleles of vestigial are recessive to the wildtype allele. Suppose that in a population of flies in the lab, 64% of the flies have normal wings. Assume that the population is in Hardy-Weinberg equilibrium.",
+     "prompt": "What percentage of the flies are heterozygous?",
+     "value": 48,
+     "tol": 0.5,
+     "unit": "%",
+     "explanation": "Heterozygotes are 2pq = 2 × 0.4 × 0.6 = 0.48, or 48%."
+    },
+    {
+     "id": "q1c",
+     "num": "1c",
+     "type": "free",
+     "points": 2,
+     "topic": "c",
+     "answerSource": "key",
+     "context": "For the fruit fly D. melanogaster, a mutation in the vestigial gene will cause wing development to fail. Mutant alleles of vestigial are recessive to the wildtype allele. Suppose that in a population of flies in the lab, 64% of the flies have normal wings. Assume that the population is in Hardy-Weinberg equilibrium.",
+     "prompt": "Suppose that the relative fitness of vestigial-winged flies, compared to normal flies, is 0.68. Is the population actually in Hardy-Weinberg equilibrium? Explain.",
+     "rubric": [
+      {
+       "text": "No, it is not in Hardy-Weinberg equilibrium",
+       "pts": 1
+      },
+      {
+       "text": "Hardy-Weinberg assumes no natural selection (all genotypes equally fit); a fitness of 0.68 means selection is acting",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "No. Hardy-Weinberg equilibrium requires that there be no natural selection, so all genotypes must be equally fit. Vestigial flies having a relative fitness of 0.68 means selection is acting against them, so the population is not truly in equilibrium.",
+     "explanation": "Unequal fitness means natural selection is happening, which breaks one of the Hardy-Weinberg assumptions."
+    },
+    {
+     "id": "q1d",
+     "num": "1d",
+     "type": "short",
+     "points": 1,
+     "topic": "c",
+     "answerSource": "key",
+     "context": "For the fruit fly D. melanogaster, a mutation in the vestigial gene will cause wing development to fail. Mutant alleles of vestigial are recessive to the wildtype allele. Suppose that in a population of flies in the lab, 64% of the flies have normal wings. Assume that the population is in Hardy-Weinberg equilibrium.",
+     "prompt": "Given the relative fitness in part (c), do you expect the proportion of flies with vestigial wings to increase or decrease over time?",
+     "accept": [
+      "decrease",
+      "decreases",
+      "it will decrease"
+     ],
+     "explanation": "Vestigial flies are less fit (0.68), so selection removes the vestigial allele and their proportion falls over time."
+    },
+    {
+     "id": "q2a",
+     "num": "2a",
+     "type": "free",
+     "points": 6,
+     "topic": "a",
+     "answerSource": "key",
+     "context": "Consider the three D. melanogaster genes, vermilion (v), crossveinless (cv), and cut (ct), which are located on the X chromosome. When mutated, these genes cause vermilion eyes, wings without crossveins, and wings with a slight notch, respectively. You cross a female fly that is heterozygous for all three of these genes with a male fly that has the recessive allele for all three of these genes and observe the following phenotypes in the female progeny:\nPhenotype | Number\nwildtype | 580\ncrossveinless, cut | 89\ncut | 3\nvermilion, crossveinless, cut | 592\nvermilion, cut | 40\nvermilion, crossveinless | 5\nvermilion | 94\ncrossveinless | 45",
+     "prompt": "What is the relative order of these genes on their chromosome? What is the distance between each pair of genes, in map units?",
+     "rubric": [
+      {
+       "text": "v–ct distance about 13.2 map units",
+       "pts": 1
+      },
+      {
+       "text": "ct–cv distance about 6.4 map units",
+       "pts": 1
+      },
+      {
+       "text": "Order v – ct – cv (ct in the middle; reverse order also fine)",
+       "pts": 2
+      },
+      {
+       "text": "v–cv distance 19.6 map units, counting double crossovers (1 point only if 18.5 is given)",
+       "pts": 2
+      }
+     ],
+     "modelAnswer": "Total = 1448. Parentals are wildtype (580) and v cv ct (592); the rarest classes, cut (3) and vermilion crossveinless (5), are double crossovers. Comparing them to the parentals shows ct is the gene that switched, so ct is in the middle: v – ct – cv.\nv–ct recombinants = 89 + 94 + 3 + 5 = 191, 191/1448 = 13.2 map units.\nct–cv recombinants = 40 + 45 + 3 + 5 = 93, 93/1448 = 6.4 map units.\nv–cv = 13.2 + 6.4 = 19.6 map units (counting double crossovers twice; 268/1448 = 18.5 if they are left out).",
+     "explanation": "The double-crossover classes reveal the middle gene, and each distance is (recombinants / total) × 100. The outer distance must count the double crossovers twice, which is why it is 19.6 rather than 18.5."
+    },
+    {
+     "id": "q2b",
+     "num": "2b",
+     "type": "numeric",
+     "points": 3,
+     "topic": "a",
+     "answerSource": "key",
+     "context": "Consider the three D. melanogaster genes, vermilion (v), crossveinless (cv), and cut (ct), which are located on the X chromosome. When mutated, these genes cause vermilion eyes, wings without crossveins, and wings with a slight notch, respectively. You cross a female fly that is heterozygous for all three of these genes with a male fly that has the recessive allele for all three of these genes and observe the following phenotypes in the female progeny:\nPhenotype | Number\nwildtype | 580\ncrossveinless, cut | 89\ncut | 3\nvermilion, crossveinless, cut | 592\nvermilion, cut | 40\nvermilion, crossveinless | 5\nvermilion | 94\ncrossveinless | 45",
+     "prompt": "From this data, what is the interference coefficient for recombination events in this region?",
+     "value": 0.333,
+     "tol": 0.012,
+     "explanation": "Expected double crossovers = 0.132 × 0.064 × 1448 ≈ 12.2; observed = 3 + 5 = 8. Coefficient of coincidence ≈ 8/12 ≈ 0.66, so interference I = 1 − 0.66 ≈ 0.33 (0.34 without rounding the expected count)."
+    },
+    {
+     "id": "q2c",
+     "num": "2c",
+     "type": "short",
+     "points": 1,
+     "topic": "a",
+     "answerSource": "key",
+     "context": "Consider the three D. melanogaster genes, vermilion (v), crossveinless (cv), and cut (ct), which are located on the X chromosome. When mutated, these genes cause vermilion eyes, wings without crossveins, and wings with a slight notch, respectively. You cross a female fly that is heterozygous for all three of these genes with a male fly that has the recessive allele for all three of these genes and observe the following phenotypes in the female progeny:\nPhenotype | Number\nwildtype | 580\ncrossveinless, cut | 89\ncut | 3\nvermilion, crossveinless, cut | 592\nvermilion, cut | 40\nvermilion, crossveinless | 5\nvermilion | 94\ncrossveinless | 45",
+     "prompt": "Which of Mendel's Laws of Inheritance does genetic recombination violate?",
+     "accept": [
+      "law of independent assortment",
+      "independent assortment",
+      "Mendel's second law",
+      "second law"
+     ],
+     "explanation": "Linked genes do not assort independently; recombination frequencies below 50% show they travel together, contrary to the law of independent assortment."
+    },
+    {
+     "id": "q2d",
+     "num": "2d",
+     "type": "free",
+     "points": 3,
+     "topic": "a",
+     "answerSource": "key",
+     "context": "Consider the three D. melanogaster genes, vermilion (v), crossveinless (cv), and cut (ct), which are located on the X chromosome. When mutated, these genes cause vermilion eyes, wings without crossveins, and wings with a slight notch, respectively. You cross a female fly that is heterozygous for all three of these genes with a male fly that has the recessive allele for all three of these genes and observe the following phenotypes in the female progeny:\nPhenotype | Number\nwildtype | 580\ncrossveinless, cut | 89\ncut | 3\nvermilion, crossveinless, cut | 592\nvermilion, cut | 40\nvermilion, crossveinless | 5\nvermilion | 94\ncrossveinless | 45",
+     "prompt": "(Tie breaker 1) Would swapping the sexes of the flies used in this cross change the observed phenotypic ratios in the female progeny? Why or why not?",
+     "rubric": [
+      {
+       "text": "Yes, the ratios would change",
+       "pts": 1
+      },
+      {
+       "text": "Reason: male Drosophila do not undergo meiotic recombination (and a male carries only one X, so he cannot be heterozygous for X-linked genes), so no recombinant classes would appear",
+       "pts": 2
+      }
+     ],
+     "modelAnswer": "Yes. Male fruit flies do not perform meiotic crossing over, and since these genes are X-linked, a male has only one X and passes that whole chromosome unchanged to every daughter. The recombinant classes that let us map the genes would disappear, so the female progeny ratios would be completely different.",
+     "explanation": "The key's reason is that male Drosophila do not recombine. Also, a male is hemizygous for X-linked genes, so every daughter receives the same paternal X and no recombinants can be seen."
+    },
+    {
+     "id": "q3a",
+     "num": "3a",
+     "type": "free",
+     "points": 2,
+     "topic": "a",
+     "answerSource": "key",
+     "context": "The eye color of D. melanogaster is controlled by many genes. The scarlet gene (S) produces scarlet pigment, the brown gene (B) produces brown pigment, and the white gene (W) transports these pigments to the eye. For each of these genes, the functional, wildtype version of the gene is dominant to the inactive, mutant versions. Additionally, the white gene is sex-linked. Ordinarily, both brown and scarlet pigments are transported to the eye and the eyes are red. If only one pigment is present, then that single pigment determines the eye color. If pigments are not present in the eye at all, either due to lack of pigment production or lack of transport, then the eye is white. Consider the cross between a female with the genotype SsBbWw and a male with the genotype ssBbWY. Assume that the three genes are inherited independently of one another.",
+     "prompt": "Fill in the Punnett square representing the inheritance of the white gene for this cross.",
+     "rubric": [
+      {
+       "text": "Setup: mother's gametes Xᵂ and Xʷ; father's gametes Xᵂ and Y",
+       "pts": 1
+      },
+      {
+       "text": "Boxes: XᵂXᵂ, XᵂXʷ, XᵂY, XʷY",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Female gametes: Xᵂ, Xʷ. Male gametes: Xᵂ, Y.\n | Xᵂ | Xʷ\nXᵂ | XᵂXᵂ | XᵂXʷ\nY | XᵂY | XʷY",
+     "explanation": "The white gene is X-linked, so the father's Xᵂ goes to all daughters and his Y to all sons; half of the sons get the mother's Xʷ."
+    },
+    {
+     "id": "q3b",
+     "num": "3b",
+     "type": "free",
+     "points": 3,
+     "topic": "a",
+     "answerSource": "key",
+     "context": "The eye color of D. melanogaster is controlled by many genes. The scarlet gene (S) produces scarlet pigment, the brown gene (B) produces brown pigment, and the white gene (W) transports these pigments to the eye. For each of these genes, the functional, wildtype version of the gene is dominant to the inactive, mutant versions. Additionally, the white gene is sex-linked. Ordinarily, both brown and scarlet pigments are transported to the eye and the eyes are red. If only one pigment is present, then that single pigment determines the eye color. If pigments are not present in the eye at all, either due to lack of pigment production or lack of transport, then the eye is white. Consider the cross between a female with the genotype SsBbWw and a male with the genotype ssBbWY. Assume that the three genes are inherited independently of one another.",
+     "prompt": "Fill in the Punnett square representing the inheritance of the brown and scarlet genes for this cross.",
+     "rubric": [
+      {
+       "text": "Setup: mother SsBb gametes SB, Sb, sB, sb; father ssBb gametes sB, sb (sB, sb, sB, sb in a 4×4)",
+       "pts": 1
+      },
+      {
+       "text": "Boxes filled correctly: 1 SsBB : 2 SsBb : 1 Ssbb : 1 ssBB : 2 ssBb : 1 ssbb (each doubled in a 4×4 square)",
+       "pts": 2
+      }
+     ],
+     "modelAnswer": "Mother's gametes: SB, Sb, sB, sb. Father's gametes: sB, sb.\n | SB | Sb | sB | sb\nsB | SsBB | SsBb | ssBB | ssBb\nsb | SsBb | Ssbb | ssBb | ssbb\n(The key repeats these two rows to make a 4×4 square.)",
+     "explanation": "The father can only give s, so half the progeny are Ss and half ss; Bb × Bb gives 1 BB : 2 Bb : 1 bb."
+    },
+    {
+     "id": "q3c",
+     "num": "3c",
+     "type": "numeric",
+     "points": 2,
+     "topic": "a",
+     "answerSource": "key",
+     "context": "The eye color of D. melanogaster is controlled by many genes. The scarlet gene (S) produces scarlet pigment, the brown gene (B) produces brown pigment, and the white gene (W) transports these pigments to the eye. For each of these genes, the functional, wildtype version of the gene is dominant to the inactive, mutant versions. Additionally, the white gene is sex-linked. Ordinarily, both brown and scarlet pigments are transported to the eye and the eyes are red. If only one pigment is present, then that single pigment determines the eye color. If pigments are not present in the eye at all, either due to lack of pigment production or lack of transport, then the eye is white. Consider the cross between a female with the genotype SsBbWw and a male with the genotype ssBbWY. Assume that the three genes are inherited independently of one another.",
+     "prompt": "What proportion of the progeny will be homozygous recessive for the brown gene?",
+     "value": 25,
+     "tol": 0.5,
+     "unit": "%",
+     "explanation": "Bb × Bb gives bb one quarter of the time: 4/16 = 25%."
+    },
+    {
+     "id": "q3d",
+     "num": "3d",
+     "type": "numeric",
+     "points": 4,
+     "topic": "a",
+     "answerSource": "key",
+     "context": "The eye color of D. melanogaster is controlled by many genes. The scarlet gene (S) produces scarlet pigment, the brown gene (B) produces brown pigment, and the white gene (W) transports these pigments to the eye. For each of these genes, the functional, wildtype version of the gene is dominant to the inactive, mutant versions. Additionally, the white gene is sex-linked. Ordinarily, both brown and scarlet pigments are transported to the eye and the eyes are red. If only one pigment is present, then that single pigment determines the eye color. If pigments are not present in the eye at all, either due to lack of pigment production or lack of transport, then the eye is white. Consider the cross between a female with the genotype SsBbWw and a male with the genotype ssBbWY. Assume that the three genes are inherited independently of one another.",
+     "prompt": "What proportion of the progeny will have white eyes?",
+     "value": 34.38,
+     "tol": 0.4,
+     "unit": "%",
+     "explanation": "White eyes come from no pigment (ss bb: 1/2 × 1/4 = 12.5%) or no transport (XʷY males: 1/4 = 25%). Subtract the overlap 0.125 × 0.25 = 3.125%: 12.5 + 25 − 3.125 = 34.375%. Forgetting the overlap gives 37.5% (partial credit)."
+    },
+    {
+     "id": "q3e",
+     "num": "3e",
+     "type": "short",
+     "points": 1,
+     "topic": "a",
+     "answerSource": "key",
+     "context": "The eye color of D. melanogaster is controlled by many genes. The scarlet gene (S) produces scarlet pigment, the brown gene (B) produces brown pigment, and the white gene (W) transports these pigments to the eye. For each of these genes, the functional, wildtype version of the gene is dominant to the inactive, mutant versions. Additionally, the white gene is sex-linked. Ordinarily, both brown and scarlet pigments are transported to the eye and the eyes are red. If only one pigment is present, then that single pigment determines the eye color. If pigments are not present in the eye at all, either due to lack of pigment production or lack of transport, then the eye is white. Consider the cross between a female with the genotype SsBbWw and a male with the genotype ssBbWY. Assume that the three genes are inherited independently of one another.",
+     "prompt": "What genetic phenomenon best describes the relationship between the white gene and the brown and scarlet genes?",
+     "accept": [
+      "epistasis",
+      "epistatic",
+      "recessive epistasis"
+     ],
+     "explanation": "A white-gene mutation hides whatever pigments the scarlet and brown genes make, so white is epistatic to them."
+    },
+    {
+     "id": "q4a",
+     "num": "4a",
+     "type": "free",
+     "points": 2,
+     "topic": "a",
+     "answerSource": "key",
+     "context": "The gastrulation defective (gd) gene of D. melanogaster encodes a serine protease that is involved in embryonic development. From genetic studies, many mutant alleles of this gene have been obtained, which have been classified into three complementation groups.",
+     "prompt": "What key attribute defines a genetic complementation group?",
+     "rubric": [
+      {
+       "text": "Mutations in the same complementation group fail to complement each other: an organism carrying two of them (one on each homolog) still shows the mutant phenotype",
+       "pts": 2
+      }
+     ],
+     "modelAnswer": "Two mutant alleles are in the same complementation group when they fail to complement: a trans-heterozygote carrying both alleles still shows the mutant phenotype.",
+     "explanation": "Complementation tests ask whether two recessive mutations restore wildtype when combined; if they don't, they disrupt the same function and fall in one group."
+    },
+    {
+     "id": "q4b",
+     "num": "4b",
+     "type": "free",
+     "points": 2,
+     "topic": "a",
+     "answerSource": "key",
+     "context": "The gastrulation defective (gd) gene of D. melanogaster encodes a serine protease that is involved in embryonic development. From genetic studies, many mutant alleles of this gene have been obtained, which have been classified into three complementation groups.",
+     "prompt": "How is it possible for the gastrulation defective gene to have multiple complementation groups despite it being a single gene?",
+     "rubric": [
+      {
+       "text": "The protein has several functional domains that can work independently; each group is made of mutations hitting the same domain, so mutants in different domains can complement (intragenic complementation)",
+       "pts": 2
+      }
+     ],
+     "modelAnswer": "The gd protein must have multiple functional domains that can act independently (for example, in a multimeric protein). Mutations affecting the same domain fail to complement, while a fly with one mutation in each of two different domains can still assemble a working protein, so the alleles fall into separate groups (intragenic complementation).",
+     "explanation": "Intragenic complementation happens when different alleles damage different, separable parts of the same protein."
+    },
+    {
+     "id": "q5a",
+     "num": "5a",
+     "type": "free",
+     "points": 2,
+     "topic": "a",
+     "answerSource": "key",
+     "context": "Suppose that the body size of D. melanogaster depends on the additive effects of three genes: A, B, and C. These genes have fully additive alleles that contribute two units to body size and partially additive alleles that contribute one unit to body size. These genes are autosomal.",
+     "prompt": "Is it possible for two flies of moderate body size to produce progeny with larger bodies than both parents? If so, outline an example.",
+     "rubric": [
+      {
+       "text": "Yes",
+       "pts": 1
+      },
+      {
+       "text": "Example: AaBbCc × AaBbCc (size 9 each) can produce AABBCC (size 12)",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Yes. Two AaBbCc parents (9 units each) can each pass on A, B and C, giving an AABBCC offspring with 12 units.",
+     "explanation": "With additive alleles, heterozygous parents can combine their contributing alleles in one offspring, making it more extreme than either parent (transgressive segregation)."
+    },
+    {
+     "id": "q5b",
+     "num": "5b",
+     "type": "numeric",
+     "points": 1,
+     "topic": "a",
+     "answerSource": "key",
+     "context": "Suppose that the body size of D. melanogaster depends on the additive effects of three genes: A, B, and C. These genes have fully additive alleles that contribute two units to body size and partially additive alleles that contribute one unit to body size. These genes are autosomal.",
+     "prompt": "How many different body sizes are possible?",
+     "value": 7,
+     "tol": 0,
+     "explanation": "Each gene contributes 2, 3 or 4 units, so the total ranges from 6 (aabbcc) to 12 (AABBCC); every integer from 6 to 12 is possible: 7 sizes."
+    },
+    {
+     "id": "q5c",
+     "num": "5c",
+     "type": "numeric",
+     "points": 2,
+     "topic": "a",
+     "answerSource": "key",
+     "context": "Suppose that the body size of D. melanogaster depends on the additive effects of three genes: A, B, and C. These genes have fully additive alleles that contribute two units to body size and partially additive alleles that contribute one unit to body size. These genes are autosomal.",
+     "prompt": "A cross between true-breeding strains of the largest and smallest possible varieties yields 1054 F2 progeny when intercrossing the F1 generation. How many progeny do you expect to have the smallest body size? Assume that these genes inherit independently from one another.",
+     "value": 16.47,
+     "tol": 0.6,
+     "explanation": "The F1 are all AaBbCc. The chance of aabbcc in the F2 is (1/4)³ = 1/64, and 1054/64 ≈ 16.5, so about 16 or 17 flies."
+    }
+   ]
+  },
+  {
+   "title": "2. Darwin Would Be Proud",
+   "questions": [
+    {
+     "id": "q6a",
+     "num": "6a",
+     "type": "short",
+     "points": 1,
+     "topic": "c",
+     "answerSource": "key",
+     "context": "Genetic diversity is of great interest to conservation biologists because the genetic diversity of an animal population dictates its ability to respond to changes in the environment. Of course, there are many processes that may affect the genetic diversity of a population.",
+     "prompt": "How does a bottleneck event affect the genetic diversity of a population?",
+     "accept": [
+      "decreases it",
+      "decrease",
+      "decreases",
+      "reduces it",
+      "lowers it"
+     ],
+     "explanation": "A bottleneck leaves only a few survivors, so many alleles are lost and diversity drops."
+    },
+    {
+     "id": "q6b",
+     "num": "6b",
+     "type": "short",
+     "points": 1,
+     "topic": "c",
+     "answerSource": "key",
+     "context": "Genetic diversity is of great interest to conservation biologists because the genetic diversity of an animal population dictates its ability to respond to changes in the environment. Of course, there are many processes that may affect the genetic diversity of a population.",
+     "prompt": "How does natural selection affect the genetic diversity of a population?",
+     "accept": [
+      "decreases it",
+      "decrease",
+      "decreases",
+      "reduces it",
+      "lowers it"
+     ],
+     "explanation": "The key's answer: selection removes less-fit alleles, reducing diversity (directional and stabilizing selection; balancing selection is the exception)."
+    },
+    {
+     "id": "q6c",
+     "num": "6c",
+     "type": "free",
+     "points": 1,
+     "topic": "c",
+     "answerSource": "key",
+     "context": "Genetic diversity is of great interest to conservation biologists because the genetic diversity of an animal population dictates its ability to respond to changes in the environment. Of course, there are many processes that may affect the genetic diversity of a population.",
+     "prompt": "How does a bottleneck event differ from natural selection?",
+     "rubric": [
+      {
+       "text": "A bottleneck is random (survivors are not chosen by fitness), while natural selection depends on fitness",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "A bottleneck removes individuals at random regardless of their traits, whereas natural selection removes individuals based on their fitness.",
+     "explanation": "Bottlenecks are a form of genetic drift: chance, not adaptation, decides which alleles survive."
+    },
+    {
+     "id": "q6d",
+     "num": "6d",
+     "type": "free",
+     "points": 2,
+     "topic": "c",
+     "answerSource": "key",
+     "context": "Genetic diversity is of great interest to conservation biologists because the genetic diversity of an animal population dictates its ability to respond to changes in the environment. Of course, there are many processes that may affect the genetic diversity of a population.",
+     "prompt": "How can genetic diversity be recovered in a small population with high genetic homogeneity? Give one mechanism that acts on short time scales and one mechanism that acts on longer time scales.",
+     "rubric": [
+      {
+       "text": "Short time scale: gene flow (migration / introducing individuals from other populations)",
+       "pts": 1
+      },
+      {
+       "text": "Long time scale: new mutations",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "In the short term, gene flow (bringing in individuals from other populations) adds new alleles. Over long time scales, new mutations slowly generate new genetic variation.",
+     "explanation": "Migration brings in existing variation quickly; mutation is the ultimate source of new alleles but works slowly."
+    },
+    {
+     "id": "q7",
+     "num": "7",
+     "type": "free",
+     "points": 3,
+     "topic": "c",
+     "answerSource": "key",
+     "prompt": "A species of beetle has three possible body colors: black, brown, and yellow. Black beetles have a 76% chance of surviving to adulthood, brown beetles have a 92% chance of surviving to adulthood, and yellow beetles have a 56% chance of surviving to adulthood. The body color also affects the reproductive rate of the beetles. Adult black beetles produce an average of 14 offspring, adult brown beetles produce an average of 11 offspring, and yellow beetles produce an average of 17 offspring. Calculate the relative fitness of these three beetle phenotypes.",
+     "rubric": [
+      {
+       "text": "Black: 0.76 × 14 = 10.64, relative fitness 1",
+       "pts": 1
+      },
+      {
+       "text": "Brown: 0.92 × 11 = 10.12, relative fitness ≈ 0.951",
+       "pts": 1
+      },
+      {
+       "text": "Yellow: 0.56 × 17 = 9.52, relative fitness ≈ 0.895",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Absolute fitness = survival × offspring: black 10.64, brown 10.12, yellow 9.52. Dividing by the highest (black): black w = 1, brown w = 0.951, yellow w = 0.895.",
+     "explanation": "Fitness combines survival and reproduction, and relative fitness divides each by the fittest phenotype."
+    },
+    {
+     "id": "q8a",
+     "num": "8a",
+     "type": "free",
+     "points": 3,
+     "topic": "c",
+     "answerSource": "key",
+     "context": "DNA sequences from five species of frogs are provided below.\nRana palustris:   5′ TTTACAAGGAGACGTGAACAGCCTATCGAGCTTA 3′\nRana pipiens:     5′ TTATCATGTAGAAGTGACAACCCTACCGGGCTTA 3′\nRana clamitans:   5′ TTTACGAGGAGAAGTGTACAGCCTACCGAGCTTA 3′\nRana catesbeiana: 5′ TTTACAAGTAGGAGTGAAAAGCTTACAGAGCTTA 3′\nRana sylvatica:   5′ TCTTCATGTAGAAGTGAAAACCCTACCGGGCCTA 3′",
+     "prompt": "Construct a phylogenetic tree of these frog species. (On the answer sheet, lines were provided to begin the tree.)",
+     "rubric": [
+      {
+       "text": "Correct tree: (R. pipiens, R. sylvatica) as one clade and (R. catesbeiana, (R. palustris, R. clamitans)) as the other, joined at the root (no partial credit)",
+       "pts": 3
+      }
+     ],
+     "modelAnswer": "((R. pipiens, R. sylvatica), (R. catesbeiana, (R. palustris, R. clamitans))). Pairwise differences: palustris–clamitans 4, pipiens–sylvatica 4, catesbeiana to palustris or clamitans 7, catesbeiana to pipiens or sylvatica 9, and 10 between the two main clades.",
+     "explanation": "Counting mismatched bases groups the species with the fewest differences first: palustris with clamitans and pipiens with sylvatica, then catesbeiana joins the palustris/clamitans pair."
+    },
+    {
+     "id": "q8b",
+     "num": "8b",
+     "type": "free",
+     "points": 1,
+     "topic": "c",
+     "answerSource": "key",
+     "context": "DNA sequences from five species of frogs are provided below.\nRana palustris:   5′ TTTACAAGGAGACGTGAACAGCCTATCGAGCTTA 3′\nRana pipiens:     5′ TTATCATGTAGAAGTGACAACCCTACCGGGCTTA 3′\nRana clamitans:   5′ TTTACGAGGAGAAGTGTACAGCCTACCGAGCTTA 3′\nRana catesbeiana: 5′ TTTACAAGTAGGAGTGAAAAGCTTACAGAGCTTA 3′\nRana sylvatica:   5′ TCTTCATGTAGAAGTGAAAACCCTACCGGGCCTA 3′",
+     "prompt": "On your phylogenetic tree, circle the node representing the most recent common ancestor of R. catesbeiana and R. clamitans.",
+     "rubric": [
+      {
+       "text": "Circles the node where R. catesbeiana joins the (R. palustris, R. clamitans) clade",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "The node joining R. catesbeiana to the branch leading to R. palustris and R. clamitans.",
+     "explanation": "The most recent common ancestor of two species is the deepest node they share on the way back to the root, here the node where catesbeiana branches off the palustris/clamitans group."
+    },
+    {
+     "id": "q8c",
+     "num": "8c",
+     "type": "short",
+     "points": 1,
+     "topic": "c",
+     "answerSource": "key",
+     "context": "DNA sequences from five species of frogs are provided below.\nRana palustris:   5′ TTTACAAGGAGACGTGAACAGCCTATCGAGCTTA 3′\nRana pipiens:     5′ TTATCATGTAGAAGTGACAACCCTACCGGGCTTA 3′\nRana clamitans:   5′ TTTACGAGGAGAAGTGTACAGCCTACCGAGCTTA 3′\nRana catesbeiana: 5′ TTTACAAGTAGGAGTGAAAAGCTTACAGAGCTTA 3′\nRana sylvatica:   5′ TCTTCATGTAGAAGTGAAAACCCTACCGGGCCTA 3′",
+     "prompt": "Out of all of the species listed above, which two frog species have the most recent common ancestor between them?",
+     "accept": [
+      "R. palustris and R. clamitans",
+      "Rana palustris and Rana clamitans",
+      "palustris and clamitans",
+      "R. pipiens and R. sylvatica",
+      "pipiens and sylvatica"
+     ],
+     "explanation": "The key's answer is R. palustris and R. clamitans, which differ at only 4 of 34 bases. Note that R. pipiens and R. sylvatica also differ at only 4 bases, so this pair is accepted too."
+    },
+    {
+     "id": "q9a",
+     "num": "9a",
+     "type": "short",
+     "points": 1,
+     "topic": "c",
+     "answerSource": "key",
+     "context": "Protein phosphorylation is one of the most important post-translational modifications in biology, being responsible for controlling many key signaling pathways. Phosphorylation reactions are catalyzed by enzymes called kinases.",
+     "prompt": "Glycogen synthase kinase 3 (GSK3) has two human isoforms: GSK3α and GSK3β. Both of these proteins have high sequence homology and similar functions. Are these two proteins orthologs or paralogs?",
+     "accept": [
+      "paralogs",
+      "paralog",
+      "paralogous"
+     ],
+     "explanation": "Both are in the same species (humans), so they arose from a gene duplication: paralogs."
+    },
+    {
+     "id": "q9b",
+     "num": "9b",
+     "type": "short",
+     "points": 1,
+     "topic": "c",
+     "answerSource": "key",
+     "context": "Protein phosphorylation is one of the most important post-translational modifications in biology, being responsible for controlling many key signaling pathways. Phosphorylation reactions are catalyzed by enzymes called kinases.",
+     "prompt": "Given the importance of signaling pathways in biological systems, it's no surprise that many signaling proteins are highly conserved across species. For instance, MPK3 and SIPK are two similar mitogen-activated protein kinases found in Arabidopsis thaliana and Nicotiana tabacum, respectively. Are these two proteins orthologs or paralogs?",
+     "accept": [
+      "orthologs",
+      "ortholog",
+      "orthologous"
+     ],
+     "explanation": "Similar genes in different species that descend from one ancestral gene through speciation are orthologs."
+    },
+    {
+     "id": "q9c",
+     "num": "9c",
+     "type": "free",
+     "points": 2,
+     "topic": "c",
+     "answerSource": "key",
+     "context": "Protein phosphorylation is one of the most important post-translational modifications in biology, being responsible for controlling many key signaling pathways. Phosphorylation reactions are catalyzed by enzymes called kinases.",
+     "prompt": "What role does gene duplication play in the evolutionary development of new genes? What information may indicate that a gene arose from a gene duplication event?",
+     "rubric": [
+      {
+       "text": "Duplication makes a redundant copy that is free to mutate and take on a new function (neofunctionalization)",
+       "pts": 1
+      },
+      {
+       "text": "Evidence: high sequence similarity to another gene in the same genome, often located nearby (tandem) on the same chromosome",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Gene duplication creates a redundant copy; since the original still does the job, the copy can accumulate mutations and evolve a new function. A gene probably arose by duplication if it has high sequence homology to another gene in the same genome, especially one located next to it on the same chromosome.",
+     "explanation": "Redundancy relaxes selection on one copy, letting it diverge; shared sequence and position betray the common origin."
+    },
+    {
+     "id": "q10a",
+     "num": "10a",
+     "type": "numeric",
+     "points": 2,
+     "topic": "c",
+     "answerSource": "key",
+     "context": "Suppose that you (for some reason) are trying to breed a more intelligent strain of mice. In your heterogeneous population of many mice, you find that the average mouse IQ (mIQ) is 100. You select a subpopulation of mice with an average mIQ of 120 to interbreed and find that the progeny of these mice have an average mIQ of 112.",
+     "prompt": "What is the narrow-sense heritability of mIQ in this population of mice?",
+     "value": 0.6,
+     "tol": 0.01,
+     "explanation": "Breeder's equation R = h²S: R = 112 − 100 = 12, S = 120 − 100 = 20, so h² = 12/20 = 0.6."
+    },
+    {
+     "id": "q10b",
+     "num": "10b",
+     "type": "free",
+     "points": 1,
+     "topic": "c",
+     "answerSource": "key",
+     "context": "Suppose that you (for some reason) are trying to breed a more intelligent strain of mice. In your heterogeneous population of many mice, you find that the average mouse IQ (mIQ) is 100. You select a subpopulation of mice with an average mIQ of 120 to interbreed and find that the progeny of these mice have an average mIQ of 112.",
+     "prompt": "Use words to explain the meaning of narrow-sense heritability in this experimental context.",
+     "rubric": [
+      {
+       "text": "It is the proportion of the variation in mIQ that is due to the additive effects of genes (so 60% of the selected advantage is passed on)",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Narrow-sense heritability is the fraction of the variation in mIQ among these mice that comes from additive genetic effects; here 60% of the parents' advantage over the population average was passed to their offspring.",
+     "explanation": "h² measures how much of the phenotypic variation is additive genetic variance, which is the part that responds to selection."
+    },
+    {
+     "id": "q11a",
+     "num": "11a",
+     "type": "free",
+     "points": 3,
+     "topic": "f",
+     "answerSource": "key",
+     "context": "Although Darwin's original conclusions regarding evolution were based on qualitative observations, modern methods have allowed present-day biologists to approach evolution from a molecular, more quantitative perspective.",
+     "prompt": "What sequencing method is most suitable for sequencing the entire genome of an organism? What issues arise when using this method to sequence the genome of a new organism, as opposed to an organism with a known genome?",
+     "rubric": [
+      {
+       "text": "Next-generation (high-throughput, e.g. Illumina) sequencing",
+       "pts": 1
+      },
+      {
+       "text": "Issue: there is no reference genome to align the short reads to, so the genome must be assembled de novo (hard with repeats)",
+       "pts": 2
+      }
+     ],
+     "modelAnswer": "Next-generation sequencing. For a new organism there is no reference genome to map the short reads onto, so the genome must be assembled de novo from overlapping reads, which is difficult, especially across repetitive regions.",
+     "explanation": "NGS gives massive numbers of short reads cheaply; without a reference, putting them back together is the main challenge."
+    },
+    {
+     "id": "q11b",
+     "num": "11b",
+     "type": "free",
+     "points": 2,
+     "topic": "c",
+     "answerSource": "key",
+     "context": "Although Darwin's original conclusions regarding evolution were based on qualitative observations, modern methods have allowed present-day biologists to approach evolution from a molecular, more quantitative perspective.",
+     "prompt": "When comparing DNA sequences for a key metabolic enzyme across similar species, do you expect to find many frameshift mutations? Why or why not?",
+     "rubric": [
+      {
+       "text": "No",
+       "pts": 1
+      },
+      {
+       "text": "Frameshifts usually destroy protein function; losing a key enzyme is likely lethal, so such mutations are removed by selection",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "No. A frameshift changes every codon downstream and usually destroys the protein. Losing a key metabolic enzyme would likely be lethal, so these mutations are not passed on.",
+     "explanation": "Purifying selection removes mutations that wreck essential proteins, so conserved enzymes rarely show frameshifts."
+    },
+    {
+     "id": "q11c",
+     "num": "11c",
+     "type": "free",
+     "points": 3,
+     "topic": "c",
+     "answerSource": "key",
+     "context": "Although Darwin's original conclusions regarding evolution were based on qualitative observations, modern methods have allowed present-day biologists to approach evolution from a molecular, more quantitative perspective.",
+     "prompt": "Some amino acid sequences in proteins remain unchanged across many species due to the key role that they play in that protein's function. However, that does not imply that the DNA sequences are the same. Why? What type of mutations may still occur? Classify these mutations at both the DNA and protein levels.",
+     "rubric": [
+      {
+       "text": "The genetic code is degenerate: several codons code for the same amino acid",
+       "pts": 1
+      },
+      {
+       "text": "DNA level: substitution (point) mutations",
+       "pts": 1
+      },
+      {
+       "text": "Protein level: silent (synonymous) mutations",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Because the genetic code is redundant, several codons code for the same amino acid. Substitution (point) mutations, often at the third codon position, can change the DNA without changing the amino acid; at the protein level these are silent (synonymous) mutations.",
+     "explanation": "Degeneracy of the code lets the DNA drift while the protein stays the same."
+    }
+   ]
+  },
+  {
+   "title": "3. Genetic Diseases and Disorders",
+   "questions": [
+    {
+     "id": "q12",
+     "num": "12",
+     "type": "free",
+     "points": 5,
+     "topic": "a",
+     "answerSource": "key",
+     "prompt": "The pedigree below shows the inheritance of Kennedy's disease, which is a condition characterized by gradual motor neuron and muscle loss during adulthood. What is the most likely mode of inheritance for this condition? Reference specific individuals to support your answer.",
+     "figures": [
+      {
+       "media": "image6.png"
+      }
+     ],
+     "rubric": [
+      {
+       "text": "X-linked (sex-linked) recessive",
+       "pts": 2
+      },
+      {
+       "text": "Recessive: unaffected parents I-1 × I-2 and II-2 × II-3 have affected sons (II-1, III-3)",
+       "pts": 2
+      },
+      {
+       "text": "Sex-linked: only males are affected",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "X-linked recessive. Unaffected parents I-1 and I-2 have an affected son (II-1), and unaffected II-2 and II-3 have an affected son (III-3), so the trait is recessive (carried by the mothers I-2 and II-2). Only males are affected, which points to X-linkage.",
+     "explanation": "Affected children of unaffected parents mean recessive; affected males only, passed through carrier mothers, means X-linked."
+    },
+    {
+     "id": "q13",
+     "num": "13",
+     "type": "free",
+     "points": 5,
+     "topic": "a",
+     "answerSource": "key",
+     "prompt": "The pedigree below shows the inheritance of Leber hereditary optic neuropathy, which is a condition characterized by the loss of central vision during adolescence. What is the most likely mode of inheritance for this condition? Reference specific individuals to support your answer.",
+     "figures": [
+      {
+       "media": "image2.png"
+      }
+     ],
+     "rubric": [
+      {
+       "text": "Mitochondrial (maternal) inheritance",
+       "pts": 2
+      },
+      {
+       "text": "Affected mothers (I-2, II-4) have all affected children",
+       "pts": 2
+      },
+      {
+       "text": "An affected father (II-3) with an unaffected mother (II-2) has no affected children",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Mitochondrial (maternal) inheritance. Every child of the affected mothers I-2 and II-4 is affected, while the affected father II-3 and unaffected mother II-2 have only unaffected children (III-1, III-2).",
+     "explanation": "Mitochondria come from the egg, so the trait passes from affected mothers to all their children and never through fathers."
+    },
+    {
+     "id": "q14a",
+     "num": "14a",
+     "type": "short",
+     "points": 1,
+     "topic": "b",
+     "answerSource": "key",
+     "context": "The karyotype below shows the chromosomes of a newborn with lower muscle tone and reduced strength.",
+     "prompt": "What is the sex of this individual?",
+     "figures": [
+      {
+       "media": "image7.png"
+      }
+     ],
+     "accept": [
+      "male",
+      "phenotypically male"
+     ],
+     "explanation": "The karyotype has a Y chromosome (47,XXY), and the Y makes the individual male."
+    },
+    {
+     "id": "q14b",
+     "num": "14b",
+     "type": "short",
+     "points": 1,
+     "topic": "b",
+     "answerSource": "key",
+     "context": "The karyotype below shows the chromosomes of a newborn with lower muscle tone and reduced strength.",
+     "prompt": "What is the name of this disorder?",
+     "figures": [
+      {
+       "media": "image7.png"
+      }
+     ],
+     "accept": [
+      "Klinefelter syndrome",
+      "Klinefelter's syndrome",
+      "Klinefelter",
+      "XXY syndrome",
+      "47,XXY"
+     ],
+     "explanation": "Two X chromosomes plus a Y (47,XXY) is Klinefelter syndrome."
+    },
+    {
+     "id": "q14c",
+     "num": "14c",
+     "type": "free",
+     "points": 4,
+     "topic": "b",
+     "answerSource": "key",
+     "prompt": "(Tie breaker 2) Aneuploidies of X chromosomes are often less harmful than aneuploidies of autosomal chromosomes due to how X chromosomes are naturally regulated. Explain.",
+     "rubric": [
+      {
+       "text": "One active X gives the right gene dosage, so in females one X is inactivated (Barr body, X-inactivation / dosage compensation)",
+       "pts": 2
+      },
+      {
+       "text": "Extra X chromosomes are also inactivated, so the dosage imbalance is small, unlike extra autosomes which stay active",
+       "pts": 2
+      }
+     ],
+     "modelAnswer": "Cells only need one active X chromosome, so female cells inactivate all but one X (forming Barr bodies) as dosage compensation. Any extra X chromosomes are silenced the same way, so an X aneuploidy changes gene dosage much less than an extra or missing autosome, whose genes all stay active.",
+     "explanation": "X-inactivation silences every X beyond the first, which buffers X aneuploidies; autosomes have no such mechanism (only a few escape genes are dosage-sensitive)."
+    },
+    {
+     "id": "q15a",
+     "num": "15a",
+     "type": "free",
+     "points": 1,
+     "topic": "d",
+     "answerSource": "key",
+     "context": "Omenn syndrome is a form of severe combined immunodeficiency that can be caused by mutations in the recombinases RAG-1 or RAG-2. These proteins form the active site of the V(D)J recombinase complex.",
+     "prompt": "During V(D)J recombination of the heavy chain locus, what is the order of gene segment joining?",
+     "rubric": [
+      {
+       "text": "D joins to J first, then V joins to the DJ segment",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "A D segment is joined to a J segment first, and then a V segment is joined to the combined DJ.",
+     "explanation": "Heavy-chain rearrangement starts with D-to-J joining, followed by V-to-DJ joining."
+    },
+    {
+     "id": "q15b",
+     "num": "15b",
+     "type": "free",
+     "points": 3,
+     "topic": "d",
+     "answerSource": "key",
+     "context": "Omenn syndrome is a form of severe combined immunodeficiency that can be caused by mutations in the recombinases RAG-1 or RAG-2. These proteins form the active site of the V(D)J recombinase complex.",
+     "prompt": "The joining of V, D, and J segments can increase heavy chain diversity up to around the order of 10⁴; however, in reality, heavy chain diversity is much higher than this. Why?",
+     "rubric": [
+      {
+       "text": "Joining is imprecise: random nucleotides are added (TdT N-nucleotides, P-nucleotides) or removed at the junctions (junctional diversity)",
+       "pts": 2
+      },
+      {
+       "text": "These random junctions greatly multiply heavy-chain diversity",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "V(D)J joining is imprecise. Nucleotides are trimmed from the segment ends and random nucleotides are added at the junctions (N-nucleotides added by TdT, plus P-nucleotides). This junctional diversity creates far more sequences than the combinations of segments alone. (Pairing with light chains and later somatic hypermutation add more.)",
+     "explanation": "Junctional diversity at the joints, not just segment choice, makes most of the antibody repertoire."
+    }
+   ]
+  },
+  {
+   "title": "4. Got That (Central) Dog(ma) in Me",
+   "questions": [
+    {
+     "id": "q16a",
+     "num": "16a",
+     "type": "free",
+     "points": 1,
+     "topic": "d",
+     "answerSource": "key",
+     "context": "The diagram below shows the structure of a nucleotide.",
+     "prompt": "Identify the parts of the nucleotide as indicated by the brackets (i, ii, iii). Choose from the following: nucleobase, sugar, phosphate.",
+     "figures": [
+      {
+       "media": "image3.png"
+      }
+     ],
+     "rubric": [
+      {
+       "text": "i = phosphate, ii = nucleobase, iii = sugar (all three needed)",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "i. phosphate\nii. nucleobase\niii. sugar",
+     "explanation": "Bracket i surrounds the phosphate group on the 5′ carbon, ii the ring with the amino group (the base), and iii the five-membered ring (the sugar)."
+    },
+    {
+     "id": "q16b",
+     "num": "16b",
+     "type": "short",
+     "points": 1,
+     "topic": "d",
+     "answerSource": "key",
+     "context": "The diagram below shows the structure of a nucleotide.",
+     "prompt": "Is the structure indicated by bracket (i) closest to the 5′ or 3′ end of the nucleotide?",
+     "figures": [
+      {
+       "media": "image3.png"
+      }
+     ],
+     "accept": [
+      "5′",
+      "5'",
+      "5 prime",
+      "the 5′ end"
+     ],
+     "explanation": "The phosphate is attached to the 5′ carbon of the sugar, so it marks the 5′ end."
+    },
+    {
+     "id": "q16c",
+     "num": "16c",
+     "type": "short",
+     "points": 1,
+     "topic": "d",
+     "answerSource": "key",
+     "context": "The diagram below shows the structure of a nucleotide.",
+     "prompt": "What is the name of the nucleobase shown in the diagram?",
+     "figures": [
+      {
+       "media": "image3.png"
+      }
+     ],
+     "accept": [
+      "adenine",
+      "A"
+     ],
+     "explanation": "A two-ring purine with an amino group at C6 is adenine."
+    },
+    {
+     "id": "q16d",
+     "num": "16d",
+     "type": "free",
+     "points": 2,
+     "topic": "d",
+     "answerSource": "key",
+     "context": "The diagram below shows the structure of a nucleotide.",
+     "prompt": "Give two reasons why this nucleotide cannot be used by RNA polymerase for transcription.",
+     "figures": [
+      {
+       "media": "image3.png"
+      }
+     ],
+     "rubric": [
+      {
+       "text": "The sugar is deoxyribose (no 2′-OH), not ribose",
+       "pts": 1
+      },
+      {
+       "text": "It has only one phosphate (a monophosphate); polymerases need a nucleoside triphosphate",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "The sugar is deoxyribose rather than ribose (it lacks the 2′-OH), and it is a monophosphate, while RNA polymerase needs ribonucleoside triphosphates (the two extra phosphates supply the energy for the bond).",
+     "explanation": "RNA polymerase uses NTPs: ribose sugar and three phosphates. This is dAMP."
+    },
+    {
+     "id": "q17a",
+     "num": "17a",
+     "type": "free",
+     "points": 4,
+     "topic": "d",
+     "answerSource": "key",
+     "context": "Nucleobase tautomerization and deamination are two common causes of mistakes during DNA replication; however, cells have methods to rectify these errors.",
+     "prompt": "For the following four nucleobases, state the new nucleobase that is formed upon deamination: adenine, guanine, cytosine, 5-methylcytosine.",
+     "rubric": [
+      {
+       "text": "Adenine → hypoxanthine",
+       "pts": 1
+      },
+      {
+       "text": "Guanine → xanthine",
+       "pts": 1
+      },
+      {
+       "text": "Cytosine → uracil",
+       "pts": 1
+      },
+      {
+       "text": "5-methylcytosine → thymine",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Adenine → hypoxanthine; guanine → xanthine; cytosine → uracil; 5-methylcytosine → thymine.",
+     "explanation": "Deamination replaces the amino group with a carbonyl oxygen, turning each base into a different one."
+    },
+    {
+     "id": "q17b",
+     "num": "17b",
+     "type": "free",
+     "points": 2,
+     "topic": "d",
+     "answerSource": "key",
+     "context": "Nucleobase tautomerization and deamination are two common causes of mistakes during DNA replication; however, cells have methods to rectify these errors.",
+     "prompt": "Of the four bases listed in part (a), which is most likely to cause a permanent DNA mutation when deaminated? Explain.",
+     "rubric": [
+      {
+       "text": "5-methylcytosine",
+       "pts": 1
+      },
+      {
+       "text": "It becomes thymine, a normal DNA base, so repair enzymes can't easily recognize it as damage; the others become non-DNA bases that are recognized and removed",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "5-methylcytosine. Its deamination product, thymine, is a normal DNA base, so the resulting G–T mismatch is hard to recognize as damage, and it can become a C→T mutation after replication. The other products (hypoxanthine, xanthine, uracil) are not normal DNA bases and are easily removed by repair enzymes.",
+     "explanation": "Repair systems spot bases that don't belong in DNA; thymine belongs, so methyl-C sites are mutation hotspots."
+    },
+    {
+     "id": "q17c",
+     "num": "17c",
+     "type": "free",
+     "points": 2,
+     "topic": "d",
+     "answerSource": "key",
+     "context": "Nucleobase tautomerization and deamination are two common causes of mistakes during DNA replication; however, cells have methods to rectify these errors.",
+     "prompt": "How are uracil lesions in DNA repaired? Briefly explain the mechanism.",
+     "rubric": [
+      {
+       "text": "Base excision repair",
+       "pts": 1
+      },
+      {
+       "text": "Uracil-DNA glycosylase removes the base, leaving an abasic site; AP endonuclease cuts the backbone, polymerase fills in the correct base and ligase seals",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "By base excision repair: uracil-DNA glycosylase removes the uracil, leaving an abasic (AP) site; AP endonuclease nicks the backbone, DNA polymerase inserts the correct nucleotide (C), and DNA ligase seals the nick.",
+     "explanation": "Single damaged bases are handled by base excision repair, starting with a glycosylase specific to the lesion."
+    },
+    {
+     "id": "q17d",
+     "num": "17d",
+     "type": "free",
+     "points": 2,
+     "topic": "d",
+     "answerSource": "key",
+     "context": "Nucleobase tautomerization and deamination are two common causes of mistakes during DNA replication; however, cells have methods to rectify these errors.",
+     "prompt": "The formation of non-Watson-Crick base pairs during DNA replication is often due to DNA base tautomerization. How does DNA polymerase correct these errors? In what way is this a kinetic process?",
+     "rubric": [
+      {
+       "text": "Proofreading: polymerase backs up and removes the mismatched nucleotide with its 3′→5′ exonuclease activity",
+       "pts": 1
+      },
+      {
+       "text": "Kinetic: a mismatch slows down chain extension, giving time for the primer end to move to the exonuclease site and be removed",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "DNA polymerase proofreads: when a mismatched base is added, it backs up and removes it with its 3′→5′ exonuclease activity. It is kinetic because a mismatched primer end slows extension, giving the exonuclease time to act before the next nucleotide is added.",
+     "explanation": "Proofreading depends on rates: correct pairs are extended quickly, while mismatches stall long enough to be excised."
+    },
+    {
+     "id": "q17e",
+     "num": "17e",
+     "type": "free",
+     "points": 1,
+     "topic": "d",
+     "answerSource": "key",
+     "context": "Nucleobase tautomerization and deamination are two common causes of mistakes during DNA replication; however, cells have methods to rectify these errors.",
+     "prompt": "Why does DNA base tautomerization lead to non-Watson-Crick base pairing?",
+     "rubric": [
+      {
+       "text": "Tautomerization moves hydrogen atoms, changing the base's hydrogen-bond donor/acceptor pattern so it pairs with the wrong partner",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "A tautomeric shift moves a hydrogen (e.g. amino to imino, keto to enol), changing which groups are hydrogen-bond donors and acceptors, so the base pairs with a non-complementary partner.",
+     "explanation": "Base pairing depends on matching donor/acceptor patterns, which tautomerization changes."
+    },
+    {
+     "id": "q18a",
+     "num": "18a",
+     "type": "short",
+     "points": 1,
+     "topic": "d",
+     "answerSource": "key",
+     "context": "As with essentially any other cellular process, DNA replication requires the activity of many different proteins.",
+     "prompt": "What protein separates the hydrogen bonds of DNA during replication?",
+     "accept": [
+      "helicase",
+      "DNA helicase",
+      "MCM helicase",
+      "DnaB"
+     ],
+     "explanation": "Helicase unwinds the double helix by breaking the hydrogen bonds between bases."
+    },
+    {
+     "id": "q18b",
+     "num": "18b",
+     "type": "short",
+     "points": 1,
+     "topic": "d",
+     "answerSource": "key",
+     "context": "As with essentially any other cellular process, DNA replication requires the activity of many different proteins.",
+     "prompt": "What protein repairs gaps in the phosphate backbone during lagging strand maturation?",
+     "accept": [
+      "ligase",
+      "DNA ligase"
+     ],
+     "explanation": "DNA ligase seals the nicks between Okazaki fragments by forming the missing phosphodiester bond."
+    },
+    {
+     "id": "q18c",
+     "num": "18c",
+     "type": "free",
+     "points": 2,
+     "topic": "d",
+     "answerSource": "key",
+     "context": "As with essentially any other cellular process, DNA replication requires the activity of many different proteins.",
+     "prompt": "What is the role of a DNA clamp during DNA replication? How does it affect the efficiency of DNA replication?",
+     "rubric": [
+      {
+       "text": "It holds/tethers DNA polymerase onto the DNA (sliding clamp, PCNA / β-clamp)",
+       "pts": 1
+      },
+      {
+       "text": "This increases processivity, making replication faster and more efficient",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "The sliding clamp (PCNA in eukaryotes, the β-clamp in bacteria) encircles the DNA and tethers DNA polymerase to it, so the polymerase doesn't fall off. This greatly increases processivity and so the speed and efficiency of replication.",
+     "explanation": "Without the clamp the polymerase adds only a few nucleotides before falling off."
+    },
+    {
+     "id": "q19a",
+     "num": "19a",
+     "type": "short",
+     "points": 1,
+     "topic": "e",
+     "answerSource": "key",
+     "context": "Nucleosomes are the fundamental units of DNA packaging in cells. As such, modifications to nucleosomes and the proteins that form nucleosomes can alter the properties of the associated DNA.",
+     "prompt": "Nucleosomes are composed of a number of histone proteins. How many histones form a nucleosome?",
+     "accept": [
+      "8",
+      "eight",
+      "8 histones",
+      "octamer",
+      "histone octamer"
+     ],
+     "explanation": "The nucleosome core is a histone octamer: two each of H2A, H2B, H3 and H4 (H1 linker histone is outside the core)."
+    },
+    {
+     "id": "q19b",
+     "num": "19b",
+     "type": "free",
+     "points": 2,
+     "topic": "e",
+     "answerSource": "key",
+     "context": "Nucleosomes are the fundamental units of DNA packaging in cells. As such, modifications to nucleosomes and the proteins that form nucleosomes can alter the properties of the associated DNA.",
+     "prompt": "How does histone acetylation affect the accessibility of DNA? Will gene expression be increased or decreased?",
+     "rubric": [
+      {
+       "text": "Acetylation neutralizes lysine positive charges, loosening histone–DNA binding and increasing DNA accessibility",
+       "pts": 1
+      },
+      {
+       "text": "Gene expression increases",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Acetylation neutralizes the positive charges on histone lysines, weakening their grip on negatively charged DNA and opening the chromatin, so DNA becomes more accessible and gene expression increases.",
+     "explanation": "Acetylated chromatin is open and available to transcription machinery."
+    },
+    {
+     "id": "q19c",
+     "num": "19c",
+     "type": "short",
+     "points": 1,
+     "topic": "e",
+     "answerSource": "key",
+     "context": "Nucleosomes are the fundamental units of DNA packaging in cells. As such, modifications to nucleosomes and the proteins that form nucleosomes can alter the properties of the associated DNA.",
+     "prompt": "Is histone acetylation associated with euchromatin or heterochromatin?",
+     "accept": [
+      "euchromatin"
+     ],
+     "explanation": "Acetylated histones mark open, actively transcribed euchromatin."
+    },
+    {
+     "id": "q20a",
+     "num": "20a",
+     "type": "free",
+     "points": 2,
+     "topic": "e",
+     "answerSource": "key",
+     "context": "Elongation factor proteins facilitate the progression of elongation during translation. These proteins are GTPases that hydrolyze GTP to induce qualitative changes during translation. There are two key elongation factors involved in translation: EF-Tu (eEF1A) and EF-G (eEF2).",
+     "prompt": "What does EF-Tu do upon hydrolyzing GTP?",
+     "rubric": [
+      {
+       "text": "After GTP hydrolysis (triggered by correct codon–anticodon pairing), EF-Tu releases the aminoacyl-tRNA so it fully enters (accommodates into) the A site, and EF-Tu leaves",
+       "pts": 2
+      }
+     ],
+     "modelAnswer": "EF-Tu delivers the aminoacyl-tRNA to the A site; when the codon matches, it hydrolyzes GTP, changes shape and releases the tRNA, which accommodates fully into the A site so the peptide bond can form.",
+     "explanation": "GTP hydrolysis is EF-Tu's signal to let go of a correctly matched tRNA in the A site."
+    },
+    {
+     "id": "q20b",
+     "num": "20b",
+     "type": "free",
+     "points": 2,
+     "topic": "e",
+     "answerSource": "key",
+     "context": "Elongation factor proteins facilitate the progression of elongation during translation. These proteins are GTPases that hydrolyze GTP to induce qualitative changes during translation. There are two key elongation factors involved in translation: EF-Tu (eEF1A) and EF-G (eEF2).",
+     "prompt": "How does EF-Tu contribute to translational fidelity? In what way is this a kinetic process?",
+     "rubric": [
+      {
+       "text": "It only releases a tRNA whose anticodon matches the codon, checking the pairing before the tRNA is used",
+       "pts": 1
+      },
+      {
+       "text": "Kinetic: wrong tRNAs dissociate faster than EF-Tu hydrolyzes GTP, so only correct tRNAs stay bound long enough to be accepted (kinetic proofreading)",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "EF-Tu holds the tRNA while the codon and anticodon are checked, so only matching tRNAs are delivered. It is kinetic: an incorrect tRNA unbinds from the codon faster than EF-Tu hydrolyzes GTP, while a correct tRNA stays long enough for GTP hydrolysis and accommodation.",
+     "explanation": "Fidelity comes from the competition between how fast tRNAs fall off and how fast GTP is hydrolyzed."
+    },
+    {
+     "id": "q20c",
+     "num": "20c",
+     "type": "free",
+     "points": 2,
+     "topic": "e",
+     "answerSource": "key",
+     "context": "Elongation factor proteins facilitate the progression of elongation during translation. These proteins are GTPases that hydrolyze GTP to induce qualitative changes during translation. There are two key elongation factors involved in translation: EF-Tu (eEF1A) and EF-G (eEF2).",
+     "prompt": "What does EF-G do upon hydrolyzing GTP?",
+     "rubric": [
+      {
+       "text": "EF-G drives translocation: the ribosome moves one codon (three nucleotides) along the mRNA, shifting the tRNAs from A and P to P and E sites",
+       "pts": 2
+      }
+     ],
+     "modelAnswer": "EF-G catalyzes translocation: on GTP hydrolysis it moves the ribosome three nucleotides (one codon) along the mRNA, shifting the tRNAs from the A and P sites to the P and E sites and opening the A site for the next tRNA.",
+     "explanation": "EF-G is the translocation factor that keeps the ribosome moving codon by codon in the right reading frame."
+    },
+    {
+     "id": "q21a",
+     "num": "21a",
+     "type": "free",
+     "points": 2,
+     "topic": "e",
+     "answerSource": "key",
+     "context": "Consider the gene X, whose expression is under the control of a promoter and an upstream enhancer. Once a transcription factor binds to the promoter, the chromatin folds to allow the enhancer to interact with the promoter, thus driving gene expression.",
+     "prompt": "If the gene expressing the transcription factor is moved to another chromosome, will the expression of X be changed? Explain.",
+     "rubric": [
+      {
+       "text": "No",
+       "pts": 1
+      },
+      {
+       "text": "The transcription factor acts in trans as a protein, so its gene's location doesn't matter as long as it is made",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "No. The transcription factor is a diffusible protein that acts in trans; as long as it is still produced, it can find and bind X's promoter regardless of where its gene is.",
+     "explanation": "Trans-acting factors work from anywhere in the genome."
+    },
+    {
+     "id": "q21b",
+     "num": "21b",
+     "type": "free",
+     "points": 2,
+     "topic": "e",
+     "answerSource": "key",
+     "context": "Consider the gene X, whose expression is under the control of a promoter and an upstream enhancer. Once a transcription factor binds to the promoter, the chromatin folds to allow the enhancer to interact with the promoter, thus driving gene expression.",
+     "prompt": "If the enhancer is moved to another chromosome, will the expression of X be changed? Explain.",
+     "rubric": [
+      {
+       "text": "Yes, expression decreases",
+       "pts": 1
+      },
+      {
+       "text": "The enhancer is a cis element that must be on the same DNA molecule, near enough for chromatin looping to bring it to the promoter",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Yes, expression of X will drop. The enhancer is a cis-acting DNA sequence that works by looping over to the promoter on the same chromosome; on a different chromosome it can no longer interact with X's promoter.",
+     "explanation": "Cis elements must be on the same DNA molecule as the gene they control."
+    },
+    {
+     "id": "q22a",
+     "num": "22a",
+     "type": "free",
+     "points": 3,
+     "topic": "d",
+     "answerSource": "key",
+     "context": "The semiconservative nature of DNA replication was shown during the Meselson-Stahl experiment in 1958. Briefly, E. coli were grown with heavy nitrogen (¹⁵N) such that the DNA is made \"heavy\". Then, the bacteria were grown with normal nitrogen (¹⁴N) for a number of generations and DNA samples were taken from each generation. When separated on a cesium chloride density gradient, the \"heavy\" ¹⁵N DNA separates from the lighter ¹⁴N DNA by sinking farther into the salt gradient. Assume that DNA replication occurs once per generation. The results for semiconservative replication are shown below.",
+     "prompt": "Explain the observed results for the 0th, 1st, and 2nd generations in the figure above. In your answer, address the number, positions, and sizes of the DNA bands.",
+     "figures": [
+      {
+       "media": "image8.png"
+      }
+     ],
+     "rubric": [
+      {
+       "text": "Generation 0: one band at the ¹⁵N (heavy) position, since all DNA is heavy",
+       "pts": 1
+      },
+      {
+       "text": "Generation 1: one band halfway between ¹⁴N and ¹⁵N, since every duplex has one old ¹⁵N strand and one new ¹⁴N strand",
+       "pts": 1
+      },
+      {
+       "text": "Generation 2: two equal bands (50% each), one hybrid and one light ¹⁴N; the ¹⁴N strands template all-light duplexes while ¹⁵N strands stay in hybrids",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Generation 0: a single band at the ¹⁵N position because all DNA is heavy. Generation 1: a single band halfway between ¹⁴N and ¹⁵N because each duplex keeps one old ¹⁵N strand and gets one new ¹⁴N strand. Generation 2: two bands of equal size (50% each): one hybrid band at the intermediate position (duplexes still containing an original ¹⁵N strand) and one light band at the ¹⁴N position (duplexes copied from the ¹⁴N strands made in generation 1).",
+     "explanation": "Semiconservative replication keeps each old strand with a new partner, which predicts exactly this pattern."
+    },
+    {
+     "id": "q22b",
+     "num": "22b",
+     "type": "free",
+     "points": 6,
+     "topic": "d",
+     "answerSource": "key",
+     "context": "The semiconservative nature of DNA replication was shown during the Meselson-Stahl experiment in 1958. Briefly, E. coli were grown with heavy nitrogen (¹⁵N) such that the DNA is made \"heavy\". Then, the bacteria were grown with normal nitrogen (¹⁴N) for a number of generations and DNA samples were taken from each generation. When separated on a cesium chloride density gradient, the \"heavy\" ¹⁵N DNA separates from the lighter ¹⁴N DNA by sinking farther into the salt gradient. Assume that DNA replication occurs once per generation. The results for semiconservative replication are shown below.",
+     "prompt": "(Tie breaker 3) In the same style as the figure above, draw the hypothesized results for if the same experiment was performed with an organism that performed conservative DNA replication. Include percentages. Limit your drawing to the 0th, 1st, and 2nd generations.",
+     "figures": [
+      {
+       "media": "image8.png"
+      }
+     ],
+     "rubric": [
+      {
+       "text": "Generation 0: one band at ¹⁵N, 100%",
+       "pts": 2
+      },
+      {
+       "text": "Generation 1: two equal bands, 50% at ¹⁵N and 50% at ¹⁴N (no intermediate band)",
+       "pts": 2
+      },
+      {
+       "text": "Generation 2: two bands, 25% at ¹⁵N and 75% at ¹⁴N",
+       "pts": 2
+      }
+     ],
+     "modelAnswer": "Generation 0: one band at the ¹⁵N position (100%).\nGeneration 1: two bands, 50% heavy (¹⁵N) and 50% light (¹⁴N).\nGeneration 2: two bands, 25% heavy (¹⁵N) and 75% light (¹⁴N).\nThere is never an intermediate (hybrid) band.",
+     "explanation": "In conservative replication the original heavy duplex stays intact and every new duplex is fully light, so the heavy band never moves and just becomes a smaller fraction."
+    },
+    {
+     "id": "q23a",
+     "num": "23a",
+     "type": "free",
+     "points": 2,
+     "topic": "e",
+     "answerSource": "key",
+     "context": "In eukaryotic cells, transcription is initiated when RNA polymerase binds to transcription factors that are recruited upstream of the gene. Then, in the case of RNA polymerase I, transcription terminates when it reaches a protein called TTF-1 that is bound to the DNA. The fully-synthesized mRNA is then used for translation.",
+     "prompt": "How is the initiation of prokaryotic transcription different from that of eukaryotic transcription?",
+     "rubric": [
+      {
+       "text": "In prokaryotes, RNA polymerase (with its sigma factor) binds the promoter directly, without separate general transcription factors",
+       "pts": 2
+      }
+     ],
+     "modelAnswer": "In prokaryotes, the RNA polymerase holoenzyme (core enzyme plus sigma factor) recognizes and binds the promoter (−10 and −35 boxes) directly, rather than needing general transcription factors to assemble at the promoter first.",
+     "explanation": "Sigma factor gives bacterial RNA polymerase its own promoter recognition."
+    },
+    {
+     "id": "q23b",
+     "num": "23b",
+     "type": "free",
+     "points": 2,
+     "topic": "e",
+     "answerSource": "key",
+     "context": "In eukaryotic cells, transcription is initiated when RNA polymerase binds to transcription factors that are recruited upstream of the gene. Then, in the case of RNA polymerase I, transcription terminates when it reaches a protein called TTF-1 that is bound to the DNA. The fully-synthesized mRNA is then used for translation.",
+     "prompt": "The two major methods of transcriptional termination in prokaryotes both involve specific sequences found at the ends of the gene being transcribed, but they function differently in each case. What is the role of the termination sequence in both prokaryotic transcriptional termination methods?",
+     "rubric": [
+      {
+       "text": "Rho-dependent: the sequence (rut site / pause site) makes polymerase pause so Rho can catch up and release it from the DNA",
+       "pts": 1
+      },
+      {
+       "text": "Rho-independent (intrinsic): the transcribed sequence forms a GC-rich hairpin followed by a U-rich stretch, causing polymerase to fall off",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "In Rho-dependent termination, the sequence (a Rho binding/rut site and pause site) makes the polymerase pause so the Rho helicase can catch up and pull the RNA and polymerase off the DNA. In Rho-independent (intrinsic) termination, the transcribed sequence folds into a GC-rich hairpin followed by a run of U's, which stalls the polymerase and makes it release the RNA.",
+     "explanation": "One method relies on a protein (Rho) recruited by the sequence; the other on the RNA's own hairpin structure."
+    },
+    {
+     "id": "q23c",
+     "num": "23c",
+     "type": "free",
+     "points": 2,
+     "topic": "e",
+     "answerSource": "key",
+     "context": "In eukaryotic cells, transcription is initiated when RNA polymerase binds to transcription factors that are recruited upstream of the gene. Then, in the case of RNA polymerase I, transcription terminates when it reaches a protein called TTF-1 that is bound to the DNA. The fully-synthesized mRNA is then used for translation.",
+     "prompt": "Prokaryotes are able to translate an mRNA that is still being transcribed from DNA. Why is this impossible in eukaryotes?",
+     "rubric": [
+      {
+       "text": "Eukaryotes have a nucleus: transcription happens in the nucleus and translation in the cytoplasm, so the mRNA must be finished (and processed) and exported before ribosomes reach it",
+       "pts": 2
+      }
+     ],
+     "modelAnswer": "In eukaryotes, transcription occurs inside the nucleus while ribosomes are in the cytoplasm. The mRNA must be completely made, processed and exported through nuclear pores before translation can begin.",
+     "explanation": "The nuclear envelope separates transcription from translation in space and time."
+    }
+   ]
+  },
+  {
+   "title": "5. Graduate Student Roleplay",
+   "questions": [
+    {
+     "id": "q24a",
+     "num": "24a",
+     "type": "mc",
+     "points": 1,
+     "topic": "b",
+     "answerSource": "key",
+     "context": "While working in the lab, you take the following images of onion cells in different stages of mitosis. For each image, identify the corresponding stage of mitosis.",
+     "prompt": "Image a:",
+     "figures": [
+      {
+       "media": "image4.png"
+      }
+     ],
+     "choices": [
+      "Prophase",
+      "Metaphase",
+      "Anaphase",
+      "Telophase"
+     ],
+     "answer": 2,
+     "explanation": "Two groups of chromosomes are being pulled to opposite poles: anaphase."
+    },
+    {
+     "id": "q24b",
+     "num": "24b",
+     "type": "mc",
+     "points": 1,
+     "topic": "b",
+     "answerSource": "key",
+     "context": "While working in the lab, you take the following images of onion cells in different stages of mitosis. For each image, identify the corresponding stage of mitosis.",
+     "prompt": "Image b:",
+     "figures": [
+      {
+       "media": "image4.png"
+      }
+     ],
+     "choices": [
+      "Prophase",
+      "Metaphase",
+      "Anaphase",
+      "Telophase"
+     ],
+     "answer": 0,
+     "explanation": "Condensed chromosomes fill the cell in a tangled mass with no alignment: prophase."
+    },
+    {
+     "id": "q24c",
+     "num": "24c",
+     "type": "mc",
+     "points": 1,
+     "topic": "b",
+     "answerSource": "key",
+     "context": "While working in the lab, you take the following images of onion cells in different stages of mitosis. For each image, identify the corresponding stage of mitosis.",
+     "prompt": "Image c:",
+     "figures": [
+      {
+       "media": "image4.png"
+      }
+     ],
+     "choices": [
+      "Prophase",
+      "Metaphase",
+      "Anaphase",
+      "Telophase"
+     ],
+     "answer": 1,
+     "explanation": "Chromosomes are lined up in a band across the middle of the cell: metaphase."
+    },
+    {
+     "id": "q24d",
+     "num": "24d",
+     "type": "mc",
+     "points": 1,
+     "topic": "b",
+     "answerSource": "key",
+     "context": "While working in the lab, you take the following images of onion cells in different stages of mitosis. For each image, identify the corresponding stage of mitosis.",
+     "prompt": "Image d:",
+     "figures": [
+      {
+       "media": "image4.png"
+      }
+     ],
+     "choices": [
+      "Prophase",
+      "Metaphase",
+      "Anaphase",
+      "Telophase"
+     ],
+     "answer": 3,
+     "explanation": "Two compact daughter nuclei sit at opposite ends with a cell plate forming between them: telophase."
+    },
+    {
+     "id": "q25a",
+     "num": "25a",
+     "type": "free",
+     "points": 2,
+     "topic": "f",
+     "answerSource": "key",
+     "context": "Nowadays, there are many different types of sequencing technologies that are each best suited for different applications. Depending on the type of DNA that you are working with, one sequencing method may be favored over another.",
+     "prompt": "What sequencing method would you choose to sequence a 598 base pair long segment of DNA on a purified plasmid? Explain.",
+     "rubric": [
+      {
+       "text": "Sanger sequencing",
+       "pts": 1
+      },
+      {
+       "text": "Sanger is ideal for a single read of a known, purified template about 300–1000 bp long",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Sanger sequencing: it gives accurate single reads of about 300–1000 bp, perfect for one ~600 bp region of a purified plasmid.",
+     "explanation": "A single short, defined region is the classic Sanger job."
+    },
+    {
+     "id": "q25b",
+     "num": "25b",
+     "type": "free",
+     "points": 2,
+     "topic": "f",
+     "answerSource": "key",
+     "context": "Nowadays, there are many different types of sequencing technologies that are each best suited for different applications. Depending on the type of DNA that you are working with, one sequencing method may be favored over another.",
+     "prompt": "What sequencing method would you choose to sequence a DNA molecule that is approximately 2.3 million base pairs long? Explain.",
+     "rubric": [
+      {
+       "text": "Nanopore (or another long-read) sequencing",
+       "pts": 1
+      },
+      {
+       "text": "It produces extremely long reads, best for very long molecules",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Nanopore sequencing, because it can read extremely long stretches of DNA in single reads, which suits a molecule millions of base pairs long.",
+     "explanation": "Long-read technology avoids having to assemble a huge molecule from millions of short fragments."
+    },
+    {
+     "id": "q25c",
+     "num": "25c",
+     "type": "free",
+     "points": 2,
+     "topic": "f",
+     "answerSource": "key",
+     "context": "Nowadays, there are many different types of sequencing technologies that are each best suited for different applications. Depending on the type of DNA that you are working with, one sequencing method may be favored over another.",
+     "prompt": "What sequencing method would you choose to sequence a section of DNA that has many repeated adenines? Explain.",
+     "rubric": [
+      {
+       "text": "Sanger sequencing",
+       "pts": 1
+      },
+      {
+       "text": "Next-generation and nanopore sequencing struggle with homopolymer runs (repeated identical bases)",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Sanger sequencing. Next-generation and especially nanopore sequencing have trouble accurately counting long runs of the same base (homopolymers).",
+     "explanation": "The key's answer; homopolymer runs are a known weakness of the newer platforms."
+    },
+    {
+     "id": "q25d",
+     "num": "25d",
+     "type": "free",
+     "points": 2,
+     "topic": "f",
+     "answerSource": "key",
+     "context": "Nowadays, there are many different types of sequencing technologies that are each best suited for different applications. Depending on the type of DNA that you are working with, one sequencing method may be favored over another.",
+     "prompt": "What sequencing method would you use to analyze the DNA of a sample of cells that all displayed the desired phenotype in a CRISPR knockout screen? Assume that a large sgRNA library was used for this experiment. Explain.",
+     "rubric": [
+      {
+       "text": "Next-generation sequencing",
+       "pts": 1
+      },
+      {
+       "text": "It reads many different sequences in parallel, needed to count which sgRNAs are present in the pooled cells",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Next-generation sequencing, because the pooled cells contain many different sgRNAs and NGS sequences millions of molecules in parallel, letting you identify and count them.",
+     "explanation": "Massively parallel short reads are ideal for counting library members."
+    },
+    {
+     "id": "q26a",
+     "num": "26a",
+     "type": "free",
+     "points": 4,
+     "topic": "f",
+     "answerSource": "key",
+     "context": "Next-generation sequencing builds upon the methods used in Sanger sequencing; however, there are many key differences that allow it to sequence continuously on a single molecule of DNA.",
+     "prompt": "How are the nucleotides used in next-generation sequencing similar to the ddNTPs used in Sanger sequencing? How are they different?",
+     "rubric": [
+      {
+       "text": "Similar: both carry fluorescent labels",
+       "pts": 1
+      },
+      {
+       "text": "Similar: both stop further chain extension",
+       "pts": 1
+      },
+      {
+       "text": "Different: the NGS fluorophore is cleavable/removable, not permanent",
+       "pts": 1
+      },
+      {
+       "text": "Different: NGS termination is reversible (removable blocking group), while ddNTPs terminate permanently",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Both are fluorescently labeled and both block further extension of the chain. But in NGS (reversible-terminator chemistry) the fluorophore is cleaved off after imaging and the 3′ blocking group is removed so synthesis can continue, while a ddNTP permanently ends the chain and keeps its label.",
+     "explanation": "Reversible terminators let NGS read one base per cycle on the same strand."
+    },
+    {
+     "id": "q26b",
+     "num": "26b",
+     "type": "free",
+     "points": 2,
+     "topic": "f",
+     "answerSource": "key",
+     "context": "Next-generation sequencing builds upon the methods used in Sanger sequencing; however, there are many key differences that allow it to sequence continuously on a single molecule of DNA.",
+     "prompt": "In principle, all you need for next-generation sequencing is a single DNA molecule fixed to the plate; however, steps are taken to generate a cluster instead. Why?",
+     "rubric": [
+      {
+       "text": "A cluster of identical copies amplifies the signal and averages out errors from occasional wrong incorporations, so the base call is reliable",
+       "pts": 2
+      }
+     ],
+     "modelAnswer": "Bridge amplification makes a cluster of many identical copies, so the fluorescent signal is strong enough to detect and occasional incorporation errors in single strands are buffered by the majority.",
+     "explanation": "The key credits buffering against errors; the brighter combined signal is the other main reason."
+    },
+    {
+     "id": "q26c",
+     "num": "26c",
+     "type": "free",
+     "points": 1,
+     "topic": "f",
+     "answerSource": "key",
+     "context": "Next-generation sequencing builds upon the methods used in Sanger sequencing; however, there are many key differences that allow it to sequence continuously on a single molecule of DNA.",
+     "prompt": "What does each cluster formed during next-generation sequencing represent?",
+     "rubric": [
+      {
+       "text": "Each cluster comes from one original DNA fragment, so it represents one sequence (one read)",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Each cluster is the clonal amplification of a single original fragment, so it represents a single sequence read.",
+     "explanation": "One cluster = one template molecule = one read."
+    },
+    {
+     "id": "q27a",
+     "num": "27a",
+     "type": "free",
+     "points": 2,
+     "topic": "f",
+     "answerSource": "key",
+     "context": "Restriction enzymes are a very powerful tool for cloning plasmids that can be used in other experiments. The schematic below shows a gene that you are trying to clone into a plasmid such that its expression is under the control of the indicated promoter. Nearby restriction enzyme sites are indicated. Assume that the sites shown are the only available sites for these restriction enzymes.",
+     "prompt": "Will using EcoRI and BamHI to clone this plasmid work? Explain.",
+     "figures": [
+      {
+       "media": "image5.png"
+      }
+     ],
+     "rubric": [
+      {
+       "text": "No",
+       "pts": 1
+      },
+      {
+       "text": "The gene is inserted backwards: its EcoRI (3′) end ligates next to the promoter, so it is not expressed from the promoter",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "No. The EcoRI site is the one closest to the promoter in the plasmid, but it is at the 3′ end of the gene, so the gene goes in the wrong orientation and is not under the promoter's control.",
+     "explanation": "Directional cloning only works if the site at the gene's 5′ end matches the site nearer the promoter."
+    },
+    {
+     "id": "q27b",
+     "num": "27b",
+     "type": "free",
+     "points": 2,
+     "topic": "f",
+     "answerSource": "key",
+     "context": "Restriction enzymes are a very powerful tool for cloning plasmids that can be used in other experiments. The schematic below shows a gene that you are trying to clone into a plasmid such that its expression is under the control of the indicated promoter. Nearby restriction enzyme sites are indicated. Assume that the sites shown are the only available sites for these restriction enzymes.",
+     "prompt": "Will using EcoRI and HindIII to clone this plasmid work? Explain.",
+     "figures": [
+      {
+       "media": "image5.png"
+      }
+     ],
+     "rubric": [
+      {
+       "text": "No",
+       "pts": 1
+      },
+      {
+       "text": "Both sites are downstream of the gene, so the EcoRI–HindIII fragment doesn't contain the gene and it is not inserted",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "No. EcoRI and HindIII both cut after the end of the gene, so the fragment cloned between them does not include the gene at all.",
+     "explanation": "The cut sites must flank the gene."
+    },
+    {
+     "id": "q27c",
+     "num": "27c",
+     "type": "free",
+     "points": 2,
+     "topic": "f",
+     "answerSource": "key",
+     "context": "Restriction enzymes are a very powerful tool for cloning plasmids that can be used in other experiments. The schematic below shows a gene that you are trying to clone into a plasmid such that its expression is under the control of the indicated promoter. Nearby restriction enzyme sites are indicated. Assume that the sites shown are the only available sites for these restriction enzymes.",
+     "prompt": "Will using BamHI and HindIII to clone this plasmid work? Explain.",
+     "figures": [
+      {
+       "media": "image5.png"
+      }
+     ],
+     "rubric": [
+      {
+       "text": "Yes",
+       "pts": 1
+      },
+      {
+       "text": "The BamHI end (5′ of gene) joins the BamHI site nearer the promoter, so the whole gene is inserted in the correct orientation",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Yes. BamHI is upstream of the gene and HindIII downstream, and in the plasmid BamHI is nearer the promoter than HindIII, so the gene is inserted in the correct orientation under the promoter.",
+     "explanation": "The fragment includes the whole gene and the sticky ends force the right orientation."
+    },
+    {
+     "id": "q28a",
+     "num": "28a",
+     "type": "free",
+     "points": 2,
+     "topic": "f",
+     "answerSource": "key",
+     "context": "Although data obtained from traditional sequencing methods are very useful, they do not provide information regarding the 3D arrangement of DNA in space. The method Hi-C addresses this issue by mapping spatial interactions between different regions across the genome.",
+     "prompt": "When performing Hi-C, what is the purpose of cross-linking with formaldehyde?",
+     "rubric": [
+      {
+       "text": "It covalently fixes ('freezes') DNA regions that are close together in 3D space (via proteins) so the interactions are preserved for digestion and ligation",
+       "pts": 2
+      }
+     ],
+     "modelAnswer": "Formaldehyde cross-links proteins and DNA, freezing the 3D arrangement so that DNA segments in contact stay physically connected through digestion and ligation.",
+     "explanation": "Without cross-linking, the spatial contacts would be lost as soon as the chromatin is processed."
+    },
+    {
+     "id": "q28b",
+     "num": "28b",
+     "type": "free",
+     "points": 3,
+     "topic": "f",
+     "answerSource": "key",
+     "context": "Although data obtained from traditional sequencing methods are very useful, they do not provide information regarding the 3D arrangement of DNA in space. The method Hi-C addresses this issue by mapping spatial interactions between different regions across the genome.",
+     "prompt": "What fundamental assumption is made when performing proximity ligation of the digested DNA?",
+     "rubric": [
+      {
+       "text": "Ligation happens much more often between DNA fragments in the same cross-linked complex (close in space) than between fragments in different complexes",
+       "pts": 2
+      },
+      {
+       "text": "So ligated junctions represent DNA regions that were interacting / near each other in the nucleus",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "It assumes that fragments held in the same cross-linked complex (physically close in the nucleus) ligate to each other much more often than to fragments in other complexes, so each ligation junction reports a real spatial interaction.",
+     "explanation": "Proximity ligation works only if ligation frequency reflects how close the fragments were."
+    }
+   ]
+  }
+ ]
+}

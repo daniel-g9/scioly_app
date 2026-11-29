@@ -1,0 +1,1834 @@
+{
+ "id": "usc26",
+ "title": "USC Invitational 2026",
+ "tournament": "USC Invitational",
+ "year": 2026,
+ "division": "C",
+ "timeLimit": 50,
+ "officialKey": true,
+ "notes": "Answers are from the official key (which allowed partial credit as seen fit). Specimen photos come from the tournament's image file, which only had photos for stations 1, 5, 7, 8, 9, 10, 12, 14 and 15; the identification questions for the other stations (hand specimens with no photo) were skipped, and their follow-up questions name the specimen so they can still be answered.",
+ "skipped": [
+  {
+   "num": "2.1",
+   "reason": "identify the station 2 specimen (fluorite); it was a physical specimen with no photo in the files"
+  },
+  {
+   "num": "3.1",
+   "reason": "identify the station 3 specimen (pyrite); it was a physical specimen with no photo in the files"
+  },
+  {
+   "num": "4.1",
+   "reason": "identify the station 4 specimen (calcite); it was a physical specimen with no photo in the files"
+  },
+  {
+   "num": "6.1",
+   "reason": "identify the station 6 specimen (apatite); it was a physical specimen with no photo in the files"
+  },
+  {
+   "num": "11.1",
+   "reason": "identify the station 11 specimen (granite); it was a physical specimen with no photo in the files"
+  },
+  {
+   "num": "13.1",
+   "reason": "identify the station 13 specimen (scoria); it was a physical specimen with no photo in the files"
+  }
+ ],
+ "sections": [
+  {
+   "title": "Station 1",
+   "questions": [
+    {
+     "id": "s1q1",
+     "num": "1.1",
+     "type": "short",
+     "prompt": "Identify the specimen (both photos show the same mineral).",
+     "points": 2,
+     "topic": "a",
+     "answerSource": "key",
+     "explanation": "Glassy, six-sided prisms ending in points (clear rock crystal) and pink massive pieces (rose quartz) are both quartz.",
+     "figures": [
+      {
+       "src": 2,
+       "page": 1,
+       "imgs": [
+        "p1i1",
+        "p1i2"
+       ]
+      }
+     ],
+     "accept": [
+      "quartz",
+      "rose quartz",
+      "rock crystal"
+     ]
+    },
+    {
+     "id": "s1q2",
+     "num": "1.2",
+     "type": "mc",
+     "prompt": "This mineral exhibits which characteristic fracture?",
+     "points": 1,
+     "topic": "a",
+     "answerSource": "key",
+     "context": "The specimen at this station is quartz.",
+     "explanation": "Quartz has no cleavage and breaks with smooth, curved, shell-like (conchoidal) fracture.",
+     "choices": [
+      "Uneven",
+      "Conchoidal",
+      "Earthy",
+      "Hackly"
+     ],
+     "answer": 1
+    },
+    {
+     "id": "s1q3",
+     "num": "1.3",
+     "type": "free",
+     "prompt": "This mineral is piezoelectric. Explain how piezoelectricity is used in real-world devices. (Tiebreaker)",
+     "points": 2,
+     "topic": "f",
+     "answerSource": "key",
+     "context": "The specimen at this station is quartz.",
+     "explanation": "Piezoelectric crystals convert between mechanical stress and electricity, which makes them useful for timing and sensing.",
+     "rubric": [
+      {
+       "text": "Piezoelectricity: quartz produces a voltage when squeezed (and vibrates at a precise frequency when a voltage is applied)",
+       "pts": 1.0
+      },
+      {
+       "text": "A correct device use: quartz watches/clocks, oscillators, microphones, sonar, pressure sensors, spark lighters",
+       "pts": 1.0
+      }
+     ],
+     "modelAnswer": "Squeezing a quartz crystal produces an electric charge, and applying voltage makes it vibrate at a very steady frequency. This is used in quartz watches and radio oscillators (timing), and in microphones, sonar, pressure/strain sensors and spark lighters."
+    },
+    {
+     "id": "s1q4",
+     "num": "1.4",
+     "type": "free",
+     "prompt": "List two common varieties of this mineral and explain how they differ.",
+     "points": 3,
+     "topic": "a",
+     "answerSource": "key",
+     "context": "The specimen at this station is quartz.",
+     "explanation": "Quartz varieties differ mainly in color, caused by trace impurities, radiation or inclusions.",
+     "rubric": [
+      {
+       "text": "First correct variety (e.g., amethyst, citrine, smoky, rose, milky quartz, prasiolite)",
+       "pts": 1
+      },
+      {
+       "text": "Second correct variety",
+       "pts": 1
+      },
+      {
+       "text": "Explains how they differ (color and its cause, e.g., Fe impurities/irradiation)",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Amethyst is purple, colored by iron impurities plus natural irradiation; citrine is yellow-orange, from a different iron oxidation state (often heat). Others: smoky, rose, milky quartz."
+    },
+    {
+     "id": "s1q5",
+     "num": "1.5",
+     "type": "mc",
+     "prompt": "This mineral typically forms in:",
+     "points": 1,
+     "topic": "f",
+     "answerSource": "key",
+     "context": "The specimen at this station is quartz.",
+     "explanation": "Quartz crystallizes from silica-rich magmas (granite, pegmatite) and from hot silica-bearing fluids in hydrothermal veins.",
+     "choices": [
+      "High-pressure metamorphic zones",
+      "Hydrothermal veins and silica-rich igneous environments",
+      "Deep ocean sediments",
+      "Evaporite basins"
+     ],
+     "answer": 1
+    },
+    {
+     "id": "s1q6",
+     "num": "1.6",
+     "type": "free",
+     "prompt": "Explain why this mineral remains stable at Earth's surface compared to many other silicates. (Tiebreaker)",
+     "points": 2,
+     "topic": "b",
+     "answerSource": "key",
+     "context": "The specimen at this station is quartz.",
+     "explanation": "Quartz sits at the stable end of the Goldich dissolution series because of its strong, fully connected Si-O framework.",
+     "rubric": [
+      {
+       "text": "Strong Si-O bonds / fully linked framework of silica tetrahedra",
+       "pts": 1.0
+      },
+      {
+       "text": "So it resists chemical weathering (hard, inert, doesn't dissolve easily)",
+       "pts": 1.0
+      }
+     ],
+     "modelAnswer": "Quartz is a framework of strongly bonded Si-O tetrahedra with no weaker cations to leach out, so it is very resistant to chemical weathering; it also crystallizes last (lowest temperature), closest to surface conditions."
+    }
+   ]
+  },
+  {
+   "title": "Station 2",
+   "questions": [
+    {
+     "id": "s2q2",
+     "num": "2.2",
+     "type": "mc",
+     "prompt": "Fluorite's cleavage is described as:",
+     "points": 1,
+     "topic": "a",
+     "answerSource": "key",
+     "explanation": "Fluorite cleaves perfectly in four directions, splitting into octahedra.",
+     "choices": [
+      "Octahedral (4 perfect)",
+      "Cubic",
+      "Rhombohedral",
+      "None"
+     ],
+     "answer": 0
+    },
+    {
+     "id": "s2q3",
+     "num": "2.3",
+     "type": "free",
+     "prompt": "Fluorite often fluoresces under UV light. Explain what fluorescence is and why two samples of this mineral may glow differently.",
+     "points": 2,
+     "topic": "a",
+     "answerSource": "key",
+     "explanation": "The glow comes from trace activators, not from CaF₂ itself, so it varies from sample to sample.",
+     "rubric": [
+      {
+       "text": "Fluorescence: emission of visible light when exposed to UV, caused by activator impurities/defects (e.g., Eu²⁺)",
+       "pts": 1.0
+      },
+      {
+       "text": "Samples differ because their impurity content and crystal defects differ",
+       "pts": 1.0
+      }
+     ],
+     "modelAnswer": "Fluorescence is the emission of visible light while a mineral is exposed to ultraviolet light, caused by activator ions (such as Eu²⁺ or Y), impurities or defects. Two samples glow differently because they contain different impurities and defects."
+    },
+    {
+     "id": "s2q4",
+     "num": "2.4",
+     "type": "mc",
+     "prompt": "Fluorite is commonly deposited in:",
+     "points": 1,
+     "topic": "f",
+     "answerSource": "key",
+     "explanation": "Fluorite is a typical hydrothermal vein mineral, often with galena, sphalerite and barite.",
+     "choices": [
+      "Shallow-marine carbonate shelves",
+      "Sand dunes",
+      "Basalt flows",
+      "Hydrothermal veins"
+     ],
+     "answer": 3
+    },
+    {
+     "id": "s2q5",
+     "num": "2.5",
+     "type": "free",
+     "prompt": "Explain how fluorite can serve as an indicator mineral for certain ore deposits. (Tiebreaker)",
+     "points": 2,
+     "topic": "f",
+     "answerSource": "key",
+     "explanation": "Minerals that form from the same fluids as ores act as pathfinders for those ores.",
+     "rubric": [
+      {
+       "text": "Fluorite forms together with lead and zinc ores (galena, sphalerite) in hydrothermal deposits",
+       "pts": 1.0
+      },
+      {
+       "text": "So finding fluorite suggests nearby ore bodies",
+       "pts": 1.0
+      }
+     ],
+     "modelAnswer": "Fluorite commonly forms with lead and zinc ores such as galena and sphalerite (e.g., Mississippi Valley-type deposits), so its presence may indicate nearby ore bodies."
+    },
+    {
+     "id": "s2q6",
+     "num": "2.6",
+     "type": "free",
+     "prompt": "Describe one industrial or chemical use of fluorite.",
+     "points": 2,
+     "topic": "f",
+     "answerSource": "key",
+     "explanation": "Fluorite (CaF₂) is the main source of fluorine and a valuable flux.",
+     "rubric": [
+      {
+       "text": "Names a use: steelmaking flux, hydrofluoric acid production, optics/lenses, ceramic glazes",
+       "pts": 1.0
+      },
+      {
+       "text": "Describes it (e.g., lowers melting point of slag; source of fluorine for HF; low-dispersion lenses)",
+       "pts": 1.0
+      }
+     ],
+     "modelAnswer": "Fluorite is used as a flux in steelmaking: it lowers the melting point and viscosity of slag so impurities are removed more easily. (Also: making hydrofluoric acid, optical lenses, ceramic glazes.)"
+    }
+   ],
+   "context": "The specimen at this station is fluorite (identification skipped: no photo of the hand specimen)."
+  },
+  {
+   "title": "Station 3",
+   "questions": [
+    {
+     "id": "s3q2",
+     "num": "3.2",
+     "type": "mc",
+     "prompt": "Pyrite commonly displays what habit?",
+     "points": 1,
+     "topic": "a",
+     "answerSource": "key",
+     "explanation": "Pyrite is isometric and very often forms striated cubes (also pyritohedra and octahedra).",
+     "choices": [
+      "Hexagonal prisms",
+      "Cubes",
+      "Fibrous bundles",
+      "Trigonal plates"
+     ],
+     "answer": 1
+    },
+    {
+     "id": "s3q3",
+     "num": "3.3",
+     "type": "free",
+     "prompt": "Explain the process of acid mine drainage and the role pyrite plays in it. (Tiebreaker)",
+     "points": 2,
+     "topic": "f",
+     "answerSource": "key",
+     "explanation": "FeS₂ + O₂ + H₂O → Fe²⁺ + SO₄²⁻ + H⁺: oxidizing pyrite makes sulfuric acid.",
+     "rubric": [
+      {
+       "text": "Pyrite exposed by mining oxidizes (reacts with oxygen and water)",
+       "pts": 1.0
+      },
+      {
+       "text": "Producing sulfuric acid that releases iron and other harmful metals into runoff/water",
+       "pts": 1.0
+      }
+     ],
+     "modelAnswer": "Mining exposes pyrite to air and water; it oxidizes to produce sulfuric acid and dissolved Fe²⁺. The acidic water leaches harmful metals and drains into streams, contaminating water systems."
+    },
+    {
+     "id": "s3q4",
+     "num": "3.4",
+     "type": "mc",
+     "prompt": "Which property best differentiates pyrite from gold?",
+     "points": 1,
+     "topic": "a",
+     "answerSource": "key",
+     "explanation": "Pyrite is hard (6-6.5) with a greenish-black streak; gold is soft (2.5-3), malleable and has a golden-yellow streak.",
+     "choices": [
+      "Hardness and streak",
+      "Color",
+      "Transparency",
+      "Reaction with acid"
+     ],
+     "answer": 0
+    },
+    {
+     "id": "s3q5",
+     "num": "3.5",
+     "type": "free",
+     "prompt": "List two environments where pyrite forms.",
+     "points": 2,
+     "topic": "f",
+     "answerSource": "key",
+     "explanation": "Pyrite forms wherever iron and sulfur meet in reducing conditions.",
+     "rubric": [
+      {
+       "text": "First environment: sedimentary basins (black shale), hydrothermal veins, coal beds, or igneous rocks",
+       "pts": 1.0
+      },
+      {
+       "text": "Second environment from the list",
+       "pts": 1.0
+      }
+     ],
+     "modelAnswer": "Hydrothermal veins and sedimentary basins (organic-rich, low-oxygen muds such as black shale); also coal beds and some igneous rocks."
+    },
+    {
+     "id": "s3q6",
+     "num": "3.6",
+     "type": "free",
+     "prompt": "Describe why pyrite is considered unstable at Earth's surface.",
+     "points": 2,
+     "topic": "b",
+     "answerSource": "key",
+     "explanation": "Sulfides are out of equilibrium with an oxygen-rich atmosphere and weather quickly.",
+     "rubric": [
+      {
+       "text": "Pyrite readily oxidizes in air and water (it formed in reducing conditions)",
+       "pts": 1.0
+      },
+      {
+       "text": "Breaking down into iron oxides/hydroxides (goethite, hematite, limonite) or sulfates (jarosite)",
+       "pts": 1.0
+      }
+     ],
+     "modelAnswer": "Pyrite formed under reducing conditions, so in oxygen- and water-rich surface conditions it oxidizes readily, breaking down into iron oxides like goethite and hematite or sulfates like jarosite."
+    }
+   ],
+   "context": "The specimen at this station is pyrite (identification skipped: no photo of the hand specimen)."
+  },
+  {
+   "title": "Station 4",
+   "questions": [
+    {
+     "id": "s4q2",
+     "num": "4.2",
+     "type": "mc",
+     "prompt": "Calcite is well known for which optical property?",
+     "points": 1,
+     "topic": "a",
+     "answerSource": "key",
+     "explanation": "Clear calcite (Iceland spar) shows strong double refraction: objects viewed through it appear doubled.",
+     "choices": [
+      "Fluorescence",
+      "Play-of-color",
+      "Double Refraction",
+      "Opalescence"
+     ],
+     "answer": 2
+    },
+    {
+     "id": "s4q3",
+     "num": "4.3",
+     "type": "free",
+     "prompt": "Explain how calcite's reaction with dilute HCl helps identify carbonate rocks.",
+     "points": 2,
+     "topic": "a",
+     "answerSource": "key",
+     "explanation": "Effervescence in cold dilute HCl is a quick field test for calcite.",
+     "rubric": [
+      {
+       "text": "Calcite reacts with dilute HCl: the carbonate breaks down",
+       "pts": 1.0
+      },
+      {
+       "text": "Releasing CO₂ gas, seen as fizzing (effervescence), which identifies calcite-bearing rocks like limestone",
+       "pts": 1.0
+      }
+     ],
+     "modelAnswer": "CaCO₃ + 2HCl → CaCl₂ + H₂O + CO₂: the carbonate breaks down and releases CO₂ bubbles, so a rock that fizzes in dilute acid contains calcite (e.g., limestone, marble)."
+    },
+    {
+     "id": "s4q4",
+     "num": "4.4",
+     "type": "mc",
+     "prompt": "Calcite most commonly forms in:",
+     "points": 1,
+     "topic": "f",
+     "answerSource": "key",
+     "explanation": "Most calcite is precipitated by marine organisms (shells, reefs) or directly from seawater, forming limestone.",
+     "choices": [
+      "Continental rift zones",
+      "Marine environments",
+      "Hydrothermal vents",
+      "Subduction zones"
+     ],
+     "answer": 1
+    },
+    {
+     "id": "s4q5",
+     "num": "4.5",
+     "type": "free",
+     "prompt": "Compare calcite to quartz in terms of hardness and cleavage.",
+     "points": 2,
+     "topic": "a",
+     "answerSource": "key",
+     "explanation": "These two properties easily tell the common clear minerals apart.",
+     "rubric": [
+      {
+       "text": "Hardness: calcite 3 vs quartz 7",
+       "pts": 1.0
+      },
+      {
+       "text": "Cleavage: calcite has perfect rhombohedral cleavage (3 directions); quartz has none (conchoidal fracture)",
+       "pts": 1.0
+      }
+     ],
+     "modelAnswer": "Calcite is much softer (Mohs 3) than quartz (Mohs 7). Calcite has perfect rhombohedral cleavage in three directions, while quartz has no cleavage."
+    },
+    {
+     "id": "s4q6",
+     "num": "4.6",
+     "type": "free",
+     "prompt": "Name two geological materials or structures composed primarily of calcite.",
+     "points": 2,
+     "topic": "f",
+     "answerSource": "key",
+     "explanation": "These rocks are all made mostly of calcium carbonate.",
+     "rubric": [
+      {
+       "text": "First: limestone, marble, chalk, travertine (or similar: stalactites, coquina)",
+       "pts": 1.0
+      },
+      {
+       "text": "Second from the list",
+       "pts": 1.0
+      }
+     ],
+     "modelAnswer": "Limestone and marble (also chalk, travertine, stalactites)."
+    }
+   ],
+   "context": "The specimen at this station is calcite (identification skipped: no photo of the hand specimen)."
+  },
+  {
+   "title": "Station 5",
+   "questions": [
+    {
+     "id": "s5q1",
+     "num": "5.1",
+     "type": "short",
+     "prompt": "Identify the mineral group.",
+     "points": 2,
+     "topic": "a",
+     "answerSource": "key",
+     "explanation": "Thin, transparent-to-brown sheets peeling into flexible flakes are a mica.",
+     "figures": [
+      {
+       "src": 2,
+       "page": 4,
+       "imgs": [
+        "p4i1"
+       ]
+      }
+     ],
+     "accept": [
+      "mica",
+      "micas",
+      "mica group"
+     ]
+    },
+    {
+     "id": "s5q2",
+     "num": "5.2",
+     "type": "mc",
+     "prompt": "This mineral has perfect cleavage in how many directions?",
+     "points": 1,
+     "topic": "a",
+     "answerSource": "key",
+     "context": "The specimen at this station is a mica.",
+     "explanation": "Micas have one direction of perfect basal cleavage, which lets them split into thin sheets.",
+     "choices": [
+      "1",
+      "2",
+      "3",
+      "None"
+     ],
+     "answer": 0
+    },
+    {
+     "id": "s5q3",
+     "num": "5.3",
+     "type": "free",
+     "prompt": "Describe the difference between muscovite and biotite in terms of chemistry and metamorphic grade.",
+     "points": 2,
+     "topic": "b",
+     "answerSource": "key",
+     "context": "The specimen at this station is a mica.",
+     "explanation": "Fe and Mg make biotite dark; biotite is an index mineral for higher grade than chlorite/white mica.",
+     "rubric": [
+      {
+       "text": "Chemistry: muscovite is a light K-Al mica; biotite is a dark Fe-Mg-bearing mica",
+       "pts": 1.0
+      },
+      {
+       "text": "Metamorphic grade: biotite forms at higher grade (biotite zone follows the chlorite zone)",
+       "pts": 1.0
+      }
+     ],
+     "modelAnswer": "Muscovite is a light-colored potassium-aluminum mica; biotite is dark because it contains iron and magnesium. In metamorphism, biotite appears at a higher grade."
+    },
+    {
+     "id": "s5q4",
+     "num": "5.4",
+     "type": "free",
+     "prompt": "Explain how mica contributes to foliation in metamorphic rocks.",
+     "points": 2,
+     "topic": "e",
+     "answerSource": "key",
+     "context": "The specimen at this station is a mica.",
+     "explanation": "Foliation is the parallel alignment of platy minerals such as mica.",
+     "rubric": [
+      {
+       "text": "Platy mica grains align/grow perpendicular to the directed pressure",
+       "pts": 1.0
+      },
+      {
+       "text": "Creating the planar fabric (foliation) of slate, phyllite and schist",
+       "pts": 1.0
+      }
+     ],
+     "modelAnswer": "Under directed pressure, flat mica flakes rotate and grow perpendicular to the stress, so they line up into parallel sheets, giving the foliation of slate, phyllite and schist."
+    },
+    {
+     "id": "s5q5",
+     "num": "5.5",
+     "type": "mc",
+     "prompt": "This mineral is a key indicator for:",
+     "points": 1,
+     "topic": "e",
+     "answerSource": "key",
+     "context": "The specimen at this station is a mica.",
+     "explanation": "Micas (muscovite, then biotite) mark low- to medium-grade metamorphic zones.",
+     "choices": [
+      "High-temperature igneous rocks",
+      "Low- to medium-grade metamorphism",
+      "Evaporite deposits",
+      "Organic sedimentation"
+     ],
+     "answer": 1
+    },
+    {
+     "id": "s5q6",
+     "num": "5.6",
+     "type": "free",
+     "prompt": "Name one industrial use of this mineral and why it is effective.",
+     "points": 2,
+     "topic": "f",
+     "answerSource": "key",
+     "context": "The specimen at this station is a mica.",
+     "explanation": "Mica's sheets are heat-resistant, non-conductive and reflective.",
+     "rubric": [
+      {
+       "text": "Names a use: electrical insulators, cosmetics (shimmer), fireproof materials, paints",
+       "pts": 1.0
+      },
+      {
+       "text": "Explains why (e.g., heat-resistant, poor electrical conductor, splits into thin reflective sheets)",
+       "pts": 1.0
+      }
+     ],
+     "modelAnswer": "Electrical insulation: mica splits into thin sheets that resist heat and do not conduct electricity. (Also: cosmetics shimmer, fireproofing, paints.)"
+    }
+   ]
+  },
+  {
+   "title": "Station 6",
+   "questions": [
+    {
+     "id": "s6q2",
+     "num": "6.2",
+     "type": "mc",
+     "prompt": "Apatite belongs to which mineral group?",
+     "points": 1,
+     "topic": "b",
+     "answerSource": "key",
+     "explanation": "Apatite, Ca₅(PO₄)₃(F,Cl,OH), is a phosphate.",
+     "choices": [
+      "Carbonates",
+      "Sulfides",
+      "Halides",
+      "Phosphates"
+     ],
+     "answer": 3
+    },
+    {
+     "id": "s6q3",
+     "num": "6.3",
+     "type": "free",
+     "prompt": "Describe the typical crystal habit of apatite in igneous rocks.",
+     "points": 2,
+     "topic": "a",
+     "answerSource": "key",
+     "explanation": "Apatite is hexagonal and usually forms six-sided prisms.",
+     "rubric": [
+      {
+       "text": "Hexagonal prisms",
+       "pts": 1.0
+      },
+      {
+       "text": "Small/elongate (needle-like) accessory crystals; massive or granular also accepted",
+       "pts": 1.0
+      }
+     ],
+     "modelAnswer": "Small hexagonal prisms (often slender, needle-like accessory crystals); massive or granular forms also occur."
+    },
+    {
+     "id": "s6q4",
+     "num": "6.4",
+     "type": "free",
+     "prompt": "Explain how apatite is used in geochronology (U-Pb dating). (Tiebreaker)",
+     "points": 2,
+     "topic": "f",
+     "answerSource": "key",
+     "explanation": "Radiometric clocks need a parent isotope trapped in a crystal; apatite traps uranium.",
+     "rubric": [
+      {
+       "text": "Apatite incorporates uranium when it crystallizes",
+       "pts": 1.0
+      },
+      {
+       "text": "Measuring U decay to Pb gives crystallization/cooling ages and thermal histories",
+       "pts": 1.0
+      }
+     ],
+     "modelAnswer": "Apatite takes small amounts of uranium into its structure; the uranium decays to lead at a known rate, so measuring U and Pb gives the age at which the crystal formed or cooled, revealing thermal histories."
+    },
+    {
+     "id": "s6q5",
+     "num": "6.5",
+     "type": "mc",
+     "prompt": "Apatite commonly forms in which environment?",
+     "points": 1,
+     "topic": "f",
+     "answerSource": "key",
+     "explanation": "Apatite is a common accessory mineral in igneous rocks and is also the mineral of bones and teeth.",
+     "choices": [
+      "Evaporate basins",
+      "Deep marine ooze",
+      "Biological systems and magmatic systems",
+      "Coal beds"
+     ],
+     "answer": 2
+    },
+    {
+     "id": "s6q6",
+     "num": "6.6",
+     "type": "free",
+     "prompt": "Describe how apatite weathers at Earth's surface and how that influences soil composition.",
+     "points": 2,
+     "topic": "f",
+     "answerSource": "key",
+     "explanation": "Apatite is the main natural source of phosphorus in soils.",
+     "rubric": [
+      {
+       "text": "Apatite slowly dissolves/weathers, releasing phosphorus (and calcium)",
+       "pts": 1.0
+      },
+      {
+       "text": "Which enriches soils with phosphorus, a key plant nutrient (may alter to clays/hydroxylapatite)",
+       "pts": 1.0
+      }
+     ],
+     "modelAnswer": "Apatite slowly breaks down, releasing phosphate and calcium; this enriches soils in phosphorus, an essential plant nutrient."
+    }
+   ],
+   "context": "The specimen at this station is apatite (identification skipped: no photo of the hand specimen)."
+  },
+  {
+   "title": "Station 7",
+   "questions": [
+    {
+     "id": "s7q1",
+     "num": "7.1",
+     "type": "short",
+     "prompt": "Identify the specimen.",
+     "points": 2,
+     "topic": "a",
+     "answerSource": "key",
+     "explanation": "White, silky, parallel-fibrous crystals are ulexite.",
+     "figures": [
+      {
+       "src": 2,
+       "page": 3,
+       "imgs": [
+        "p3i1"
+       ]
+      }
+     ],
+     "accept": [
+      "ulexite",
+      "TV rock",
+      "television stone"
+     ]
+    },
+    {
+     "id": "s7q2",
+     "num": "7.2",
+     "type": "mc",
+     "prompt": "This mineral's \"TV rock\" effect occurs because:",
+     "points": 1,
+     "topic": "a",
+     "answerSource": "key",
+     "context": "The specimen at this station is ulexite.",
+     "explanation": "Its parallel fibers act like optical fibers, carrying an image from one polished face to the other.",
+     "choices": [
+      "It is fibrous and transmits light along fibers",
+      "It fluoresces intensely",
+      "It is a natural lens",
+      "It polarizes light strongly"
+     ],
+     "answer": 0
+    },
+    {
+     "id": "s7q3",
+     "num": "7.3",
+     "type": "free",
+     "prompt": "Explain how borate minerals like this mineral form in closed-basin evaporite environments.",
+     "points": 2,
+     "topic": "d",
+     "answerSource": "key",
+     "context": "The specimen at this station is ulexite.",
+     "explanation": "Closed basins lose water only by evaporation, so dissolved boron builds up until it crystallizes.",
+     "rubric": [
+      {
+       "text": "Boron-rich water (e.g., from volcanic springs) collects in a closed basin with no outlet",
+       "pts": 1.0
+      },
+      {
+       "text": "Water evaporates, concentrating the brine until borates precipitate",
+       "pts": 1.0
+      }
+     ],
+     "modelAnswer": "Boron-rich water, often from volcanic hot springs, drains into a closed (no-outlet) basin; evaporation concentrates the brine until borate minerals precipitate."
+    },
+    {
+     "id": "s7q4",
+     "num": "7.4",
+     "type": "free",
+     "prompt": "Describe the mineral's typical tenacity and luster.",
+     "points": 2,
+     "topic": "a",
+     "answerSource": "key",
+     "context": "The specimen at this station is ulexite.",
+     "explanation": "Fibrous aggregates give ulexite its silky sheen.",
+     "rubric": [
+      {
+       "text": "Tenacity: brittle",
+       "pts": 1.0
+      },
+      {
+       "text": "Luster: silky (vitreous on fiber ends)",
+       "pts": 1.0
+      }
+     ],
+     "modelAnswer": "Brittle, with a silky luster (vitreous on the ends of the fibers)."
+    },
+    {
+     "id": "s7q5",
+     "num": "7.5",
+     "type": "mc",
+     "prompt": "This mineral commonly occurs with:",
+     "points": 1,
+     "topic": "a",
+     "answerSource": "key",
+     "context": "The specimen at this station is ulexite.",
+     "explanation": "Ulexite is found with other borates such as borax and kernite in borate deposits.",
+     "choices": [
+      "Halite",
+      "Gypsum",
+      "Other borates",
+      "Quartz"
+     ],
+     "answer": 2
+    },
+    {
+     "id": "s7q6",
+     "num": "7.6",
+     "type": "free",
+     "prompt": "Describe conditions that cause borate minerals to precipitate.",
+     "points": 2,
+     "topic": "d",
+     "answerSource": "key",
+     "context": "The specimen at this station is ulexite.",
+     "explanation": "Borates need both a boron source and strong evaporation.",
+     "rubric": [
+      {
+       "text": "High evaporation in an arid climate",
+       "pts": 1.0
+      },
+      {
+       "text": "Boron-rich brines (in closed basins)",
+       "pts": 1.0
+      }
+     ],
+     "modelAnswer": "An arid climate with high evaporation acting on boron-rich brines in closed basins."
+    }
+   ]
+  },
+  {
+   "title": "Station 8",
+   "questions": [
+    {
+     "id": "s8q1",
+     "num": "8.1",
+     "type": "short",
+     "prompt": "Identify the specimen.",
+     "points": 2,
+     "topic": "a",
+     "answerSource": "key",
+     "explanation": "Royal blue mineral with white veins and no pyrite flecks is sodalite.",
+     "figures": [
+      {
+       "src": 2,
+       "page": 8,
+       "imgs": [
+        "p8i1"
+       ]
+      }
+     ],
+     "accept": [
+      "sodalite"
+     ]
+    },
+    {
+     "id": "s8q2",
+     "num": "8.2",
+     "type": "mc",
+     "prompt": "This mineral is typically associated with:",
+     "points": 1,
+     "topic": "c",
+     "answerSource": "key",
+     "context": "The specimen at this station is sodalite.",
+     "explanation": "Sodalite is a feldspathoid found in silica-undersaturated rocks like nepheline syenite.",
+     "choices": [
+      "Mafic extrusive rock",
+      "Meteorites",
+      "Organic sediments",
+      "Silica-poor igneous rocks like nepheline syenite"
+     ],
+     "answer": 3
+    },
+    {
+     "id": "s8q3",
+     "num": "8.3",
+     "type": "free",
+     "prompt": "Compare this mineral to lazurite in terms of color and sulfur content.",
+     "points": 2,
+     "topic": "b",
+     "answerSource": "key",
+     "context": "The specimen at this station is sodalite.",
+     "explanation": "Both are sodalite-group feldspathoids, but sulfur gives lazurite its intense ultramarine color.",
+     "rubric": [
+      {
+       "text": "Lazurite is a deeper ultramarine blue (often with pyrite flecks); sodalite is royal blue with white veins",
+       "pts": 1.0
+      },
+      {
+       "text": "Lazurite contains sulfur; sodalite contains chlorine and little or no sulfur",
+       "pts": 1.0
+      }
+     ],
+     "modelAnswer": "Lazurite (in lapis lazuli) is a deeper ultramarine blue, contains sulfur and often has pyrite flecks; sodalite is a royal blue, often with white veins, and contains chlorine rather than sulfur."
+    },
+    {
+     "id": "s8q4",
+     "num": "8.4",
+     "type": "mc",
+     "prompt": "This mineral belongs to which family?",
+     "points": 1,
+     "topic": "b",
+     "answerSource": "key",
+     "context": "The specimen at this station is sodalite.",
+     "explanation": "Sodalite, Na₈(Al₆Si₆O₂₄)Cl₂, is a feldspathoid: a silica-poor framework silicate.",
+     "choices": [
+      "Carbonates",
+      "Feldspathoids",
+      "Halides",
+      "Oxides"
+     ],
+     "answer": 1
+    },
+    {
+     "id": "s8q5",
+     "num": "8.5",
+     "type": "free",
+     "prompt": "Explain why sodalite cannot form in silica-rich magmas.",
+     "points": 2,
+     "topic": "c",
+     "answerSource": "key",
+     "context": "The specimen at this station is sodalite.",
+     "explanation": "Feldspathoids and quartz never occur together; extra silica converts feldspathoids into feldspars.",
+     "rubric": [
+      {
+       "text": "Sodalite is silica-undersaturated (a feldspathoid)",
+       "pts": 1.0
+      },
+      {
+       "text": "With excess silica, it reacts/breaks down to form feldspar instead (it can't coexist with quartz)",
+       "pts": 1.0
+      }
+     ],
+     "modelAnswer": "Feldspathoids form only when there is too little silica to make feldspar. In silica-rich magma the extra silica would react with it to form feldspar (and quartz), so sodalite is not stable."
+    },
+    {
+     "id": "s8q6",
+     "num": "8.6",
+     "type": "free",
+     "prompt": "Describe one identifying property of sodalite besides color.",
+     "points": 2,
+     "topic": "a",
+     "answerSource": "key",
+     "context": "The specimen at this station is sodalite.",
+     "explanation": "A white streak distinguishes sodalite from blue azurite (blue streak) and lapis with pyrite.",
+     "rubric": [
+      {
+       "text": "Names a property: white streak, poor cleavage, or orange fluorescence (also hardness 5.5-6)",
+       "pts": 1.0
+      },
+      {
+       "text": "Describes it correctly",
+       "pts": 1.0
+      }
+     ],
+     "modelAnswer": "Its streak is white, even though the mineral is deep blue (also: poor cleavage, weak orange fluorescence under UV)."
+    }
+   ]
+  },
+  {
+   "title": "Station 9",
+   "questions": [
+    {
+     "id": "s9q1",
+     "num": "9.1",
+     "type": "short",
+     "prompt": "Identify the specimen (the rock in this outcrop).",
+     "points": 2,
+     "topic": "d",
+     "answerSource": "key",
+     "explanation": "Dark gray, fine-grained rock breaking into thin, flaky layers in a road cut is shale.",
+     "figures": [
+      {
+       "src": 2,
+       "page": 2,
+       "imgs": [
+        "p2i1"
+       ]
+      }
+     ],
+     "accept": [
+      "shale"
+     ]
+    },
+    {
+     "id": "s9q2",
+     "num": "9.2",
+     "type": "mc",
+     "prompt": "This rock's defining property is:",
+     "points": 1,
+     "topic": "d",
+     "answerSource": "key",
+     "context": "The rock at this station is shale.",
+     "explanation": "Fissility, the ability to split into thin layers, separates shale from mudstone.",
+     "choices": [
+      "Vesicles",
+      "Fissility",
+      "Glassy texture",
+      "Crystals larger than 5 mm"
+     ],
+     "answer": 1
+    },
+    {
+     "id": "s9q3",
+     "num": "9.3",
+     "type": "free",
+     "prompt": "Explain how clay minerals compact to form this rock.",
+     "points": 2,
+     "topic": "d",
+     "answerSource": "key",
+     "context": "The rock at this station is shale.",
+     "explanation": "Compaction and alignment of platy clays create shale's layering.",
+     "rubric": [
+      {
+       "text": "As sediment is buried, water is squeezed out (compaction)",
+       "pts": 1.0
+      },
+      {
+       "text": "Flat clay particles align parallel to each other, producing a fissile rock",
+       "pts": 1.0
+      }
+     ],
+     "modelAnswer": "During burial, the weight of overlying sediment squeezes water out of mud and the flat clay flakes rotate into parallel alignment, compacting into fissile shale."
+    },
+    {
+     "id": "s9q4",
+     "num": "9.4",
+     "type": "free",
+     "prompt": "Describe two environments where this rock forms.",
+     "points": 2,
+     "topic": "d",
+     "answerSource": "key",
+     "context": "The rock at this station is shale.",
+     "explanation": "Clay settles only in calm, low-energy water.",
+     "rubric": [
+      {
+       "text": "First low-energy environment: lakes, deep marine, floodplains, lagoons (also deltas, tidal flats)",
+       "pts": 1.0
+      },
+      {
+       "text": "Second environment from the list",
+       "pts": 1.0
+      }
+     ],
+     "modelAnswer": "Lakes and deep marine basins (also floodplains and lagoons): quiet water where clay can settle."
+    },
+    {
+     "id": "s9q5",
+     "num": "9.5",
+     "type": "mc",
+     "prompt": "When heated and compressed, this rock first metamorphoses into:",
+     "points": 1,
+     "topic": "e",
+     "answerSource": "key",
+     "context": "The rock at this station is shale.",
+     "explanation": "Shale becomes slate at low grade, then phyllite, schist and gneiss with increasing grade.",
+     "choices": [
+      "Quartzite",
+      "Slate",
+      "Marble",
+      "Schist"
+     ],
+     "answer": 1
+    },
+    {
+     "id": "s9q6",
+     "num": "9.6",
+     "type": "free",
+     "prompt": "Describe one sedimentary structure you might find preserved in this rock.",
+     "points": 2,
+     "topic": "d",
+     "answerSource": "key",
+     "context": "The rock at this station is shale.",
+     "explanation": "Fine mud preserves delicate surface features well.",
+     "rubric": [
+      {
+       "text": "Names a structure: mud cracks, ripple marks, fossil imprints (also laminations, raindrop prints)",
+       "pts": 1.0
+      },
+      {
+       "text": "Describes it / what it indicates",
+       "pts": 1.0
+      }
+     ],
+     "modelAnswer": "Mud cracks: polygonal cracks formed when wet mud dried out, showing the sediment was exposed to air. (Also ripple marks, fossil imprints.)"
+    }
+   ]
+  },
+  {
+   "title": "Station 10",
+   "questions": [
+    {
+     "id": "s10q1",
+     "num": "10.1",
+     "type": "short",
+     "prompt": "Identify this rock.",
+     "points": 2,
+     "topic": "d",
+     "answerSource": "key",
+     "explanation": "A rock made of many small, round, sand-sized grains (ooids) is oolitic limestone.",
+     "figures": [
+      {
+       "src": 2,
+       "page": 6,
+       "imgs": [
+        "p6i1"
+       ]
+      }
+     ],
+     "accept": [
+      "oolitic limestone",
+      "oolite",
+      "oolitic limestone (oolite)",
+      "limestone"
+     ]
+    },
+    {
+     "id": "s10q2",
+     "num": "10.2",
+     "type": "mc",
+     "prompt": "Ooids form through:",
+     "points": 1,
+     "topic": "d",
+     "answerSource": "key",
+     "context": "The rock at this station is oolitic limestone.",
+     "explanation": "Ooids grow as grains roll around in warm water and gain concentric coatings of CaCO₃.",
+     "choices": [
+      "Silica and cementation",
+      "Abrasion by sand dunes",
+      "Rolling and coating in calcium carbonate",
+      "Volcanic precipitation"
+     ],
+     "answer": 2
+    },
+    {
+     "id": "s10q3",
+     "num": "10.3",
+     "type": "free",
+     "prompt": "Explain how wave agitation contributes to ooid formation.",
+     "points": 2,
+     "topic": "d",
+     "answerSource": "key",
+     "context": "The rock at this station is oolitic limestone.",
+     "explanation": "Constant motion gives ooids their spherical shape and concentric layers.",
+     "rubric": [
+      {
+       "text": "Waves/currents keep grains moving and suspended (rolling)",
+       "pts": 1.0
+      },
+      {
+       "text": "So CaCO₃ precipitates evenly around them layer by layer, building concentric coatings",
+       "pts": 1.0
+      }
+     ],
+     "modelAnswer": "Waves and tidal currents keep the grains rolling and suspended, so calcium carbonate precipitates evenly on all sides, building round, concentric layers."
+    },
+    {
+     "id": "s10q4",
+     "num": "10.4",
+     "type": "free",
+     "prompt": "Describe the texture and grain arrangement of this rock.",
+     "points": 2,
+     "topic": "d",
+     "answerSource": "key",
+     "context": "The rock at this station is oolitic limestone.",
+     "explanation": "Ooids give the rock a texture like fish eggs ('oolite' means egg stone).",
+     "rubric": [
+      {
+       "text": "Oolitic texture: small rounded/spherical carbonate grains (ooids)",
+       "pts": 1.0
+      },
+      {
+       "text": "Grains are well sorted and packed together, cemented by calcite",
+       "pts": 1.0
+      }
+     ],
+     "modelAnswer": "Oolitic: made of small, round, well-sorted, sand-sized carbonate spheres packed together and cemented by calcite."
+    },
+    {
+     "id": "s10q5",
+     "num": "10.5",
+     "type": "mc",
+     "prompt": "This rock indicates:",
+     "points": 1,
+     "topic": "d",
+     "answerSource": "key",
+     "context": "The rock at this station is oolitic limestone.",
+     "explanation": "Ooids form today in warm, shallow, agitated water such as the Bahamas banks.",
+     "choices": [
+      "Deep-marine environments",
+      "Warm, shallow, high-energy water",
+      "Glacial streams",
+      "Volcanic vents"
+     ],
+     "answer": 1
+    },
+    {
+     "id": "s10q6",
+     "num": "10.6",
+     "type": "free",
+     "prompt": "Explain the chemical reason this rock reacts vigorously with acid.",
+     "points": 2,
+     "topic": "b",
+     "answerSource": "key",
+     "context": "The rock at this station is oolitic limestone.",
+     "explanation": "Carbonates release CO₂ when attacked by acid.",
+     "rubric": [
+      {
+       "text": "It is made of calcite (calcium carbonate)",
+       "pts": 1.0
+      },
+      {
+       "text": "Acid dissolves the carbonate, releasing CO₂ gas (fizzing)",
+       "pts": 1.0
+      }
+     ],
+     "modelAnswer": "It is made of calcite (CaCO₃), which dissolves in acid: CaCO₃ + 2H⁺ → Ca²⁺ + H₂O + CO₂, and the CO₂ bubbles cause the fizzing."
+    }
+   ]
+  },
+  {
+   "title": "Station 11",
+   "questions": [
+    {
+     "id": "s11q2",
+     "num": "11.2",
+     "type": "mc",
+     "prompt": "Granite is best described as:",
+     "points": 1,
+     "topic": "c",
+     "answerSource": "key",
+     "explanation": "Granite is silica-rich (felsic) and coarse-grained because it crystallized underground (intrusive).",
+     "choices": [
+      "Felsic and intrusive",
+      "Felsic and extrusive",
+      "Mafic and intrusive",
+      "Mafic and extrusive"
+     ],
+     "answer": 0
+    },
+    {
+     "id": "s11q3",
+     "num": "11.3",
+     "type": "free",
+     "prompt": "Explain how slow cooling produces granite's coarse-grained texture.",
+     "points": 2,
+     "topic": "c",
+     "answerSource": "key",
+     "explanation": "Cooling rate controls crystal size: slow cooling, large crystals.",
+     "rubric": [
+      {
+       "text": "Magma cools slowly deep underground (insulated by surrounding rock)",
+       "pts": 1.0
+      },
+      {
+       "text": "Giving crystals time to grow large and visible (phaneritic)",
+       "pts": 1.0
+      }
+     ],
+     "modelAnswer": "Deep underground, the surrounding rock insulates the magma so it cools slowly; atoms have time to migrate to growing crystals, so few, large, visible crystals form."
+    },
+    {
+     "id": "s11q4",
+     "num": "11.4",
+     "type": "free",
+     "prompt": "List three minerals present in most samples of granite.",
+     "points": 3,
+     "topic": "c",
+     "answerSource": "key",
+     "explanation": "Granite is a felsic rock dominated by quartz and feldspars with some dark minerals.",
+     "rubric": [
+      {
+       "text": "Quartz",
+       "pts": 1
+      },
+      {
+       "text": "Feldspar (K-feldspar and/or plagioclase)",
+       "pts": 1
+      },
+      {
+       "text": "Mica (biotite/muscovite) or amphibole",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Quartz, feldspar (orthoclase/microcline and plagioclase), and mica (biotite or muscovite); amphibole (hornblende) is also accepted."
+    },
+    {
+     "id": "s11q5",
+     "num": "11.5",
+     "type": "mc",
+     "prompt": "Granite typically forms at:",
+     "points": 1,
+     "topic": "c",
+     "answerSource": "key",
+     "explanation": "Granitic magmas form where subduction or collision melts continental crust at convergent margins.",
+     "choices": [
+      "Mid-ocean ridges",
+      "Hotspot volcanoes",
+      "Convergent continental margins",
+      "Transform boundaries"
+     ],
+     "answer": 2
+    },
+    {
+     "id": "s11q6",
+     "num": "11.6",
+     "type": "free",
+     "prompt": "Explain how granite contributes to continental crust buoyancy. (Tiebreaker)",
+     "points": 2,
+     "topic": "c",
+     "answerSource": "key",
+     "explanation": "Low-density felsic rock makes continents buoyant (isostasy).",
+     "rubric": [
+      {
+       "text": "Granite has a low density (about 2.7 g/cm³) because it is rich in silica and light minerals (quartz, feldspar)",
+       "pts": 1.0
+      },
+      {
+       "text": "So granitic continental crust floats higher on the mantle than denser basaltic oceanic crust and resists subduction",
+       "pts": 1.0
+      }
+     ],
+     "modelAnswer": "Granite is rich in silica and light minerals like quartz and feldspar, so it is less dense than basaltic oceanic crust and the mantle; continental crust therefore floats high and resists subduction."
+    }
+   ],
+   "context": "The rock at this station is granite (identification skipped: no photo of the hand specimen)."
+  },
+  {
+   "title": "Station 12",
+   "questions": [
+    {
+     "id": "s12q1",
+     "num": "12.1",
+     "type": "short",
+     "prompt": "Identify the specimen.",
+     "points": 2,
+     "topic": "c",
+     "answerSource": "key",
+     "explanation": "A dark gray, fine-grained igneous rock (here with a few small green olivine crystals) is basalt.",
+     "figures": [
+      {
+       "src": 2,
+       "page": 9,
+       "imgs": [
+        "p9i1"
+       ]
+      }
+     ],
+     "accept": [
+      "basalt",
+      "olivine basalt"
+     ]
+    },
+    {
+     "id": "s12q2",
+     "num": "12.2",
+     "type": "mc",
+     "prompt": "This rock forms primarily from:",
+     "points": 1,
+     "topic": "c",
+     "answerSource": "key",
+     "context": "The rock at this station is basalt.",
+     "explanation": "Basalt comes from runny, silica-poor (mafic) magma produced by partial melting of the mantle.",
+     "choices": [
+      "Silica-rich magma",
+      "Organic accumulation",
+      "Partial melting of granitic crust",
+      "Mafic, low-viscosity magma"
+     ],
+     "answer": 3
+    },
+    {
+     "id": "s12q3",
+     "num": "12.3",
+     "type": "free",
+     "prompt": "Describe this rock's cooling rate and resulting grain size.",
+     "points": 2,
+     "topic": "c",
+     "answerSource": "key",
+     "context": "The rock at this station is basalt.",
+     "explanation": "Rapid cooling leaves little time for crystals to grow.",
+     "rubric": [
+      {
+       "text": "Fast cooling (at or near the surface)",
+       "pts": 1.0
+      },
+      {
+       "text": "Fine-grained (crystals too small to see; aphanitic)",
+       "pts": 1.0
+      }
+     ],
+     "modelAnswer": "It cools quickly as lava at or near the surface, so its crystals are fine-grained (aphanitic, mostly microscopic)."
+    },
+    {
+     "id": "s12q4",
+     "num": "12.4",
+     "type": "free",
+     "prompt": "Name one environment this rock forms in.",
+     "points": 2,
+     "topic": "c",
+     "answerSource": "key",
+     "context": "The rock at this station is basalt.",
+     "explanation": "Basalt erupts wherever the mantle partially melts: ridges, hotspots and rifts.",
+     "rubric": [
+      {
+       "text": "Mid-ocean ridges, hotspots (e.g., Hawaii) or continental rifts/flood basalts",
+       "pts": 2
+      }
+     ],
+     "modelAnswer": "Mid-ocean ridges (also hotspots like Hawaii, and continental rifts)."
+    },
+    {
+     "id": "s12q5",
+     "num": "12.5",
+     "type": "mc",
+     "prompt": "This rock's dark color is due to:",
+     "points": 1,
+     "topic": "c",
+     "answerSource": "key",
+     "context": "The rock at this station is basalt.",
+     "explanation": "Iron- and magnesium-rich minerals (pyroxene, olivine, Ca-plagioclase) make basalt dark.",
+     "choices": [
+      "Quartz content",
+      "Sulfide inclusions",
+      "Organic carbon",
+      "Mafic minerals like pyroxene and olivine"
+     ],
+     "answer": 3
+    },
+    {
+     "id": "s12q6",
+     "num": "12.6",
+     "type": "free",
+     "prompt": "Explain how this rock weathers relative to granite in humid climates.",
+     "points": 2,
+     "topic": "f",
+     "answerSource": "key",
+     "context": "The rock at this station is basalt.",
+     "explanation": "The Goldich dissolution series: high-temperature minerals weather first.",
+     "rubric": [
+      {
+       "text": "Basalt weathers faster than granite",
+       "pts": 1.0
+      },
+      {
+       "text": "Because its mafic minerals (olivine, pyroxene, Ca-plagioclase) formed at high temperature and are less stable at the surface",
+       "pts": 1.0
+      }
+     ],
+     "modelAnswer": "Basalt weathers faster, because its mafic minerals (olivine, pyroxene, calcium plagioclase) formed at high temperatures and are chemically unstable in warm, wet surface conditions, unlike granite's quartz."
+    }
+   ]
+  },
+  {
+   "title": "Station 13",
+   "questions": [
+    {
+     "id": "s13q2",
+     "num": "13.2",
+     "type": "mc",
+     "prompt": "Scoria's vesicles form from:",
+     "points": 1,
+     "topic": "c",
+     "answerSource": "key",
+     "explanation": "Dissolved gases come out of solution as basaltic magma rises and erupts, leaving bubbles frozen in the rock.",
+     "choices": [
+      "Gas escaping basaltic magma",
+      "Water evaporating",
+      "Cooling in water",
+      "Abrasion"
+     ],
+     "answer": 0
+    },
+    {
+     "id": "s13q3",
+     "num": "13.3",
+     "type": "free",
+     "prompt": "Compare scoria's density to pumice and explain why.",
+     "points": 2,
+     "topic": "c",
+     "answerSource": "key",
+     "explanation": "Composition and vesicle volume control the density of vesicular rocks.",
+     "rubric": [
+      {
+       "text": "Scoria is denser than pumice (scoria sinks; pumice can float)",
+       "pts": 1.0
+      },
+      {
+       "text": "Because scoria is mafic with thicker walls/fewer vesicles, while pumice is felsic with more, smaller vesicles (frothy glass)",
+       "pts": 1.0
+      }
+     ],
+     "modelAnswer": "Scoria is denser: it is mafic (heavier minerals) with fewer vesicles and thicker walls, while pumice is felsic, frothy glass that is mostly gas bubbles and can float."
+    },
+    {
+     "id": "s13q4",
+     "num": "13.4",
+     "type": "free",
+     "prompt": "Describe the typical composition of scoria.",
+     "points": 2,
+     "topic": "c",
+     "answerSource": "key",
+     "explanation": "Scoria is essentially vesicular basalt.",
+     "rubric": [
+      {
+       "text": "Mafic (basaltic) composition",
+       "pts": 1.0
+      },
+      {
+       "text": "Minerals such as pyroxene, olivine and Ca-plagioclase (often in dark glass)",
+       "pts": 1.0
+      }
+     ],
+     "modelAnswer": "Mafic (basaltic to andesitic): pyroxene, olivine and calcium-rich plagioclase, often with dark volcanic glass."
+    },
+    {
+     "id": "s13q5",
+     "num": "13.5",
+     "type": "mc",
+     "prompt": "Scoria often forms during:",
+     "points": 1,
+     "topic": "c",
+     "answerSource": "key",
+     "explanation": "Mildly explosive Strombolian eruptions throw out gas-rich basalt clots that build cinder (scoria) cones.",
+     "choices": [
+      "Phreatomagmatic eruptions",
+      "Strombolian eruptions",
+      "Ultramafic intrusions",
+      "Ash-flow tuffs"
+     ],
+     "answer": 1
+    },
+    {
+     "id": "s13q6",
+     "num": "13.6",
+     "type": "free",
+     "prompt": "Explain how vesicle size indicates gas content during eruption.",
+     "points": 2,
+     "topic": "c",
+     "answerSource": "key",
+     "explanation": "Bubbles grow and coalesce until the lava solidifies, so their size records degassing.",
+     "rubric": [
+      {
+       "text": "Vesicle size/abundance reflects the amount of gas dissolved in the magma",
+       "pts": 1.0
+      },
+      {
+       "text": "And how fast gas was released (larger vesicles: more gas/more time to grow and merge before cooling)",
+       "pts": 1.0
+      }
+     ],
+     "modelAnswer": "Vesicle size and number record how much gas the magma held and how quickly it escaped: lots of gas, and time for bubbles to grow and merge before the lava froze, makes larger vesicles."
+    }
+   ],
+   "context": "The rock at this station is scoria (identification skipped: no photo of the hand specimen)."
+  },
+  {
+   "title": "Station 14",
+   "questions": [
+    {
+     "id": "s14q1",
+     "num": "14.1",
+     "type": "short",
+     "prompt": "Identify the specimen.",
+     "points": 2,
+     "topic": "d",
+     "answerSource": "key",
+     "explanation": "A pinkish, coarse sandstone with visible pink feldspar grains is arkose.",
+     "figures": [
+      {
+       "src": 2,
+       "page": 7,
+       "imgs": [
+        "p7i1"
+       ]
+      }
+     ],
+     "accept": [
+      "arkose",
+      "arkosic sandstone"
+     ]
+    },
+    {
+     "id": "s14q2",
+     "num": "14.2",
+     "type": "mc",
+     "prompt": "This rock is rich in:",
+     "points": 1,
+     "topic": "d",
+     "answerSource": "key",
+     "context": "The rock at this station is arkose.",
+     "explanation": "Arkose is sandstone with at least 25% feldspar.",
+     "choices": [
+      "Gypsum",
+      "Feldspar",
+      "Olivine",
+      "Pyroxene"
+     ],
+     "answer": 1
+    },
+    {
+     "id": "s14q3",
+     "num": "14.3",
+     "type": "free",
+     "prompt": "Explain what rapid erosion and short transport distance imply about this rock's formation.",
+     "points": 2,
+     "topic": "d",
+     "answerSource": "key",
+     "context": "The rock at this station is arkose.",
+     "explanation": "Immature sediment like arkose records short, fast transport.",
+     "rubric": [
+      {
+       "text": "Sediment was deposited close to its source (short transport)",
+       "pts": 1.0
+      },
+      {
+       "text": "In a high-energy setting with rapid erosion/burial, so there was little time for weathering",
+       "pts": 1.0
+      }
+     ],
+     "modelAnswer": "The sediment was eroded quickly from a nearby source and deposited after a short trip in a high-energy setting, so grains had little time to weather or round."
+    },
+    {
+     "id": "s14q4",
+     "num": "14.4",
+     "type": "free",
+     "prompt": "Describe the sorting and rounding of grains in this rock.",
+     "points": 2,
+     "topic": "d",
+     "answerSource": "key",
+     "context": "The rock at this station is arkose.",
+     "explanation": "Short transport doesn't sort or round grains.",
+     "rubric": [
+      {
+       "text": "Poorly sorted",
+       "pts": 1.0
+      },
+      {
+       "text": "Angular (to subangular) grains",
+       "pts": 1.0
+      }
+     ],
+     "modelAnswer": "Poorly sorted with angular grains."
+    },
+    {
+     "id": "s14q5",
+     "num": "14.5",
+     "type": "mc",
+     "prompt": "This rock commonly forms near:",
+     "points": 1,
+     "topic": "d",
+     "answerSource": "key",
+     "context": "The rock at this station is arkose.",
+     "explanation": "Arkose forms from eroded granite deposited quickly nearby, as in alluvial fans.",
+     "choices": [
+      "Coastal swamps",
+      "Deep ocean basins",
+      "Alluvial fans near granitic mountains",
+      "Reef environments"
+     ],
+     "answer": 2
+    },
+    {
+     "id": "s14q6",
+     "num": "14.6",
+     "type": "free",
+     "prompt": "Explain why feldspar survives long enough to be preserved in this rock.",
+     "points": 2,
+     "topic": "d",
+     "answerSource": "key",
+     "context": "The rock at this station is arkose.",
+     "explanation": "Feldspar is less stable than quartz, so its survival points to fast, dry or high-energy conditions.",
+     "rubric": [
+      {
+       "text": "Limited chemical weathering (arid climate or rapid erosion)",
+       "pts": 1.0
+      },
+      {
+       "text": "Rapid burial / short transport preserves it before it turns to clay",
+       "pts": 1.0
+      }
+     ],
+     "modelAnswer": "Feldspar normally weathers to clay, but in arid climates or with rapid erosion, short transport and quick burial, there isn't time for chemical weathering to destroy it."
+    }
+   ]
+  },
+  {
+   "title": "Station 15",
+   "questions": [
+    {
+     "id": "s15q1",
+     "num": "15.1",
+     "type": "short",
+     "prompt": "Identify the specimen.",
+     "points": 2,
+     "topic": "c",
+     "answerSource": "key",
+     "explanation": "Black, glassy rock with smooth, curved conchoidal fracture surfaces is obsidian.",
+     "figures": [
+      {
+       "src": 2,
+       "page": 10,
+       "imgs": [
+        "p10i1"
+       ]
+      }
+     ],
+     "accept": [
+      "obsidian",
+      "volcanic glass"
+     ]
+    },
+    {
+     "id": "s15q2",
+     "num": "15.2",
+     "type": "mc",
+     "prompt": "Which texture best describes this rock?",
+     "points": 1,
+     "topic": "c",
+     "answerSource": "key",
+     "context": "The rock at this station is obsidian.",
+     "explanation": "Obsidian is volcanic glass: a glassy texture.",
+     "choices": [
+      "Vesicular",
+      "Glassy",
+      "Porphyritic",
+      "Pegmatitic"
+     ],
+     "answer": 1
+    },
+    {
+     "id": "s15q3",
+     "num": "15.3",
+     "type": "free",
+     "prompt": "Explain why this rock lacks a crystalline texture. (Tiebreaker)",
+     "points": 2,
+     "topic": "c",
+     "answerSource": "key",
+     "context": "The rock at this station is obsidian.",
+     "explanation": "Quenching a melt produces glass instead of crystals.",
+     "rubric": [
+      {
+       "text": "Lava cooled extremely rapidly",
+       "pts": 1.0
+      },
+      {
+       "text": "Too fast for atoms to arrange into crystals (high-viscosity felsic melt), forming glass",
+       "pts": 1.0
+      }
+     ],
+     "modelAnswer": "The silica-rich lava cooled so quickly (and was so viscous) that atoms couldn't organize into crystal lattices, so it froze as glass."
+    },
+    {
+     "id": "s15q4",
+     "num": "15.4",
+     "type": "mc",
+     "prompt": "This rock typically forms in which environment:",
+     "points": 1,
+     "topic": "c",
+     "answerSource": "key",
+     "context": "The rock at this station is obsidian.",
+     "explanation": "Obsidian forms when viscous, silica-rich (rhyolitic) lava cools rapidly.",
+     "choices": [
+      "Deep-sea vents",
+      "Rapid cooling of felsic lava",
+      "Slow cooling of magma underground",
+      "Contact metamorphism"
+     ],
+     "answer": 1
+    },
+    {
+     "id": "s15q5",
+     "num": "15.5",
+     "type": "free",
+     "prompt": "Name one igneous rock commonly associated with this rock and explain why.",
+     "points": 2,
+     "topic": "c",
+     "answerSource": "key",
+     "context": "The rock at this station is obsidian.",
+     "explanation": "Obsidian, rhyolite and pumice share a rhyolitic composition.",
+     "rubric": [
+      {
+       "text": "Names rhyolite or pumice",
+       "pts": 1.0
+      },
+      {
+       "text": "Explains: same felsic magma, but different cooling rate/gas content",
+       "pts": 1.0
+      }
+     ],
+     "modelAnswer": "Rhyolite (or pumice): they come from the same felsic magma; rhyolite cooled a bit more slowly and formed tiny crystals, and pumice formed when gas-rich magma frothed."
+    },
+    {
+     "id": "s15q6",
+     "num": "15.6",
+     "type": "free",
+     "prompt": "Name one practical/historical use of this rock.",
+     "points": 2,
+     "topic": "f",
+     "answerSource": "key",
+     "context": "The rock at this station is obsidian.",
+     "explanation": "Conchoidal fracture gives obsidian edges sharper than steel.",
+     "rubric": [
+      {
+       "text": "Names a use: arrowheads, knives, surgical blades, decorative stone",
+       "pts": 1.0
+      },
+      {
+       "text": "Explains (it fractures conchoidally into extremely sharp edges)",
+       "pts": 1.0
+      }
+     ],
+     "modelAnswer": "Arrowheads and knives: obsidian breaks with conchoidal fracture into extremely sharp edges (also used for surgical scalpels and as decorative stone)."
+    }
+   ]
+  }
+ ]
+}

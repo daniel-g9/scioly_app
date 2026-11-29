@@ -1,0 +1,887 @@
+{
+ "id": "usc26",
+ "title": "USC Invitational 2026",
+ "tournament": "USC Invitational",
+ "year": 2026,
+ "division": "C",
+ "timeLimit": 50,
+ "officialKey": true,
+ "notes": "Answers are from the official key. The PDF's document title names BirdSO, so the test was probably written for BirdSO and reused at USC (page headers also say \"2025 USC Invitational\"). Three answers were corrected: 20 (El Niño dries Southeast Asia and wets California, not the reverse), 25a (MODIS is a Spectroradiometer) and 25c (the CloudSat track is about 1,350 km, not 12,200-13,000 km). Select-all questions get no partial credit.",
+ "skipped": [],
+ "sections": [
+  {
+   "title": "Multiple Choice",
+   "questions": [
+    {
+     "id": "q1",
+     "num": "1",
+     "type": "multi",
+     "prompt": "Which of the following are examples of active sensors? (Select all that apply; no partial credit.)",
+     "points": 5,
+     "topic": "a",
+     "answerSource": "key",
+     "explanation": "Active sensors emit their own energy and measure what comes back or passes through: ultrasonic sensors (sound), LiDAR (laser) and X-ray machines (X-rays). Eyes and thermometers only receive energy.",
+     "choices": [
+      "Ultrasonic sensors",
+      "Human eyes",
+      "LiDAR",
+      "X-ray machines",
+      "Mercury-based thermometers"
+     ],
+     "answers": [
+      0,
+      2,
+      3
+     ]
+    },
+    {
+     "id": "q2",
+     "num": "2",
+     "type": "multi",
+     "prompt": "In which of the following situations would an Infrared Imager be the most appropriate sensor to use? (Select all that apply; no partial credit.)",
+     "points": 5,
+     "topic": "a",
+     "answerSource": "key",
+     "explanation": "Thermal infrared imagers sense emitted heat, so they work for temperature (ocean, appliances) and for warm animals at night. Color changes need a visible-light imager.",
+     "choices": [
+      "Monitoring land color changes over a desert region",
+      "Monitoring surface temperature changes over the ocean",
+      "Detecting thermal changes in household appliances",
+      "Monitoring livestock during the night",
+      "None of the above"
+     ],
+     "answers": [
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "id": "q3",
+     "num": "3",
+     "type": "mc",
+     "prompt": "What does LIDAR stand for?",
+     "points": 5,
+     "topic": "a",
+     "answerSource": "key",
+     "explanation": "LIDAR = Light Detection and Ranging: it times laser pulses to measure distance.",
+     "choices": [
+      "Light Imaging Detection and Ranging",
+      "Light Imaging Discovery and Radar",
+      "Light Imagery, Discovery, Architecture, and Radiation",
+      "Light Detection and Radiation",
+      "Light Detection and Ranging"
+     ],
+     "answer": 4
+    },
+    {
+     "id": "q4",
+     "num": "4",
+     "type": "multi",
+     "prompt": "Which of the following instruments or satellites are an example of Space-Based Gravimetry? (Select all that apply; no partial credit.)",
+     "points": 5,
+     "topic": "a",
+     "answerSource": "key",
+     "explanation": "GRACE and GRACE Follow-On measure changes in Earth's gravity field (e.g. ice and groundwater mass) from the changing distance between twin satellites. GOES is weather imaging, PACE is ocean color/aerosols and Jason is altimetry.",
+     "choices": [
+      "GRACE",
+      "GOES",
+      "GRACE-FO",
+      "PACE",
+      "JASON"
+     ],
+     "answers": [
+      0,
+      2
+     ]
+    },
+    {
+     "id": "q5",
+     "num": "5",
+     "type": "mc",
+     "prompt": "Which of the following tools would be most useful for determining the size and shape of hail falling during a hailstorm?",
+     "points": 5,
+     "topic": "a",
+     "answerSource": "key",
+     "explanation": "Precipitation (especially dual-polarization) radar measures backscatter from falling particles, which reveals their size and shape.",
+     "choices": [
+      "Optical imager",
+      "Radiometer",
+      "Precipitation radar",
+      "Radar altimeter",
+      "Gravitometer"
+     ],
+     "answer": 2
+    },
+    {
+     "id": "q6",
+     "num": "6",
+     "type": "mc",
+     "prompt": "Which of the following regions of the Electromagnetic Spectrum has the highest ratio of frequency to wavelength?",
+     "points": 5,
+     "topic": "a",
+     "answerSource": "key",
+     "explanation": "f/λ = f²/c, so the ratio is largest for the highest frequency; of these choices, visible light has the highest frequency.",
+     "choices": [
+      "Microwave",
+      "Visible Light",
+      "Infrared",
+      "Radio",
+      "None of the above (they have the same ratio)"
+     ],
+     "answer": 1
+    },
+    {
+     "id": "q7",
+     "num": "7",
+     "type": "mc",
+     "prompt": "What is the following image of?",
+     "points": 5,
+     "topic": "a",
+     "answerSource": "key",
+     "explanation": "A white spherical radome on a tower houses a ground-based weather (Doppler) radar dish.",
+     "figures": [
+      {
+       "page": 3,
+       "imgs": [
+        "p3i1"
+       ]
+      }
+     ],
+     "choices": [
+      "MODIS",
+      "CALIPSO",
+      "Suomi NPP",
+      "GPM",
+      "Doppler Radar"
+     ],
+     "answer": 4
+    },
+    {
+     "id": "q8",
+     "num": "8",
+     "type": "mc",
+     "prompt": "Kepler's First Law states that planetary orbits are which of the following?",
+     "points": 5,
+     "topic": "b",
+     "answerSource": "key",
+     "explanation": "Kepler's first law: orbits are ellipses with the Sun at one focus.",
+     "choices": [
+      "Perfect circles, with the Sun at the center",
+      "Parabolic paths, with the Sun at the focus",
+      "Ellipses, with the Sun at one focus",
+      "Hyperbolas, with the Sun at the vertex",
+      "None of the above"
+     ],
+     "answer": 2
+    },
+    {
+     "id": "q9",
+     "num": "9",
+     "type": "mc",
+     "prompt": "Which of the following is true of a satellite in a Geostationary Orbit (GEO)?",
+     "points": 5,
+     "topic": "b",
+     "answerSource": "key",
+     "explanation": "A geostationary satellite sits about 35,786 km above the equator and orbits once per sidereal day (~24 h), so it stays over one spot.",
+     "choices": [
+      "It passes over both poles on every orbit",
+      "Its orbital period is 12 hours",
+      "It has an altitude between 2,000 km and 30,000 km",
+      "Its orbit is equatorial and its orbital period is 24 hours",
+      "None of the above"
+     ],
+     "answer": 3
+    },
+    {
+     "id": "q10",
+     "num": "10",
+     "type": "mc",
+     "prompt": "If a low-altitude satellite's sensor has a small instantaneous field of view, the resulting ground sample distance will be which of the following (in general)?",
+     "points": 5,
+     "topic": "b",
+     "answerSource": "key",
+     "explanation": "GSD ≈ altitude × IFOV, so a low altitude and small IFOV both give a small ground footprint per pixel (fine resolution).",
+     "choices": [
+      "Very large (poor resolution)",
+      "Independent of IFOV and altitude",
+      "Very small (high resolution)",
+      "Only dependent on the frame rate",
+      "None of the above"
+     ],
+     "answer": 2
+    },
+    {
+     "id": "q11",
+     "num": "11",
+     "type": "mc",
+     "prompt": "Which of these greenhouse gases is primarily measured by passive remote sensors (like OCO-2) that detect reflected or emitted infrared radiation?",
+     "points": 5,
+     "topic": "a",
+     "answerSource": "key",
+     "explanation": "OCO-2 (Orbiting Carbon Observatory) was built to measure column CO₂ from its absorption of reflected sunlight in near-infrared bands.",
+     "choices": [
+      "Water Vapor",
+      "Methane",
+      "Carbon Dioxide",
+      "Nitrous Oxide",
+      "All of the above are equally significant"
+     ],
+     "answer": 2
+    },
+    {
+     "id": "q12",
+     "num": "12",
+     "type": "mc",
+     "prompt": "Which of the following describes the primary effect of increasing global temperatures on vegetation and biome distributions?",
+     "points": 5,
+     "topic": "d",
+     "answerSource": "key",
+     "explanation": "As climate zones move, species track suitable conditions poleward and upslope at different rates, which can break up interactions (e.g. pollinator timing).",
+     "choices": [
+      "Tropical biomes will expand uniformly toward the poles, immediately replacing temperate forests",
+      "Species migration and range shifts toward higher latitudes and higher elevations, leading to potential species mismatch",
+      "A uniform increase in global photosynthesis rates, causing all biomes to become denser and more robust",
+      "The carbon cycle stopping completely as plant respiration overwhelms photosynthesis globally",
+      "Glacial meltwater overwhelming inland forests, converting all temperate forests into freshwater wetlands"
+     ],
+     "answer": 1
+    },
+    {
+     "id": "q13",
+     "num": "13",
+     "type": "mc",
+     "prompt": "Which of the following describes the albedo of a surface?",
+     "points": 5,
+     "topic": "e",
+     "answerSource": "key",
+     "explanation": "Albedo is the fraction (0-1) of incoming sunlight that a surface reflects.",
+     "choices": [
+      "Total amount of heat energy the surface emits as infrared radiation",
+      "Fraction of incoming solar radiation reflected back into space",
+      "Rate of greenhouse gas absorption into the surface from the atmosphere",
+      "Thermal energy stored within the surface material",
+      "None of the above"
+     ],
+     "answer": 1
+    },
+    {
+     "id": "q14",
+     "num": "14",
+     "type": "mc",
+     "prompt": "If the absolute temperature of the Earth doubles, how would the rate of outgoing blackbody radiation emitted from the Earth change?",
+     "points": 5,
+     "topic": "e",
+     "answerSource": "key",
+     "explanation": "Stefan-Boltzmann: emitted power ∝ T⁴, so doubling T multiplies it by 2⁴ = 16.",
+     "choices": [
+      "Increase by a factor of 2",
+      "Increase by a factor of 4",
+      "Increase by a factor of 8",
+      "Increase by a factor of 16",
+      "None of the above"
+     ],
+     "answer": 3
+    },
+    {
+     "id": "q15",
+     "num": "15",
+     "type": "mc",
+     "prompt": "In planetary equilibrium, which of the following must be true for the planet's temperature to remain stable over time?",
+     "points": 5,
+     "topic": "e",
+     "answerSource": "key",
+     "explanation": "A steady temperature requires energy in = energy out: absorbed sunlight balances emitted infrared.",
+     "choices": [
+      "The amount of absorbed solar radiation must be half the emitted radiation",
+      "The planet must have low amounts of greenhouse gas in its atmosphere.",
+      "The rate of incoming solar radiation absorbed by the planet must equal the rate of outgoing infrared radiation emitted by the planet",
+      "The planetary albedo must be exactly 0.5",
+      "The surface temperature must be equal to the atmospheric temperature"
+     ],
+     "answer": 2
+    },
+    {
+     "id": "q16",
+     "num": "16",
+     "type": "mc",
+     "prompt": "Which of the following is one way that high-altitude (cirrus) clouds typically contribute to global warming?",
+     "points": 5,
+     "topic": "e",
+     "answerSource": "key",
+     "explanation": "Thin, cold cirrus let most sunlight through but absorb upwelling infrared and re-emit some downward, so their net effect is warming.",
+     "choices": [
+      "They have very high albedo and reflect large amounts of solar radiation",
+      "They absorb large amounts of outgoing infrared radiation emitted by the Earth and re-radiate it downward",
+      "They increase surface albedo by casting a wide shadow on the ground",
+      "They increase the rate of chemical reactions that produce methane",
+      "None of the above"
+     ],
+     "answer": 1
+    }
+   ]
+  },
+  {
+   "title": "Free Response",
+   "questions": [
+    {
+     "id": "q17",
+     "num": "17",
+     "type": "numeric",
+     "prompt": "From air (n = 1), a beam of light enters a glass (n = 1.3) rectangular prism at an angle of 60° relative to the horizontal, then exits the prism and enters the air again. What angle, relative to the horizontal, does the ray of light exit the prism? Include units in your answer.",
+     "points": 5,
+     "topic": "a",
+     "answerSource": "key",
+     "explanation": "The two faces of a rectangular block are parallel, so the refraction on exit exactly undoes the refraction on entry (n₁ sin θ₁ = n₂ sin θ₂ = n₁ sin θ₃): the ray leaves at 60° (π/3 rad), only shifted sideways.",
+     "value": 60,
+     "tol": 0.5,
+     "unit": "°"
+    },
+    {
+     "id": "q18",
+     "num": "18",
+     "type": "numeric",
+     "prompt": "At what wavelength does the spectral radiance curve of blackbody radiation peak for an object at room temperature (70 °F)? Include units in your answer and use three significant figures.",
+     "points": 5,
+     "topic": "a",
+     "answerSource": "key",
+     "explanation": "70 °F = 21.1 °C = 294.3 K. Wien: λmax = 2.898 × 10⁻³ m·K / 294.3 K = 9.85 × 10⁻⁶ m = 9.85 μm.",
+     "value": 9.85,
+     "tol": 0.05,
+     "unit": "μm"
+    },
+    {
+     "id": "q19",
+     "num": "19",
+     "type": "free",
+     "prompt": "Given that the Earth's global average surface temperature was 0.9 °C in 2022 and 1.28 °C in 2024, write a linear equation describing the output (global average surface temperature, in °C) as a function of the input (years since 0 AD). Use Y as the input variable (years) and T as the output variable (temperature). Round any constants or coefficients to the nearest hundredth in your answer.",
+     "points": 10,
+     "topic": "e",
+     "answerSource": "key",
+     "explanation": "Two points determine the line; plugging one back in gives the intercept.",
+     "rubric": [
+      {
+       "text": "Correct setup: slope from the two points and point-slope form",
+       "pts": 5
+      },
+      {
+       "text": "Correct equation: T = 0.19Y − 383.28",
+       "pts": 5
+      }
+     ],
+     "modelAnswer": "Slope = (1.28 − 0.9)/(2024 − 2022) = 0.19 °C/yr. Intercept: 0.9 = 0.19(2022) + b → b = 0.9 − 384.18 = −383.28. So T = 0.19Y − 383.28."
+    },
+    {
+     "id": "q20",
+     "num": "20",
+     "type": "free",
+     "prompt": "Explain the basics of El Niño-Southern Oscillation and its effects on the weather in Southeast Asia compared to the weather on the west coast of the US.",
+     "points": 10,
+     "topic": "d",
+     "answerSource": "corrected",
+     "explanation": "CORRECTED: the key says Southeast Asia gets cooler, wetter weather and the West Coast warmer and drier during El Niño; Southeast Asia actually gets drought during El Niño (the wet pattern is La Niña), and California/the Southwest get wetter.",
+     "rubric": [
+      {
+       "text": "ENSO basics: during El Niño the Pacific trade winds weaken or reverse, warm surface water shifts east toward the Americas, and sea surface temperatures rise in the central/eastern Pacific (La Niña is the opposite, with stronger trades)",
+       "pts": 5
+      },
+      {
+       "text": "Effects: Southeast Asia (and Indonesia/Australia) becomes drier/warmer with drought risk, while the US West Coast (especially California) gets wetter, stormier weather (the Pacific Northwest tends to be warmer/drier); La Niña reverses these",
+       "pts": 5
+      }
+     ],
+     "modelAnswer": "ENSO is a coupled ocean-atmosphere oscillation in the tropical Pacific. Normally the trade winds blow east to west, piling warm water near Asia. In El Niño the trades weaken or reverse, warm water spreads east toward South America, and convection and rain move east with it. As a result Southeast Asia and Indonesia get drier, warmer conditions and drought, while the US West Coast (particularly California and the Southwest) gets a wetter, stormier winter; the Pacific Northwest tends to be milder and drier. La Niña brings roughly the opposite: wetter Southeast Asia and a drier US Southwest."
+    },
+    {
+     "id": "q21",
+     "num": "21",
+     "type": "free",
+     "prompt": "Briefly explain what Ground Sample Distance (GSD) is. What effect does having a lower GSD have on the quality of an image and why?",
+     "points": 10,
+     "topic": "b",
+     "answerSource": "key",
+     "explanation": "GSD ≈ altitude × IFOV (or pixel size × altitude / focal length).",
+     "rubric": [
+      {
+       "text": "GSD is the ground area (distance on the ground) that each pixel represents",
+       "pts": 5
+      },
+      {
+       "text": "Lower GSD means a smaller ground area per pixel",
+       "pts": 3
+      },
+      {
+       "text": "so the image has higher detail/spatial resolution (higher quality)",
+       "pts": 2
+      }
+     ],
+     "modelAnswer": "GSD is the distance on the ground between pixel centers, i.e. the ground area one pixel covers. A lower GSD means each pixel covers less ground, so smaller features can be resolved and the image shows more detail."
+    }
+   ]
+  },
+  {
+   "title": "22: Scattering",
+   "questions": [
+    {
+     "id": "q22a",
+     "num": "22a",
+     "type": "numeric",
+     "prompt": "Through air molecules, what is the ratio of the intensity of scattering of red light to the intensity of scattering of blue light? Assume that the frequency of red light is 4.4 × 10¹⁴ Hz and the frequency of blue light is 6.5 × 10¹⁴ Hz. Round to two decimal places.",
+     "points": 10,
+     "topic": "a",
+     "answerSource": "key",
+     "explanation": "Rayleigh scattering intensity ∝ 1/λ⁴ ∝ f⁴, so I_red/I_blue = (4.4/6.5)⁴ = 0.677⁴ = 0.21.",
+     "value": 0.21,
+     "tol": 0.005
+    },
+    {
+     "id": "q22b",
+     "num": "22b",
+     "type": "short",
+     "prompt": "What is this type of scattering called?",
+     "points": 5,
+     "topic": "a",
+     "answerSource": "key",
+     "explanation": "Scattering by particles much smaller than the wavelength (air molecules) is Rayleigh scattering.",
+     "accept": [
+      "Rayleigh scattering",
+      "Rayleigh"
+     ]
+    },
+    {
+     "id": "q22c",
+     "num": "22c",
+     "type": "free",
+     "prompt": "Why does this explain why the sky is blue?",
+     "points": 5,
+     "topic": "a",
+     "answerSource": "key",
+     "explanation": "Violet is scattered even more, but the Sun emits less of it and our eyes are less sensitive to it.",
+     "rubric": [
+      {
+       "text": "Blue light (shorter wavelength) is scattered much more strongly than red, so scattered blue light reaches our eyes from all directions of the sky",
+       "pts": 5
+      }
+     ],
+     "modelAnswer": "Because scattering goes as 1/λ⁴, blue light is scattered about five times more than red. Looking at any part of the sky away from the Sun, we mostly see this scattered blue light."
+    }
+   ]
+  },
+  {
+   "title": "23: Radiative Forcing",
+   "questions": [
+    {
+     "id": "q23a",
+     "num": "23a",
+     "type": "free",
+     "prompt": "Without using any formulas, what is radiative forcing?",
+     "points": 5,
+     "topic": "e",
+     "answerSource": "key",
+     "explanation": "It is how hard a factor pushes the climate toward warming or cooling.",
+     "rubric": [
+      {
+       "text": "A measure of how much a factor (natural or human-caused) changes Earth's energy balance, e.g. the change in net energy flux at the tropopause/top of atmosphere caused by that factor",
+       "pts": 5
+      }
+     ],
+     "modelAnswer": "Radiative forcing is the change in Earth's net energy flux (incoming minus outgoing, measured at the tropopause or top of the atmosphere) caused by a change in some factor such as greenhouse gases, aerosols or solar output."
+    },
+    {
+     "id": "q23b",
+     "num": "23b",
+     "type": "free",
+     "prompt": "What are the units of radiative forcing? Why does this make sense intuitively?",
+     "points": 10,
+     "topic": "e",
+     "answerSource": "key",
+     "explanation": "Flux per area is how incoming sunlight (~340 W/m² average) and outgoing radiation are also measured.",
+     "rubric": [
+      {
+       "text": "Watts per square meter (W/m²)",
+       "pts": 5
+      },
+      {
+       "text": "It is power per unit area (energy flux per area of Earth's surface), which is more useful/comparable than the total energy flux of the whole Earth",
+       "pts": 5
+      }
+     ],
+     "modelAnswer": "W/m². Radiative forcing is a change in energy flow per second (power) spread over each square meter of Earth's surface, which makes it easy to compare factors and relate to local energy balance."
+    },
+    {
+     "id": "q23c",
+     "num": "23c",
+     "type": "free",
+     "prompt": "What does it mean to have a net positive radiative forcing?",
+     "points": 5,
+     "topic": "e",
+     "answerSource": "key",
+     "explanation": "Negative forcing (e.g. from aerosols) would cause cooling.",
+     "rubric": [
+      {
+       "text": "Earth is absorbing more energy than it radiates back to space, so the planet (surface) warms",
+       "pts": 5
+      }
+     ],
+     "modelAnswer": "A net positive forcing means more energy is coming in than going out, so Earth gains energy and warms until it emits enough extra to restore balance."
+    }
+   ]
+  },
+  {
+   "title": "24: Nitrous Oxide",
+   "questions": [
+    {
+     "id": "q24a",
+     "num": "24a",
+     "type": "free",
+     "prompt": "Name the four main stages of the nitrogen cycle. (No partial credit.)",
+     "points": 5,
+     "topic": "d",
+     "answerSource": "key",
+     "explanation": "Fixation turns N₂ into ammonia; ammonification releases ammonium from organic matter; nitrification oxidizes it to nitrite/nitrate; denitrification returns N₂ (and some N₂O) to the air.",
+     "rubric": [
+      {
+       "text": "All four: fixation, ammonification (mineralization), nitrification, denitrification",
+       "pts": 5
+      }
+     ],
+     "modelAnswer": "Nitrogen fixation, ammonification, nitrification and denitrification."
+    },
+    {
+     "id": "q24b",
+     "num": "24b",
+     "type": "short",
+     "prompt": "Name the largest contributor to increasing N₂O concentration in the atmosphere.",
+     "points": 5,
+     "topic": "d",
+     "answerSource": "key",
+     "explanation": "Agricultural soils treated with synthetic nitrogen fertilizer and manure are the largest human source of N₂O, released by microbial nitrification and denitrification.",
+     "context": "Graphs of globally-averaged atmospheric nitrous oxide (N₂O) concentration over time. The red lines and circles are globally averaged monthly mean values while the black lines and squares show the long-term trend (no seasonal cycle). Left: 2021-2025; right: 2000-2025.",
+     "figures": [
+      {
+       "page": 8,
+       "imgs": [
+        "p8i1"
+       ]
+      }
+     ],
+     "accept": [
+      "agriculture",
+      "nitrogen fertilizers",
+      "fertilizers",
+      "fertilizer",
+      "agricultural fertilizer",
+      "manure",
+      "livestock manure",
+      "farm animals"
+     ]
+    },
+    {
+     "id": "q24c",
+     "num": "24c",
+     "type": "free",
+     "prompt": "Explain the physical meaning of a 334 ppb concentration of N₂O.",
+     "points": 5,
+     "topic": "d",
+     "answerSource": "key",
+     "explanation": "ppb here is a mole fraction, the same as the graph's 'N₂O mole fraction (ppb)'.",
+     "context": "Graphs of globally-averaged atmospheric nitrous oxide (N₂O) concentration over time. The red lines and circles are globally averaged monthly mean values while the black lines and squares show the long-term trend (no seasonal cycle). Left: 2021-2025; right: 2000-2025.",
+     "figures": [
+      {
+       "page": 8,
+       "imgs": [
+        "p8i1"
+       ]
+      }
+     ],
+     "rubric": [
+      {
+       "text": "334 out of every billion molecules (moles) of air are N₂O",
+       "pts": 5
+      }
+     ],
+     "modelAnswer": "334 parts per billion means that out of every billion molecules in a sample of air, 334 are N₂O (a mole fraction of 3.34 × 10⁻⁷)."
+    },
+    {
+     "id": "q24d",
+     "num": "24d",
+     "type": "numeric",
+     "prompt": "Calculate the average rate of change in atmospheric N₂O between 2021 and 2025. Round your answer to two decimal places and include units.",
+     "points": 5,
+     "topic": "c",
+     "answerSource": "key",
+     "explanation": "From the left graph, N₂O rose from about 334 ppb at the start of 2021 to about 338.5-339 ppb in 2025: roughly 4.5-5 ppb over about 4 years ≈ 1.1-1.3 ppb/yr (the key accepts 1.05 to 1.3 ppb/yr).",
+     "context": "Graphs of globally-averaged atmospheric nitrous oxide (N₂O) concentration over time. The red lines and circles are globally averaged monthly mean values while the black lines and squares show the long-term trend (no seasonal cycle). Left: 2021-2025; right: 2000-2025.",
+     "figures": [
+      {
+       "page": 8,
+       "imgs": [
+        "p8i1"
+       ]
+      }
+     ],
+     "value": 1.18,
+     "tol": 0.13,
+     "unit": "ppb/yr"
+    },
+    {
+     "id": "q24e",
+     "num": "24e",
+     "type": "free",
+     "prompt": "Explain why the red curves oscillate above and below the black curves.",
+     "points": 5,
+     "topic": "c",
+     "answerSource": "key",
+     "explanation": "The black line averages out the yearly cycle, leaving only the long-term rise.",
+     "context": "Graphs of globally-averaged atmospheric nitrous oxide (N₂O) concentration over time. The red lines and circles are globally averaged monthly mean values while the black lines and squares show the long-term trend (no seasonal cycle). Left: 2021-2025; right: 2000-2025.",
+     "figures": [
+      {
+       "page": 8,
+       "imgs": [
+        "p8i1"
+       ]
+      }
+     ],
+     "rubric": [
+      {
+       "text": "The oscillation is a seasonal cycle: N₂O sources and sinks change through the year (e.g. more microbial/agricultural soil emissions in warm months, less in cold months), so monthly values swing above and below the long-term trend",
+       "pts": 5
+      }
+     ],
+     "modelAnswer": "The red curve shows monthly values, which include a seasonal cycle that the black trend line removes. Per the key, lower winter temperatures slow agricultural and biological activity so less N₂O is released, and the opposite happens in summer. (Seasonal mixing of N₂O-poor air down from the stratosphere also contributes to the cycle.)"
+    }
+   ]
+  },
+  {
+   "title": "25: Hurricane Bill",
+   "questions": [
+    {
+     "id": "q25a",
+     "num": "25a",
+     "type": "short",
+     "prompt": "What does MODIS stand for?",
+     "points": 5,
+     "topic": "a",
+     "answerSource": "corrected",
+     "explanation": "MODIS is the Moderate Resolution Imaging Spectroradiometer, flying on Terra and Aqua. (The key wrote \"Spectrometer\"; the official name is Spectroradiometer, and both are accepted here.)",
+     "context": "Hurricane Bill, August 2009, Western Atlantic Ocean. Top: natural-color image taken by MODIS on NASA's Aqua using bands 1, 3 and 4 (north is to the left; scale bar 100 km). Bottom: vertical structure of the clouds along the line, generated by the CloudSat satellite (radar reflectivity, dB).",
+     "figures": [
+      {
+       "page": 9,
+       "imgs": [
+        "p9i1"
+       ]
+      }
+     ],
+     "accept": [
+      "Moderate Resolution Imaging Spectroradiometer",
+      "Moderate-Resolution Imaging Spectroradiometer",
+      "Moderate Resolution Imaging Spectrometer"
+     ]
+    },
+    {
+     "id": "q25b",
+     "num": "25b",
+     "type": "free",
+     "prompt": "NASA's Aqua satellite travels in a Sun-synchronous orbit. Briefly explain what a Sun-synchronous orbit is and why it is useful.",
+     "points": 10,
+     "topic": "b",
+     "answerSource": "key",
+     "explanation": "Earth's equatorial bulge makes the orbit plane precess at the same rate Earth moves around the Sun.",
+     "rubric": [
+      {
+       "text": "A nearly polar orbit in which the satellite passes over any given point at the same local (mean solar) time",
+       "pts": 5
+      },
+      {
+       "text": "Gives consistent, repeatable lighting (sun angle) for imaging, so images from different days can be compared",
+       "pts": 5
+      }
+     ],
+     "modelAnswer": "A Sun-synchronous orbit is a near-polar, slightly retrograde orbit whose plane precesses about 1° per day, so the satellite crosses each latitude at the same local solar time every pass (Aqua at about 1:30 pm). This keeps the illumination consistent, making images comparable over time."
+    },
+    {
+     "id": "q25c",
+     "num": "25c",
+     "type": "numeric",
+     "prompt": "What North-South distance does the CloudSat image cover?",
+     "points": 5,
+     "topic": "c",
+     "answerSource": "corrected",
+     "explanation": "Measured with the 100 km scale bar, the CloudSat track (between the dashed lines) is about 13.5 scale-bar lengths, ≈ 1,350 km. CORRECTED: the key accepts 12,200-13,000 km, which is ten times too large (likely a scale slip: each ~1 cm on the printout is ~100 km, not 1,000 km).",
+     "context": "Hurricane Bill, August 2009, Western Atlantic Ocean. Top: natural-color image taken by MODIS on NASA's Aqua using bands 1, 3 and 4 (north is to the left; scale bar 100 km). Bottom: vertical structure of the clouds along the line, generated by the CloudSat satellite (radar reflectivity, dB).",
+     "figures": [
+      {
+       "page": 9,
+       "imgs": [
+        "p9i1"
+       ]
+      }
+     ],
+     "value": 1350,
+     "tol": 150,
+     "unit": "km"
+    },
+    {
+     "id": "q25d",
+     "num": "25d",
+     "type": "short",
+     "prompt": "What colors, respectively, do MODIS bands 1, 3, and 4 correspond to?",
+     "points": 5,
+     "topic": "a",
+     "answerSource": "key",
+     "explanation": "MODIS band 1 is red (620-670 nm), band 3 is blue (459-479 nm) and band 4 is green (545-565 nm); displayed as R, B, G they make a natural-color image.",
+     "context": "Hurricane Bill, August 2009, Western Atlantic Ocean. Top: natural-color image taken by MODIS on NASA's Aqua using bands 1, 3 and 4 (north is to the left; scale bar 100 km). Bottom: vertical structure of the clouds along the line, generated by the CloudSat satellite (radar reflectivity, dB).",
+     "figures": [
+      {
+       "page": 9,
+       "imgs": [
+        "p9i1"
+       ]
+      }
+     ],
+     "accept": [
+      "red, blue, green",
+      "red blue green",
+      "red, blue, and green"
+     ]
+    },
+    {
+     "id": "q25e",
+     "num": "25e",
+     "type": "free",
+     "prompt": "If global atmospheric temperatures were higher, explain how the CloudSat image would qualitatively change. Explain why this is the case.",
+     "points": 10,
+     "topic": "d",
+     "answerSource": "key",
+     "explanation": "Dark blue marks the highest reflectivity, i.e. the most and largest hydrometeors.",
+     "context": "Hurricane Bill, August 2009, Western Atlantic Ocean. Top: natural-color image taken by MODIS on NASA's Aqua using bands 1, 3 and 4 (north is to the left; scale bar 100 km). Bottom: vertical structure of the clouds along the line, generated by the CloudSat satellite (radar reflectivity, dB).",
+     "figures": [
+      {
+       "page": 9,
+       "imgs": [
+        "p9i1"
+       ]
+      }
+     ],
+     "rubric": [
+      {
+       "text": "There would be more dark blue (higher radar reflectivity) areas overall",
+       "pts": 5
+      },
+      {
+       "text": "Warmer air holds more moisture, giving more precipitation, denser/taller clouds and more intense hurricanes",
+       "pts": 5
+      }
+     ],
+     "modelAnswer": "The profile would show more and larger dark blue areas (strong radar returns), because warmer air holds more water vapor (about 7% more per °C), fueling heavier precipitation, denser and taller convective clouds, and stronger hurricanes."
+    }
+   ]
+  },
+  {
+   "title": "26: ECOSTRESS",
+   "questions": [
+    {
+     "id": "q26a",
+     "num": "26a",
+     "type": "short",
+     "prompt": "What does ECOSTRESS stand for?",
+     "points": 5,
+     "topic": "a",
+     "answerSource": "key",
+     "explanation": "ECOSTRESS = ECOsystem Spaceborne Thermal Radiometer Experiment on Space Station, a thermal infrared radiometer on the ISS.",
+     "context": "Three images (7 a.m., 8 a.m. and 9 a.m. evapotranspiration) of plant activity northwest of Lake Superior (around Thunder Bay), generated by data from ECOSTRESS aboard the International Space Station.",
+     "figures": [
+      {
+       "page": 10,
+       "imgs": [
+        "p10i1"
+       ]
+      }
+     ],
+     "accept": [
+      "ECOsystem Spaceborne Thermal Radiometer Experiment on Space Station",
+      "Ecosystem Spaceborne Thermal Radiometer Experiment on Space Station"
+     ]
+    },
+    {
+     "id": "q26b",
+     "num": "26b",
+     "type": "free",
+     "prompt": "What does ECOSTRESS measure? Why does this make sense in the context of sensing the above plant activity? (Hint: plants give off energy when they transpire, or \"breathe\".)",
+     "points": 10,
+     "topic": "a",
+     "answerSource": "key",
+     "explanation": "Evapotranspiration is estimated from the surface energy balance using these temperatures.",
+     "context": "Three images (7 a.m., 8 a.m. and 9 a.m. evapotranspiration) of plant activity northwest of Lake Superior (around Thunder Bay), generated by data from ECOSTRESS aboard the International Space Station.",
+     "figures": [
+      {
+       "page": 10,
+       "imgs": [
+        "p10i1"
+       ]
+      }
+     ],
+     "rubric": [
+      {
+       "text": "It measures (thermal infrared) surface radiance / land surface temperature",
+       "pts": 5
+      },
+      {
+       "text": "Transpiration exchanges energy (evaporative cooling), so the temperature/energy signal of each plant area reveals how much it is transpiring",
+       "pts": 5
+      }
+     ],
+     "modelAnswer": "ECOSTRESS measures thermal infrared radiance, giving the temperature of the land and plant surfaces. Plants that are transpiring use energy to evaporate water and stay cooler, so surface temperature reveals how much water each area is evapotranspiring and whether plants are stressed."
+    },
+    {
+     "id": "q26c",
+     "num": "26c",
+     "type": "free",
+     "prompt": "What conclusion can you draw about vegetation and plant life that lives closer to the edge of Lake Superior than life farther inland?",
+     "points": 5,
+     "topic": "c",
+     "answerSource": "key",
+     "explanation": "At 7 a.m. the high values cluster along the shore; inland areas catch up by 8-9 a.m.",
+     "context": "Three images (7 a.m., 8 a.m. and 9 a.m. evapotranspiration) of plant activity northwest of Lake Superior (around Thunder Bay), generated by data from ECOSTRESS aboard the International Space Station.",
+     "figures": [
+      {
+       "page": 10,
+       "imgs": [
+        "p10i1"
+       ]
+      }
+     ],
+     "rubric": [
+      {
+       "text": "Plants near the lake edge 'wake up' / start transpiring earlier in the morning than those inland",
+       "pts": 5
+      }
+     ],
+     "modelAnswer": "Plants close to the lakeshore start transpiring earlier in the morning (high evapotranspiration near the lake already at 7 a.m.), while those farther inland start later."
+    },
+    {
+     "id": "q26d",
+     "num": "26d",
+     "type": "free",
+     "prompt": "Provide two reasons why this data might be useful to farmers.",
+     "points": 10,
+     "topic": "c",
+     "answerSource": "key",
+     "explanation": "Evapotranspiration maps tell farmers how much water their fields are actually using.",
+     "rubric": [
+      {
+       "text": "First reasonable use, e.g. deciding how much water crops need",
+       "pts": 5
+      },
+      {
+       "text": "Second reasonable use, e.g. when to irrigate, which crops are most water-efficient, spotting water-stressed fields",
+       "pts": 5
+      }
+     ],
+     "modelAnswer": "It can show how much water crops need and when to irrigate them, and which crops or fields use water most efficiently or are under water stress."
+    }
+   ]
+  }
+ ]
+}

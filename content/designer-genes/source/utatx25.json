@@ -1,0 +1,1482 @@
+{
+ "id": "utatx25",
+ "title": "UT Austin Invitational 2025",
+ "tournament": "UT Austin Invitational",
+ "year": 2025,
+ "division": "C",
+ "timeLimit": 50,
+ "officialKey": true,
+ "notes": "Written by Jinyoung Jeong (University of Michigan) for the October 25, 2025 UT Invitational. Answers come from the official key; two multiple-choice answers were corrected (Q8, Q16). Tiebreakers were Q4, Q14, Q42, Q46 and Q55c. Q41, Q42 and Q47 cover operons and Sec/Tat, which are not in the 2027 rules.",
+ "skipped": [],
+ "sections": [
+  {
+   "title": "Multiple Choice",
+   "questions": [
+    {
+     "id": "q1",
+     "num": "1",
+     "type": "mc",
+     "points": 1,
+     "topic": "d",
+     "answerSource": "key",
+     "context": "Questions 1-4 refer to the image showing three forms of the DNA double helix (Figures 1, 2 and 3, side and top views).",
+     "prompt": "Which figure shows the form of the DNA helix under normal physiological conditions?",
+     "figures": [
+      {
+       "page": 2,
+       "imgs": [
+        "p2i1"
+       ]
+      }
+     ],
+     "choices": [
+      "Figure 1",
+      "Figure 2",
+      "Figure 3",
+      "None of the above"
+     ],
+     "answer": 1,
+     "explanation": "Figure 2 is B-DNA, the form DNA takes in water at physiological conditions (about 10.5 bp per turn, distinct major and minor grooves)."
+    },
+    {
+     "id": "q2",
+     "num": "2",
+     "type": "multi",
+     "points": 1,
+     "topic": "d",
+     "answerSource": "key",
+     "context": "Questions 1-4 refer to the image showing three forms of the DNA double helix (Figures 1, 2 and 3, side and top views).",
+     "prompt": "Which of the following sequences might be an example of a segment of dsDNA that forms Figure 3? (Select all that apply.)",
+     "figures": [
+      {
+       "page": 2,
+       "imgs": [
+        "p2i1"
+       ]
+      }
+     ],
+     "choices": [
+      "ACTCTGAC",
+      "ATATATAT",
+      "AACCTTCC",
+      "GCTAGCGC",
+      "None of the above"
+     ],
+     "answers": [
+      1,
+      3
+     ],
+     "explanation": "Figure 3 is left-handed Z-DNA, which forms in stretches of alternating purines and pyrimidines, especially GC-rich ones. The key accepts ATATATAT (alternating) and GCTAGCGC (GC-rich, mostly alternating)."
+    },
+    {
+     "id": "q3",
+     "num": "3",
+     "type": "multi",
+     "points": 1,
+     "topic": "d",
+     "answerSource": "key",
+     "context": "Questions 1-4 refer to the image showing three forms of the DNA double helix (Figures 1, 2 and 3, side and top views).",
+     "prompt": "Which figure(s) show right-handed helices? (Select all that apply.)",
+     "figures": [
+      {
+       "page": 2,
+       "imgs": [
+        "p2i1"
+       ]
+      }
+     ],
+     "choices": [
+      "Figure 1",
+      "Figure 2",
+      "Figure 3",
+      "All of the above",
+      "None of the above"
+     ],
+     "answers": [
+      0,
+      1
+     ],
+     "explanation": "A-DNA (Figure 1) and B-DNA (Figure 2) are right-handed; Z-DNA (Figure 3) is the left-handed form with a zigzag backbone."
+    },
+    {
+     "id": "q4",
+     "num": "4",
+     "type": "mc",
+     "points": 1,
+     "topic": "d",
+     "answerSource": "key",
+     "context": "Questions 1-4 refer to the image showing three forms of the DNA double helix (Figures 1, 2 and 3, side and top views).",
+     "prompt": "(Tiebreaker) Which figure shows a helix that can be an RNA-DNA hybrid?",
+     "figures": [
+      {
+       "page": 2,
+       "imgs": [
+        "p2i1"
+       ]
+      }
+     ],
+     "choices": [
+      "Figure 1",
+      "Figure 2",
+      "Figure 3",
+      "None of the above"
+     ],
+     "answer": 0,
+     "explanation": "RNA-DNA hybrids (and dsRNA) adopt the wide, compact A-form helix, Figure 1, because the 2′-OH of ribose favors that sugar pucker."
+    },
+    {
+     "id": "q5",
+     "num": "5",
+     "type": "mc",
+     "points": 1,
+     "topic": "d",
+     "answerSource": "key",
+     "prompt": "The following template strands are exposed to primers, excess nucleotides, and DNA polymerase in buffer at approx. 60°C. The resulting strands of dsDNA are then incubated at increasing temperatures for 30 minutes. Which primer's corresponding dsDNA segment would likely require the highest denaturing temperature?",
+     "choices": [
+      "AATACGCTA",
+      "GATGCTCTA",
+      "TTACTAGTA",
+      "CTACGCCAG"
+     ],
+     "answer": 3,
+     "explanation": "CTACGCCAG has the most G and C (6 of 9), so its duplex has the highest melting temperature."
+    },
+    {
+     "id": "q6",
+     "num": "6",
+     "type": "mc",
+     "points": 1,
+     "topic": "d",
+     "answerSource": "key",
+     "prompt": "Why does the dsDNA strand you chose in the previous question have the highest denaturing temperature?",
+     "choices": [
+      "There is a high percentage of A-T bonds, which have less hydrogen bonds to break.",
+      "There is a high percentage of G-C bonds, which have more hydrogen bonds to break.",
+      "There is a high percentage of G-C bonds, which have more hydrogen bonds and π-stacking interactions to break.",
+      "There is a high percentage of A-T bonds, which have more hydrogen bonds and π-stacking interactions to break."
+     ],
+     "answer": 2,
+     "explanation": "G-C pairs have three hydrogen bonds (A-T has two) and also stack more strongly; base stacking actually contributes most of the duplex stability, so the fuller answer is C."
+    },
+    {
+     "id": "q7",
+     "num": "7",
+     "type": "mc",
+     "points": 1,
+     "topic": "d",
+     "answerSource": "key",
+     "prompt": "What type of bond links together nucleotides in the phosphate backbones of DNA and RNA?",
+     "choices": [
+      "Disulfide bridges",
+      "Hydrogen bonds",
+      "Phosphodiester bonds",
+      "Peptide bonds"
+     ],
+     "answer": 2,
+     "explanation": "Nucleotides in a strand are joined by phosphodiester bonds; hydrogen bonds hold the two strands together."
+    },
+    {
+     "id": "q8",
+     "num": "8",
+     "type": "mc",
+     "points": 1,
+     "topic": "d",
+     "answerSource": "corrected",
+     "prompt": "The bonds in the previous question form between:",
+     "choices": [
+      "The phosphate group on the 3′ carbon and the hydroxyl group on the 5′ carbon",
+      "The phosphate group on the 5′ carbon and the hydroxyl group on the 3′ carbon",
+      "C′ and the amino group",
+      "The bases of each nucleotide",
+      "The active site of DNA polymerase and the major groove"
+     ],
+     "answer": 1,
+     "explanation": "Corrected: the key says A, but the 5′ phosphate of the incoming nucleotide is attached to the 3′-OH of the growing strand, so the bond links the phosphate on the 5′ carbon to the hydroxyl on the 3′ carbon (B)."
+    },
+    {
+     "id": "q9",
+     "num": "9",
+     "type": "mc",
+     "points": 1,
+     "topic": "f",
+     "answerSource": "key",
+     "prompt": "Sanger sequencing relies on the incorporation of ____ into the DNA chain being elongated.",
+     "choices": [
+      "dNTPs",
+      "ddNTPs",
+      "NTPs",
+      "AMP"
+     ],
+     "answer": 1,
+     "explanation": "Dideoxynucleotides lack the 3′-OH, so each one incorporated ends the chain at a specific base."
+    },
+    {
+     "id": "q10",
+     "num": "10",
+     "type": "mc",
+     "points": 1,
+     "topic": "a",
+     "answerSource": "key",
+     "prompt": "Which of the following does not correctly describe one of Mendel's Laws of Inheritance?",
+     "choices": [
+      "During meiosis, homologous chromosome pairs line up at the equator of the cell. Each pair's place in the order is not influenced by any other pair's place in the order.",
+      "A brown-haired person with attached earlobes has children with a red-haired person who has free earlobes. Their children all have brown hair and dimples.",
+      "During meiosis, chromosome pairs remain together through metaphase. Pairs of alleles are separated during anaphase and end up in different gametes.",
+      "A professional arm wrestler develops huge arm muscles on his right, dominant arm. His children all have larger right arms at birth."
+     ],
+     "answer": 3,
+     "explanation": "Acquired traits like exercised muscles are not inherited (that's Lamarckism). A describes independent assortment, C segregation, and B dominance."
+    },
+    {
+     "id": "q11",
+     "num": "11",
+     "type": "mc",
+     "points": 1,
+     "topic": "a",
+     "answerSource": "key",
+     "prompt": "Which of the following describes a deviance from Mendel's Laws of Inheritance?",
+     "choices": [
+      "A flood kills most individuals of a species of birds living on a remote island. The survivors all have waterproof feathers and a tendency to nest on treetops.",
+      "A giraffe stretches its neck to reach increasingly high branches of leaves over the course of its life. Its offspring have slightly longer necks than their parents.",
+      "A right-handed parent and a left-handed parent have children. Three of their four children are right-handed.",
+      "A red flowering plant and a white flowering plant can be crossbred to produce pink flowered offspring."
+     ],
+     "answer": 3,
+     "explanation": "Pink offspring from red × white is incomplete dominance, which departs from Mendel's simple dominant/recessive pattern."
+    },
+    {
+     "id": "q12",
+     "num": "12",
+     "type": "mc",
+     "points": 1,
+     "topic": "a",
+     "answerSource": "key",
+     "prompt": "In a certain species of spiny crabs, the allele for spiked claws (S) is dominant over the allele for smooth claws (s). Expression of another gene, Smh1, prevents spiny crabs' claws from developing. The effect that Smh1 has on claw spikiness is called:",
+     "choices": [
+      "epigenetics",
+      "epistasis",
+      "epinephrine",
+      "hypostasis"
+     ],
+     "answer": 1,
+     "explanation": "One gene masking the effect of another gene is epistasis (the masked gene is hypostatic)."
+    },
+    {
+     "id": "q13",
+     "num": "13",
+     "type": "mc",
+     "points": 1,
+     "topic": "b",
+     "answerSource": "key",
+     "prompt": "Cells are ____ at the beginning of mitosis, and ____ after cytokinesis.",
+     "choices": [
+      "2n, 2n",
+      "4n, n",
+      "4n, 2n",
+      "2n, n"
+     ],
+     "answer": 0,
+     "explanation": "Mitosis keeps the chromosome number: a diploid cell (2n, with replicated chromatids) gives two diploid (2n) daughters."
+    },
+    {
+     "id": "q14",
+     "num": "14",
+     "type": "mc",
+     "points": 1,
+     "topic": "e",
+     "answerSource": "key",
+     "prompt": "(Tiebreaker) Immunoglobulin class switching:",
+     "choices": [
+      "affects antigen specificity.",
+      "changes the constant region of the antibody heavy chain.",
+      "does not affect interactions with effector molecules.",
+      "changes the variable region of the antibody heavy chain."
+     ],
+     "answer": 1,
+     "explanation": "Class switch recombination swaps the heavy-chain constant region (e.g. IgM to IgG) while keeping the same variable region, so specificity stays and effector functions change."
+    },
+    {
+     "id": "q15",
+     "num": "15",
+     "type": "mc",
+     "points": 1,
+     "topic": "c",
+     "answerSource": "key",
+     "prompt": "Which of the following is not a correct assumption of the Hardy-Weinberg equilibrium?",
+     "choices": [
+      "Free genetic flow",
+      "No mutations",
+      "Large population",
+      "Random mating"
+     ],
+     "answer": 0,
+     "explanation": "Hardy-Weinberg assumes no gene flow (no migration), so \"free genetic flow\" is not an assumption."
+    },
+    {
+     "id": "q16",
+     "num": "16",
+     "type": "mc",
+     "points": 1,
+     "topic": "b",
+     "answerSource": "corrected",
+     "prompt": "Cells at the beginning of meiosis I are ____, and cells at the beginning of meiosis II are ____.",
+     "choices": [
+      "diploid, haploid",
+      "4n, n",
+      "2n, n",
+      "2n, 2n"
+     ],
+     "answer": 2,
+     "explanation": "Corrected: the key says D (2n, 2n), but meiosis I separates homologs, so cells entering meiosis II are haploid (n), each chromosome still having two chromatids. 2n, n is correct (choice A says the same thing in words)."
+    },
+    {
+     "id": "q17",
+     "num": "17",
+     "type": "mc",
+     "points": 1,
+     "topic": "c",
+     "answerSource": "key",
+     "prompt": "In a tropical storm, a small population of lemurs is swept out to a remote island. They reproduce and begin to populate the island. After a few generations, the island lemurs tend to be smaller on average than the mainland lemurs. This is an example of:",
+     "choices": [
+      "Mutation",
+      "Gene flow",
+      "Bottleneck",
+      "Founder effect"
+     ],
+     "answer": 3,
+     "explanation": "A few individuals starting a new, isolated population carry only a sample of the original alleles: the founder effect."
+    },
+    {
+     "id": "q18",
+     "num": "18",
+     "type": "mc",
+     "points": 1,
+     "topic": "c",
+     "answerSource": "key",
+     "prompt": "On the same island, another tropical storm drowns most of the island lemurs. The remaining lemurs repopulate the island. After a few generations, the lemur population now tends to have shorter fur that dries faster. This is an example of:",
+     "choices": [
+      "Mutation",
+      "Gene flow",
+      "Bottleneck",
+      "Founder effect"
+     ],
+     "answer": 2,
+     "explanation": "A disaster sharply reducing an existing population is a bottleneck."
+    },
+    {
+     "id": "q19",
+     "num": "19",
+     "type": "mc",
+     "points": 1,
+     "topic": "f",
+     "answerSource": "key",
+     "prompt": "Scientists want to study a certain protein that is known to have a critical role in the cell cycle, and has recently been implicated in cancer. Overexpression of this protein is hypothesized to contribute to irregular cell cycle entry. What experimental technique is best suited to testing the hypothesis?",
+     "choices": [
+      "Overexpression",
+      "Knockout",
+      "Knockdown",
+      "Knockin"
+     ],
+     "answer": 2,
+     "explanation": "The key's answer is knockdown: reducing (not eliminating) the protein in overexpressing cells tests whether the excess causes the irregular entry, while a full knockout of a critical cell-cycle protein could be lethal. Overexpressing it in normal cells would be a reasonable test too."
+    },
+    {
+     "id": "q20",
+     "num": "20",
+     "type": "mc",
+     "points": 1,
+     "topic": "f",
+     "answerSource": "key",
+     "prompt": "Which is not an appropriate situation to use RNA-seq?",
+     "choices": [
+      "Measuring expression levels of multiple genes",
+      "Identifying localization of expressed genes",
+      "Detecting rare variants of a specific gene",
+      "Identifying coregulated genes"
+     ],
+     "answer": 1,
+     "explanation": "Standard RNA-seq grinds up the sample, so it measures how much of each transcript there is but not where in the tissue or cell it is (that needs in situ hybridization or spatial methods)."
+    },
+    {
+     "id": "q21",
+     "num": "21",
+     "type": "mc",
+     "points": 1,
+     "topic": "f",
+     "answerSource": "key",
+     "prompt": "A scientist suspects that a gene that encodes mouse ear shape (Esh5) is linked to a gene that controls fur length (Fuzz1). Esh5 is known to be localized to chromosome 3q21. What technique should the scientist use in order to determine how close the locus of Fuzz1 is to the locus of Esh5 on chromosome 3?",
+     "choices": [
+      "Hi-C",
+      "Minute Maid",
+      "scRNA-seq",
+      "ChIP-seq"
+     ],
+     "answer": 0,
+     "explanation": "Of these, only Hi-C gives information about how loci are positioned relative to each other on chromosomes (Hi-C contact maps are used to place and order sequences along chromosomes). The others measure expression or protein binding."
+    },
+    {
+     "id": "q22",
+     "num": "22",
+     "type": "mc",
+     "points": 1,
+     "topic": "f",
+     "answerSource": "key",
+     "prompt": "During bacterial transformation, what is the purpose of heat shock?",
+     "choices": [
+      "To perforate the nuclear membrane of the bacteria.",
+      "To give the bacteria mutations that will be studied in the cloned organism.",
+      "To make the bacteria take up a recombinant plasmid.",
+      "To disinfect the bacteria and make it noninfectious."
+     ],
+     "answer": 2,
+     "explanation": "A brief heat shock of calcium-treated competent cells makes the membrane transiently permeable so they take up the plasmid. Bacteria have no nucleus."
+    },
+    {
+     "id": "q23",
+     "num": "23",
+     "type": "mc",
+     "points": 1,
+     "topic": "f",
+     "answerSource": "key",
+     "prompt": "What is an accurate comparison between next-generation and third-generation sequencing?",
+     "choices": [
+      "NGS has higher error rates than TGS.",
+      "NGS allows short reads, while TGS allows longer reads.",
+      "NGS is more expensive than TGS.",
+      "NGS is ideal for haplotype phasing, while TGS struggles with complex regions."
+     ],
+     "answer": 1,
+     "explanation": "NGS (e.g. Illumina) gives short, accurate reads; third-generation (PacBio, Nanopore) gives long reads, which are better for phasing and repeats."
+    },
+    {
+     "id": "q24",
+     "num": "24",
+     "type": "mc",
+     "points": 1,
+     "topic": "f",
+     "answerSource": "key",
+     "prompt": "At the end of PCR, amplified segments are usually refined using:",
+     "choices": [
+      "Western blot",
+      "Size-exclusion chromatography",
+      "Gel electrophoresis",
+      "SDS-PAGE"
+     ],
+     "answer": 2,
+     "explanation": "PCR products are checked and purified by agarose gel electrophoresis (gel extraction). Western blots and SDS-PAGE are for proteins."
+    },
+    {
+     "id": "q25",
+     "num": "25",
+     "type": "mc",
+     "points": 1,
+     "topic": "a",
+     "answerSource": "key",
+     "prompt": "Which of the following is not true of additive alleles?",
+     "choices": [
+      "They contribute to polygenic traits.",
+      "They can be affected by epistasis.",
+      "Each allele's contribution to the trait they encode is independent to the other alleles.",
+      "They contribute to a continuous range of variation."
+     ],
+     "answer": 1,
+     "explanation": "Additive alleles each add a fixed amount regardless of other genes; epistatic interactions are by definition non-additive."
+    },
+    {
+     "id": "q26",
+     "num": "26",
+     "type": "mc",
+     "points": 1,
+     "topic": "c",
+     "answerSource": "key",
+     "prompt": "Two segments of DNA that are in two different species but share a common ancestor are:",
+     "choices": [
+      "Homologs",
+      "Paralogs",
+      "Analogs",
+      "Orthologs"
+     ],
+     "answer": 3,
+     "explanation": "Homologous genes in different species that diverged by speciation are orthologs. (They are also homologs in general, but orthologs is the specific term.)"
+    },
+    {
+     "id": "q27",
+     "num": "27",
+     "type": "mc",
+     "points": 1,
+     "topic": "c",
+     "answerSource": "key",
+     "prompt": "Which species have the most recent common ancestor?",
+     "figures": [
+      {
+       "page": 7,
+       "imgs": [
+        "p7i1"
+       ]
+      }
+     ],
+     "choices": [
+      "Snakes and iguanian lizards",
+      "Geckos and snakes",
+      "Crocodiles and non-avian dinosaurs",
+      "Turtles and crocodiles"
+     ],
+     "answer": 0,
+     "explanation": "On the tree, snakes and iguanian lizards join at the node closest to the tips of all the listed pairs."
+    },
+    {
+     "id": "q28",
+     "num": "28",
+     "type": "mc",
+     "points": 1,
+     "topic": "c",
+     "answerSource": "key",
+     "prompt": "Which species likely has the least DNA in common with the others?",
+     "figures": [
+      {
+       "page": 7,
+       "imgs": [
+        "p7i1"
+       ]
+      }
+     ],
+     "choices": [
+      "Turtles",
+      "Crocodiles",
+      "Birds",
+      "Geckos"
+     ],
+     "answer": 0,
+     "explanation": "The key's answer is turtles, which sit alone on a long branch with no close relative on the tree. Note that geckos split from turtles, crocodiles and birds at the root, so the question is debatable."
+    },
+    {
+     "id": "q29",
+     "num": "29",
+     "type": "mc",
+     "points": 1,
+     "topic": "d",
+     "answerSource": "key",
+     "prompt": "A mutation that changes the protein expressed by a certain gene from Met-Ala-His-Pro-Ser to Met-Gly-Ile-His is most likely:",
+     "choices": [
+      "nonsense",
+      "missense",
+      "frameshift",
+      "silent"
+     ],
+     "answer": 2,
+     "explanation": "Every amino acid after Met changes and the protein gets shorter, which means the reading frame shifted."
+    },
+    {
+     "id": "q30",
+     "num": "30",
+     "type": "mc",
+     "points": 1,
+     "topic": "d",
+     "answerSource": "key",
+     "prompt": "The mutation in the previous question was likely caused by:",
+     "choices": [
+      "single base insertion",
+      "single base deletion",
+      "single base substitution",
+      "chromosomal rearrangement"
+     ],
+     "answer": 1,
+     "explanation": "A single-base deletion fits: AUG GCG CAU CCA UC... with the C of GCG deleted reads AUG GGC AUC CAU C..., which is Met-Gly-Ile-His."
+    },
+    {
+     "id": "q31",
+     "num": "31",
+     "type": "multi",
+     "points": 1,
+     "topic": "e",
+     "answerSource": "key",
+     "prompt": "Which of the following correctly matches the class of RNA to its function? (Select all that apply.)",
+     "choices": [
+      "tRNA: brings amino acids to ribosomes during translation",
+      "mRNA: transports genetic information to cytoplasm for protein synthesis",
+      "miRNA: regulates expression of mitochondrial DNA",
+      "rRNA: regulates gene expression in the nucleus"
+     ],
+     "answers": [
+      0,
+      1
+     ],
+     "explanation": "tRNA carries amino acids and mRNA carries the gene's message. miRNAs silence nuclear-encoded mRNAs in the cytoplasm, and rRNA forms the ribosome."
+    },
+    {
+     "id": "q32",
+     "num": "32",
+     "type": "mc",
+     "points": 1,
+     "topic": "f",
+     "answerSource": "key",
+     "prompt": "During plasmid transformation, GFP and genes encoding antibiotic resistance are often added to the plasmid in order to:",
+     "choices": [
+      "Select plasmids that were properly transformed.",
+      "Differentiate cloned organisms from control organisms.",
+      "Have fun :)",
+      "Have an epistatic effect on the gene being studied."
+     ],
+     "answer": 0,
+     "explanation": "Antibiotic resistance and GFP are selectable/screenable markers that identify cells that took up the plasmid."
+    },
+    {
+     "id": "q33",
+     "num": "33",
+     "type": "mc",
+     "points": 1,
+     "topic": "d",
+     "answerSource": "key",
+     "prompt": "Which of the following types of mutations is potentially the most deleterious?",
+     "choices": [
+      "Missense in gene encoding protein integral to cell cycle regulation",
+      "Frameshift in gene encoding protein integral to cell cycle regulation",
+      "Nonsense in noncoding segment of DNA",
+      "Silent in gene encoding protein involved in embryonic development"
+     ],
+     "answer": 1,
+     "explanation": "A frameshift scrambles all downstream codons of an essential protein, usually destroying it; a missense changes one amino acid."
+    },
+    {
+     "id": "q34",
+     "num": "34",
+     "type": "mc",
+     "points": 1,
+     "topic": "d",
+     "answerSource": "key",
+     "prompt": "Which statement about DNA replication is not true?",
+     "choices": [
+      "The leading strand is synthesized 5′ to 3′ towards the replication fork.",
+      "Replication occurs during the S phase of the cell cycle, and results in a diploid cell.",
+      "DNA polymerase I synthesizes most of the new DNA.",
+      "Helicase and topoisomerase make the replication fork accessible to the involved proteins."
+     ],
+     "answer": 2,
+     "explanation": "In bacteria, DNA polymerase III makes most of the new DNA; Pol I removes RNA primers and fills the gaps."
+    },
+    {
+     "id": "q35",
+     "num": "35",
+     "type": "mc",
+     "points": 1,
+     "topic": "d",
+     "answerSource": "key",
+     "prompt": "A missense mutation in topoisomerase approximately 500 bp following its active site would likely result in:",
+     "choices": [
+      "A nonfunctional topoisomerase",
+      "A functional topoisomerase with slightly altered folding",
+      "A truncated topoisomerase that is still functional",
+      "A normal, functional topoisomerase"
+     ],
+     "answer": 1,
+     "explanation": "A single amino-acid change far from the active site usually leaves the enzyme working, though it may slightly change folding. Missense does not truncate."
+    },
+    {
+     "id": "q36",
+     "num": "36",
+     "type": "mc",
+     "points": 1,
+     "topic": "d",
+     "answerSource": "key",
+     "prompt": "Mistakes made during DNA replication are corrected by:",
+     "choices": [
+      "The endonuclease action of ligase",
+      "The endonuclease action of DNA pol III",
+      "The exonuclease action of DNA pol I",
+      "The exonuclease action of DNA pol III"
+     ],
+     "answer": 3,
+     "explanation": "DNA polymerase III proofreads with its 3′→5′ exonuclease activity, removing a misincorporated base right after it is added."
+    },
+    {
+     "id": "q37",
+     "num": "37",
+     "type": "mc",
+     "points": 1,
+     "topic": "d",
+     "answerSource": "key",
+     "prompt": "What is the correct order of DNA organization, from smallest to largest?",
+     "choices": [
+      "Chromosome → Chromatid → Chromatin → Nucleosome → Double helix",
+      "Chromatid → Heterochromatin → Euchromatin → Chromosome → Double helix",
+      "Double helix → Nucleosome → Chromatin → Chromatid → Chromosome",
+      "Double helix → Heterochromatin → Euchromatin → Chromosome"
+     ],
+     "answer": 2,
+     "explanation": "DNA wraps around histones as nucleosomes, which fold into chromatin fibers, which condense into chromatids; two sister chromatids make a replicated chromosome."
+    },
+    {
+     "id": "q38",
+     "num": "38",
+     "type": "mc",
+     "points": 1,
+     "topic": "d",
+     "answerSource": "key",
+     "prompt": "DNA damage caused by deamination would be repaired using:",
+     "choices": [
+      "Non-homologous end joining",
+      "Homologous recombination",
+      "Base excision repair",
+      "Nucleotide excision repair"
+     ],
+     "answer": 2,
+     "explanation": "Deaminated bases (e.g. uracil from cytosine) are removed by glycosylases in base excision repair."
+    },
+    {
+     "id": "q39",
+     "num": "39",
+     "type": "multi",
+     "points": 1,
+     "topic": "e",
+     "answerSource": "key",
+     "prompt": "What are two reasons why transcription is necessary to the central dogma? Why not simply synthesize proteins directly from DNA?",
+     "choices": [
+      "Transcribing genetic information to RNA creates less errors.",
+      "Synthesized proteins cannot be transported out of the nucleus, where DNA lives.",
+      "Gene expression is regulated at the start of transcription.",
+      "We need to keep mRNA employed to help the economy."
+     ],
+     "answers": [
+      1,
+      2
+     ],
+     "explanation": "The key picks B and C: transcription lets the information leave the nucleus (where the DNA stays) as mRNA, and transcription is a major control point for gene expression. Transcription is actually more error-prone than replication, so A is false."
+    },
+    {
+     "id": "q40",
+     "num": "40",
+     "type": "mc",
+     "points": 1,
+     "topic": "e",
+     "answerSource": "key",
+     "prompt": "Which kind of RNA is not involved in the elongation step of translation?",
+     "choices": [
+      "tRNA",
+      "mRNA",
+      "rRNA",
+      "miRNA"
+     ],
+     "answer": 3,
+     "explanation": "tRNA, mRNA and rRNA all take part in elongation; miRNA regulates mRNA stability and translation but is not part of the machinery."
+    },
+    {
+     "id": "q41",
+     "num": "41",
+     "type": "mc",
+     "points": 1,
+     "topic": "e",
+     "answerSource": "key",
+     "prompt": "In the presence of lactose, a lac operon:",
+     "choices": [
+      "is activated by allolactose inactivating the repressor",
+      "is activated by allolactose activating the operator",
+      "is deactivated by allolactose activating the repressor",
+      "is deactivated by allolactose inactivating the operator"
+     ],
+     "answer": 0,
+     "explanation": "Not in the 2027 rules. Allolactose binds the lac repressor and changes its shape so it can no longer bind the operator, turning the operon on."
+    },
+    {
+     "id": "q42",
+     "num": "42",
+     "type": "mc",
+     "points": 1,
+     "topic": "e",
+     "answerSource": "key",
+     "prompt": "(Tiebreaker) Which of the following statements is incorrect?",
+     "choices": [
+      "The Sec system secretes unfolded proteins, while the Tat system secretes folded proteins.",
+      "Proteins being exported through the Sec pathway are transported through SecYEG translocase.",
+      "The Sec system is primarily used by prokaryotes, while the Tat system is primarily used by eukaryotes.",
+      "Gram-negative bacteria can secrete proteins into the periplasm or extracellularly with the Tat system."
+     ],
+     "answer": 2,
+     "explanation": "Not in the 2027 rules. Both Sec and Tat are bacterial (and archaeal/chloroplast) export systems; Tat is not a mainly eukaryotic pathway, so C is the incorrect statement."
+    },
+    {
+     "id": "q43",
+     "num": "43",
+     "type": "mc",
+     "points": 1,
+     "topic": "e",
+     "answerSource": "key",
+     "prompt": "Which of the following statements is true?",
+     "choices": [
+      "Euchromatin is more dense than heterochromatin.",
+      "Heterochromatin is stabilized by DNA methylation.",
+      "Euchromatin has hypoacetylated histones.",
+      "Heterochromatin has acetylated histones."
+     ],
+     "answer": 1,
+     "explanation": "DNA methylation (with H3K9 methylation) helps keep heterochromatin compact and silent. Euchromatin is the looser, acetylated form."
+    },
+    {
+     "id": "q44",
+     "num": "44",
+     "type": "mc",
+     "points": 1,
+     "topic": "c",
+     "answerSource": "key",
+     "prompt": "Which of the following situations does not violate the Hardy-Weinberg assumptions?",
+     "choices": [
+      "A colony of bacteria in a lab are given excess resources so that they can reproduce indefinitely.",
+      "A herd of zebra migrate across a river; their new territory gives them access to another herd of zebra.",
+      "A royal family practices strict arranged marriages for their offspring to other noble families.",
+      "A farmer thins out their rows of corn so that only the tallest stalks can grow."
+     ],
+     "answer": 0,
+     "explanation": "Unlimited resources mean a large population with no selection. B is gene flow, C is nonrandom mating, and D is (artificial) selection."
+    },
+    {
+     "id": "q45",
+     "num": "45",
+     "type": "mc",
+     "points": 1,
+     "topic": "e",
+     "answerSource": "key",
+     "prompt": "In order to affect many target genes on different chromosomes, you should activate:",
+     "choices": [
+      "A promoter",
+      "An enhancer",
+      "A silencer",
+      "A transcription factor"
+     ],
+     "answer": 3,
+     "explanation": "Promoters, enhancers and silencers are cis-acting DNA that control nearby genes; a transcription factor is a trans-acting protein that can bind targets on any chromosome."
+    },
+    {
+     "id": "q46",
+     "num": "46",
+     "type": "multi",
+     "points": 1,
+     "topic": "d",
+     "answerSource": "key",
+     "prompt": "(Tiebreaker) Which of the following mechanisms can cause frameshift mutations? (Select all that apply.)",
+     "choices": [
+      "Depurination",
+      "UV light damage",
+      "Ionizing radiation",
+      "Mutagenic chemicals"
+     ],
+     "answers": [
+      1,
+      3
+     ],
+     "explanation": "The key picks UV light damage and mutagenic chemicals (e.g. intercalating agents like acridines, which cause insertions and deletions). Depurination and ionizing radiation can also lead to small deletions, so this tiebreaker is debatable."
+    },
+    {
+     "id": "q47",
+     "num": "47",
+     "type": "mc",
+     "points": 1,
+     "topic": "e",
+     "answerSource": "key",
+     "prompt": "A trp operon is inactivated when:",
+     "choices": [
+      "a lack of tryptophan prevents the activator from being activated.",
+      "excess tryptophan binds to the repressor, causing it to block the operator site.",
+      "excess tryptophan inactivates the activator.",
+      "a lack of tryptophan allows the repressor to bind to and block the operator site."
+     ],
+     "answer": 1,
+     "explanation": "Not in the 2027 rules. Tryptophan is a corepressor: when it is plentiful, it binds the trp repressor, which then binds the operator and shuts the operon off."
+    },
+    {
+     "id": "q48",
+     "num": "48",
+     "type": "mc",
+     "points": 1,
+     "topic": "d",
+     "answerSource": "key",
+     "prompt": "Is the following nitrogenous base found in RNA or DNA?",
+     "figures": [
+      {
+       "page": 10,
+       "imgs": [
+        "p10i1"
+       ]
+      }
+     ],
+     "choices": [
+      "DNA",
+      "RNA",
+      "Both",
+      "Neither"
+     ],
+     "answer": 3,
+     "explanation": "The structure is 1-methyluracil: uracil with a methyl on N1, where the sugar would normally attach. Thymine is 5-methyluracil, so this base is in neither DNA nor RNA."
+    },
+    {
+     "id": "q49",
+     "num": "49",
+     "type": "mc",
+     "points": 1,
+     "topic": "e",
+     "answerSource": "key",
+     "prompt": "Sequence-specific protein-DNA interactions happen in the:",
+     "choices": [
+      "Major groove",
+      "Minor groove",
+      "Phosphate backbone",
+      "All of the above"
+     ],
+     "answer": 0,
+     "explanation": "The major groove exposes a distinct pattern of hydrogen-bond donors and acceptors for each base pair, so most proteins read sequence there."
+    },
+    {
+     "id": "q50",
+     "num": "50",
+     "type": "multi",
+     "points": 1,
+     "topic": "e",
+     "answerSource": "key",
+     "prompt": "Which of the following are wobble pairs? (Select all that apply.)",
+     "choices": [
+      "G-U",
+      "A-C",
+      "T-C",
+      "A-G"
+     ],
+     "answers": [
+      0,
+      1
+     ],
+     "explanation": "G-U is the classic wobble pair. The key also counts A-C, which can form a wobble-geometry pair when A is protonated (and inosine wobbles with A, C and U)."
+    }
+   ]
+  },
+  {
+   "title": "Short Response",
+   "questions": [
+    {
+     "id": "q51a",
+     "num": "51a",
+     "type": "free",
+     "points": 8,
+     "topic": "a",
+     "answerSource": "key",
+     "context": "In mice, the agouti gene controls variations in color. There are 17 alleles of the agouti gene. One of the alleles, lethal yellow (Aʸ), is dominant over the nonagouti allele (a) and causes the mouse to have yellow fur and obesity. Homozygous lethal yellow is lethal early in development.",
+     "prompt": "A mature female mouse with lethal yellow coloring is crossed with a non-agouti (wildtype) male mouse. Fill in the Punnett square to show the possible genotypes for the resulting offspring.",
+     "rubric": [
+      {
+       "text": "Male gametes: a, a",
+       "pts": 2
+      },
+      {
+       "text": "Female gametes: Aʸ, a",
+       "pts": 2
+      },
+      {
+       "text": "Two boxes Aʸa",
+       "pts": 2
+      },
+      {
+       "text": "Two boxes aa",
+       "pts": 2
+      }
+     ],
+     "modelAnswer": " | a | a\nAʸ | Aʸa | Aʸa\na | aa | aa\n(The female must be Aʸa, since AʸAʸ is lethal.)",
+     "explanation": "A living yellow mouse must be heterozygous Aʸa; crossed to aa, half the pups are Aʸa (yellow) and half aa. The key gives 1 point per space (headers and boxes)."
+    },
+    {
+     "id": "q51b",
+     "num": "51b",
+     "type": "numeric",
+     "points": 3,
+     "topic": "a",
+     "answerSource": "key",
+     "context": "In mice, the agouti gene controls variations in color. There are 17 alleles of the agouti gene. One of the alleles, lethal yellow (Aʸ), is dominant over the nonagouti allele (a) and causes the mouse to have yellow fur and obesity. Homozygous lethal yellow is lethal early in development.",
+     "prompt": "If there are three pups in the litter, what is the probability that all three are heterozygous? Show all work.",
+     "value": 0.125,
+     "tol": 0.002,
+     "explanation": "Each pup has a 2/4 = 1/2 chance of being Aʸa, so all three: (1/2)³ = 0.125."
+    },
+    {
+     "id": "q51c",
+     "num": "51c",
+     "type": "free",
+     "points": 3,
+     "topic": "e",
+     "answerSource": "key",
+     "context": "In mice, the agouti gene controls variations in color. There are 17 alleles of the agouti gene. One of the alleles, lethal yellow (Aʸ), is dominant over the nonagouti allele (a) and causes the mouse to have yellow fur and obesity. Homozygous lethal yellow is lethal early in development.",
+     "prompt": "Lethal yellow offspring can be rescued in utero by feeding the dam a diet supplemented with methyl group-rich compounds. How is this possible?",
+     "rubric": [
+      {
+       "text": "DNA methylation",
+       "pts": 1
+      },
+      {
+       "text": "The methyl groups come from the mother's (dam's) supplemented diet, reaching the pups in utero",
+       "pts": 1
+      },
+      {
+       "text": "Methylation represses (silences) the lethal yellow / agouti allele",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Methyl donors in the mother's diet (folate, B12, choline, betaine) increase DNA methylation in the developing pups. Methylating the regulatory element (an IAP retrotransposon) upstream of the Aʸ allele silences its ectopic expression, so the pups look more like wildtype.",
+     "explanation": "This is the classic agouti mouse epigenetics experiment. The key does not accept just \"epigenetic changes\"; you need DNA methylation silencing the allele."
+    },
+    {
+     "id": "q51d",
+     "num": "51d",
+     "type": "free",
+     "points": 4,
+     "topic": "f",
+     "answerSource": "key",
+     "context": "In mice, the agouti gene controls variations in color. There are 17 alleles of the agouti gene. One of the alleles, lethal yellow (Aʸ), is dominant over the nonagouti allele (a) and causes the mouse to have yellow fur and obesity. Homozygous lethal yellow is lethal early in development.",
+     "prompt": "Suppose a scientist wants to study the process described in the previous question that allows lethal yellow mice's offspring to display the wildtype phenotype. What would be the best way to precisely knock out a heterozygous offspring's Aʸ allele? Briefly explain why you chose this technique.",
+     "rubric": [
+      {
+       "text": "CRISPR-Cas9 (the key also accepts TALENs)",
+       "pts": 3
+      },
+      {
+       "text": "Reason: it can make a precise, targeted knockout of one specific allele",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "CRISPR-Cas9 gene editing, because a guide RNA can target a sequence unique to the Aʸ allele and knock it out precisely without affecting the a allele.",
+     "explanation": "Programmable nucleases give targeted knockouts. The key also accepts TALENs, which are not in the 2027 rules, so CRISPR is the answer to learn."
+    },
+    {
+     "id": "q52a",
+     "num": "52a",
+     "type": "free",
+     "points": 4,
+     "topic": "a",
+     "answerSource": "key",
+     "context": "A certain breed of dog is prized for having curly fur. A mated pair and their offspring were observed for three generations, as shown in the pedigree (all symbols are drawn unshaded). Generation I: male I-1 × female I-2. Their children: female II-2 (married to male II-1), male II-3, and male II-4 (married to female II-5). II-1 × II-2 have III-1 (male), III-2 (female), III-3 (male). II-4 × II-5 have III-4 (male), III-5 (male), III-6 (female).",
+     "prompt": "Fill out the pedigree using the following information: 1. Parent I-2 has curly fur. 2. Offspring II-2 has curly fur. 3. Offspring II-3 has curly fur. 4. Offspring III-5 has curly fur.",
+     "figures": [
+      {
+       "page": 13,
+       "imgs": [
+        "p13i1"
+       ]
+      }
+     ],
+     "rubric": [
+      {
+       "text": "Shade I-2",
+       "pts": 1
+      },
+      {
+       "text": "Shade II-2",
+       "pts": 1
+      },
+      {
+       "text": "Shade II-3",
+       "pts": 1
+      },
+      {
+       "text": "Shade III-5",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Shade (mark affected) I-2, II-2, II-3 and III-5; everyone else stays unshaded.",
+     "explanation": "These four individuals are the curly-furred dogs; one point per correctly shaded symbol."
+    },
+    {
+     "id": "q52b",
+     "num": "52b",
+     "type": "free",
+     "points": 6,
+     "topic": "a",
+     "answerSource": "key",
+     "context": "A certain breed of dog is prized for having curly fur. A mated pair and their offspring were observed for three generations, as shown in the pedigree (all symbols are drawn unshaded). Generation I: male I-1 × female I-2. Their children: female II-2 (married to male II-1), male II-3, and male II-4 (married to female II-5). II-1 × II-2 have III-1 (male), III-2 (female), III-3 (male). II-4 × II-5 have III-4 (male), III-5 (male), III-6 (female).",
+     "prompt": "Mark confirmed carriers with an X.",
+     "figures": [
+      {
+       "page": 13,
+       "imgs": [
+        "p13i1"
+       ]
+      }
+     ],
+     "rubric": [
+      {
+       "text": "I-1",
+       "pts": 1
+      },
+      {
+       "text": "II-4",
+       "pts": 1
+      },
+      {
+       "text": "II-5",
+       "pts": 1
+      },
+      {
+       "text": "III-1",
+       "pts": 1
+      },
+      {
+       "text": "III-2",
+       "pts": 1
+      },
+      {
+       "text": "III-3",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Confirmed carriers: I-1, II-4, II-5, III-1, III-2 and III-3.",
+     "explanation": "Curly fur is recessive, so I-1 must carry an allele (he has affected children with an affected mate), II-4 and II-5 are unaffected parents of affected III-5, and III-1, III-2 and III-3 each got a curly allele from their affected mother II-2. III-4 and III-6 may or may not be carriers."
+    },
+    {
+     "id": "q52c",
+     "num": "52c",
+     "type": "short",
+     "points": 2,
+     "topic": "a",
+     "answerSource": "key",
+     "context": "A certain breed of dog is prized for having curly fur. A mated pair and their offspring were observed for three generations, as shown in the pedigree (all symbols are drawn unshaded). Generation I: male I-1 × female I-2. Their children: female II-2 (married to male II-1), male II-3, and male II-4 (married to female II-5). II-1 × II-2 have III-1 (male), III-2 (female), III-3 (male). II-4 × II-5 have III-4 (male), III-5 (male), III-6 (female).",
+     "prompt": "What pattern of inheritance does the curly fur gene follow?",
+     "figures": [
+      {
+       "page": 13,
+       "imgs": [
+        "p13i1"
+       ]
+      }
+     ],
+     "accept": [
+      "autosomal recessive",
+      "recessive autosomal"
+     ],
+     "explanation": "Unaffected II-4 and II-5 have an affected son (recessive), and the trait shows up in both sexes with no sign of X-linkage, so it is autosomal recessive."
+    },
+    {
+     "id": "q53a",
+     "num": "53a",
+     "type": "free",
+     "points": 5,
+     "topic": "b",
+     "answerSource": "key",
+     "context": "Subject 1 has a child, Subject 2, who has presented with Down Syndrome. Subject 1 and Subject 2's other parent both present as phenotypically normal. Below is a karyotype of a sample taken from Subject 1.",
+     "prompt": "Based on the karyotype and the given background for Subject 1, determine the most likely genetic anomaly.",
+     "figures": [
+      {
+       "page": 14,
+       "imgs": [
+        "p14i1"
+       ]
+      }
+     ],
+     "rubric": [
+      {
+       "text": "A translocation involving chromosome 21 (balanced translocation carrier)",
+       "pts": 3
+      },
+      {
+       "text": "Robertsonian translocation",
+       "pts": 1
+      },
+      {
+       "text": "Between chromosomes 14 and 21, t(14;21)",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Subject 1 is a balanced carrier of a Robertsonian translocation between chromosomes 14 and 21, t(14;21): only one free chromosome 21 is visible, with the other attached to a chromosome 14, so they are phenotypically normal.",
+     "explanation": "A phenotypically normal parent with only one free chromosome 21 and a child with Down syndrome points to a Robertsonian 14;21 translocation. The key gives 3 points for \"monosomy 21\" because of the image quality."
+    },
+    {
+     "id": "q53b",
+     "num": "53b",
+     "type": "mc",
+     "points": 1,
+     "topic": "b",
+     "answerSource": "key",
+     "context": "Subject 1 has a child, Subject 2, who has presented with Down Syndrome. Subject 1 and Subject 2's other parent both present as phenotypically normal. Below is a karyotype of a sample taken from Subject 1.",
+     "prompt": "True or false: All of this individual (Subject 1)'s cells must display the same chromosomal anomaly.",
+     "figures": [
+      {
+       "page": 14,
+       "imgs": [
+        "p14i1"
+       ]
+      }
+     ],
+     "choices": [
+      "True",
+      "False"
+     ],
+     "answer": 1,
+     "explanation": "The key's answer is false: the anomaly could be mosaic (present in only some cells), and a karyotype from one sample doesn't prove every cell has it."
+    },
+    {
+     "id": "q53c",
+     "num": "53c",
+     "type": "free",
+     "points": 5,
+     "topic": "b",
+     "answerSource": "key",
+     "context": "Subject 1 has a child, Subject 2, who has presented with Down Syndrome. Subject 1 and Subject 2's other parent both present as phenotypically normal. Below is a karyotype of a sample taken from Subject 1.",
+     "prompt": "What was the likely mechanism of inheritance of Down Syndrome in Subject 2?",
+     "figures": [
+      {
+       "page": 14,
+       "imgs": [
+        "p14i1"
+       ]
+      }
+     ],
+     "rubric": [
+      {
+       "text": "Subject 1 carries a copy of chromosome 21 translocated onto chromosome 14",
+       "pts": 2
+      },
+      {
+       "text": "In meiosis, Subject 2 received a gamete with the 14;21 translocation chromosome plus a free 21 (unbalanced segregation), giving three copies of chromosome 21's material",
+       "pts": 3
+      }
+     ],
+     "modelAnswer": "Translocation Down syndrome. Subject 1 carries a 14;21 Robertsonian translocation. During meiosis, the translocated chromosome and the free chromosome 21 went into the same gamete. After fertilization by a normal gamete with its own chromosome 21, Subject 2 had three copies of chromosome 21 material.",
+     "explanation": "The key's wording says the gamete \"did not receive a copy of chromosome 21\" separately, i.e. it got the 21 on the translocation chromosome (with or without the free 21). Down syndrome results when the gamete carries both the translocation and a free 21."
+    },
+    {
+     "id": "q54a",
+     "num": "54a",
+     "type": "short",
+     "points": 2,
+     "topic": "f",
+     "answerSource": "key",
+     "context": "Refer to the figure below: a gel with four lanes labeled ddATP, ddCTP, ddGTP and ddTTP.",
+     "prompt": "What type of laboratory technique produced the results shown in the figure?",
+     "figures": [
+      {
+       "page": 15,
+       "imgs": [
+        "p15i1"
+       ]
+      }
+     ],
+     "accept": [
+      "gel electrophoresis",
+      "electrophoresis",
+      "polyacrylamide gel electrophoresis",
+      "PAGE"
+     ],
+     "explanation": "The bands are DNA fragments separated by size on a gel."
+    },
+    {
+     "id": "q54b",
+     "num": "54b",
+     "type": "short",
+     "points": 2,
+     "topic": "f",
+     "answerSource": "key",
+     "context": "Refer to the figure below: a gel with four lanes labeled ddATP, ddCTP, ddGTP and ddTTP.",
+     "prompt": "These readings represent the output of which method of DNA sequencing?",
+     "figures": [
+      {
+       "page": 15,
+       "imgs": [
+        "p15i1"
+       ]
+      }
+     ],
+     "accept": [
+      "Sanger sequencing",
+      "Sanger",
+      "dideoxy sequencing",
+      "chain termination sequencing"
+     ],
+     "explanation": "Four lanes, one per ddNTP, is the classic Sanger (chain-termination) gel."
+    },
+    {
+     "id": "q54c",
+     "num": "54c",
+     "type": "short",
+     "points": 5,
+     "topic": "f",
+     "answerSource": "key",
+     "context": "Refer to the figure below: a gel with four lanes labeled ddATP, ddCTP, ddGTP and ddTTP.",
+     "prompt": "Interpret the results in the figure. (Hint: you should get a 5′ to 3′ DNA sequence.)",
+     "figures": [
+      {
+       "page": 15,
+       "imgs": [
+        "p15i1"
+       ]
+      }
+     ],
+     "accept": [
+      "5′-AGGCTCAAGCTTCGACCGT-3′",
+      "AGGCTCAAGCTTCGACCGT"
+     ],
+     "explanation": "Read from the bottom (shortest fragments, nearest the 5′ end) to the top: A G G C T C A A G C T T C G A C C G T, so 5′-AGGCTCAAGCTTCGACCGT-3′."
+    },
+    {
+     "id": "q54d",
+     "num": "54d",
+     "type": "short",
+     "points": 5,
+     "topic": "e",
+     "answerSource": "key",
+     "context": "Refer to the figure below: a gel with four lanes labeled ddATP, ddCTP, ddGTP and ddTTP.",
+     "prompt": "Convert the results to the corresponding mRNA strand that would be produced from transcription. (Write your answer 5′ to 3′.)",
+     "figures": [
+      {
+       "page": 15,
+       "imgs": [
+        "p15i1"
+       ]
+      }
+     ],
+     "accept": [
+      "5′-ACGGUCGAAGCUUGAGCCU-3′",
+      "ACGGUCGAAGCUUGAGCCU"
+     ],
+     "explanation": "Using the read sequence as the template, the mRNA is its reverse complement with U for T: 5′-ACGGUCGAAGCUUGAGCCU-3′."
+    },
+    {
+     "id": "q55a",
+     "num": "55a",
+     "type": "free",
+     "points": 6,
+     "topic": "a",
+     "answerSource": "key",
+     "context": "Suppose you are interested in measuring recombination frequency between the following two genes in Drosophila:\nsnoot, with a dominant st+ allele that encodes long proboscis and the recessive st allele that encodes truncated proboscis.\nbzz2, with a dominant bz+ allele that encodes normal wings and a recessive bz allele that encodes vestigial wings.",
+     "prompt": "Describe the two crosses you would need to perform in order to observe recombination events.",
+     "rubric": [
+      {
+       "text": "Cross 1: true-breeding double homozygous dominant (st+ st+ bz+ bz+)",
+       "pts": 1
+      },
+      {
+       "text": "× double homozygous recessive (st st bz bz)",
+       "pts": 1
+      },
+      {
+       "text": "gives double heterozygous F1",
+       "pts": 1
+      },
+      {
+       "text": "Cross 2: the double heterozygous F1",
+       "pts": 1
+      },
+      {
+       "text": "× a double homozygous recessive tester (testcross)",
+       "pts": 1
+      },
+      {
+       "text": "gives offspring whose phenotypes show parental and recombinant classes",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "First cross a true-breeding st+ st+ bz+ bz+ fly with a st st bz bz fly to make double heterozygous F1 (st+ bz+ / st bz). Then testcross an F1 (use an F1 female, since male Drosophila don't recombine) to a st st bz bz fly; each offspring's phenotype shows which chromosome it got from the F1, so recombinants can be counted.",
+     "explanation": "Making a double heterozygote with known phase and then testcrossing it lets every offspring's phenotype reveal the gamete it came from."
+    },
+    {
+     "id": "q55b",
+     "num": "55b",
+     "type": "numeric",
+     "points": 5,
+     "topic": "a",
+     "answerSource": "key",
+     "context": "Suppose you are interested in measuring recombination frequency between the following two genes in Drosophila:\nsnoot, with a dominant st+ allele that encodes long proboscis and the recessive st allele that encodes truncated proboscis.\nbzz2, with a dominant bz+ allele that encodes normal wings and a recessive bz allele that encodes vestigial wings.\nPhenotype | st+ bz+ | st bz | st+ bz | st bz+\nFrequency | 1339 | 1195 | 151 | 154",
+     "prompt": "Four phenotypes were observed in the offspring: long proboscis and normal wings, long proboscis and vestigial wings, short proboscis and normal wings, and short proboscis and vestigial wings. Calculate the recombination frequency between the snoot and bzz2 genes. Show all work.",
+     "value": 10.7,
+     "tol": 0.1,
+     "unit": "%",
+     "explanation": "Recombinants are the two rare classes: RF = (151 + 154) / (1339 + 1195 + 151 + 154) × 100% = 305/2839 = 10.7%."
+    },
+    {
+     "id": "q55c",
+     "num": "55c",
+     "type": "short",
+     "points": 3,
+     "topic": "a",
+     "answerSource": "key",
+     "context": "Suppose you are interested in measuring recombination frequency between the following two genes in Drosophila:\nsnoot, with a dominant st+ allele that encodes long proboscis and the recessive st allele that encodes truncated proboscis.\nbzz2, with a dominant bz+ allele that encodes normal wings and a recessive bz allele that encodes vestigial wings.",
+     "prompt": "(Tiebreaker) Suppose we want to compare snoot and bzz2 to reb1, a gene which specifies whether Drosophila eyes are red or black. Given the following recombination frequencies and the RF between snoot and bzz2 you calculated in part (b), determine the order of the genes on the chromosome.\nRF(snoot-reb1) = 9.1%\nRF(bzz2-reb1) = 19.8%",
+     "accept": [
+      "bzz2, snoot, reb1",
+      "reb1, snoot, bzz2",
+      "bzz2-snoot-reb1",
+      "reb1-snoot-bzz2",
+      "snoot in the middle"
+     ],
+     "explanation": "The largest distance (bzz2–reb1, 19.8) is about the sum of the other two (10.7 + 9.1), so snoot lies between them: bzz2 – snoot – reb1 (either direction)."
+    },
+    {
+     "id": "q56a",
+     "num": "56a",
+     "type": "numeric",
+     "points": 5,
+     "topic": "c",
+     "answerSource": "key",
+     "context": "Two inbred lines of peas were intercrossed; the variance in pod length among F1 was 2 mm². The F1 offspring were intercrossed; the variance in pod length in F2 was 7 mm².",
+     "prompt": "Calculate the broad-sense heritability of pod length in the F2 population of peas.",
+     "value": 0.71,
+     "tol": 0.01,
+     "explanation": "The inbred lines' F1 are genetically identical, so their variance (2) is environmental. F2 variance (7) is phenotypic, so genetic variance = 7 − 2 = 5 and H² = 5/7 ≈ 0.71."
+    },
+    {
+     "id": "q56b",
+     "num": "56b",
+     "type": "free",
+     "points": 4,
+     "topic": "c",
+     "answerSource": "key",
+     "context": "Two inbred lines of peas were intercrossed; the variance in pod length among F1 was 2 mm². The F1 offspring were intercrossed; the variance in pod length in F2 was 7 mm².",
+     "prompt": "Interpret the heritability you calculated in the previous part.",
+     "rubric": [
+      {
+       "text": "About 71% of the phenotypic variation in pod length is due to genetic differences among individuals",
+       "pts": 2
+      },
+      {
+       "text": "About 29% is due to environmental variation",
+       "pts": 2
+      }
+     ],
+     "modelAnswer": "About 71% of the variation in pea pod length in this F2 population is due to genetic variance among individuals, and the remaining 29% is due to environmental sources of variation.",
+     "explanation": "Heritability describes the share of variation in a population, not how much of one pod's length is genetic."
+    },
+    {
+     "id": "q57",
+     "num": "57",
+     "type": "free",
+     "points": 7,
+     "topic": "c",
+     "answerSource": "key",
+     "prompt": "In a local population of sea lions, two coat patterns can be observed. Cc and CC animals have spotted coats, while cc animals have solid coats. The C allele has a frequency of 0.3, while the c allele has a frequency of 0.7. Predict the genotype frequencies in this population of sea lions.",
+     "rubric": [
+      {
+       "text": "Uses p² + 2pq + q² = 1",
+       "pts": 1
+      },
+      {
+       "text": "p² = 0.3² = 0.09",
+       "pts": 1
+      },
+      {
+       "text": "2pq = 2 × 0.3 × 0.7 = 0.42",
+       "pts": 1
+      },
+      {
+       "text": "q² = 0.7² = 0.49",
+       "pts": 1
+      },
+      {
+       "text": "9% CC",
+       "pts": 1
+      },
+      {
+       "text": "42% Cc",
+       "pts": 1
+      },
+      {
+       "text": "49% cc",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Using Hardy-Weinberg, p² + 2pq + q² = 1 with p = 0.3 and q = 0.7: CC = 0.09 (9%), Cc = 0.42 (42%), cc = 0.49 (49%).",
+     "explanation": "Square each allele frequency for the homozygotes and use 2pq for the heterozygotes."
+    }
+   ]
+  }
+ ]
+}

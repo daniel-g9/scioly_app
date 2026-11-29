@@ -1,0 +1,1429 @@
+{
+ "id": "usc26",
+ "title": "USC Invitational 2026",
+ "tournament": "USC Invitational",
+ "year": 2026,
+ "division": "C",
+ "timeLimit": 50,
+ "officialKey": true,
+ "notes": "Answers come from the official key (84 points). All multiple-choice questions, including select-all, are 1 point and all-or-nothing. Tiebreakers go 57, 56, 55, 54, 53, 52, then back from question 1. Questions 56-57 are about blue-white screening, which is not in the 2027 rules.",
+ "skipped": [],
+ "sections": [
+  {
+   "title": "Section 1: It Runs in the Blood (Mendelian and Population Genetics)",
+   "questions": [
+    {
+     "id": "q1",
+     "num": "1",
+     "type": "mc",
+     "points": 1,
+     "topic": "a",
+     "answerSource": "key",
+     "context": "Consider the following ABO system for inheritance of blood type antigens. In this model, red blood cells can express A antigen (A), B antigen (B), A and B antigen (AB), or neither A nor B antigens (O). Use the information strictly provided under this model.\nPhenotype | Genotype\nBlood Type A | AA or Ai\nBlood Type B | BB or Bi\nBlood Type AB | AB\nBlood Type O | ii",
+     "prompt": "What allele(s) are recessive under this system?",
+     "choices": [
+      "A",
+      "B",
+      "i",
+      "A and B",
+      "B and i"
+     ],
+     "answer": 2,
+     "explanation": "Type O requires ii, and Ai or Bi individuals show A or B, so only i is recessive."
+    },
+    {
+     "id": "q2",
+     "num": "2",
+     "type": "mc",
+     "points": 1,
+     "topic": "a",
+     "answerSource": "key",
+     "context": "Consider the following ABO system for inheritance of blood type antigens. In this model, red blood cells can express A antigen (A), B antigen (B), A and B antigen (AB), or neither A nor B antigens (O). Use the information strictly provided under this model.\nPhenotype | Genotype\nBlood Type A | AA or Ai\nBlood Type B | BB or Bi\nBlood Type AB | AB\nBlood Type O | ii",
+     "prompt": "Blood type AB demonstrates what non-Mendelian inheritance pattern?",
+     "choices": [
+      "Codominance",
+      "Complementation",
+      "Incomplete dominance",
+      "Linkage",
+      "Polygenic inheritance"
+     ],
+     "answer": 0,
+     "explanation": "AB individuals fully express both A and B antigens, which is codominance (not a blend)."
+    },
+    {
+     "id": "q3",
+     "num": "3",
+     "type": "mc",
+     "points": 1,
+     "topic": "a",
+     "answerSource": "key",
+     "context": "Consider the following ABO system for inheritance of blood type antigens. In this model, red blood cells can express A antigen (A), B antigen (B), A and B antigen (AB), or neither A nor B antigens (O). Use the information strictly provided under this model.\nPhenotype | Genotype\nBlood Type A | AA or Ai\nBlood Type B | BB or Bi\nBlood Type AB | AB\nBlood Type O | ii",
+     "prompt": "A man heterozygous for blood type A marries a woman heterozygous for blood type B. If they are to have three children, what is the probability that none of the three children are blood type O?",
+     "choices": [
+      "1",
+      "3/4",
+      "8/27",
+      "27/64",
+      "1/64"
+     ],
+     "answer": 3,
+     "explanation": "Ai × Bi gives ii one quarter of the time, so each child is not O with probability 3/4, and all three: (3/4)³ = 27/64."
+    },
+    {
+     "id": "q4",
+     "num": "4",
+     "type": "mc",
+     "points": 1,
+     "topic": "a",
+     "answerSource": "key",
+     "context": "Consider the following ABO system for inheritance of blood type antigens. In this model, red blood cells can express A antigen (A), B antigen (B), A and B antigen (AB), or neither A nor B antigens (O). Use the information strictly provided under this model.\nPhenotype | Genotype\nBlood Type A | AA or Ai\nBlood Type B | BB or Bi\nBlood Type AB | AB\nBlood Type O | ii",
+     "prompt": "A man of blood type B marries a woman of blood type O. Their first child is blood type O. They plan to have five children. Assuming they will have five children total, what is the probability that three of the children have blood type O and two of the children have blood type B?",
+     "choices": [
+      "1/2",
+      "3/8",
+      "5/16",
+      "5/32",
+      "0"
+     ],
+     "answer": 1,
+     "explanation": "The O child shows the man is Bi, so each child is O or B with probability 1/2. The first child is already O, so of the remaining four we need exactly two O and two B: C(4,2)/2⁴ = 6/16 = 3/8."
+    },
+    {
+     "id": "q5",
+     "num": "5",
+     "type": "mc",
+     "points": 1,
+     "topic": "c",
+     "answerSource": "key",
+     "prompt": "Which of the following population traits would cause a shift from Hardy-Weinberg equilibrium?",
+     "choices": [
+      "No mutation",
+      "Random mating",
+      "Infinitely large population",
+      "Natural selection",
+      "No introduction of new alleles"
+     ],
+     "answer": 3,
+     "explanation": "All the other choices are Hardy-Weinberg assumptions; natural selection changes allele frequencies."
+    },
+    {
+     "id": "q6",
+     "num": "6",
+     "type": "mc",
+     "points": 1,
+     "topic": "c",
+     "answerSource": "key",
+     "prompt": "Which of the following could cause increased frequency of recessive disorders?",
+     "choices": [
+      "Genetic drift",
+      "Geographic isolation",
+      "Reproductive Isolation",
+      "Heterozygote advantage selection",
+      "All of the above"
+     ],
+     "answer": 4,
+     "explanation": "Drift can raise allele frequencies by chance, isolation leads to inbreeding in small populations, and heterozygote advantage (e.g. sickle cell and malaria) keeps a recessive allele common, so all of them can."
+    },
+    {
+     "id": "q7",
+     "num": "7",
+     "type": "mc",
+     "points": 1,
+     "topic": "c",
+     "answerSource": "key",
+     "prompt": "For a two allele system, the Hardy-Weinberg equation can be written as: p² + 2pq + q² = 1. What does the term 2pq represent in the Hardy-Weinberg equation?",
+     "choices": [
+      "The population of heterozygotes",
+      "Double the population of heterozygotes",
+      "The frequency of heterozygotes",
+      "Double the frequency of heterozygotes",
+      "The population of all homozygotes in the model"
+     ],
+     "answer": 2,
+     "explanation": "Each term is a genotype frequency; 2pq is the frequency of heterozygotes (pq for each of the two ways to get one of each allele)."
+    },
+    {
+     "id": "q8",
+     "num": "8",
+     "type": "mc",
+     "points": 1,
+     "topic": "c",
+     "answerSource": "key",
+     "prompt": "Based solely on the phylogenetic tree, which of the following animals is/are most closely related to the bald eagle?",
+     "figures": [
+      {
+       "page": 4,
+       "box": [
+        0.61,
+        0.54,
+        0.98,
+        0.75
+       ]
+      }
+     ],
+     "choices": [
+      "Alligator",
+      "Antelope",
+      "Sea bass",
+      "Lamprey",
+      "More than one of the above"
+     ],
+     "answer": 0,
+     "explanation": "The bald eagle and alligator share the most recent common ancestor (the node marked by the gizzard)."
+    },
+    {
+     "id": "q9",
+     "num": "9",
+     "type": "mc",
+     "points": 1,
+     "topic": "c",
+     "answerSource": "key",
+     "prompt": "Based solely on the phylogenetic tree, which of the following animals is/are most closely related to the antelope?",
+     "figures": [
+      {
+       "page": 4,
+       "box": [
+        0.61,
+        0.54,
+        0.98,
+        0.75
+       ]
+      }
+     ],
+     "choices": [
+      "Alligator",
+      "Bald eagle",
+      "Sea bass",
+      "Lamprey",
+      "More than one of the above"
+     ],
+     "answer": 4,
+     "explanation": "The antelope's closest node joins it to the eagle + alligator clade, so it is equally related to the bald eagle and the alligator."
+    },
+    {
+     "id": "q10",
+     "num": "10",
+     "type": "mc",
+     "points": 1,
+     "topic": "c",
+     "answerSource": "key",
+     "context": "Consider the following ABO system for inheritance of blood type antigens. In this model, red blood cells can express A antigen (A), B antigen (B), A and B antigen (AB), or neither A nor B antigens (O). Use the information strictly provided under this model.\nPhenotype | Genotype\nBlood Type A | AA or Ai\nBlood Type B | BB or Bi\nBlood Type AB | AB\nBlood Type O | ii",
+     "prompt": "Assuming Hardy-Weinberg equilibrium, what must the sum of the allele frequencies, A, B, and i, be equal to?",
+     "choices": [
+      "27/16",
+      "9/4",
+      "5/4",
+      "1",
+      "3/4"
+     ],
+     "answer": 3,
+     "explanation": "Allele frequencies at a locus always add to 1."
+    },
+    {
+     "id": "q11",
+     "num": "11",
+     "type": "mc",
+     "points": 1,
+     "topic": "c",
+     "answerSource": "key",
+     "context": "Consider the following ABO system for inheritance of blood type antigens. In this model, red blood cells can express A antigen (A), B antigen (B), A and B antigen (AB), or neither A nor B antigens (O). Use the information strictly provided under this model.\nPhenotype | Genotype\nBlood Type A | AA or Ai\nBlood Type B | BB or Bi\nBlood Type AB | AB\nBlood Type O | ii",
+     "prompt": "Assuming Hardy-Weinberg equilibrium, if 1/9 of the population has blood type O and the frequency of B alleles is 1/4, what fraction of the population has blood type AB?",
+     "choices": [
+      "5/12",
+      "7/12",
+      "5/24",
+      "7/36",
+      "1/4"
+     ],
+     "answer": 2,
+     "explanation": "i² = 1/9, so i = 1/3; A = 1 − 1/3 − 1/4 = 5/12. Type AB = 2AB = 2 × 5/12 × 1/4 = 5/24."
+    },
+    {
+     "id": "q12",
+     "num": "12",
+     "type": "mc",
+     "points": 1,
+     "topic": "c",
+     "answerSource": "key",
+     "context": "Consider the following ABO system for inheritance of blood type antigens. In this model, red blood cells can express A antigen (A), B antigen (B), A and B antigen (AB), or neither A nor B antigens (O). Use the information strictly provided under this model.\nPhenotype | Genotype\nBlood Type A | AA or Ai\nBlood Type B | BB or Bi\nBlood Type AB | AB\nBlood Type O | ii",
+     "prompt": "If the allele frequencies for a population are A = 0.6, B = 0.2, and O (i) = 0.2, assuming Hardy-Weinberg equilibrium, calculate the proportion of individuals with type A blood.",
+     "choices": [
+      "0.72",
+      "0.6",
+      "0.48",
+      "0.36",
+      "0.24"
+     ],
+     "answer": 1,
+     "explanation": "Type A = AA + Ai = A² + 2Ai = 0.36 + 2(0.6)(0.2) = 0.36 + 0.24 = 0.60."
+    },
+    {
+     "id": "q13",
+     "num": "13",
+     "type": "free",
+     "points": 3.5,
+     "topic": "c",
+     "answerSource": "key",
+     "context": "Consider the following ABO system for inheritance of blood type antigens. In this model, red blood cells can express A antigen (A), B antigen (B), A and B antigen (AB), or neither A nor B antigens (O). Use the information strictly provided under this model.\nPhenotype | Genotype\nBlood Type A | AA or Ai\nBlood Type B | BB or Bi\nBlood Type AB | AB\nBlood Type O | ii",
+     "prompt": "Write out the Hardy-Weinberg equation for the ABO blood group model with respect to the variables A, B, and i. Then identify which term(s) correspond to each phenotype (Blood Type A, B, AB and O).",
+     "rubric": [
+      {
+       "text": "Equation: (A + B + i)² = 1, i.e. A² + B² + i² + 2AB + 2Ai + 2Bi = 1",
+       "pts": 2.5
+      },
+      {
+       "text": "Type A: A² + 2Ai",
+       "pts": 0.25
+      },
+      {
+       "text": "Type B: B² + 2Bi",
+       "pts": 0.25
+      },
+      {
+       "text": "Type AB: 2AB",
+       "pts": 0.25
+      },
+      {
+       "text": "Type O: i²",
+       "pts": 0.25
+      }
+     ],
+     "modelAnswer": "(A + B + i)² = A² + B² + i² + 2AB + 2Ai + 2Bi = 1\nPhenotype | Terms\nBlood Type A | A² + 2Ai\nBlood Type B | B² + 2Bi\nBlood Type AB | 2AB\nBlood Type O | i²",
+     "explanation": "With three alleles, the genotype frequencies come from squaring the sum of the allele frequencies; each phenotype is the sum of its genotypes' terms."
+    },
+    {
+     "id": "q14",
+     "num": "14",
+     "type": "mc",
+     "points": 1,
+     "topic": "a",
+     "answerSource": "key",
+     "context": "The previous ABO model is actually oversimplified. In reality, blood antigen expression can be influenced by other genes. Consider the interactions of the ABO system with the \"Bombay H gene\". Two individuals of the F1 progeny with blood type A and identical genotypes (AiHh) have children with each other. They have F2 progeny with a ratio of 9 progeny with blood type A to 7 progeny with blood type O.",
+     "prompt": "What is the best explanation for the observed ratios for the progeny's phenotype?",
+     "choices": [
+      "The dominant allele of Gene H masks expression of A blood type",
+      "At least one recessive allele from each of the two genes is needed for the blood type A phenotype",
+      "The homozygous recessive genotype of Gene H masks the expression of A blood type",
+      "One dominant allele from either of the two genes is needed for the blood type A",
+      "One recessive allele from either of the two genes is needed for the blood type A"
+     ],
+     "answer": 2,
+     "explanation": "A 9:7 ratio means only A_H_ (9/16) is type A; hh masks the A allele (the Bombay phenotype), so A_hh, iiH_ and iihh are all type O (7/16)."
+    },
+    {
+     "id": "q15",
+     "num": "15",
+     "type": "mc",
+     "points": 1,
+     "topic": "a",
+     "answerSource": "key",
+     "context": "The previous ABO model is actually oversimplified. In reality, blood antigen expression can be influenced by other genes. Consider the interactions of the ABO system with the \"Bombay H gene\". Two individuals of the F1 progeny with blood type A and identical genotypes (AiHh) have children with each other. They have F2 progeny with a ratio of 9 progeny with blood type A to 7 progeny with blood type O.",
+     "prompt": "What gene interaction best describes this pattern of inheritance?",
+     "choices": [
+      "Additive",
+      "Dominant epistasis",
+      "Duplicate genes",
+      "Non-complementary",
+      "Recessive epistasis"
+     ],
+     "answer": 4,
+     "explanation": "Homozygous recessive hh hides the ABO genotype, so H is recessively epistatic to ABO. (9:7 is often called duplicate recessive epistasis or complementary gene action.)"
+    },
+    {
+     "id": "q16",
+     "num": "16",
+     "type": "multi",
+     "points": 1,
+     "topic": "a",
+     "answerSource": "key",
+     "context": "The previous ABO model is actually oversimplified. In reality, blood antigen expression can be influenced by other genes. Consider the interactions of the ABO system with the \"Bombay H gene\". Two individuals of the F1 progeny with blood type A and identical genotypes (AiHh) have children with each other. They have F2 progeny with a ratio of 9 progeny with blood type A to 7 progeny with blood type O.",
+     "prompt": "A member of the F2 progeny has children with an individual with genotype iihh. Some of their children have blood type A while others have blood type O. Which of the following are possible genotypes for this member of the F2 progeny? (Select all that apply.)",
+     "choices": [
+      "AiHh",
+      "AiHH",
+      "AAhh",
+      "AAHh",
+      "AAHH"
+     ],
+     "answers": [
+      0,
+      1,
+      3
+     ],
+     "explanation": "The iihh parent gives only i and h, so a type A child needs both A and H from the F2 parent, and a type O child needs i or h from them. AiHh, AiHH and AAHh work; AAhh can't give H, and AAHH would give only type A children."
+    },
+    {
+     "id": "q17",
+     "num": "17",
+     "type": "mc",
+     "points": 1,
+     "topic": "a",
+     "answerSource": "key",
+     "prompt": "For a standard dihybrid cross between two individuals heterozygous for two unlinked, non-interacting genes, which of the following is the classic phenotypic ratio?",
+     "choices": [
+      "1:2:1",
+      "9:3:3:1",
+      "9:7",
+      "9:3:4",
+      "12:3:1"
+     ],
+     "answer": 1,
+     "explanation": "Two independent genes with complete dominance give 9:3:3:1; the other ratios come from gene interactions."
+    },
+    {
+     "id": "q18",
+     "num": "18",
+     "type": "multi",
+     "points": 1,
+     "topic": "a",
+     "answerSource": "key",
+     "context": "The family in the pedigree has a history of a rare blood disease, which causes improper blood clotting. Squares are males and circles are females; shaded shapes are individuals who express the disease. Assume that individual II-1, marrying into the family, cannot carry alleles for this rare blood disease. Assume 100% penetrance and expressivity. The question mark on individual IV-1 indicates her phenotype is unknown as she is not born yet. Use the information strictly provided under this model.",
+     "prompt": "Based on the pedigree, what inheritance pattern(s) is/are possible? (Select all that apply.)",
+     "figures": [
+      {
+       "page": 7,
+       "box": [
+        0.1,
+        0.2,
+        0.9,
+        0.62
+       ]
+      }
+     ],
+     "choices": [
+      "Autosomal dominant",
+      "Autosomal recessive",
+      "X-linked dominant",
+      "X-linked recessive",
+      "Y-linked"
+     ],
+     "answers": [
+      0,
+      1,
+      3
+     ],
+     "explanation": "Affected II-3 has an unaffected daughter (III-6), ruling out X-linked dominant, and affected I-1 has an unaffected son (II-2), ruling out Y-linked. Autosomal dominant, autosomal recessive (with carrier spouses) and X-linked recessive (I-2 and II-4 carriers) all fit."
+    },
+    {
+     "id": "q19",
+     "num": "19",
+     "type": "multi",
+     "points": 1,
+     "topic": "a",
+     "answerSource": "key",
+     "context": "The family in the pedigree has a history of a rare blood disease, which causes improper blood clotting. Squares are males and circles are females; shaded shapes are individuals who express the disease. Assume that individual II-1, marrying into the family, cannot carry alleles for this rare blood disease. Assume 100% penetrance and expressivity. The question mark on individual IV-1 indicates her phenotype is unknown as she is not born yet. Use the information strictly provided under this model.",
+     "prompt": "If individual IV-1 is born and expressed the disease, which inheritance pattern(s) is/are possible? (Select all that apply.)",
+     "figures": [
+      {
+       "page": 7,
+       "box": [
+        0.1,
+        0.2,
+        0.9,
+        0.62
+       ]
+      }
+     ],
+     "choices": [
+      "Autosomal dominant",
+      "Autosomal recessive",
+      "X-linked dominant",
+      "X-linked recessive",
+      "Y-linked"
+     ],
+     "answers": [
+      0,
+      1
+     ],
+     "explanation": "An affected daughter under X-linked recessive inheritance needs a carrier mother, but III-3's X chromosomes come from unaffected male II-2 and non-carrier II-1, so X-linked recessive is ruled out. Autosomal dominant (from III-4) and autosomal recessive (III-3 can be a carrier through II-2) still fit."
+    },
+    {
+     "id": "q20",
+     "num": "20",
+     "type": "multi",
+     "points": 1,
+     "topic": "a",
+     "answerSource": "key",
+     "context": "The family in the pedigree has a history of a rare blood disease, which causes improper blood clotting. Squares are males and circles are females; shaded shapes are individuals who express the disease. Assume that individual II-1, marrying into the family, cannot carry alleles for this rare blood disease. Assume 100% penetrance and expressivity. The question mark on individual IV-1 indicates her phenotype is unknown as she is not born yet. Use the information strictly provided under this model.",
+     "prompt": "If individual IV-1 is born and does not express the disease, which inheritance pattern(s) is/are possible? (Select all that apply.)",
+     "figures": [
+      {
+       "page": 7,
+       "box": [
+        0.1,
+        0.2,
+        0.9,
+        0.62
+       ]
+      }
+     ],
+     "choices": [
+      "Autosomal dominant",
+      "Autosomal recessive",
+      "X-linked dominant",
+      "X-linked recessive",
+      "Y-linked"
+     ],
+     "answers": [
+      0,
+      1,
+      3
+     ],
+     "explanation": "An unaffected daughter rules nothing new out, so the patterns possible from question 18 remain: autosomal dominant, autosomal recessive and X-linked recessive."
+    },
+    {
+     "id": "q21",
+     "num": "21",
+     "type": "multi",
+     "points": 1,
+     "topic": "a",
+     "answerSource": "key",
+     "context": "The family in the pedigree has a history of a rare blood disease, which causes improper blood clotting. Squares are males and circles are females; shaded shapes are individuals who express the disease. Assume that individual II-1, marrying into the family, cannot carry alleles for this rare blood disease. Assume 100% penetrance and expressivity. The question mark on individual IV-1 indicates her phenotype is unknown as she is not born yet. Use the information strictly provided under this model.",
+     "prompt": "If the rare blood disease followed an X-linked recessive inheritance pattern, individual I-2 could have which of the following genotype(s)? Let Xʳ represent the diseased allele. (Select all that apply.)",
+     "figures": [
+      {
+       "page": 7,
+       "box": [
+        0.1,
+        0.2,
+        0.9,
+        0.62
+       ]
+      }
+     ],
+     "choices": [
+      "XᴿXʳ",
+      "XᴿXᴿ",
+      "XʳXʳ",
+      "XᴿY",
+      "XʳY"
+     ],
+     "answers": [
+      0
+     ],
+     "explanation": "Her affected son II-3 got his X from her, so she must carry Xʳ, and she is unaffected, so she is XᴿXʳ. (She is female, so XY genotypes are impossible.)"
+    },
+    {
+     "id": "q22",
+     "num": "22",
+     "type": "mc",
+     "points": 1,
+     "topic": "a",
+     "answerSource": "key",
+     "context": "The family in the pedigree has a history of a rare blood disease, which causes improper blood clotting. Squares are males and circles are females; shaded shapes are individuals who express the disease. Assume that individual II-1, marrying into the family, cannot carry alleles for this rare blood disease. Assume 100% penetrance and expressivity. The question mark on individual IV-1 indicates her phenotype is unknown as she is not born yet. Use the information strictly provided under this model.",
+     "prompt": "If the rare blood disease followed an autosomal recessive inheritance pattern, individual II-1 could have which of the following genotype(s)? Let r represent the diseased allele. (Hint: review the assumptions in the text above the pedigree.)",
+     "figures": [
+      {
+       "page": 7,
+       "box": [
+        0.1,
+        0.2,
+        0.9,
+        0.62
+       ]
+      }
+     ],
+     "choices": [
+      "RR",
+      "Rr",
+      "rr",
+      "Impossible to determine",
+      "The pedigree cannot be following an autosomal recessive inheritance pattern"
+     ],
+     "answer": 0,
+     "explanation": "The problem states II-1 cannot carry the disease allele, so she is RR."
+    },
+    {
+     "id": "q23",
+     "num": "23",
+     "type": "mc",
+     "points": 1,
+     "topic": "a",
+     "answerSource": "key",
+     "context": "The family in the pedigree has a history of a rare blood disease, which causes improper blood clotting. Squares are males and circles are females; shaded shapes are individuals who express the disease. Assume that individual II-1, marrying into the family, cannot carry alleles for this rare blood disease. Assume 100% penetrance and expressivity. The question mark on individual IV-1 indicates her phenotype is unknown as she is not born yet. Use the information strictly provided under this model.",
+     "prompt": "If the rare blood disease follows an autosomal recessive inheritance pattern, what is the probability that individual III-3 is a carrier for the rare blood disorder?",
+     "figures": [
+      {
+       "page": 7,
+       "box": [
+        0.1,
+        0.2,
+        0.9,
+        0.62
+       ]
+      }
+     ],
+     "choices": [
+      "0",
+      "1/4",
+      "1/2",
+      "3/4",
+      "1"
+     ],
+     "answer": 2,
+     "explanation": "II-2 is unaffected with an rr father (I-1), so he must be Rr. With RR mother II-1, III-3 has a 1/2 chance of inheriting r."
+    },
+    {
+     "id": "q24",
+     "num": "24",
+     "type": "mc",
+     "points": 1,
+     "topic": "a",
+     "answerSource": "key",
+     "context": "The family in the pedigree has a history of a rare blood disease, which causes improper blood clotting. Squares are males and circles are females; shaded shapes are individuals who express the disease. Assume that individual II-1, marrying into the family, cannot carry alleles for this rare blood disease. Assume 100% penetrance and expressivity. The question mark on individual IV-1 indicates her phenotype is unknown as she is not born yet. Use the information strictly provided under this model.",
+     "prompt": "If the rare blood disease follows an autosomal recessive inheritance pattern, what is the probability that individual IV-1 will be affected by the rare blood disorder?",
+     "figures": [
+      {
+       "page": 7,
+       "box": [
+        0.1,
+        0.2,
+        0.9,
+        0.62
+       ]
+      }
+     ],
+     "choices": [
+      "0",
+      "1/8",
+      "3/8",
+      "1/4",
+      "1/2"
+     ],
+     "answer": 3,
+     "explanation": "III-4 is rr and passes r; III-3 is a carrier with probability 1/2 and would then pass r half the time: 1/2 × 1/2 = 1/4."
+    },
+    {
+     "id": "q25",
+     "num": "25",
+     "type": "mc",
+     "points": 1,
+     "topic": "a",
+     "answerSource": "key",
+     "context": "Capitalized A, B, and C refer to the dominant allele, while a, b, and c refer to the recessive allele.",
+     "prompt": "Organisms with the genotypes AaBBCc and AaBbcc are crossed. Assuming independent segregation and complete dominance for each trait, what is the probability of producing a child that will genotypically resemble either of the parents?",
+     "choices": [
+      "0",
+      "1/8",
+      "3/8",
+      "1/4",
+      "1/2"
+     ],
+     "answer": 3,
+     "explanation": "P(Aa) = 1/2; B: BB or Bb each 1/2; C: Cc or cc each 1/2. AaBBCc = 1/2 × 1/2 × 1/2 = 1/8, and AaBbcc = 1/8, so 1/4 in total."
+    },
+    {
+     "id": "q26",
+     "num": "26",
+     "type": "mc",
+     "points": 1,
+     "topic": "a",
+     "answerSource": "key",
+     "context": "Capitalized A, B, and C refer to the dominant allele, while a, b, and c refer to the recessive allele.",
+     "prompt": "Organisms with the genotypes AaBBCc and AaBbcc are crossed. Assuming independent segregation and complete dominance for each trait, what is the probability of producing a child that will phenotypically resemble either of the parents?",
+     "choices": [
+      "1/4",
+      "1/2",
+      "9/16",
+      "3/4",
+      "7/8"
+     ],
+     "answer": 3,
+     "explanation": "Every child shows dominant B. P(dominant A) = 3/4; C is dominant or recessive with 1/2 each. Like parent 1 (A B C): 3/4 × 1/2 = 3/8; like parent 2 (A B c): 3/8. Total 3/4."
+    }
+   ]
+  },
+  {
+   "title": "Section 2: Dividing (Mitosis, Meiosis, and Molecular Biology of DNA)",
+   "questions": [
+    {
+     "id": "q27",
+     "num": "27",
+     "type": "free",
+     "points": 6,
+     "topic": "b",
+     "answerSource": "key",
+     "prompt": "Fill in the table (format each answer as a number, e.g. 6). A diploid organism has three pairs of chromosomes (2n = 6). Fill in the number of chromosomes per cell and chromatids per cell for each phase of mitosis (prophase, metaphase, anaphase, telophase, end of mitosis), meiosis I (prophase I, metaphase I, anaphase I, telophase I, end of meiosis I) and meiosis II (prophase II, metaphase II, anaphase II, telophase II, end of meiosis II).",
+     "rubric": [
+      {
+       "text": "Mitosis chromosomes: 6, 6, 12, 12, 6",
+       "pts": 1
+      },
+      {
+       "text": "Mitosis chromatids: 12, 12, 12, 12, 6",
+       "pts": 1
+      },
+      {
+       "text": "Meiosis I chromosomes: 6, 6, 6, 6, 3",
+       "pts": 1
+      },
+      {
+       "text": "Meiosis I chromatids: 12, 12, 12, 12, 6",
+       "pts": 1
+      },
+      {
+       "text": "Meiosis II chromosomes: 3, 3, 6, 6, 3",
+       "pts": 1
+      },
+      {
+       "text": "Meiosis II chromatids: 6, 6, 6, 6, 3",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Phase | Chromosomes | Chromatids\nProphase | 6 | 12\nMetaphase | 6 | 12\nAnaphase | 12 | 12\nTelophase | 12 | 12\nEnd of mitosis | 6 | 6\nProphase I | 6 | 12\nMetaphase I | 6 | 12\nAnaphase I | 6 | 12\nTelophase I | 6 | 12\nEnd of meiosis I | 3 | 6\nProphase II | 3 | 6\nMetaphase II | 3 | 6\nAnaphase II | 6 | 6\nTelophase II | 6 | 6\nEnd of meiosis II | 3 | 3",
+     "explanation": "Count chromosomes by centromeres. Sister chromatids separating (anaphase of mitosis and anaphase II) doubles the chromosome count until the cell divides; anaphase I separates homologs, so the count stays 6 until cytokinesis halves it. The key gives 0.2 points per cell (here 1 point per column of five)."
+    },
+    {
+     "id": "q28",
+     "num": "28",
+     "type": "mc",
+     "points": 1,
+     "topic": "b",
+     "answerSource": "key",
+     "prompt": "What stage of meiosis is responsible for Mendel's Law of Segregation?",
+     "choices": [
+      "Metaphase I",
+      "Anaphase I",
+      "Telophase I",
+      "Metaphase II",
+      "Anaphase II"
+     ],
+     "answer": 1,
+     "explanation": "Homologous chromosomes, carrying the two alleles of each gene, separate in anaphase I."
+    },
+    {
+     "id": "q29",
+     "num": "29",
+     "type": "mc",
+     "points": 1,
+     "topic": "b",
+     "answerSource": "key",
+     "prompt": "What stage of meiosis is responsible for Mendel's Law of Independent Assortment?",
+     "choices": [
+      "Prophase I",
+      "Metaphase I",
+      "Anaphase I",
+      "Metaphase II",
+      "Anaphase II"
+     ],
+     "answer": 1,
+     "explanation": "The random orientation of each homologous pair at the metaphase I plate makes different chromosomes assort independently."
+    },
+    {
+     "id": "q30",
+     "num": "30",
+     "type": "mc",
+     "points": 1,
+     "topic": "b",
+     "answerSource": "key",
+     "prompt": "In what stage of meiosis does crossing over occur?",
+     "choices": [
+      "Prophase I",
+      "Metaphase I",
+      "Anaphase I",
+      "Metaphase II",
+      "Anaphase II"
+     ],
+     "answer": 0,
+     "explanation": "Crossing over happens between synapsed homologs (at chiasmata) during prophase I."
+    },
+    {
+     "id": "q31",
+     "num": "31",
+     "type": "mc",
+     "points": 1,
+     "topic": "b",
+     "answerSource": "key",
+     "prompt": "What processes produce diploid cells?",
+     "choices": [
+      "Mitosis",
+      "Meiosis I",
+      "Meiosis II",
+      "Mitosis and Meiosis I",
+      "Meiosis I and II"
+     ],
+     "answer": 0,
+     "explanation": "Mitosis of a diploid cell gives diploid daughters. Meiosis I already separates homologs, so its products are haploid (n, with two chromatids each)."
+    },
+    {
+     "id": "q32",
+     "num": "32",
+     "type": "mc",
+     "points": 1,
+     "topic": "b",
+     "answerSource": "key",
+     "prompt": "An XᴬXᴮ mother and a XᶜY father have a child with Klinefelter syndrome with genotype XᴮXᶜY. Assume crossing over does not occur. When and where did non-disjunction occur?",
+     "choices": [
+      "Meiosis I of the father",
+      "Meiosis II of the father",
+      "Meiosis I of the mother",
+      "Meiosis II of the mother",
+      "None of these choices"
+     ],
+     "answer": 0,
+     "explanation": "The child got both Xᶜ and Y from the father; X and Y are homologs that separate in meiosis I, so nondisjunction was in the father's meiosis I."
+    },
+    {
+     "id": "q33",
+     "num": "33",
+     "type": "mc",
+     "points": 1,
+     "topic": "b",
+     "answerSource": "key",
+     "prompt": "An XᴬXᴮ mother and a XᶜY father have a child with Klinefelter syndrome with genotype XᴮXᴮY. Assume crossing over does not occur. When and where did non-disjunction occur?",
+     "choices": [
+      "Meiosis I of the father",
+      "Meiosis II of the father",
+      "Meiosis I of the mother",
+      "Meiosis II of the mother",
+      "Multiple of these choices"
+     ],
+     "answer": 3,
+     "explanation": "Two identical Xᴮ chromosomes are sister chromatids from the mother, which failed to separate in her meiosis II."
+    },
+    {
+     "id": "q34",
+     "num": "34",
+     "type": "mc",
+     "points": 1,
+     "topic": "d",
+     "answerSource": "key",
+     "prompt": "If 30% of the human genome is adenine bases, what percent of the human genome is made of guanine?",
+     "choices": [
+      "10%",
+      "20%",
+      "30%",
+      "40%",
+      "50%"
+     ],
+     "answer": 1,
+     "explanation": "By Chargaff's rule A = T = 30%, leaving 40% for G + C, so G = 20%."
+    },
+    {
+     "id": "q35",
+     "num": "35",
+     "type": "mc",
+     "points": 1,
+     "topic": "d",
+     "answerSource": "key",
+     "prompt": "Which of the following is not a way in which RNA's structure differs from DNA?",
+     "choices": [
+      "Sugar type",
+      "Nucleic acids",
+      "Stability",
+      "Phosphate group",
+      "Number of strands"
+     ],
+     "answer": 3,
+     "explanation": "Both have the same phosphate backbone. They differ in sugar (ribose vs deoxyribose), bases (U vs T), stability and usually strand number."
+    },
+    {
+     "id": "q36",
+     "num": "36",
+     "type": "mc",
+     "points": 1,
+     "topic": "e",
+     "answerSource": "key",
+     "context": "DNA sequence that codes for Protein Z:\n3′ … TAC CAC GTA GAC TGA GGA CTC CTA TTC ATT AAA TTG TAA … 5′\n5′ … ATG GTG CAT CTG ACT CCT GAG GAT AAG TAA TTT AAC ATT … 3′",
+     "prompt": "What strand is the bottom strand of DNA? (Hint: think start codon)",
+     "choices": [
+      "Antisense",
+      "Noncoding",
+      "Coding",
+      "Template",
+      "More than one of the above"
+     ],
+     "answer": 2,
+     "explanation": "The bottom strand reads 5′-ATG… with the same sequence as the mRNA (T for U), so it is the coding (sense) strand; the top strand is the template."
+    },
+    {
+     "id": "q37",
+     "num": "37",
+     "type": "mc",
+     "points": 1,
+     "topic": "e",
+     "answerSource": "key",
+     "context": "DNA sequence that codes for Protein Z:\n3′ … TAC CAC GTA GAC TGA GGA CTC CTA TTC ATT AAA TTG TAA … 5′\n5′ … ATG GTG CAT CTG ACT CCT GAG GAT AAG TAA TTT AAC ATT … 3′",
+     "prompt": "How many total amino acids would you find in Protein Z generated from this DNA transcript?",
+     "figures": [
+      {
+       "page": 2,
+       "box": [
+        0.22,
+        0.245,
+        0.79,
+        0.6
+       ]
+      }
+     ],
+     "choices": [
+      "9",
+      "11",
+      "12",
+      "13",
+      "15"
+     ],
+     "answer": 0,
+     "explanation": "Reading the coding strand from ATG: ATG GTG CAT CTG ACT CCT GAG GAT AAG then TAA (stop) gives Met-Val-His-Leu-Thr-Pro-Glu-Asp-Lys: 9 amino acids."
+    },
+    {
+     "id": "q38",
+     "num": "38",
+     "type": "mc",
+     "points": 1,
+     "topic": "e",
+     "answerSource": "key",
+     "context": "DNA sequence that codes for Protein Z:\n3′ … TAC CAC GTA GAC TGA GGA CTC CTA TTC ATT AAA TTG TAA … 5′\n5′ … ATG GTG CAT CTG ACT CCT GAG GAT AAG TAA TTT AAC ATT … 3′",
+     "prompt": "When transcribing the mRNA sequence for our gene, RNA polymerase will read the DNA sequence in what direction?",
+     "choices": [
+      "Left to right; 3′ to 5′",
+      "Left to right; 5′ to 3′",
+      "Right to left; 3′ to 5′",
+      "Right to left; 5′ to 3′",
+      "None of the above"
+     ],
+     "answer": 0,
+     "explanation": "RNA polymerase reads the template (top) strand 3′→5′, which runs left to right here, making mRNA 5′→3′."
+    },
+    {
+     "id": "q39",
+     "num": "39",
+     "type": "mc",
+     "points": 1,
+     "topic": "e",
+     "answerSource": "key",
+     "prompt": "If the codon of an mRNA transcript reads 3′ ACU 5′, what amino acid will be translated?",
+     "figures": [
+      {
+       "page": 2,
+       "box": [
+        0.22,
+        0.245,
+        0.79,
+        0.6
+       ]
+      }
+     ],
+     "choices": [
+      "Ile",
+      "Glu",
+      "Gly",
+      "Ser",
+      "Thr"
+     ],
+     "answer": 3,
+     "explanation": "Written 5′→3′ the codon is UCA, which codes for serine."
+    },
+    {
+     "id": "q40",
+     "num": "40",
+     "type": "mc",
+     "points": 1,
+     "topic": "d",
+     "answerSource": "key",
+     "context": "DNA sequence that codes for Protein Z:\n3′ … TAC CAC GTA GAC TGA GGA CTC CTA TTC ATT AAA TTG TAA … 5′\n5′ … ATG GTG CAT CTG ACT CCT GAG GAT AAG TAA TTT AAC ATT … 3′",
+     "prompt": "If a base pair was inserted into our DNA sequence as shown below (a C–G pair between the third and fourth base pairs), which mutation is NOT caused?\n3′ … TAC C CAC GTA GAC TGA GGA CTC CTA TTC ATT AAA TTG TAA … 5′\n5′ … ATG G GTG CAT CTG ACT CCT GAG GAT AAG TAA TTT AAC ATT … 3′",
+     "figures": [
+      {
+       "page": 2,
+       "box": [
+        0.22,
+        0.245,
+        0.79,
+        0.6
+       ]
+      }
+     ],
+     "choices": [
+      "Frameshift",
+      "Insertion",
+      "Nonsense",
+      "Silent",
+      "None of the above"
+     ],
+     "answer": 3,
+     "explanation": "The insertion shifts the frame: ATG GGT GCA TCT GAC TCC TGA reads Met-Gly-Ala-Ser-Asp-Ser-STOP, so it is an insertion, a frameshift and creates an early stop (nonsense). It is not silent."
+    },
+    {
+     "id": "q41",
+     "num": "41",
+     "type": "mc",
+     "points": 1,
+     "topic": "d",
+     "answerSource": "key",
+     "context": "DNA sequence that codes for Protein Z:\n3′ … TAC CAC GTA GAC TGA GGA CTC CTA TTC ATT AAA TTG TAA … 5′\n5′ … ATG GTG CAT CTG ACT CCT GAG GAT AAG TAA TTT AAC ATT … 3′",
+     "prompt": "If a base pair was substituted into our DNA sequence as shown below (at the ninth base pair; T>C substitution on the coding strand, so CAT becomes CAC), what mutation is caused?\n3′ … TAC CAC GTG GAC TGA GGA CTC CTA TTC ATT AAA TTG TAA … 5′\n5′ … ATG GTG CAC CTG ACT CCT GAG GAT AAG TAA TTT AAC ATT … 3′",
+     "figures": [
+      {
+       "page": 2,
+       "box": [
+        0.22,
+        0.245,
+        0.79,
+        0.6
+       ]
+      }
+     ],
+     "choices": [
+      "Frameshift",
+      "Missense",
+      "Nonsense",
+      "Silent",
+      "None of the above"
+     ],
+     "answer": 3,
+     "explanation": "CAU and CAC both code for histidine, so the substitution is silent."
+    },
+    {
+     "id": "q42",
+     "num": "42",
+     "type": "mc",
+     "points": 1,
+     "topic": "e",
+     "answerSource": "key",
+     "prompt": "(Prokaryotic gene expression) What area of a gene does the RNA polymerase bind to initiate transcription?",
+     "choices": [
+      "Enhancer",
+      "Promoter",
+      "Shine-Dalgarno sequence",
+      "Start codon",
+      "TATA box"
+     ],
+     "answer": 1,
+     "explanation": "Bacterial RNA polymerase (with sigma factor) binds the promoter; the TATA box is a eukaryotic promoter element and Shine-Dalgarno is a ribosome binding site."
+    },
+    {
+     "id": "q43",
+     "num": "43",
+     "type": "mc",
+     "points": 1,
+     "topic": "e",
+     "answerSource": "key",
+     "prompt": "In eukaryotes, translation is initiated by recognition of the 5′ mRNA cap. Bacteria lack this cap and instead rely on a purine-rich sequence of mRNA for translation initiation. What is this sequence called?",
+     "choices": [
+      "Enhancer",
+      "Promoter",
+      "Shine-Dalgarno sequence",
+      "Start codon",
+      "TATA box"
+     ],
+     "answer": 2,
+     "explanation": "The purine-rich Shine-Dalgarno sequence upstream of the start codon pairs with the 16S rRNA to position the ribosome."
+    },
+    {
+     "id": "q44",
+     "num": "44",
+     "type": "mc",
+     "points": 1,
+     "topic": "e",
+     "answerSource": "key",
+     "prompt": "To study a gene, you hybridize mature mRNA of the gene with denatured DNA of the gene. Viewing the resulting structure, you see three R loops and four double-stranded regions (similar to the image). What can you conclude?",
+     "figures": [
+      {
+       "page": 14,
+       "box": [
+        0.64,
+        0.39,
+        0.92,
+        0.56
+       ]
+      }
+     ],
+     "choices": [
+      "The gene has 0 introns and three exons",
+      "The gene has four introns and three exons",
+      "The gene has three introns and three exons",
+      "The gene has three introns and four exons",
+      "The gene has three introns and 0 exons"
+     ],
+     "answer": 3,
+     "explanation": "Exons pair with the mature mRNA (the four hybrid regions), while introns, absent from the mRNA, loop out (three loops): four exons and three introns."
+    },
+    {
+     "id": "q45",
+     "num": "45",
+     "type": "mc",
+     "points": 1,
+     "topic": "e",
+     "answerSource": "key",
+     "prompt": "Bacteria lack spliceosomes, relying instead on self-splicing introns. While the specific details are different, the general inputs and outputs are the same. Order the steps (labeled A, B, and C) of the self-splicing procedure done by the group II introns in the image.",
+     "figures": [
+      {
+       "page": 14,
+       "box": [
+        0.16,
+        0.638,
+        0.85,
+        0.74
+       ]
+      }
+     ],
+     "choices": [
+      "A → B → C",
+      "A → C → B",
+      "B → C → A",
+      "B → A → C",
+      "C → B → A"
+     ],
+     "answer": 1,
+     "explanation": "A: the 2′-OH of the branch-point A attacks the 5′ splice site. C: this forms the lariat and frees the 5′ exon's 3′-OH, which attacks the 3′ splice site. B: the exons are joined and the lariat intron is released."
+    },
+    {
+     "id": "q46",
+     "num": "46",
+     "type": "free",
+     "points": 3,
+     "topic": "e",
+     "answerSource": "key",
+     "prompt": "Another important role of the 5′ cap in eukaryotes is facilitating export from the nucleus. Do bacteria export their mRNA from a nucleus? Why or why not? Provide an evolutionary explanation for why bacterial mRNA is or is not exported before translation.",
+     "rubric": [
+      {
+       "text": "No, bacteria do not export mRNA from a nucleus",
+       "pts": 0.5
+      },
+      {
+       "text": "Because they have no nucleus (and no 5′ cap)",
+       "pts": 0.5
+      },
+      {
+       "text": "A viable evolutionary explanation, e.g. coupled transcription-translation allows a faster response to the environment, no selective benefit from added complexity, bacterial mRNA is short-lived, or export only arose with internal membranes in eukaryotes",
+       "pts": 2
+      }
+     ],
+     "modelAnswer": "No. Bacteria have no nucleus, so their mRNA is never exported; ribosomes start translating it while it is still being transcribed. Coupling transcription and translation lets bacteria respond very quickly to environmental changes, and with short-lived mRNAs there was no selective benefit to adding an export step, which only arose in eukaryotes once internal membranes and a nucleus evolved.",
+     "explanation": "Without a nuclear envelope, transcription and translation share the cytoplasm, and the speed advantage of coupling them is the usual evolutionary explanation."
+    }
+   ]
+  },
+  {
+   "title": "Section 3: Technology and Techniques",
+   "questions": [
+    {
+     "id": "q47",
+     "num": "47",
+     "type": "mc",
+     "points": 1,
+     "topic": "f",
+     "answerSource": "key",
+     "prompt": "Sanger sequencing reactions differ from PCR mainly because:",
+     "choices": [
+      "Only one primer is used",
+      "A thermostable polymerase is required",
+      "They produce exponentially amplified products",
+      "They use ddNTPs to speed up polymerase activity",
+      "Primer annealing is not a step"
+     ],
+     "answer": 0,
+     "explanation": "Sanger cycle sequencing uses a single primer, so products accumulate linearly; PCR uses two primers for exponential amplification. (ddNTPs terminate chains, not speed them up.)"
+    },
+    {
+     "id": "q48",
+     "num": "48",
+     "type": "mc",
+     "points": 1,
+     "topic": "f",
+     "answerSource": "key",
+     "prompt": "A Sanger chromatogram is the visual output of Sanger DNA sequencing (figure provided). We obtain a Sanger chromatogram with mixed peaks at a single position for a sample; the rest of the sample is clean. What is the most likely biological explanation?",
+     "figures": [
+      {
+       "page": 15,
+       "box": [
+        0.65,
+        0.26,
+        0.9,
+        0.38
+       ]
+      }
+     ],
+     "choices": [
+      "The polymerase randomly misincorporated bases",
+      "Two primers were used",
+      "The sample contains a heterozygous genotype",
+      "The ddNTP concentration was too low",
+      "An incorrect primer was used"
+     ],
+     "answer": 2,
+     "explanation": "Two overlapping peaks at one position with clean sequence elsewhere means two versions of that base are present: a heterozygous SNP."
+    },
+    {
+     "id": "q49",
+     "num": "49",
+     "type": "mc",
+     "points": 1,
+     "topic": "f",
+     "answerSource": "key",
+     "prompt": "We run a PCR, which yields a strong band at the expected size and a faint band ~150 bp shorter. We repeat the PCR, this time with a higher annealing temperature. The shorter band disappears while the main band remains unchanged. What is the most likely explanation?",
+     "choices": [
+      "Polymerase degraded near the end of each cycle",
+      "The template DNA contained a 150 bp deletion polymorphism",
+      "The shorter band was formed through low-stringency off-target priming",
+      "Primer-dimers were formed at low annealing temperature",
+      "The higher annealing temperature allows the primer to dissociate better"
+     ],
+     "answer": 2,
+     "explanation": "Raising the annealing temperature increases stringency, so primers no longer bind imperfect off-target sites; a real deletion allele would not vanish, and primer-dimers are far smaller."
+    },
+    {
+     "id": "q50",
+     "num": "50",
+     "type": "mc",
+     "points": 1,
+     "topic": "f",
+     "answerSource": "key",
+     "prompt": "We want to test whether a phenotype results from decreased gene expression (as opposed to loss of protein function). Which approach should we use?",
+     "choices": [
+      "CRISPR knockout",
+      "RNAi knockdown",
+      "Partial CRISPR interference (CRISPRi) knockdown",
+      "Hypomorphic allele generated by targeted gene disruption",
+      "Lentiviral transduction"
+     ],
+     "answer": 1,
+     "explanation": "The key's answer: RNAi knockdown lowers the amount of mRNA (and so protein) without changing the gene or the protein itself, mimicking decreased expression. A knockout removes function entirely. CRISPRi would also reduce expression, so this one is close."
+    },
+    {
+     "id": "q51",
+     "num": "51",
+     "type": "mc",
+     "points": 1,
+     "topic": "f",
+     "answerSource": "key",
+     "context": "We sequenced a 36-bp region of a bacterial gene in which there may be a point mutation causing antibiotic resistance.\nReference: 5′- ATG CCA GTT AAC GGT ATA CCT GGA TTC GAA TCG -3′\nAfter Sanger sequencing (the changed base is in brackets):\nRef:   ATGCCAGTTAACGGTATACCTGGATTCGAATCG\nRead1: ATGCCAGTTAACG[A]TATACCTGGATTCGAATCG\nRead2: ATGCCAGTTAACG[A]TATACCTGGATTCGAATCG\nRead3: ATGCCAGTTAACGGTATACCTGGATTCGAATCG\nRead4: ATGCCAGTTAACG[A]TATACCTGGATTCGAATCG\nRead5: ATGCCAGTTAACGGTATACCTGGATTCGAATCG",
+     "prompt": "Assume 500,000 total reads were sequenced, and the five reads provided are representative of the overall proportions. Based on the alignments given, do we assume that this mutation is a variant or an artifact?",
+     "choices": [
+      "Variant",
+      "Artifact",
+      "Both",
+      "Neither"
+     ],
+     "answer": 0,
+     "explanation": "The same G→A change appears in 3 of 5 reads (60%) of a huge dataset, far too consistent to be random error, so it is a real variant."
+    },
+    {
+     "id": "q52",
+     "num": "52",
+     "type": "free",
+     "points": 2,
+     "topic": "f",
+     "answerSource": "key",
+     "context": "We sequenced a 36-bp region of a bacterial gene in which there may be a point mutation causing antibiotic resistance.\nReference: 5′- ATG CCA GTT AAC GGT ATA CCT GGA TTC GAA TCG -3′\nAfter Sanger sequencing (the changed base is in brackets):\nRef:   ATGCCAGTTAACGGTATACCTGGATTCGAATCG\nRead1: ATGCCAGTTAACG[A]TATACCTGGATTCGAATCG\nRead2: ATGCCAGTTAACG[A]TATACCTGGATTCGAATCG\nRead3: ATGCCAGTTAACGGTATACCTGGATTCGAATCG\nRead4: ATGCCAGTTAACG[A]TATACCTGGATTCGAATCG\nRead5: ATGCCAGTTAACGGTATACCTGGATTCGAATCG",
+     "prompt": "(Tiebreaker 6) Why? Explain with proportions.",
+     "rubric": [
+      {
+       "text": "A consistent majority: 60% (3 of 5) of aligned reads carry A at that position (40% carry the reference G)",
+       "pts": 1
+      },
+      {
+       "text": "A consistent, repeated mismatch across many reads is unlikely to be random sequencing error",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "60% of the reads (3 of 5, so about 300,000 of 500,000) show the same A instead of G at that position, with 40% matching the reference. Random sequencing errors would be rare and scattered, not the same change in the majority of reads, so it is a real variant.",
+     "explanation": "Errors are random and low-frequency; a variant shows the same change in a large fraction of reads."
+    },
+    {
+     "id": "q53",
+     "num": "53",
+     "type": "free",
+     "points": 1.5,
+     "topic": "f",
+     "answerSource": "key",
+     "context": "A second alignment snippet (same dataset) showing an upstream region:\nRef:    ATGCCAGTTAACGGTATACCTGGATTCGAATCG\nRead14:          AACGGTATACCTGGATTCGAATCG\nRead15:   ATGCCAGTTAA------TACCTGGATTCGAATCG\nRead16:        CAGTTAACGGTACTCCTGGATTCGAATCG",
+     "prompt": "(Tiebreaker 5) What might the internal gaps (denoted by dashes) tell us about the relationship between the reads and reference?",
+     "rubric": [
+      {
+       "text": "They indicate an indel (a deletion in the read relative to the reference) / mutation",
+       "pts": 1.5
+      }
+     ],
+     "modelAnswer": "The dashes in Read15 mean six bases of the reference are missing in that read: an indel (deletion) mutation relative to the reference.",
+     "explanation": "Gaps in an alignment are inserted where one sequence has bases the other lacks, which represents insertions or deletions."
+    },
+    {
+     "id": "q54",
+     "num": "54",
+     "type": "free",
+     "points": 6,
+     "topic": "f",
+     "answerSource": "key",
+     "context": "We are attempting to clone Gene X into a plasmid by restriction digest and ligation. The plasmid contains: 1. a pLac promoter upstream of a lacZα gene; 2. the lacI gene; 3. a lacZα multiple cloning site (MCS); 4. an ampicillin-resistance gene (ampᴿ).\nRestriction sites in the MCS, from closest to farthest from the promoter:\nEnzyme | Recognition site | Cut\nBamHI | G^GATCC | Staggered\nEcoRI | G^AATTC | Staggered\nHindIII | A^AGCTT | Staggered\nPstI | CTGCA^G | Staggered\nPvuII | CAG^CTG | Blunt\nSmaI | CCC^GGG | Blunt",
+     "prompt": "(Tiebreaker 4) Before inserting Gene X into the plasmid, we must choose appropriate restriction enzymes and the correct DNA fragment. For each of the three candidate DNA fragments below (A-C), identify the corresponding restriction enzyme pair. Then, determine which fragment is the best choice for cloning into the plasmid and explain why the other options are less suitable.\nFragment A: 5′ NNN GGATCC GCCACC ATG … Gene X … TAA AAGCTT NNN 3′\nFragment B: 5′ NNN AAGCTT GCCACC ATG … Gene X … TAA GAATTC NNN 3′\nFragment C: 5′ NNN CAGCTG GCCACC ATG … Gene X … TAA CCCGGG NNN 3′",
+     "figures": [
+      {
+       "page": 17,
+       "box": [
+        0.11,
+        0.24,
+        0.97,
+        0.56
+       ]
+      }
+     ],
+     "rubric": [
+      {
+       "text": "Fragment A = BamHI and HindIII",
+       "pts": 1
+      },
+      {
+       "text": "A is the best choice: correct orientation relative to the promoter and sticky overhangs that match the plasmid for ligation",
+       "pts": 2
+      },
+      {
+       "text": "Fragment B = HindIII and EcoRI",
+       "pts": 1
+      },
+      {
+       "text": "B puts the gene in the wrong orientation (EcoRI is closer to the promoter than HindIII)",
+       "pts": 0.5
+      },
+      {
+       "text": "Fragment C = PvuII and SmaI",
+       "pts": 1
+      },
+      {
+       "text": "C gives blunt ends: no overhangs, so ligation is inefficient and orientation is not controlled",
+       "pts": 0.5
+      }
+     ],
+     "modelAnswer": "Fragment A is cut by BamHI (5′) and HindIII (3′). BamHI is closest to the promoter, so the gene's start ends up next to the promoter in the right orientation, and the sticky ends match the plasmid. Fragment B is HindIII (5′) and EcoRI (3′); since EcoRI is closer to the promoter than HindIII, the gene would be inserted backwards. Fragment C is PvuII and SmaI, both blunt cutters, so there are no overhangs: ligation is inefficient and the gene can go in either direction. A is the best choice.",
+     "explanation": "Directional cloning needs two different sticky ends, with the 5′ end of the gene matching the site nearer the promoter."
+    },
+    {
+     "id": "q55",
+     "num": "55",
+     "type": "free",
+     "points": 4,
+     "topic": "f",
+     "answerSource": "key",
+     "context": "We are attempting to clone Gene X into a plasmid by restriction digest and ligation. The plasmid contains: 1. a pLac promoter upstream of a lacZα gene; 2. the lacI gene; 3. a lacZα multiple cloning site (MCS); 4. an ampicillin-resistance gene (ampᴿ).\nRestriction sites in the MCS, from closest to farthest from the promoter:\nEnzyme | Recognition site | Cut\nBamHI | G^GATCC | Staggered\nEcoRI | G^AATTC | Staggered\nHindIII | A^AGCTT | Staggered\nPstI | CTGCA^G | Staggered\nPvuII | CAG^CTG | Blunt\nSmaI | CCC^GGG | Blunt",
+     "prompt": "(Tiebreaker 3) After digesting our insert and plasmid, we purify both using gel electrophoresis, and the bands shown are visualized (lanes: ladder; uncut plasmid with bands A, B, C; cut insert with band D; cut vector with bands E and F). What factors determine the movement of DNA through an agarose gel? Based on these factors, which DNA band(s) should we excise and purify for ligation? Why?",
+     "figures": [
+      {
+       "page": 18,
+       "box": [
+        0.13,
+        0.17,
+        0.46,
+        0.52
+       ]
+      }
+     ],
+     "rubric": [
+      {
+       "text": "Negatively charged DNA moves toward the positive electrode",
+       "pts": 0.5
+      },
+      {
+       "text": "Smaller fragments travel faster/farther",
+       "pts": 0.5
+      },
+      {
+       "text": "Band D, because it is the cut insert",
+       "pts": 1.5
+      },
+      {
+       "text": "Band E, because it is the cut (linearized) plasmid backbone",
+       "pts": 1.5
+      }
+     ],
+     "modelAnswer": "DNA's negatively charged phosphate backbone makes it move toward the positive electrode, and smaller fragments move faster through the agarose. We should excise band D, the cut insert, and band E, the large cut plasmid backbone (the vector).",
+     "explanation": "The insert lane's single band is Gene X, and in the cut-vector lane the large band is the backbone; the uncut plasmid bands are different supercoiled/nicked forms that can't be used."
+    },
+    {
+     "id": "q56",
+     "num": "56",
+     "type": "free",
+     "points": 5,
+     "topic": "f",
+     "answerSource": "key",
+     "context": "We are attempting to clone Gene X into a plasmid by restriction digest and ligation. The plasmid contains: 1. a pLac promoter upstream of a lacZα gene; 2. the lacI gene; 3. a lacZα multiple cloning site (MCS); 4. an ampicillin-resistance gene (ampᴿ).\nRestriction sites in the MCS, from closest to farthest from the promoter:\nEnzyme | Recognition site | Cut\nBamHI | G^GATCC | Staggered\nEcoRI | G^AATTC | Staggered\nHindIII | A^AGCTT | Staggered\nPstI | CTGCA^G | Staggered\nPvuII | CAG^CTG | Blunt\nSmaI | CCC^GGG | Blunt\nAfter gel purification and extraction, we ligate the plasmid with our insert. The plasmid is transformed into E. coli without lacZα but supplying the lacZω fragment. Transformants are plated on LB + ampicillin + X-gal + IPTG. After incubation, we observe a plate with several blue colonies and some white colonies, as shown. Untransformed E. coli, when plated, produced no colonies.",
+     "prompt": "(Tiebreaker 2) What is the name of this procedure, and how does it work? What is the purpose of LB, ampicillin, X-gal, and IPTG, and how do these components interact with components of our plasmid?",
+     "figures": [
+      {
+       "page": 18,
+       "box": [
+        0.71,
+        0.48,
+        0.93,
+        0.648
+       ]
+      }
+     ],
+     "rubric": [
+      {
+       "text": "Blue-white (colony) screening",
+       "pts": 1
+      },
+      {
+       "text": "LB is the growth medium for the bacteria",
+       "pts": 1
+      },
+      {
+       "text": "Ampicillin kills bacteria without the plasmid; only ampᴿ cells grow",
+       "pts": 1
+      },
+      {
+       "text": "X-gal is cleaved by β-galactosidase (from lacZα + lacZω complementation) to give a blue product",
+       "pts": 1
+      },
+      {
+       "text": "IPTG binds and inactivates the LacI repressor, allowing transcription of lacZα from pLac",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "This is blue-white screening. LB is the nutrient medium. Ampicillin kills cells lacking the plasmid, so only transformants with ampᴿ grow. IPTG binds the LacI repressor (encoded on the plasmid) and inactivates it, so lacZα is transcribed from the pLac promoter. LacZα complements the host's lacZω to form working β-galactosidase, which cleaves X-gal into a blue product. An insert in the MCS disrupts lacZα, so those colonies stay white.",
+     "explanation": "Not in the 2027 rules. Blue-white screening uses α-complementation of β-galactosidase to show which colonies have an insert."
+    },
+    {
+     "id": "q57",
+     "num": "57",
+     "type": "free",
+     "points": 5,
+     "topic": "f",
+     "answerSource": "key",
+     "context": "We are attempting to clone Gene X into a plasmid by restriction digest and ligation. The plasmid contains: 1. a pLac promoter upstream of a lacZα gene; 2. the lacI gene; 3. a lacZα multiple cloning site (MCS); 4. an ampicillin-resistance gene (ampᴿ).\nRestriction sites in the MCS, from closest to farthest from the promoter:\nEnzyme | Recognition site | Cut\nBamHI | G^GATCC | Staggered\nEcoRI | G^AATTC | Staggered\nHindIII | A^AGCTT | Staggered\nPstI | CTGCA^G | Staggered\nPvuII | CAG^CTG | Blunt\nSmaI | CCC^GGG | Blunt\nAfter gel purification and extraction, we ligate the plasmid with our insert. The plasmid is transformed into E. coli without lacZα but supplying the lacZω fragment. Transformants are plated on LB + ampicillin + X-gal + IPTG. After incubation, we observe a plate with several blue colonies and some white colonies, as shown. Untransformed E. coli, when plated, produced no colonies.",
+     "prompt": "(Tiebreaker 1) What do the blue colonies and white colonies indicate? What do these outcomes suggest regarding the success of our transformation and/or plasmid cloning? What are the limitations of this screening, and how could we further validate the success of our cloning?",
+     "figures": [
+      {
+       "page": 18,
+       "box": [
+        0.71,
+        0.48,
+        0.93,
+        0.648
+       ]
+      }
+     ],
+     "rubric": [
+      {
+       "text": "Blue colonies took up an ampᴿ plasmid with a working lacZα (no insert)",
+       "pts": 0.5
+      },
+      {
+       "text": "White colonies took up an ampᴿ plasmid with lacZα disrupted (likely containing the insert)",
+       "pts": 0.5
+      },
+      {
+       "text": "Transformation was successful: colonies grew, unlike the untransformed control",
+       "pts": 1.5
+      },
+      {
+       "text": "Cloning interrupted lacZα in some plasmids",
+       "pts": 0.75
+      },
+      {
+       "text": "Limitation: white doesn't prove the correct insert (right fragment, orientation or sequence)",
+       "pts": 0.75
+      },
+      {
+       "text": "Validation: colony PCR / restriction digest with gel to check size, or DNA sequencing",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Blue colonies contain plasmid without an insert (lacZα intact); white colonies contain plasmid whose lacZα was disrupted, most likely by Gene X. Since untransformed cells gave no colonies on ampicillin, the transformation worked, and the white colonies show some cloning succeeded. But white only shows lacZα was disrupted, not that the correct insert went in intact and in the right orientation (small deletions or wrong fragments also give white). Confirm with colony PCR or a restriction digest checked on a gel, and DNA sequencing.",
+     "explanation": "Not in the 2027 rules. Blue/white reports lacZα disruption, which is only indirect evidence for the right insert."
+    }
+   ]
+  }
+ ]
+}

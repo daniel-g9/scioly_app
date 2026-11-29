@@ -123,7 +123,10 @@ def build_event(ev, clean):
                     try:
                         if "media" in fig:
                             # pictures from a .docx: source/<test>_media/, else the file's prep folder (tools/prep.py)
-                            cands = [os.path.join(src_dir, f"{tid}_media", fig["media"])] +                                     [os.path.join(edir, "prep", prep_slug(f), "media", fig["media"]) for f in files]
+                            if "src" in fig and fig["src"] < len(files):   # picture from a specific file of the test
+                                cands = [os.path.join(edir, "prep", prep_slug(files[fig["src"]]), "media", fig["media"])]
+                            else:
+                                cands = [os.path.join(src_dir, f"{tid}_media", fig["media"])] +                                         [os.path.join(edir, "prep", prep_slug(f), "media", fig["media"]) for f in files]
                             mp = next((c for c in cands if os.path.exists(c)), cands[0])
                             if not os.path.exists(mp):
                                 problems.append(f"{tid} {q['id']}: missing media {fig['media']}"); continue

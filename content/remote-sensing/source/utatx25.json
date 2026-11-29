@@ -1,0 +1,1805 @@
+{
+ "id": "utatx25",
+ "title": "UT Austin Invitational 2025",
+ "tournament": "UT Austin (ATX) Invitational",
+ "year": 2025,
+ "division": "C",
+ "timeLimit": 50,
+ "officialKey": true,
+ "notes": "Held October 25, 2025 (2025-26 season). Answers are from the official key, with corrections to 2 and 23 (Rayleigh scattering facts), 27 (the key's exponent), 34 (the printed Rydberg formula was missing its squares; the true answer is 656 nm), 63 (NDVI fraction upside down) and 68 (two-layer energy balance equations). Question 23 is asked as a number because the correct answer, 16I, wasn't among the choices; 70 is split into its parsec and meter parts.",
+ "skipped": [],
+ "sections": [
+  {
+   "title": "Section A: Multiple Choice",
+   "questions": [
+    {
+     "id": "q1",
+     "num": "1",
+     "type": "mc",
+     "prompt": "Is Climate Change Real?",
+     "points": 2,
+     "topic": "d",
+     "answerSource": "key",
+     "explanation": "Yes: multiple independent lines of evidence (temperature records, ice loss, sea level rise, ocean heat content) show the climate is warming, mainly due to human greenhouse gas emissions.",
+     "choices": [
+      "Yes",
+      "No",
+      "Maybe So",
+      "Who knows"
+     ],
+     "answer": 0
+    },
+    {
+     "id": "q2",
+     "num": "2",
+     "type": "mc",
+     "prompt": "Which of the following is true about Planck's Law and the Rayleigh-Jeans Law?",
+     "points": 2,
+     "topic": "a",
+     "answerSource": "corrected",
+     "explanation": "The Rayleigh-Jeans law matches Planck's law at long wavelengths but blows up at short wavelengths (the 'ultraviolet catastrophe'); Planck's law is accurate everywhere. CORRECTED: on the printed test, choices (b) and (d) were identical and both said Rayleigh-Jeans works at short wavelengths, which is backwards; choice (d), the key's answer, is reworded here to the correct statement.",
+     "choices": [
+      "Planck's Law is accurate for short wavelengths but highly inaccurate for larger wavelengths; Rayleigh-Jeans Law is a more accurate prediction of spectral radiance across all wavelengths.",
+      "Rayleigh-Jeans Law is accurate for short wavelengths but highly inaccurate for larger wavelengths; Planck's Law is a more accurate prediction of spectral radiance across all wavelengths.",
+      "Planck's Law is accurate for long wavelengths but highly inaccurate for shorter wavelengths; Rayleigh-Jeans Law is a more accurate prediction of spectral radiance across all wavelengths.",
+      "Rayleigh-Jeans Law is accurate for long wavelengths but highly inaccurate for shorter wavelengths; Planck's Law is a more accurate prediction of spectral radiance across all wavelengths."
+     ],
+     "answer": 3
+    },
+    {
+     "id": "q3",
+     "num": "3",
+     "type": "mc",
+     "prompt": "Which of the following greenhouse gases remains in the atmosphere the longest?",
+     "points": 2,
+     "topic": "d",
+     "answerSource": "key",
+     "explanation": "SF₆ has an atmospheric lifetime of about 3,200 years (recent estimates ~1,000+), far longer than N₂O (~120 years) or water vapor (days).",
+     "choices": [
+      "Carbon dioxide",
+      "Sulfur hexafluoride",
+      "Nitrous oxide",
+      "Water vapor"
+     ],
+     "answer": 1
+    },
+    {
+     "id": "q4",
+     "num": "4",
+     "type": "mc",
+     "prompt": "Given that T represents temperature of an ideal blackbody, the total energy radiated per unit surface area is directly proportional to:",
+     "points": 2,
+     "topic": "e",
+     "answerSource": "key",
+     "explanation": "Stefan-Boltzmann law: M = σT⁴.",
+     "choices": [
+      "T⁴",
+      "T³",
+      "T²",
+      "T"
+     ],
+     "answer": 0
+    },
+    {
+     "id": "q5",
+     "num": "5",
+     "type": "mc",
+     "prompt": "One year, scientists notice a sizeable increase in atmospheric nitrous oxide. Which of the following is most likely the primary source of this nitrous oxide?",
+     "points": 2,
+     "topic": "d",
+     "answerSource": "key",
+     "explanation": "Nitrogen fertilizer on agricultural soils is the largest human source of N₂O, released by microbial nitrification and denitrification.",
+     "choices": [
+      "A large volcanic eruption",
+      "An increase in the combustion of fossil fuels",
+      "An increase in the usage of fertilizers",
+      "An increase in animal production"
+     ],
+     "answer": 2
+    },
+    {
+     "id": "q6",
+     "num": "6",
+     "type": "mc",
+     "prompt": "Which of the following best distinguishes an active remote sensing system from a passive one?",
+     "points": 2,
+     "topic": "a",
+     "answerSource": "key",
+     "explanation": "Active sensors (radar, lidar) provide their own illumination; passive sensors record sunlight reflected or energy naturally emitted by the scene.",
+     "choices": [
+      "Active sensors rely on solar radiation, while passive sensors generate their own signals.",
+      "Active sensors emit their own energy and measure reflections, while passive sensors detect naturally emitted or reflected energy.",
+      "Passive sensors are limited to microwave frequencies, while active sensors cover all wavelengths.",
+      "Passive sensors can only operate at night, while active sensors only operate during the day."
+     ],
+     "answer": 1
+    },
+    {
+     "id": "q7",
+     "num": "7",
+     "type": "mc",
+     "prompt": "What is the main principle behind space-based gravimetry missions such as GRACE?",
+     "points": 2,
+     "topic": "a",
+     "answerSource": "key",
+     "explanation": "GRACE's twin satellites measure tiny changes in their separation as the lead and trailing spacecraft are tugged by mass anomalies below.",
+     "choices": [
+      "Measuring variations in Earth's magnetic field strength with magnetometers.",
+      "Tracking the changes in distance between two satellites caused by local gravitational variations.",
+      "Using laser altimeters to map surface elevation changes over time.",
+      "Detecting subsurface density variations using seismic waves from earthquakes."
+     ],
+     "answer": 1
+    },
+    {
+     "id": "q8",
+     "num": "8",
+     "type": "mc",
+     "prompt": "Doppler radar is primarily used in meteorology because it can:",
+     "points": 2,
+     "topic": "a",
+     "answerSource": "key",
+     "explanation": "The Doppler frequency shift of the returned pulse gives the radial velocity of precipitation, revealing winds and rotation.",
+     "choices": [
+      "Detect only the temperature of atmospheric particles.",
+      "Measure the distance of storm clouds from the radar station.",
+      "Determine the velocity of precipitation particles relative to the radar.",
+      "Generate three-dimensional images of cloud structures."
+     ],
+     "answer": 2
+    },
+    {
+     "id": "q9",
+     "num": "9",
+     "type": "mc",
+     "prompt": "The wavelength at which a blackbody emits most strongly is:",
+     "points": 2,
+     "topic": "a",
+     "answerSource": "key",
+     "explanation": "Wien's displacement law: λmax = b/T with b = 2.898 × 10⁻³ m·K.",
+     "choices": [
+      "Directly proportional to the absolute temperature",
+      "Inversely proportional to the absolute temperature",
+      "Independent of temperature",
+      "Equal to the Stefan-Boltzmann constant divided by temperature"
+     ],
+     "answer": 1
+    },
+    {
+     "id": "q10",
+     "num": "10",
+     "type": "mc",
+     "prompt": "Kepler's second law, the law of equal areas, states that:",
+     "points": 2,
+     "topic": "b",
+     "answerSource": "key",
+     "explanation": "The second law: equal areas in equal times, so a body moves faster near periapsis.",
+     "choices": [
+      "Planets move in circular orbits with uniform speed.",
+      "The orbital period squared is proportional to the cube of the semi-major axis.",
+      "A line joining a planet and the Sun sweeps out equal areas in equal times.",
+      "The force between the Sun and a planet is inversely proportional to the square of their distance."
+     ],
+     "answer": 2
+    },
+    {
+     "id": "q11",
+     "num": "11",
+     "type": "mc",
+     "prompt": "The Coriolis effect causes moving air masses and ocean currents to be deflected due to Earth's rotation. In the Northern Hemisphere, this deflection is",
+     "points": 2,
+     "topic": "d",
+     "answerSource": "key",
+     "explanation": "In the Northern Hemisphere moving objects are deflected to the right (to the left in the Southern Hemisphere).",
+     "choices": [
+      "To the left of the motion",
+      "To the right of the motion",
+      "Toward the equator",
+      "Toward the poles"
+     ],
+     "answer": 1
+    },
+    {
+     "id": "q12",
+     "num": "12",
+     "type": "mc",
+     "prompt": "What quantity is represented by the above image?",
+     "points": 2,
+     "topic": "c",
+     "answerSource": "key",
+     "explanation": "The map shows column CO₂, with highs over South America, southern Africa and Southeast Asia from biomass burning and over industrial East Asia.",
+     "figures": [
+      {
+       "page": 4,
+       "imgs": [
+        "p4i1"
+       ]
+      }
+     ],
+     "choices": [
+      "Ozone",
+      "Water Vapor",
+      "Nitrous Oxide",
+      "Carbon Dioxide"
+     ],
+     "answer": 3
+    },
+    {
+     "id": "q13",
+     "num": "13",
+     "type": "mc",
+     "prompt": "What satellite took the above image?",
+     "points": 2,
+     "topic": "c",
+     "answerSource": "key",
+     "explanation": "OCO-2 (Orbiting Carbon Observatory-2) maps global column CO₂.",
+     "figures": [
+      {
+       "page": 4,
+       "imgs": [
+        "p4i1"
+       ]
+      }
+     ],
+     "choices": [
+      "OCO-2",
+      "GOES-16",
+      "MODIS",
+      "ECOSTRESS"
+     ],
+     "answer": 0
+    },
+    {
+     "id": "q14",
+     "num": "14",
+     "type": "mc",
+     "prompt": "For which of the following materials would we expect the sum of its emissivity and reflectivity to be less than 1 in the visible region?",
+     "points": 2,
+     "topic": "a",
+     "answerSource": "key",
+     "explanation": "Absorptivity (= emissivity) + reflectivity + transmissivity = 1. Only a material that transmits visible light, like glass, has emissivity + reflectivity < 1.",
+     "choices": [
+      "Obsidian",
+      "Ice",
+      "Glass",
+      "Silver"
+     ],
+     "answer": 2
+    },
+    {
+     "id": "q15",
+     "num": "15",
+     "type": "mc",
+     "prompt": "Which of the following gases would have a net cooling effect on Earth's climate?",
+     "points": 2,
+     "topic": "d",
+     "answerSource": "key",
+     "explanation": "SO₂ forms sulfate aerosols that reflect sunlight and brighten clouds, cooling the climate; the others are greenhouse gases.",
+     "choices": [
+      "Sulfur dioxide",
+      "Hydrofluorocarbons",
+      "Ozone",
+      "Water vapor"
+     ],
+     "answer": 0
+    },
+    {
+     "id": "q16",
+     "num": "16",
+     "type": "mc",
+     "prompt": "Which of the following layers of the Earth's atmosphere contain almost all greenhouse gases?",
+     "points": 2,
+     "topic": "d",
+     "answerSource": "key",
+     "explanation": "About 80% of the atmosphere's mass and nearly all its water vapor are in the troposphere.",
+     "choices": [
+      "Thermosphere",
+      "Troposphere",
+      "Stratosphere",
+      "Mesosphere"
+     ],
+     "answer": 1
+    },
+    {
+     "id": "q17",
+     "num": "17",
+     "type": "mc",
+     "prompt": "Which of the following best describes the effects of modern climate change in different regions of the atmosphere?",
+     "points": 2,
+     "topic": "d",
+     "answerSource": "key",
+     "explanation": "Greenhouse gases trap heat in the troposphere while letting the stratosphere radiate more efficiently to space, so the stratosphere cools: a fingerprint of greenhouse warming rather than solar warming.",
+     "choices": [
+      "Warming throughout the atmosphere",
+      "Warming in the lower atmosphere and no change in the upper atmosphere",
+      "Cooling in the lower atmosphere and warming in the upper atmosphere",
+      "Warming in the lower atmosphere and cooling in the upper atmosphere"
+     ],
+     "answer": 3
+    },
+    {
+     "id": "q18",
+     "num": "18",
+     "type": "mc",
+     "prompt": "Which of the following instruments' observations is not impeded by cloud cover?",
+     "points": 2,
+     "topic": "a",
+     "answerSource": "key",
+     "explanation": "ATMS (Advanced Technology Microwave Sounder) uses microwaves, which pass through most clouds; the others work in visible/infrared.",
+     "choices": [
+      "ECOSTRESS",
+      "MODIS",
+      "ATMS",
+      "CrIS"
+     ],
+     "answer": 2
+    },
+    {
+     "id": "q19",
+     "num": "19",
+     "type": "mc",
+     "prompt": "Which of the following correctly ranks the given atoms or ions in increasing order of the wavelengths of light emitted when an electron transitions from the principal quantum level n = 3 to n = 2?",
+     "points": 2,
+     "topic": "a",
+     "answerSource": "key",
+     "explanation": "For hydrogen-like ions the energy scales with Z², so wavelength ∝ 1/Z²: Li²⁺ (Z = 3) shortest, then He⁺ (Z = 2), then H (Z = 1).",
+     "choices": [
+      "Li²⁺, He⁺, H",
+      "H, He⁺, Li²⁺",
+      "He⁺, H, Li²⁺",
+      "Li²⁺, H, He⁺"
+     ],
+     "answer": 0
+    },
+    {
+     "id": "q20",
+     "num": "20",
+     "type": "mc",
+     "prompt": "In which of the following environments would surface chlorophyll concentrations be the highest?",
+     "points": 2,
+     "topic": "c",
+     "answerSource": "key",
+     "explanation": "Nutrient runoff from the farm fuels algal growth (eutrophication). The Mediterranean in summer and the Sargasso Sea are nutrient-poor, and a granite basin supplies few nutrients.",
+     "choices": [
+      "The Mediterranean Sea during summer",
+      "A section of a river downstream from an industrial farm",
+      "The Sargasso Sea",
+      "A large lake surrounded by granite"
+     ],
+     "answer": 1
+    },
+    {
+     "id": "q21",
+     "num": "21",
+     "type": "multi",
+     "prompt": "(Select 1 or more) Which of the following satellite(s)/instrument(s) are in a sun-synchronous orbit around the Earth?",
+     "points": 2,
+     "topic": "b",
+     "answerSource": "key",
+     "explanation": "Suomi-NPP, Aura and OCO-2 fly sun-synchronous polar orbits. GOES-18 is geostationary, Jason-3 uses a 66° non-sun-synchronous orbit, ECOSTRESS is on the ISS (51.6°), and GPM's core satellite is at 65°.",
+     "choices": [
+      "GOES-18",
+      "Suomi-NPP",
+      "Jason-3",
+      "ECOSTRESS",
+      "GPM",
+      "Aura",
+      "OCO-2"
+     ],
+     "answers": [
+      1,
+      5,
+      6
+     ]
+    },
+    {
+     "id": "q22",
+     "num": "22",
+     "type": "mc",
+     "prompt": "A satellite is orbiting a planet R kilometers from the surface of the planet. The radius of the planet is R kilometers. Given that the satellite's current velocity is v, what is the satellite's new velocity if it moves to an orbit that is 2R kilometers from the surface of the planet?",
+     "points": 2,
+     "topic": "b",
+     "answerSource": "key",
+     "explanation": "Circular orbital speed v = √(GM/r). The orbital radius goes from R + R = 2R to R + 2R = 3R, so v' = v√(2R/3R) = √(2/3) v.",
+     "choices": [
+      "(1/√2) v",
+      "(1/2) v",
+      "(2/3) v",
+      "√(2/3) v"
+     ],
+     "answer": 3
+    },
+    {
+     "id": "q23",
+     "num": "23",
+     "type": "numeric",
+     "prompt": "A beam of light with wavelength 800 nm is shot through a tube consisting of particles whose radius is 1 nm, and the intensity of the scattered light is I. If we instead shot a beam of light with wavelength 400 nm, what is the new intensity of scattered light? (Give it as a multiple of I.)",
+     "points": 2,
+     "topic": "a",
+     "answerSource": "corrected",
+     "explanation": "Particles much smaller than the wavelength cause Rayleigh scattering, with intensity ∝ 1/λ⁴. Halving λ multiplies the intensity by 2⁴ = 16, giving 16I. CORRECTED: the key says I/16, which inverts the ratio; the printed choices (I/2, I/16, I/4, 2I) did not include 16I, so this is asked as a number here.",
+     "value": 16,
+     "tol": 0.1,
+     "unit": "× I"
+    },
+    {
+     "id": "q24",
+     "num": "24",
+     "type": "mc",
+     "prompt": "Which of the following types of instruments would be best to create a vertical profile of the Earth's atmosphere?",
+     "points": 2,
+     "topic": "a",
+     "answerSource": "key",
+     "explanation": "A limb sounder looks sideways through the atmosphere's edge, scanning tangent heights to build a high-vertical-resolution profile.",
+     "choices": [
+      "Limb sounder",
+      "Nadir-viewing instrument",
+      "Occultation instrument",
+      "Cross-track scanner"
+     ],
+     "answer": 0
+    },
+    {
+     "id": "q25",
+     "num": "25",
+     "type": "mc",
+     "prompt": "Which of the following satellites would be most effective in discovering underwater mass anomalies?",
+     "points": 2,
+     "topic": "a",
+     "answerSource": "key",
+     "explanation": "GRACE measures variations in Earth's gravity field, which reveal mass anomalies regardless of what covers them.",
+     "choices": [
+      "PACE",
+      "GRACE",
+      "JASON",
+      "SAGE"
+     ],
+     "answer": 1
+    }
+   ]
+  },
+  {
+   "title": "Section B: Short Answer",
+   "questions": [
+    {
+     "id": "q26",
+     "num": "26",
+     "type": "numeric",
+     "prompt": "What is the approximate temperature of Rich after his transformation?",
+     "points": 3,
+     "topic": "e",
+     "answerSource": "key",
+     "explanation": "The key converts the peak frequency to a wavelength, λ = c/ν = 3 × 10⁸ / 3 × 10¹⁴ = 1.0 μm, then applies Wien's law: T = 2.898 × 10⁻³ / 1.0 × 10⁻⁶ ≈ 2,900 K ≈ 3,000 K. (Strictly, the peak per unit frequency follows ν_max = 5.88 × 10¹⁰ Hz/K × T, which would give about 5,100 K.)",
+     "context": "Rich Wang, for reasons unbeknownst to us, transformed himself into an ideal blackbody! Although his internal body temperature has changed, bold scientist Sriram Padmanabhan notices that the frequency at which Rich emits the maximum amount of light is 300 THz.",
+     "value": 2900,
+     "tol": 150,
+     "unit": "K"
+    },
+    {
+     "id": "q27",
+     "num": "27",
+     "type": "numeric",
+     "prompt": "What is Rich's emittance?",
+     "points": 3,
+     "topic": "e",
+     "answerSource": "corrected",
+     "explanation": "M = σT⁴ = 5.67 × 10⁻⁸ × (2,898 K)⁴ ≈ 4.0 × 10⁶ W/m² (4.6 × 10⁶ W/m² if T is rounded to 3,000 K). CORRECTED: the key printed 4.0 × 10²², which is the right digits with a wrong exponent.",
+     "context": "Rich Wang, for reasons unbeknownst to us, transformed himself into an ideal blackbody! Although his internal body temperature has changed, bold scientist Sriram Padmanabhan notices that the frequency at which Rich emits the maximum amount of light is 300 THz.",
+     "value": 4000000.0,
+     "tol": 650000.0,
+     "unit": "W/m²"
+    },
+    {
+     "id": "q28",
+     "num": "28",
+     "type": "mc",
+     "prompt": "Now let's say that Rich failed to turn into an ideal blackbody and has instead become a graybody. How would this affect Rich's emittance?",
+     "points": 3,
+     "topic": "e",
+     "answerSource": "key",
+     "explanation": "A graybody has emissivity ε < 1 at all wavelengths, so M = εσT⁴ is less than a blackbody's at the same temperature.",
+     "context": "Rich Wang, for reasons unbeknownst to us, transformed himself into an ideal blackbody! Although his internal body temperature has changed, bold scientist Sriram Padmanabhan notices that the frequency at which Rich emits the maximum amount of light is 300 THz.",
+     "choices": [
+      "It would increase",
+      "It would decrease",
+      "It would stay the same"
+     ],
+     "answer": 1
+    },
+    {
+     "id": "q29",
+     "num": "29",
+     "type": "free",
+     "prompt": "Rank the following greenhouse gases in increasing order of their Global Warming Potential.",
+     "points": 3,
+     "topic": "d",
+     "answerSource": "key",
+     "explanation": "100-year GWPs: CO₂ = 1, CH₄ ≈ 28-30, N₂O ≈ 265-273, CFCs ≈ 5,000-11,000, SF₆ ≈ 23,500.",
+     "context": "Greenhouse gases: CO₂, N₂O, SF₆, CH₄, CFCs",
+     "rubric": [
+      {
+       "text": "CO₂ < CH₄ < N₂O < CFCs < SF₆",
+       "pts": 3
+      }
+     ],
+     "modelAnswer": "CO₂, CH₄, N₂O, CFCs, SF₆"
+    },
+    {
+     "id": "q30",
+     "num": "30",
+     "type": "free",
+     "prompt": "Rank the following greenhouse gases in increasing order of their contributions to climate change.",
+     "points": 3,
+     "topic": "d",
+     "answerSource": "key",
+     "explanation": "Total contribution depends on amount × potency. CO₂ dominates (~2 W/m² of forcing), then CH₄ (~0.5), with N₂O and CFCs each around 0.2-0.3 W/m² and SF₆ tiny (~0.006).",
+     "context": "Greenhouse gases: CO₂, N₂O, SF₆, CH₄, CFCs",
+     "rubric": [
+      {
+       "text": "SF₆ < CFCs < N₂O < CH₄ < CO₂",
+       "pts": 3
+      }
+     ],
+     "modelAnswer": "SF₆, CFCs, N₂O, CH₄, CO₂"
+    },
+    {
+     "id": "q31",
+     "num": "31",
+     "type": "mc",
+     "prompt": "Cirrus clouds have a [positive/negative] radiative forcing effect on Earth's climate.",
+     "points": 3,
+     "topic": "e",
+     "answerSource": "key",
+     "explanation": "Thin, high, cold cirrus let most sunlight through but trap outgoing infrared, so their net effect is warming.",
+     "choices": [
+      "Positive",
+      "Negative"
+     ],
+     "answer": 0
+    },
+    {
+     "id": "q32",
+     "num": "32",
+     "type": "mc",
+     "prompt": "Stratocumulus clouds have a [positive/negative] radiative forcing effect on Earth's climate.",
+     "points": 3,
+     "topic": "e",
+     "answerSource": "key",
+     "explanation": "Low, thick stratocumulus reflect lots of sunlight but are warm, so they emit almost as much infrared as the surface: net cooling.",
+     "choices": [
+      "Positive",
+      "Negative"
+     ],
+     "answer": 1
+    },
+    {
+     "id": "q33",
+     "num": "33",
+     "type": "numeric",
+     "prompt": "Light from a distant galaxy reaches the Earth with an observed frequency of 4.0 × 10¹⁴ Hz. Given that the galaxy is moving away from Earth with a velocity of 1.5 × 10⁸ m/s, what is the source frequency of the light? Assume the speed of light is c = 3.00 × 10⁸ m/s, and use the formula given below:\nf′ = f √((1 + v/c)/(1 − v/c))",
+     "points": 3,
+     "topic": "a",
+     "answerSource": "key",
+     "explanation": "With v/c = 0.5 the factor is √(1.5/0.5) = √3 = 1.732. A receding source is redshifted, so the source frequency is higher than observed: 4.0 × 10¹⁴ × 1.732 = 6.93 × 10¹⁴ Hz.",
+     "value": 693000000000000.0,
+     "tol": 5000000000000.0,
+     "unit": "Hz"
+    },
+    {
+     "id": "q34",
+     "num": "34",
+     "type": "numeric",
+     "prompt": "We have a hydrogen atom in a vacuum. This atom has a single electron with a principal quantum number of n = 3. This electron then drops to an energy level with principal quantum number n = 2. Using the Rydberg formula 1/λ = R_H (1/n₁² − 1/n₂²), where R_H = 1.097 × 10⁷ m⁻¹, calculate the wavelength of the photon in nanometers emitted by the electron's energy transition.",
+     "points": 3,
+     "topic": "a",
+     "answerSource": "corrected",
+     "explanation": "1/λ = 1.097 × 10⁷ × (1/4 − 1/9) = 1.524 × 10⁶ m⁻¹, so λ = 656 nm (the red H-alpha line). CORRECTED: the test printed the formula without the squares (1/n₁ − 1/n₂), and the key's 547 nm comes from that misprint.",
+     "value": 656,
+     "tol": 2,
+     "unit": "nm"
+    },
+    {
+     "id": "q35",
+     "num": "35",
+     "type": "short",
+     "prompt": "What spectral series does this energy transition (hydrogen, n = 3 → n = 2) correspond to?",
+     "points": 3,
+     "topic": "a",
+     "answerSource": "key",
+     "explanation": "Transitions ending on n = 2 make up the Balmer series (visible light); 3 → 2 is H-alpha.",
+     "accept": [
+      "Balmer",
+      "Balmer series",
+      "H-alpha",
+      "Balmer (H-alpha)"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Section C: Who's That Satellite!",
+   "questions": [
+    {
+     "id": "q36",
+     "num": "36",
+     "type": "short",
+     "prompt": "Briefly describe the natural event occurring in this image.",
+     "points": 2,
+     "topic": "c",
+     "answerSource": "key",
+     "explanation": "Smoke plumes streaming from small red hotspots in forested terrain show active wildfires.",
+     "figures": [
+      {
+       "page": 7,
+       "imgs": [
+        "p7i1"
+       ]
+      }
+     ],
+     "accept": [
+      "wildfire",
+      "wildfires",
+      "forest fire",
+      "fire",
+      "wildfire smoke plumes"
+     ]
+    },
+    {
+     "id": "q37",
+     "num": "37",
+     "type": "short",
+     "prompt": "What satellite/instrument took this image?",
+     "points": 2,
+     "topic": "c",
+     "answerSource": "key",
+     "explanation": "This is a MODIS true-color image (the key gives half credit for just naming Aqua).",
+     "figures": [
+      {
+       "page": 7,
+       "imgs": [
+        "p7i1"
+       ]
+      }
+     ],
+     "accept": [
+      "MODIS",
+      "Terra MODIS",
+      "Aqua MODIS",
+      "Moderate Resolution Imaging Spectroradiometer"
+     ]
+    },
+    {
+     "id": "q38",
+     "num": "38",
+     "type": "mc",
+     "prompt": "Is this satellite/instrument an example of an active or passive sensor?",
+     "points": 1,
+     "topic": "a",
+     "answerSource": "key",
+     "explanation": "MODIS records reflected sunlight and emitted thermal radiation; it emits nothing itself.",
+     "figures": [
+      {
+       "page": 7,
+       "imgs": [
+        "p7i1"
+       ]
+      }
+     ],
+     "choices": [
+      "Active",
+      "Passive"
+     ],
+     "answer": 1
+    },
+    {
+     "id": "q39",
+     "num": "39",
+     "type": "short",
+     "prompt": "What bands on this satellite/instrument were responsible for producing this image?",
+     "points": 3,
+     "topic": "a",
+     "answerSource": "key",
+     "explanation": "MODIS true color uses band 1 (red), band 4 (green) and band 3 (blue) as R, G, B.",
+     "figures": [
+      {
+       "page": 7,
+       "imgs": [
+        "p7i1"
+       ]
+      }
+     ],
+     "accept": [
+      "1, 4, 3",
+      "bands 1, 4, 3",
+      "1 4 3",
+      "1,4,3",
+      "1, 4, and 3"
+     ]
+    },
+    {
+     "id": "q40",
+     "num": "40",
+     "type": "free",
+     "prompt": "Would these bands still provide useful images if used at night? Explain why or why not.",
+     "points": 4,
+     "topic": "a",
+     "answerSource": "key",
+     "explanation": "Only emitted (thermal) radiation is available at night.",
+     "figures": [
+      {
+       "page": 7,
+       "imgs": [
+        "p7i1"
+       ]
+      }
+     ],
+     "rubric": [
+      {
+       "text": "No, not useful",
+       "pts": 1
+      },
+      {
+       "text": "Bands 1, 4 and 3 are visible bands that measure reflected sunlight, and there is no sunlight to reflect at night",
+       "pts": 3
+      }
+     ],
+     "modelAnswer": "No. Bands 1, 3 and 4 are visible-light bands that record reflected sunlight; at night there is almost no reflected light, so the image would be dark (thermal infrared bands would be needed instead)."
+    },
+    {
+     "id": "q41",
+     "num": "41",
+     "type": "short",
+     "prompt": "What type of orbit does this satellite/instrument take around the Earth?",
+     "points": 2,
+     "topic": "b",
+     "answerSource": "key",
+     "explanation": "MODIS flies on Terra and Aqua, in near-polar sun-synchronous low Earth orbits at about 705 km.",
+     "accept": [
+      "LEO",
+      "low Earth orbit",
+      "sun-synchronous",
+      "sun-synchronous orbit",
+      "sun-synchronous polar orbit",
+      "polar orbit"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Section D: Ocean Temperatures",
+   "questions": [
+    {
+     "id": "q42",
+     "num": "42",
+     "type": "short",
+     "prompt": "What climate phenomena is shown in this image?",
+     "points": 2,
+     "topic": "d",
+     "answerSource": "key",
+     "explanation": "A band of cooler-than-average water stretching along the equatorial central and eastern Pacific is the signature of La Niña.",
+     "figures": [
+      {
+       "page": 8,
+       "imgs": [
+        "p8i1"
+       ]
+      }
+     ],
+     "accept": [
+      "La Niña",
+      "La Nina",
+      "La Niña (ENSO cold phase)"
+     ]
+    },
+    {
+     "id": "q43",
+     "num": "43",
+     "type": "free",
+     "prompt": "How does this phenomena affect temperature and precipitation in the Pacific Northwest region of the United States during the winter months?",
+     "points": 3.0,
+     "topic": "d",
+     "answerSource": "key",
+     "explanation": "La Niña shifts the Pacific jet stream north and makes it wavier, steering cold, wet storms into the Pacific Northwest.",
+     "figures": [
+      {
+       "page": 8,
+       "imgs": [
+        "p8i1"
+       ]
+      }
+     ],
+     "rubric": [
+      {
+       "text": "Cooler temperatures",
+       "pts": 1.5
+      },
+      {
+       "text": "More precipitation",
+       "pts": 1.5
+      }
+     ],
+     "modelAnswer": "Cooler and wetter than normal."
+    },
+    {
+     "id": "q44",
+     "num": "44",
+     "type": "free",
+     "prompt": "How does this phenomena affect temperature and precipitation in Texas during the winter months?",
+     "points": 3.0,
+     "topic": "d",
+     "answerSource": "key",
+     "explanation": "With the storm track pushed north, the southern US, including Texas, gets fewer storms, leading to warm, dry winters and drought risk.",
+     "figures": [
+      {
+       "page": 8,
+       "imgs": [
+        "p8i1"
+       ]
+      }
+     ],
+     "rubric": [
+      {
+       "text": "Warmer temperatures",
+       "pts": 1.5
+      },
+      {
+       "text": "Less precipitation (drier)",
+       "pts": 1.5
+      }
+     ],
+     "modelAnswer": "Warmer and drier than normal."
+    },
+    {
+     "id": "q45",
+     "num": "45",
+     "type": "free",
+     "prompt": "How does this phenomena affect precipitation in the Western Pacific during the winter months?",
+     "points": 3,
+     "topic": "d",
+     "answerSource": "key",
+     "explanation": "Stronger trade winds pile warm water in the western Pacific, strengthening convection and rainfall over Indonesia, the Philippines and Australia.",
+     "figures": [
+      {
+       "page": 8,
+       "imgs": [
+        "p8i1"
+       ]
+      }
+     ],
+     "rubric": [
+      {
+       "text": "More precipitation",
+       "pts": 3
+      }
+     ],
+     "modelAnswer": "More precipitation (wetter than normal)."
+    },
+    {
+     "id": "q46",
+     "num": "46",
+     "type": "mc",
+     "prompt": "How does this phenomena influence the number of hurricanes that appear during the standard Atlantic Hurricane Season?",
+     "points": 2,
+     "topic": "d",
+     "answerSource": "key",
+     "explanation": "La Niña weakens vertical wind shear over the tropical Atlantic, favoring more Atlantic hurricanes (El Niño has the opposite effect).",
+     "figures": [
+      {
+       "page": 8,
+       "imgs": [
+        "p8i1"
+       ]
+      }
+     ],
+     "choices": [
+      "The number of hurricanes increases",
+      "The number of hurricanes decreases",
+      "No effect"
+     ],
+     "answer": 0
+    }
+   ]
+  },
+  {
+   "title": "Section E: H-Town",
+   "questions": [
+    {
+     "id": "q47",
+     "num": "47",
+     "type": "short",
+     "prompt": "What satellite/instrument took this image?",
+     "points": 2,
+     "topic": "c",
+     "answerSource": "key",
+     "explanation": "ECOSTRESS on the ISS maps surface temperature at ~70 m resolution, fine enough to see Houston's streets and the warm bayous.",
+     "context": "Image: land and water surface temperature over Houston (color scale 20-30 °C; the region in the green circle is at the top of the scale). This satellite/instrument has multiple spectral bands, so for the following questions, assume the wavelength of light the image was taken in is the average of the wavelengths of the band centers.",
+     "figures": [
+      {
+       "page": 9,
+       "imgs": [
+        "p9i1"
+       ]
+      }
+     ],
+     "accept": [
+      "ECOSTRESS",
+      "ECOsystem Spaceborne Thermal Radiometer Experiment on Space Station"
+     ]
+    },
+    {
+     "id": "q48",
+     "num": "48",
+     "type": "short",
+     "prompt": "Identify the region of the electromagnetic spectrum that this satellite/instrument is sensitive to.",
+     "points": 2,
+     "topic": "a",
+     "answerSource": "key",
+     "explanation": "ECOSTRESS's PHyTIR radiometer has five thermal infrared bands between about 8 and 12.5 μm (plus a 1.6 μm geolocation band).",
+     "context": "Image: land and water surface temperature over Houston (color scale 20-30 °C; the region in the green circle is at the top of the scale). This satellite/instrument has multiple spectral bands, so for the following questions, assume the wavelength of light the image was taken in is the average of the wavelengths of the band centers.",
+     "figures": [
+      {
+       "page": 9,
+       "imgs": [
+        "p9i1"
+       ]
+      }
+     ],
+     "accept": [
+      "infrared",
+      "thermal infrared",
+      "TIR",
+      "longwave infrared",
+      "IR"
+     ]
+    },
+    {
+     "id": "q49",
+     "num": "49",
+     "type": "numeric",
+     "prompt": "Determine the spectral radiance of the region in the green circle at the wavelength the image was taken in. Assume that this region is an ideal blackbody at this wavelength, and give your answer in terms of W/(sr·m³).",
+     "points": 7,
+     "topic": "e",
+     "answerSource": "key",
+     "explanation": "The average of ECOSTRESS's thermal band centers (≈8.3, 8.8, 9.1, 10.5, 12.0 μm) is about 9.75 μm. The circled water is at about 30 °C = 303 K. Planck: B = 2hc²/λ⁵ / (e^(hc/λkT) − 1) = 1.34 × 10⁹ / (e^4.86 − 1) ≈ 1.05 × 10⁷ W/(sr·m³).",
+     "context": "Image: land and water surface temperature over Houston (color scale 20-30 °C; the region in the green circle is at the top of the scale). This satellite/instrument has multiple spectral bands, so for the following questions, assume the wavelength of light the image was taken in is the average of the wavelengths of the band centers.",
+     "figures": [
+      {
+       "page": 9,
+       "imgs": [
+        "p9i1"
+       ]
+      }
+     ],
+     "value": 10500000.0,
+     "tol": 500000.0,
+     "unit": "W/(sr·m³)"
+    },
+    {
+     "id": "q50",
+     "num": "50",
+     "type": "numeric",
+     "prompt": "Given that the region in the green circle can be treated as an ideal blackbody, what would you expect its reflectance to be?",
+     "points": 2,
+     "topic": "e",
+     "answerSource": "key",
+     "explanation": "An ideal blackbody absorbs all incident radiation (absorptivity = emissivity = 1), so its reflectance is 0.",
+     "context": "Image: land and water surface temperature over Houston (color scale 20-30 °C; the region in the green circle is at the top of the scale). This satellite/instrument has multiple spectral bands, so for the following questions, assume the wavelength of light the image was taken in is the average of the wavelengths of the band centers.",
+     "figures": [
+      {
+       "page": 9,
+       "imgs": [
+        "p9i1"
+       ]
+      }
+     ],
+     "value": 0,
+     "tol": 0.001
+    },
+    {
+     "id": "q51",
+     "num": "51",
+     "type": "free",
+     "prompt": "If this image were instead taken in the visible range, would you expect the reflectance of the region in the green circle to be higher or lower? Briefly explain.",
+     "points": 3,
+     "topic": "a",
+     "answerSource": "key",
+     "explanation": "Water's emissivity near 10 μm is about 0.98-0.99, so its thermal IR reflectance is only ~1-2%.",
+     "context": "Image: land and water surface temperature over Houston (color scale 20-30 °C; the region in the green circle is at the top of the scale). This satellite/instrument has multiple spectral bands, so for the following questions, assume the wavelength of light the image was taken in is the average of the wavelengths of the band centers.",
+     "figures": [
+      {
+       "page": 9,
+       "imgs": [
+        "p9i1"
+       ]
+      }
+     ],
+     "rubric": [
+      {
+       "text": "Higher",
+       "pts": 1
+      },
+      {
+       "text": "Water (the circled region) absorbs less strongly in the visible than in the thermal infrared, so it reflects relatively more visible light",
+       "pts": 2
+      }
+     ],
+     "modelAnswer": "Higher. The circled region is water, which is nearly a perfect absorber (emissivity ~0.99) in the thermal infrared but absorbs visible light less strongly, so its visible reflectance is higher."
+    }
+   ]
+  },
+  {
+   "title": "Section F: Coastal California",
+   "questions": [
+    {
+     "id": "q52",
+     "num": "52",
+     "type": "short",
+     "prompt": "What satellite/instrument took this photo?",
+     "points": 2,
+     "topic": "c",
+     "answerSource": "key",
+     "explanation": "PACE's Ocean Color Instrument (OCI), launched in 2024, maps ocean color and chlorophyll.",
+     "context": "Image: Coastal California, with false colors (green to red) over the ocean off the western US coast.",
+     "figures": [
+      {
+       "page": 10,
+       "imgs": [
+        "p10i1"
+       ]
+      }
+     ],
+     "accept": [
+      "PACE",
+      "Ocean Color Instrument",
+      "OCI",
+      "PACE OCI"
+     ]
+    },
+    {
+     "id": "q53",
+     "num": "53",
+     "type": "short",
+     "prompt": "What orbit is this satellite/instrument in?",
+     "points": 2,
+     "topic": "b",
+     "answerSource": "key",
+     "explanation": "PACE flies a sun-synchronous polar orbit at about 676 km.",
+     "accept": [
+      "sun-synchronous",
+      "sun-synchronous orbit",
+      "SSO",
+      "polar sun-synchronous",
+      "sun-synchronous polar orbit"
+     ]
+    },
+    {
+     "id": "q54",
+     "num": "54",
+     "type": "short",
+     "prompt": "What quantity is represented by the false colors off of the western US coast?",
+     "points": 2,
+     "topic": "c",
+     "answerSource": "key",
+     "explanation": "Ocean-color false colors usually show chlorophyll-a concentration, a proxy for phytoplankton; red marks the highest values along the upwelling coast.",
+     "context": "Image: Coastal California, with false colors (green to red) over the ocean off the western US coast.",
+     "figures": [
+      {
+       "page": 10,
+       "imgs": [
+        "p10i1"
+       ]
+      }
+     ],
+     "accept": [
+      "chlorophyll concentration",
+      "chlorophyll",
+      "chlorophyll-a",
+      "chlorophyll a concentration",
+      "phytoplankton"
+     ]
+    },
+    {
+     "id": "q55",
+     "num": "55",
+     "type": "free",
+     "prompt": "Would you expect the quantity represented in this image to be higher, lower, or roughly the same in the middle of the Pacific Ocean? Briefly explain your answer.",
+     "points": 4,
+     "topic": "c",
+     "answerSource": "key",
+     "explanation": "Nutrient supply, not sunlight, limits phytoplankton in the open subtropical ocean.",
+     "context": "Image: Coastal California, with false colors (green to red) over the ocean off the western US coast.",
+     "figures": [
+      {
+       "page": 10,
+       "imgs": [
+        "p10i1"
+       ]
+      }
+     ],
+     "rubric": [
+      {
+       "text": "Lower",
+       "pts": 1
+      },
+      {
+       "text": "The open ocean has warm, nutrient-poor surface water; coastal upwelling brings cool, nutrient-rich water to the surface near California, which supports phytoplankton growth, but this doesn't happen mid-ocean",
+       "pts": 3
+      }
+     ],
+     "modelAnswer": "Lower. Along the California coast, upwelling brings cold, nutrient-rich water to the surface, feeding phytoplankton. The middle of the Pacific (subtropical gyre) has warm, stratified, nutrient-poor surface water, so chlorophyll is much lower."
+    },
+    {
+     "id": "q56",
+     "num": "56",
+     "type": "free",
+     "prompt": "How would you expect local temperatures beneath the sea surface to change if the quantity represented in the image were to increase? Briefly explain your answer.",
+     "points": 3,
+     "topic": "d",
+     "answerSource": "key",
+     "explanation": "This 'biological heating' concentrates solar absorption in the upper few meters.",
+     "rubric": [
+      {
+       "text": "Decrease (cooler below the surface)",
+       "pts": 1
+      },
+      {
+       "text": "More chlorophyll absorbs more sunlight near the surface, so less solar energy reaches deeper layers",
+       "pts": 2
+      }
+     ],
+     "modelAnswer": "They would decrease. More phytoplankton/chlorophyll absorbs more sunlight in the top layer, warming the surface but shading the water below, so less solar energy reaches deeper layers."
+    }
+   ]
+  },
+  {
+   "title": "Section G: False Colors",
+   "questions": [
+    {
+     "id": "q57",
+     "num": "57",
+     "type": "free",
+     "prompt": "Why are false color composites used to analyze surface reflectance?",
+     "points": 2,
+     "topic": "c",
+     "answerSource": "key",
+     "explanation": "For example, vegetation's strong NIR reflectance shows up vividly when NIR is displayed as red.",
+     "rubric": [
+      {
+       "text": "Different surfaces reflect each band differently; mapping (often non-visible) bands to display colors lets us see those differences",
+       "pts": 2
+      }
+     ],
+     "modelAnswer": "Surfaces reflect different wavelengths (including invisible ones like NIR) differently. Assigning those bands to red, green and blue lets us visualize the differences and tell surface types apart."
+    },
+    {
+     "id": "q58",
+     "num": "58",
+     "type": "free",
+     "prompt": "What do the three band numbers represent in the second (false color) image?",
+     "points": 2,
+     "topic": "c",
+     "answerSource": "key",
+     "explanation": "Band order in a composite is always listed as R, G, B.",
+     "context": "Figure 1: MODIS NIR and false color images of the same region, over Alabama, Mississippi and Florida. The second image uses bands 2, 1, and 1 (NIR, red, red).",
+     "figures": [
+      {
+       "page": 11,
+       "imgs": [
+        "p11i1",
+        "p11i2"
+       ]
+      }
+     ],
+     "rubric": [
+      {
+       "text": "Which band is displayed in each RGB channel: band 2 (NIR) as red, band 1 (red) as green, band 1 (red) as blue",
+       "pts": 2
+      }
+     ],
+     "modelAnswer": "They are the bands assigned to the red, green and blue display channels: R = band 2 (NIR), G = band 1 (red), B = band 1 (red)."
+    },
+    {
+     "id": "q59",
+     "num": "59",
+     "type": "free",
+     "prompt": "How can you identify vegetation in the second image, and why is it that color/shade?",
+     "points": 2,
+     "topic": "c",
+     "answerSource": "key",
+     "explanation": "This is the same reason vegetation is red in classic color-infrared photos.",
+     "context": "Figure 1: MODIS NIR and false color images of the same region, over Alabama, Mississippi and Florida. The second image uses bands 2, 1, and 1 (NIR, red, red).",
+     "figures": [
+      {
+       "page": 11,
+       "imgs": [
+        "p11i1",
+        "p11i2"
+       ]
+      }
+     ],
+     "rubric": [
+      {
+       "text": "Vegetation appears red",
+       "pts": 1
+      },
+      {
+       "text": "because vegetation strongly reflects NIR (shown as red) and absorbs red light (shown as green and blue)",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Vegetation is red. Healthy leaves reflect strongly in the NIR, which is displayed in the red channel, and absorb red light (chlorophyll), which is displayed in green and blue."
+    },
+    {
+     "id": "q60",
+     "num": "60",
+     "type": "free",
+     "prompt": "How can you distinguish clouds from bright soil in the image?",
+     "points": 3,
+     "topic": "c",
+     "answerSource": "key",
+     "explanation": "Context such as shadow offset and texture is often as useful as spectral brightness.",
+     "context": "Figure 1: MODIS NIR and false color images of the same region, over Alabama, Mississippi and Florida. The second image uses bands 2, 1, and 1 (NIR, red, red).",
+     "figures": [
+      {
+       "page": 11,
+       "imgs": [
+        "p11i1",
+        "p11i2"
+       ]
+      }
+     ],
+     "rubric": [
+      {
+       "text": "Clouds are bright (white) in all bands, both visible and NIR",
+       "pts": 1
+      },
+      {
+       "text": "Clouds have soft/fuzzy edges and textures",
+       "pts": 1
+      },
+      {
+       "text": "Clouds cast shadows",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Clouds are bright in every band (white), have soft, fuzzy edges and cast shadows on the ground; bright soil has sharper edges, no shadows, and a color tint because its NIR and red reflectance differ."
+    },
+    {
+     "id": "q61",
+     "num": "61",
+     "type": "free",
+     "prompt": "What might cause some regions to appear darker in both images?",
+     "points": 3,
+     "topic": "c",
+     "answerSource": "key",
+     "explanation": "Water absorbs NIR almost completely, so it is nearly black in NIR images.",
+     "context": "Figure 1: MODIS NIR and false color images of the same region, over Alabama, Mississippi and Florida. The second image uses bands 2, 1, and 1 (NIR, red, red).",
+     "figures": [
+      {
+       "page": 11,
+       "imgs": [
+        "p11i1",
+        "p11i2"
+       ]
+      }
+     ],
+     "rubric": [
+      {
+       "text": "Surfaces with low reflectance in both NIR and red appear dark",
+       "pts": 1
+      },
+      {
+       "text": "Examples: water, burn scars, wet soils (or shadows)",
+       "pts": 2
+      }
+     ],
+     "modelAnswer": "Surfaces with low reflectance in both NIR and red, such as water bodies, burn scars, wet soils or cloud shadows, appear dark in both."
+    },
+    {
+     "id": "q62",
+     "num": "62",
+     "type": "free",
+     "prompt": "How does the near-infrared band help identify vegetation health/density?",
+     "points": 2,
+     "topic": "a",
+     "answerSource": "key",
+     "explanation": "More leaf layers also add to NIR reflectance, so it tracks density too.",
+     "context": "Figure 1: MODIS NIR and false color images of the same region, over Alabama, Mississippi and Florida. The second image uses bands 2, 1, and 1 (NIR, red, red).",
+     "figures": [
+      {
+       "page": 11,
+       "imgs": [
+        "p11i1",
+        "p11i2"
+       ]
+      }
+     ],
+     "rubric": [
+      {
+       "text": "NIR reflectance is high for healthy, dense leaves (internal leaf structure) and drops as vegetation becomes stressed or sparse",
+       "pts": 2
+      }
+     ],
+     "modelAnswer": "Healthy leaves have spongy mesophyll that scatters NIR strongly, so NIR reflectance is high for dense, healthy vegetation and drops with stress, damage or sparse cover."
+    },
+    {
+     "id": "q63",
+     "num": "63",
+     "type": "free",
+     "prompt": "How would you use the data from these images to estimate vegetation indices (in particular, NDVI)?",
+     "points": 3,
+     "topic": "c",
+     "answerSource": "corrected",
+     "explanation": "CORRECTED: the key printed the fraction upside down, (ρNIR + ρRed)/(ρNIR − ρRed); NDVI has the difference on top so it stays between −1 and 1.",
+     "context": "Figure 1: MODIS NIR and false color images of the same region, over Alabama, Mississippi and Florida. The second image uses bands 2, 1, and 1 (NIR, red, red).",
+     "figures": [
+      {
+       "page": 11,
+       "imgs": [
+        "p11i1",
+        "p11i2"
+       ]
+      }
+     ],
+     "rubric": [
+      {
+       "text": "Use the NIR (band 2) and red (band 1) reflectances for each pixel",
+       "pts": 1
+      },
+      {
+       "text": "NDVI = (ρNIR − ρRed)/(ρNIR + ρRed), computed per pixel",
+       "pts": 2
+      }
+     ],
+     "modelAnswer": "Take the NIR (band 2) and red (band 1) reflectance of each pixel and compute NDVI = (ρNIR − ρRed)/(ρNIR + ρRed); values near 0.6-0.9 indicate dense vegetation."
+    },
+    {
+     "id": "q64",
+     "num": "64",
+     "type": "free",
+     "prompt": "What is one way that the lack of atmospheric correction might affect these images?",
+     "points": 3,
+     "topic": "a",
+     "answerSource": "key",
+     "explanation": "Atmospheric absorption by water vapor can also lower NIR values.",
+     "rubric": [
+      {
+       "text": "Uncorrected atmospheric scattering adds path radiance (haze)",
+       "pts": 2
+      },
+      {
+       "text": "which mostly affects shorter wavelengths like red, lowering contrast and biasing reflectances/NDVI",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Without atmospheric correction, scattering adds path radiance (haze), especially in the shorter (red) band, which brightens dark targets, reduces contrast and biases reflectance values and indices like NDVI."
+    }
+   ]
+  },
+  {
+   "title": "Section H: Planet Habituation",
+   "questions": [
+    {
+     "id": "q65",
+     "num": "65",
+     "type": "free",
+     "prompt": "How does infrared radiation from the surface interact with each of the two atmospheric layers? Give equations if necessary to support your answer.",
+     "points": 3,
+     "topic": "e",
+     "answerSource": "key",
+     "explanation": "Each layer absorbs according to its emissivity (Kirchhoff's law) and re-emits from both faces.",
+     "context": "Figure 2: energy flow in a two-layer atmosphere model (solar radiation passes through layers B and A to the ground; the ground emits upward; layer A emits Fa up and down; layer B emits Fb up and down). Assume in general that albedos are not 1 and emissivities are not 0.",
+     "figures": [
+      {
+       "page": 11,
+       "imgs": [
+        "p11i3"
+       ]
+      }
+     ],
+     "rubric": [
+      {
+       "text": "The surface emits σTs⁴",
+       "pts": 1
+      },
+      {
+       "text": "Lower layer A absorbs a fraction εA of it and emits up and down (εAσTA⁴ each way)",
+       "pts": 1
+      },
+      {
+       "text": "Upper layer B absorbs a fraction εB of what reaches it (transmitted surface IR plus A's upward emission) and emits up and down",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "The surface emits σTs⁴. Layer A absorbs εAσTs⁴ and transmits (1 − εA)σTs⁴; it emits εAσTA⁴ both upward and downward. Layer B absorbs a fraction εB of what reaches it, εB[(1 − εA)σTs⁴ + εAσTA⁴], and emits εBσTB⁴ upward and downward."
+    },
+    {
+     "id": "q66",
+     "num": "66",
+     "type": "free",
+     "prompt": "If each atmospheric layer is opaque to infrared radiation, what happens to the energy emitted upward from the lower layer?",
+     "points": 3.0,
+     "topic": "e",
+     "answerSource": "key",
+     "explanation": "An opaque layer has εB = 1, so it transmits none of the infrared from below.",
+     "context": "Figure 2: energy flow in a two-layer atmosphere model (solar radiation passes through layers B and A to the ground; the ground emits upward; layer A emits Fa up and down; layer B emits Fb up and down). Assume in general that albedos are not 1 and emissivities are not 0.",
+     "figures": [
+      {
+       "page": 11,
+       "imgs": [
+        "p11i3"
+       ]
+      }
+     ],
+     "rubric": [
+      {
+       "text": "It is absorbed completely by the upper layer",
+       "pts": 1.5
+      },
+      {
+       "text": "which re-emits it, half upward (to space) and half downward",
+       "pts": 1.5
+      }
+     ],
+     "modelAnswer": "It is fully absorbed by the upper layer, which then re-emits that energy equally upward and downward."
+    },
+    {
+     "id": "q67",
+     "num": "67",
+     "type": "free",
+     "prompt": "Why is the surface temperature higher than that of either atmospheric layer in this model?",
+     "points": 4,
+     "topic": "e",
+     "answerSource": "key",
+     "explanation": "The temperature decreases upward through the layers, like the real troposphere.",
+     "context": "Figure 2: energy flow in a two-layer atmosphere model (solar radiation passes through layers B and A to the ground; the ground emits upward; layer A emits Fa up and down; layer B emits Fb up and down). Assume in general that albedos are not 1 and emissivities are not 0.",
+     "figures": [
+      {
+       "page": 11,
+       "imgs": [
+        "p11i3"
+       ]
+      }
+     ],
+     "rubric": [
+      {
+       "text": "The ground absorbs the solar radiation (the layers are transparent to sunlight)",
+       "pts": 2
+      },
+      {
+       "text": "Each layer emits half its energy back down, so the ground receives sunlight plus back-radiation and must be warmest to emit enough to balance",
+       "pts": 2
+      }
+     ],
+     "modelAnswer": "The layers are transparent to sunlight, so the ground absorbs the solar energy and also receives downward infrared from both layers. Each layer splits its emission between up and down, so to push the energy out to space the ground must emit the most and therefore be the warmest."
+    },
+    {
+     "id": "q68",
+     "num": "68",
+     "type": "free",
+     "prompt": "Write the energy balance equations for the surface, lower atmospheric layer, and upper atmospheric layer. Use Ts, TA, TB for surface, layer A, and layer B temperatures and εA, εB for emissivities. Use α for the albedo of the ground. Use σ for the Stefan-Boltzmann constant. Use S for the solar constant.",
+     "points": 8.0,
+     "topic": "e",
+     "answerSource": "corrected",
+     "explanation": "Each equation sets absorbed energy equal to emitted energy; each layer emits from both faces (factor of 2). CORRECTED: the key's surface equation wrote α in place of σ and left out layer B's downward emission that passes through A, and its upper-layer equation used σTA⁴ instead of εAσTA⁴ for layer A's upward emission.",
+     "context": "Figure 2: energy flow in a two-layer atmosphere model (solar radiation passes through layers B and A to the ground; the ground emits upward; layer A emits Fa up and down; layer B emits Fb up and down). Assume in general that albedos are not 1 and emissivities are not 0.",
+     "figures": [
+      {
+       "page": 11,
+       "imgs": [
+        "p11i3"
+       ]
+      }
+     ],
+     "rubric": [
+      {
+       "text": "Surface: (1 − α)S/4 + εAσTA⁴ + (1 − εA)εBσTB⁴ = σTs⁴",
+       "pts": 3
+      },
+      {
+       "text": "Lower layer A: εAσTs⁴ + εAεBσTB⁴ = 2εAσTA⁴",
+       "pts": 2.5
+      },
+      {
+       "text": "Upper layer B: εB[(1 − εA)σTs⁴ + εAσTA⁴] = 2εBσTB⁴",
+       "pts": 2.5
+      }
+     ],
+     "modelAnswer": "Surface: (1 − α)S/4 + εAσTA⁴ + (1 − εA)εBσTB⁴ = σTs⁴\nLayer A: εAσTs⁴ + εAεBσTB⁴ = 2εAσTA⁴\nLayer B: εB[(1 − εA)σTs⁴ + εAσTA⁴] = 2εBσTB⁴"
+    },
+    {
+     "id": "q69",
+     "num": "69",
+     "type": "free",
+     "prompt": "How does adding a second absorbing layer affect the planet's effective surface temperature compared to a single-layer model?",
+     "points": 4,
+     "topic": "e",
+     "answerSource": "key",
+     "explanation": "Each added opaque layer raises Ts⁴ by another Te⁴.",
+     "context": "Figure 2: energy flow in a two-layer atmosphere model (solar radiation passes through layers B and A to the ground; the ground emits upward; layer A emits Fa up and down; layer B emits Fb up and down). Assume in general that albedos are not 1 and emissivities are not 0.",
+     "figures": [
+      {
+       "page": 11,
+       "imgs": [
+        "p11i3"
+       ]
+      }
+     ],
+     "rubric": [
+      {
+       "text": "It raises the surface temperature",
+       "pts": 2
+      },
+      {
+       "text": "because of a stronger greenhouse effect: more absorbed/re-emitted infrared and more back-radiation to the surface",
+       "pts": 2
+      }
+     ],
+     "modelAnswer": "It increases the surface temperature: the second layer absorbs infrared that escaped the first and sends part of it back down, strengthening the greenhouse effect and back-radiation. (For opaque layers, Ts rises from 2^(1/4)Te to 3^(1/4)Te.)"
+    }
+   ]
+  },
+  {
+   "title": "Section I: Light from a Binary Star",
+   "questions": [
+    {
+     "id": "q70a",
+     "num": "70a",
+     "type": "numeric",
+     "prompt": "Convert the parallax shift to a distance d. Give your answer in parsecs.",
+     "points": 1.5,
+     "topic": "b",
+     "answerSource": "key",
+     "explanation": "d (pc) = 1/ϖ (arcsec) = 1/0.0500 = 20.0 pc.",
+     "context": "You observe a nearby binary system with a 1 m class telescope equipped with a low-resolution spectrograph and a broad-band imager. The primary is sun-like, and the secondary is fainter. Over months you collect measurements of total flux, measurements of parallax shift, a radial-velocity time series of the primary, and a high-cadence eclipse light curve. Use 1.989 × 10³⁰ kg for the mass of the sun and 6.957 × 10⁸ m for its radius. Calibrated (bolometric) total flux of the system: F = 1.30 × 10⁻⁸ W/m². Parallax shift: ϖ = 50.0 milliarcseconds.",
+     "value": 20,
+     "tol": 0.2,
+     "unit": "pc"
+    },
+    {
+     "id": "q70b",
+     "num": "70b",
+     "type": "numeric",
+     "prompt": "Give the same distance d in meters.",
+     "points": 1.5,
+     "topic": "b",
+     "answerSource": "key",
+     "explanation": "20.0 pc × 3.086 × 10¹⁶ m/pc = 6.17 × 10¹⁷ m.",
+     "context": "You observe a nearby binary system with a 1 m class telescope equipped with a low-resolution spectrograph and a broad-band imager. The primary is sun-like, and the secondary is fainter. Over months you collect measurements of total flux, measurements of parallax shift, a radial-velocity time series of the primary, and a high-cadence eclipse light curve. Use 1.989 × 10³⁰ kg for the mass of the sun and 6.957 × 10⁸ m for its radius. Calibrated (bolometric) total flux of the system: F = 1.30 × 10⁻⁸ W/m². Parallax shift: ϖ = 50.0 milliarcseconds.",
+     "value": 6.17e+17,
+     "tol": 3000000000000000.0,
+     "unit": "m"
+    },
+    {
+     "id": "q71",
+     "num": "71",
+     "type": "numeric",
+     "prompt": "Estimate the luminosity of the binary star system, using the formula F = L/(4πd²).",
+     "points": 3,
+     "topic": "e",
+     "answerSource": "key",
+     "explanation": "L = 4πd²F = 4π(6.17 × 10¹⁷ m)²(1.30 × 10⁻⁸ W/m²) ≈ 6.22 × 10²⁸ W, about 160 L☉.",
+     "context": "You observe a nearby binary system with a 1 m class telescope equipped with a low-resolution spectrograph and a broad-band imager. The primary is sun-like, and the secondary is fainter. Over months you collect measurements of total flux, measurements of parallax shift, a radial-velocity time series of the primary, and a high-cadence eclipse light curve. Use 1.989 × 10³⁰ kg for the mass of the sun and 6.957 × 10⁸ m for its radius. Calibrated (bolometric) total flux of the system: F = 1.30 × 10⁻⁸ W/m². Parallax shift: ϖ = 50.0 milliarcseconds.",
+     "value": 6.22e+28,
+     "tol": 1e+27,
+     "unit": "W"
+    },
+    {
+     "id": "q72",
+     "num": "72",
+     "type": "free",
+     "prompt": "The broadband spectrometer measures the flux used to compute the luminosity L in the previous question. What are two properties of this instrument that control the uncertainty in L?",
+     "points": 5.0,
+     "topic": "a",
+     "answerSource": "key",
+     "explanation": "Any error in converting counts to W/m², or in the fraction of light outside the band, carries straight into L.",
+     "context": "You observe a nearby binary system with a 1 m class telescope equipped with a low-resolution spectrograph and a broad-band imager. The primary is sun-like, and the secondary is fainter. Over months you collect measurements of total flux, measurements of parallax shift, a radial-velocity time series of the primary, and a high-cadence eclipse light curve. Use 1.989 × 10³⁰ kg for the mass of the sun and 6.957 × 10⁸ m for its radius. Calibrated (bolometric) total flux of the system: F = 1.30 × 10⁻⁸ W/m². Parallax shift: ϖ = 50.0 milliarcseconds.",
+     "rubric": [
+      {
+       "text": "Absolute flux / throughput calibration (also accept detector linearity or stability)",
+       "pts": 2.5
+      },
+      {
+       "text": "Bandpass (spectral) coverage / bolometric correction",
+       "pts": 2.5
+      }
+     ],
+     "modelAnswer": "The absolute flux (throughput) calibration of the instrument and its bandpass coverage (how much of the spectrum it captures, i.e. the bolometric correction). Detector linearity and stability also matter."
+    },
+    {
+     "id": "q73",
+     "num": "73",
+     "type": "numeric",
+     "prompt": "Convert α₁ to a physical semi-major axis a₁ in meters using d.",
+     "points": 4,
+     "topic": "b",
+     "answerSource": "key",
+     "explanation": "α₁ = 0.40 mas = 0.40 × 10⁻³ / 206,265 rad = 1.94 × 10⁻⁹ rad; a₁ = dα₁ = 6.17 × 10¹⁷ × 1.94 × 10⁻⁹ ≈ 1.20 × 10⁹ m.",
+     "context": "You observe a nearby binary system with a 1 m class telescope equipped with a low-resolution spectrograph and a broad-band imager. The primary is sun-like, and the secondary is fainter. Over months you collect measurements of total flux, measurements of parallax shift, a radial-velocity time series of the primary, and a high-cadence eclipse light curve. Use 1.989 × 10³⁰ kg for the mass of the sun and 6.957 × 10⁸ m for its radius. Calibrated (bolometric) total flux of the system: F = 1.30 × 10⁻⁸ W/m². Parallax shift: ϖ = 50.0 milliarcseconds. The primary shows a wobble with angular semi-major axis α₁ = 0.40 mas relative to the photocenter; the primary has mass m₁ and the secondary m₂. From spectroscopy, P = 40.0 days and e = 0.10. The radial-velocity curve satisfies v_r,1(t) = K[cos(ν + ω) + e cos ω] with K = 22.0 km/s.",
+     "value": 1200000000.0,
+     "tol": 30000000.0,
+     "unit": "m"
+    },
+    {
+     "id": "q74",
+     "num": "74",
+     "type": "free",
+     "prompt": "Given that a₂ is the physical semi-major axis of the secondary, show that m₁a₁ = m₂a₂ and that the semi-major axis of the relative orbit a equals a₁ + a₂. Hint: In a binary star system, the two stars orbit around a stationary center-of-mass point, and are always exactly on opposite sides of this point.",
+     "points": 4,
+     "topic": "b",
+     "answerSource": "key",
+     "explanation": "This is why the brighter, heavier star moves on the smaller orbit.",
+     "context": "You observe a nearby binary system with a 1 m class telescope equipped with a low-resolution spectrograph and a broad-band imager. The primary is sun-like, and the secondary is fainter. Over months you collect measurements of total flux, measurements of parallax shift, a radial-velocity time series of the primary, and a high-cadence eclipse light curve. Use 1.989 × 10³⁰ kg for the mass of the sun and 6.957 × 10⁸ m for its radius. Calibrated (bolometric) total flux of the system: F = 1.30 × 10⁻⁸ W/m². Parallax shift: ϖ = 50.0 milliarcseconds. The primary shows a wobble with angular semi-major axis α₁ = 0.40 mas relative to the photocenter; the primary has mass m₁ and the secondary m₂. From spectroscopy, P = 40.0 days and e = 0.10. The radial-velocity curve satisfies v_r,1(t) = K[cos(ν + ω) + e cos ω] with K = 22.0 km/s.",
+     "rubric": [
+      {
+       "text": "The center of mass is stationary (momentum balance), so m₁r₁ = m₂r₂ at all times, giving m₁a₁ = m₂a₂",
+       "pts": 2
+      },
+      {
+       "text": "The stars are always on opposite sides of the barycenter, so their separation is r₁ + r₂ and the relative orbit's semi-major axis is a = a₁ + a₂",
+       "pts": 2
+      }
+     ],
+     "modelAnswer": "Put the barycenter at the origin: m₁r₁ + m₂r₂ = 0, so the distances satisfy m₁r₁ = m₂r₂ at all times; both orbits are scaled copies of each other, so m₁a₁ = m₂a₂. Because the stars are always on opposite sides of the barycenter, the separation is r = r₁ + r₂, and the relative orbit's semi-major axis is a = a₁ + a₂."
+    },
+    {
+     "id": "q75",
+     "num": "75",
+     "type": "free",
+     "prompt": "Explain why angular precision (astrometry) is a radiometric measurement problem.",
+     "points": 4,
+     "topic": "a",
+     "answerSource": "key",
+     "explanation": "Brighter targets or longer exposures give proportionally better positions.",
+     "context": "You observe a nearby binary system with a 1 m class telescope equipped with a low-resolution spectrograph and a broad-band imager. The primary is sun-like, and the secondary is fainter. Over months you collect measurements of total flux, measurements of parallax shift, a radial-velocity time series of the primary, and a high-cadence eclipse light curve. Use 1.989 × 10³⁰ kg for the mass of the sun and 6.957 × 10⁸ m for its radius. Calibrated (bolometric) total flux of the system: F = 1.30 × 10⁻⁸ W/m². Parallax shift: ϖ = 50.0 milliarcseconds. The primary shows a wobble with angular semi-major axis α₁ = 0.40 mas relative to the photocenter; the primary has mass m₁ and the secondary m₂. From spectroscopy, P = 40.0 days and e = 0.10. The radial-velocity curve satisfies v_r,1(t) = K[cos(ν + ω) + e cos ω] with K = 22.0 km/s.",
+     "rubric": [
+      {
+       "text": "Astrometric precision is limited by photon counts (signal-to-noise)",
+       "pts": 2
+      },
+      {
+       "text": "Angular error ∝ PSF width / √(number of photons), so measuring position precisely is really measuring flux precisely",
+       "pts": 2
+      }
+     ],
+     "modelAnswer": "A star's position is found by centroiding its image, and the centroid uncertainty is about the PSF width divided by √N (photons collected). So angular precision depends on collecting enough photons and on signal-to-noise, a radiometric problem."
+    },
+    {
+     "id": "q76",
+     "num": "76",
+     "type": "free",
+     "prompt": "What does Kepler's third law tell you about this system? (Give an equation.)",
+     "points": 2,
+     "topic": "b",
+     "answerSource": "key",
+     "explanation": "Newton's form of Kepler's third law includes both masses.",
+     "rubric": [
+      {
+       "text": "a³ = G(m₁ + m₂)P²/(4π²): the period and relative semi-major axis give the total mass",
+       "pts": 2
+      }
+     ],
+     "modelAnswer": "a³ = G(m₁ + m₂)P² / (4π²), so the period and relative orbit size fix the total mass of the system."
+    },
+    {
+     "id": "q77",
+     "num": "77",
+     "type": "free",
+     "prompt": "Given the general radial velocity equation for an object in an elliptical Keplerian orbit, projected onto the line of sight for orbital tilt i and orientation ω, v_r,1(t) = (n a₁ sin i/√(1 − e²))[cos(ν + ω) + e cos ω], for general eccentricity, show that K = 2πa₁ sin i / (P√(1 − e²)).",
+     "points": 1,
+     "topic": "b",
+     "answerSource": "key",
+     "explanation": "The mean motion is the average angular speed of the orbit.",
+     "context": "You observe a nearby binary system with a 1 m class telescope equipped with a low-resolution spectrograph and a broad-band imager. The primary is sun-like, and the secondary is fainter. Over months you collect measurements of total flux, measurements of parallax shift, a radial-velocity time series of the primary, and a high-cadence eclipse light curve. Use 1.989 × 10³⁰ kg for the mass of the sun and 6.957 × 10⁸ m for its radius. Calibrated (bolometric) total flux of the system: F = 1.30 × 10⁻⁸ W/m². Parallax shift: ϖ = 50.0 milliarcseconds. The primary shows a wobble with angular semi-major axis α₁ = 0.40 mas relative to the photocenter; the primary has mass m₁ and the secondary m₂. From spectroscopy, P = 40.0 days and e = 0.10. The radial-velocity curve satisfies v_r,1(t) = K[cos(ν + ω) + e cos ω] with K = 22.0 km/s.",
+     "rubric": [
+      {
+       "text": "Matching to v_r,1 = K[cos(ν + ω) + e cos ω] gives K = n a₁ sin i/√(1 − e²); substituting the mean motion n = 2π/P gives K = 2πa₁ sin i/(P√(1 − e²))",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Comparing the two expressions, K = n a₁ sin i / √(1 − e²). The mean motion is n = 2π/P, so K = 2πa₁ sin i / (P√(1 − e²))."
+    },
+    {
+     "id": "q78",
+     "num": "78",
+     "type": "free",
+     "prompt": "Rearrange your expression to express a₁ sin i in terms of K, P, and e.",
+     "points": 1,
+     "topic": "b",
+     "answerSource": "key",
+     "explanation": "Just solve the previous expression for a₁ sin i.",
+     "context": "You observe a nearby binary system with a 1 m class telescope equipped with a low-resolution spectrograph and a broad-band imager. The primary is sun-like, and the secondary is fainter. Over months you collect measurements of total flux, measurements of parallax shift, a radial-velocity time series of the primary, and a high-cadence eclipse light curve. Use 1.989 × 10³⁰ kg for the mass of the sun and 6.957 × 10⁸ m for its radius. Calibrated (bolometric) total flux of the system: F = 1.30 × 10⁻⁸ W/m². Parallax shift: ϖ = 50.0 milliarcseconds. The primary shows a wobble with angular semi-major axis α₁ = 0.40 mas relative to the photocenter; the primary has mass m₁ and the secondary m₂. From spectroscopy, P = 40.0 days and e = 0.10. The radial-velocity curve satisfies v_r,1(t) = K[cos(ν + ω) + e cos ω] with K = 22.0 km/s.",
+     "rubric": [
+      {
+       "text": "a₁ sin i = KP√(1 − e²)/(2π)",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "a₁ sin i = K P √(1 − e²) / (2π)"
+    },
+    {
+     "id": "q79",
+     "num": "79",
+     "type": "numeric",
+     "prompt": "What spectral resolution R = λ/Δλ is needed to measure K at 1% precision?",
+     "points": 5,
+     "topic": "a",
+     "answerSource": "key",
+     "explanation": "1% of K is Δv = 0.22 km/s. Using Δλ/λ = Δv/c, R = c/Δv = 3.00 × 10⁵ / 0.22 ≈ 1.4 × 10⁶. (In practice, line centroiding lets spectrographs measure velocities far smaller than c/R, but this is the key's simple estimate.)",
+     "context": "You observe a nearby binary system with a 1 m class telescope equipped with a low-resolution spectrograph and a broad-band imager. The primary is sun-like, and the secondary is fainter. Over months you collect measurements of total flux, measurements of parallax shift, a radial-velocity time series of the primary, and a high-cadence eclipse light curve. Use 1.989 × 10³⁰ kg for the mass of the sun and 6.957 × 10⁸ m for its radius. Calibrated (bolometric) total flux of the system: F = 1.30 × 10⁻⁸ W/m². Parallax shift: ϖ = 50.0 milliarcseconds. The primary shows a wobble with angular semi-major axis α₁ = 0.40 mas relative to the photocenter; the primary has mass m₁ and the secondary m₂. From spectroscopy, P = 40.0 days and e = 0.10. The radial-velocity curve satisfies v_r,1(t) = K[cos(ν + ω) + e cos ω] with K = 22.0 km/s.",
+     "value": 1360000.0,
+     "tol": 60000.0
+    },
+    {
+     "id": "q80",
+     "num": "80",
+     "type": "free",
+     "prompt": "Combining Kepler's law, a₁ = (m₂/M)a, and the expression for a₁ sin i gives the spectroscopic mass function f_m ≡ m₂³ sin³ i/(m₁ + m₂)² = K³P(1 − e²)^(3/2)/(2πG). List the observables on the right and where they come from: each is a remote measurement.",
+     "points": 4.0,
+     "topic": "b",
+     "answerSource": "key",
+     "explanation": "All three come from measuring light: wavelengths for K and e, timing of brightness or velocity for P.",
+     "context": "You observe a nearby binary system with a 1 m class telescope equipped with a low-resolution spectrograph and a broad-band imager. The primary is sun-like, and the secondary is fainter. Over months you collect measurements of total flux, measurements of parallax shift, a radial-velocity time series of the primary, and a high-cadence eclipse light curve. Use 1.989 × 10³⁰ kg for the mass of the sun and 6.957 × 10⁸ m for its radius. Calibrated (bolometric) total flux of the system: F = 1.30 × 10⁻⁸ W/m². Parallax shift: ϖ = 50.0 milliarcseconds. The primary shows a wobble with angular semi-major axis α₁ = 0.40 mas relative to the photocenter; the primary has mass m₁ and the secondary m₂. From spectroscopy, P = 40.0 days and e = 0.10. The radial-velocity curve satisfies v_r,1(t) = K[cos(ν + ω) + e cos ω] with K = 22.0 km/s.",
+     "rubric": [
+      {
+       "text": "K: radial-velocity amplitude, from spectroscopy (Doppler shifts)",
+       "pts": 1.5
+      },
+      {
+       "text": "P: orbital period, from the RV time series or eclipse photometry",
+       "pts": 1.5
+      },
+      {
+       "text": "e: eccentricity, from the shape of the RV curve (or eclipse timing/shape)",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "K, the velocity semi-amplitude, from Doppler shifts in the spectra; P, the period, from the repeating RV curve or eclipse light curve; and e, the eccentricity, from the shape of the RV curve (and eclipse timing). G is a constant."
+    },
+    {
+     "id": "q81",
+     "num": "81",
+     "type": "free",
+     "prompt": "Which quantities dominate the uncertainty in f_m?",
+     "points": 4,
+     "topic": "b",
+     "answerSource": "key",
+     "explanation": "Fractional errors multiply by the power each quantity is raised to.",
+     "context": "You observe a nearby binary system with a 1 m class telescope equipped with a low-resolution spectrograph and a broad-band imager. The primary is sun-like, and the secondary is fainter. Over months you collect measurements of total flux, measurements of parallax shift, a radial-velocity time series of the primary, and a high-cadence eclipse light curve. Use 1.989 × 10³⁰ kg for the mass of the sun and 6.957 × 10⁸ m for its radius. Calibrated (bolometric) total flux of the system: F = 1.30 × 10⁻⁸ W/m². Parallax shift: ϖ = 50.0 milliarcseconds. The primary shows a wobble with angular semi-major axis α₁ = 0.40 mas relative to the photocenter; the primary has mass m₁ and the secondary m₂. From spectroscopy, P = 40.0 days and e = 0.10. The radial-velocity curve satisfies v_r,1(t) = K[cos(ν + ω) + e cos ω] with K = 22.0 km/s.",
+     "rubric": [
+      {
+       "text": "K dominates, because it is cubed (K³ triples its fractional error)",
+       "pts": 3
+      },
+      {
+       "text": "P is measured precisely; e contributes only weakly through (1 − e²)^(3/2)",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "K dominates: f_m ∝ K³, so a 1% error in K becomes a 3% error in f_m. P is usually known very precisely, and for small e the (1 − e²)^(3/2) factor barely changes."
+    },
+    {
+     "id": "q82",
+     "num": "82",
+     "type": "free",
+     "prompt": "How is this identical in spirit to terrestrial remote sensing (e.g., retrieving geophysical parameters from radiance via a forward model and inversion)?",
+     "points": 4,
+     "topic": "c",
+     "answerSource": "key",
+     "explanation": "Retrievals like OCO-2's CO₂ or ECOSTRESS's evapotranspiration work exactly this way.",
+     "rubric": [
+      {
+       "text": "Both use a forward physical model linking unknown parameters to measured signals",
+       "pts": 2
+      },
+      {
+       "text": "and then invert the observations to retrieve the parameters (here masses/orbit, there geophysical quantities)",
+       "pts": 2
+      }
+     ],
+     "modelAnswer": "In both cases a physical forward model predicts what the instrument should measure for given parameters (orbit and masses here; temperature, gas amounts, etc. on Earth), and the observations are inverted, by fitting the model to the data, to retrieve those parameters, with uncertainties propagated from the measurements."
+    }
+   ]
+  }
+ ]
+}

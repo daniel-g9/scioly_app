@@ -35,6 +35,7 @@ def check(ev, path, topics, manifest):
         warns.append("no entry in tests.json (figures can't be cropped)")
     # image ids available per page, from prep text
     imgs, media, have_prep = {}, set(), set()   # imgs: (file index, page) -> image ids
+    media_by_file = {}                          # file index -> picture names in its .docx
     for fi, f in enumerate(files):
         pd = prep_dir_for(ev, f)
         tp = os.path.join(pd, "text.txt")
@@ -43,7 +44,8 @@ def check(ev, path, topics, manifest):
             for m in re.finditer(r"\[IMG (p(\d+)i\d+) ", open(tp, encoding="utf8").read()):
                 imgs.setdefault((fi, int(m.group(2))), set()).add(m.group(1))
         if os.path.isdir(os.path.join(pd, "media")):
-            media |= set(os.listdir(os.path.join(pd, "media")))
+            media_by_file[fi] = set(os.listdir(os.path.join(pd, "media")))
+            media |= media_by_file[fi]
     src_media = os.path.join(ROOT, "content", ev, "source", f"{tid}_media")
     if os.path.isdir(src_media):
         media |= set(os.listdir(src_media))
@@ -116,8 +118,9 @@ def check(ev, path, topics, manifest):
                 warns.append(f"{where}: no explanation")
             for fg in q.get("figures") or []:
                 if "media" in fg:
-                    if fg["media"] not in media:
-                        errs.append(f"{where}: media {fg['media']} not found")
+                    pool = media_by_file.get(fg["src"], set()) if "src" in fg else media
+                    if fg["media"] not in pool:
+                        errs.append(f"{where}: media {fg['media']} not found" + (f" in file {fg['src']}" if "src" in fg else ""))
                     elif fg["media"].lower().endswith((".emf", ".wmf")):
                         warns.append(f"{where}: {fg['media']} is EMF/WMF: converts only when building on Windows")
                 elif "imgs" in fg:

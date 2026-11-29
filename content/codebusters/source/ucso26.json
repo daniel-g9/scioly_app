@@ -1,0 +1,319 @@
+{
+  "id": "ucso26",
+  "title": "UChicago Invitational 2026",
+  "tournament": "University of Chicago Invitational",
+  "year": 2026,
+  "division": "C",
+  "timeLimit": 50,
+  "officialKey": true,
+  "notes": "UChicago Invitational, January 2026 (the cover says \"2025 University of Chicago Science Olympiad Invitational\", but it was the 2025-26 season). Answers are from the official key for the final version of the test. The Hill cipher question was left out because Hill isn't in the 2027 rules, and the timed-question and special bonuses aren't scored.",
+  "skipped": [
+    {
+      "num": "14",
+      "reason": "Hill cipher isn't in the 2027 rules"
+    },
+    {
+      "num": "Timed bonus",
+      "reason": "timing bonus and special-bonus (star) points aren't scored here"
+    }
+  ],
+  "sections": [
+    {
+      "title": "Codebusters",
+      "questions": [
+        {
+          "id": "qtimed",
+          "num": "Timed",
+          "type": "cipher",
+          "prompt": "Solve this Aristocrat. (On the real test this was the timed question.)",
+          "points": 100,
+          "topic": "a",
+          "ciphertext": "ZPNQFCP HF HSP HPOH! GH GO EIFMH OENECEWAPUO. YPH\nUPEAK DFU UEK IUEAIMUK'O WGYSHCEUP.",
+          "answer": "WELCOME TO THE TEST! IT IS ABOUT SALAMANDERS. GET READY FOR RAY BRADBURY'S NIGHTMARE.",
+          "answerSource": "key",
+          "explanation": "Aristocrat. HSP = THE and HF = TO; P is E, and the possessive IUEAIMUK'O is BRADBURY'S."
+        },
+        {
+          "id": "q1",
+          "num": "1",
+          "type": "cipher",
+          "prompt": "Solve this Baconian.",
+          "points": 202,
+          "topic": "c",
+          "ciphertext": "iltftltfiftliltliftftftftliliftftltftltftltlilililtf\ntltliftltltfiltltltfiltltliftfililiftltftftftfiltlif\niltltliltliftliftliltftltfiltftliltltliftliltltltltl\nililtliltftfiltliltftltftltliltftltltftltltliltfiftl\ntftliltliltliltftlililtftltftliftliltftltftftltliftl\ntltfiltltliltltliltftltftltltliltfiltftliltli",
+          "answer": "THE OLM IS BLIND AND ONLY HAS VESTIGIAL EYES BECAUSE IT LIVES IN DARK CAVES.",
+          "answerSource": "key",
+          "explanation": "Baconian with letters as symbols: l and t stand for A, i and f stand for B. Group the 305 symbols in fives (BAABA = T, AABBB = H, AABAA = E, ...)."
+        },
+        {
+          "id": "q2",
+          "num": "2",
+          "type": "cipher",
+          "prompt": "Solve this Fractionated Morse cipher. You are told the sentence contains the word GILLS, corresponding to the encoded text M S T I L E I, meaning E = .x., I = ..x, L = .-., M = --., S = x.., T = x.-.",
+          "points": 384,
+          "topic": "d",
+          "ciphertext": "N T I O C\nZ P K F T J H T J D E E S B K J F\nY Q H W P F W Q T I C Y P J B\nJ A O P V W P K C Z P T V S V W B\nP C U G R L U P P A B\nM S T I L E I T S B K F S P F X C",
+          "answer": "OLMS, MUDPUPPIES, AND AXOLOTLS ARE NEOTENOUS, MEANING THEY RETAIN GILLS AS ADULTS.",
+          "answerSource": "key",
+          "explanation": "Fractionated Morse with keyword CHILDLIKE (table starts C = ..., H = ..-, I = ..x, L = .-., D = .--, K = .-x). Start from the GILLS crib in the last line, then OLMS and AXOLOTLS appear."
+        },
+        {
+          "id": "q3",
+          "num": "3",
+          "type": "cipher",
+          "prompt": "Solve this cryptarithm (base 10 addition). What do the values 6421 94158 decode to?",
+          "points": 296,
+          "topic": "i",
+          "ciphertext": "TAIL + WATER + WATER = SWAMPS\n\nDecode: 6421 94158",
+          "answer": "MARS WASTE",
+          "answerSource": "key",
+          "explanation": "5437 + 94582 + 94582 = 194601, so S=1, W=9, A=4, M=6, P=0, T=5, I=3, L=7, E=8, R=2. S must be 1 (the carry into the sixth digit) and W=9. 6421 = MARS, 94158 = WASTE.",
+          "freeErrors": 0
+        },
+        {
+          "id": "q4",
+          "num": "4",
+          "type": "cipher",
+          "prompt": "Solve this Aristocrat and report the keyword/key phrase used in the K3 encoding process. (Only the key phrase is graded.)",
+          "points": 267,
+          "topic": "a",
+          "ciphertext": "UDSR CDQDUDSHIOC HAS'N YAGDQBEI, FXN NLI DOFAOIDQ\nCDQDUDSHIO CWXIDPC FR OINODGNBSK BNC IRIC BSNA BNC\nLIDH.",
+          "answer": "TREE NOISE",
+          "answerSource": "key",
+          "explanation": "The plaintext is: MANY SALAMANDERS DON'T VOCALIZE, BUT THE ARBOREAL SALAMANDER SQUEAKS BY RETRACTING ITS EYES INTO ITS HEAD. In a K3 both alphabets are the same keyed alphabet (TRENOISABCD...) shifted; chaining the letter pairs rebuilds it and gives TREE NOISE.",
+          "freeErrors": 0
+        },
+        {
+          "id": "q5",
+          "num": "5",
+          "type": "cipher",
+          "prompt": "Decode this Nihilist Substitution cipher. You are told that the quote starts \"AXOLOTLS HAVE.\" (The numbers are printed in blocks of 4; the blocks don't match the keyword length.)",
+          "points": 243,
+          "topic": "f",
+          "ciphertext": "42 108 85 39   64 59 35 70\n76 46 74 40   43 80 67 66\n57 40 63 96   86 70 37 36   33 77 89 69   35 40 42 69\n58 79 67 47   46 109 65 37   48 28 66 70   88 47 36 46\n43 76 66 38   48 30 56 80   85 69 48 50   75 76 79 49   44 29 35",
+          "answer": "AXOLOTLS HAVE BECOME POPULAR, BUT REALLY THEY ARE JUST BIG BABIES. NEOTENY AND ALL.",
+          "answerSource": "key",
+          "explanation": "Nihilist with keyword AZTECS and Polybius key FRILLS (the keys were printed in the draft of this test). Use the AXOLOTLS HAVE crib to find the 6-letter key period and the square values, then decode the rest."
+        },
+        {
+          "id": "q6",
+          "num": "6",
+          "type": "cipher",
+          "prompt": "Decode this Checkerboard cipher apologizing for the last problem. The Polybius key is AMPUTATION.",
+          "points": 181,
+          "topic": "g",
+          "ciphertext": "KS AI SI KI SG\nKI EL LG SL AI\nEI AI LS EI ES\nLG EL KI KL EL\nKI LG LS KL AI\nEL ES AS AG KI\nAL AS KI LG AL\nKG LS KS KI KI\nLI AL EI KI LI\nAI KL KL EL KI\nLG LS ES LL AL\nAS LL EI LS LL\nEL KI ES",
+          "answer": "HOWEVER, AXOLOTLS ARE GREAT FOR SCIENCE AND THE EMBLEM OF GREAT SUBCULTURES.",
+          "answerSource": "key",
+          "explanation": "Checkerboard: 5x5 square from AMPUTATION, row keyword LAKES, column keyword GILLS. Because GILLS has two Ls, a pair ending in L can be either of two neighbouring letters (KL is F in FOR but G in GREAT), so use context."
+        },
+        {
+          "id": "q7",
+          "num": "7",
+          "type": "cipher",
+          "prompt": "Solve this Aristocrat. It includes a few scientific terms.",
+          "points": 324,
+          "topic": "a",
+          "ciphertext": "TUXORD GKSQI SUQ HAKPI, UDMGI BSYD S GSNKUKWOL\nQDHOUOGOKU. GBDZ SAD S LXSQD MOGBOU GBD ITEKAQDA\nISXSWSUQAKOQDS.",
+          "answer": "UNLIKE TOADS AND FROGS, NEWTS HAVE A TAXONOMIC DEFINITION. THEY ARE A CLADE WITHIN THE SUBORDER SALAMANDROIDEA.",
+          "answerSource": "key",
+          "explanation": "Aristocrat. GBD = THE, S alone = A, SUQ = AND; the long last word is the suborder SALAMANDROIDEA."
+        },
+        {
+          "id": "q8",
+          "num": "8",
+          "type": "cipher",
+          "prompt": "Solve this cryptarithm (base 10 addition). What do the values 89521 689321 decode to?",
+          "points": 280,
+          "topic": "i",
+          "ciphertext": "FIRE + TAIL + FLAMES = SIRENS\n\nDecode: 89521 689321",
+          "answer": "LATER FLAMER",
+          "answerSource": "key",
+          "explanation": "6012 + 5908 + 689327 = 701247, so F=6, I=0, R=1, E=2, T=5, A=9, L=8, M=3, S=7, N=4. 89521 = LATER, 689321 = FLAMER.",
+          "freeErrors": 0
+        },
+        {
+          "id": "q9",
+          "num": "9",
+          "type": "cipher",
+          "prompt": "Solve this K2 Patristocrat about taxonomy.",
+          "points": 409,
+          "topic": "a",
+          "ciphertext": "JGHWA JVWDB AJKHS KWAWB KWAQS AVSHW SUESV WKZSK\nCSHKB XKZWX SDGEQ BXJSE SDSAV WHJTM KABKG AKZWJ\nMTBHV WHJSE SDSAV HBGVW S",
+          "answer": "SIRENS DEMONSTRATE NEOTENY AND ARE A CLADE THAT PART OF THE FAMILY OF SALAMANDERS BUT NOT IN THE SUBORDER SALAMANDROIDEA.",
+          "answerSource": "key",
+          "explanation": "K2 Patristocrat. W is E and S is A; SDSAV (AMAND) appears three times inside SALAMANDERS / SALAMANDROIDEA, and AKZW is NTHE. (The quote really reads \"a clade that part of\".)"
+        },
+        {
+          "id": "q10",
+          "num": "10",
+          "type": "cipher",
+          "prompt": "Decode this Checkerboard cipher. It ends with \"IT BURNED.\"",
+          "points": 201,
+          "topic": "g",
+          "ciphertext": "LD AO FO LO\nAO MD FS MD\nMD MW LW AO\nFS MS LO LO\nEO AO MS AW\nMD FS AD FS\nAS FS FD LO\nLO FO MD FW\nLO LW FS FO\nMD LO MS AW\nLO ED MW LD\nMS LO FD LW\nFO FS EO AD\nMW FO MS MW\nLD LD AO FO\nLO EO MW MW\nLO FS MD AO\nMS FW FO FO\nFD LO LO",
+          "answer": "FIRE IS ASSOCIATED WITH SALAMANDERS BECAUSE THEY OFTEN CRAWL OUT OF FIREWOOD AS IT BURNED.",
+          "answerSource": "key",
+          "explanation": "Checkerboard with Polybius key BURN (given in the draft of this test), row keyword FLAME and column keyword WOODS. WOODS has two Os, so a pair ending in O can be either of two neighbouring letters (LO is D or E); IT BURNED at the end and context sort them out."
+        },
+        {
+          "id": "q11",
+          "num": "11",
+          "type": "cipher",
+          "prompt": "Solve this K1 Patristocrat.",
+          "points": 402,
+          "topic": "a",
+          "ciphertext": "ENWRC SVTKB KLKQV WSUCL WTXSC LENWY SWWAX CSEKO\nBWVCQ WTOQU CQESK TEECX SCYTR NOUNK SWROE NCFEE KOB",
+          "answer": "THE WORD \"SALAMANDER\" COMES FROM THE GREEK FOR \"TAILED ONES,\" IN CONTRAST TO FROGS, WHICH ARE \"WITHOUT TAIL.\"",
+          "answerSource": "key",
+          "explanation": "K1 Patristocrat. ENW = THE (it opens the text and comes back as LENW), K is A, and KBKLKQ is ALAMAN inside SALAMANDER."
+        },
+        {
+          "id": "q12",
+          "num": "12",
+          "type": "cipher",
+          "prompt": "Decode this Nihilist Substitution cipher, which was aptly encoded with the keyword GUY and Polybius key MONTAG. (The numbers 4 5 1 are plain digits, not encrypted.)",
+          "points": 206,
+          "topic": "f",
+          "ciphertext": "35 77 79\n52 78 97 46\n70 67 42 78 67 46\n78 67\n52 60 86 64 70 67 53 70 87 35\n4 5 1\n78 98\n44 60 89 56 70 78\n35 77 79\n65 60 89 36 56 69 34 69 79 64 .",
+          "answer": "THE FIRE ENGINE IN FAHRENHEIT 451 IS CALLED THE SALAMANDER.",
+          "answerSource": "key",
+          "explanation": "Nihilist: build the Polybius square from MONTAG, subtract the square value of the repeating keyword GUY (the 4 5 1 is the unencrypted number 451 and is skipped), and read off the letters. Fahrenheit 451 (Guy Montag) calls its fire engine the Salamander."
+        },
+        {
+          "id": "q13",
+          "num": "13",
+          "type": "cipher",
+          "prompt": "Solve this Baconian.",
+          "points": 128,
+          "topic": "c",
+          "ciphertext": "-~~~-~~~~~~-~-~~~~~~~-~--~~~~~~--~~~~~--~~-~~-~~~~-~~\n~-~~~~~-~~~~~~-~~~-~~-~--~~~--~--~-~~~--~~~~-~-~--~--\n~~~~~-~-~~-~~~~-~--~~~~--~~~~~~-~~~~--~~~-~~~--~~~~-~\n~-~~~~~~~~~-~~-~~-~~~~--~-~--~~",
+          "answer": "SALAMANDERS ARE KNOWN FOR LIMB REGENERATION.",
+          "answerSource": "key",
+          "explanation": "Baconian with two symbols: ~ stands for A and - stands for B. Group in fives (BAAAB = S, AAAAA = A, ABABA = L, ...)."
+        },
+        {
+          "id": "q15",
+          "num": "15",
+          "type": "cipher",
+          "prompt": "Resuelve esta criptograma (Spanish Xenocrypt, K2).",
+          "points": 389,
+          "topic": "b",
+          "ciphertext": "SHQMVB HMQ FQUQOQMVEQ WMSHWMGEQ Q HMQ FWECAWMGW,\nGAWMW DHW DHAGQEFW UQ SBUQ Ñ WFSQCQEFW EQCAVQOWMGW.",
+          "answer": "CUANDO UNA SALAMANDRA ENCUENTRA A UNA SERPIENTE, TIENE QUE QUITARSE LA COLA Y ESCAPARSE RAPIDAMENTE.",
+          "answerSource": "key",
+          "explanation": "K2 Spanish Xenocrypt. Q alone is A and HMQ (twice) is UNA; W is E, and DHW = QUE."
+        },
+        {
+          "id": "q16",
+          "num": "16",
+          "type": "cipher",
+          "prompt": "Decode this Porta cipher with the keyword WARMING. (Questions 16-19 share a sub-theme.)",
+          "points": 119,
+          "topic": "e",
+          "ciphertext": "WV SX KA XP EV SL NY ZV VH BM QW NU TJ\nWU GF VL VC EW AZ LR UO PG GV PO PY GZ\nVY TK RR",
+          "answer": "LIKE OTHER AMPHIBIANS, SALAMANDERS ARE VULNERABLE TO CLIMATE CHANGE.",
+          "answerSource": "key",
+          "explanation": "Porta with keyword WARMING repeated over the ciphertext; each key letter picks a row of the Porta table, and the row works both ways."
+        },
+        {
+          "id": "q17",
+          "num": "17",
+          "type": "cipher",
+          "prompt": "Solve this Aristocrat. It has one technical word in it. (Questions 16-19 share a sub-theme.)",
+          "points": 387,
+          "topic": "a",
+          "ciphertext": "FVT AFVBIPDEBPVR LQABFI ZQK DT BYTPI WEWATOBPDPJPBK\nBF BYT LEVRQJ GPWTQWT AYKBIPGPFZKAFWPW.",
+          "answer": "ONE CONTRIBUTING FACTOR MAY BE THEIR SUSCEPTIBILITY TO THE FUNGAL DISEASE CHYTRIDIOMYCOSIS.",
+          "answerSource": "key",
+          "explanation": "Aristocrat. BYT = THE and BF = TO; T is E. The technical word is CHYTRIDIOMYCOSIS, the fungal disease killing amphibians."
+        },
+        {
+          "id": "q18",
+          "num": "18",
+          "type": "cipher",
+          "prompt": "Solve this Complete Columnar cipher. The sentence has HUMAN somewhere in it. (Questions 16-19 share a sub-theme.)",
+          "points": 230,
+          "topic": "h",
+          "ciphertext": "APIHS LODSB OLAAR IAGTS TDUAP TRHTO OUESR AALLN\nMAOTN ISUNN EMNE",
+          "answer": "HABITAT LOSS, POLLUTION, AND HUMAN USE ARE ALSO IMPORTANT DANGERS.",
+          "answerSource": "key",
+          "explanation": "Complete columnar with 6 columns (54 letters = 6 columns of 9). Cut the ciphertext into 9-letter columns and order them so HUMAN reads across."
+        },
+        {
+          "id": "q19",
+          "num": "19",
+          "type": "cipher",
+          "prompt": "Decode this K2 Patristocrat and report the keyword/key phrase. (Unofficial hint: the plaintext contains the word you may expect it to, given the rest of this test.) Only the key phrase is graded. (Questions 16-19 share a sub-theme.)",
+          "points": 420,
+          "topic": "a",
+          "ciphertext": "ANCUD KAUOY GUJMZ WNTUJ ZDMYJ YKMZD WFDKY JOZDL\nKUTUC UDXYJ KVYWU NKYMA YRUJY ULJYU MCFXY TFJLU\nDZKCB FJMZK KNYJY LYDYJ UMZFD",
+          "answer": "BLAZE IT",
+          "answerSource": "key",
+          "explanation": "The plaintext is: HUMANS HAVE PARTICULAR INTEREST IN CONSERVING SALAMANDERS BECAUSE THEY ARE A GREAT MODEL ORGANISM FOR TISSUE REGENERATION. Writing the plain letters under the cipher alphabet A-Z shows the K2 key phrase BLAZE IT (keyed alphabet BLAZEIT...).",
+          "freeErrors": 0
+        },
+        {
+          "id": "q20",
+          "num": "20",
+          "type": "cipher",
+          "prompt": "Solve this Aristocrat. \"We are back to nice fun facts!\"",
+          "points": 187,
+          "topic": "a",
+          "ciphertext": "RHXBC KLMLTLBROA KGANOIK XBNHMNOK MLIXBC RHYB VHLARK\nXB QEO JHAOKQ. JAOO EHGKXBC! IHG'MM ZGKQ COQ KFXOR\nHB ONOAI DHGFMO HJ YOOPK.",
+          "answer": "DOING SALAMANDER SURVEYS INVOLVES LAYING DOWN BOARDS IN THE FOREST. FREE HOUSING! YOU'LL JUST GET SPIED ON EVERY COUPLE OF WEEKS.",
+          "answerSource": "key",
+          "explanation": "Aristocrat. QEO = THE and O is E; KLMLTLBROA has the ALAMA pattern of SALAMANDER, and IHG'MM is YOU'LL."
+        },
+        {
+          "id": "q21",
+          "num": "21",
+          "type": "cipher",
+          "prompt": "Solve this Aristocrat.",
+          "points": 212,
+          "topic": "a",
+          "ciphertext": "ATH RMDYHXA XMRMSMOJHD QX ATH PTQOHXH YQMOA\nXMRMSMOJHD ZTQPT QX XQB UHHA RNOY MOJ ZHQYTX GE AN\nXQBAC-UQFH IQRNYDMSX.",
+          "answer": "THE LARGEST SALAMANDER IS THE CHINESE GIANT SALAMANDER, WHICH IS SIX FEET LONG AND WEIGHS UP TO SIXTY-FIVE KILOGRAMS.",
+          "answerSource": "key",
+          "explanation": "Aristocrat. ATH = THE (twice) and XMRMSMOJHD = SALAMANDER (twice); QX = IS."
+        },
+        {
+          "id": "q22",
+          "num": "22",
+          "type": "cipher",
+          "prompt": "Solve this Aristocrat, which is technically K1.",
+          "points": 231,
+          "topic": "a",
+          "ciphertext": "HPK SFZOP-LJDGGKE GKAH RSFEZVKL HKHSFEFHFBDG—HPK\nNFLH HFBDV GFG-RSFHKDG LZULHMGVK JGFAG HF NMG (FS\nSFZOP-LJDGGKE GKAH).",
+          "answer": "THE ROUGH-SKINNED NEWT PRODUCES TETRODOTOXIN—THE MOST TOXIC NON-PROTEIN SUBSTANCE KNOWN TO MAN (OR ROUGH-SKINNED NEWT).",
+          "answerSource": "key",
+          "explanation": "Aristocrat (K1). HPK = THE (twice), and SFZOP-LJDGGKE GKAH repeats at the end; HKHSFEFHFBDG is TETRODOTOXIN."
+        },
+        {
+          "id": "q23",
+          "num": "23",
+          "type": "cipher",
+          "prompt": "Decode this Fractionated Morse cipher. You are told that the quote has FECAL in it, corresponding to the encoded text X T U G N R B, meaning B = .xx, G = -.x, N = .-x, R = .-., T = .x., U = x-., X = ..-.",
+          "points": 324,
+          "topic": "d",
+          "ciphertext": "K E S F O E T K X S Q\nZ G R T L A C\nP T H S F T T R P U G N R T D U J\nP K C A C W I Z K K G F\nY R S F T K D Y H S R T D S K C\nW I Y H Q A J F T D Q P V\nZ S R Q T A V K G C N R B\nI Q L T Q T C E T T H",
+          "answer": "THEY HAVE A GLAND SPECIFICALLY USED TO MARK FECAL PELLETS TO PROCLAIM TERRITORIAL OWNERSHIP.",
+          "answerSource": "key",
+          "explanation": "Fractionated Morse with keyword EXCREMENT (table starts E = ..., X = ..-, C = ..x, R = .-., M = .--). The FECAL crib fixes seven letters; then THEY HAVE at the start and PELLETS follow."
+        },
+        {
+          "id": "q24",
+          "num": "24",
+          "type": "cipher",
+          "prompt": "Decode this K2 Patristocrat explaining where the writer got the idea for this test.",
+          "points": 508,
+          "topic": "a",
+          "ciphertext": "DMKHL KDEQD NSQSZ KSOKM ESZOK HLSEX QUDEU KJUKC\nUVONZ KMESN AVGUI EKQVE KAYVK JHVUP QDYDZ DOJKE\nQDOJU PIQZL YSTKD OJDJZ VEDUV SOFKN DO",
+          "answer": "A FEW YEARS AGO SOMEONE FROM NEW YORK STARTED TEXTING ME FROG PICTURES. I REPLIED WITH SALAMANDERS, AND THUS MY LOVE AND ADMIRATION BEGAN.",
+          "answerSource": "key",
+          "explanation": "K2 Patristocrat. K is E and D is A; QDYDZDOJKEQ hides SALAMANDERS, and DOJ is AND."
+        }
+      ]
+    }
+  ]
+}

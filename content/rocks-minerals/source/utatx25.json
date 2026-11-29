@@ -1,0 +1,3038 @@
+{
+ "id": "utatx25",
+ "title": "UT Austin Invitational 2025",
+ "tournament": "UT Austin Invitational",
+ "year": 2025,
+ "division": "C",
+ "timeLimit": 48,
+ "officialKey": true,
+ "notes": "Held October 25, 2025. Answers are from the official key. Questions that asked you to draw on a diagram (Miller-index planes and vectors, P-T diagram regions) are turned into written answers you grade against the key's description. Four key answers were corrected: sulfur's color (2.4), the dioctahedral mica (6.6a), which specimens form simple contact vs. polysynthetic twins (10.3 and 10.4), and a typo in the TAS answer (9.5).",
+ "skipped": [],
+ "sections": [
+  {
+   "title": "Station 1 - Building A Mineral (18 points)",
+   "questions": [
+    {
+     "id": "s1q1",
+     "num": "1.1",
+     "type": "free",
+     "prompt": "List four characteristics an object needs to meet before we can formally declare it a mineral.",
+     "points": 2,
+     "topic": "b",
+     "answerSource": "key",
+     "explanation": "These are the standard criteria in the definition of a mineral.",
+     "rubric": [
+      {
+       "text": "Naturally occurring",
+       "pts": 0.5
+      },
+      {
+       "text": "Inorganic",
+       "pts": 0.5
+      },
+      {
+       "text": "Definite (definitive) chemical composition",
+       "pts": 0.5
+      },
+      {
+       "text": "Definite/ordered crystal structure (crystalline); 'solid' also accepted",
+       "pts": 0.5
+      }
+     ],
+     "modelAnswer": "Naturally occurring, inorganic, a definite chemical composition, and an ordered crystalline structure (and solid)."
+    },
+    {
+     "id": "s1q2a",
+     "num": "1.2a",
+     "type": "mc",
+     "prompt": "Classify as a mineral or not a mineral: Opal",
+     "points": 1,
+     "topic": "b",
+     "answerSource": "key",
+     "explanation": "Opal is amorphous (no crystal structure), so it is a mineraloid, not a mineral.",
+     "choices": [
+      "Mineral",
+      "Not a mineral"
+     ],
+     "answer": 1
+    },
+    {
+     "id": "s1q2b",
+     "num": "1.2b",
+     "type": "mc",
+     "prompt": "Classify as a mineral or not a mineral: Ice",
+     "points": 1,
+     "topic": "b",
+     "answerSource": "key",
+     "explanation": "Natural ice is a naturally occurring, inorganic, crystalline solid with a definite formula (H₂O), so it is a mineral.",
+     "choices": [
+      "Mineral",
+      "Not a mineral"
+     ],
+     "answer": 0
+    },
+    {
+     "id": "s1q2c",
+     "num": "1.2c",
+     "type": "mc",
+     "prompt": "Classify as a mineral or not a mineral: Sulfur",
+     "points": 1,
+     "topic": "b",
+     "answerSource": "key",
+     "explanation": "Native sulfur is a naturally occurring crystalline element, a mineral.",
+     "choices": [
+      "Mineral",
+      "Not a mineral"
+     ],
+     "answer": 0
+    },
+    {
+     "id": "s1q2d",
+     "num": "1.2d",
+     "type": "mc",
+     "prompt": "Classify as a mineral or not a mineral: Gold",
+     "points": 1,
+     "topic": "b",
+     "answerSource": "key",
+     "explanation": "Native gold is a naturally occurring crystalline element, a mineral.",
+     "choices": [
+      "Mineral",
+      "Not a mineral"
+     ],
+     "answer": 0
+    },
+    {
+     "id": "s1q2e",
+     "num": "1.2e",
+     "type": "mc",
+     "prompt": "Classify as a mineral or not a mineral: Amber",
+     "points": 1,
+     "topic": "b",
+     "answerSource": "key",
+     "explanation": "Amber is fossilized tree resin: organic and amorphous, so not a mineral.",
+     "choices": [
+      "Mineral",
+      "Not a mineral"
+     ],
+     "answer": 1
+    },
+    {
+     "id": "s1q3a",
+     "num": "1.3a",
+     "type": "short",
+     "prompt": "One of the minerals on the list is halite, which has a cubic crystal habit. What is the chemical formula for halite?",
+     "points": 1,
+     "topic": "b",
+     "answerSource": "key",
+     "explanation": "Halite is sodium chloride, NaCl.",
+     "accept": [
+      "NaCl"
+     ]
+    },
+    {
+     "id": "s1q3bi",
+     "num": "1.3bi",
+     "type": "short",
+     "prompt": "Based on the diagram of the halite structure, how many Cl⁻ ions is Na⁺ bonded with? (Visualize it in 3D.)",
+     "points": 1,
+     "topic": "b",
+     "answerSource": "key",
+     "explanation": "Each Na⁺ has Cl⁻ neighbors above, below, left, right, front and back: 6.",
+     "figures": [
+      {
+       "page": 1,
+       "imgs": [
+        "p1i1"
+       ]
+      }
+     ],
+     "accept": [
+      "6",
+      "six"
+     ]
+    },
+    {
+     "id": "s1q3bii",
+     "num": "1.3bii",
+     "type": "short",
+     "prompt": "What is the name of the polyhedral shape based on the arrangement of Na⁺ and Cl⁻? (think: tetrahedral, cubic, linear... etc)",
+     "points": 1,
+     "topic": "b",
+     "answerSource": "key",
+     "explanation": "Six neighbors at the ends of three perpendicular axes form an octahedron.",
+     "figures": [
+      {
+       "page": 1,
+       "imgs": [
+        "p1i1"
+       ]
+      }
+     ],
+     "accept": [
+      "octahedral",
+      "octahedron"
+     ]
+    },
+    {
+     "id": "s1q3c",
+     "num": "1.3c",
+     "type": "free",
+     "prompt": "Now think about the reverse: what is the coordination number between Na⁺ and Cl⁻? What information does this tell us about the bonding structure of Na and Cl?",
+     "points": 2,
+     "topic": "b",
+     "answerSource": "key",
+     "explanation": "In NaCl both ions sit in octahedral sites, making a 6:6 coordinated, highly symmetric structure.",
+     "rubric": [
+      {
+       "text": "Coordination number 6 (each Cl⁻ is also surrounded by 6 Na⁺)",
+       "pts": 1
+      },
+      {
+       "text": "The structure is symmetrical in all dimensions (both ions have the same octahedral surroundings)",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "6: each Cl⁻ is surrounded by 6 Na⁺, just as each Na⁺ is surrounded by 6 Cl⁻, so the bonding is the same (symmetrical) in all directions."
+    },
+    {
+     "id": "s1q3di",
+     "num": "1.3di",
+     "type": "mc",
+     "prompt": "Crystals are made of unit cells; the three main types are primitive (simple cubic), body-centered cubic (BCC) and face-centered cubic (FCC). Based on the diagram, which type of unit cell best represents halite?",
+     "points": 1,
+     "topic": "b",
+     "answerSource": "key",
+     "explanation": "In halite, Cl⁻ ions sit at the corners and face centers of the cube: a face-centered cubic lattice.",
+     "figures": [
+      {
+       "page": 1,
+       "imgs": [
+        "p1i1",
+        "p1i2"
+       ]
+      }
+     ],
+     "choices": [
+      "Simple (primitive) cubic",
+      "Body-centered cubic (BCC)",
+      "Face-centered cubic (FCC)"
+     ],
+     "answer": 2
+    },
+    {
+     "id": "s1q3dii",
+     "num": "1.3dii",
+     "type": "free",
+     "prompt": "Using the diagram, count how many Cl⁻ atoms are fully owned by a single unit cell. Do the same for Na⁺. Show your work!",
+     "points": 4,
+     "topic": "b",
+     "answerSource": "key",
+     "explanation": "Corner atoms are shared by 8 cells, face atoms by 2, edge atoms by 4, and the center atom belongs to one cell.",
+     "figures": [
+      {
+       "page": 1,
+       "imgs": [
+        "p1i1"
+       ]
+      }
+     ],
+     "rubric": [
+      {
+       "text": "Cl⁻ calculation: 8 corners × 1/8 + 6 faces × 1/2",
+       "pts": 1
+      },
+      {
+       "text": "Cl⁻ answer: 4",
+       "pts": 1
+      },
+      {
+       "text": "Na⁺ calculation: 12 edges × 1/4 + 1 center × 1",
+       "pts": 1
+      },
+      {
+       "text": "Na⁺ answer: 4",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Cl⁻ (corners and faces): 8 × 1/8 + 6 × 1/2 = 1 + 3 = 4. Na⁺ (edges and center): 12 × 1/4 + 1 = 3 + 1 = 4. So each unit cell contains 4 NaCl."
+    },
+    {
+     "id": "s1q4",
+     "num": "1.4",
+     "type": "short",
+     "prompt": "What is the name of the law that states that the angles between the various faces of a crystal remain unchanged throughout its growth?",
+     "points": 1,
+     "topic": "a",
+     "answerSource": "key",
+     "explanation": "Steno's Law (constancy of interfacial angles): crystals of a mineral keep the same angles between corresponding faces however they grow.",
+     "accept": [
+      "Steno's Law",
+      "Law of constancy of interfacial angles",
+      "Steno's law of constancy of interfacial angles",
+      "constancy of interfacial angles",
+      "law of constant angles"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Station 2 (16 points)",
+   "questions": [
+    {
+     "id": "s2q1A",
+     "num": "2.1A",
+     "type": "short",
+     "prompt": "Identify mineral A.",
+     "points": 1,
+     "topic": "a",
+     "answerSource": "key",
+     "explanation": "Bright golden-yellow metallic nugget: native gold.",
+     "figures": [
+      {
+       "page": 2,
+       "imgs": [
+        "p2i1"
+       ]
+      }
+     ],
+     "accept": [
+      "gold",
+      "native gold"
+     ]
+    },
+    {
+     "id": "s2q1B",
+     "num": "2.1B",
+     "type": "short",
+     "prompt": "Identify mineral B.",
+     "points": 1,
+     "topic": "a",
+     "answerSource": "key",
+     "explanation": "Wiry, hair-like silvery metal: native silver.",
+     "figures": [
+      {
+       "page": 2,
+       "imgs": [
+        "p2i2"
+       ]
+      }
+     ],
+     "accept": [
+      "silver",
+      "native silver"
+     ]
+    },
+    {
+     "id": "s2q1C",
+     "num": "2.1C",
+     "type": "short",
+     "prompt": "Identify mineral C.",
+     "points": 1,
+     "topic": "a",
+     "answerSource": "key",
+     "explanation": "Clear octahedral crystal in kimberlite: diamond.",
+     "figures": [
+      {
+       "page": 2,
+       "imgs": [
+        "p2i3"
+       ]
+      }
+     ],
+     "accept": [
+      "diamond"
+     ]
+    },
+    {
+     "id": "s2q1D",
+     "num": "2.1D",
+     "type": "short",
+     "prompt": "Identify mineral D.",
+     "points": 1,
+     "topic": "a",
+     "answerSource": "key",
+     "explanation": "Soft, dark gray, metallic, flaky mineral: graphite.",
+     "figures": [
+      {
+       "page": 2,
+       "imgs": [
+        "p2i4"
+       ]
+      }
+     ],
+     "accept": [
+      "graphite"
+     ]
+    },
+    {
+     "id": "s2q1E",
+     "num": "2.1E",
+     "type": "short",
+     "prompt": "Identify mineral E.",
+     "points": 1,
+     "topic": "a",
+     "answerSource": "key",
+     "explanation": "Copper-colored, branching metal with green patina: native copper.",
+     "figures": [
+      {
+       "page": 2,
+       "imgs": [
+        "p2i5"
+       ]
+      }
+     ],
+     "accept": [
+      "copper",
+      "native copper"
+     ]
+    },
+    {
+     "id": "s2q1F",
+     "num": "2.1F",
+     "type": "short",
+     "prompt": "Identify mineral F.",
+     "points": 1,
+     "topic": "a",
+     "answerSource": "key",
+     "explanation": "Bright lemon-yellow crystals: native sulfur.",
+     "figures": [
+      {
+       "page": 2,
+       "imgs": [
+        "p2i6"
+       ]
+      }
+     ],
+     "accept": [
+      "sulfur",
+      "native sulfur",
+      "sulphur"
+     ]
+    },
+    {
+     "id": "s2q2a",
+     "num": "2.2a",
+     "type": "multi",
+     "prompt": "Which 2 specimens have the same chemical composition?",
+     "points": 2,
+     "topic": "b",
+     "answerSource": "key",
+     "explanation": "Diamond (C) and graphite (D) are both pure carbon.",
+     "figures": [
+      {
+       "page": 2,
+       "imgs": [
+        "p2i1",
+        "p2i2",
+        "p2i3",
+        "p2i4",
+        "p2i5",
+        "p2i6"
+       ]
+      }
+     ],
+     "choices": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F"
+     ],
+     "answers": [
+      2,
+      3
+     ]
+    },
+    {
+     "id": "s2q2b",
+     "num": "2.2b",
+     "type": "short",
+     "prompt": "What term is used to describe elements that can take on 2 or more different physical forms?",
+     "points": 1,
+     "topic": "b",
+     "answerSource": "key",
+     "explanation": "Different structural forms of the same element (diamond, graphite) are allotropes.",
+     "accept": [
+      "allotropy",
+      "allotrope",
+      "allotropes",
+      "allotropic"
+     ]
+    },
+    {
+     "id": "s2q2c",
+     "num": "2.2c",
+     "type": "free",
+     "prompt": "What difference in bonding structure makes these 2 specimens (diamond and graphite) so different in morphology?",
+     "points": 2,
+     "topic": "b",
+     "answerSource": "key",
+     "explanation": "Same element, different bonding arrangement: weak interlayer forces vs. a strong 3D covalent framework.",
+     "rubric": [
+      {
+       "text": "Graphite: covalently bonded sheets held together by weak van der Waals forces (so it is soft/flaky)",
+       "pts": 1
+      },
+      {
+       "text": "Diamond: strong covalent bonds in a rigid 3D network (so it is very hard)",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "In graphite, carbon atoms form covalently bonded sheets, but the sheets are held together only by weak van der Waals forces, so it is soft and flaky. In diamond, every carbon is covalently bonded to four others in a rigid 3D network, making it the hardest mineral."
+    },
+    {
+     "id": "s2q3a",
+     "num": "2.3a",
+     "type": "multi",
+     "prompt": "Which three specimens have been used as coinage metals?",
+     "points": 1,
+     "topic": "f",
+     "answerSource": "key",
+     "explanation": "Gold (A), silver (B) and copper (E) are the classic coinage metals.",
+     "figures": [
+      {
+       "page": 2,
+       "imgs": [
+        "p2i1",
+        "p2i2",
+        "p2i3",
+        "p2i4",
+        "p2i5",
+        "p2i6"
+       ]
+      }
+     ],
+     "choices": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F"
+     ],
+     "answers": [
+      0,
+      1,
+      4
+     ]
+    },
+    {
+     "id": "s2q3b",
+     "num": "2.3b",
+     "type": "mc",
+     "prompt": "What chemical property allows these minerals to exist in their pure elemental form?",
+     "points": 1,
+     "topic": "b",
+     "answerSource": "key",
+     "explanation": "Gold, silver and copper are relatively unreactive (noble) metals, so they can occur uncombined as native elements.",
+     "choices": [
+      "Low reactivity",
+      "Electronegativity",
+      "Stable Crystal Structure",
+      "Diaphaneity"
+     ],
+     "answer": 0
+    },
+    {
+     "id": "s2q3c",
+     "num": "2.3c",
+     "type": "mc",
+     "prompt": "Out of the three coinage metals, which is commonly found in households for wiring?",
+     "points": 1,
+     "topic": "f",
+     "answerSource": "key",
+     "explanation": "Copper (E) is the standard metal for household electrical wiring.",
+     "choices": [
+      "A",
+      "B",
+      "E"
+     ],
+     "answer": 2
+    },
+    {
+     "id": "s2q3d",
+     "num": "2.3d",
+     "type": "short",
+     "prompt": "What mineral on the list is confused with specimen A for its similarity in color and as a result, has a nickname that refers to its trickery?",
+     "points": 1,
+     "topic": "a",
+     "answerSource": "key",
+     "explanation": "Pyrite, 'fool's gold', is brassy yellow and often mistaken for gold.",
+     "accept": [
+      "pyrite",
+      "fool's gold"
+     ]
+    },
+    {
+     "id": "s2q4",
+     "num": "2.4",
+     "type": "mc",
+     "prompt": "While other minerals have different color variations, Specimen F is known for its bright lemon-yellow color and can be easily identified by this distinction. How do electrons contribute to Specimen F's color?",
+     "points": 1,
+     "topic": "a",
+     "answerSource": "corrected",
+     "explanation": "Corrected: the key says D, but birefringence and symmetry don't create color. Sulfur is yellow because electron transitions between its orbitals absorb specific (violet-blue) wavelengths, so the energy gaps of its orbitals determine which light is absorbed and what color we see.",
+     "figures": [
+      {
+       "page": 2,
+       "imgs": [
+        "p2i6"
+       ]
+      }
+     ],
+     "choices": [
+      "Their orbitals correspond to different wavelengths on the electromagnetic spectrum",
+      "They change the hardness and the specific gravity of the mineral",
+      "They absorb all colors and reflect yellow",
+      "Its birefringence and symmetry contribute to its yellow color"
+     ],
+     "answer": 0
+    }
+   ],
+   "context": "Specimens A-F are shown in the photos."
+  },
+  {
+   "title": "Station 3 (8 points)",
+   "questions": [
+    {
+     "id": "s3q1",
+     "num": "3.1",
+     "type": "short",
+     "prompt": "The term describing all 6 of these specimens is known as what?",
+     "points": 1,
+     "topic": "a",
+     "answerSource": "key",
+     "explanation": "Ruby, sapphire, emerald, topaz, and the others shown are all gemstones: minerals valued for beauty and durability.",
+     "figures": [
+      {
+       "page": 3,
+       "imgs": [
+        "p3i1",
+        "p3i2",
+        "p3i3",
+        "p3i4",
+        "p3i5",
+        "p3i6"
+       ]
+      }
+     ],
+     "accept": [
+      "gemstone",
+      "gemstones",
+      "gems",
+      "gem"
+     ]
+    },
+    {
+     "id": "s3q2",
+     "num": "3.2",
+     "type": "multi",
+     "prompt": "Two of the specimens at this station are the same mineral, just in different forms. What specimens are they?",
+     "points": 2,
+     "topic": "a",
+     "answerSource": "key",
+     "explanation": "A (ruby) and B (sapphire) are both corundum, Al₂O₃; they differ only in trace elements.",
+     "figures": [
+      {
+       "page": 3,
+       "imgs": [
+        "p3i1",
+        "p3i2",
+        "p3i3",
+        "p3i4",
+        "p3i5",
+        "p3i6"
+       ]
+      }
+     ],
+     "choices": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F"
+     ],
+     "answers": [
+      0,
+      1
+     ]
+    },
+    {
+     "id": "s3q3",
+     "num": "3.3",
+     "type": "mc",
+     "prompt": "What element gives Specimen A its unique pink/red color?",
+     "points": 1,
+     "topic": "b",
+     "answerSource": "key",
+     "explanation": "Trace chromium replacing aluminum makes corundum red (ruby).",
+     "figures": [
+      {
+       "page": 3,
+       "imgs": [
+        "p3i1"
+       ]
+      }
+     ],
+     "choices": [
+      "Aluminum",
+      "Chromium",
+      "Magnesium",
+      "Iron"
+     ],
+     "answer": 1
+    },
+    {
+     "id": "s3q4",
+     "num": "3.4",
+     "type": "short",
+     "prompt": "Specimen C is known to have other specimens with the same color, but not the same quality. What chemical difference makes Specimen C a deep green compared to pale green specimens? Answer with the chemical element's name, not the symbol.",
+     "points": 1,
+     "topic": "b",
+     "answerSource": "key",
+     "explanation": "Emerald's deep green comes from chromium (or vanadium); pale green beryl colored by iron isn't called emerald.",
+     "figures": [
+      {
+       "page": 3,
+       "imgs": [
+        "p3i3"
+       ]
+      }
+     ],
+     "accept": [
+      "chromium",
+      "vanadium"
+     ]
+    },
+    {
+     "id": "s3q5a",
+     "num": "3.5a",
+     "type": "numeric",
+     "prompt": "What is the hardness of Specimen B? (The answer is a whole number.)",
+     "points": 1,
+     "topic": "a",
+     "answerSource": "key",
+     "explanation": "Sapphire is corundum, hardness 9 on the Mohs scale.",
+     "figures": [
+      {
+       "page": 3,
+       "imgs": [
+        "p3i2"
+       ]
+      }
+     ],
+     "value": 9,
+     "tol": 0
+    },
+    {
+     "id": "s3q5b",
+     "num": "3.5b",
+     "type": "short",
+     "prompt": "The image shows a structure in Specimen B referred to as close packing. There are two types of close packing for minerals: cubic and hexagonal close packing. Based on what you know about Specimen B, what kind of close packing do you think is shown in the diagram?",
+     "points": 1,
+     "topic": "b",
+     "answerSource": "key",
+     "explanation": "Corundum is trigonal (hexagonal family): its oxygen ions are in hexagonal close packing.",
+     "figures": [
+      {
+       "page": 3,
+       "imgs": [
+        "p3i7"
+       ]
+      }
+     ],
+     "accept": [
+      "hexagonal close packing",
+      "hexagonal",
+      "hexagonal close packed",
+      "HCP"
+     ]
+    },
+    {
+     "id": "s3q5c",
+     "num": "3.5c",
+     "type": "short",
+     "prompt": "However, the diagram does not look like a true closely packed structure, because the octahedral sites are occupied by ____ ions.",
+     "points": 1,
+     "topic": "b",
+     "answerSource": "key",
+     "explanation": "In corundum, Al³⁺ fills two-thirds of the octahedral holes between the close-packed oxygens.",
+     "figures": [
+      {
+       "page": 3,
+       "imgs": [
+        "p3i7"
+       ]
+      }
+     ],
+     "accept": [
+      "aluminum",
+      "aluminium",
+      "Al",
+      "Al3+",
+      "Al³⁺"
+     ]
+    }
+   ],
+   "context": "Specimens A-F are shown in the photos."
+  },
+  {
+   "title": "Station 4 (18 points)",
+   "questions": [
+    {
+     "id": "s4q1a",
+     "num": "4.1a",
+     "type": "free",
+     "prompt": "Define fracture and cleavage.",
+     "points": 2,
+     "topic": "a",
+     "answerSource": "key",
+     "explanation": "Cleavage follows weak planes in the crystal structure; fracture happens where there are none.",
+     "rubric": [
+      {
+       "text": "Fracture: breaking along irregular surfaces/directions not controlled by planes of weak bonding",
+       "pts": 1
+      },
+      {
+       "text": "Cleavage: breaking along smooth, flat planes determined by planes of weak bonds in the structure",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Fracture is how a mineral breaks in directions not related to bonding strength, giving irregular or curved surfaces. Cleavage is the tendency to break along smooth, flat planes where the bonds are weakest."
+    },
+    {
+     "id": "s4q1bi",
+     "num": "4.1bi",
+     "type": "mc",
+     "prompt": "Rate the cleavage of Mica.",
+     "points": 1,
+     "topic": "a",
+     "answerSource": "key",
+     "explanation": "Mica has perfect basal cleavage in one direction.",
+     "choices": [
+      "Poor",
+      "Fair",
+      "Good/perfect",
+      "No cleavage"
+     ],
+     "answer": 2
+    },
+    {
+     "id": "s4q1bii",
+     "num": "4.1bii",
+     "type": "mc",
+     "prompt": "Rate the cleavage of Talc.",
+     "points": 1,
+     "topic": "a",
+     "answerSource": "key",
+     "explanation": "Talc has perfect basal cleavage in one direction.",
+     "choices": [
+      "Poor",
+      "Fair",
+      "Good/perfect",
+      "No cleavage"
+     ],
+     "answer": 2
+    },
+    {
+     "id": "s4q1biii",
+     "num": "4.1biii",
+     "type": "mc",
+     "prompt": "Rate the cleavage of Diamond.",
+     "points": 1,
+     "topic": "a",
+     "answerSource": "key",
+     "explanation": "Diamond has perfect octahedral cleavage in four directions (used to cleave gems).",
+     "choices": [
+      "Poor",
+      "Fair",
+      "Good/perfect",
+      "No cleavage"
+     ],
+     "answer": 2
+    },
+    {
+     "id": "s4q1biv",
+     "num": "4.1biv",
+     "type": "mc",
+     "prompt": "Rate the cleavage of Halite.",
+     "points": 1,
+     "topic": "a",
+     "answerSource": "key",
+     "explanation": "Halite has perfect cubic cleavage in three directions.",
+     "choices": [
+      "Poor",
+      "Fair",
+      "Good/perfect",
+      "No cleavage"
+     ],
+     "answer": 2
+    },
+    {
+     "id": "s4q1bv",
+     "num": "4.1bv",
+     "type": "mc",
+     "prompt": "Rate the cleavage of Quartz.",
+     "points": 1,
+     "topic": "a",
+     "answerSource": "key",
+     "explanation": "Quartz has no cleavage; it breaks with conchoidal fracture.",
+     "choices": [
+      "Poor",
+      "Fair",
+      "Good/perfect",
+      "No cleavage"
+     ],
+     "answer": 3
+    },
+    {
+     "id": "s4q1c",
+     "num": "4.1c",
+     "type": "free",
+     "prompt": "Which of the minerals in part B (mica, talc, diamond, halite, quartz) has no cleavage? In its atomic structure, what makes this mineral not able to form any cleavage planes?",
+     "points": 2,
+     "topic": "a",
+     "answerSource": "key",
+     "explanation": "Cleavage needs planes of weaker bonds; quartz's 3D framework has none.",
+     "rubric": [
+      {
+       "text": "Quartz",
+       "pts": 1
+      },
+      {
+       "text": "It has strong (Si-O) bonds in every direction, so there are no weakly bonded planes",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Quartz. Its framework of Si-O tetrahedra is strongly bonded equally in all directions, so there are no planes of weakness to cleave along."
+    },
+    {
+     "id": "s4q1d",
+     "num": "4.1d",
+     "type": "short",
+     "prompt": "When you break halite, you find perfect cubes. At what angle are the planes of weakness oriented?",
+     "points": 1,
+     "topic": "a",
+     "answerSource": "key",
+     "explanation": "Cubic cleavage means three cleavage planes at right angles (90°) to each other.",
+     "accept": [
+      "90 degrees",
+      "90",
+      "90°",
+      "right angles",
+      "right angle"
+     ]
+    },
+    {
+     "id": "s4q2a",
+     "num": "4.2a",
+     "type": "free",
+     "prompt": "Define luster and streak.",
+     "points": 2,
+     "topic": "a",
+     "answerSource": "key",
+     "explanation": "Both are basic identification properties; streak is often more consistent than the mineral's color.",
+     "rubric": [
+      {
+       "text": "Luster: how the surface of a mineral reflects light",
+       "pts": 1
+      },
+      {
+       "text": "Streak: the color of the mineral's powder when rubbed on a streak plate",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Luster is how a mineral's surface reflects light (metallic, vitreous, etc.). Streak is the color of its powder when scraped across an unglazed porcelain streak plate."
+    },
+    {
+     "id": "s4q2b",
+     "num": "4.2b",
+     "type": "free",
+     "prompt": "If I were to perform a streak test on a mineral with a hardness greater than 7, will it produce a streak? Why or why not?",
+     "points": 2,
+     "topic": "a",
+     "answerSource": "key",
+     "explanation": "A streak forms only if the mineral is softer than the porcelain plate.",
+     "rubric": [
+      {
+       "text": "No",
+       "pts": 1
+      },
+      {
+       "text": "Because it is harder than the streak plate (about 6.5-7), so it scratches the plate instead of leaving powder",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "No. The streak plate has a hardness of about 6.5-7, so a harder mineral scratches the plate instead of being powdered (any 'streak' is plate powder)."
+    },
+    {
+     "id": "s4q2c",
+     "num": "4.2c",
+     "type": "short",
+     "prompt": "Bob finds an unknown mineral and uses apatite to scratch the surface of the mineral and finds out that it scratches the surface of the mineral. He then uses feldspar to scratch the surface and finds that it does not scratch the surface of the mineral. The hardness of the unknown mineral is between ___ and ___.",
+     "points": 1,
+     "topic": "a",
+     "answerSource": "key",
+     "explanation": "Apatite is 5 and orthoclase feldspar is 6 on the Mohs scale, so the mineral lies between them: 5 and 6. (The wording is ambiguous: read it as the unknown mineral being harder than apatite but softer than feldspar.)",
+     "accept": [
+      "5 and 6",
+      "5-6",
+      "5 to 6",
+      "between 5 and 6"
+     ]
+    },
+    {
+     "id": "s4q3",
+     "num": "4.3",
+     "type": "free",
+     "prompt": "Specimens of orthoclase have perfect cleavage on {001} and good cleavage on {010}. Describe where these planes occur on an orthoclase crystal (a prism), labeling your axes and explaining how you matched faces to the Miller indices.",
+     "points": 3,
+     "topic": "b",
+     "answerSource": "key",
+     "explanation": "A Miller index of 0 means the plane is parallel to that axis, so {001} is the face perpendicular to c and {010} the face perpendicular to b (on the answer sheet this was drawn on a diagram; graded all or nothing per criterion).",
+     "rubric": [
+      {
+       "text": "Sets up axes a, b and c (centered at the back edge of the prism)",
+       "pts": 1
+      },
+      {
+       "text": "{001} is the top (basal) face of the prism: it cuts only the c axis",
+       "pts": 1
+      },
+      {
+       "text": "{010} is the side face (right face) of the prism: it cuts only the b axis",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "With the a axis toward the viewer, b to the right and c up (origin at the back edge of the prism): {001} cuts only c and is parallel to a and b, so it is the top face; {010} cuts only b and is parallel to a and c, so it is the right side face. The two cleavages meet at about 90°, giving orthoclase its name."
+    }
+   ]
+  },
+  {
+   "title": "Station 5 (17 points)",
+   "questions": [
+    {
+     "id": "s5q1A",
+     "num": "5.1A",
+     "type": "short",
+     "prompt": "Identify specimen A.",
+     "points": 1,
+     "topic": "a",
+     "answerSource": "key",
+     "explanation": "Glassy olive-green crystal: olivine (gem variety peridot).",
+     "figures": [
+      {
+       "page": 5,
+       "imgs": [
+        "p5i1"
+       ]
+      }
+     ],
+     "accept": [
+      "olivine",
+      "peridot"
+     ]
+    },
+    {
+     "id": "s5q1B",
+     "num": "5.1B",
+     "type": "short",
+     "prompt": "Identify specimen B.",
+     "points": 1,
+     "topic": "a",
+     "answerSource": "key",
+     "explanation": "Dark pistachio-green, striated prismatic crystals: epidote.",
+     "figures": [
+      {
+       "page": 5,
+       "imgs": [
+        "p5i2"
+       ]
+      }
+     ],
+     "accept": [
+      "epidote"
+     ]
+    },
+    {
+     "id": "s5q1C",
+     "num": "5.1C",
+     "type": "short",
+     "prompt": "Identify specimen C.",
+     "points": 1,
+     "topic": "a",
+     "answerSource": "key",
+     "explanation": "Blue, bladed crystals in white matrix: kyanite.",
+     "figures": [
+      {
+       "page": 5,
+       "imgs": [
+        "p5i3"
+       ]
+      }
+     ],
+     "accept": [
+      "kyanite"
+     ]
+    },
+    {
+     "id": "s5q1D",
+     "num": "5.1D",
+     "type": "short",
+     "prompt": "Identify specimen D.",
+     "points": 1,
+     "topic": "a",
+     "answerSource": "key",
+     "explanation": "Black, vertically striated, elongated prism: tourmaline (schorl).",
+     "figures": [
+      {
+       "page": 5,
+       "imgs": [
+        "p5i4"
+       ]
+      }
+     ],
+     "accept": [
+      "tourmaline",
+      "schorl",
+      "black tourmaline"
+     ]
+    },
+    {
+     "id": "s5q1E",
+     "num": "5.1E",
+     "type": "short",
+     "prompt": "Identify specimen E.",
+     "points": 1,
+     "topic": "a",
+     "answerSource": "key",
+     "explanation": "Pinkish, blocky feldspar crystal: orthoclase/microcline.",
+     "figures": [
+      {
+       "page": 5,
+       "imgs": [
+        "p5i5"
+       ]
+      }
+     ],
+     "accept": [
+      "orthoclase",
+      "microcline",
+      "potassium feldspar",
+      "K-feldspar"
+     ]
+    },
+    {
+     "id": "s5q1F",
+     "num": "5.1F",
+     "type": "short",
+     "prompt": "Identify specimen F.",
+     "points": 1,
+     "topic": "a",
+     "answerSource": "key",
+     "explanation": "Black, stubby prismatic crystals with ~56°/124° cleavage: hornblende.",
+     "figures": [
+      {
+       "page": 5,
+       "imgs": [
+        "p5i6"
+       ]
+      }
+     ],
+     "accept": [
+      "hornblende",
+      "amphibole"
+     ]
+    },
+    {
+     "id": "s5q2",
+     "num": "5.2",
+     "type": "short",
+     "prompt": "What is the general formula for these types of minerals (silicates)?",
+     "points": 1,
+     "topic": "b",
+     "answerSource": "key",
+     "explanation": "All silicates are built from the SiO₄⁴⁻ tetrahedron.",
+     "accept": [
+      "SiO4",
+      "SiO₄",
+      "SiO4 4-",
+      "SiO₄⁴⁻",
+      "silica tetrahedron"
+     ]
+    },
+    {
+     "id": "s5q3",
+     "num": "5.3",
+     "type": "free",
+     "prompt": "Depending on the type of mineral, this formula will be altered. Why does the formula change depending on the group (type of silicate)?",
+     "points": 1,
+     "topic": "b",
+     "answerSource": "key",
+     "explanation": "The more corners each tetrahedron shares, the fewer oxygens per silicon.",
+     "rubric": [
+      {
+       "text": "The tetrahedra polymerize/link by sharing oxygens to make larger structures (chains, sheets, rings, frameworks), changing the Si:O ratio",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Tetrahedra link together (polymerize) by sharing oxygen atoms to form chains, rings, sheets or frameworks, so the Si:O ratio of the repeating unit changes (SiO₄, Si₂O₆, Si₄O₁₁, Si₆O₁₈, SiO₂...)."
+    },
+    {
+     "id": "s5q4a",
+     "num": "5.4a",
+     "type": "free",
+     "prompt": "Specimen C (kyanite) is also known as a polymorph. What does this mean?",
+     "points": 1,
+     "topic": "b",
+     "answerSource": "key",
+     "explanation": "Polymorphs share a formula but differ in atomic arrangement.",
+     "rubric": [
+      {
+       "text": "Same chemical formula but a different crystal structure (as andalusite and sillimanite)",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "A polymorph has the same chemical composition as another mineral but a different crystal structure: kyanite, andalusite and sillimanite are all Al₂SiO₅."
+    },
+    {
+     "id": "s5q4b",
+     "num": "5.4b",
+     "type": "free",
+     "prompt": "What environmental changes create Specimen C's (kyanite's) polymorphs?",
+     "points": 2,
+     "topic": "e",
+     "answerSource": "key",
+     "explanation": "The Al₂SiO₅ polymorphs are used as metamorphic pressure-temperature indicators.",
+     "rubric": [
+      {
+       "text": "Changes in temperature (heat)",
+       "pts": 1
+      },
+      {
+       "text": "Changes in pressure",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Changes in temperature and pressure: kyanite is stable at high pressure, andalusite at low pressure, and sillimanite at high temperature."
+    },
+    {
+     "id": "s5q5a",
+     "num": "5.5a",
+     "type": "multi",
+     "prompt": "Match Structure 1 (a single isolated tetrahedron) to the mineral(s) at this station that have it.",
+     "points": 1,
+     "topic": "b",
+     "answerSource": "key",
+     "explanation": "Olivine (A) and kyanite (C) are nesosilicates built of isolated tetrahedra.",
+     "figures": [
+      {
+       "page": 5,
+       "imgs": [
+        "p5i7",
+        "p5i8",
+        "p5i9"
+       ]
+      }
+     ],
+     "choices": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F"
+     ],
+     "answers": [
+      0,
+      2
+     ]
+    },
+    {
+     "id": "s5q5b",
+     "num": "5.5b",
+     "type": "mc",
+     "prompt": "Match Structure 2 (a double chain) to the mineral at this station that has it.",
+     "points": 1,
+     "topic": "b",
+     "answerSource": "key",
+     "explanation": "Hornblende (F) is an amphibole, a double-chain silicate.",
+     "figures": [
+      {
+       "page": 5,
+       "imgs": [
+        "p5i7",
+        "p5i8",
+        "p5i9"
+       ]
+      }
+     ],
+     "choices": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F"
+     ],
+     "answer": 5
+    },
+    {
+     "id": "s5q5c",
+     "num": "5.5c",
+     "type": "mc",
+     "prompt": "Match Structure 3 (a six-membered ring) to the mineral at this station that has it.",
+     "points": 1,
+     "topic": "b",
+     "answerSource": "key",
+     "explanation": "Tourmaline (D) is a ring silicate (cyclosilicate) with six-membered rings.",
+     "figures": [
+      {
+       "page": 5,
+       "imgs": [
+        "p5i7",
+        "p5i8",
+        "p5i9"
+       ]
+      }
+     ],
+     "choices": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F"
+     ],
+     "answer": 3
+    },
+    {
+     "id": "s5q6",
+     "num": "5.6",
+     "type": "short",
+     "prompt": "Specimen A (olivine) makes up what rock that makes up the majority of Earth's upper mantle?",
+     "points": 1,
+     "topic": "c",
+     "answerSource": "key",
+     "explanation": "The upper mantle is mostly peridotite, an olivine-rich ultramafic rock.",
+     "accept": [
+      "peridotite"
+     ]
+    },
+    {
+     "id": "s5q7",
+     "num": "5.7",
+     "type": "short",
+     "prompt": "Specimen E (orthoclase) is often found in what types of igneous rocks?",
+     "points": 1,
+     "topic": "c",
+     "answerSource": "key",
+     "explanation": "K-feldspar is a major mineral of felsic rocks such as granite and rhyolite.",
+     "accept": [
+      "felsic",
+      "felsic rocks",
+      "granitic"
+     ]
+    },
+    {
+     "id": "s5q8",
+     "num": "5.8",
+     "type": "short",
+     "prompt": "In comparison, specimen F (hornblende) can be found in what types of igneous rocks?",
+     "points": 1,
+     "topic": "c",
+     "answerSource": "key",
+     "explanation": "Hornblende is a dark ferromagnesian mineral of mafic (and intermediate) igneous rocks.",
+     "accept": [
+      "mafic",
+      "mafic rocks",
+      "intermediate",
+      "intermediate to mafic"
+     ]
+    }
+   ],
+   "context": "Specimens A-F are shown in the photos."
+  },
+  {
+   "title": "Station 6 (12 points)",
+   "questions": [
+    {
+     "id": "s6q1A",
+     "num": "6.1A",
+     "type": "short",
+     "prompt": "Identify specimen A.",
+     "points": 1,
+     "topic": "a",
+     "answerSource": "key",
+     "explanation": "Dark, shiny, hexagonal sheets: biotite.",
+     "figures": [
+      {
+       "page": 6,
+       "imgs": [
+        "p6i1"
+       ]
+      }
+     ],
+     "accept": [
+      "biotite",
+      "biotite mica"
+     ]
+    },
+    {
+     "id": "s6q1B",
+     "num": "6.1B",
+     "type": "short",
+     "prompt": "Identify specimen B.",
+     "points": 1,
+     "topic": "a",
+     "answerSource": "key",
+     "explanation": "Pale, silvery, flaky booklets: muscovite.",
+     "figures": [
+      {
+       "page": 6,
+       "imgs": [
+        "p6i2"
+       ]
+      }
+     ],
+     "accept": [
+      "muscovite",
+      "muscovite mica"
+     ]
+    },
+    {
+     "id": "s6q1C",
+     "num": "6.1C",
+     "type": "short",
+     "prompt": "Identify specimen C.",
+     "points": 1,
+     "topic": "a",
+     "answerSource": "key",
+     "explanation": "Black, blocky prismatic crystal: augite.",
+     "figures": [
+      {
+       "page": 6,
+       "imgs": [
+        "p6i3"
+       ]
+      }
+     ],
+     "accept": [
+      "augite",
+      "pyroxene"
+     ]
+    },
+    {
+     "id": "s6q2",
+     "num": "6.2",
+     "type": "multi",
+     "prompt": "Which of the specimens can be found in igneous rocks?",
+     "points": 1,
+     "topic": "c",
+     "answerSource": "key",
+     "explanation": "Biotite, muscovite (granites, pegmatites) and augite (basalt, gabbro) all occur in igneous rocks.",
+     "choices": [
+      "A",
+      "B",
+      "C"
+     ],
+     "answers": [
+      0,
+      1,
+      2
+     ]
+    },
+    {
+     "id": "s6q3",
+     "num": "6.3",
+     "type": "mc",
+     "prompt": "Which of these specimens is used for K-Ar dating?",
+     "points": 1,
+     "topic": "f",
+     "answerSource": "key",
+     "explanation": "Potassium-bearing biotite (A) is commonly dated by K-Ar (muscovite can be too, but the key gives biotite).",
+     "choices": [
+      "A",
+      "B",
+      "C"
+     ],
+     "answer": 0
+    },
+    {
+     "id": "s6q4",
+     "num": "6.4",
+     "type": "mc",
+     "prompt": "Which of these specimens was used as a cheaper alternative to glass during the 16th century?",
+     "points": 1,
+     "topic": "f",
+     "answerSource": "key",
+     "explanation": "Clear sheets of muscovite ('Muscovy glass') were used as window panes.",
+     "choices": [
+      "A",
+      "B",
+      "C"
+     ],
+     "answer": 1
+    },
+    {
+     "id": "s6q5",
+     "num": "6.5",
+     "type": "free",
+     "prompt": "Specimen C has weak pleochroism. What does this mean?",
+     "points": 1,
+     "topic": "a",
+     "answerSource": "key",
+     "explanation": "Anisotropic crystals absorb light differently in different directions.",
+     "rubric": [
+      {
+       "text": "The crystal shows different colors when viewed from different directions/angles (weakly, in this case)",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Pleochroism means the mineral appears as different colors when viewed (or when light passes) along different crystal directions; weak pleochroism means the color change is slight."
+    },
+    {
+     "id": "s6q6a",
+     "num": "6.6a",
+     "type": "mc",
+     "prompt": "Which of the specimens at this station most likely has the structure shown (a dioctahedral T-O-T sheet silicate with interlayer cations)?",
+     "points": 1,
+     "topic": "b",
+     "answerSource": "corrected",
+     "explanation": "Corrected: the key says A (biotite), but biotite is a trioctahedral mica (Mg/Fe fill all three octahedral sites). Muscovite (B), with Al³⁺ filling two of three octahedral sites, is the classic dioctahedral mica.",
+     "figures": [
+      {
+       "page": 6,
+       "imgs": [
+        "p6i4"
+       ]
+      }
+     ],
+     "choices": [
+      "A",
+      "B",
+      "C"
+     ],
+     "answer": 1
+    },
+    {
+     "id": "s6q6b",
+     "num": "6.6b",
+     "type": "free",
+     "prompt": "This structure is referred to as dioctahedral. Define what dioctahedral means.",
+     "points": 2,
+     "topic": "b",
+     "answerSource": "key",
+     "explanation": "Trivalent ions balance charge with two-thirds occupancy; divalent ions (Mg²⁺, Fe²⁺) fill all three (trioctahedral).",
+     "figures": [
+      {
+       "page": 6,
+       "imgs": [
+        "p6i4"
+       ]
+      }
+     ],
+     "rubric": [
+      {
+       "text": "Refers to the octahedral sites (in the O sheet)",
+       "pts": 1
+      },
+      {
+       "text": "Two of every three octahedral sites are filled",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "In the octahedral sheet, only two of every three octahedral sites are occupied (by trivalent cations such as Al³⁺); the third is vacant."
+    },
+    {
+     "id": "s6q6c",
+     "num": "6.6c",
+     "type": "free",
+     "prompt": "Which two sites make this mineral dioctahedral?",
+     "points": 2,
+     "topic": "b",
+     "answerSource": "key",
+     "explanation": "The octahedral Al³⁺ layer is sandwiched between two Si₂O₅ tetrahedral sheets (T-O-T).",
+     "figures": [
+      {
+       "page": 6,
+       "imgs": [
+        "p6i4"
+       ]
+      }
+     ],
+     "rubric": [
+      {
+       "text": "Al³⁺ (in the octahedral sites)",
+       "pts": 1
+      },
+      {
+       "text": "The Si₂O₅ (tetrahedral sheet) structures that the octahedral layer bonds to",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Al³⁺ ions fill two of the octahedral sites between the Si₂O₅ tetrahedral sheets (key: Al³⁺ and the Si₂O₅ structures)."
+    }
+   ],
+   "context": "Specimens A-C are shown in the photos."
+  },
+  {
+   "title": "Station 7 (15 points)",
+   "questions": [
+    {
+     "id": "s7q1A",
+     "num": "7.1A",
+     "type": "short",
+     "prompt": "Identify specimen A.",
+     "points": 1,
+     "topic": "d",
+     "answerSource": "key",
+     "explanation": "Gray, fine-grained, layered rock: shale.",
+     "figures": [
+      {
+       "page": 7,
+       "imgs": [
+        "p7i1"
+       ]
+      }
+     ],
+     "accept": [
+      "shale"
+     ]
+    },
+    {
+     "id": "s7q1B",
+     "num": "7.1B",
+     "type": "short",
+     "prompt": "Identify specimen B.",
+     "points": 1,
+     "topic": "d",
+     "answerSource": "key",
+     "explanation": "Tan rock with rounded reddish-brown pisoliths: bauxite.",
+     "figures": [
+      {
+       "page": 7,
+       "imgs": [
+        "p7i2"
+       ]
+      }
+     ],
+     "accept": [
+      "bauxite"
+     ]
+    },
+    {
+     "id": "s7q1C",
+     "num": "7.1C",
+     "type": "short",
+     "prompt": "Identify specimen C.",
+     "points": 1,
+     "topic": "d",
+     "answerSource": "key",
+     "explanation": "Large angular fragments in a finer matrix: breccia.",
+     "figures": [
+      {
+       "page": 7,
+       "imgs": [
+        "p7i3"
+       ]
+      }
+     ],
+     "accept": [
+      "breccia"
+     ]
+    },
+    {
+     "id": "s7q1D",
+     "num": "7.1D",
+     "type": "short",
+     "prompt": "Identify specimen D.",
+     "points": 1,
+     "topic": "d",
+     "answerSource": "key",
+     "explanation": "Soft, white-cream, fine-grained limestone: chalk.",
+     "figures": [
+      {
+       "page": 7,
+       "imgs": [
+        "p7i4"
+       ]
+      }
+     ],
+     "accept": [
+      "chalk"
+     ]
+    },
+    {
+     "id": "s7q2",
+     "num": "7.2",
+     "type": "free",
+     "prompt": "What is the difference between a conglomerate and Specimen C (breccia)?",
+     "points": 2,
+     "topic": "d",
+     "answerSource": "key",
+     "explanation": "Rounding increases with transport distance.",
+     "rubric": [
+      {
+       "text": "Conglomerate clasts are rounded",
+       "pts": 1
+      },
+      {
+       "text": "Breccia clasts are angular",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Both are coarse clastic rocks, but conglomerate has rounded clasts (transported far) while breccia has angular clasts (transported little)."
+    },
+    {
+     "id": "s7q3",
+     "num": "7.3",
+     "type": "multi",
+     "prompt": "Select all of the following environments where a conglomerate can form:",
+     "points": 3,
+     "topic": "d",
+     "answerSource": "key",
+     "explanation": "The key accepts river delta, dry plain and beach (1 point each). Wind (aeolian) can't move gravel. (Glacial outwash also deposits gravel, but the key leaves it out.)",
+     "choices": [
+      "River delta",
+      "Aeolian environment",
+      "Outwash plain",
+      "Dry plain",
+      "Beach"
+     ],
+     "answers": [
+      0,
+      3,
+      4
+     ]
+    },
+    {
+     "id": "s7q4",
+     "num": "7.4",
+     "type": "multi",
+     "prompt": "Which of the specimens will most likely contain fossils?",
+     "points": 1,
+     "topic": "d",
+     "answerSource": "key",
+     "explanation": "Shale (A) preserves fossils in fine mud, and chalk (D) is made of microfossils (coccoliths).",
+     "choices": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "answers": [
+      0,
+      3
+     ]
+    },
+    {
+     "id": "s7q5",
+     "num": "7.5",
+     "type": "mc",
+     "prompt": "Which of the specimens at this station would most likely have the structure shown (cross-bedding)?",
+     "points": 1,
+     "topic": "d",
+     "answerSource": "key",
+     "explanation": "The key gives shale (A); the next question notes these specimens usually lack cross-bedding unless the environment changes.",
+     "figures": [
+      {
+       "page": 7,
+       "imgs": [
+        "p7i5"
+       ]
+      }
+     ],
+     "choices": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "answer": 0
+    },
+    {
+     "id": "s7q6",
+     "num": "7.6",
+     "type": "free",
+     "prompt": "Usually, these specimens will not have the structure shown in question 5 (cross-bedding). List one environmental change that will allow this structure to form.",
+     "points": 2,
+     "topic": "d",
+     "answerSource": "key",
+     "explanation": "Cross-bedding forms from migrating bedforms, which need flowing water or wind.",
+     "rubric": [
+      {
+       "text": "A change in depositional environment to fluvial, tidal flat/delta, or stormy conditions (hummocky cross-stratification)",
+       "pts": 1
+      },
+      {
+       "text": "Explanation: it provides enough current/wave energy to form cross-bedding",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "A change to a fluvial (river) or tidal-flat/delta environment, or storms, would supply moving currents with enough energy to build migrating ripples and dunes, which create cross-bedding."
+    },
+    {
+     "id": "s7q7",
+     "num": "7.7",
+     "type": "mc",
+     "prompt": "Which of the specimens is the primary source of gallium?",
+     "points": 1,
+     "topic": "f",
+     "answerSource": "key",
+     "explanation": "Gallium is recovered mainly as a by-product of processing bauxite (B) into alumina.",
+     "choices": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "answer": 1
+    },
+    {
+     "id": "s7q8",
+     "num": "7.8",
+     "type": "mc",
+     "prompt": "Which of the following environments can specimen D (chalk) be found in?",
+     "points": 1,
+     "topic": "d",
+     "answerSource": "key",
+     "explanation": "Chalk forms from coccoliths accumulating on the sea floor, such as on continental shelves.",
+     "choices": [
+      "Desert",
+      "Continental shelf",
+      "Swamp",
+      "Beach"
+     ],
+     "answer": 1
+    }
+   ],
+   "context": "Specimens A-D are shown in the photos."
+  },
+  {
+   "title": "Station 8 (14 points)",
+   "questions": [
+    {
+     "id": "s8q1A",
+     "num": "8.1A",
+     "type": "short",
+     "prompt": "Identify specimen A.",
+     "points": 1,
+     "topic": "e",
+     "answerSource": "key",
+     "explanation": "Shiny, sparkly foliated rock with visible mica: mica schist.",
+     "figures": [
+      {
+       "page": 8,
+       "imgs": [
+        "p8i1"
+       ]
+      }
+     ],
+     "accept": [
+      "mica schist",
+      "schist"
+     ]
+    },
+    {
+     "id": "s8q1B",
+     "num": "8.1B",
+     "type": "short",
+     "prompt": "Identify specimen B.",
+     "points": 1,
+     "topic": "e",
+     "answerSource": "key",
+     "explanation": "Dark, dull, fine-grained rock with flat cleavage: slate.",
+     "figures": [
+      {
+       "page": 8,
+       "imgs": [
+        "p8i2"
+       ]
+      }
+     ],
+     "accept": [
+      "slate"
+     ]
+    },
+    {
+     "id": "s8q1C",
+     "num": "8.1C",
+     "type": "short",
+     "prompt": "Identify specimen C.",
+     "points": 1,
+     "topic": "e",
+     "answerSource": "key",
+     "explanation": "Banded light and dark layers (gneissic banding): gneiss.",
+     "figures": [
+      {
+       "page": 8,
+       "imgs": [
+        "p8i3"
+       ]
+      }
+     ],
+     "accept": [
+      "gneiss"
+     ]
+    },
+    {
+     "id": "s8q2",
+     "num": "8.2",
+     "type": "mc",
+     "prompt": "Rank these specimens from the most foliated to the least foliated.",
+     "points": 1,
+     "topic": "e",
+     "answerSource": "key",
+     "explanation": "Gneiss (C, coarse banding) > mica schist (A, schistosity) > slate (B, fine slaty cleavage): foliation becomes more pronounced with grade.",
+     "choices": [
+      "C > A > B",
+      "A > C > B",
+      "B > A > C",
+      "C > B > A"
+     ],
+     "answer": 0
+    },
+    {
+     "id": "s8q3",
+     "num": "8.3",
+     "type": "multi",
+     "prompt": "Select all of the following conditions in which foliation is possible:",
+     "points": 2,
+     "topic": "e",
+     "answerSource": "key",
+     "explanation": "Foliation needs directed pressure, so it forms under high pressure at either high or low temperature; low-pressure contact metamorphism gives non-foliated rocks.",
+     "choices": [
+      "High heat, high pressure",
+      "Low heat, low pressure",
+      "Low heat, high pressure",
+      "High heat, low pressure"
+     ],
+     "answers": [
+      0,
+      2
+     ]
+    },
+    {
+     "id": "s8q4",
+     "num": "8.4",
+     "type": "multi",
+     "prompt": "Which of the following minerals could you expect in Specimen A (mica schist)?",
+     "points": 1,
+     "topic": "e",
+     "answerSource": "key",
+     "explanation": "Mica schists contain muscovite and biotite and, at higher grade, kyanite (key: A, B and C, all or nothing).",
+     "choices": [
+      "Kyanite",
+      "Muscovite",
+      "Biotite",
+      "Hornblende"
+     ],
+     "answers": [
+      0,
+      1,
+      2
+     ]
+    },
+    {
+     "id": "s8q5",
+     "num": "8.5",
+     "type": "short",
+     "prompt": "What is the parent rock of Specimen B (slate)?",
+     "points": 1,
+     "topic": "e",
+     "answerSource": "key",
+     "explanation": "Slate forms by low-grade metamorphism of shale (mudstone).",
+     "accept": [
+      "shale",
+      "mudstone"
+     ]
+    },
+    {
+     "id": "s8q6a",
+     "num": "8.6a",
+     "type": "short",
+     "prompt": "What is the name of this kind of diagram?",
+     "points": 1,
+     "topic": "e",
+     "answerSource": "key",
+     "explanation": "It plots pressure against temperature, showing metamorphic facies: a P-T (facies) diagram.",
+     "figures": [
+      {
+       "page": 8,
+       "imgs": [
+        "p8i4"
+       ]
+      }
+     ],
+     "accept": [
+      "P-T diagram",
+      "pressure-temperature diagram",
+      "PT diagram",
+      "metamorphic facies diagram",
+      "facies diagram"
+     ]
+    },
+    {
+     "id": "s8q6b",
+     "num": "8.6b",
+     "type": "short",
+     "prompt": "Name the rock that will form at low pressure and high temperature.",
+     "points": 1,
+     "topic": "e",
+     "answerSource": "key",
+     "explanation": "The lower-right corner of the diagram (high T, very low P) is the sanidinite facies.",
+     "figures": [
+      {
+       "page": 8,
+       "imgs": [
+        "p8i4"
+       ]
+      }
+     ],
+     "accept": [
+      "sanidinite",
+      "sanidinite facies"
+     ]
+    },
+    {
+     "id": "s8q6c",
+     "num": "8.6c",
+     "type": "free",
+     "prompt": "Describe the region on the diagram where Barrovian metamorphism will occur.",
+     "points": 2,
+     "topic": "e",
+     "answerSource": "key",
+     "explanation": "Barrovian zones (chlorite, biotite, garnet, staurolite, kyanite, sillimanite) record moderate pressure and rising temperature (graded on a drawn diagram in the original).",
+     "figures": [
+      {
+       "page": 8,
+       "imgs": [
+        "p8i4"
+       ]
+      }
+     ],
+     "rubric": [
+      {
+       "text": "A path/region running from low P-T up through greenschist into amphibolite (moderate pressure with increasing temperature), with arrows showing increasing grade",
+       "pts": 2
+      }
+     ],
+     "modelAnswer": "Barrovian (regional, medium-pressure) metamorphism follows a moderate P/T path from the zeolite/greenschist area through greenschist into amphibolite (and toward granulite), i.e., the middle band of the diagram."
+    },
+    {
+     "id": "s8q6d",
+     "num": "8.6d",
+     "type": "free",
+     "prompt": "Describe the region on the diagram in which rocks found at subduction zones form.",
+     "points": 2,
+     "topic": "e",
+     "answerSource": "key",
+     "explanation": "Cold oceanic slabs sink quickly, so pressure rises much faster than temperature, producing blueschist and eclogite.",
+     "figures": [
+      {
+       "page": 8,
+       "imgs": [
+        "p8i4"
+       ]
+      }
+     ],
+     "rubric": [
+      {
+       "text": "A high-pressure, low-temperature path from zeolite/prehnite-pumpellyite up through blueschist toward eclogite, with arrows",
+       "pts": 2
+      }
+     ],
+     "modelAnswer": "Subduction zones follow a high-pressure, low-temperature path along the upper-left side of the diagram: through prehnite-pumpellyite and blueschist up to eclogite."
+    }
+   ],
+   "context": "Specimens A-C are shown in the photos."
+  },
+  {
+   "title": "Station 9 (13 points)",
+   "questions": [
+    {
+     "id": "s9q1A",
+     "num": "9.1A",
+     "type": "short",
+     "prompt": "Identify specimen A.",
+     "points": 1,
+     "topic": "c",
+     "answerSource": "key",
+     "explanation": "Coarse pink feldspar, gray quartz and black minerals: granite.",
+     "figures": [
+      {
+       "page": 9,
+       "imgs": [
+        "p9i1"
+       ]
+      }
+     ],
+     "accept": [
+      "granite"
+     ]
+    },
+    {
+     "id": "s9q1B",
+     "num": "9.1B",
+     "type": "short",
+     "prompt": "Identify specimen B.",
+     "points": 1,
+     "topic": "c",
+     "answerSource": "key",
+     "explanation": "Fine-grained reddish-gray groundmass with white feldspar phenocrysts: andesite.",
+     "figures": [
+      {
+       "page": 9,
+       "imgs": [
+        "p9i2"
+       ]
+      }
+     ],
+     "accept": [
+      "andesite",
+      "andesite porphyry"
+     ]
+    },
+    {
+     "id": "s9q1C",
+     "num": "9.1C",
+     "type": "short",
+     "prompt": "Identify specimen C.",
+     "points": 1,
+     "topic": "c",
+     "answerSource": "key",
+     "explanation": "Dark gray, fine-grained rock: basalt.",
+     "figures": [
+      {
+       "page": 9,
+       "imgs": [
+        "p9i3"
+       ]
+      }
+     ],
+     "accept": [
+      "basalt"
+     ]
+    },
+    {
+     "id": "s9q1D",
+     "num": "9.1D",
+     "type": "short",
+     "prompt": "Identify specimen D.",
+     "points": 1,
+     "topic": "c",
+     "answerSource": "key",
+     "explanation": "Coarse dark and light crystals: gabbro (per the key).",
+     "figures": [
+      {
+       "page": 9,
+       "imgs": [
+        "p9i4"
+       ]
+      }
+     ],
+     "accept": [
+      "gabbro"
+     ]
+    },
+    {
+     "id": "s9q2A",
+     "num": "9.2A",
+     "type": "mc",
+     "prompt": "Classify specimen A as intrusive or extrusive.",
+     "points": 0.5,
+     "topic": "c",
+     "answerSource": "key",
+     "explanation": "Specimen A (granite) is coarse-grained, so it cooled slowly underground (intrusive).",
+     "figures": [
+      {
+       "page": 9,
+       "imgs": [
+        "p9i1"
+       ]
+      }
+     ],
+     "choices": [
+      "Intrusive",
+      "Extrusive"
+     ],
+     "answer": 0
+    },
+    {
+     "id": "s9q2B",
+     "num": "9.2B",
+     "type": "mc",
+     "prompt": "Classify specimen B as intrusive or extrusive.",
+     "points": 0.5,
+     "topic": "c",
+     "answerSource": "key",
+     "explanation": "Specimen B (andesite) is fine-grained, so it cooled quickly at the surface (extrusive).",
+     "figures": [
+      {
+       "page": 9,
+       "imgs": [
+        "p9i2"
+       ]
+      }
+     ],
+     "choices": [
+      "Intrusive",
+      "Extrusive"
+     ],
+     "answer": 1
+    },
+    {
+     "id": "s9q2C",
+     "num": "9.2C",
+     "type": "mc",
+     "prompt": "Classify specimen C as intrusive or extrusive.",
+     "points": 0.5,
+     "topic": "c",
+     "answerSource": "key",
+     "explanation": "Specimen C (basalt) is fine-grained, so it cooled quickly at the surface (extrusive).",
+     "figures": [
+      {
+       "page": 9,
+       "imgs": [
+        "p9i3"
+       ]
+      }
+     ],
+     "choices": [
+      "Intrusive",
+      "Extrusive"
+     ],
+     "answer": 1
+    },
+    {
+     "id": "s9q2D",
+     "num": "9.2D",
+     "type": "mc",
+     "prompt": "Classify specimen D as intrusive or extrusive.",
+     "points": 0.5,
+     "topic": "c",
+     "answerSource": "key",
+     "explanation": "Specimen D (gabbro) is coarse-grained, so it cooled slowly underground (intrusive).",
+     "figures": [
+      {
+       "page": 9,
+       "imgs": [
+        "p9i4"
+       ]
+      }
+     ],
+     "choices": [
+      "Intrusive",
+      "Extrusive"
+     ],
+     "answer": 0
+    },
+    {
+     "id": "s9q3",
+     "num": "9.3",
+     "type": "short",
+     "prompt": "When Specimen A (granite) is pink colored, it indicates the presence of what mineral?",
+     "points": 1,
+     "topic": "a",
+     "answerSource": "key",
+     "explanation": "Pink potassium feldspar (orthoclase or microcline) colors pink granite (the key gave half credit for just 'K-feldspar').",
+     "accept": [
+      "orthoclase",
+      "microcline",
+      "potassium feldspar",
+      "K-feldspar"
+     ]
+    },
+    {
+     "id": "s9q4",
+     "num": "9.4",
+     "type": "mc",
+     "prompt": "Which of these specimens makes up the majority of continental crust?",
+     "points": 1,
+     "topic": "c",
+     "answerSource": "key",
+     "explanation": "Continental crust is largely granitic (A).",
+     "choices": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "answer": 0
+    },
+    {
+     "id": "s9q5",
+     "num": "9.5",
+     "type": "free",
+     "prompt": "In what case would we use the TAS (total alkali-silica) system instead of QAPF?",
+     "points": 2,
+     "topic": "c",
+     "answerSource": "corrected",
+     "explanation": "Corrected wording: the key says 'phaneritic', but QAPF works for phaneritic rocks; TAS is for aphanitic/volcanic rocks (and glassy ones like obsidian) whose mineral modes can't be determined.",
+     "rubric": [
+      {
+       "text": "For volcanic/aphanitic (fine-grained or glassy) rocks whose mineral compositions can't be determined, so chemical analysis is used instead",
+       "pts": 2
+      }
+     ],
+     "modelAnswer": "TAS is used for volcanic (aphanitic or glassy) rocks whose minerals are too small to identify and count, so they are classified by chemistry (Na₂O + K₂O vs. SiO₂) instead of mineral proportions."
+    },
+    {
+     "id": "s9q6a",
+     "num": "9.6a",
+     "type": "short",
+     "prompt": "Given the feldspar ternary diagram, what is the name of this gap (the region of white space)?",
+     "points": 1,
+     "topic": "b",
+     "answerSource": "key",
+     "explanation": "The white area, where no single homogeneous feldspar is stable, is the miscibility gap.",
+     "figures": [
+      {
+       "page": 9,
+       "imgs": [
+        "p9i5"
+       ]
+      }
+     ],
+     "accept": [
+      "miscibility gap",
+      "immiscible region",
+      "immiscibility gap",
+      "solvus"
+     ]
+    },
+    {
+     "id": "s9q6b",
+     "num": "9.6b",
+     "type": "free",
+     "prompt": "Propose a reason why this gap might exist. (Hint: it has something to do with stability.)",
+     "points": 2,
+     "topic": "b",
+     "answerSource": "key",
+     "explanation": "Ions that are too different can't substitute freely, so the solid solution is incomplete.",
+     "figures": [
+      {
+       "page": 9,
+       "imgs": [
+        "p9i5"
+       ]
+      }
+     ],
+     "rubric": [
+      {
+       "text": "Under certain conditions (temperature/pressure)",
+       "pts": 1
+      },
+      {
+       "text": "No single feldspar of that composition is stable, so it unmixes into separate phases",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Under these temperature and pressure conditions, no single feldspar with an intermediate K-Ca composition is stable (K⁺ and Ca²⁺ differ too much in size and charge), so such compositions separate into two feldspars instead."
+    }
+   ],
+   "context": "Specimens A-D are shown in the photos."
+  },
+  {
+   "title": "Station 10 (13 points)",
+   "questions": [
+    {
+     "id": "s10q1A",
+     "num": "10.1A",
+     "type": "short",
+     "prompt": "Identify specimen A.",
+     "points": 1,
+     "topic": "a",
+     "answerSource": "key",
+     "explanation": "Blocky, white-cream feldspar crystals: albite.",
+     "figures": [
+      {
+       "page": 10,
+       "imgs": [
+        "p10i1"
+       ]
+      }
+     ],
+     "accept": [
+      "albite"
+     ]
+    },
+    {
+     "id": "s10q1B",
+     "num": "10.1B",
+     "type": "short",
+     "prompt": "Identify specimen B.",
+     "points": 1,
+     "topic": "a",
+     "answerSource": "key",
+     "explanation": "Brown-black crystals crossing in a penetration twin: staurolite.",
+     "figures": [
+      {
+       "page": 10,
+       "imgs": [
+        "p10i2"
+       ]
+      }
+     ],
+     "accept": [
+      "staurolite"
+     ]
+    },
+    {
+     "id": "s10q1C",
+     "num": "10.1C",
+     "type": "short",
+     "prompt": "Identify specimen C.",
+     "points": 1,
+     "topic": "a",
+     "answerSource": "key",
+     "explanation": "Clear, pointed scalenohedral crystals: calcite.",
+     "figures": [
+      {
+       "page": 10,
+       "imgs": [
+        "p10i3"
+       ]
+      }
+     ],
+     "accept": [
+      "calcite"
+     ]
+    },
+    {
+     "id": "s10q2",
+     "num": "10.2",
+     "type": "multi",
+     "prompt": "Which of the specimens at this station go through the process of twinning?",
+     "points": 1,
+     "topic": "a",
+     "answerSource": "key",
+     "explanation": "Albite, staurolite and calcite all commonly form twins.",
+     "figures": [
+      {
+       "page": 10,
+       "imgs": [
+        "p10i1",
+        "p10i2",
+        "p10i3"
+       ]
+      }
+     ],
+     "choices": [
+      "A",
+      "B",
+      "C"
+     ],
+     "answers": [
+      0,
+      1,
+      2
+     ]
+    },
+    {
+     "id": "s10q3",
+     "num": "10.3",
+     "type": "mc",
+     "prompt": "Which of these specimens is most likely to form simple contact twins?",
+     "points": 1,
+     "topic": "a",
+     "answerSource": "corrected",
+     "explanation": "Corrected: the key says A (albite), but albite is the classic example of polysynthetic twinning. Calcite (C) commonly forms simple contact twins (e.g., 'butterfly' twins); staurolite forms penetration twins.",
+     "figures": [
+      {
+       "page": 10,
+       "imgs": [
+        "p10i1",
+        "p10i2",
+        "p10i3"
+       ]
+      }
+     ],
+     "choices": [
+      "A",
+      "B",
+      "C"
+     ],
+     "answer": 2
+    },
+    {
+     "id": "s10q4",
+     "num": "10.4",
+     "type": "mc",
+     "prompt": "Which of these specimens is most likely to form complex contact twins referred to as polysynthetic twins?",
+     "points": 1,
+     "topic": "a",
+     "answerSource": "corrected",
+     "explanation": "Corrected: the key says C (calcite), but polysynthetic (albite-law) twinning is the textbook feature of plagioclase such as albite (A), seen as parallel striations. (Calcite can also show polysynthetic lamellae, so this one is debatable.)",
+     "figures": [
+      {
+       "page": 10,
+       "imgs": [
+        "p10i1",
+        "p10i2",
+        "p10i3"
+       ]
+      }
+     ],
+     "choices": [
+      "A",
+      "B",
+      "C"
+     ],
+     "answer": 0
+    },
+    {
+     "id": "s10q5a",
+     "num": "10.5a",
+     "type": "free",
+     "prompt": "Miller indices are a notation for how we describe lattice planes in minerals. How might this relate to twinning?",
+     "points": 1,
+     "topic": "a",
+     "answerSource": "key",
+     "explanation": "Twin laws are stated with Miller indices, e.g., calcite twins on {01-12}.",
+     "rubric": [
+      {
+       "text": "Miller indices describe the twin direction [hkl] or twin plane {hkl}, i.e., the lattice plane/direction across which the twin is related",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Twins are related by a symmetry operation across a specific lattice plane or around a direction; Miller indices name that twin plane {hkl} or twin axis [hkl]."
+    },
+    {
+     "id": "s10q5b",
+     "num": "10.5b",
+     "type": "free",
+     "prompt": "Working in 2D (no z axis), describe the vector you would draw from the origin {000} for each index: i) [100], ii) [210], iii) [1-10] (that is, 1, -1, 0).",
+     "points": 3,
+     "topic": "b",
+     "answerSource": "key",
+     "explanation": "Direction indices [uvw] are simply the coordinates of a point the vector passes through; a bar over a number makes it negative.",
+     "rubric": [
+      {
+       "text": "[100]: one unit along the +x (a) axis",
+       "pts": 1
+      },
+      {
+       "text": "[210]: to the point x = 2, y = 1",
+       "pts": 1
+      },
+      {
+       "text": "[1-10]: to the point x = 1, y = -1 (down and to the right)",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "[100] points 1 unit along +x. [210] goes from the origin to (2, 1). [1-10] goes to (1, -1), since the bar means negative."
+    },
+    {
+     "id": "s10q5c",
+     "num": "10.5c",
+     "type": "free",
+     "prompt": "In 3D, Specimen B (staurolite) is known for its twins on the {031} plane and the {231} plane. Describe how you would draw the {031} plane on a set of a, b, c axes (hint: something must be done with the numbers first).",
+     "points": 3,
+     "topic": "b",
+     "answerSource": "key",
+     "explanation": "Miller indices are reciprocals of intercepts; a 0 index means the plane is parallel to that axis.",
+     "rubric": [
+      {
+       "text": "Take reciprocals of the indices: intercepts at a = ∞, b = 1/3, c = 1",
+       "pts": 1
+      },
+      {
+       "text": "The plane never touches (is parallel to) the a axis",
+       "pts": 1
+      },
+      {
+       "text": "It intersects b at 1/3 and c at 1 (not parallel to c)",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Take the reciprocals of (0 3 1): 1/0 = ∞, 1/3, 1/1. So the plane is parallel to the a axis (never meets it), cuts the b axis at 1/3 of a unit, and cuts the c axis at 1 unit (the top of the unit cell). Any parallel plane is equivalent."
+    }
+   ],
+   "context": "Specimens A-C are shown in the photos."
+  },
+  {
+   "title": "Station 11 (12 points)",
+   "questions": [
+    {
+     "id": "s11q1",
+     "num": "11.1",
+     "type": "multi",
+     "prompt": "Select all of the following minerals that have the same crystal habit:",
+     "points": 1,
+     "topic": "a",
+     "answerSource": "key",
+     "explanation": "The key gives halite, pyrite and sphalerite (cubic-type habits); magnetite is typically octahedral and garnet dodecahedral. (Sphalerite more often forms tetrahedra, so this is debatable.)",
+     "choices": [
+      "Halite",
+      "Pyrite",
+      "Sphalerite",
+      "Magnetite",
+      "Garnet / Almandine"
+     ],
+     "answers": [
+      0,
+      1,
+      2
+     ]
+    },
+    {
+     "id": "s11q2",
+     "num": "11.2",
+     "type": "mc",
+     "prompt": "Which of the following environments would you NOT expect sandstone to form in?",
+     "points": 1,
+     "topic": "d",
+     "answerSource": "key",
+     "explanation": "Deep, quiet lake water deposits fine mud (shale), not sand.",
+     "choices": [
+      "Desert",
+      "Aeolian",
+      "Deltas",
+      "Deep Lake"
+     ],
+     "answer": 3
+    },
+    {
+     "id": "s11q3",
+     "num": "11.3",
+     "type": "mc",
+     "prompt": "Which of the following minerals is the primary ore of iron?",
+     "points": 1,
+     "topic": "f",
+     "answerSource": "key",
+     "explanation": "Hematite (Fe₂O₃) is the main iron ore.",
+     "choices": [
+      "Hematite",
+      "Corundum",
+      "Pyrite",
+      "Stibnite"
+     ],
+     "answer": 0
+    },
+    {
+     "id": "s11q4",
+     "num": "11.4",
+     "type": "mc",
+     "prompt": "Which of the following minerals has the nickname \"Peacock ore\"?",
+     "points": 1,
+     "topic": "a",
+     "answerSource": "key",
+     "explanation": "Bornite's iridescent purple-blue tarnish gives it the nickname peacock ore.",
+     "choices": [
+      "Willemite",
+      "Bornite",
+      "Copper",
+      "Labradorite"
+     ],
+     "answer": 1
+    },
+    {
+     "id": "s11q5",
+     "num": "11.5",
+     "type": "mc",
+     "prompt": "If I find a piece of chalcedony and notice that it has black and white banding, it is referred to as what name?",
+     "points": 1,
+     "topic": "a",
+     "answerSource": "key",
+     "explanation": "Black-and-white banded chalcedony is onyx.",
+     "choices": [
+      "Moss agate",
+      "Chalcedony",
+      "Onyx",
+      "Jasper"
+     ],
+     "answer": 2
+    },
+    {
+     "id": "s11q6",
+     "num": "11.6",
+     "type": "mc",
+     "prompt": "Which of the following minerals is NOT a nesosilicate?",
+     "points": 1,
+     "topic": "b",
+     "answerSource": "key",
+     "explanation": "Augite is a single-chain (pyroxene) inosilicate; garnets and topaz are nesosilicates.",
+     "choices": [
+      "Augite",
+      "Almandine",
+      "Grossular",
+      "Topaz"
+     ],
+     "answer": 0
+    },
+    {
+     "id": "s11q7",
+     "num": "11.7",
+     "type": "mc",
+     "prompt": "What is the difference between the discontinuous and the continuous branch of Bowen's Reaction series?",
+     "points": 1,
+     "topic": "c",
+     "answerSource": "key",
+     "explanation": "The continuous branch is plagioclase changing gradually from Ca-rich to Na-rich; the discontinuous branch is a series of distinct minerals (olivine, pyroxene, amphibole, biotite).",
+     "choices": [
+      "Discontinuous branch shows the formation of feldspars while the continuous branch shows the formation of mafic minerals",
+      "Continuous describes the evolution of compositions, while discontinuous represents distinct minerals",
+      "Discontinuous branch shows the formation of metamorphic facies while the continuous branch shows the formation of igneous facies",
+      "Discontinuous branch shows the formation of silicates, while the continuous branch shows the formation of oxides"
+     ],
+     "answer": 1
+    },
+    {
+     "id": "s11q8",
+     "num": "11.8",
+     "type": "mc",
+     "prompt": "Which of the following is a pair of pseudomorphs referred to as a paramorph?",
+     "points": 1,
+     "topic": "b",
+     "answerSource": "key",
+     "explanation": "A paramorph is a polymorph replacing another while keeping its shape, e.g., calcite after aragonite (both CaCO₃).",
+     "choices": [
+      "Hematite and magnetite",
+      "Corundum and pyrite",
+      "Calcite and aragonite",
+      "Turquoise and Amazonite"
+     ],
+     "answer": 2
+    },
+    {
+     "id": "s11q9",
+     "num": "11.9",
+     "type": "mc",
+     "prompt": "Given an unknown metamorphic facies, what rock would you expect to form under extremely high pressure and high heat?",
+     "points": 1,
+     "topic": "e",
+     "answerSource": "key",
+     "explanation": "Eclogite forms at very high pressure and high temperature.",
+     "choices": [
+      "Serpentine",
+      "Mica schist",
+      "Blueschist",
+      "Eclogite"
+     ],
+     "answer": 3
+    },
+    {
+     "id": "s11q10",
+     "num": "11.10",
+     "type": "mc",
+     "prompt": "If I had an unknown rock, but I knew that it went under high heat and pressure and transformed into a metamorphic rock, what type of rock would I expect my parent rock to be?",
+     "points": 1,
+     "topic": "f",
+     "answerSource": "key",
+     "explanation": "Any rock type can be metamorphosed, so without more information the parent cannot be determined.",
+     "choices": [
+      "Metamorphic",
+      "Igneous",
+      "Sedimentary",
+      "Porphyritic",
+      "Can not be determined"
+     ],
+     "answer": 4
+    },
+    {
+     "id": "s11q11",
+     "num": "11.11",
+     "type": "mc",
+     "prompt": "What kind of metamorphism is associated with convergent boundaries?",
+     "points": 1,
+     "topic": "e",
+     "answerSource": "key",
+     "explanation": "Collisions at convergent boundaries bury and squeeze large areas of crust: regional metamorphism.",
+     "choices": [
+      "Regional",
+      "Contact",
+      "Shear",
+      "Dynamic"
+     ],
+     "answer": 0
+    },
+    {
+     "id": "s11q12",
+     "num": "11.12",
+     "type": "mc",
+     "prompt": "Which rocks would I most likely find at a faulting zone?",
+     "points": 1,
+     "topic": "e",
+     "answerSource": "key",
+     "explanation": "Fault zones are characterized by fault rocks such as fault breccia, cataclasite and mylonite, none of which are listed.",
+     "choices": [
+      "Granite",
+      "Shale",
+      "Siltstone",
+      "Rock Salt",
+      "None of the Above"
+     ],
+     "answer": 4
+    }
+   ]
+  },
+  {
+   "title": "Station 12 - Speed ID (12 points)",
+   "questions": [
+    {
+     "id": "s12qA",
+     "num": "12.A",
+     "type": "short",
+     "prompt": "Identify specimen A.",
+     "points": 1,
+     "topic": "a",
+     "answerSource": "key",
+     "explanation": "Lead-gray, cubic, metallic crystals with cubic cleavage steps: galena.",
+     "figures": [
+      {
+       "page": 12,
+       "imgs": [
+        "p12i1"
+       ]
+      }
+     ],
+     "accept": [
+      "galena"
+     ]
+    },
+    {
+     "id": "s12qB",
+     "num": "12.B",
+     "type": "short",
+     "prompt": "Identify specimen B.",
+     "points": 1,
+     "topic": "a",
+     "answerSource": "key",
+     "explanation": "Dark brown-gray resinous crystals with yellowish patches: sphalerite.",
+     "figures": [
+      {
+       "page": 12,
+       "imgs": [
+        "p12i2"
+       ]
+      }
+     ],
+     "accept": [
+      "sphalerite"
+     ]
+    },
+    {
+     "id": "s12qC",
+     "num": "12.C",
+     "type": "short",
+     "prompt": "Identify specimen C.",
+     "points": 1,
+     "topic": "a",
+     "answerSource": "key",
+     "explanation": "Brassy metallic cubes in light matrix: pyrite.",
+     "figures": [
+      {
+       "page": 12,
+       "imgs": [
+        "p12i3"
+       ]
+      }
+     ],
+     "accept": [
+      "pyrite"
+     ]
+    },
+    {
+     "id": "s12qD",
+     "num": "12.D",
+     "type": "short",
+     "prompt": "Identify specimen D.",
+     "points": 1,
+     "topic": "a",
+     "answerSource": "key",
+     "explanation": "Purple translucent cubes: fluorite.",
+     "figures": [
+      {
+       "page": 12,
+       "imgs": [
+        "p12i4"
+       ]
+      }
+     ],
+     "accept": [
+      "fluorite"
+     ]
+    },
+    {
+     "id": "s12qE",
+     "num": "12.E",
+     "type": "short",
+     "prompt": "Identify specimen E.",
+     "points": 1,
+     "topic": "a",
+     "answerSource": "key",
+     "explanation": "Dark gray, metallic, botryoidal (kidney ore) mass: hematite.",
+     "figures": [
+      {
+       "page": 12,
+       "imgs": [
+        "p12i5"
+       ]
+      }
+     ],
+     "accept": [
+      "hematite",
+      "kidney ore"
+     ]
+    },
+    {
+     "id": "s12qF",
+     "num": "12.F",
+     "type": "short",
+     "prompt": "Identify specimen F.",
+     "points": 1,
+     "topic": "a",
+     "answerSource": "key",
+     "explanation": "Fine-grained, massive white gypsum: alabaster.",
+     "figures": [
+      {
+       "page": 12,
+       "imgs": [
+        "p12i6"
+       ]
+      }
+     ],
+     "accept": [
+      "alabaster",
+      "gypsum"
+     ]
+    },
+    {
+     "id": "s12qG",
+     "num": "12.G",
+     "type": "short",
+     "prompt": "Identify specimen G.",
+     "points": 1,
+     "topic": "a",
+     "answerSource": "key",
+     "explanation": "White, fibrous, silky mass: ulexite.",
+     "figures": [
+      {
+       "page": 12,
+       "imgs": [
+        "p12i7"
+       ]
+      }
+     ],
+     "accept": [
+      "ulexite",
+      "TV rock"
+     ]
+    },
+    {
+     "id": "s12qH",
+     "num": "12.H",
+     "type": "short",
+     "prompt": "Identify specimen H.",
+     "points": 1,
+     "topic": "a",
+     "answerSource": "key",
+     "explanation": "Deep blue crystals with green malachite: azurite.",
+     "figures": [
+      {
+       "page": 12,
+       "imgs": [
+        "p12i8"
+       ]
+      }
+     ],
+     "accept": [
+      "azurite"
+     ]
+    },
+    {
+     "id": "s12qI",
+     "num": "12.I",
+     "type": "short",
+     "prompt": "Identify specimen I.",
+     "points": 1,
+     "topic": "d",
+     "answerSource": "key",
+     "explanation": "Black, layered coal with a dull-to-shiny luster: bituminous coal.",
+     "figures": [
+      {
+       "page": 12,
+       "imgs": [
+        "p12i9"
+       ]
+      }
+     ],
+     "accept": [
+      "bituminous coal",
+      "bituminous"
+     ]
+    },
+    {
+     "id": "s12qJ",
+     "num": "12.J",
+     "type": "short",
+     "prompt": "Identify specimen J.",
+     "points": 1,
+     "topic": "d",
+     "answerSource": "key",
+     "explanation": "Very shiny, submetallic black coal with conchoidal fracture: anthracite.",
+     "figures": [
+      {
+       "page": 12,
+       "imgs": [
+        "p12i10"
+       ]
+      }
+     ],
+     "accept": [
+      "anthracite",
+      "anthracite coal"
+     ]
+    },
+    {
+     "id": "s12qK",
+     "num": "12.K",
+     "type": "short",
+     "prompt": "Identify specimen K.",
+     "points": 1,
+     "topic": "e",
+     "answerSource": "key",
+     "explanation": "White crystalline rock with colored veining: marble.",
+     "figures": [
+      {
+       "page": 12,
+       "imgs": [
+        "p12i11"
+       ]
+      }
+     ],
+     "accept": [
+      "marble"
+     ]
+    },
+    {
+     "id": "s12qL",
+     "num": "12.L",
+     "type": "short",
+     "prompt": "Identify specimen L.",
+     "points": 1,
+     "topic": "c",
+     "answerSource": "key",
+     "explanation": "Very coarse crystals (a large dark mica/biotite crystal in white feldspar/quartz): pegmatite.",
+     "figures": [
+      {
+       "page": 12,
+       "imgs": [
+        "p12i12"
+       ]
+      }
+     ],
+     "accept": [
+      "pegmatite",
+      "granite pegmatite"
+     ]
+    }
+   ],
+   "context": "Identify each specimen."
+  }
+ ]
+}

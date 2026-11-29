@@ -1,0 +1,2077 @@
+{
+ "id": "ucso26",
+ "title": "UChicago Invitational 2026",
+ "tournament": "University of Chicago Invitational",
+ "year": 2026,
+ "division": "C",
+ "timeLimit": 50,
+ "officialKey": true,
+ "notes": "The test header says \"2025 University of Chicago Science Olympiad Invitational\", but it ran in January 2026 (2025-26 season). Answers are from the official key, with two corrections: MCQ 5 (the South Pole's ozone hole peaks in its late winter, not late summer) and FRQ 6-2 (10⁶ m is far below the geostationary radius). Multiple choice questions are 1.5 points each; tiebreakers were MCQ 34, 35, 39, 15, 5 in that order.",
+ "skipped": [],
+ "sections": [
+  {
+   "title": "Multiple Choice",
+   "questions": [
+    {
+     "id": "q1",
+     "num": "1",
+     "type": "mc",
+     "prompt": "If there is an extended Pacific jet stream and anomalously low pressure in the Eastern Pacific, what phase of ENSO is occurring?",
+     "points": 1.5,
+     "topic": "d",
+     "answerSource": "key",
+     "explanation": "During El Niño the eastern Pacific warms, surface pressure there drops, and the Pacific jet stream strengthens and extends eastward toward the US.",
+     "choices": [
+      "La Niña",
+      "El Niño",
+      "Neutral"
+     ],
+     "answer": 1
+    },
+    {
+     "id": "q2",
+     "num": "2",
+     "type": "mc",
+     "prompt": "The above spectral signature describes what natural material's reflectance?",
+     "points": 1.5,
+     "topic": "c",
+     "answerSource": "key",
+     "explanation": "Low visible reflectance with a small green bump, a sharp rise (red edge) to ~50% in the NIR, then dips at the 1.4 and 1.9 μm water-absorption bands: healthy vegetation.",
+     "figures": [
+      {
+       "page": 2,
+       "imgs": [
+        "p2i1"
+       ]
+      }
+     ],
+     "choices": [
+      "Water",
+      "Plants",
+      "Clouds",
+      "Snow"
+     ],
+     "answer": 1
+    },
+    {
+     "id": "q3",
+     "num": "3",
+     "type": "mc",
+     "prompt": "The above spectral signature describes what natural material's reflectance?",
+     "points": 1.5,
+     "topic": "c",
+     "answerSource": "key",
+     "explanation": "Only a few percent reflectance in the blue, falling to nearly zero in the NIR and SWIR: water absorbs strongly beyond the visible.",
+     "figures": [
+      {
+       "page": 2,
+       "imgs": [
+        "p2i2"
+       ]
+      }
+     ],
+     "choices": [
+      "Water",
+      "Plants",
+      "Clouds",
+      "Snow"
+     ],
+     "answer": 0
+    },
+    {
+     "id": "q4",
+     "num": "4",
+     "type": "mc",
+     "prompt": "The above spectral signature describes what natural material's reflectance?",
+     "points": 1.5,
+     "topic": "c",
+     "answerSource": "key",
+     "explanation": "Very high (80-100%) reflectance across the visible and NIR with dips at water/ice absorption bands but staying high in the SWIR. Snow's SWIR reflectance drops much lower, so this is clouds.",
+     "figures": [
+      {
+       "page": 2,
+       "imgs": [
+        "p2i3"
+       ]
+      }
+     ],
+     "choices": [
+      "Water",
+      "Plants",
+      "Clouds",
+      "Snow"
+     ],
+     "answer": 2
+    },
+    {
+     "id": "q5",
+     "num": "5",
+     "type": "mc",
+     "prompt": "Which of the following correctly describes the time of year when the South Pole's ozone hole is the largest?",
+     "points": 1.5,
+     "topic": "d",
+     "answerSource": "corrected",
+     "explanation": "The Antarctic ozone hole peaks in September to early October, when sunlight returns after the polar night: late winter/early spring for the South Pole. CORRECTED: the key says D (late summer), which only matches if seasons are counted for the Northern Hemisphere; the South Pole's late summer (Feb-Mar) has almost no ozone hole.",
+     "choices": [
+      "Early winter",
+      "Late winter",
+      "Early summer",
+      "Late summer"
+     ],
+     "answer": 1
+    },
+    {
+     "id": "q6",
+     "num": "6",
+     "type": "mc",
+     "prompt": "Thomas Midgley Jr. has been described as a \"one-man environmental disaster\" because in addition to leaded gasoline, he invented which substance while developing refrigerants?",
+     "points": 1.5,
+     "topic": "d",
+     "answerSource": "key",
+     "explanation": "Midgley developed dichlorodifluoromethane (Freon-12), the first commercial CFC refrigerant, in 1928.",
+     "choices": [
+      "The first CFC",
+      "The first HFC",
+      "The first HCFC",
+      "The first VOC"
+     ],
+     "answer": 0
+    },
+    {
+     "id": "q7",
+     "num": "7",
+     "type": "mc",
+     "prompt": "The above image depicts the oxygen-ozone cycle which takes place in the stratosphere. Which step do CFCs interrupt when they deplete the ozone layer?",
+     "points": 1.5,
+     "topic": "d",
+     "answerSource": "key",
+     "explanation": "UV breaks CFCs apart, releasing Cl atoms that react with oxygen/ozone (Cl + O₃ → ClO + O₂), removing the oxygen that would otherwise form ozone in step 3.",
+     "figures": [
+      {
+       "page": 3,
+       "imgs": [
+        "p3i1"
+       ]
+      }
+     ],
+     "choices": [
+      "Step 2 because they shield oxygen molecules from solar rays",
+      "Step 3 because they release Cl, which bonds with O",
+      "Step 4 because they release Cl, whose electronegativity strengthens the O₃ bonds",
+      "Step 4 because the increased molecular density pushes O₃ together"
+     ],
+     "answer": 1
+    },
+    {
+     "id": "q8",
+     "num": "8",
+     "type": "mc",
+     "prompt": "Which form of nitrogen can react with water in the atmosphere to form acid rain?",
+     "points": 1.5,
+     "topic": "d",
+     "answerSource": "key",
+     "explanation": "Nitrogen oxides oxidize to nitrate/nitric acid (HNO₃) in atmospheric water, making acid rain. Of the choices the key picks NO₃⁻.",
+     "choices": [
+      "N₂",
+      "N₂O",
+      "NO₃⁻",
+      "NH₄⁺"
+     ],
+     "answer": 2
+    },
+    {
+     "id": "q9",
+     "num": "9",
+     "type": "mc",
+     "prompt": "Which of the following correctly matches the curves in the above image to the substances?",
+     "points": 1.5,
+     "topic": "d",
+     "answerSource": "key",
+     "explanation": "CO₂ has a low forcing per kg but persists for centuries (flat blue line); CH₄ is potent but lasts only ~12 years (red curve falling fast); N₂O is very potent per kg and lasts ~120 years (green).",
+     "figures": [
+      {
+       "page": 4,
+       "imgs": [
+        "p4i1"
+       ]
+      }
+     ],
+     "choices": [
+      "Blue: CO₂, Red: CH₄, Green: N₂O",
+      "Blue: CH₄, Red: CO₂, Green: N₂O",
+      "Blue: CH₄, Red: N₂O, Green: CO₂",
+      "Blue: N₂O, Red: CO₂, Green: CH₄"
+     ],
+     "answer": 0
+    },
+    {
+     "id": "q10",
+     "num": "10",
+     "type": "mc",
+     "prompt": "Imagine you are a scientist in the 1970s who agrees that the world is rapidly cooling as it loses heat to space. If you want to warm the Earth as fast as possible through releasing greenhouse gases, which one should you release?",
+     "points": 1.5,
+     "topic": "d",
+     "answerSource": "key",
+     "explanation": "SF₆ has the highest global warming potential of any gas assessed by the IPCC (about 23,500 times CO₂ over 100 years).",
+     "choices": [
+      "HFCs",
+      "N₂O",
+      "SF₆",
+      "PFCs"
+     ],
+     "answer": 2
+    },
+    {
+     "id": "q11",
+     "num": "11",
+     "type": "mc",
+     "prompt": "The above shows weather conditions in the US during a certain ENSO phase compared to average. What phase of ENSO was this from?",
+     "points": 1.5,
+     "topic": "d",
+     "answerSource": "key",
+     "explanation": "La Niña: a wavy polar jet brings cold, wet conditions to the Pacific Northwest and northern US, while the southern tier is drier and warmer.",
+     "figures": [
+      {
+       "page": 4,
+       "imgs": [
+        "p4i2"
+       ]
+      }
+     ],
+     "choices": [
+      "La Niña",
+      "El Niño",
+      "Neutral"
+     ],
+     "answer": 0
+    },
+    {
+     "id": "q12",
+     "num": "12",
+     "type": "mc",
+     "prompt": "Which of the following would not be a positive feedback loop?",
+     "points": 1.5,
+     "topic": "d",
+     "answerSource": "key",
+     "explanation": "Faster silicate weathering in a warmer climate removes CO₂ from the air, which cools the planet: a negative feedback. The others amplify warming.",
+     "choices": [
+      "A warmer earth melts more ice, revealing bare land",
+      "A warmer earth heats the ocean, decreasing its ability to dissolve CO₂",
+      "A warmer earth encourages more silicate rocks to react with CO₂",
+      "A warmer earth heats water, increasing its tendency to evaporate"
+     ],
+     "answer": 2
+    },
+    {
+     "id": "q13",
+     "num": "13",
+     "type": "mc",
+     "prompt": "In what location would you expect to find the most intense anthropogenic eutrophication?",
+     "points": 1.5,
+     "topic": "d",
+     "answerSource": "key",
+     "explanation": "Fertilizer runoff (nitrogen and phosphorus) carried by rivers draining farmland is the main human cause of eutrophication.",
+     "choices": [
+      "A lake nearby a factory discharging sulfur and nitrogen into the waters",
+      "The outflow of a river that passes through agricultural farms",
+      "A region of the ocean undergoing upwelling near the coast",
+      "A warm, tropical section of the ocean that rivers frequently pass through"
+     ],
+     "answer": 1
+    },
+    {
+     "id": "q14",
+     "num": "14",
+     "type": "mc",
+     "prompt": "Which ocean region, a victim of eutrophication, is a famous 'dead zone'?",
+     "points": 1.5,
+     "topic": "d",
+     "answerSource": "key",
+     "explanation": "Mississippi River nutrient runoff creates a large hypoxic dead zone in the Gulf of Mexico every summer.",
+     "choices": [
+      "North Pacific Gyre",
+      "Mediterranean Sea",
+      "Arabian Sea",
+      "Gulf Coast"
+     ],
+     "answer": 3
+    },
+    {
+     "id": "q15",
+     "num": "15",
+     "type": "mc",
+     "prompt": "What is the radiative forcing associated with one carbon dioxide doubling?",
+     "points": 1.5,
+     "topic": "e",
+     "answerSource": "key",
+     "explanation": "ΔF = 5.35 ln(2) = 3.71 W/m².",
+     "choices": [
+      "3.71 W m⁻²",
+      "4.12 W m⁻²",
+      "6.74 W m⁻²",
+      "7.78 W m⁻²"
+     ],
+     "answer": 0
+    },
+    {
+     "id": "q16",
+     "num": "16",
+     "type": "mc",
+     "prompt": "Which of these climate tipping points do scientists most confidently think that we have passed a critical boundary on?",
+     "points": 1.5,
+     "topic": "d",
+     "answerSource": "key",
+     "explanation": "Greenland's threshold is estimated near 1.5 °C of warming, the lowest of these; studies suggest parts of it may already be committed to melting. AMOC collapse, Amazon dieback and East Antarctic loss have higher thresholds.",
+     "choices": [
+      "Greenland Ice Sheet melt",
+      "East Antarctic Ice Sheet melt",
+      "Collapse of the Atlantic Meridional Overturning Circulation",
+      "Amazon Rainforest Dieback"
+     ],
+     "answer": 0
+    },
+    {
+     "id": "q17",
+     "num": "17",
+     "type": "mc",
+     "prompt": "What is the Ozone Depletion Potential of trichlorofluoromethane (CFC-11)?",
+     "points": 1.5,
+     "topic": "d",
+     "answerSource": "key",
+     "explanation": "CFC-11 is the reference compound for ODP, so by definition its ODP is 1.0.",
+     "choices": [
+      "0.1",
+      "0.3",
+      "1.0",
+      "23.1"
+     ],
+     "answer": 2
+    },
+    {
+     "id": "q18",
+     "num": "18",
+     "type": "mc",
+     "prompt": "Which of the following effects of climate change is least responsible for global sea level rise?",
+     "points": 1.5,
+     "topic": "d",
+     "answerSource": "key",
+     "explanation": "Sea ice already floats and displaces its own mass of water, so melting it barely changes sea level.",
+     "choices": [
+      "Melting of Greenland Ice Sheet",
+      "Thermal expansion of water",
+      "Increased precipitation",
+      "Melting of sea ice"
+     ],
+     "answer": 3
+    },
+    {
+     "id": "q19",
+     "num": "19",
+     "type": "mc",
+     "prompt": "If climate change causes a certain region to become drier and warmer, which type of photosynthesis will likely be the most advantageous for a plant to have?",
+     "points": 1.5,
+     "topic": "d",
+     "answerSource": "key",
+     "explanation": "CAM plants open their stomata only at night, minimizing water loss in hot, dry conditions.",
+     "choices": [
+      "C3",
+      "C4",
+      "CAM"
+     ],
+     "answer": 2
+    },
+    {
+     "id": "q20",
+     "num": "20",
+     "type": "mc",
+     "prompt": "Which of the following correctly describes a greenhouse gas?",
+     "points": 1.5,
+     "topic": "e",
+     "answerSource": "key",
+     "explanation": "Greenhouse gases let incoming solar (shortwave) radiation through but absorb the outgoing infrared (longwave) emitted by the surface.",
+     "choices": [
+      "Transmits a large percentage of shortwave radiation but not longwave radiation",
+      "Transmits a large percentage of longwave radiation but not shortwave radiation",
+      "Transmits a large percentage of both longwave radiation and shortwave radiation",
+      "Does not transmit a large percentage of either longwave radiation or shortwave radiation"
+     ],
+     "answer": 0
+    },
+    {
+     "id": "q21",
+     "num": "21",
+     "type": "multi",
+     "prompt": "Select all of the following that involve active sensors:",
+     "points": 1.5,
+     "topic": "a",
+     "answerSource": "key",
+     "explanation": "Sodar (sound pulses), IfSAR (interferometric radar) and lidar (laser pulses) send their own energy and measure the return. Spectroradiometers measure reflected/emitted light, and gravimetry measures the gravity field: both passive.",
+     "choices": [
+      "Sodar",
+      "IfSAR",
+      "Spectroradiometry",
+      "Lidar",
+      "Gravimetry"
+     ],
+     "answers": [
+      0,
+      1,
+      3
+     ]
+    },
+    {
+     "id": "q22",
+     "num": "22",
+     "type": "mc",
+     "prompt": "The A-train satellite constellation presently includes all of the following except:",
+     "points": 1.5,
+     "topic": "b",
+     "answerSource": "key",
+     "explanation": "CloudSat left the A-train in 2018 (and its mission has since ended); GCOM-W1, Aura and Aqua remained in the constellation.",
+     "choices": [
+      "GCOM-W1",
+      "Aura",
+      "CloudSat",
+      "Aqua"
+     ],
+     "answer": 2
+    },
+    {
+     "id": "q23",
+     "num": "23",
+     "type": "mc",
+     "prompt": "What is the name A-train short for?",
+     "points": 1.5,
+     "topic": "b",
+     "answerSource": "key",
+     "explanation": "The A-train satellites cross the equator in the early afternoon (around 1:30 pm local time).",
+     "choices": [
+      "Afternoon train",
+      "Atmospheric Observing train",
+      "Altimetry train",
+      "Aqua train"
+     ],
+     "answer": 0
+    },
+    {
+     "id": "q24",
+     "num": "24",
+     "type": "mc",
+     "prompt": "What type of orbit do the A-train satellites follow?",
+     "points": 1.5,
+     "topic": "b",
+     "answerSource": "key",
+     "explanation": "The A-train flies in a near-polar sun-synchronous orbit at about 705 km so each satellite crosses the equator at the same local time.",
+     "choices": [
+      "Geosynchronous",
+      "Sun-synchronous",
+      "Transitional Orbit",
+      "High Earth Orbit"
+     ],
+     "answer": 1
+    },
+    {
+     "id": "q25",
+     "num": "25",
+     "type": "mc",
+     "prompt": "What is the most recent satellite in the JASON mission?",
+     "points": 1.5,
+     "topic": "b",
+     "answerSource": "key",
+     "explanation": "The Jason ocean-altimetry series continued with Sentinel-6 Michael Freilich (2020) and Sentinel-6B (launched November 2025).",
+     "choices": [
+      "TOPEX/Poseidon",
+      "JASON-3",
+      "Sentinel-6 Michael Freilich",
+      "Sentinel-6B"
+     ],
+     "answer": 3
+    },
+    {
+     "id": "q26",
+     "num": "26",
+     "type": "mc",
+     "prompt": "What year was CALIPSO launched?",
+     "points": 1.5,
+     "topic": "b",
+     "answerSource": "key",
+     "explanation": "CALIPSO launched with CloudSat on April 28, 2006.",
+     "choices": [
+      "2004",
+      "2005",
+      "2006",
+      "2007"
+     ],
+     "answer": 2
+    },
+    {
+     "id": "q27",
+     "num": "27",
+     "type": "mc",
+     "prompt": "In what year did OCO fail to launch?",
+     "points": 1.5,
+     "topic": "b",
+     "answerSource": "key",
+     "explanation": "The original Orbiting Carbon Observatory was lost in February 2009 when the Taurus XL fairing failed to separate.",
+     "choices": [
+      "2006",
+      "2009",
+      "2011",
+      "2014"
+     ],
+     "answer": 1
+    },
+    {
+     "id": "q28",
+     "num": "28",
+     "type": "mc",
+     "prompt": "How long did it take OCO-2 to send its first operational data after launch?",
+     "points": 1.5,
+     "topic": "b",
+     "answerSource": "key",
+     "explanation": "Per the key, OCO-2 (launched July 2, 2014) returned its first operational data 45 days after launch.",
+     "choices": [
+      "41 days",
+      "42 days",
+      "43 days",
+      "45 days"
+     ],
+     "answer": 3
+    },
+    {
+     "id": "q29",
+     "num": "29",
+     "type": "mc",
+     "prompt": "From where was OCO-3 launched?",
+     "points": 1.5,
+     "topic": "b",
+     "answerSource": "key",
+     "explanation": "OCO-3 rode to the ISS on SpaceX CRS-18 from Cape Canaveral, Florida, in May 2019.",
+     "choices": [
+      "Vandenburg Air Force Base, CA",
+      "Cape Canaveral, FL",
+      "Mojave Air and Space Port, CA",
+      "Pacific Spaceport Complex, AK"
+     ],
+     "answer": 1
+    },
+    {
+     "id": "q30",
+     "num": "30",
+     "type": "mc",
+     "prompt": "When is GRACE-C planned to launch?",
+     "points": 1.5,
+     "topic": "b",
+     "answerSource": "key",
+     "explanation": "Per the key, GRACE-C (the GRACE-FO successor) was planned for December 2028.",
+     "choices": [
+      "April 2028",
+      "June 2028",
+      "December 2028",
+      "January 2029"
+     ],
+     "answer": 2
+    },
+    {
+     "id": "q31",
+     "num": "31",
+     "type": "mc",
+     "prompt": "What was Planck's key breakthrough in modeling blackbody radiation?",
+     "points": 1.5,
+     "topic": "a",
+     "answerSource": "key",
+     "explanation": "Planck assumed oscillator energy comes in discrete quanta E = hν, a minimum energy step, which removed the ultraviolet catastrophe. Quantum mechanics did not yet exist.",
+     "choices": [
+      "He set a minimum energy for his standing waves",
+      "He developed calculus techniques to transform his equations to a solvable form",
+      "He indexed standing waves by frequency instead of wavelength",
+      "Applying contemporary results from quantum mechanics to blackbody radiation"
+     ],
+     "answer": 0
+    },
+    {
+     "id": "q32",
+     "num": "32",
+     "type": "mc",
+     "prompt": "State how the Planck function and Stefan-Boltzmann law are related.",
+     "points": 1.5,
+     "topic": "a",
+     "answerSource": "key",
+     "explanation": "The Planck function gives emission per wavelength; integrating over all wavelengths (and the hemisphere) gives the total flux σT⁴.",
+     "choices": [
+      "Integrating (summing) the Stefan-Boltzmann law over all wavelengths gives the Planck function",
+      "Integrating (summing) the Planck function over all wavelengths gives the Stefan-Boltzmann law",
+      "Multiplying the Planck function by a wavelength-dependent interference term produces the Stefan-Boltzmann law",
+      "Multiplying the Stefan-Boltzmann law by a wavelength-dependent interference term produces the Planck function"
+     ],
+     "answer": 1
+    },
+    {
+     "id": "q33",
+     "num": "33",
+     "type": "mc",
+     "prompt": "Which of the following subregions of UV penetrates the ozone layer in greatest quantity?",
+     "points": 1.5,
+     "topic": "a",
+     "answerSource": "key",
+     "explanation": "Ozone absorbs nearly all UV-C and most UV-B, but very little UV-A, so most UV reaching the ground is UV-A.",
+     "choices": [
+      "UV-a",
+      "UV-b",
+      "UV-c",
+      "None pierce the ozone layer."
+     ],
+     "answer": 0
+    },
+    {
+     "id": "q34",
+     "num": "34",
+     "type": "mc",
+     "prompt": "Which of the following is NOT a part of the GPM Constellation?",
+     "points": 1.5,
+     "topic": "b",
+     "answerSource": "key",
+     "explanation": "Suomi NPP (ATMS), GCOM-W1 (AMSR2) and Megha-Tropiques (SAPHIR) are GPM partner satellites; Aqua is not counted (per the key).",
+     "choices": [
+      "Suomi NPP",
+      "GCOM-W1",
+      "Megha Tropiques",
+      "Aqua"
+     ],
+     "answer": 3
+    },
+    {
+     "id": "q35",
+     "num": "35",
+     "type": "multi",
+     "prompt": "Select all of the following satellites that carry a CERES instrument:",
+     "points": 1.5,
+     "topic": "a",
+     "answerSource": "key",
+     "explanation": "CERES flies on Terra, Aqua, Suomi NPP and NOAA-20. GOES-16 is a geostationary weather satellite and OSTM (Jason-2) is an altimetry mission.",
+     "choices": [
+      "Suomi NPP",
+      "GOES-16",
+      "Terra",
+      "OSTM"
+     ],
+     "answers": [
+      0,
+      2
+     ]
+    },
+    {
+     "id": "q36",
+     "num": "36",
+     "type": "mc",
+     "prompt": "Which orbit optimizes for spatial resolution?",
+     "points": 1.5,
+     "topic": "b",
+     "answerSource": "key",
+     "explanation": "Low Earth orbit puts the sensor closest to the surface, so each detector sees the smallest ground area.",
+     "choices": [
+      "HEO",
+      "GEO",
+      "LEO",
+      "GSO"
+     ],
+     "answer": 2
+    },
+    {
+     "id": "q37",
+     "num": "37",
+     "type": "mc",
+     "prompt": "What type of scattering is responsible for the sky appearing blue?",
+     "points": 1.5,
+     "topic": "a",
+     "answerSource": "key",
+     "explanation": "Rayleigh scattering by molecules much smaller than the wavelength scales as 1/λ⁴, so blue light is scattered far more than red.",
+     "choices": [
+      "Rayleigh",
+      "Mie",
+      "Non-selective",
+      "None of the above"
+     ],
+     "answer": 0
+    },
+    {
+     "id": "q38",
+     "num": "38",
+     "type": "mc",
+     "prompt": "Which type of scattering is an inelastic version of Rayleigh scattering?",
+     "points": 1.5,
+     "topic": "a",
+     "answerSource": "key",
+     "explanation": "Raman scattering is scattering by molecules in which the photon gains or loses energy (changes wavelength); Rayleigh is the elastic case.",
+     "choices": [
+      "Mie",
+      "Raman",
+      "Compton",
+      "Broullin"
+     ],
+     "answer": 1
+    },
+    {
+     "id": "q39",
+     "num": "39",
+     "type": "mc",
+     "prompt": "What is the Rayleigh-Jeans law's dependence on temperature?",
+     "points": 1.5,
+     "topic": "a",
+     "answerSource": "key",
+     "explanation": "The Rayleigh-Jeans law B = 2ckT/λ⁴ is directly proportional to temperature.",
+     "choices": [
+      "Inverse fourth power",
+      "Inverse square",
+      "Square",
+      "Proportional"
+     ],
+     "answer": 3
+    },
+    {
+     "id": "q40",
+     "num": "40",
+     "type": "mc",
+     "prompt": "Which of the following is not considered a trace gas?",
+     "points": 1.5,
+     "topic": "d",
+     "answerSource": "key",
+     "explanation": "Argon makes up about 0.93% of the atmosphere, the third most abundant gas; trace gases are those below ~0.1%.",
+     "choices": [
+      "CO₂",
+      "N₂O",
+      "Argon",
+      "H₂"
+     ],
+     "answer": 2
+    }
+   ]
+  },
+  {
+   "title": "FRQ #1 - In Love With LandSat",
+   "questions": [
+    {
+     "id": "f1q1",
+     "num": "FRQ1-1",
+     "type": "short",
+     "prompt": "What type of instrument (broadly speaking) collected this data?",
+     "points": 2,
+     "topic": "a",
+     "answerSource": "key",
+     "explanation": "Landsat's OLI is a passive multispectral imaging radiometer that measures reflected radiance in several bands.",
+     "context": "Landsat false-color composites of the same farmland region from Jan-Feb, Mar-Apr, May-Jun, Jul-Aug, Sep-Oct and Nov-Dec 2024. Letters A-E mark features on the Jan-Feb image.",
+     "figures": [
+      {
+       "page": 9,
+       "box": [
+        0.04,
+        0.11,
+        0.975,
+        0.46
+       ]
+      }
+     ],
+     "accept": [
+      "radiometer",
+      "multispectral radiometer",
+      "imaging radiometer",
+      "passive radiometer",
+      "multispectral scanner"
+     ]
+    },
+    {
+     "id": "f1q2",
+     "num": "FRQ1-2",
+     "type": "free",
+     "prompt": "What common combination of spectral regions was mapped to the red, green, and blue channels to create these false colors? (Answer in R, G, B order.)",
+     "points": 3,
+     "topic": "c",
+     "answerSource": "key",
+     "explanation": "In a SWIR-NIR-Green composite, vegetation (bright in NIR) looks bright green, bare desert (bright in SWIR) looks pink/tan, and water (dark in all three) looks black.",
+     "context": "Landsat false-color composites of the same farmland region from Jan-Feb, Mar-Apr, May-Jun, Jul-Aug, Sep-Oct and Nov-Dec 2024. Letters A-E mark features on the Jan-Feb image.",
+     "figures": [
+      {
+       "page": 9,
+       "box": [
+        0.04,
+        0.11,
+        0.975,
+        0.46
+       ]
+      }
+     ],
+     "rubric": [
+      {
+       "text": "Red channel: SWIR (shortwave infrared)",
+       "pts": 1
+      },
+      {
+       "text": "Green channel: NIR (near infrared)",
+       "pts": 1
+      },
+      {
+       "text": "Blue channel: green (visible)",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "SWIR, NIR, Green (R = SWIR, G = NIR, B = green)."
+    },
+    {
+     "id": "f1q3",
+     "num": "FRQ1-3",
+     "type": "short",
+     "prompt": "What natural feature is located at A?",
+     "points": 2,
+     "topic": "c",
+     "answerSource": "key",
+     "explanation": "The fan-shaped green farmland at A is the Nile Delta, where the river spreads out before entering the Mediterranean.",
+     "context": "Landsat false-color composites of the same farmland region from Jan-Feb, Mar-Apr, May-Jun, Jul-Aug, Sep-Oct and Nov-Dec 2024. Letters A-E mark features on the Jan-Feb image.",
+     "figures": [
+      {
+       "page": 9,
+       "box": [
+        0.04,
+        0.11,
+        0.975,
+        0.46
+       ]
+      }
+     ],
+     "accept": [
+      "river delta",
+      "Nile delta",
+      "Nile River delta",
+      "delta"
+     ]
+    },
+    {
+     "id": "f1q4",
+     "num": "FRQ1-4",
+     "type": "short",
+     "prompt": "What type of terrain is at B?",
+     "points": 1,
+     "topic": "c",
+     "answerSource": "key",
+     "explanation": "The pale pink/tan area west of the Nile is bare desert (Western Desert/Sahara), bright in SWIR.",
+     "context": "Landsat false-color composites of the same farmland region from Jan-Feb, Mar-Apr, May-Jun, Jul-Aug, Sep-Oct and Nov-Dec 2024. Letters A-E mark features on the Jan-Feb image.",
+     "figures": [
+      {
+       "page": 9,
+       "box": [
+        0.04,
+        0.11,
+        0.975,
+        0.46
+       ]
+      }
+     ],
+     "accept": [
+      "desert",
+      "bare earth",
+      "bare soil",
+      "sand",
+      "Sahara"
+     ]
+    },
+    {
+     "id": "f1q5",
+     "num": "FRQ1-5",
+     "type": "short",
+     "prompt": "What type of terrain is at C?",
+     "points": 1,
+     "topic": "c",
+     "answerSource": "key",
+     "explanation": "Water absorbs green, NIR and SWIR, so it is black in this composite; C is the Gulf of Suez/Red Sea.",
+     "context": "Landsat false-color composites of the same farmland region from Jan-Feb, Mar-Apr, May-Jun, Jul-Aug, Sep-Oct and Nov-Dec 2024. Letters A-E mark features on the Jan-Feb image.",
+     "figures": [
+      {
+       "page": 9,
+       "box": [
+        0.04,
+        0.11,
+        0.975,
+        0.46
+       ]
+      }
+     ],
+     "accept": [
+      "water",
+      "ocean",
+      "sea",
+      "Red Sea",
+      "Gulf of Suez"
+     ]
+    },
+    {
+     "id": "f1q6",
+     "num": "FRQ1-6",
+     "type": "short",
+     "prompt": "What is the identity of the brown splotch at D that varies little by time of year?",
+     "points": 2,
+     "topic": "c",
+     "answerSource": "key",
+     "explanation": "D, at the apex of the delta, is Cairo: built-up surfaces look brownish and do not change with the growing season.",
+     "context": "Landsat false-color composites of the same farmland region from Jan-Feb, Mar-Apr, May-Jun, Jul-Aug, Sep-Oct and Nov-Dec 2024. Letters A-E mark features on the Jan-Feb image.",
+     "figures": [
+      {
+       "page": 9,
+       "box": [
+        0.04,
+        0.11,
+        0.975,
+        0.46
+       ]
+      }
+     ],
+     "accept": [
+      "city",
+      "Cairo",
+      "urban area",
+      "urban"
+     ]
+    },
+    {
+     "id": "f1q7",
+     "num": "FRQ1-7",
+     "type": "short",
+     "prompt": "What is the identity of the light blue shape at E?",
+     "points": 2,
+     "topic": "c",
+     "answerSource": "key",
+     "explanation": "Per the key, the light blue patch over the sea at E is an imaging artifact rather than a real surface feature.",
+     "context": "Landsat false-color composites of the same farmland region from Jan-Feb, Mar-Apr, May-Jun, Jul-Aug, Sep-Oct and Nov-Dec 2024. Letters A-E mark features on the Jan-Feb image.",
+     "figures": [
+      {
+       "page": 9,
+       "box": [
+        0.04,
+        0.11,
+        0.975,
+        0.46
+       ]
+      }
+     ],
+     "accept": [
+      "imaging artifact",
+      "artifact",
+      "image artifact",
+      "sensor artifact",
+      "processing artifact"
+     ]
+    },
+    {
+     "id": "f1q8",
+     "num": "FRQ1-8",
+     "type": "free",
+     "prompt": "Knowing that these images show farmland, when does this region harvest crops?",
+     "points": 3,
+     "topic": "c",
+     "answerSource": "key",
+     "explanation": "The farmland looks less green (more soil showing) in May-Jun and Sep-Oct, right after crops are cut, so harvests come just before those periods.",
+     "context": "Landsat false-color composites of the same farmland region from Jan-Feb, Mar-Apr, May-Jun, Jul-Aug, Sep-Oct and Nov-Dec 2024. Letters A-E mark features on the Jan-Feb image.",
+     "figures": [
+      {
+       "page": 9,
+       "box": [
+        0.04,
+        0.11,
+        0.975,
+        0.46
+       ]
+      }
+     ],
+     "rubric": [
+      {
+       "text": "One harvest after April / early May",
+       "pts": 1
+      },
+      {
+       "text": "Both harvests: after April/early May AND after August/early September (3 total for both)",
+       "pts": 2
+      }
+     ],
+     "modelAnswer": "Two harvests: one around late April/early May and another around late August/early September."
+    },
+    {
+     "id": "f1q9",
+     "num": "FRQ1-9",
+     "type": "free",
+     "prompt": "Explain what variations in the image and what relevant spectral characteristics enabled you to arrive at your above answer.",
+     "points": 4,
+     "topic": "c",
+     "answerSource": "key",
+     "explanation": "Changes in the NIR/SWIR balance over the fields track how much green vegetation is present through the year.",
+     "context": "Landsat false-color composites of the same farmland region from Jan-Feb, Mar-Apr, May-Jun, Jul-Aug, Sep-Oct and Nov-Dec 2024. Letters A-E mark features on the Jan-Feb image.",
+     "figures": [
+      {
+       "page": 9,
+       "box": [
+        0.04,
+        0.11,
+        0.975,
+        0.46
+       ]
+      }
+     ],
+     "rubric": [
+      {
+       "text": "Crops reflect strongly in NIR and weakly in SWIR",
+       "pts": 1
+      },
+      {
+       "text": "In May-Jun and Sep-Oct the farmland shows more red, which corresponds to SWIR reflectance",
+       "pts": 1
+      },
+      {
+       "text": "This indicates more exposed soil / less dense vegetation, i.e. crops have been harvested",
+       "pts": 2
+      }
+     ],
+     "modelAnswer": "Healthy crops reflect strongly in the NIR (shown as green) and absorb in the SWIR (shown as red). In the May-Jun and Sep-Oct images the farmland turns redder/browner, meaning more SWIR reflectance from bare soil and less vegetation, so the crops were harvested just before those periods."
+    }
+   ]
+  },
+  {
+   "title": "FRQ #2 - Incredible Indices",
+   "questions": [
+    {
+     "id": "f2q1",
+     "num": "FRQ2-1",
+     "type": "short",
+     "prompt": "The left image showing Central Park in New York City was created using what common compound index for studying plant distribution and health?",
+     "points": 2,
+     "topic": "c",
+     "answerSource": "key",
+     "explanation": "NDVI = (NIR − Red)/(NIR + Red) is the standard index for vegetation amount and health; the park stands out as high NDVI.",
+     "context": "Left image: Central Park, New York City, shown with a vegetation index. Right image: the 2024 Park Fire, mapped with ΔNBR.",
+     "figures": [
+      {
+       "page": 10,
+       "imgs": [
+        "p10i1",
+        "p10i2"
+       ]
+      }
+     ],
+     "accept": [
+      "NDVI",
+      "Normalized Difference Vegetation Index"
+     ]
+    },
+    {
+     "id": "f2q2",
+     "num": "FRQ2-2",
+     "type": "short",
+     "prompt": "This index leverages a steep difference between reflectance in the red and near-infrared spectral regions. What term describes this part of plants' spectral response functions?",
+     "points": 2,
+     "topic": "a",
+     "answerSource": "key",
+     "explanation": "Chlorophyll absorbs red light while leaf cell structure strongly reflects NIR, making a sharp rise near 700 nm called the red edge.",
+     "context": "Left image: Central Park, New York City, shown with a vegetation index. Right image: the 2024 Park Fire, mapped with ΔNBR.",
+     "figures": [
+      {
+       "page": 10,
+       "imgs": [
+        "p10i1",
+        "p10i2"
+       ]
+      }
+     ],
+     "accept": [
+      "red edge",
+      "the red edge"
+     ]
+    },
+    {
+     "id": "f2q3",
+     "num": "FRQ2-3",
+     "type": "free",
+     "prompt": "Sometimes, scientists replace the standard calculation for this index, (N − R)/(N + R), with (1 + L)(N − R)/(N + R + L), where N and R represent reflectance in NIR and red, respectively, and L is a parameter usually equal to 0.5. What is this index called? What is its main use case? What impact does changing L have?",
+     "points": 3,
+     "topic": "c",
+     "answerSource": "key",
+     "explanation": "The L term damps the effect of bright background soil that inflates or distorts NDVI over sparse vegetation. (The test's wording swaps NIR and red in the definition of N and R; N is NIR.)",
+     "context": "Left image: Central Park, New York City, shown with a vegetation index. Right image: the 2024 Park Fire, mapped with ΔNBR.",
+     "figures": [
+      {
+       "page": 10,
+       "imgs": [
+        "p10i1",
+        "p10i2"
+       ]
+      }
+     ],
+     "rubric": [
+      {
+       "text": "SAVI (Soil Adjusted Vegetation Index)",
+       "pts": 1
+      },
+      {
+       "text": "Used in areas with sparse vegetation; corrects for soil brightness",
+       "pts": 1
+      },
+      {
+       "text": "Larger L suits sparser cover (L = 1 sometimes used for canopy); as L → 0 SAVI approaches NDVI",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "SAVI, the Soil Adjusted Vegetation Index. It is used where vegetation is sparse, to reduce the influence of soil brightness. Increasing L adjusts for sparser cover; as L → 0 SAVI becomes ordinary NDVI."
+    },
+    {
+     "id": "f2q4",
+     "num": "FRQ2-4",
+     "type": "free",
+     "prompt": "The right image shows the reach of the 2024 Park Fire, produced with ΔNBR. What does NBR stand for? How is this index calculated? How is NBR2 calculated?",
+     "points": 3,
+     "topic": "c",
+     "answerSource": "key",
+     "explanation": "Burning removes vegetation (lower NIR) and exposes hot, dry ground (higher SWIR), so NBR falls sharply in burned areas.",
+     "context": "Left image: Central Park, New York City, shown with a vegetation index. Right image: the 2024 Park Fire, mapped with ΔNBR.",
+     "figures": [
+      {
+       "page": 10,
+       "imgs": [
+        "p10i1",
+        "p10i2"
+       ]
+      }
+     ],
+     "rubric": [
+      {
+       "text": "Normalized Burn Ratio",
+       "pts": 1
+      },
+      {
+       "text": "NBR = (NIR − SWIR2)/(NIR + SWIR2)",
+       "pts": 1
+      },
+      {
+       "text": "NBR2 = (SWIR1 − SWIR2)/(SWIR1 + SWIR2)",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "NBR is the Normalized Burn Ratio: NBR = (NIR − SWIR2)/(NIR + SWIR2). NBR2 = (SWIR1 − SWIR2)/(SWIR1 + SWIR2). ΔNBR is pre-fire NBR minus post-fire NBR."
+    },
+    {
+     "id": "f2q5",
+     "num": "FRQ2-5",
+     "type": "free",
+     "prompt": "NDSI can refer to three common SR-derived indices. Give their formulas and names.",
+     "points": 3,
+     "topic": "c",
+     "answerSource": "key",
+     "explanation": "Snow is bright in green but dark in SWIR, so the snow index is strongly positive over snow; the other two use red/NIR contrasts.",
+     "rubric": [
+      {
+       "text": "Normalized Difference Salinity Index: (R − N)/(R + N) (½ name, ½ formula)",
+       "pts": 1
+      },
+      {
+       "text": "Normalized Difference Snow Index: (G − SWIR1)/(G + SWIR1) (½ name, ½ formula)",
+       "pts": 1
+      },
+      {
+       "text": "Normalized Difference Soil Index: (N − R)/(N + R) per the key (½ name, ½ formula)",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Normalized Difference Salinity Index = (Red − NIR)/(Red + NIR); Normalized Difference Snow Index = (Green − SWIR1)/(Green + SWIR1); Normalized Difference Soil Index = (NIR − Red)/(NIR + Red) as given in the key (other soil-index forms, e.g. using SWIR and green, also appear in the literature)."
+    },
+    {
+     "id": "f2q6",
+     "num": "FRQ2-6",
+     "type": "free",
+     "prompt": "How is the Vertical Dual De-Polarization Index calculated? Broadly speaking, what is its most common application?",
+     "points": 2,
+     "topic": "a",
+     "answerSource": "key",
+     "explanation": "Vegetation canopies depolarize radar (volume scattering raises VH), so the ratio tracks vegetation.",
+     "rubric": [
+      {
+       "text": "VDDPI = (VV + VH)/VV",
+       "pts": 1
+      },
+      {
+       "text": "Radar vegetation analysis",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "VDDPI = (VV + VH)/VV, the sum of vertical-vertical and vertical-horizontal backscatter divided by VV backscatter. It is mainly used for radar (SAR) vegetation analysis."
+    }
+   ]
+  },
+  {
+   "title": "FRQ #3 - Forcing the Earth's Hand",
+   "questions": [
+    {
+     "id": "f3q1",
+     "num": "FRQ3-1",
+     "type": "numeric",
+     "prompt": "To two decimal places, what is the radiative forcing caused by CO₂ at 2025 levels (426 ppm) relative to pre-industrial levels (280 ppm)?",
+     "points": 3,
+     "topic": "e",
+     "answerSource": "key",
+     "explanation": "ΔF = 5.35 ln(C/C₀) = 5.35 ln(426/280) = 5.35 × 0.4197 = 2.25 W/m².",
+     "value": 2.25,
+     "tol": 0.02,
+     "unit": "W/m²"
+    },
+    {
+     "id": "f3q2",
+     "num": "FRQ3-2",
+     "type": "free",
+     "prompt": "What instruments produced these images?",
+     "points": 4,
+     "topic": "a",
+     "answerSource": "key",
+     "explanation": "OCO-2 retrieves SIF from its high-resolution O₂ A-band spectra; CERES measures reflected shortwave and emitted longwave radiation to give net TOA flux.",
+     "context": "Image A (top): a global map of solar-induced fluorescence (SIF, W m⁻² sr⁻¹ μm⁻¹). Lower image: global top-of-atmosphere net flux (W m⁻², all-sky).",
+     "figures": [
+      {
+       "page": 11,
+       "box": [
+        0.05,
+        0.15,
+        0.425,
+        0.385
+       ]
+      }
+     ],
+     "rubric": [
+      {
+       "text": "Top (A): OCO-2 spectrometers",
+       "pts": 2
+      },
+      {
+       "text": "Bottom: CERES (Clouds and the Earth's Radiant Energy System)",
+       "pts": 2
+      }
+     ],
+     "modelAnswer": "Top: OCO-2's grating spectrometers (SIF). Bottom: CERES (top-of-atmosphere net radiative flux)."
+    },
+    {
+     "id": "f3q3",
+     "num": "FRQ3-3",
+     "type": "free",
+     "prompt": "What is SIF? How does the instrument used for image A detect it?",
+     "points": 3,
+     "topic": "a",
+     "answerSource": "key",
+     "explanation": "Inside deep absorption lines almost no reflected sunlight arrives, so extra emitted light there must come from fluorescence.",
+     "context": "Image A (top): a global map of solar-induced fluorescence (SIF, W m⁻² sr⁻¹ μm⁻¹). Lower image: global top-of-atmosphere net flux (W m⁻², all-sky).",
+     "figures": [
+      {
+       "page": 11,
+       "box": [
+        0.05,
+        0.15,
+        0.425,
+        0.385
+       ]
+      }
+     ],
+     "rubric": [
+      {
+       "text": "Solar-Induced Fluorescence",
+       "pts": 1
+      },
+      {
+       "text": "Near-infrared light re-emitted (not reflected) by chlorophyll during photosynthesis",
+       "pts": 1
+      },
+      {
+       "text": "The spectrometers measure the small 'bumps' that fill in deep solar (Fraunhofer) absorption lines",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "SIF is solar-induced (chlorophyll) fluorescence: a faint glow of red/near-infrared light re-emitted by photosynthesizing plants. OCO-2's high-resolution spectrometers detect it as a slight filling-in (bumps) of the dark absorption lines in the solar spectrum."
+    },
+    {
+     "id": "f3q4",
+     "num": "FRQ3-4",
+     "type": "free",
+     "prompt": "Were these images taken during the same time of year? How can you tell?",
+     "points": 3,
+     "topic": "c",
+     "answerSource": "key",
+     "explanation": "Both photosynthesis and net radiation peak in the hemisphere that is having summer.",
+     "context": "Image A (top): a global map of solar-induced fluorescence (SIF, W m⁻² sr⁻¹ μm⁻¹). Lower image: global top-of-atmosphere net flux (W m⁻², all-sky).",
+     "figures": [
+      {
+       "page": 11,
+       "box": [
+        0.05,
+        0.15,
+        0.425,
+        0.385
+       ]
+      }
+     ],
+     "rubric": [
+      {
+       "text": "No",
+       "pts": 1
+      },
+      {
+       "text": "Top image: high SIF (photosynthesis) in the Northern Hemisphere, so northern summer",
+       "pts": 1
+      },
+      {
+       "text": "Bottom image: greater net inward flux in the Southern Hemisphere, so northern winter",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "No. The SIF map shows strong photosynthesis across the Northern Hemisphere, so it is northern summer; the CERES map shows the largest net incoming flux in the Southern Hemisphere, so it is northern winter (southern summer)."
+    },
+    {
+     "id": "f3q5",
+     "num": "FRQ3-5",
+     "type": "short",
+     "prompt": "What do we call weather variation caused by latitude oscillation of the thermal equator?",
+     "points": 1,
+     "topic": "d",
+     "answerSource": "key",
+     "explanation": "As the thermal equator (ITCZ) migrates north and south with the seasons, the wind and rain belts shift with it, producing monsoons.",
+     "accept": [
+      "monsoon",
+      "monsoons"
+     ]
+    },
+    {
+     "id": "f3q6",
+     "num": "FRQ3-6",
+     "type": "short",
+     "prompt": "Based on the lower image, what region of the Antarctic is at greatest risk of ice melt during the image's time of year?",
+     "points": 1,
+     "topic": "c",
+     "answerSource": "key",
+     "explanation": "Per the key, the West Antarctic sector shows the most net incoming energy in the CERES image.",
+     "context": "Image A (top): a global map of solar-induced fluorescence (SIF, W m⁻² sr⁻¹ μm⁻¹). Lower image: global top-of-atmosphere net flux (W m⁻², all-sky).",
+     "figures": [
+      {
+       "page": 11,
+       "box": [
+        0.05,
+        0.15,
+        0.425,
+        0.385
+       ]
+      }
+     ],
+     "accept": [
+      "West Antarctica",
+      "West Antarctic Ice Sheet",
+      "WAIS",
+      "West Antarctic",
+      "Antarctic Peninsula"
+     ]
+    },
+    {
+     "id": "f3q7",
+     "num": "FRQ3-7",
+     "type": "free",
+     "prompt": "To quantify this threat, you might turn to the standard surface energy balance equation for melt power per unit area: Fm = Rn + H + LE + G. Identify each term on the right hand side. What are the two main components of Rn?",
+     "points": 5,
+     "topic": "e",
+     "answerSource": "key",
+     "explanation": "The energy available to melt ice is the sum of radiative, turbulent (sensible and latent) and conductive fluxes into the surface.",
+     "rubric": [
+      {
+       "text": "Rn is net radiative flux",
+       "pts": 1
+      },
+      {
+       "text": "Main components of Rn: incoming shortwave (solar) and outgoing longwave (emitted by the surface)",
+       "pts": 1
+      },
+      {
+       "text": "H is sensible heat flux",
+       "pts": 1
+      },
+      {
+       "text": "LE is latent heat flux",
+       "pts": 1
+      },
+      {
+       "text": "G is subsurface (ground/conductive) heat flux",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Rn = net radiation, made up mainly of incoming shortwave solar radiation and outgoing longwave radiation emitted by the surface; H = sensible heat flux; LE = latent heat flux (evaporation/sublimation/condensation); G = subsurface (ground) heat flux."
+    },
+    {
+     "id": "f3q8",
+     "num": "FRQ3-8",
+     "type": "numeric",
+     "prompt": "Suppose that in your analysis you determine that an ice sheet will experience an average net melt power per area Fm of 6.7 W m⁻² over the span of 4 hours. If the ice (Lf = 3.34 × 10⁵ J kg⁻¹) starts at 0 °C and all melt power is applied to the ice with perfect efficiency, how much ice in kg will melt in one square kilometer of ice sheet? Answer to 3 sig figs.",
+     "points": 5,
+     "topic": "e",
+     "answerSource": "key",
+     "explanation": "Q = 6.7 W/m² × 10⁶ m² × 14,400 s = 9.648 × 10¹⁰ J; m = Q/Lf = 9.648 × 10¹⁰ / 3.34 × 10⁵ = 2.89 × 10⁵ kg.",
+     "value": 289000.0,
+     "tol": 3000,
+     "unit": "kg"
+    }
+   ]
+  },
+  {
+   "title": "FRQ #4 - On the EM Spectrum",
+   "questions": [
+    {
+     "id": "f4q1",
+     "num": "FRQ4-1",
+     "type": "free",
+     "prompt": "Identify the atmospheric constituent gases corresponding to spectra A, B, C, & D, respectively.",
+     "points": 4,
+     "topic": "c",
+     "answerSource": "key",
+     "explanation": "CH₄ and N₂O have narrow bands near 3.3/7.7 μm and 4.5/7.8 μm; CO₂ has its big 4.3 and 15 μm bands; water vapor absorbs broadly across the IR.",
+     "figures": [
+      {
+       "page": 12,
+       "imgs": [
+        "p12i1"
+       ]
+      }
+     ],
+     "rubric": [
+      {
+       "text": "A: methane (CH₄)",
+       "pts": 1
+      },
+      {
+       "text": "B: nitrous oxide (N₂O)",
+       "pts": 1
+      },
+      {
+       "text": "C: carbon dioxide (CO₂)",
+       "pts": 1
+      },
+      {
+       "text": "D: water vapor (H₂O)",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "A: CH₄, B: N₂O, C: CO₂, D: H₂O."
+    },
+    {
+     "id": "f4q2",
+     "num": "FRQ4-2",
+     "type": "free",
+     "prompt": "The three main atmospheric windows are:",
+     "points": 2,
+     "topic": "a",
+     "answerSource": "key",
+     "explanation": "These are the wavelength ranges where the atmosphere transmits most radiation, so remote sensing works best in them.",
+     "figures": [
+      {
+       "page": 12,
+       "imgs": [
+        "p12i1"
+       ]
+      }
+     ],
+     "rubric": [
+      {
+       "text": "One of: visible, infrared, radio (microwave)",
+       "pts": 1
+      },
+      {
+       "text": "All three: visible, infrared and radio",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Visible, infrared (thermal IR, ~8-14 μm) and radio/microwave."
+    },
+    {
+     "id": "f4q3",
+     "num": "FRQ4-3",
+     "type": "short",
+     "prompt": "In addition to the UV-blocking effects of ozone in the stratosphere, what other mechanism significantly hinders atmospheric transmission of shorter wavelengths?",
+     "points": 2,
+     "topic": "a",
+     "answerSource": "key",
+     "explanation": "Rayleigh scattering scales as 1/λ⁴, so short wavelengths are scattered out of the beam much more.",
+     "accept": [
+      "Rayleigh scattering",
+      "Rayleigh",
+      "scattering"
+     ]
+    },
+    {
+     "id": "f4q4",
+     "num": "FRQ4-4",
+     "type": "free",
+     "prompt": "Atmospheric windows are very important in remote sensing. These are often divided up into finer regions by various conventions. GPM's DPR operates on the IEEE bands Ku and Ka. Identify these abbreviations and supply their frequency ranges.",
+     "points": 2,
+     "topic": "a",
+     "answerSource": "key",
+     "explanation": "The K band (from German kurz, short) sits near the 22 GHz water vapor line, so the bands just under and above it are Ku and Ka. DPR uses 13.6 GHz (Ku) and 35.5 GHz (Ka).",
+     "rubric": [
+      {
+       "text": "Ku = K-under (Kurz-under); Ka = K-above (Kurz-above) (½ each)",
+       "pts": 1
+      },
+      {
+       "text": "Ku: 12-18 GHz; Ka: 27-40 GHz (½ each, close values OK)",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Ku = K-under (\"Kurz-unten\"), 12-18 GHz; Ka = K-above (\"Kurz-above\"), 26.5/27-40 GHz."
+    },
+    {
+     "id": "f4q5",
+     "num": "FRQ4-5",
+     "type": "free",
+     "prompt": "Describe the effect of atmospheric scattering on a remote sensing signal. Why does this mechanism cause this issue?",
+     "points": 4,
+     "topic": "a",
+     "answerSource": "key",
+     "explanation": "Atmospheric correction tries to remove this added path radiance.",
+     "rubric": [
+      {
+       "text": "Adds random, roughly uniform noise / haze",
+       "pts": 1
+      },
+      {
+       "text": "This weakens the contrast of the signal",
+       "pts": 1
+      },
+      {
+       "text": "Because scattering redirects light from other paths (neighboring areas or the atmosphere itself) into the sensor at the target pixel's location, so each pixel is contaminated by light not from the target",
+       "pts": 2
+      }
+     ],
+     "modelAnswer": "Scattering adds a roughly uniform haze (path radiance/noise) that reduces image contrast. It happens because light scattered from other paths, reflected off neighboring areas or scattered by the atmosphere itself, reaches the sensor along the line of sight of the target pixel, so every pixel contains some signal that didn't come from its target."
+    },
+    {
+     "id": "f4q6",
+     "num": "FRQ4-6",
+     "type": "free",
+     "prompt": "In obtaining high quality data, both spectral and radiometric resolution are important. Define these terms.",
+     "points": 2,
+     "topic": "b",
+     "answerSource": "key",
+     "explanation": "More, narrower bands improve spectral resolution; more bits (e.g. 12-bit = 4096 levels) improve radiometric resolution.",
+     "rubric": [
+      {
+       "text": "Spectral resolution: the finest wavelength/frequency intervals (band widths) the sensor can distinguish",
+       "pts": 1
+      },
+      {
+       "text": "Radiometric resolution: the smallest difference in intensity/brightness the sensor can record at a wavelength (number of bits/levels)",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Spectral resolution is how finely a sensor divides the spectrum (the width and number of its bands). Radiometric resolution is how finely it divides brightness, the smallest change in intensity it can record, usually given in bits."
+    },
+    {
+     "id": "f4q7",
+     "num": "FRQ4-7",
+     "type": "numeric",
+     "prompt": "Using the Beer-Lambert Law, find the drop in intensity suffered by a ray of light with initial intensity 0.5 W m⁻² traveling 50 m through a uniform medium with a Naperian optical density of 0.04 m⁻¹. Answer to 3 sig figs.",
+     "points": 4,
+     "topic": "a",
+     "answerSource": "key",
+     "explanation": "I = I₀e^(−μd) = 0.5 e^(−0.04×50) = 0.5 e^(−2) = 0.0677 W/m², so the drop is 0.5 − 0.0677 = 0.432 W/m².",
+     "value": 0.432,
+     "tol": 0.003,
+     "unit": "W/m²"
+    }
+   ]
+  },
+  {
+   "title": "FRQ #5 - Wonderful Weather",
+   "questions": [
+    {
+     "id": "f5q1",
+     "num": "FRQ5-1",
+     "type": "free",
+     "prompt": "For each image, identify the satellite and sensor that took it (for C, two are used, one for the map and one for the 3D model).",
+     "points": 6,
+     "topic": "a",
+     "answerSource": "key",
+     "explanation": "A shows radar reflectivity in dBZ; B shows 532 nm lidar backscatter; C combines GPM's precipitation radar volume with its microwave imager swath.",
+     "context": "Image A: a radar reflectivity curtain (cross-section) through a storm. Image B: a 532 nm total attenuated backscatter curtain (2011-06-16, latitudes −41.86° to −81.76°). Image C: a 3D view of Hurricane Oscar (10/31/2018) with radar reflectivity and isosurface heights.",
+     "figures": [
+      {
+       "page": 13,
+       "box": [
+        0.11,
+        0.105,
+        0.89,
+        0.895
+       ]
+      }
+     ],
+     "rubric": [
+      {
+       "text": "A satellite: CloudSat",
+       "pts": 1
+      },
+      {
+       "text": "A sensor: CPR (Cloud Profiling Radar)",
+       "pts": 1
+      },
+      {
+       "text": "B satellite: CALIPSO",
+       "pts": 1
+      },
+      {
+       "text": "B sensor: CALIOP lidar",
+       "pts": 1
+      },
+      {
+       "text": "C satellite: GPM (Core Observatory)",
+       "pts": 1
+      },
+      {
+       "text": "C sensors: DPR (Dual-frequency Precipitation Radar) and GMI (GPM Microwave Imager)",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "A: CloudSat, Cloud Profiling Radar (CPR). B: CALIPSO, CALIOP (Cloud-Aerosol Lidar with Orthogonal Polarization). C: GPM Core Observatory, DPR (3D model) and GMI (map)."
+    },
+    {
+     "id": "f5q2",
+     "num": "FRQ5-2",
+     "type": "free",
+     "prompt": "What difference in instrumentation causes the blue streaks in B but not A? Explain.",
+     "points": 2,
+     "topic": "a",
+     "answerSource": "key",
+     "explanation": "Longer microwave wavelengths are scattered and absorbed far less by cloud droplets than 532 nm light.",
+     "context": "Image A: a radar reflectivity curtain (cross-section) through a storm. Image B: a 532 nm total attenuated backscatter curtain (2011-06-16, latitudes −41.86° to −81.76°). Image C: a 3D view of Hurricane Oscar (10/31/2018) with radar reflectivity and isosurface heights.",
+     "figures": [
+      {
+       "page": 13,
+       "box": [
+        0.11,
+        0.105,
+        0.89,
+        0.895
+       ]
+      }
+     ],
+     "rubric": [
+      {
+       "text": "A (CloudSat) uses radar; B (CALIPSO) uses lidar",
+       "pts": 1
+      },
+      {
+       "text": "Lidar cannot penetrate optically thick clouds (signal fully attenuated, leaving dark/blue streaks below), while radar microwaves can",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "A is radar and B is lidar. The laser pulse is completely attenuated by optically thick clouds, so the region beneath them shows no return (blue streaks), whereas CloudSat's microwaves pass through clouds."
+    },
+    {
+     "id": "f5q3",
+     "num": "FRQ5-3",
+     "type": "short",
+     "prompt": "What weather phenomenon is featured in A?",
+     "points": 1,
+     "topic": "c",
+     "answerSource": "key",
+     "explanation": "The tall, deep convective tower with a gap (eye) and spreading anvil is a hurricane cross-section.",
+     "context": "Image A: a radar reflectivity curtain (cross-section) through a storm. Image B: a 532 nm total attenuated backscatter curtain (2011-06-16, latitudes −41.86° to −81.76°). Image C: a 3D view of Hurricane Oscar (10/31/2018) with radar reflectivity and isosurface heights.",
+     "figures": [
+      {
+       "page": 13,
+       "box": [
+        0.11,
+        0.105,
+        0.89,
+        0.895
+       ]
+      }
+     ],
+     "accept": [
+      "hurricane",
+      "cyclone",
+      "tropical cyclone",
+      "typhoon",
+      "tropical storm"
+     ]
+    },
+    {
+     "id": "f5q4",
+     "num": "FRQ5-4",
+     "type": "short",
+     "prompt": "What is the identity of the red band at the bottom of A?",
+     "points": 2,
+     "topic": "c",
+     "answerSource": "key",
+     "explanation": "The surface reflects the radar pulse almost completely, giving a strong (red) return along the bottom.",
+     "context": "Image A: a radar reflectivity curtain (cross-section) through a storm. Image B: a 532 nm total attenuated backscatter curtain (2011-06-16, latitudes −41.86° to −81.76°). Image C: a 3D view of Hurricane Oscar (10/31/2018) with radar reflectivity and isosurface heights.",
+     "figures": [
+      {
+       "page": 13,
+       "box": [
+        0.11,
+        0.105,
+        0.89,
+        0.895
+       ]
+      }
+     ],
+     "accept": [
+      "the ground",
+      "ground",
+      "surface",
+      "Earth's surface",
+      "ground return",
+      "ocean surface"
+     ]
+    },
+    {
+     "id": "f5q5",
+     "num": "FRQ5-5",
+     "type": "short",
+     "prompt": "What is the identity of the feature in the upper-right corner of B, at 15-25 km up?",
+     "points": 2,
+     "topic": "c",
+     "answerSource": "key",
+     "explanation": "The faint layer at 15-25 km over Antarctica in June (polar winter) is polar stratospheric clouds.",
+     "context": "Image A: a radar reflectivity curtain (cross-section) through a storm. Image B: a 532 nm total attenuated backscatter curtain (2011-06-16, latitudes −41.86° to −81.76°). Image C: a 3D view of Hurricane Oscar (10/31/2018) with radar reflectivity and isosurface heights.",
+     "figures": [
+      {
+       "page": 13,
+       "box": [
+        0.11,
+        0.105,
+        0.89,
+        0.895
+       ]
+      }
+     ],
+     "accept": [
+      "polar stratospheric clouds",
+      "PSC",
+      "PSCs",
+      "polar stratospheric cloud",
+      "nacreous clouds",
+      "nacreous cloud"
+     ]
+    },
+    {
+     "id": "f5q6",
+     "num": "FRQ5-6",
+     "type": "free",
+     "prompt": "Explain this feature's significance from a climate change perspective.",
+     "points": 2,
+     "topic": "d",
+     "answerSource": "key",
+     "explanation": "PSCs form only in extreme cold, and stratospheric cooling linked to greenhouse gases can make them more common.",
+     "context": "Image A: a radar reflectivity curtain (cross-section) through a storm. Image B: a 532 nm total attenuated backscatter curtain (2011-06-16, latitudes −41.86° to −81.76°). Image C: a 3D view of Hurricane Oscar (10/31/2018) with radar reflectivity and isosurface heights.",
+     "figures": [
+      {
+       "page": 13,
+       "box": [
+        0.11,
+        0.105,
+        0.89,
+        0.895
+       ]
+      }
+     ],
+     "rubric": [
+      {
+       "text": "PSCs contain nitric acid (HNO₃) / provide surfaces for reactions",
+       "pts": 1
+      },
+      {
+       "text": "They catalyze (enable) stratospheric ozone depletion by activating chlorine",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Polar stratospheric clouds contain nitric acid and ice; reactions on their surfaces turn chlorine reservoirs into active chlorine, which destroys ozone when sunlight returns, driving the Antarctic ozone hole."
+    },
+    {
+     "id": "f5q7",
+     "num": "FRQ5-7",
+     "type": "free",
+     "prompt": "A precipitation radar like the one that produced image C can gain polarization information to determine precipitation type. How does it distinguish snow and rain?",
+     "points": 2.0,
+     "topic": "a",
+     "answerSource": "key",
+     "explanation": "Comparing H and V returns (differential reflectivity) reveals particle shape and so precipitation type.",
+     "context": "Image A: a radar reflectivity curtain (cross-section) through a storm. Image B: a 532 nm total attenuated backscatter curtain (2011-06-16, latitudes −41.86° to −81.76°). Image C: a 3D view of Hurricane Oscar (10/31/2018) with radar reflectivity and isosurface heights.",
+     "figures": [
+      {
+       "page": 13,
+       "box": [
+        0.11,
+        0.105,
+        0.89,
+        0.895
+       ]
+      }
+     ],
+     "rubric": [
+      {
+       "text": "Snow backscatters horizontal and vertical polarization about equally",
+       "pts": 0.5
+      },
+      {
+       "text": "because snow particles are roughly spherical/randomly oriented",
+       "pts": 0.5
+      },
+      {
+       "text": "Rain backscatters more horizontally polarized energy",
+       "pts": 0.5
+      },
+      {
+       "text": "because falling raindrops are oblate (flattened horizontally)",
+       "pts": 0.5
+      }
+     ],
+     "modelAnswer": "Snow returns about equal horizontal and vertical backscatter because the particles look roughly spherical (randomly oriented); large raindrops are flattened (oblate) as they fall, so they return more horizontally polarized energy."
+    },
+    {
+     "id": "f5q8",
+     "num": "FRQ5-8",
+     "type": "free",
+     "prompt": "What difference in mechanism enables Satellite C to generate a 3D model while A and B can only produce ground-track cross sections?",
+     "points": 2,
+     "topic": "a",
+     "answerSource": "key",
+     "explanation": "Scanning across track adds the second horizontal dimension needed for a 3D volume.",
+     "context": "Image A: a radar reflectivity curtain (cross-section) through a storm. Image B: a 532 nm total attenuated backscatter curtain (2011-06-16, latitudes −41.86° to −81.76°). Image C: a 3D view of Hurricane Oscar (10/31/2018) with radar reflectivity and isosurface heights.",
+     "figures": [
+      {
+       "page": 13,
+       "box": [
+        0.11,
+        0.105,
+        0.89,
+        0.895
+       ]
+      }
+     ],
+     "rubric": [
+      {
+       "text": "C's radar is electronically steered and scans across track (cross-track/whisk-broom scanning)",
+       "pts": 1
+      },
+      {
+       "text": "A and B are fixed nadir-pointing radar/lidar",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "GPM's DPR is an electronically steered (phased-array) radar that scans back and forth across the track, building a 3D swath; CloudSat's radar and CALIPSO's lidar only point straight down (nadir), giving a 2D curtain along the ground track."
+    },
+    {
+     "id": "f5q9",
+     "num": "FRQ5-9",
+     "type": "mc",
+     "prompt": "Which hemisphere is this image in?",
+     "points": 1,
+     "topic": "c",
+     "answerSource": "key",
+     "explanation": "The cyclone's spiral bands rotate counterclockwise, which happens in the Northern Hemisphere because of the Coriolis effect.",
+     "figures": [
+      {
+       "page": 14,
+       "imgs": [
+        "p14i1"
+       ]
+      }
+     ],
+     "choices": [
+      "Northern Hemisphere",
+      "Southern Hemisphere"
+     ],
+     "answer": 0
+    },
+    {
+     "id": "f5q10",
+     "num": "FRQ5-10",
+     "type": "free",
+     "prompt": "What two main forces interact to form a cyclone?",
+     "points": 2,
+     "topic": "d",
+     "answerSource": "key",
+     "explanation": "Their near balance (with friction near the surface) gives the cyclone's rotating inflow.",
+     "rubric": [
+      {
+       "text": "Coriolis force",
+       "pts": 1
+      },
+      {
+       "text": "Pressure gradient force",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "The pressure gradient force (pulling air toward low pressure) and the Coriolis force (deflecting it) together make air spiral around the low."
+    },
+    {
+     "id": "f5q11",
+     "num": "FRQ5-11",
+     "type": "short",
+     "prompt": "What is the name of the yellow band on this map?",
+     "points": 1,
+     "topic": "c",
+     "answerSource": "key",
+     "explanation": "The band of heavy rain/water vapor near the equator is the ITCZ, where the trade winds converge.",
+     "figures": [
+      {
+       "page": 14,
+       "imgs": [
+        "p14i2"
+       ]
+      }
+     ],
+     "accept": [
+      "Intertropical Convergence Zone",
+      "ITCZ",
+      "Inter Tropical Convergence Zone",
+      "doldrums"
+     ]
+    },
+    {
+     "id": "f5q12",
+     "num": "FRQ5-12",
+     "type": "short",
+     "prompt": "This region is the result of what global atmospheric circulation pattern?",
+     "points": 1,
+     "topic": "d",
+     "answerSource": "key",
+     "explanation": "The rising branch of the Hadley cells, where the trade winds of both hemispheres meet, creates the ITCZ.",
+     "figures": [
+      {
+       "page": 14,
+       "imgs": [
+        "p14i2"
+       ]
+      }
+     ],
+     "accept": [
+      "Hadley cells",
+      "Hadley cell",
+      "Hadley circulation"
+     ]
+    },
+    {
+     "id": "f5q13",
+     "num": "FRQ5-13",
+     "type": "short",
+     "prompt": "What is the name of the surface region where the trade winds and westerlies diverge?",
+     "points": 1,
+     "topic": "d",
+     "answerSource": "key",
+     "explanation": "Around 30° latitude, air sinking from the Hadley cells spreads out at the surface toward the trade winds and westerlies: the calm horse latitudes.",
+     "accept": [
+      "horse latitudes",
+      "subtropical high",
+      "subtropical ridge",
+      "subtropical high pressure belt"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "FRQ #6 - The Jubilant J-World",
+   "questions": [
+    {
+     "id": "f6q1",
+     "num": "FRQ6-1",
+     "type": "numeric",
+     "prompt": "The planet Jearth has a mass of 7.89 × 10²⁵ kg and the same radius as Earth. They want to launch a satellite of negligible mass into Jeostationary orbit. If one jay (a day on Jearth) is as long as 2 Earth days, what must be the altitude of the orbit? (answer in km)",
+     "points": 8,
+     "topic": "b",
+     "answerSource": "key",
+     "explanation": "Kepler's third law: r³ = GMT²/(4π²) with T = 172,800 s and GM = 5.266 × 10¹⁵ m³/s² gives r = 1.585 × 10⁸ m. Altitude = r − R = 1.585 × 10⁸ − 6.371 × 10⁶ = 1.521 × 10⁸ m = 1.521 × 10⁵ km.",
+     "context": "Jarlotte & Jaavo live on Jearth. Give all answers to three decimal places of precision. Jearth has a mass of 7.89 × 10²⁵ kg and the same radius as Earth (6.371 × 10⁶ m); one Jearth day is 2 Earth days.",
+     "value": 152100.0,
+     "tol": 800,
+     "unit": "km"
+    },
+    {
+     "id": "f6q2",
+     "num": "FRQ6-2",
+     "type": "mc",
+     "prompt": "Would Jarlotte consider an orbit with radius 10⁶ m Low Jearth Orbit or High Jearth Orbit?",
+     "points": 2,
+     "topic": "b",
+     "answerSource": "corrected",
+     "explanation": "CORRECTED: the key says High because \"10⁶ meters exceeds the calculated Jeostationary altitude,\" but the geostationary radius is 1.585 × 10⁸ m, far larger than 10⁶ m, so the orbit is on the low side. (A 10⁶ m radius is actually smaller than Jearth itself, so the question was probably meant to use a different number.)",
+     "context": "Jarlotte & Jaavo live on Jearth. Give all answers to three decimal places of precision. Jearth has a mass of 7.89 × 10²⁵ kg and the same radius as Earth (6.371 × 10⁶ m); one Jearth day is 2 Earth days.",
+     "choices": [
+      "Low Jearth Orbit",
+      "High Jearth Orbit"
+     ],
+     "answer": 0
+    },
+    {
+     "id": "f6q3",
+     "num": "FRQ6-3",
+     "type": "numeric",
+     "prompt": "Jearth has an effective equilibrium temperature of 350 K. Assuming the Jearth emits like a perfect blackbody, how much radiant flux (W m⁻²) does a satellite at the altitude calculated in 1. receive?",
+     "points": 5,
+     "topic": "e",
+     "answerSource": "key",
+     "explanation": "Surface flux σT⁴ = 5.67 × 10⁻⁸ × 350⁴ = 850.9 W/m². Flux falls off as (R/r)²: 850.9 × (6.371 × 10⁶ / 1.585 × 10⁸)² = 1.375 W/m².",
+     "context": "Jarlotte & Jaavo live on Jearth. Give all answers to three decimal places of precision. Jearth has a mass of 7.89 × 10²⁵ kg and the same radius as Earth (6.371 × 10⁶ m); one Jearth day is 2 Earth days.",
+     "value": 1.375,
+     "tol": 0.01,
+     "unit": "W/m²"
+    },
+    {
+     "id": "f6q4",
+     "num": "FRQ6-4",
+     "type": "free",
+     "prompt": "At what radiometric wavelength would the satellite most reliably detect subtle variations in the Jearth's radiation along its surface? Explain your answer.",
+     "points": 5,
+     "topic": "e",
+     "answerSource": "key",
+     "explanation": "Wien's displacement law locates the peak of a 350 K blackbody in the thermal infrared.",
+     "context": "Jarlotte & Jaavo live on Jearth. Give all answers to three decimal places of precision. Jearth has a mass of 7.89 × 10²⁵ kg and the same radius as Earth (6.371 × 10⁶ m); one Jearth day is 2 Earth days.",
+     "rubric": [
+      {
+       "text": "The best wavelength is the peak of Jearth's blackbody curve, where emitted radiance is greatest, so variations are largest and easiest to detect",
+       "pts": 3
+      },
+      {
+       "text": "Uses Wien's displacement law: λmax = 2.898 × 10⁻³ m·K / T",
+       "pts": 1
+      },
+      {
+       "text": "λ = 8.280 μm",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "About 8.280 μm. By Wien's law λmax = 2.898 × 10⁻³ / 350 = 8.280 × 10⁻⁶ m. At the peak of the emission curve the radiance is greatest, so small temperature differences produce the largest absolute changes in signal, which a sensor picks up most easily."
+    },
+    {
+     "id": "f6q5",
+     "num": "FRQ6-5",
+     "type": "numeric",
+     "prompt": "The Jun, Jearth's parent star, also behaves like a blackbody. If the Jearth has an albedo of 0.25 and orbits the Jun, which has a radius of 6.7 × 10⁸ m, at a distance of 1.8 × 10¹¹ m, what must be the effective temperature of the Jun? Assume Jearth has no atmosphere.",
+     "points": 10,
+     "topic": "e",
+     "answerSource": "key",
+     "explanation": "Energy balance gives T_eq = T_star √(R_star/2d) (1 − α)^(1/4). So T_star = 350 / (√(6.7 × 10⁸ / 3.6 × 10¹¹) × 0.75^0.25) = 350 / (0.04314 × 0.9306) = 8718 K.",
+     "context": "Jarlotte & Jaavo live on Jearth. Give all answers to three decimal places of precision. Jearth has a mass of 7.89 × 10²⁵ kg and the same radius as Earth (6.371 × 10⁶ m); one Jearth day is 2 Earth days.",
+     "value": 8718,
+     "tol": 40,
+     "unit": "K"
+    },
+    {
+     "id": "f6q6",
+     "num": "FRQ6-6",
+     "type": "numeric",
+     "prompt": "If Jearth has an orbital period of 1.5 Earth years, what's the mass of the Jun?",
+     "points": 5,
+     "topic": "b",
+     "answerSource": "key",
+     "explanation": "Kepler's third law: M = 4π²a³/(GT²) with a = 1.8 × 10¹¹ m and T = 1.5 × 365 × 86,400 s = 4.730 × 10⁷ s, giving M = 1.542 × 10³⁰ kg.",
+     "context": "Jarlotte & Jaavo live on Jearth. Give all answers to three decimal places of precision. Jearth has a mass of 7.89 × 10²⁵ kg and the same radius as Earth (6.371 × 10⁶ m); one Jearth day is 2 Earth days.",
+     "value": 1.542e+30,
+     "tol": 1e+28,
+     "unit": "kg"
+    }
+   ]
+  }
+ ]
+}
