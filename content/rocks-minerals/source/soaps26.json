@@ -1,0 +1,1511 @@
+{
+ "id": "soaps26",
+ "title": "SOAPS (Penn State) Invitational 2026",
+ "tournament": "SOAPS (Penn State) Invitational",
+ "year": 2026,
+ "division": "C",
+ "timeLimit": 50,
+ "officialKey": true,
+ "notes": "Science Olympiad at Penn State, January 17, 2026. Answers are from the official key. Stations 1, 2 and 5 used physical specimens with no photos, so their identification questions were skipped and the follow-ups name the samples. One 6-point Station 11 answer (fluorite's industrial uses) had no matching question on the slides and was left out, so the total here is less than the test's 181.",
+ "skipped": [
+  {
+   "num": "1.1A",
+   "reason": "identify Sample A (green aventurine); it was a physical specimen with no photo in the files"
+  },
+  {
+   "num": "1.1B",
+   "reason": "identify Sample B (rock crystal); it was a physical specimen with no photo in the files"
+  },
+  {
+   "num": "1.1C",
+   "reason": "identify Sample C (amethyst); it was a physical specimen with no photo in the files"
+  },
+  {
+   "num": "1.1D",
+   "reason": "identify Sample D (red jasper); it was a physical specimen with no photo in the files"
+  },
+  {
+   "num": "2.1A",
+   "reason": "identify Sample A (granite); it was a physical specimen with no photo in the files"
+  },
+  {
+   "num": "2.1B",
+   "reason": "identify Sample B (obsidian); it was a physical specimen with no photo in the files"
+  },
+  {
+   "num": "5.1A",
+   "reason": "identify Sample A (magnetite); it was a physical specimen with no photo in the files"
+  },
+  {
+   "num": "5.1B",
+   "reason": "identify Sample B (green calcite); it was a physical specimen with no photo in the files"
+  },
+  {
+   "num": "5.1C",
+   "reason": "identify Sample C (gypsum rosette (satin spar)); it was a physical specimen with no photo in the files"
+  },
+  {
+   "num": "5.1D",
+   "reason": "identify Sample D (blue quartz); it was a physical specimen with no photo in the files"
+  },
+  {
+   "num": "5.1E",
+   "reason": "identify Sample E (fluorite); it was a physical specimen with no photo in the files"
+  },
+  {
+   "num": "11 (uses)",
+   "reason": "the key has a 6-point answer on fluorite's industrial uses (hydrofluoric acid, steel/aluminum flux, glass and ceramics) with no matching question on the slides, so it wasn't included"
+  }
+ ],
+ "sections": [
+  {
+   "title": "Station 1: Quartzes [13]",
+   "questions": [
+    {
+     "id": "s1q2",
+     "num": "1.2",
+     "type": "short",
+     "prompt": "Name the formula of the compound that primarily composes Samples A-D.",
+     "points": 2,
+     "topic": "b",
+     "answerSource": "key",
+     "context": "Station 1 had four physical quartz-family samples (no photos): A green aventurine, B rock crystal, C amethyst, D red jasper.",
+     "explanation": "Aventurine, rock crystal, amethyst and jasper are all forms of quartz/silica, silicon dioxide.",
+     "accept": [
+      "SiO₂",
+      "SiO2",
+      "silicon dioxide",
+      "silica"
+     ]
+    },
+    {
+     "id": "s1q3",
+     "num": "1.3",
+     "type": "short",
+     "prompt": "Which mineral is Sample C commonly used to mimic?",
+     "points": 2,
+     "topic": "a",
+     "answerSource": "key",
+     "context": "Station 1 had four physical quartz-family samples (no photos): A green aventurine, B rock crystal, C amethyst, D red jasper.",
+     "explanation": "Most citrine on the market is heat-treated amethyst; heating turns the purple color yellow to orange.",
+     "accept": [
+      "citrine",
+      "citrine quartz"
+     ]
+    },
+    {
+     "id": "s1q4",
+     "num": "1.4",
+     "type": "free",
+     "prompt": "Describe the process by which Sample C can be used to mimic another mineral. (Tiebreaker)",
+     "points": 3,
+     "topic": "a",
+     "answerSource": "key",
+     "context": "Station 1 had four physical quartz-family samples (no photos): A green aventurine, B rock crystal, C amethyst, D red jasper.",
+     "explanation": "Heat changes the oxidation state/arrangement of the iron color centers in amethyst, turning purple to yellow-orange (citrine).",
+     "rubric": [
+      {
+       "text": "Amethyst is heat-treated (roughly 400-500 °C / 800-900 °F)",
+       "pts": 2
+      },
+      {
+       "text": "which changes its color from purple to yellow/orange, so it looks like citrine",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Amethyst is heated to high temperature (about 800-900 °F); the heat alters the iron-related color centers so the purple color turns bright yellow to orange, and it is sold as citrine."
+    },
+    {
+     "id": "s1q5",
+     "num": "1.5",
+     "type": "mc",
+     "prompt": "Which of the samples does not share its crystal system with the others?",
+     "points": 2,
+     "topic": "a",
+     "answerSource": "key",
+     "context": "Station 1 had four physical quartz-family samples (no photos): A green aventurine, B rock crystal, C amethyst, D red jasper.",
+     "explanation": "The key's answer is the red jasper: it is an opaque, microcrystalline (cryptocrystalline) aggregate with no visible crystal form, unlike the other samples.",
+     "choices": [
+      "Sample A (green aventurine)",
+      "Sample B (rock crystal)",
+      "Sample C (amethyst)",
+      "Sample D (red jasper)"
+     ],
+     "answer": 3
+    }
+   ]
+  },
+  {
+   "title": "Station 2: Igneous Rocks [15]",
+   "questions": [
+    {
+     "id": "s2q2a",
+     "num": "2.2A",
+     "type": "short",
+     "prompt": "Describe the texture of Sample A.",
+     "points": 2,
+     "topic": "c",
+     "answerSource": "key",
+     "context": "Station 2 had two physical igneous rock samples (no photos): A granite, B obsidian.",
+     "explanation": "Granite cooled slowly underground, so its interlocking crystals are large enough to see: phaneritic (coarse-grained).",
+     "accept": [
+      "phaneritic",
+      "coarse-grained",
+      "coarse grained",
+      "phaneritic coarse-grained",
+      "granular"
+     ]
+    },
+    {
+     "id": "s2q2b",
+     "num": "2.2B",
+     "type": "short",
+     "prompt": "Describe the texture of Sample B.",
+     "points": 2,
+     "topic": "c",
+     "answerSource": "key",
+     "context": "Station 2 had two physical igneous rock samples (no photos): A granite, B obsidian.",
+     "explanation": "Obsidian is lava that cooled so fast no crystals could form, giving a glassy texture.",
+     "accept": [
+      "glassy",
+      "vitreous",
+      "glass",
+      "glassy (no crystals)"
+     ]
+    },
+    {
+     "id": "s2q3",
+     "num": "2.3",
+     "type": "free",
+     "prompt": "Name and describe the most common formation environment for Sample A.",
+     "points": 5,
+     "topic": "c",
+     "answerSource": "key",
+     "context": "Station 2 had two physical igneous rock samples (no photos): A granite, B obsidian.",
+     "explanation": "Granite is plutonic: it crystallizes slowly from felsic magma deep in the crust, typically in large batholiths.",
+     "rubric": [
+      {
+       "text": "Names a batholith (large pluton)",
+       "pts": 2
+      },
+      {
+       "text": "Intrusive/plutonic: magma cools slowly deep in the crust",
+       "pts": 2
+      },
+      {
+       "text": "Result: large mass of coarse-grained rock",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "A batholith: a huge intrusive (plutonic) body where felsic magma cools slowly deep within the crust, producing a large mass of coarse-grained rock."
+    },
+    {
+     "id": "s2q4",
+     "num": "2.4",
+     "type": "short",
+     "prompt": "Name a rock similar to Sample A, which forms with feldspar grains over 1 cm across, and describe its texture.",
+     "points": 2,
+     "topic": "c",
+     "answerSource": "key",
+     "context": "Station 2 had two physical igneous rock samples (no photos): A granite, B obsidian.",
+     "explanation": "Pegmatite is a granite-like rock with exceptionally large crystals (over 1 cm), a pegmatitic texture, grown from water-rich late-stage magma.",
+     "accept": [
+      "pegmatite",
+      "pegmatite, pegmatitic",
+      "granite pegmatite",
+      "pegmatitic"
+     ]
+    },
+    {
+     "id": "s2q5",
+     "num": "2.5",
+     "type": "mc",
+     "prompt": "Which of the following environments does Sample B not form in?",
+     "points": 2,
+     "topic": "c",
+     "answerSource": "key",
+     "context": "Station 2 had two physical igneous rock samples (no photos): A granite, B obsidian.",
+     "explanation": "Obsidian needs very rapid cooling, as in lava flows or thin chilled dikes and sills; a laccolith is a thick intrusion that cools slowly.",
+     "choices": [
+      "Lava flow",
+      "Sill",
+      "Laccolith",
+      "Dike"
+     ],
+     "answer": 2
+    }
+   ]
+  },
+  {
+   "title": "Station 3: Polymorphs [16]",
+   "questions": [
+    {
+     "id": "s3q1a",
+     "num": "3.1A",
+     "type": "short",
+     "prompt": "Identify Sample A.",
+     "points": 1,
+     "topic": "b",
+     "answerSource": "key",
+     "explanation": "Dark gray, metallic, flaky mass: graphite (pure carbon).",
+     "figures": [
+      {
+       "media": "image19.jpg"
+      }
+     ],
+     "accept": [
+      "graphite"
+     ]
+    },
+    {
+     "id": "s3q1b",
+     "num": "3.1B",
+     "type": "short",
+     "prompt": "Identify Sample B.",
+     "points": 1,
+     "topic": "a",
+     "answerSource": "key",
+     "explanation": "The blue-green blocky feldspar is amazonite, the green variety of microcline.",
+     "figures": [
+      {
+       "media": "image13.jpg"
+      }
+     ],
+     "accept": [
+      "microcline",
+      "amazonite",
+      "microcline feldspar",
+      "K-feldspar"
+     ]
+    },
+    {
+     "id": "s3q1c",
+     "num": "3.1C",
+     "type": "short",
+     "prompt": "Identify Sample C.",
+     "points": 1,
+     "topic": "a",
+     "answerSource": "key",
+     "explanation": "Long blue bladed crystals: kyanite.",
+     "figures": [
+      {
+       "media": "image11.jpg"
+      }
+     ],
+     "accept": [
+      "kyanite"
+     ]
+    },
+    {
+     "id": "s3q1d",
+     "num": "3.1D",
+     "type": "short",
+     "prompt": "Identify Sample D.",
+     "points": 1,
+     "topic": "a",
+     "answerSource": "key",
+     "explanation": "Pale, glassy rhombohedral crystals: calcite.",
+     "figures": [
+      {
+       "media": "image2.jpg"
+      }
+     ],
+     "accept": [
+      "calcite"
+     ]
+    },
+    {
+     "id": "s3q1e",
+     "num": "3.1E",
+     "type": "short",
+     "prompt": "Identify Sample E.",
+     "points": 1,
+     "topic": "a",
+     "answerSource": "key",
+     "explanation": "Orange radiating prismatic crystals (a 'sputnik' cluster) are classic aragonite.",
+     "figures": [
+      {
+       "media": "image7.png"
+      }
+     ],
+     "accept": [
+      "aragonite"
+     ]
+    },
+    {
+     "id": "s3q1f",
+     "num": "3.1F",
+     "type": "short",
+     "prompt": "Identify Sample F.",
+     "points": 1,
+     "topic": "a",
+     "answerSource": "key",
+     "explanation": "Coarse prismatic gray-pink-brown crystals in a metamorphic mass: andalusite.",
+     "figures": [
+      {
+       "media": "image16.jpg"
+      }
+     ],
+     "accept": [
+      "andalusite",
+      "chiastolite"
+     ]
+    },
+    {
+     "id": "s3q1g",
+     "num": "3.1G",
+     "type": "short",
+     "prompt": "Identify Sample G.",
+     "points": 1,
+     "topic": "a",
+     "answerSource": "key",
+     "explanation": "A clear, adamantine octahedral crystal in dark kimberlite: diamond.",
+     "figures": [
+      {
+       "media": "image8.jpg"
+      }
+     ],
+     "accept": [
+      "diamond"
+     ]
+    },
+    {
+     "id": "s3q1h",
+     "num": "3.1H",
+     "type": "short",
+     "prompt": "Identify Sample H.",
+     "points": 1,
+     "topic": "a",
+     "answerSource": "key",
+     "explanation": "Pink-orange blocky feldspar with good cleavage: orthoclase.",
+     "figures": [
+      {
+       "media": "image9.jpg"
+      }
+     ],
+     "accept": [
+      "orthoclase",
+      "orthoclase feldspar",
+      "K-feldspar",
+      "potassium feldspar"
+     ]
+    },
+    {
+     "id": "s3q2a",
+     "num": "3.2A",
+     "type": "mc",
+     "prompt": "Match Sample A with its polymorph from Samples E-H.",
+     "points": 2,
+     "topic": "b",
+     "answerSource": "key",
+     "context": "Samples at Station 3: A graphite, B microcline, C kyanite, D calcite, E aragonite, F andalusite, G diamond, H orthoclase.",
+     "explanation": "Graphite and diamond are both pure carbon (C).",
+     "choices": [
+      "Sample E",
+      "Sample F",
+      "Sample G",
+      "Sample H"
+     ],
+     "answer": 2
+    },
+    {
+     "id": "s3q2b",
+     "num": "3.2B",
+     "type": "mc",
+     "prompt": "Match Sample B with its polymorph from Samples E-H.",
+     "points": 2,
+     "topic": "b",
+     "answerSource": "key",
+     "context": "Samples at Station 3: A graphite, B microcline, C kyanite, D calcite, E aragonite, F andalusite, G diamond, H orthoclase.",
+     "explanation": "Microcline and orthoclase are both KAlSi₃O₈ (potassium feldspar).",
+     "choices": [
+      "Sample E",
+      "Sample F",
+      "Sample G",
+      "Sample H"
+     ],
+     "answer": 3
+    },
+    {
+     "id": "s3q2c",
+     "num": "3.2C",
+     "type": "mc",
+     "prompt": "Match Sample C with its polymorph from Samples E-H.",
+     "points": 2,
+     "topic": "b",
+     "answerSource": "key",
+     "context": "Samples at Station 3: A graphite, B microcline, C kyanite, D calcite, E aragonite, F andalusite, G diamond, H orthoclase.",
+     "explanation": "Kyanite and andalusite (with sillimanite) are the Al₂SiO₅ polymorphs.",
+     "choices": [
+      "Sample E",
+      "Sample F",
+      "Sample G",
+      "Sample H"
+     ],
+     "answer": 1
+    },
+    {
+     "id": "s3q2d",
+     "num": "3.2D",
+     "type": "mc",
+     "prompt": "Match Sample D with its polymorph from Samples E-H.",
+     "points": 2,
+     "topic": "b",
+     "answerSource": "key",
+     "context": "Samples at Station 3: A graphite, B microcline, C kyanite, D calcite, E aragonite, F andalusite, G diamond, H orthoclase.",
+     "explanation": "Calcite (trigonal) and aragonite (orthorhombic) are both CaCO₃.",
+     "choices": [
+      "Sample E",
+      "Sample F",
+      "Sample G",
+      "Sample H"
+     ],
+     "answer": 0
+    }
+   ]
+  },
+  {
+   "title": "Station 4: Metamorphic Rocks [14]",
+   "questions": [
+    {
+     "id": "s4q1a",
+     "num": "4.1A",
+     "type": "short",
+     "prompt": "Identify Sample A.",
+     "points": 1,
+     "topic": "e",
+     "answerSource": "key",
+     "explanation": "Alternating light (feldspar/quartz) and dark (mafic) mineral bands: gneissic banding, so gneiss.",
+     "figures": [
+      {
+       "media": "image18.jpg"
+      }
+     ],
+     "accept": [
+      "gneiss",
+      "banded gneiss"
+     ]
+    },
+    {
+     "id": "s4q1b",
+     "num": "4.1B",
+     "type": "short",
+     "prompt": "Identify Sample B.",
+     "points": 1,
+     "topic": "e",
+     "answerSource": "key",
+     "explanation": "Fine-grained foliated rock with a silky, wavy sheen: phyllite.",
+     "figures": [
+      {
+       "media": "image14.jpg"
+      }
+     ],
+     "accept": [
+      "phyllite"
+     ]
+    },
+    {
+     "id": "s4q1c",
+     "num": "4.1C",
+     "type": "short",
+     "prompt": "Identify Sample C.",
+     "points": 1,
+     "topic": "e",
+     "answerSource": "key",
+     "explanation": "Massive, sugary, light gray nonfoliated rock: quartzite.",
+     "figures": [
+      {
+       "media": "image10.jpg"
+      }
+     ],
+     "accept": [
+      "quartzite"
+     ]
+    },
+    {
+     "id": "s4q1d",
+     "num": "4.1D",
+     "type": "short",
+     "prompt": "Identify Sample D.",
+     "points": 1,
+     "topic": "e",
+     "answerSource": "key",
+     "explanation": "Very fine-grained, dark, dull rock that splits into flat sheets (slaty cleavage): slate.",
+     "figures": [
+      {
+       "media": "image20.jpg"
+      }
+     ],
+     "accept": [
+      "slate"
+     ]
+    },
+    {
+     "id": "s4q2",
+     "num": "4.2",
+     "type": "multi",
+     "prompt": "Which of the following elements aid in the composition of minerals that can be found in the lighter bands of Sample A? (Select all that apply.) (Tiebreaker)",
+     "points": 3,
+     "topic": "b",
+     "answerSource": "key",
+     "context": "Samples at Station 4: A gneiss, B phyllite, C quartzite, D slate.",
+     "explanation": "The light bands of gneiss are felsic minerals: quartz and feldspars (K-feldspar KAlSi₃O₈, albite NaAlSi₃O₈), so K, Na and Al; Mg and Fe go into the dark bands (biotite, hornblende).",
+     "figures": [
+      {
+       "media": "image18.jpg"
+      }
+     ],
+     "choices": [
+      "Potassium",
+      "Magnesium",
+      "Sodium",
+      "Aluminum",
+      "Iron"
+     ],
+     "answers": [
+      0,
+      2,
+      3
+     ]
+    },
+    {
+     "id": "s4q3",
+     "num": "4.3",
+     "type": "free",
+     "prompt": "True or False: All of the samples at this station tend to form through contact metamorphism. Justify your answer.",
+     "points": 7,
+     "topic": "e",
+     "answerSource": "key",
+     "context": "Samples at Station 4: A gneiss, B phyllite, C quartzite, D slate.",
+     "explanation": "Contact metamorphism is heat without directed pressure, so it makes nonfoliated rocks; gneiss, phyllite and slate are foliated (regional metamorphism).",
+     "rubric": [
+      {
+       "text": "False",
+       "pts": 1
+      },
+      {
+       "text": "Contact metamorphism: magma intrudes nearby rock and heats it, causing recrystallization (little directed pressure)",
+       "pts": 2
+      },
+      {
+       "text": "It cannot produce the foliation seen in Samples A, B and D (gneiss, phyllite, slate), which need regional metamorphism/directed pressure",
+       "pts": 2
+      },
+      {
+       "text": "Only quartzite (C) can form by contact metamorphism",
+       "pts": 2
+      }
+     ],
+     "modelAnswer": "False. Contact metamorphism happens when magma intrudes and bakes nearby rock, recrystallizing it without strong directed pressure, so it makes nonfoliated rocks. Gneiss, phyllite and slate are foliated, which requires directed pressure (regional metamorphism). Of these samples only quartzite can form by contact metamorphism."
+    }
+   ]
+  },
+  {
+   "title": "Station 5: Hardness [17]",
+   "questions": [
+    {
+     "id": "s5q2",
+     "num": "5.2",
+     "type": "free",
+     "prompt": "Rank the samples in ascending order of hardness on the Mohs scale (softest first).",
+     "points": 5,
+     "topic": "a",
+     "answerSource": "key",
+     "context": "Station 5 had five physical mineral samples (no photos): A magnetite, B green calcite, C gypsum rosette (fibrous satin spar), D blue quartz, E fluorite.",
+     "explanation": "Gypsum 2 < calcite 3 < fluorite 4 < magnetite 5.5-6.5 < quartz 7. (The slide says A-D, but the key ranks all five samples.)",
+     "rubric": [
+      {
+       "text": "1st (softest): C (gypsum, 2)",
+       "pts": 1
+      },
+      {
+       "text": "2nd: B (calcite, 3)",
+       "pts": 1
+      },
+      {
+       "text": "3rd: E (fluorite, 4)",
+       "pts": 1
+      },
+      {
+       "text": "4th: A (magnetite, ~6)",
+       "pts": 1
+      },
+      {
+       "text": "5th (hardest): D (quartz, 7)",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "C, B, E, A, D (gypsum 2, calcite 3, fluorite 4, magnetite ~6, quartz 7)."
+    },
+    {
+     "id": "s5q3",
+     "num": "5.3",
+     "type": "multi",
+     "prompt": "Which of the samples could not be scratched by a copper penny? (Select all that apply.)",
+     "points": 3,
+     "topic": "a",
+     "answerSource": "key",
+     "context": "Station 5 had five physical mineral samples (no photos): A magnetite, B green calcite, C gypsum rosette (fibrous satin spar), D blue quartz, E fluorite.",
+     "explanation": "A copper penny is about 3-3.5; magnetite (~6), quartz (7) and fluorite (4) are harder, while gypsum and calcite can be scratched.",
+     "choices": [
+      "A (magnetite)",
+      "B (calcite)",
+      "C (gypsum)",
+      "D (quartz)",
+      "E (fluorite)"
+     ],
+     "answers": [
+      0,
+      3,
+      4
+     ]
+    },
+    {
+     "id": "s5q4",
+     "num": "5.4",
+     "type": "free",
+     "prompt": "Describe the mineral habit of Sample C, and describe the environment in which it typically forms.",
+     "points": 4,
+     "topic": "a",
+     "answerSource": "key",
+     "context": "Station 5 had five physical mineral samples (no photos): A magnetite, B green calcite, C gypsum rosette (fibrous satin spar), D blue quartz, E fluorite.",
+     "explanation": "Gypsum rosettes (desert roses) are radiating clusters of bladed crystals that grow as water evaporates in arid basins.",
+     "rubric": [
+      {
+       "text": "Habit: rosette (radiating clusters of bladed/platy crystals; fibrous satin spar also accepted)",
+       "pts": 2
+      },
+      {
+       "text": "Forms as a sedimentary evaporite in arid environments as water evaporates",
+       "pts": 2
+      }
+     ],
+     "modelAnswer": "It has a rosette habit (radiating bladed crystals, a 'desert rose'). It forms as a sedimentary evaporite in arid environments when saline water evaporates."
+    }
+   ]
+  },
+  {
+   "title": "Station 6: Sedimentary Rocks (Coal) [9]",
+   "questions": [
+    {
+     "id": "s6q1a",
+     "num": "6.1A",
+     "type": "short",
+     "prompt": "Identify Sample A.",
+     "points": 1,
+     "topic": "d",
+     "answerSource": "key",
+     "explanation": "Shiny, almost metallic black coal with conchoidal breaks: anthracite.",
+     "figures": [
+      {
+       "media": "image17.jpg"
+      }
+     ],
+     "accept": [
+      "anthracite",
+      "anthracite coal",
+      "hard coal"
+     ]
+    },
+    {
+     "id": "s6q1b",
+     "num": "6.1B",
+     "type": "short",
+     "prompt": "Identify Sample B.",
+     "points": 1,
+     "topic": "d",
+     "answerSource": "key",
+     "explanation": "Dull, brownish-black, crumbly coal: lignite.",
+     "figures": [
+      {
+       "media": "image12.jpg"
+      }
+     ],
+     "accept": [
+      "lignite",
+      "lignite coal",
+      "brown coal"
+     ]
+    },
+    {
+     "id": "s6q1c",
+     "num": "6.1C",
+     "type": "short",
+     "prompt": "Identify Sample C.",
+     "points": 1,
+     "topic": "d",
+     "answerSource": "key",
+     "explanation": "Black coal with dull and bright bands, less lustrous than anthracite: bituminous.",
+     "figures": [
+      {
+       "media": "image15.jpg"
+      }
+     ],
+     "accept": [
+      "bituminous coal",
+      "bituminous",
+      "soft coal"
+     ]
+    },
+    {
+     "id": "s6q2",
+     "num": "6.2",
+     "type": "mc",
+     "prompt": "Which of these samples is most likely to have carbon content ranging from 60-70%? (Tiebreaker)",
+     "points": 2,
+     "topic": "d",
+     "answerSource": "key",
+     "context": "Samples at Station 6: A anthracite, B lignite, C bituminous coal.",
+     "explanation": "Lignite is the lowest-rank coal, with roughly 60-70% carbon (dry, ash-free basis); bituminous and anthracite are richer in carbon.",
+     "choices": [
+      "Sample A",
+      "Sample B",
+      "Sample C"
+     ],
+     "answer": 1
+    },
+    {
+     "id": "s6q3",
+     "num": "6.3",
+     "type": "mc",
+     "prompt": "The largest deposit of which of these samples is found in the Coal Region of Northeastern Pennsylvania?",
+     "points": 2,
+     "topic": "d",
+     "answerSource": "key",
+     "context": "Samples at Station 6: A anthracite, B lignite, C bituminous coal.",
+     "explanation": "Northeastern Pennsylvania holds the largest anthracite deposits in the United States (the Anthracite Coal Region).",
+     "choices": [
+      "Sample A",
+      "Sample B",
+      "Sample C"
+     ],
+     "answer": 0
+    },
+    {
+     "id": "s6q4",
+     "num": "6.4",
+     "type": "mc",
+     "prompt": "Which of these samples is not considered a sedimentary rock?",
+     "points": 2,
+     "topic": "e",
+     "answerSource": "key",
+     "context": "Samples at Station 6: A anthracite, B lignite, C bituminous coal.",
+     "explanation": "Anthracite has been changed by heat and pressure, so it is considered a (low-grade) metamorphic rock.",
+     "choices": [
+      "Sample A",
+      "Sample B",
+      "Sample C"
+     ],
+     "answer": 0
+    }
+   ]
+  },
+  {
+   "title": "Station 7: Green Minerals [14]",
+   "questions": [
+    {
+     "id": "s7q1a",
+     "num": "7.1A",
+     "type": "short",
+     "prompt": "Identify Sample A.",
+     "points": 1,
+     "topic": "a",
+     "answerSource": "key",
+     "explanation": "Bright green with concentric light/dark banding and botryoidal 'eyes': malachite.",
+     "figures": [
+      {
+       "media": "image3.jpg"
+      }
+     ],
+     "accept": [
+      "malachite"
+     ]
+    },
+    {
+     "id": "s7q1b",
+     "num": "7.1B",
+     "type": "short",
+     "prompt": "Identify Sample B.",
+     "points": 1,
+     "topic": "a",
+     "answerSource": "key",
+     "explanation": "Opaque blue-green nodular mass with brown matrix: turquoise.",
+     "figures": [
+      {
+       "media": "image6.jpg"
+      }
+     ],
+     "accept": [
+      "turquoise"
+     ]
+    },
+    {
+     "id": "s7q1c",
+     "num": "7.1C",
+     "type": "short",
+     "prompt": "Identify Sample C.",
+     "points": 1,
+     "topic": "a",
+     "answerSource": "key",
+     "explanation": "The key identifies this green-and-dark crystalline specimen as augite, a pyroxene.",
+     "figures": [
+      {
+       "media": "image5.jpg"
+      }
+     ],
+     "accept": [
+      "augite",
+      "pyroxene"
+     ]
+    },
+    {
+     "id": "s7q1d",
+     "num": "7.1D",
+     "type": "short",
+     "prompt": "Identify Sample D.",
+     "points": 1,
+     "topic": "a",
+     "answerSource": "key",
+     "explanation": "The key identifies this pale green, translucent, foliated specimen as talc.",
+     "figures": [
+      {
+       "media": "image1.jpg"
+      }
+     ],
+     "accept": [
+      "talc",
+      "soapstone",
+      "steatite"
+     ]
+    },
+    {
+     "id": "s7q2a",
+     "num": "7.2A",
+     "type": "short",
+     "prompt": "What is the mineral group (class) of Sample A?",
+     "points": 1,
+     "topic": "b",
+     "answerSource": "key",
+     "context": "Samples at Station 7: A malachite, B turquoise, C augite, D talc.",
+     "explanation": "Malachite, Cu₂CO₃(OH)₂, is a copper carbonate.",
+     "accept": [
+      "carbonate",
+      "carbonates"
+     ]
+    },
+    {
+     "id": "s7q2b",
+     "num": "7.2B",
+     "type": "short",
+     "prompt": "What is the mineral group (class) of Sample B?",
+     "points": 1,
+     "topic": "b",
+     "answerSource": "key",
+     "context": "Samples at Station 7: A malachite, B turquoise, C augite, D talc.",
+     "explanation": "Turquoise, CuAl₆(PO₄)₄(OH)₈·4H₂O, is a phosphate.",
+     "accept": [
+      "phosphate",
+      "phosphates"
+     ]
+    },
+    {
+     "id": "s7q2c",
+     "num": "7.2C",
+     "type": "short",
+     "prompt": "What is the mineral group (class) of Sample C?",
+     "points": 1,
+     "topic": "b",
+     "answerSource": "key",
+     "context": "Samples at Station 7: A malachite, B turquoise, C augite, D talc.",
+     "explanation": "Augite is a pyroxene, a single-chain silicate (inosilicate).",
+     "accept": [
+      "silicate",
+      "silicates",
+      "inosilicate",
+      "pyroxene",
+      "chain silicate"
+     ]
+    },
+    {
+     "id": "s7q2d",
+     "num": "7.2D",
+     "type": "short",
+     "prompt": "What is the mineral group (class) of Sample D?",
+     "points": 1,
+     "topic": "b",
+     "answerSource": "key",
+     "context": "Samples at Station 7: A malachite, B turquoise, C augite, D talc.",
+     "explanation": "Talc, Mg₃Si₄O₁₀(OH)₂, is a sheet silicate (phyllosilicate).",
+     "accept": [
+      "silicate",
+      "silicates",
+      "phyllosilicate",
+      "sheet silicate"
+     ]
+    },
+    {
+     "id": "s7q3",
+     "num": "7.3",
+     "type": "mc",
+     "prompt": "Sample A reacts with dilute hydrochloric acid (HCl) because it contains which component?",
+     "points": 2,
+     "topic": "b",
+     "answerSource": "key",
+     "context": "Samples at Station 7: A malachite, B turquoise, C augite, D talc.",
+     "explanation": "Carbonate minerals fizz in HCl as the carbonate ion releases CO₂; malachite is a copper carbonate.",
+     "choices": [
+      "Sulfate",
+      "Carbonate",
+      "Chloride",
+      "Silicate"
+     ],
+     "answer": 1
+    },
+    {
+     "id": "s7q4",
+     "num": "7.4",
+     "type": "short",
+     "prompt": "Sample B usually shows a web-like pattern of dark lines. What is this feature called? (Tiebreaker)",
+     "points": 2,
+     "topic": "a",
+     "answerSource": "key",
+     "context": "Samples at Station 7: A malachite, B turquoise, C augite, D talc.",
+     "explanation": "The dark host rock veining through turquoise is called spiderweb matrix.",
+     "accept": [
+      "spiderweb matrix",
+      "spiderwebbing",
+      "spider web matrix",
+      "spiderweb",
+      "matrix",
+      "matrix veining"
+     ]
+    },
+    {
+     "id": "s7q5",
+     "num": "7.5",
+     "type": "mc",
+     "prompt": "Sample C typically forms in which type of igneous rock?",
+     "points": 2,
+     "topic": "c",
+     "answerSource": "key",
+     "context": "Samples at Station 7: A malachite, B turquoise, C augite, D talc.",
+     "explanation": "Augite is a common pyroxene in mafic rocks such as basalt and gabbro.",
+     "choices": [
+      "Rhyolite",
+      "Granite",
+      "Basalt",
+      "Pegmatite"
+     ],
+     "answer": 2
+    }
+   ]
+  },
+  {
+   "title": "Station 8: Metamorphism [16]",
+   "questions": [
+    {
+     "id": "s8q1",
+     "num": "8.1",
+     "type": "mc",
+     "prompt": "True or False: Fossils can survive intense metamorphism.",
+     "points": 2,
+     "topic": "e",
+     "answerSource": "key",
+     "explanation": "Intense heat, pressure and recrystallization destroy fossils; only low-grade metamorphic rocks may keep distorted fossils.",
+     "choices": [
+      "True",
+      "False"
+     ],
+     "answer": 1
+    },
+    {
+     "id": "s8q2",
+     "num": "8.2",
+     "type": "mc",
+     "prompt": "True or False: Metamorphism can occur without any melting of the rock.",
+     "points": 2,
+     "topic": "e",
+     "answerSource": "key",
+     "explanation": "Metamorphism happens in the solid state; if the rock melts, it becomes magma and igneous processes take over.",
+     "choices": [
+      "True",
+      "False"
+     ],
+     "answer": 0
+    },
+    {
+     "id": "s8q3",
+     "num": "8.3",
+     "type": "mc",
+     "prompt": "Which change is LEAST likely during metamorphism?",
+     "points": 2,
+     "topic": "e",
+     "answerSource": "key",
+     "explanation": "Vesicles are gas bubbles trapped in cooling lava, an igneous feature; metamorphism grows crystals, new minerals and foliation.",
+     "choices": [
+      "Increase in crystal size",
+      "Formation of new minerals",
+      "Development of foliation",
+      "Formation of bubbles and vesicles"
+     ],
+     "answer": 3
+    },
+    {
+     "id": "s8q4",
+     "num": "8.4",
+     "type": "free",
+     "prompt": "A sample of gneiss is found in a mountain belt. Discuss what the presence of this high-grade metamorphic rock indicates about the tectonic history and forces that affected the region.",
+     "points": 8,
+     "topic": "e",
+     "answerSource": "key",
+     "explanation": "High-grade gneiss forms deep in the crust under high temperature and directed pressure, typical of mountain building at convergent boundaries.",
+     "rubric": [
+      {
+       "text": "The region was once part of a convergent plate boundary",
+       "pts": 2
+      },
+      {
+       "text": "Rocks experienced high heat and pressure (deep burial)",
+       "pts": 2
+      },
+      {
+       "text": "Strong compressional (directed) forces",
+       "pts": 2
+      },
+      {
+       "text": "Continental collision / mountain building (orogeny)",
+       "pts": 2
+      }
+     ],
+     "modelAnswer": "Gneiss forms under high temperature and pressure deep in the crust with strong directed stress. Finding it in a mountain belt means the region was a convergent boundary where continents collided, compressing and deeply burying rock; it was later uplifted and exposed by erosion."
+    },
+    {
+     "id": "s8q5",
+     "num": "8.5",
+     "type": "mc",
+     "prompt": "A mineral that forms only at specific metamorphic conditions (e.g., garnet) is called:",
+     "points": 2,
+     "topic": "e",
+     "answerSource": "key",
+     "explanation": "Index minerals (chlorite, biotite, garnet, staurolite, kyanite, sillimanite) mark particular metamorphic grades.",
+     "choices": [
+      "A cement mineral",
+      "An index mineral",
+      "A sedimentary marker",
+      "Porphyroclast"
+     ],
+     "answer": 1
+    }
+   ]
+  },
+  {
+   "title": "Station 9: Bowen's Reaction Series [18]",
+   "questions": [
+    {
+     "id": "s9q1",
+     "num": "9.1",
+     "type": "mc",
+     "prompt": "Minerals at the bottom of Bowen's Reaction Series generally form in which type of magma?",
+     "points": 2,
+     "topic": "c",
+     "answerSource": "key",
+     "explanation": "The last minerals to crystallize (K-feldspar, muscovite, quartz) are silica-rich and form felsic rocks such as granite.",
+     "choices": [
+      "Mafic",
+      "Felsic",
+      "Ultramafic",
+      "Intermediate"
+     ],
+     "answer": 1
+    },
+    {
+     "id": "s9q2",
+     "num": "9.2",
+     "type": "mc",
+     "prompt": "Which of the following minerals would crystallize first at the highest temperatures according to Bowen's Reaction Series?",
+     "points": 2,
+     "topic": "c",
+     "answerSource": "key",
+     "explanation": "Olivine is at the top of the discontinuous branch, crystallizing first at about 1200 °C or more.",
+     "choices": [
+      "Quartz",
+      "Biotite",
+      "Olivine",
+      "Muscovite"
+     ],
+     "answer": 2
+    },
+    {
+     "id": "s9q3",
+     "num": "9.3",
+     "type": "free",
+     "prompt": "Using the answer above, list two industrial/geological uses of the mineral.",
+     "points": 4,
+     "topic": "f",
+     "answerSource": "key",
+     "context": "The mineral from the previous question is olivine.",
+     "explanation": "Olivine is dense, refractory and acts as a flux, so it is used in metallurgy, foundry sand, refractories and aggregate.",
+     "rubric": [
+      {
+       "text": "First correct use: e.g., metallurgy/steel flux (removes impurities), foundry sand substitute for silica sand, refractory lining for furnaces/kilns, aggregate/road material or ballast, heat storage, gemstone (peridot)",
+       "pts": 2
+      },
+      {
+       "text": "Second correct use from the list",
+       "pts": 2
+      }
+     ],
+     "modelAnswer": "Slag conditioner/flux in steelmaking and foundry sand (instead of silica sand); refractory linings for furnaces and kilns; aggregate in road surfaces or ballast; thermal heat storage."
+    },
+    {
+     "id": "s9q4",
+     "num": "9.4",
+     "type": "free",
+     "prompt": "What property of the mineral makes it suitable for those uses?",
+     "points": 4,
+     "topic": "f",
+     "answerSource": "key",
+     "context": "The mineral from the previous question is olivine.",
+     "explanation": "Olivine's high melting point, density and heat capacity suit high-temperature and heavy-duty uses.",
+     "rubric": [
+      {
+       "text": "First property: high melting point / thermal stability, high density, high hardness, flux behavior, or high heat capacity",
+       "pts": 2
+      },
+      {
+       "text": "Second property from the list",
+       "pts": 2
+      }
+     ],
+     "modelAnswer": "It has a very high melting point and thermal stability, high density and hardness, high heat capacity, and behaves chemically as a flux."
+    },
+    {
+     "id": "s9q5",
+     "num": "9.5",
+     "type": "free",
+     "prompt": "Explain why this mineral would weather quickly at Earth's surface in regards to composition and structure.",
+     "points": 5,
+     "topic": "f",
+     "answerSource": "key",
+     "context": "The mineral from the previous question is olivine.",
+     "explanation": "Goldich's dissolution series mirrors Bowen's: minerals that form at the highest temperatures are least stable at surface conditions.",
+     "rubric": [
+      {
+       "text": "It forms at very high temperature",
+       "pts": 1
+      },
+      {
+       "text": "so it is unstable at surface conditions",
+       "pts": 1
+      },
+      {
+       "text": "Its structure (isolated SiO₄ tetrahedra linked only by Fe/Mg) allows chemical weathering",
+       "pts": 1
+      },
+      {
+       "text": "Easily altered by water and oxygen (Fe²⁺ oxidizes)",
+       "pts": 1
+      },
+      {
+       "text": "Rapidly broken down in low-temperature surface environments",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Olivine crystallizes at the highest temperatures, so it is far from equilibrium at Earth's surface. Its isolated SiO₄ tetrahedra are held together only by Fe and Mg ions, which water and oxygen easily remove or oxidize, so it breaks down quickly in cool, wet surface conditions."
+    }
+   ]
+  },
+  {
+   "title": "Station 10: Sedimentary Rocks [21]",
+   "questions": [
+    {
+     "id": "s10q1",
+     "num": "10.1",
+     "type": "free",
+     "prompt": "Why do sedimentary rocks often contain fossils, while igneous and metamorphic rocks rarely do?",
+     "points": 8,
+     "topic": "d",
+     "answerSource": "key",
+     "explanation": "Sedimentary rocks form gently at the surface where organisms live and get buried; igneous and metamorphic rocks form with heat that destroys remains.",
+     "rubric": [
+      {
+       "text": "Sedimentary rocks form at Earth's surface at low temperature and pressure",
+       "pts": 2
+      },
+      {
+       "text": "Organisms are buried by sediment, which preserves them",
+       "pts": 2
+      },
+      {
+       "text": "Igneous rocks form from magma/lava whose heat destroys organic remains",
+       "pts": 2
+      },
+      {
+       "text": "Metamorphic rocks form under high heat and pressure that destroy or distort fossils",
+       "pts": 2
+      }
+     ],
+     "modelAnswer": "Sedimentary rocks form at low temperature and pressure at the surface, where dead organisms are quickly buried by sediment and preserved. Igneous rocks crystallize from molten rock, which destroys any remains, and metamorphism's heat, pressure and recrystallization destroy or distort fossils."
+    },
+    {
+     "id": "s10q2",
+     "num": "10.2",
+     "type": "mc",
+     "prompt": "True or False: Chemical sedimentary rocks form when dissolved minerals precipitate out of water. (Tiebreaker)",
+     "points": 2,
+     "topic": "d",
+     "answerSource": "key",
+     "explanation": "Rocks like rock salt, gypsum, chert and some limestones form when dissolved ions precipitate from water.",
+     "choices": [
+      "True",
+      "False"
+     ],
+     "answer": 0
+    },
+    {
+     "id": "s10q3",
+     "num": "10.3",
+     "type": "free",
+     "prompt": "Why are sedimentary rocks the best recorders of past climate conditions?",
+     "points": 3,
+     "topic": "d",
+     "answerSource": "key",
+     "explanation": "They form at the surface in contact with air, water and life, so their features and chemistry record surface conditions.",
+     "rubric": [
+      {
+       "text": "They contain fossils and sedimentary structures (cross-bedding, ripple marks, mud cracks)",
+       "pts": 1
+      },
+      {
+       "text": "Their chemical signatures preserve water temperature/conditions",
+       "pts": 1
+      },
+      {
+       "text": "They form at the surface, so they record weathering, erosion and climate",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "They form at the surface, so they record the weathering, erosion and climate of the time; they preserve fossils and structures such as cross-beds, ripple marks and mud cracks; and their chemistry (e.g., isotopes, evaporites) records past temperature and water conditions."
+    },
+    {
+     "id": "s10q4",
+     "num": "10.4",
+     "type": "free",
+     "prompt": "Why do chemical sedimentary rocks (e.g., limestone) often form in warm, shallow marine environments?",
+     "points": 4,
+     "topic": "d",
+     "answerSource": "key",
+     "explanation": "Warm, sunny, clear shallow seas favor calcite-secreting life and CaCO₃ precipitation (it is less soluble in warm water).",
+     "rubric": [
+      {
+       "text": "High biological activity: corals and other organisms produce lots of calcium carbonate",
+       "pts": 1
+      },
+      {
+       "text": "Clear water with little sediment to dilute the carbonate",
+       "pts": 1
+      },
+      {
+       "text": "Water is saturated with calcium carbonate, aiding precipitation",
+       "pts": 1
+      },
+      {
+       "text": "More sunlight and warm temperatures (CO₂ less soluble, so CaCO₃ precipitates)",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Warm, sunlit shallow seas support abundant corals, shellfish and algae that make calcium carbonate; the clear water carries little mud to dilute it; and warm water holds less CO₂, so it is saturated in CaCO₃, which precipitates."
+    },
+    {
+     "id": "s10q5",
+     "num": "10.5",
+     "type": "free",
+     "prompt": "What is cross-bedding, and what can it reveal about the depositional environment of the sedimentary layer?",
+     "points": 4,
+     "topic": "d",
+     "answerSource": "key",
+     "explanation": "Cross-beds are inclined layers left by migrating ripples or dunes; their dip shows the current or wind direction.",
+     "rubric": [
+      {
+       "text": "Cross-bedding: angled layers within horizontal sedimentary beds, formed by migrating ripples or dunes",
+       "pts": 2
+      },
+      {
+       "text": "Reveals water/wind flow direction, the environment type and its energy conditions",
+       "pts": 2
+      }
+     ],
+     "modelAnswer": "Cross-bedding is sets of inclined layers inside a horizontal bed, formed as ripples or dunes migrate. The dip direction shows which way the water or wind flowed, and the size and shape indicate the environment (river, beach, desert dunes) and its energy."
+    }
+   ]
+  },
+  {
+   "title": "Station 11: Fluorite [16]",
+   "context": "Mineral Sample A is a colorful, translucent mineral that commonly forms cubic crystals, exhibits perfect octahedral cleavage, has a hardness of 4, and often occurs in hydrothermal veins.",
+   "questions": [
+    {
+     "id": "s11q1",
+     "num": "11.1",
+     "type": "short",
+     "prompt": "What is the chemical formula of Sample A?",
+     "points": 2,
+     "topic": "b",
+     "answerSource": "key",
+     "explanation": "Cubic crystals, octahedral cleavage and hardness 4 describe fluorite, calcium fluoride.",
+     "accept": [
+      "CaF₂",
+      "CaF2"
+     ]
+    },
+    {
+     "id": "s11q2",
+     "num": "11.2",
+     "type": "short",
+     "prompt": "What is the mineral class of Sample A?",
+     "points": 2,
+     "topic": "b",
+     "answerSource": "key",
+     "explanation": "Fluorite is a fluoride, part of the halide class.",
+     "accept": [
+      "halide",
+      "halides",
+      "halide (fluoride)",
+      "fluoride"
+     ]
+    },
+    {
+     "id": "s11q3",
+     "num": "11.3",
+     "type": "mc",
+     "prompt": "Sample A is often found in hydrothermal veins. Which process is responsible for its formation?",
+     "points": 2,
+     "topic": "a",
+     "answerSource": "claude",
+     "confidence": "high",
+     "explanation": "Hydrothermal veins form when minerals precipitate from hot, water-rich solutions moving through cracks.",
+     "choices": [
+      "Evaporation in lakes",
+      "Magmatic differentiation",
+      "Precipitation from hot aqueous solutions",
+      "Metamorphism of shale"
+     ],
+     "answer": 2
+    },
+    {
+     "id": "s11q4",
+     "num": "11.4",
+     "type": "mc",
+     "prompt": "Sample A sometimes forms in colors like purple, green, yellow, or blue. This variety is due to:",
+     "points": 2,
+     "topic": "a",
+     "answerSource": "key",
+     "explanation": "Fluorite is allochromatic: trace impurities (rare earths, etc.) and radiation defects color the otherwise colorless mineral.",
+     "choices": [
+      "Changes in hardness",
+      "Different crystal habits",
+      "Trace element impurities",
+      "Reaction with HCl"
+     ],
+     "answer": 2
+    },
+    {
+     "id": "s11q5",
+     "num": "11.5",
+     "type": "short",
+     "prompt": "Which element is extracted from Sample A for industrial purposes?",
+     "points": 2,
+     "topic": "f",
+     "answerSource": "key",
+     "explanation": "Fluorite is the main ore of fluorine, used to make hydrofluoric acid, fluorochemicals and flux.",
+     "accept": [
+      "fluorine",
+      "F"
+     ]
+    },
+    {
+     "id": "s11q6",
+     "num": "11.6",
+     "type": "free",
+     "prompt": "Identify at least two other minerals that commonly occur with Sample A in hydrothermal veins.",
+     "points": 2,
+     "topic": "f",
+     "answerSource": "key",
+     "explanation": "Fluorite veins commonly carry quartz, calcite, barite and lead-zinc sulfides.",
+     "rubric": [
+      {
+       "text": "First correct mineral: quartz, calcite, sphalerite, barite, pyrite, galena or dolomite",
+       "pts": 1
+      },
+      {
+       "text": "Second correct mineral from the list",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Quartz, calcite, barite, galena, sphalerite (also pyrite, dolomite)."
+    }
+   ]
+  },
+  {
+   "title": "Station 12: Rock Description IDs [12]",
+   "context": "Four rock samples from a laboratory study are labeled as Samples W, X, Y, and Z. Identify each rock from its description.",
+   "questions": [
+    {
+     "id": "s12qw",
+     "num": "12.W",
+     "type": "short",
+     "prompt": "Sample W is a hard, fine-grained rock that is gray in color, breaks with smooth, curved surfaces called conchoidal fracture, forms from silica accumulation often derived from microfossils, and was found in a marine sedimentary setting.\nIdentify Sample W.",
+     "points": 3,
+     "topic": "d",
+     "answerSource": "key",
+     "explanation": "Hard, microcrystalline silica with conchoidal fracture from accumulated siliceous microfossils (radiolarians, diatoms) is chert.",
+     "accept": [
+      "chert",
+      "flint"
+     ]
+    },
+    {
+     "id": "s12qx",
+     "num": "12.X",
+     "type": "short",
+     "prompt": "Sample X is a gray rock that splits into thin sheets due to fissility, may contain fossils, and formed in a low-energy depositional environment, in this case, found in a lagoon.\nIdentify Sample X.",
+     "points": 3,
+     "topic": "d",
+     "answerSource": "key",
+     "explanation": "Fissility (splitting into thin layers) in a fine mud rock from quiet water is the defining feature of shale.",
+     "accept": [
+      "shale"
+     ]
+    },
+    {
+     "id": "s12qy",
+     "num": "12.Y",
+     "type": "short",
+     "prompt": "Sample Y is a light gray rock that often contains fossils, reacts vigorously with dilute hydrochloric acid due to its calcite content, and was formed in a shallow, warm marine environment.\nIdentify Sample Y.",
+     "points": 3,
+     "topic": "d",
+     "answerSource": "key",
+     "explanation": "A calcite rock that fizzes in acid and forms in warm shallow seas is limestone.",
+     "accept": [
+      "limestone",
+      "fossiliferous limestone"
+     ]
+    },
+    {
+     "id": "s12qz",
+     "num": "12.Z",
+     "type": "short",
+     "prompt": "Sample Z is a very light, porous, chalky white rock composed primarily of silica from microscopic shells, and was found in a lake rich in microscopic organisms.\nIdentify Sample Z.",
+     "points": 3,
+     "topic": "d",
+     "answerSource": "key",
+     "explanation": "Light, porous, chalky rock made of silica diatom shells is diatomite (chalk would be calcite and fizz).",
+     "accept": [
+      "diatomite",
+      "diatomaceous earth",
+      "kieselguhr"
+     ]
+    }
+   ]
+  }
+ ]
+}

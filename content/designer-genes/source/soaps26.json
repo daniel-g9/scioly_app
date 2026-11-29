@@ -1,0 +1,2648 @@
+{
+ "id": "soaps26",
+ "title": "SOAPS (Penn State) Invitational 2026",
+ "tournament": "SOAPS (Penn State) Invitational",
+ "year": 2026,
+ "division": "C",
+ "timeLimit": 50,
+ "officialKey": true,
+ "notes": "Answers come from the official multiple-choice and free-response keys (318 points; the header says \"2025 SOAPS Invitational\" but it was held January 17, 2026). The key left 59a blank, so that answer was worked out; two key errors were corrected: 9-10 (a red × white snapdragon cross gives all pink offspring, an answer that was missing from the choices, so it was added) and 52h (Taq polymerase comes from a bacterium, not an archaeon). (TB) marks tiebreaker questions. Questions 49, 58 and 59d are about the lac/trp operons and blue-white screening, which are not in the 2027 rules.",
+ "skipped": [],
+ "sections": [
+  {
+   "title": "Part 1: Multiple Choice",
+   "questions": [
+    {
+     "id": "q1",
+     "num": "1",
+     "type": "mc",
+     "points": 1,
+     "topic": "a",
+     "answerSource": "key",
+     "prompt": "An organism with both a dominant and recessive allele for a specific gene (i.e. has two different alleles for one gene) would best be described as which of the following?",
+     "explanation": "Having two different alleles of a gene is the definition of heterozygous.",
+     "choices": [
+      "Hemizygous",
+      "Heterozygous",
+      "Homozygous",
+      "Nullizygous"
+     ],
+     "answer": 1
+    },
+    {
+     "id": "q2",
+     "num": "2",
+     "type": "mc",
+     "points": 1,
+     "topic": "a",
+     "answerSource": "key",
+     "context": "Tay-Sachs disease is inherited through an autosomal recessive pattern of inheritance. Let R represent the dominant allele and r represent the recessive allele.",
+     "prompt": "What is the genotype of an individual with Tay-Sachs disease?",
+     "explanation": "An autosomal recessive disease only shows in homozygous recessive (rr) individuals.",
+     "choices": [
+      "RR",
+      "Rr",
+      "rr",
+      "There are multiple possible genotypes"
+     ],
+     "answer": 2
+    },
+    {
+     "id": "q3",
+     "num": "3",
+     "type": "mc",
+     "points": 1,
+     "topic": "a",
+     "answerSource": "key",
+     "context": "Tay-Sachs disease is inherited through an autosomal recessive pattern of inheritance. Let R represent the dominant allele and r represent the recessive allele.",
+     "prompt": "What is the genotype of a carrier for Tay-Sachs disease?",
+     "explanation": "A carrier has one disease allele but is unaffected, so is heterozygous Rr.",
+     "choices": [
+      "RR",
+      "Rr",
+      "rr",
+      "There are multiple possible genotypes"
+     ],
+     "answer": 1
+    },
+    {
+     "id": "q4",
+     "num": "4",
+     "type": "mc",
+     "points": 1,
+     "topic": "a",
+     "answerSource": "key",
+     "context": "Tay-Sachs disease is inherited through an autosomal recessive pattern of inheritance. Let R represent the dominant allele and r represent the recessive allele.",
+     "prompt": "If a homozygous dominant parent has a child with an individual with Tay-Sachs disease, what will the most probable genotype of their child?",
+     "explanation": "RR × rr can only give Rr children: one R from one parent and one r from the other.",
+     "choices": [
+      "RR",
+      "Rr",
+      "rr",
+      "They are all equally likely"
+     ],
+     "answer": 1
+    },
+    {
+     "id": "q5",
+     "num": "5",
+     "type": "mc",
+     "points": 2,
+     "topic": "a",
+     "answerSource": "key",
+     "context": "Tay-Sachs disease is inherited through an autosomal recessive pattern of inheritance. Let R represent the dominant allele and r represent the recessive allele.",
+     "prompt": "If two unaffected parents have a child with Tay-Sachs disease, what is the probability of their second child also having Tay-Sachs disease?",
+     "explanation": "An affected child proves both unaffected parents are Rr carriers, and each child of Rr × Rr has a 1/4 chance of being rr.",
+     "choices": [
+      "1/4",
+      "1/3",
+      "1/2",
+      "2/3",
+      "3/4"
+     ],
+     "answer": 0
+    },
+    {
+     "id": "q6",
+     "num": "6",
+     "type": "mc",
+     "points": 5,
+     "topic": "a",
+     "answerSource": "key",
+     "context": "Tay-Sachs disease is inherited through an autosomal recessive pattern of inheritance. Let R represent the dominant allele and r represent the recessive allele.",
+     "prompt": "If one parent is known to be a carrier, and the other parent does not have Tay-Sachs disease and had one parent with no family history of Tay-Sachs disease and another that was a carrier, what is the probability of their second child having Tay-Sachs disease given that their first child does not have Tay-Sachs disease? The second parent does not know their genotype. (TB)",
+     "explanation": "The second parent (from RR × Rr) is Rr with prior 1/2. An unaffected first child updates this: P(Rr) = (1/2·3/4)/(1/2·1 + 1/2·3/4) = 3/7. Then P(second child rr) = 3/7 × 1/4 = 3/28.",
+     "choices": [
+      "1/16",
+      "1/8",
+      "3/28",
+      "1/7",
+      "1/6",
+      "2/15",
+      "1/5",
+      "5/24",
+      "3/16",
+      "3/8"
+     ],
+     "answer": 2
+    },
+    {
+     "id": "q7",
+     "num": "7",
+     "type": "mc",
+     "points": 1,
+     "topic": "a",
+     "answerSource": "key",
+     "context": "Snapdragon flowers can be red, pink, or white, and this flower color is controlled by a gene. Plants with two red alleles have red flowers, plants with one of each allele have pink flowers, and plants with two white alleles have white flowers.",
+     "prompt": "The color of the flower is best described as which of the following?",
+     "explanation": "Flower color is an observable trait, which is a phenotype.",
+     "choices": [
+      "Allotype",
+      "Genotype",
+      "Phenotype",
+      "Karyotype"
+     ],
+     "answer": 2
+    },
+    {
+     "id": "q8",
+     "num": "8",
+     "type": "mc",
+     "points": 2,
+     "topic": "a",
+     "answerSource": "key",
+     "context": "Snapdragon flowers can be red, pink, or white, and this flower color is controlled by a gene. Plants with two red alleles have red flowers, plants with one of each allele have pink flowers, and plants with two white alleles have white flowers.",
+     "prompt": "What pattern of inheritance is this most emblematic of?",
+     "explanation": "Heterozygotes show an intermediate (pink) blend of the two homozygous phenotypes, which is incomplete dominance.",
+     "choices": [
+      "Codominance",
+      "Incomplete dominance",
+      "Incomplete penetrance",
+      "Overdominance"
+     ],
+     "answer": 1
+    },
+    {
+     "id": "q9",
+     "num": "9",
+     "type": "mc",
+     "points": 2,
+     "topic": "a",
+     "answerSource": "corrected",
+     "context": "Snapdragon flowers can be red, pink, or white, and this flower color is controlled by a gene. Plants with two red alleles have red flowers, plants with one of each allele have pink flowers, and plants with two white alleles have white flowers.",
+     "prompt": "If a red plant and a white plant are mated, what proportion of offspring would be expected to be white?",
+     "explanation": "Corrected: red × white (RR × WW) gives only RW pink offspring, so none are white. The key's 1/4 is the white fraction from a pink × pink cross, and 0 was not among the original choices, so it was added.",
+     "choices": [
+      "1/4",
+      "1/3",
+      "1/2",
+      "2/3",
+      "3/4",
+      "0 (none) [added; not on the original test]"
+     ],
+     "answer": 5
+    },
+    {
+     "id": "q10",
+     "num": "10",
+     "type": "mc",
+     "points": 2,
+     "topic": "a",
+     "answerSource": "corrected",
+     "context": "Snapdragon flowers can be red, pink, or white, and this flower color is controlled by a gene. Plants with two red alleles have red flowers, plants with one of each allele have pink flowers, and plants with two white alleles have white flowers.",
+     "prompt": "In the same cross (red with white), what proportion of offspring would be expected to have pink flowers?",
+     "explanation": "Corrected: every offspring of red × white is heterozygous (pink), so the proportion is 1. The key's 1/2 is the pink fraction from pink × pink, and 'all' was not among the original choices, so it was added.",
+     "choices": [
+      "1/4",
+      "1/3",
+      "1/2",
+      "2/3",
+      "3/4",
+      "1 (all) [added; not on the original test]"
+     ],
+     "answer": 5
+    },
+    {
+     "id": "q11",
+     "num": "11",
+     "type": "multi",
+     "points": 2,
+     "topic": "a",
+     "answerSource": "key",
+     "context": "Snapdragon flowers can be red, pink, or white, and this flower color is controlled by a gene. Plants with two red alleles have red flowers, plants with one of each allele have pink flowers, and plants with two white alleles have white flowers.",
+     "prompt": "If two plants have a red flowered offspring, which of the following could have been the phenotypes of the parents? (select all that apply)",
+     "explanation": "A red child needs a red allele from each parent, so each parent must be red or pink; any cross with a white parent is impossible.",
+     "choices": [
+      "Red/Red",
+      "Red/Pink",
+      "Pink/Pink",
+      "Pink/White",
+      "White/White"
+     ],
+     "answers": [
+      0,
+      1,
+      2
+     ]
+    },
+    {
+     "id": "q12",
+     "num": "12",
+     "type": "mc",
+     "points": 2,
+     "topic": "a",
+     "answerSource": "key",
+     "prompt": "In humans, the effects of mutations in BRCA2 only appear in the phenotype about half of the time. What pattern of inheritance is this most emblematic of?",
+     "explanation": "When only some individuals with a genotype show the phenotype, the trait has incomplete penetrance.",
+     "choices": [
+      "Codominance",
+      "Incomplete dominance",
+      "Incomplete penetrance",
+      "Overdominance"
+     ],
+     "answer": 2
+    },
+    {
+     "id": "q13",
+     "num": "13",
+     "type": "mc",
+     "points": 1,
+     "topic": "b",
+     "answerSource": "key",
+     "prompt": "Which of the following is the first stage of mitosis?",
+     "explanation": "Mitosis goes prophase, (prometaphase), metaphase, anaphase, telophase.",
+     "choices": [
+      "Anaphase",
+      "Metaphase",
+      "Prophase",
+      "Telophase"
+     ],
+     "answer": 2
+    },
+    {
+     "id": "q14",
+     "num": "14",
+     "type": "mc",
+     "points": 1,
+     "topic": "b",
+     "answerSource": "key",
+     "prompt": "A human cell with 45 chromosomes would most likely be an example of which of the following?",
+     "explanation": "Missing one chromosome (2n − 1, monosomy) is an abnormal number of single chromosomes, which is aneuploidy.",
+     "choices": [
+      "Aneuploidy",
+      "Pentaploidy",
+      "Polyploidy",
+      "Trisomy"
+     ],
+     "answer": 0
+    },
+    {
+     "id": "q15",
+     "num": "15",
+     "type": "mc",
+     "points": 2,
+     "topic": "b",
+     "answerSource": "key",
+     "prompt": "How many centrioles are in a typical eukaryotic centrosome?",
+     "explanation": "A centrosome contains a pair of centrioles arranged at right angles.",
+     "choices": [
+      "0",
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9",
+      "10"
+     ],
+     "answer": 2
+    },
+    {
+     "id": "q16",
+     "num": "16",
+     "type": "mc",
+     "points": 2,
+     "topic": "b",
+     "answerSource": "key",
+     "prompt": "How many daughter cells are typically produced from one mother cell in meiosis?",
+     "explanation": "Meiosis has two divisions, so one cell gives four haploid daughter cells.",
+     "choices": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8"
+     ],
+     "answer": 3
+    },
+    {
+     "id": "q17",
+     "num": "17",
+     "type": "mc",
+     "points": 1,
+     "topic": "b",
+     "answerSource": "key",
+     "prompt": "If a somatic cell in a specific species has 2n chromosomes, then how many chromosomes will the daughter cells have?",
+     "explanation": "The key reads this as a follow-up to the meiosis question: a species with 2n somatic chromosomes makes meiotic daughter cells with n. (A somatic cell dividing by mitosis would give 2n daughter cells, so the wording is ambiguous.)",
+     "choices": [
+      "n/2",
+      "n − 1",
+      "n",
+      "2n − 1",
+      "2n",
+      "4n"
+     ],
+     "answer": 2
+    },
+    {
+     "id": "q18",
+     "num": "18",
+     "type": "mc",
+     "points": 2,
+     "topic": "b",
+     "answerSource": "key",
+     "prompt": "In which phase of mitosis does the mitotic spindle pull the chromosomes to be in the center of the spindle poles?",
+     "explanation": "Chromosomes line up on the metaphase plate, midway between the poles, in metaphase.",
+     "choices": [
+      "Anaphase",
+      "Metaphase",
+      "Prophase",
+      "Telophase"
+     ],
+     "answer": 1
+    },
+    {
+     "id": "q19",
+     "num": "19",
+     "type": "mc",
+     "points": 2,
+     "topic": "b",
+     "answerSource": "key",
+     "prompt": "In which phase of mitosis does the nuclear envelope reform around the two sets of chromosomes?",
+     "explanation": "In telophase the chromosomes decondense and new nuclear envelopes form around each set.",
+     "choices": [
+      "Anaphase",
+      "Metaphase",
+      "Prophase",
+      "Telophase"
+     ],
+     "answer": 3
+    },
+    {
+     "id": "q20",
+     "num": "20",
+     "type": "mc",
+     "points": 3,
+     "topic": "b",
+     "answerSource": "key",
+     "prompt": "Which phase of mitosis starts with the ubiquitylation of securins?",
+     "explanation": "APC/C ubiquitylates securin, freeing separase to cleave cohesin, which triggers anaphase.",
+     "choices": [
+      "Anaphase",
+      "Metaphase",
+      "Prophase",
+      "Telophase"
+     ],
+     "answer": 0
+    },
+    {
+     "id": "q21",
+     "num": "21",
+     "type": "mc",
+     "points": 2,
+     "topic": "b",
+     "answerSource": "key",
+     "prompt": "A cell treated with an inhibitor of separases would most likely be arrested at the start of or before which phase of mitosis?",
+     "explanation": "Without separase, cohesin is not cleaved, so sister chromatids cannot separate and the cell cannot enter anaphase.",
+     "choices": [
+      "Anaphase",
+      "Metaphase",
+      "Prophase",
+      "Telophase"
+     ],
+     "answer": 0
+    },
+    {
+     "id": "q22",
+     "num": "22",
+     "type": "mc",
+     "points": 2,
+     "topic": "b",
+     "answerSource": "key",
+     "prompt": "When are sister chromatids separated in meiosis?",
+     "explanation": "Homologs separate in anaphase I; sister chromatids separate in anaphase II.",
+     "choices": [
+      "Metaphase I",
+      "Anaphase I",
+      "Telophase I",
+      "Metaphase II",
+      "Anaphase II"
+     ],
+     "answer": 4
+    },
+    {
+     "id": "q23",
+     "num": "23",
+     "type": "mc",
+     "points": 2,
+     "topic": "b",
+     "answerSource": "key",
+     "prompt": "In which phase of meiosis do homologs align on a plane between the two centrosomes?",
+     "explanation": "Paired homologs (bivalents) line up on the metaphase plate in metaphase I.",
+     "choices": [
+      "Metaphase I",
+      "Anaphase I",
+      "Telophase I",
+      "Metaphase II",
+      "Anaphase II"
+     ],
+     "answer": 0
+    },
+    {
+     "id": "q24",
+     "num": "24",
+     "type": "mc",
+     "points": 3,
+     "topic": "b",
+     "answerSource": "key",
+     "prompt": "In which phase of prophase I does crossing over occur?",
+     "explanation": "Crossing over happens in pachytene, when homologs are fully synapsed; chiasmata become visible in diplotene.",
+     "choices": [
+      "Diakinesis",
+      "Diplotene",
+      "Leptotene",
+      "Pachytene",
+      "Zygotene"
+     ],
+     "answer": 3
+    },
+    {
+     "id": "q25",
+     "num": "25",
+     "type": "mc",
+     "points": 2,
+     "topic": "b",
+     "answerSource": "key",
+     "prompt": "If two daughter cells contain n chromosomes and the other two contain n + 1 and n − 1 chromosomes, this nondisjunction likely resulted from an error in which phase of meiosis?",
+     "explanation": "Nondisjunction in meiosis II affects only one of the two secondary cells, giving two normal gametes plus one n + 1 and one n − 1. A meiosis I error makes all four abnormal.",
+     "choices": [
+      "Metaphase I",
+      "Anaphase I",
+      "Telophase I",
+      "Metaphase II",
+      "Anaphase II"
+     ],
+     "answer": 4
+    },
+    {
+     "id": "q26",
+     "num": "26",
+     "type": "mc",
+     "points": 2,
+     "topic": "c",
+     "answerSource": "key",
+     "prompt": "If a drought occurs and individuals of a specific plant species with deeper root systems are favored and more easily able to survive, then (assuming depth of roots is inherited), what type of selection is this most emblematic of?",
+     "explanation": "Selection favoring one extreme (deeper roots) shifts the mean, which is directional selection.",
+     "choices": [
+      "Directional",
+      "Disruptive",
+      "Equalizing",
+      "Stabilizing"
+     ],
+     "answer": 0
+    },
+    {
+     "id": "q27",
+     "num": "27",
+     "type": "mc",
+     "points": 1,
+     "topic": "c",
+     "answerSource": "key",
+     "prompt": "If a finch is born with a mutant allele that increases its fitness, then how would the frequency of this allele be expected to change over time assuming the allele is not lost by genetic drift?",
+     "explanation": "Natural selection increases the frequency of alleles that increase fitness.",
+     "choices": [
+      "Decrease",
+      "Stay the same",
+      "Increase"
+     ],
+     "answer": 2
+    },
+    {
+     "id": "q28",
+     "num": "28",
+     "type": "mc",
+     "points": 1,
+     "topic": "c",
+     "answerSource": "key",
+     "prompt": "In which of the following population sizes would genetic drift have the most significant effects?",
+     "explanation": "Random sampling error, and thus drift, is strongest in the smallest populations.",
+     "choices": [
+      "10",
+      "100",
+      "1000",
+      "10000"
+     ],
+     "answer": 0
+    },
+    {
+     "id": "q29",
+     "num": "29",
+     "type": "mc",
+     "points": 1,
+     "topic": "c",
+     "answerSource": "key",
+     "prompt": "If 100 birds are blown off to a faraway island, and they cannot easily leave, how would the genetic diversity of the population on this island compare to the original population (assuming the original population is significantly larger)?",
+     "explanation": "This is the founder effect: a small sample carries only part of the original population's alleles.",
+     "choices": [
+      "Lower",
+      "Same",
+      "Higher",
+      "Not enough information"
+     ],
+     "answer": 0
+    },
+    {
+     "id": "q30",
+     "num": "30",
+     "type": "mc",
+     "points": 1,
+     "topic": "e",
+     "answerSource": "key",
+     "prompt": "According to the central dogma, which of the following stores genetic information?",
+     "explanation": "In the central dogma DNA stores the information, which is transcribed to RNA and translated to protein.",
+     "choices": [
+      "Carbohydrates",
+      "DNA",
+      "Proteins",
+      "RNA"
+     ],
+     "answer": 1
+    },
+    {
+     "id": "q31",
+     "num": "31",
+     "type": "mc",
+     "points": 1,
+     "topic": "e",
+     "answerSource": "key",
+     "prompt": "Which of the following is not a stop codon?",
+     "explanation": "The stop codons are UAA, UAG and UGA; UGG codes for tryptophan.",
+     "choices": [
+      "UAA",
+      "UAG",
+      "UGA",
+      "UGG"
+     ],
+     "answer": 3
+    },
+    {
+     "id": "q32",
+     "num": "32",
+     "type": "mc",
+     "points": 1,
+     "topic": "d",
+     "answerSource": "key",
+     "prompt": "A mutation which changes a codon from tyrosine to a stop codon would best be described as which of the following?",
+     "explanation": "A point mutation that creates a premature stop codon is a nonsense mutation.",
+     "choices": [
+      "Frameshift",
+      "Missense",
+      "Nonsense",
+      "Silent"
+     ],
+     "answer": 2
+    },
+    {
+     "id": "q33",
+     "num": "33",
+     "type": "mc",
+     "points": 1,
+     "topic": "d",
+     "answerSource": "key",
+     "prompt": "A mutation that inserts a new nucleotide within a prokaryotic open reading frame would most likely be described as which of the following?",
+     "explanation": "Inserting one nucleotide shifts the reading frame of every downstream codon.",
+     "choices": [
+      "Frameshift",
+      "Missense",
+      "Nonsense",
+      "Silent"
+     ],
+     "answer": 0
+    },
+    {
+     "id": "q34",
+     "num": "34",
+     "type": "multi",
+     "points": 1,
+     "topic": "d",
+     "answerSource": "key",
+     "prompt": "In which direction(s) can DNA polymerase III add nucleotides? (select all that apply)",
+     "explanation": "DNA polymerases only add nucleotides to a free 3'-OH, so synthesis is 5' to 3' (its 3'→5' activity is exonuclease proofreading, not synthesis).",
+     "choices": [
+      "3' to 3'",
+      "3' to 5'",
+      "5' to 3'",
+      "5' to 5'"
+     ],
+     "answers": [
+      2
+     ]
+    },
+    {
+     "id": "q35",
+     "num": "35",
+     "type": "mc",
+     "points": 2,
+     "topic": "d",
+     "answerSource": "key",
+     "prompt": "Which of the following best describes the structure of a typical bacterial and eukaryotic chromosome, respectively?",
+     "explanation": "Bacteria typically have one circular chromosome; eukaryotic nuclear chromosomes are linear.",
+     "choices": [
+      "Circular, circular",
+      "Circular, linear",
+      "Linear, circular",
+      "Linear, linear"
+     ],
+     "answer": 1
+    },
+    {
+     "id": "q36",
+     "num": "36",
+     "type": "mc",
+     "points": 2,
+     "topic": "d",
+     "answerSource": "key",
+     "prompt": "Which of the following is the linker histone? (TB)",
+     "explanation": "H1 binds linker DNA where it enters and leaves the nucleosome; H2A, H2B, H3 and H4 form the core octamer.",
+     "choices": [
+      "H1",
+      "H2A",
+      "H2B",
+      "H3",
+      "H4"
+     ],
+     "answer": 0
+    },
+    {
+     "id": "q37",
+     "num": "37",
+     "type": "mc",
+     "points": 2,
+     "topic": "d",
+     "answerSource": "key",
+     "prompt": "What is the expected ratio between the amount of the histone in question 36 and the other histones in a typical eukaryotic chromosome?",
+     "explanation": "Each nucleosome has about one H1 and two copies of each core histone, so H1 : each other histone is about 1 : 2.",
+     "choices": [
+      "1/4",
+      "1/2",
+      "1",
+      "2",
+      "4"
+     ],
+     "answer": 1
+    },
+    {
+     "id": "q38",
+     "num": "38",
+     "type": "mc",
+     "points": 3,
+     "topic": "d",
+     "answerSource": "key",
+     "prompt": "Which of the following is the most common form of DNA?",
+     "explanation": "Under normal cellular conditions DNA is the right-handed B form.",
+     "choices": [
+      "A-form DNA",
+      "B-form DNA",
+      "Y-form DNA",
+      "Z-form DNA"
+     ],
+     "answer": 1
+    },
+    {
+     "id": "q39",
+     "num": "39",
+     "type": "mc",
+     "points": 2,
+     "topic": "d",
+     "answerSource": "key",
+     "prompt": "In bacteria, which of the following is used to replace the RNA primers with DNA nucleotides?",
+     "explanation": "DNA polymerase I uses its 5'→3' exonuclease to remove primers and fills the gap with DNA.",
+     "choices": [
+      "Helicase",
+      "DNA polymerase I",
+      "DNA polymerase II",
+      "DNA polymerase III"
+     ],
+     "answer": 1
+    },
+    {
+     "id": "q40",
+     "num": "40",
+     "type": "mc",
+     "points": 4,
+     "topic": "d",
+     "answerSource": "key",
+     "prompt": "Which of the following is used to induce negative supercoiling in DNA?",
+     "explanation": "Bacterial DNA gyrase (a type II topoisomerase) uses ATP to introduce negative supercoils; the others relax or decatenate DNA.",
+     "choices": [
+      "DNA gyrase",
+      "DNA topoisomerase IIα",
+      "DNA topoisomerase IIβ",
+      "Topoisomerase IV"
+     ],
+     "answer": 0
+    },
+    {
+     "id": "q41",
+     "num": "41",
+     "type": "mc",
+     "points": 2,
+     "topic": "d",
+     "answerSource": "key",
+     "prompt": "In its natural form inside a eukaryotic nucleus, chromosomes are most commonly in what form?",
+     "explanation": "Outside of mitosis most chromatin is the loosely packed, accessible euchromatin.",
+     "choices": [
+      "Achromatin",
+      "Euchromatin",
+      "Heterochromatin",
+      "Homochromatin"
+     ],
+     "answer": 1
+    },
+    {
+     "id": "q42",
+     "num": "42",
+     "type": "mc",
+     "points": 2,
+     "topic": "b",
+     "answerSource": "key",
+     "prompt": "In a eukaryotic chromosome, what is the shorter arm referred to as?",
+     "explanation": "The short arm is p (petit) and the long arm is q.",
+     "choices": [
+      "m",
+      "n",
+      "p",
+      "q"
+     ],
+     "answer": 2
+    },
+    {
+     "id": "q43",
+     "num": "43",
+     "type": "mc",
+     "points": 3,
+     "topic": "b",
+     "answerSource": "key",
+     "prompt": "Which of the following best describes the Y chromosome in humans? Hint: there are pedigrees later in the test you can use to look at the Y chromosome :)",
+     "explanation": "The human Y has its centromere near one end, with a very short p arm, so it is classed as acrocentric.",
+     "choices": [
+      "Acrocentric",
+      "Metacentric",
+      "Paracentric",
+      "Submetacentric"
+     ],
+     "answer": 0
+    },
+    {
+     "id": "q44",
+     "num": "44",
+     "type": "mc",
+     "points": 3,
+     "topic": "d",
+     "answerSource": "key",
+     "prompt": "Which of the following DNA repair methods would most likely be used to repair a thymine dimer?",
+     "explanation": "Bulky, helix-distorting lesions like UV-induced thymine dimers are removed by nucleotide excision repair (in humans; bacteria can also use photolyase).",
+     "choices": [
+      "Base excision repair",
+      "HRR",
+      "NHEJ",
+      "Nucleotide excision repair"
+     ],
+     "answer": 3
+    },
+    {
+     "id": "q45",
+     "num": "45",
+     "type": "mc",
+     "points": 1,
+     "topic": "e",
+     "answerSource": "key",
+     "prompt": "Which of the following is the principal enzyme in transcription?",
+     "explanation": "RNA polymerase synthesizes RNA from the DNA template.",
+     "choices": [
+      "DNA polymerase III",
+      "Ribozymes",
+      "RNA polymerase",
+      "Topoisomerase"
+     ],
+     "answer": 2
+    },
+    {
+     "id": "q46",
+     "num": "46",
+     "type": "mc",
+     "points": 2,
+     "topic": "e",
+     "answerSource": "key",
+     "prompt": "A mutation that substituted an arginine for which of the following would likely have the smallest effect on the function of the protein?",
+     "explanation": "Histidine, like arginine, is a basic positively charged amino acid, so the swap is the most conservative.",
+     "choices": [
+      "Aspartic acid",
+      "Glycine",
+      "Histidine",
+      "Serine",
+      "Tryptophan"
+     ],
+     "answer": 2
+    },
+    {
+     "id": "q47",
+     "num": "47",
+     "type": "mc",
+     "points": 3,
+     "topic": "e",
+     "answerSource": "key",
+     "prompt": "An aminoacyl-tRNA bound to the A site in a ribosome would move to which site after one amino acid is added?",
+     "explanation": "After peptide bond formation, translocation moves the tRNA (now holding the chain) from the A site to the P site.",
+     "choices": [
+      "A",
+      "E",
+      "P",
+      "W"
+     ],
+     "answer": 2
+    },
+    {
+     "id": "q48",
+     "num": "48",
+     "type": "mc",
+     "points": 2,
+     "topic": "e",
+     "answerSource": "key",
+     "prompt": "Regulation of gene expression by a repressor is best described as which of the following?",
+     "explanation": "A repressor turns transcription off when bound, which is negative control.",
+     "choices": [
+      "Ambivalent control",
+      "Negative control",
+      "Neutral control",
+      "Positive control"
+     ],
+     "answer": 1
+    },
+    {
+     "id": "q49",
+     "num": "49",
+     "type": "mc",
+     "points": 2,
+     "topic": "e",
+     "answerSource": "key",
+     "prompt": "Presence of glucose would have what effect on the expression of the lac operon?",
+     "explanation": "Not in the 2027 rules. Glucose lowers cAMP, so CAP is not activated and lac operon expression drops (catabolite repression).",
+     "choices": [
+      "Decrease",
+      "Stay the same",
+      "Increase"
+     ],
+     "answer": 0
+    },
+    {
+     "id": "q50",
+     "num": "50",
+     "type": "mc",
+     "points": 2,
+     "topic": "f",
+     "answerSource": "key",
+     "prompt": "In a 10⁶ bp long sequence of DNA, about how many cuts would you expect a restriction enzyme to make if it recognized the sequence TGCTAA and all nucleotides appear randomly?",
+     "explanation": "A 6-base site appears once every 4⁶ = 4096 bp on average, and 10⁶ / 4096 ≈ 244, about 250 cuts.",
+     "choices": [
+      "100",
+      "250",
+      "500",
+      "1000",
+      "2500"
+     ],
+     "answer": 1
+    }
+   ]
+  },
+  {
+   "title": "Question 51: Pedigrees, Epistasis and Linkage",
+   "questions": [
+    {
+     "id": "q51a",
+     "num": "51a",
+     "type": "short",
+     "points": 1,
+     "topic": "a",
+     "answerSource": "key",
+     "prompt": "How many X chromosomes do human males have?",
+     "explanation": "Human males are XY, with one X chromosome.",
+     "accept": [
+      "1",
+      "one"
+     ]
+    },
+    {
+     "id": "q51b",
+     "num": "51b",
+     "type": "free",
+     "points": 2,
+     "topic": "a",
+     "answerSource": "key",
+     "context": "The pedigree on the answer sheet shows an affected mother (shaded circle) and an unaffected father (open square) with four children: daughter, son, daughter, son.",
+     "prompt": "Color blindness is an X-linked recessive trait. Fill in the pedigree for the children given that the father is not color blind, but the mother is, by shading in the children that will have the disease and shading in half for carriers.",
+     "explanation": "Sons inherit their X only from the colorblind mother (XᶜXᶜ), so all are affected; daughters also get the father's normal X, so all are carriers.",
+     "rubric": [
+      {
+       "text": "Both sons fully shaded (affected) and both daughters half-shaded (carriers), all correct (all or nothing)",
+       "pts": 2
+      }
+     ],
+     "modelAnswer": "Sons: affected (fully shaded), since they get their only X from the mother. Daughters: carriers (half shaded), with one Xᶜ from the mother and a normal X from the father."
+    },
+    {
+     "id": "q51c",
+     "num": "51c",
+     "type": "free",
+     "points": 2,
+     "topic": "a",
+     "answerSource": "key",
+     "context": "The pedigree on the answer sheet shows an affected mother (shaded circle) and an unaffected father (open square) with four children: daughter, son, daughter, son.",
+     "prompt": "Fill in the pedigree for a mitochondrial inherited disease as in the previous question (affected mother, unaffected father; affected children shaded, carriers half shaded).",
+     "explanation": "Mitochondria are inherited only from the mother's egg, so every child of an affected mother inherits the disease, sons and daughters alike.",
+     "rubric": [
+      {
+       "text": "All four children (both daughters and both sons) fully shaded (all or nothing)",
+       "pts": 2
+      }
+     ],
+     "modelAnswer": "All four children are affected (fully shaded)."
+    },
+    {
+     "id": "q51d",
+     "num": "51d",
+     "type": "free",
+     "points": 4,
+     "topic": "a",
+     "answerSource": "key",
+     "prompt": "In some dogs, fur color is controlled by two genes. When the second gene has at least one dominant allele, if the first gene has a dominant allele, the fur is black, whereas the recessive phenotype is brown fur. However, if the second gene has both recessive alleles, the fur will be yellow, regardless of what alleles are present for the first gene. What proportion/ratio of each phenotype would be expected for the offspring of a dihybrid cross?",
+     "explanation": "Recessive epistasis: B_E_ = 9/16 black, bbE_ = 3/16 brown, and all __ee (3/16 + 1/16 = 4/16) are yellow.",
+     "rubric": [
+      {
+       "text": "9 black (9/16)",
+       "pts": 1
+      },
+      {
+       "text": "3 brown (3/16)",
+       "pts": 1
+      },
+      {
+       "text": "4 yellow (4/16)",
+       "pts": 1
+      },
+      {
+       "text": "All three correct",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "9 black : 3 brown : 4 yellow (9/16, 3/16, 4/16)."
+    },
+    {
+     "id": "q51e",
+     "num": "51e",
+     "type": "free",
+     "points": 4,
+     "topic": "a",
+     "answerSource": "key",
+     "prompt": "In some plants, flower color is controlled by two genes. If either gene expresses the recessive phenotype, the flowers are white. When both express the dominant phenotype, the flowers are pigmented. What proportion/ratio of each phenotype would be expected for the offspring of a dihybrid cross?",
+     "explanation": "Duplicate recessive epistasis (complementation): only A_B_ (9/16) is pigmented; A_bb, aaB_ and aabb (3 + 3 + 1 = 7/16) are white.",
+     "rubric": [
+      {
+       "text": "9 pigmented (9/16)",
+       "pts": 1
+      },
+      {
+       "text": "7 white (7/16)",
+       "pts": 1
+      },
+      {
+       "text": "Both correct",
+       "pts": 2
+      }
+     ],
+     "modelAnswer": "9 pigmented : 7 white (9/16 pigmented, 7/16 white)."
+    },
+    {
+     "id": "q51f",
+     "num": "51f",
+     "type": "short",
+     "points": 2,
+     "topic": "a",
+     "answerSource": "key",
+     "context": "Assume that in this mystery plant, flower color and size are linked with blue and large dominant, and that one parent was heterozygous and the other was a true breeding purple small plant.\nPhenotype | Frequency\nBlue, large | 231\nBlue, small | 16\nPurple, large | 10\nPurple, small | 243",
+     "prompt": "Which of Mendel's laws is violated by linkage?",
+     "explanation": "Linked genes travel together on one chromosome, so they do not assort independently.",
+     "accept": [
+      "law of independent assortment",
+      "independent assortment"
+     ]
+    },
+    {
+     "id": "q51g",
+     "num": "51g",
+     "type": "numeric",
+     "points": 3,
+     "topic": "a",
+     "answerSource": "key",
+     "context": "Assume that in this mystery plant, flower color and size are linked with blue and large dominant, and that one parent was heterozygous and the other was a true breeding purple small plant.\nPhenotype | Frequency\nBlue, large | 231\nBlue, small | 16\nPurple, large | 10\nPurple, small | 243",
+     "prompt": "Estimate the distance between these loci in cM.",
+     "explanation": "This is a testcross; the rare classes (16 + 10 = 26) are recombinants, and 26/500 = 5.2% recombination = 5.2 cM.",
+     "value": 5.2,
+     "tol": 0.2,
+     "unit": "cM"
+    }
+   ]
+  },
+  {
+   "title": "Question 52: PCR",
+   "questions": [
+    {
+     "id": "q52a",
+     "num": "52a",
+     "type": "free",
+     "points": 2,
+     "topic": "f",
+     "answerSource": "key",
+     "prompt": "What are the 3 steps to PCR?",
+     "explanation": "Each cycle melts the template, lets primers anneal, then extends them with polymerase.",
+     "rubric": [
+      {
+       "text": "Any two of: denaturation, annealing, extension",
+       "pts": 1
+      },
+      {
+       "text": "All three",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Denaturation, annealing, extension (elongation)."
+    },
+    {
+     "id": "q52b",
+     "num": "52b",
+     "type": "free",
+     "points": 2,
+     "topic": "f",
+     "answerSource": "key",
+     "prompt": "Which step in PCR has the highest temperature? Why?",
+     "explanation": "Strand separation needs the most energy, so denaturation runs hottest.",
+     "rubric": [
+      {
+       "text": "Denaturation",
+       "pts": 1
+      },
+      {
+       "text": "It separates (melts) the two DNA strands by breaking hydrogen bonds",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Denaturation (about 94-98 °C), because high heat is needed to break the hydrogen bonds and separate the double-stranded DNA into single strands."
+    },
+    {
+     "id": "q52c",
+     "num": "52c",
+     "type": "free",
+     "points": 3,
+     "topic": "f",
+     "answerSource": "key",
+     "prompt": "In PCR, there is typically a GC clamp, a guanosine or cytosine near the 3' end of the sequence, in the primer. Why is it preferred to have a G or C (i.e. why is G/C better than the other bases)? What molecular quality makes them better? (TB)",
+     "explanation": "Three hydrogen bonds (and stronger stacking) make G-C pairs more stable than A-T pairs.",
+     "rubric": [
+      {
+       "text": "G/C bind more strongly (stabilize the 3' end on the template)",
+       "pts": 1
+      },
+      {
+       "text": "Because G-C pairs form 3 hydrogen bonds (vs 2 for A-T)",
+       "pts": 2
+      }
+     ],
+     "modelAnswer": "G and C bind the template more strongly because a G-C base pair has three hydrogen bonds (A-T has two), which holds the primer's 3' end firmly in place for the polymerase."
+    },
+    {
+     "id": "q52d",
+     "num": "52d",
+     "type": "free",
+     "points": 3,
+     "topic": "f",
+     "answerSource": "key",
+     "prompt": "What is the melting temperature of a primer/oligonucleotide, and how does the melting temperature change with G/C content?",
+     "explanation": "More G-C pairs means more hydrogen bonds to break, so it takes more heat to melt the duplex.",
+     "rubric": [
+      {
+       "text": "The temperature at which half (50%) of the primer is single-stranded and half is double-stranded (bound)",
+       "pts": 2
+      },
+      {
+       "text": "Tm increases with higher G/C content",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Tm is the temperature at which 50% of the primer/template duplexes have dissociated (half single-stranded, half double-stranded). Higher G/C content raises the Tm."
+    },
+    {
+     "id": "q52e",
+     "num": "52e",
+     "type": "free",
+     "points": 2,
+     "topic": "f",
+     "answerSource": "key",
+     "prompt": "Approximately what is the optimal length for a PCR primer?",
+     "explanation": "Long enough to be unique in the genome, short enough to anneal efficiently.",
+     "rubric": [
+      {
+       "text": "Any value or range within 15-35 nucleotides (1 point if a range has one end outside)",
+       "pts": 2
+      }
+     ],
+     "modelAnswer": "About 18-25 nucleotides (key accepts 15-35)."
+    },
+    {
+     "id": "q52f",
+     "num": "52f",
+     "type": "free",
+     "points": 4,
+     "topic": "f",
+     "answerSource": "key",
+     "prompt": "What is the primary problem with having primers that are too long? What about primers that are too short?",
+     "explanation": "Primer length trades off efficiency against specificity.",
+     "rubric": [
+      {
+       "text": "Too long: slow/inefficient annealing, lower efficiency (high Tm)",
+       "pts": 2
+      },
+      {
+       "text": "Too short: not specific (bind many places)",
+       "pts": 2
+      }
+     ],
+     "modelAnswer": "Primers that are too long anneal slowly and reduce amplification efficiency (and have very high Tm); primers that are too short are not specific and bind to many non-target sites."
+    },
+    {
+     "id": "q52g",
+     "num": "52g",
+     "type": "free",
+     "points": 2,
+     "topic": "f",
+     "answerSource": "key",
+     "prompt": "What is the biggest problem with a primer of an adequate length that is a palindrome? You may assume that it is in the optimal length range.",
+     "explanation": "Self-complementary sequences pair with themselves.",
+     "rubric": [
+      {
+       "text": "It self-anneals (binds to itself / forms hairpins or primer dimers)",
+       "pts": 2
+      }
+     ],
+     "modelAnswer": "A palindromic primer is self-complementary, so it anneals to itself (hairpins and primer dimers) instead of the template."
+    },
+    {
+     "id": "q52h",
+     "num": "52h",
+     "type": "free",
+     "points": 4,
+     "topic": "f",
+     "answerSource": "corrected",
+     "prompt": "What is the principal enzyme used in PCR, and which domain is the species it originates from. Why is it used?",
+     "explanation": "Corrected: the key says Archaea, but Thermus aquaticus is a bacterium (some other PCR polymerases, like Pfu from Pyrococcus, are archaeal). Taq is used because it is thermostable.",
+     "rubric": [
+      {
+       "text": "Taq polymerase",
+       "pts": 1
+      },
+      {
+       "text": "Domain Bacteria (Thermus aquaticus)",
+       "pts": 1
+      },
+      {
+       "text": "It is heat stable / doesn't denature at the high denaturation temperatures",
+       "pts": 2
+      }
+     ],
+     "modelAnswer": "Taq DNA polymerase, from the thermophilic bacterium Thermus aquaticus (domain Bacteria). It is used because it is heat stable and survives the repeated ~95 °C denaturation steps."
+    },
+    {
+     "id": "q52i",
+     "num": "52i",
+     "type": "free",
+     "points": 4,
+     "topic": "f",
+     "answerSource": "key",
+     "prompt": "What are dNTPs and rNTPs, and which (if any) are included in PCR master mix (the solution containing required components such as the enzyme from the previous part)? (TB)",
+     "explanation": "PCR makes DNA with synthetic DNA primers, so it needs only dNTPs.",
+     "rubric": [
+      {
+       "text": "dNTPs: deoxyribonucleoside triphosphates, the building blocks (monomers) of DNA",
+       "pts": 1
+      },
+      {
+       "text": "rNTPs: ribonucleoside triphosphates, the building blocks of RNA",
+       "pts": 1
+      },
+      {
+       "text": "Only dNTPs are in PCR master mix",
+       "pts": 2
+      }
+     ],
+     "modelAnswer": "dNTPs are deoxyribonucleoside triphosphates (DNA monomers, with deoxyribose); rNTPs are ribonucleoside triphosphates (RNA monomers, with ribose). Only dNTPs are in PCR master mix."
+    },
+    {
+     "id": "q52j",
+     "num": "52j",
+     "type": "free",
+     "points": 4,
+     "topic": "f",
+     "answerSource": "key",
+     "prompt": "What would be the effects of using master mix contaminated with a wide assortment of nucleases for PCR? If you visualized it with gel electrophoresis, what would it look like (how many bands, how bright, etc. relative to if you did it properly)?",
+     "explanation": "DNases destroy DNA faster than PCR can make it.",
+     "rubric": [
+      {
+       "text": "Nucleases would degrade the DNA/primers, decreasing or preventing amplification",
+       "pts": 2
+      },
+      {
+       "text": "Gel would show no bands, or faint smeared/multiple light bands",
+       "pts": 2
+      }
+     ],
+     "modelAnswer": "The nucleases would cut the template, primers and products, so little or no amplification would happen. The gel would show no band, or only faint smears/several weak bands, instead of one bright band."
+    },
+    {
+     "id": "q52k",
+     "num": "52k",
+     "type": "free",
+     "points": 4,
+     "topic": "f",
+     "answerSource": "key",
+     "prompt": "What does the RT in RT-PCR stand for, and what is the primary difference between this process and normal PCR?",
+     "explanation": "Normal PCR amplifies DNA; RT-PCR adds a first step to turn RNA into cDNA.",
+     "rubric": [
+      {
+       "text": "Reverse",
+       "pts": 1
+      },
+      {
+       "text": "Transcriptase (transcription)",
+       "pts": 1
+      },
+      {
+       "text": "RT-PCR starts from RNA, which is first converted to cDNA",
+       "pts": 2
+      }
+     ],
+     "modelAnswer": "Reverse transcriptase (reverse transcription). RT-PCR starts with RNA, which reverse transcriptase copies into cDNA before normal PCR amplification."
+    }
+   ]
+  },
+  {
+   "title": "Question 53: Hardy-Weinberg and Selection",
+   "questions": [
+    {
+     "id": "q53a",
+     "num": "53a",
+     "type": "free",
+     "points": 4,
+     "topic": "c",
+     "answerSource": "key",
+     "prompt": "What are four conditions to Hardy-Weinberg Equilibrium?",
+     "explanation": "Hardy-Weinberg assumes no evolutionary forces act on the population.",
+     "rubric": [
+      {
+       "text": "Condition 1 (any of: large population / no drift, no natural selection, no mutation, no gene flow, random mating)",
+       "pts": 1
+      },
+      {
+       "text": "Condition 2",
+       "pts": 1
+      },
+      {
+       "text": "Condition 3",
+       "pts": 1
+      },
+      {
+       "text": "Condition 4",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Very large population (no genetic drift), random mating, no mutation, no gene flow (migration), no natural selection."
+    },
+    {
+     "id": "q53b",
+     "num": "53b",
+     "type": "free",
+     "points": 3,
+     "topic": "c",
+     "answerSource": "key",
+     "context": "Consider a population of pea plants with purple and white flowers, with purple flowers being dominant to white flowers, where 11% of plants have white flowers. Assume this population is in Hardy-Weinberg Equilibrium.",
+     "prompt": "What is the frequency of each allele?",
+     "explanation": "White plants are q² = 0.11, so q = √0.11.",
+     "rubric": [
+      {
+       "text": "q (white allele) = √0.11 ≈ 0.332",
+       "pts": 2
+      },
+      {
+       "text": "p (purple allele) = 1 − q ≈ 0.668",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "q = √0.11 ≈ 0.332 (white, recessive); p = 1 − 0.332 ≈ 0.668 (purple, dominant)."
+    },
+    {
+     "id": "q53c",
+     "num": "53c",
+     "type": "free",
+     "points": 3,
+     "topic": "c",
+     "answerSource": "key",
+     "context": "Consider a population of pea plants with purple and white flowers, with purple flowers being dominant to white flowers, where 11% of plants have white flowers. Assume this population is in Hardy-Weinberg Equilibrium.",
+     "prompt": "What is the frequency of purple flowers in the population, and what proportion of purple flowered plants are heterozygous? (TB)",
+     "explanation": "Divide the heterozygote frequency by the total purple frequency.",
+     "rubric": [
+      {
+       "text": "Purple = 1 − 0.11 = 0.89",
+       "pts": 1
+      },
+      {
+       "text": "Heterozygous fraction of purple = 2pq / 0.89 ≈ 0.498",
+       "pts": 2
+      }
+     ],
+     "modelAnswer": "Purple = 0.89. 2pq = 2(0.668)(0.332) ≈ 0.443, and 0.443/0.89 ≈ 0.498 of purple plants are heterozygous."
+    },
+    {
+     "id": "q53d",
+     "num": "53d",
+     "type": "short",
+     "points": 2,
+     "topic": "c",
+     "answerSource": "key",
+     "context": "Consider a population of pea plants with purple and white flowers, with purple flowers being dominant to white flowers, where 11% of plants have white flowers. Assume this population is in Hardy-Weinberg Equilibrium.",
+     "prompt": "If pollinators favored the less common phenotypes (e.g. when there are more purple flowers, they pollinate white flowers more frequently and vice versa), what type of selection is this most emblematic of?",
+     "explanation": "Favoring whichever phenotype is rarer is negative frequency-dependent selection.",
+     "accept": [
+      "negative frequency-dependent selection",
+      "frequency-dependent selection",
+      "negative frequency dependent selection"
+     ]
+    },
+    {
+     "id": "q53e",
+     "num": "53e",
+     "type": "free",
+     "points": 3,
+     "topic": "c",
+     "answerSource": "key",
+     "context": "Consider a population of pea plants with purple and white flowers, with purple flowers being dominant to white flowers, where 11% of plants have white flowers. Assume this population is in Hardy-Weinberg Equilibrium.",
+     "prompt": "If a serious drought occurred and only 5 individuals in the population survived, then how would the genetic diversity of the population change? What effect is this an example of?",
+     "explanation": "A sudden crash to a few survivors keeps only a random subset of alleles.",
+     "rubric": [
+      {
+       "text": "Genetic diversity decreases",
+       "pts": 1
+      },
+      {
+       "text": "Bottleneck effect",
+       "pts": 2
+      }
+     ],
+     "modelAnswer": "Genetic diversity would decrease; this is the bottleneck effect."
+    },
+    {
+     "id": "q53f",
+     "num": "53f",
+     "type": "free",
+     "points": 2,
+     "topic": "c",
+     "answerSource": "key",
+     "context": "Consider a population of pea plants with purple and white flowers, with purple flowers being dominant to white flowers, where 11% of plants have white flowers. Assume this population is in Hardy-Weinberg Equilibrium.\nNow the genotypes have different fitnesses: purple heterozygous plants are the most fit (relative fitness 1.0), white plants are less fit (0.6), and purple homozygous plants even less so (0.4).",
+     "prompt": "Which genotype has the highest proportion of its individuals survive and reproduce? What is this phenomenon called where this genotype has the highest proportion of survival and reproduction?",
+     "explanation": "The heterozygote has the highest relative fitness, 1.0.",
+     "rubric": [
+      {
+       "text": "Heterozygotes (purple heterozygous)",
+       "pts": 1
+      },
+      {
+       "text": "Overdominance / heterozygote advantage",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "The heterozygous (purple) plants; this is heterozygote advantage (overdominance)."
+    },
+    {
+     "id": "q53g",
+     "num": "53g",
+     "type": "numeric",
+     "points": 4,
+     "topic": "c",
+     "answerSource": "key",
+     "context": "Consider a population of pea plants with purple and white flowers, with purple flowers being dominant to white flowers, where 11% of plants have white flowers. Assume this population is in Hardy-Weinberg Equilibrium.\nNow the genotypes have different fitnesses: purple heterozygous plants are the most fit (relative fitness 1.0), white plants are less fit (0.6), and purple homozygous plants even less so (0.4).",
+     "prompt": "What is the mean fitness of the population given that there are still 11% of individuals with white flowers?",
+     "explanation": "w̄ = 0.4p² + 1.0(2pq) + 0.6q² = 0.4(0.4466) + 0.4433 + 0.6(0.11) ≈ 0.688.",
+     "value": 0.688,
+     "tol": 0.005
+    },
+    {
+     "id": "q53h",
+     "num": "53h",
+     "type": "numeric",
+     "points": 3,
+     "topic": "c",
+     "answerSource": "key",
+     "context": "Consider a population of pea plants with purple and white flowers, with purple flowers being dominant to white flowers, where 11% of plants have white flowers. Assume this population is in Hardy-Weinberg Equilibrium.\nNow the genotypes have different fitnesses: purple heterozygous plants are the most fit (relative fitness 1.0), white plants are less fit (0.6), and purple homozygous plants even less so (0.4).",
+     "prompt": "After one generation, what proportion of the population is heterozygous? (TB)",
+     "explanation": "After selection, heterozygotes make up 2pq·w(het)/w̄ = 0.4433/0.688 ≈ 0.644 of the population (the key counts the survivors after one round of selection).",
+     "value": 0.644,
+     "tol": 0.005
+    },
+    {
+     "id": "q53i",
+     "num": "53i",
+     "type": "short",
+     "points": 1,
+     "topic": "c",
+     "answerSource": "key",
+     "context": "Consider a population of pea plants with purple and white flowers, with purple flowers being dominant to white flowers, where 11% of plants have white flowers. Assume this population is in Hardy-Weinberg Equilibrium.\nNow the genotypes have different fitnesses: purple heterozygous plants are the most fit (relative fitness 1.0), white plants are less fit (0.6), and purple homozygous plants even less so (0.4).",
+     "prompt": "After an indefinitely long amount of time, which genotype would be most common?",
+     "explanation": "Heterozygote advantage keeps both alleles at a stable equilibrium (q = 0.4/(0.4+0.6) = 0.6), where heterozygotes (2pq = 0.48) are the most common genotype.",
+     "accept": [
+      "heterozygous",
+      "heterozygote",
+      "heterozygous purple",
+      "Pp"
+     ]
+    },
+    {
+     "id": "q53j",
+     "num": "53j",
+     "type": "free",
+     "points": 2,
+     "topic": "c",
+     "answerSource": "key",
+     "context": "Consider a population of pea plants with purple and white flowers, with purple flowers being dominant to white flowers, where 11% of plants have white flowers. Assume this population is in Hardy-Weinberg Equilibrium.\nNow the genotypes have different fitnesses: purple heterozygous plants are the most fit (relative fitness 1.0), white plants are less fit (0.6), and purple homozygous plants even less so (0.4).",
+     "prompt": "Why isn't the long run mean fitness equal to 1.0?",
+     "explanation": "This unavoidable drop in fitness is called segregational load.",
+     "rubric": [
+      {
+       "text": "Mean fitness would be 1.0 only if every individual were heterozygous, but heterozygote × heterozygote matings always produce homozygotes (segregational load)",
+       "pts": 2
+      }
+     ],
+     "modelAnswer": "Only heterozygotes have fitness 1.0, and mating heterozygotes always produces some less-fit homozygous offspring (1/4 PP, 1/4 pp), so the population can never be all heterozygous."
+    }
+   ]
+  },
+  {
+   "title": "Question 54: Karyotypes",
+   "context": "Four karyotype images (A-D) are shown in the figure.",
+   "questions": [
+    {
+     "id": "q54a",
+     "num": "54a",
+     "type": "short",
+     "points": 2,
+     "topic": "b",
+     "answerSource": "key",
+     "prompt": "What is the name for pictures of this form?",
+     "figures": [
+      {
+       "page": 7,
+       "box": [
+        0.15,
+        0.08,
+        0.82,
+        0.47
+       ]
+      }
+     ],
+     "explanation": "An ordered picture of a cell's chromosomes arranged by size is a karyogram (karyotype).",
+     "accept": [
+      "karyogram",
+      "karyotype"
+     ]
+    },
+    {
+     "id": "q54b",
+     "num": "54b",
+     "type": "short",
+     "points": 1,
+     "topic": "b",
+     "answerSource": "key",
+     "prompt": "Where are the sex chromosomes located on images of this type?",
+     "figures": [
+      {
+       "page": 7,
+       "box": [
+        0.15,
+        0.08,
+        0.82,
+        0.47
+       ]
+      }
+     ],
+     "explanation": "By convention the X and Y are placed last, at the bottom right, after the 22 autosome pairs.",
+     "accept": [
+      "bottom right",
+      "at the end",
+      "last",
+      "end"
+     ]
+    },
+    {
+     "id": "q54c",
+     "num": "54c",
+     "type": "short",
+     "points": 1,
+     "topic": "b",
+     "answerSource": "key",
+     "prompt": "In image A, which chromosome has the abnormality?",
+     "figures": [
+      {
+       "page": 7,
+       "imgs": [
+        "p7i1"
+       ]
+      }
+     ],
+     "explanation": "One chromosome 5 is missing part of its short arm (5p deletion).",
+     "accept": [
+      "5",
+      "chromosome 5"
+     ]
+    },
+    {
+     "id": "q54d",
+     "num": "54d",
+     "type": "short",
+     "points": 2,
+     "topic": "b",
+     "answerSource": "key",
+     "prompt": "What is the name for the disorder caused by the abnormality in image A?",
+     "figures": [
+      {
+       "page": 7,
+       "imgs": [
+        "p7i1"
+       ]
+      }
+     ],
+     "explanation": "Deletion of 5p causes cri du chat syndrome.",
+     "accept": [
+      "cri du chat syndrome",
+      "cri-du-chat",
+      "5p minus syndrome",
+      "5p- syndrome"
+     ]
+    },
+    {
+     "id": "q54e",
+     "num": "54e",
+     "type": "free",
+     "points": 3,
+     "topic": "b",
+     "answerSource": "key",
+     "prompt": "In image B, which chromosome has the abnormality? What is the name for this type of abnormality?",
+     "figures": [
+      {
+       "page": 7,
+       "imgs": [
+        "p7i2"
+       ]
+      }
+     ],
+     "explanation": "Image B has three copies of chromosome 18.",
+     "rubric": [
+      {
+       "text": "Chromosome 18",
+       "pts": 1
+      },
+      {
+       "text": "Trisomy (aneuploidy)",
+       "pts": 2
+      }
+     ],
+     "modelAnswer": "Chromosome 18; it is a trisomy (a type of aneuploidy)."
+    },
+    {
+     "id": "q54f",
+     "num": "54f",
+     "type": "free",
+     "points": 2,
+     "topic": "b",
+     "answerSource": "key",
+     "prompt": "In one sentence or less, how could nondisjunction in meiosis II have led to the abnormality in image B?",
+     "figures": [
+      {
+       "page": 7,
+       "imgs": [
+        "p7i2"
+       ]
+      }
+     ],
+     "explanation": "A disomic gamete plus a normal gamete gives a trisomic zygote.",
+     "rubric": [
+      {
+       "text": "Sister chromatids of 18 failed to separate, giving a gamete with an extra chromosome 18 that was then fertilized",
+       "pts": 2
+      }
+     ],
+     "modelAnswer": "The sister chromatids of chromosome 18 failed to separate, producing a gamete with two copies of 18, which was fertilized by a normal gamete."
+    },
+    {
+     "id": "q54g",
+     "num": "54g",
+     "type": "short",
+     "points": 3,
+     "topic": "b",
+     "answerSource": "key",
+     "prompt": "What is the name for the disorder caused by the abnormality in image B?",
+     "figures": [
+      {
+       "page": 7,
+       "imgs": [
+        "p7i2"
+       ]
+      }
+     ],
+     "explanation": "Trisomy 18 is Edwards syndrome.",
+     "accept": [
+      "Edwards syndrome",
+      "Edward's syndrome",
+      "trisomy 18"
+     ]
+    },
+    {
+     "id": "q54h",
+     "num": "54h",
+     "type": "free",
+     "points": 2,
+     "topic": "b",
+     "answerSource": "key",
+     "prompt": "The abnormality in image C is the full version of that type of abnormality that is not lethal in humans. Why might this be the case?",
+     "figures": [
+      {
+       "page": 7,
+       "imgs": [
+        "p7i3"
+       ]
+      }
+     ],
+     "explanation": "Monosomy X is the only full monosomy humans survive, because of X inactivation.",
+     "rubric": [
+      {
+       "text": "X inactivation: normal females already silence one X (Barr body), so only one active X is needed (1 point only for saying males have only one X)",
+       "pts": 2
+      }
+     ],
+     "modelAnswer": "Normally one X chromosome in females is inactivated anyway, so a single active X is enough for survival; losing the second X is far less harmful than losing an autosome."
+    },
+    {
+     "id": "q54i",
+     "num": "54i",
+     "type": "short",
+     "points": 2,
+     "topic": "b",
+     "answerSource": "key",
+     "prompt": "What is the name for the disorder caused by the abnormality in image C?",
+     "figures": [
+      {
+       "page": 7,
+       "imgs": [
+        "p7i3"
+       ]
+      }
+     ],
+     "explanation": "A single X with no second sex chromosome (45,X) is Turner syndrome.",
+     "accept": [
+      "Turner syndrome",
+      "Turner's syndrome",
+      "45,X",
+      "monosomy X"
+     ]
+    },
+    {
+     "id": "q54j",
+     "num": "54j",
+     "type": "short",
+     "points": 4,
+     "topic": "b",
+     "answerSource": "key",
+     "prompt": "What is the name for the abnormality in image D? (TB)",
+     "figures": [
+      {
+       "page": 7,
+       "imgs": [
+        "p7i4"
+       ]
+      }
+     ],
+     "explanation": "Image D shows the reciprocal 9;22 translocation, the Philadelphia chromosome (BCR-ABL, chronic myeloid leukemia).",
+     "accept": [
+      "Philadelphia chromosome",
+      "Philadelphia translocation",
+      "t(9;22)"
+     ]
+    },
+    {
+     "id": "q54k",
+     "num": "54k",
+     "type": "free",
+     "points": 3,
+     "topic": "b",
+     "answerSource": "key",
+     "prompt": "Is image D an example of a Robertsonian translocation? If so, why? If not, what type is it?",
+     "figures": [
+      {
+       "page": 7,
+       "imgs": [
+        "p7i4"
+       ]
+      }
+     ],
+     "explanation": "Robertsonian translocations fuse the long arms of two acrocentric chromosomes; the Philadelphia chromosome is an exchange of segments between 9 and 22.",
+     "rubric": [
+      {
+       "text": "No",
+       "pts": 1
+      },
+      {
+       "text": "It is a (balanced) reciprocal translocation (1 point only for 'unbalanced reciprocal')",
+       "pts": 2
+      }
+     ],
+     "modelAnswer": "No. It is a balanced reciprocal translocation between chromosomes 9 and 22."
+    }
+   ]
+  },
+  {
+   "title": "Question 55: Mutations and Repair",
+   "questions": [
+    {
+     "id": "q55a",
+     "num": "55a",
+     "type": "free",
+     "points": 2,
+     "topic": "e",
+     "answerSource": "key",
+     "prompt": "How does an up promoter mutation affect transcription?",
+     "explanation": "'Up' mutations strengthen the promoter.",
+     "rubric": [
+      {
+       "text": "It increases transcription",
+       "pts": 2
+      }
+     ],
+     "modelAnswer": "It increases transcription (the promoter becomes closer to the consensus and binds RNA polymerase better)."
+    },
+    {
+     "id": "q55b",
+     "num": "55b",
+     "type": "free",
+     "points": 2,
+     "topic": "d",
+     "answerSource": "key",
+     "prompt": "How would the region affected by a somatic mutation differ between an individual where the mutation occurred in the first month of life vs an individual where the mutation occurred after ten years?",
+     "explanation": "Earlier somatic mutations are passed to a larger fraction of the body's cells.",
+     "rubric": [
+      {
+       "text": "Earlier mutation affects a larger region (more cells descend from the mutated cell)",
+       "pts": 2
+      }
+     ],
+     "modelAnswer": "The region would be larger when the mutation happened in the first month, since more cells descend from the mutated cell."
+    },
+    {
+     "id": "q55c",
+     "num": "55c",
+     "type": "free",
+     "points": 4,
+     "topic": "d",
+     "answerSource": "key",
+     "prompt": "What is the product of deamination of cytosine, and how can this lead to mutations?",
+     "explanation": "Deamination converts C to U, a C→T transition after replication.",
+     "rubric": [
+      {
+       "text": "Uracil",
+       "pts": 2
+      },
+      {
+       "text": "Uracil pairs with adenine, so if not repaired the next replication puts A opposite it, changing a C-G pair to T-A in a daughter strand",
+       "pts": 2
+      }
+     ],
+     "modelAnswer": "Uracil. Uracil base-pairs with adenine, so if it is not removed before replication, one daughter DNA gets an A where G should be, turning a C-G pair into a T-A pair."
+    },
+    {
+     "id": "q55d",
+     "num": "55d",
+     "type": "free",
+     "points": 2,
+     "topic": "d",
+     "answerSource": "key",
+     "prompt": "A mutagen would likely produce what output when used in the Ames test?",
+     "explanation": "The Ames test counts revertant bacterial colonies.",
+     "rubric": [
+      {
+       "text": "Many revertant colonies grow on the plate (more than the control)",
+       "pts": 2
+      }
+     ],
+     "modelAnswer": "Many colonies would grow on the histidine-free plate (many more than the control), because the mutagen causes reversions to His⁺."
+    },
+    {
+     "id": "q55e",
+     "num": "55e",
+     "type": "free",
+     "points": 3,
+     "topic": "d",
+     "answerSource": "key",
+     "prompt": "What does NHEJ stand for, and when is it used?",
+     "explanation": "NHEJ directly ligates broken ends.",
+     "rubric": [
+      {
+       "text": "Non-homologous end joining",
+       "pts": 1
+      },
+      {
+       "text": "Repairs double-stranded breaks",
+       "pts": 2
+      }
+     ],
+     "modelAnswer": "Non-homologous end joining; it repairs double-stranded DNA breaks (especially when no homologous template is available)."
+    }
+   ]
+  },
+  {
+   "title": "Question 56: DNA Structure and Replication",
+   "questions": [
+    {
+     "id": "q56a",
+     "num": "56a",
+     "type": "short",
+     "points": 1,
+     "topic": "d",
+     "answerSource": "key",
+     "prompt": "What does DNA stand for?",
+     "explanation": "DNA is deoxyribonucleic acid.",
+     "accept": [
+      "deoxyribonucleic acid"
+     ]
+    },
+    {
+     "id": "q56b",
+     "num": "56b",
+     "type": "free",
+     "points": 5,
+     "topic": "d",
+     "answerSource": "key",
+     "prompt": "In two sentences or less, what is the function of and primary difference between endonucleases and exonucleases?",
+     "explanation": "'Exo' = from the outside (ends); 'endo' = inside.",
+     "rubric": [
+      {
+       "text": "Both cleave phosphodiester bonds between nucleotides (cut nucleic acids)",
+       "pts": 1
+      },
+      {
+       "text": "Exonucleases remove nucleotides only from the ends",
+       "pts": 2
+      },
+      {
+       "text": "Endonucleases cut bonds within (in the middle of) the strand",
+       "pts": 2
+      }
+     ],
+     "modelAnswer": "Both cut the phosphodiester bonds in nucleic acids. Exonucleases remove nucleotides one at a time from the ends, while endonucleases cut within the strand."
+    },
+    {
+     "id": "q56c",
+     "num": "56c",
+     "type": "free",
+     "points": 2,
+     "topic": "d",
+     "answerSource": "key",
+     "prompt": "In a single stranded RNA strand, if exactly 25% of the strand is composed of nucleotides with adenine, what is the approximate proportion of the other bases? How do you know?",
+     "explanation": "Chargaff's rules come from base pairing in double strands.",
+     "rubric": [
+      {
+       "text": "Impossible to know",
+       "pts": 1
+      },
+      {
+       "text": "Because it is single-stranded, so Chargaff's base-pairing rules don't apply",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "It cannot be determined: a single strand has no complementary partner, so Chargaff's rules (A = T/U, G = C) do not apply."
+    },
+    {
+     "id": "q56d",
+     "num": "56d",
+     "type": "numeric",
+     "points": 3,
+     "topic": "d",
+     "answerSource": "key",
+     "prompt": "If it takes bacterial enzymes 1 second to replicate 500 nucleotides, how long would it take to duplicate a 100000 nucleotide plasmid? Disregard the amount of time needed for proofreading and assume that the rate of replication is a constant 500 bp/s and the replication is bidirectional.",
+     "explanation": "Two forks each copy 500 bp/s, so 1000 bp/s total: 100000 / 1000 = 100 s.",
+     "value": 100,
+     "tol": 1,
+     "unit": "s"
+    },
+    {
+     "id": "q56e",
+     "num": "56e",
+     "type": "short",
+     "points": 2,
+     "topic": "d",
+     "answerSource": "key",
+     "prompt": "What are the discontinuous segments of DNA in the lagging strand known as?",
+     "explanation": "The lagging strand is made in short Okazaki fragments.",
+     "accept": [
+      "Okazaki fragments",
+      "Okazaki fragment"
+     ]
+    },
+    {
+     "id": "q56f",
+     "num": "56f",
+     "type": "free",
+     "points": 3,
+     "topic": "d",
+     "answerSource": "key",
+     "prompt": "Let's say you start with DNA with nucleotides with a heavier isotope of nitrogen, and add all necessary components for DNA replication with normal nitrogen. After exactly one round of replication, predict the result of using gel electrophoresis on the products. What model of DNA replication would this provide evidence for? (TB)",
+     "explanation": "This is the Meselson-Stahl result: every daughter molecule has one old heavy strand and one new light strand.",
+     "rubric": [
+      {
+       "text": "One band",
+       "pts": 1
+      },
+      {
+       "text": "At an intermediate position between heavy and light DNA",
+       "pts": 1
+      },
+      {
+       "text": "Semiconservative model",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "One band, halfway between where heavy (¹⁵N) and light (¹⁴N) DNA would be, supporting the semiconservative model."
+    },
+    {
+     "id": "q56g",
+     "num": "56g",
+     "type": "free",
+     "points": 2,
+     "topic": "d",
+     "answerSource": "key",
+     "prompt": "What is the purpose of single-strand binding proteins?",
+     "explanation": "SSBs stabilize the open replication fork.",
+     "rubric": [
+      {
+       "text": "Bind the separated single strands",
+       "pts": 1
+      },
+      {
+       "text": "Keep them from re-annealing (binding to each other) / forming secondary structure",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "They coat the single-stranded DNA exposed by helicase and keep the strands from re-annealing or forming hairpins."
+    },
+    {
+     "id": "q56h",
+     "num": "56h",
+     "type": "free",
+     "points": 6,
+     "topic": "d",
+     "answerSource": "key",
+     "prompt": "What is the primary difference between the process of eukaryotic and prokaryotic removal of primers? Include the primary enzyme used in both processes, but the difference should relate to the process and not the specific proteins used in either process.",
+     "explanation": "One enzyme does both jobs in bacteria; eukaryotes divide the job between enzymes.",
+     "rubric": [
+      {
+       "text": "Prokaryotes: DNA polymerase I",
+       "pts": 2
+      },
+      {
+       "text": "Eukaryotes: flap endonuclease (FEN1) or DNA polymerase δ (RNase H also reasonable)",
+       "pts": 2
+      },
+      {
+       "text": "Pol I removes and replaces in one enzyme; eukaryotes use separate steps/enzymes (pol δ displaces the primer as a flap, FEN1 cuts it)",
+       "pts": 2
+      }
+     ],
+     "modelAnswer": "In bacteria, DNA polymerase I removes the RNA primer with its 5'→3' exonuclease and fills in DNA in the same step. In eukaryotes, DNA polymerase δ extends and displaces the primer into a flap, which flap endonuclease (FEN1) then cuts off, so removal and synthesis are separate steps by different enzymes."
+    }
+   ]
+  },
+  {
+   "title": "Question 57: Transcription and Translation",
+   "questions": [
+    {
+     "id": "q57a",
+     "num": "57a",
+     "type": "short",
+     "points": 1,
+     "topic": "e",
+     "answerSource": "key",
+     "prompt": "In what order do transcription and translation occur?",
+     "explanation": "DNA is transcribed to mRNA, which is then translated (in bacteria they can overlap, but transcription still starts first).",
+     "accept": [
+      "transcription then translation",
+      "transcription, translation",
+      "transcription first"
+     ]
+    },
+    {
+     "id": "q57b",
+     "num": "57b",
+     "type": "free",
+     "points": 2,
+     "topic": "e",
+     "answerSource": "key",
+     "prompt": "How does the energy usage of ρ (rho) dependent and ρ independent termination differ?",
+     "explanation": "Intrinsic termination relies on an RNA hairpin and U-rich tract.",
+     "rubric": [
+      {
+       "text": "Rho-dependent uses energy (ATP hydrolysis by Rho helicase); rho-independent does not (or: rho-dependent uses more)",
+       "pts": 2
+      }
+     ],
+     "modelAnswer": "Rho-dependent termination uses ATP (Rho is an ATP-driven helicase), while rho-independent (intrinsic hairpin) termination needs no extra energy."
+    },
+    {
+     "id": "q57c",
+     "num": "57c",
+     "type": "free",
+     "points": 3,
+     "topic": "e",
+     "answerSource": "key",
+     "prompt": "What does it mean for mRNA to be polycistronic? Is this more common in bacteria or eukaryotes?",
+     "explanation": "Eukaryotic mRNAs are usually monocistronic.",
+     "rubric": [
+      {
+       "text": "One mRNA encodes multiple proteins (genes)",
+       "pts": 2
+      },
+      {
+       "text": "More common in bacteria",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "A polycistronic mRNA codes for several proteins. It is much more common in bacteria (operons)."
+    },
+    {
+     "id": "q57d",
+     "num": "57d",
+     "type": "short",
+     "points": 2,
+     "topic": "e",
+     "answerSource": "key",
+     "prompt": "In bacterial mRNA, what is the name of the special sequence upstream of the start codon that assists in ribosomal binding and initiation of translation?",
+     "explanation": "The Shine-Dalgarno sequence pairs with the 16S rRNA to position the ribosome.",
+     "accept": [
+      "Shine-Dalgarno sequence",
+      "Shine-Dalgarno",
+      "ribosome binding site",
+      "RBS"
+     ]
+    },
+    {
+     "id": "q57e",
+     "num": "57e",
+     "type": "free",
+     "points": 2,
+     "topic": "e",
+     "answerSource": "key",
+     "prompt": "A mutation in the Pribnow box would likely lead to what effect in bacteria?",
+     "explanation": "The Pribnow box (−10 TATAAT) is a core part of the bacterial promoter.",
+     "rubric": [
+      {
+       "text": "Inability to initiate transcription (1 point for just 'decreased transcription')",
+       "pts": 2
+      }
+     ],
+     "modelAnswer": "RNA polymerase (sigma factor) could not bind the promoter well, so transcription of that gene would fail to start (or drop sharply)."
+    },
+    {
+     "id": "q57f",
+     "num": "57f",
+     "type": "free",
+     "points": 2,
+     "topic": "e",
+     "answerSource": "key",
+     "prompt": "In one sentence or less, what is wobble in regards to codons?",
+     "explanation": "Wobble explains why fewer than 61 tRNAs can read all sense codons.",
+     "rubric": [
+      {
+       "text": "The third codon position pairs loosely with the anticodon, allowing non-standard pairing so one tRNA reads several codons",
+       "pts": 2
+      }
+     ],
+     "modelAnswer": "The third base of a codon pairs loosely with the first base of the anticodon, so non-standard pairs are allowed and one tRNA can read more than one codon."
+    }
+   ]
+  },
+  {
+   "title": "Question 58: The lac and trp Operons",
+   "questions": [
+    {
+     "id": "q58a",
+     "num": "58a",
+     "type": "short",
+     "points": 1,
+     "topic": "e",
+     "answerSource": "key",
+     "prompt": "The lac operon is used to regulate what sugar?",
+     "explanation": "Not in the 2027 rules. The lac operon encodes enzymes to take up and break down lactose.",
+     "accept": [
+      "lactose"
+     ]
+    },
+    {
+     "id": "q58b",
+     "num": "58b",
+     "type": "free",
+     "points": 3,
+     "topic": "e",
+     "answerSource": "key",
+     "prompt": "Is the lac operon inducible or repressible? Why might this be beneficial given its function?",
+     "explanation": "Not in the 2027 rules. Catabolic operons are usually inducible: off until their substrate shows up.",
+     "rubric": [
+      {
+       "text": "Inducible",
+       "pts": 1
+      },
+      {
+       "text": "Lactose isn't always present, so making the lactose enzymes all the time would waste energy",
+       "pts": 2
+      }
+     ],
+     "modelAnswer": "Inducible. Lactose is not always available, so the cell only makes the lactose-metabolizing enzymes when lactose is present, saving energy."
+    },
+    {
+     "id": "q58c",
+     "num": "58c",
+     "type": "free",
+     "points": 3,
+     "topic": "e",
+     "answerSource": "key",
+     "prompt": "In high glucose conditions, is CAP activated? What does this say about the expression of the lac operon?",
+     "explanation": "Not in the 2027 rules. CAP-cAMP is needed for strong lac transcription.",
+     "rubric": [
+      {
+       "text": "No",
+       "pts": 1
+      },
+      {
+       "text": "lac operon expression is decreased",
+       "pts": 2
+      }
+     ],
+     "modelAnswer": "No; with high glucose, cAMP is low, so CAP is not activated and lac operon expression is low."
+    },
+    {
+     "id": "q58d",
+     "num": "58d",
+     "type": "short",
+     "points": 1,
+     "topic": "e",
+     "answerSource": "key",
+     "prompt": "What molecule binds to the lac repressor?",
+     "explanation": "Not in the 2027 rules. Allolactose (an isomer of lactose) is the natural inducer that binds and inactivates the repressor.",
+     "accept": [
+      "allolactose",
+      "lactose",
+      "IPTG"
+     ]
+    },
+    {
+     "id": "q58e",
+     "num": "58e",
+     "type": "short",
+     "points": 2,
+     "topic": "e",
+     "answerSource": "key",
+     "prompt": "What is the name for the region of DNA to which the repressor binds?",
+     "explanation": "Not in the 2027 rules. Repressors bind the operator.",
+     "accept": [
+      "operator",
+      "lac operator",
+      "lacO"
+     ]
+    },
+    {
+     "id": "q58f",
+     "num": "58f",
+     "type": "free",
+     "points": 4,
+     "topic": "e",
+     "answerSource": "key",
+     "prompt": "Ignoring all of the other adverse effects of this mutation, a mutation that causes overactive adenylyl cyclase would likely cause what effect on the lac operon? Why? Not changing anything is also an effect.",
+     "explanation": "Not in the 2027 rules. Adenylyl cyclase makes cAMP, the CAP activator; glucose normally keeps cAMP low.",
+     "rubric": [
+      {
+       "text": "Increased expression even when glucose and lactose are both present (1 point for just 'increase')",
+       "pts": 2
+      },
+      {
+       "text": "Excess cAMP is produced",
+       "pts": 1
+      },
+      {
+       "text": "So CAP would always be bound/active",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Expression would increase, even when glucose is present along with lactose, because overactive adenylyl cyclase makes excess cAMP, so CAP-cAMP is always bound to the promoter."
+    },
+    {
+     "id": "q58g",
+     "num": "58g",
+     "type": "free",
+     "points": 3,
+     "topic": "e",
+     "answerSource": "key",
+     "prompt": "Is the trp operon inducible or repressible? Why might this be beneficial given its function?",
+     "explanation": "Not in the 2027 rules. Biosynthetic (anabolic) operons are usually repressible by their end product.",
+     "rubric": [
+      {
+       "text": "Repressible",
+       "pts": 1
+      },
+      {
+       "text": "Tryptophan is always needed so it is made by default, but it is wasteful to keep making it when there is already enough",
+       "pts": 2
+      }
+     ],
+     "modelAnswer": "Repressible. The cell always needs tryptophan, so synthesis is on by default, but it is shut off when enough tryptophan is present to avoid waste."
+    },
+    {
+     "id": "q58h",
+     "num": "58h",
+     "type": "free",
+     "points": 2,
+     "topic": "e",
+     "answerSource": "key",
+     "prompt": "What molecule binds to the trp repressor? Is this positive or negative feedback?",
+     "explanation": "Not in the 2027 rules. The end product switches off its own synthesis.",
+     "rubric": [
+      {
+       "text": "Tryptophan",
+       "pts": 1
+      },
+      {
+       "text": "Negative feedback",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Tryptophan (as a corepressor); this is negative feedback."
+    }
+   ]
+  },
+  {
+   "title": "Question 59: Sequencing and Cloning",
+   "questions": [
+    {
+     "id": "q59a",
+     "num": "59a",
+     "type": "free",
+     "points": 5,
+     "topic": "f",
+     "answerSource": "claude",
+     "confidence": "high",
+     "prompt": "What is the difference between ddNTPs and dNTPs? Which is used in Sanger sequencing, and what purpose do they serve?",
+     "explanation": "The key left this blank, so this answer was worked out. Without a 3'-OH, DNA polymerase cannot form the next phosphodiester bond, so ddNTPs act as chain terminators.",
+     "rubric": [
+      {
+       "text": "ddNTPs lack the 3'-OH group (have H at both 2' and 3'); dNTPs have a 3'-OH",
+       "pts": 2
+      },
+      {
+       "text": "ddNTPs are used in Sanger sequencing (along with normal dNTPs)",
+       "pts": 1
+      },
+      {
+       "text": "They terminate chain elongation, giving fragments that end at each base so the sequence can be read",
+       "pts": 2
+      }
+     ],
+     "modelAnswer": "Dideoxynucleotides (ddNTPs) lack the 3'-OH that dNTPs have, so no further nucleotide can be added after one is incorporated. Sanger sequencing uses a small amount of (labeled) ddNTPs mixed with dNTPs; random chain termination produces fragments ending at every position, and sorting them by size reveals the sequence."
+    },
+    {
+     "id": "q59b",
+     "num": "59b",
+     "type": "free",
+     "points": 2,
+     "topic": "f",
+     "answerSource": "key",
+     "prompt": "How does Sanger sequencing compare with Illumina sequencing for long sequences of DNA or sequencing whole genomes?",
+     "explanation": "Massively parallel next-generation sequencing replaced Sanger for genome-scale work.",
+     "rubric": [
+      {
+       "text": "Illumina is much better/faster (higher throughput) because it sequences millions of fragments in parallel",
+       "pts": 2
+      }
+     ],
+     "modelAnswer": "Illumina is far better for whole genomes, because it sequences millions of fragments in parallel; Sanger reads one fragment (~800-1000 bp) per reaction."
+    },
+    {
+     "id": "q59c",
+     "num": "59c",
+     "type": "short",
+     "points": 1,
+     "topic": "f",
+     "answerSource": "key",
+     "prompt": "Are restriction enzymes needed for the Gibson process?",
+     "explanation": "Gibson assembly joins fragments with overlapping ends using an exonuclease, polymerase and ligase, with no restriction enzymes needed.",
+     "accept": [
+      "no"
+     ]
+    },
+    {
+     "id": "q59d",
+     "num": "59d",
+     "type": "free",
+     "points": 2,
+     "topic": "f",
+     "answerSource": "key",
+     "prompt": "What sugar is used in blue-white screens, and what color does it turn after being cleaved?",
+     "explanation": "Not in the 2027 rules. Colonies with an intact lacZα make β-galactosidase and turn blue; inserts disrupt lacZ, giving white colonies.",
+     "rubric": [
+      {
+       "text": "X-gal",
+       "pts": 1
+      },
+      {
+       "text": "Turns blue",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "X-gal; when cleaved by β-galactosidase it produces a blue product."
+    }
+   ]
+  },
+  {
+   "title": "Question 60: Multigene Crosses and Polygenic Inheritance",
+   "questions": [
+    {
+     "id": "q60a",
+     "num": "60a",
+     "type": "short",
+     "points": 2,
+     "topic": "a",
+     "answerSource": "key",
+     "context": "Treat capital letters as dominant alleles and lowercase letters as recessive alleles. One parent plant has the genotype AaBbCcddEE and the other has the genotype AaBbccDdEE. Assume that these genes are not linked, independent, and inherited through simple Mendelian genetics.",
+     "prompt": "What is the probability of offspring having the genotype AabbCCddEe?",
+     "explanation": "CC is impossible because one parent is cc (and Ee is impossible because both parents are EE).",
+     "accept": [
+      "0",
+      "zero"
+     ]
+    },
+    {
+     "id": "q60b",
+     "num": "60b",
+     "type": "short",
+     "points": 2,
+     "topic": "a",
+     "answerSource": "key",
+     "context": "Treat capital letters as dominant alleles and lowercase letters as recessive alleles. One parent plant has the genotype AaBbCcddEE and the other has the genotype AaBbccDdEE. Assume that these genes are not linked, independent, and inherited through simple Mendelian genetics.",
+     "prompt": "What is the probability of offspring having the genotype AABBccddEE?",
+     "explanation": "1/4 (AA) × 1/4 (BB) × 1/2 (cc from Cc × cc) × 1/2 (dd from dd × Dd) × 1 (EE) = 1/64.",
+     "accept": [
+      "1/64",
+      "0.015625"
+     ]
+    },
+    {
+     "id": "q60c",
+     "num": "60c",
+     "type": "short",
+     "points": 2,
+     "topic": "a",
+     "answerSource": "key",
+     "context": "Treat capital letters as dominant alleles and lowercase letters as recessive alleles. One parent plant has the genotype AaBbCcddEE and the other has the genotype AaBbccDdEE. Assume that these genes are not linked, independent, and inherited through simple Mendelian genetics.",
+     "prompt": "What is the probability of offspring having the genotype AaBbCcddEE?",
+     "explanation": "1/2 (Aa) × 1/2 (Bb) × 1/2 (Cc) × 1/2 (dd) × 1 (EE) = 1/16.",
+     "accept": [
+      "1/16",
+      "0.0625"
+     ]
+    },
+    {
+     "id": "q60d",
+     "num": "60d",
+     "type": "short",
+     "points": 2,
+     "topic": "a",
+     "answerSource": "key",
+     "context": "Treat capital letters as dominant alleles and lowercase letters as recessive alleles. One parent plant has the genotype AaBbCcddEE and the other has the genotype AaBbccDdEE. Assume that these genes are not linked, independent, and inherited through simple Mendelian genetics.\nNow imagine that all of the genes contribute to the same trait, the height of offspring, with each gene expressing the dominant phenotype adding a certain amount to the height. For example, aabbccddee will have the minimum height, and AaBBCCDdEe would have the maximum height.",
+     "prompt": "What is the name for this type of inheritance?",
+     "explanation": "Several genes adding to one continuous trait is polygenic (quantitative) inheritance.",
+     "accept": [
+      "polygenic inheritance",
+      "polygenic",
+      "multiple-gene inheritance",
+      "multigenic inheritance",
+      "quantitative inheritance",
+      "additive alleles",
+      "additive genetic effects"
+     ]
+    },
+    {
+     "id": "q60e",
+     "num": "60e",
+     "type": "short",
+     "points": 2,
+     "topic": "a",
+     "answerSource": "key",
+     "context": "Treat capital letters as dominant alleles and lowercase letters as recessive alleles. One parent plant has the genotype AaBbCcddEE and the other has the genotype AaBbccDdEE. Assume that these genes are not linked, independent, and inherited through simple Mendelian genetics.\nNow imagine that all of the genes contribute to the same trait, the height of offspring, with each gene expressing the dominant phenotype adding a certain amount to the height. For example, aabbccddee will have the minimum height, and AaBBCCDdEe would have the maximum height.",
+     "prompt": "Given that there are 5 different genes, how many different possible heights exist if each allele contributes the same amount? This includes offspring that cannot be produced in a cross between these parents.",
+     "explanation": "Anywhere from 0 to 5 genes can show the dominant phenotype: 6 heights.",
+     "accept": [
+      "6",
+      "six"
+     ]
+    },
+    {
+     "id": "q60f",
+     "num": "60f",
+     "type": "short",
+     "points": 3,
+     "topic": "a",
+     "answerSource": "key",
+     "context": "Treat capital letters as dominant alleles and lowercase letters as recessive alleles. One parent plant has the genotype AaBbCcddEE and the other has the genotype AaBbccDdEE. Assume that these genes are not linked, independent, and inherited through simple Mendelian genetics.\nNow imagine that all of the genes contribute to the same trait, the height of offspring, with each gene expressing the dominant phenotype adding a certain amount to the height. For example, aabbccddee will have the minimum height, and AaBBCCDdEe would have the maximum height.",
+     "prompt": "If each gene contributes 1 unit of height, what is the probability that a cross between two parents with genotypes AaBbCcDdEe and aabbccddee results in a child with height 3 units?",
+     "explanation": "Each gene shows the dominant phenotype with probability 1/2, so P(exactly 3 of 5) = C(5,3)/2⁵ = 10/32 = 5/16.",
+     "accept": [
+      "10/32",
+      "5/16",
+      "0.3125"
+     ]
+    },
+    {
+     "id": "q60g",
+     "num": "60g",
+     "type": "free",
+     "points": 5,
+     "topic": "a",
+     "answerSource": "key",
+     "context": "Treat capital letters as dominant alleles and lowercase letters as recessive alleles. One parent plant has the genotype AaBbCcddEE and the other has the genotype AaBbccDdEE. Assume that these genes are not linked, independent, and inherited through simple Mendelian genetics.\nNow imagine that all of the genes contribute to the same trait, the height of offspring, with each gene expressing the dominant phenotype adding a certain amount to the height. For example, aabbccddee will have the minimum height, and AaBBCCDdEe would have the maximum height.",
+     "prompt": "Now, again assuming that each gene contributes 1 unit of height, what is the probability that the two parents from the start of this problem have a child with the lowest possible height for these parents? What is this lowest possible height, assuming that the minimum possible height is 0 and each dominant gene adds 1 to the height?",
+     "explanation": "Gene E can never be recessive in this cross, so the shortest child is aabbccddEE.",
+     "rubric": [
+      {
+       "text": "Probability 1/64 (1/4 · 1/4 · 1/2 · 1/2)",
+       "pts": 3
+      },
+      {
+       "text": "Minimum height is 1",
+       "pts": 2
+      }
+     ],
+     "modelAnswer": "The lowest possible height is 1 (every child is EE, so E always adds 1). Probability = aa (1/4) × bb (1/4) × cc (1/2) × dd (1/2) = 1/64."
+    },
+    {
+     "id": "q60h",
+     "num": "60h",
+     "type": "short",
+     "points": 3,
+     "topic": "a",
+     "answerSource": "key",
+     "context": "Treat capital letters as dominant alleles and lowercase letters as recessive alleles. One parent plant has the genotype AaBbCcddEE and the other has the genotype AaBbccDdEE. Assume that these genes are not linked, independent, and inherited through simple Mendelian genetics.\nNow imagine that all of the genes contribute to the same trait, the height of offspring, with each gene expressing the dominant phenotype adding a certain amount to the height. For example, aabbccddee will have the minimum height, and AaBBCCDdEe would have the maximum height.",
+     "prompt": "Imagine (just for this part) that the amount each gene contributes to the height is different by an order of magnitude. For example, this could mean that the gene with A as an allele contributes 10 times more than the gene with B as an allele, B 10 times more than C, and so on. In this case, how many different possible heights are possible?",
+     "explanation": "Every combination of dominant/recessive phenotypes for the 5 genes now gives a different height: 2⁵ = 32.",
+     "accept": [
+      "32",
+      "2^5"
+     ]
+    },
+    {
+     "id": "q60i",
+     "num": "60i",
+     "type": "short",
+     "points": 2,
+     "topic": "a",
+     "answerSource": "key",
+     "context": "Treat capital letters as dominant alleles and lowercase letters as recessive alleles. One parent plant has the genotype AaBbCcddEE and the other has the genotype AaBbccDdEE. Assume that these genes are not linked, independent, and inherited through simple Mendelian genetics.\nNow every dominant allele contributes some amount to the height (additive alleles), so aabbccddee has the minimum height and AABBCCDDEE the maximum.",
+     "prompt": "How many different possible heights are there if each allele contributes the same amount? As before, this includes offspring that cannot be produced in a cross between these parents.",
+     "explanation": "There are 10 alleles, so 0 to 10 dominant alleles: 11 heights.",
+     "accept": [
+      "11",
+      "eleven"
+     ]
+    },
+    {
+     "id": "q60j",
+     "num": "60j",
+     "type": "free",
+     "points": 4,
+     "topic": "a",
+     "answerSource": "key",
+     "context": "Treat capital letters as dominant alleles and lowercase letters as recessive alleles. One parent plant has the genotype AaBbCcddEE and the other has the genotype AaBbccDdEE. Assume that these genes are not linked, independent, and inherited through simple Mendelian genetics.\nNow every dominant allele contributes some amount to the height (additive alleles), so aabbccddee has the minimum height and AABBCCDDEE the maximum.",
+     "prompt": "Assume that the minimum height (for a plant with aabbccddee) is 0 units, and each dominant allele contributes 1 unit of height to the offspring's height. What is the minimum and maximum possible height for the offspring of the two parents from the start of this question?",
+     "explanation": "EE is fixed (2 units). A and B can each give 0-2, while C and D can give at most 1 each, so the range is 2 to 2 + 2 + 2 + 1 + 1 = 8.",
+     "rubric": [
+      {
+       "text": "Minimum 2 (aabbccddEE)",
+       "pts": 2
+      },
+      {
+       "text": "Maximum 8 (AABBCcDdEE)",
+       "pts": 2
+      }
+     ],
+     "modelAnswer": "Minimum 2 (aabbccddEE); maximum 8 (AABBCcDdEE)."
+    },
+    {
+     "id": "q60k",
+     "num": "60k",
+     "type": "free",
+     "points": 6,
+     "topic": "a",
+     "answerSource": "key",
+     "context": "Treat capital letters as dominant alleles and lowercase letters as recessive alleles. One parent plant has the genotype AaBbCcddEE and the other has the genotype AaBbccDdEE. Assume that these genes are not linked, independent, and inherited through simple Mendelian genetics.\nNow every dominant allele contributes some amount to the height (additive alleles), so aabbccddee has the minimum height and AABBCCDDEE the maximum.",
+     "prompt": "What is the probability of the child plant having a height of 1 unit? 3 units? (TB)",
+     "explanation": "Height 3 means EE (2) plus exactly one more dominant allele; add the four mutually exclusive cases.",
+     "rubric": [
+      {
+       "text": "Height 1: probability 0 (impossible)",
+       "pts": 1
+      },
+      {
+       "text": "Height 3: 3/32 (exactly one dominant allele from genes A-D: 1/32 + 1/32 + 1/64 + 1/64); 1-2 partial for correct case setup",
+       "pts": 5
+      }
+     ],
+     "modelAnswer": "1 unit: 0 (every child is EE, so height is at least 2). 3 units: exactly one dominant allele among A-D. A only: 1/2·1/4·1/2·1/2 = 1/32; B only: 1/32; C only: 1/4·1/4·1/2·1/2 = 1/64; D only: 1/64. Total = 6/64 = 3/32."
+    }
+   ]
+  },
+  {
+   "title": "Question 61: Phylogenetics",
+   "questions": [
+    {
+     "id": "q61a",
+     "num": "61a",
+     "type": "short",
+     "points": 1,
+     "topic": "c",
+     "answerSource": "key",
+     "context": "The table below shows the number of nucleotides that are different between each pair of species in a certain sequence of DNA.\n | A | B | C | D | E\nA | 0 | 11 | 15 | 15 | 15\nB | 11 | 0 | 15 | 16 | 15\nC | 15 | 15 | 0 | 8 | 13\nD | 15 | 16 | 8 | 0 | 14\nE | 15 | 15 | 13 | 14 | 0",
+     "prompt": "Which two species are most closely related?",
+     "explanation": "C and D differ at only 8 nucleotides, the smallest distance.",
+     "accept": [
+      "C and D",
+      "D and C",
+      "C, D",
+      "CD"
+     ]
+    },
+    {
+     "id": "q61b",
+     "num": "61b",
+     "type": "free",
+     "points": 5,
+     "topic": "c",
+     "answerSource": "key",
+     "context": "The table below shows the number of nucleotides that are different between each pair of species in a certain sequence of DNA.\n | A | B | C | D | E\nA | 0 | 11 | 15 | 15 | 15\nB | 11 | 0 | 15 | 16 | 15\nC | 15 | 15 | 0 | 8 | 13\nD | 15 | 16 | 8 | 0 | 14\nE | 15 | 15 | 13 | 14 | 0",
+     "prompt": "Construct a phylogenetic tree for these species (the answer sheet template has five tip positions).",
+     "explanation": "Join the closest pair first (C-D, 8), then A-B (11). E is closer to the C-D cluster (average 13.5) than to A-B (15), so it joins C-D.",
+     "rubric": [
+      {
+       "text": "A and B are sister taxa (1 point each for A and B in the first pair)",
+       "pts": 2
+      },
+      {
+       "text": "E is sister to the C+D group",
+       "pts": 1
+      },
+      {
+       "text": "C and D are sister taxa (1 point each)",
+       "pts": 2
+      }
+     ],
+     "modelAnswer": "((A, B), (E, (C, D))): A and B form one clade; C and D group first, then E joins them. Tip order on the template: A/B, A/B, E, C/D, C/D."
+    },
+    {
+     "id": "q61c",
+     "num": "61c",
+     "type": "free",
+     "points": 3,
+     "topic": "c",
+     "answerSource": "key",
+     "context": "The table below shows the number of nucleotides that are different between each pair of species in a certain sequence of DNA.\n | A | B | C | D | E\nA | 0 | 11 | 15 | 15 | 15\nB | 11 | 0 | 15 | 16 | 15\nC | 15 | 15 | 0 | 8 | 13\nD | 15 | 16 | 8 | 0 | 14\nE | 15 | 15 | 13 | 14 | 0",
+     "prompt": "Using the neutral theory of molecular evolution, how does the length of time since A and B diverged compare to the time since A and C diverged? Why?",
+     "explanation": "Neutral theory supports a molecular clock: more differences means more time.",
+     "rubric": [
+      {
+       "text": "Less time since A and B diverged",
+       "pts": 1
+      },
+      {
+       "text": "Because A and B have fewer differences (11 vs 15), and neutral mutations accumulate at a roughly constant rate (molecular clock)",
+       "pts": 2
+      }
+     ],
+     "modelAnswer": "A and B diverged more recently (shorter time), because they differ at fewer sites (11 vs 15) and under neutral theory differences accumulate at a roughly constant rate."
+    }
+   ]
+  }
+ ]
+}

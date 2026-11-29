@@ -1,0 +1,1815 @@
+{
+ "id": "soaps26",
+ "title": "SOAPS (Penn State) Invitational 2026",
+ "tournament": "SOAPS (Penn State) Invitational",
+ "year": 2026,
+ "division": "C",
+ "timeLimit": 50,
+ "officialKey": true,
+ "notes": "Answers are from the official key (marked by highlighting in the Word file). Figures come from the separate image sheet; the test's figure numbers for questions 54-80 are one lower than the image sheet's, so prompts here just say 'the figure'. Question 58 was corrected (CloudSat, not Jason, flies a 98.2° sun-synchronous orbit) and 41 was corrected to infrared. The key has no worked answer for 71, so that answer is Claude's. Question 81 (write your own question) is skipped.",
+ "skipped": [
+  {
+   "num": "81",
+   "reason": "asks students to write their own question and answer; any relevant answer earned the point"
+  }
+ ],
+ "sections": [
+  {
+   "title": "Section 1: Remote Sensing Concepts",
+   "questions": [
+    {
+     "id": "q1a",
+     "num": "1a",
+     "type": "mc",
+     "prompt": "Radar: which type of sensor uses it?",
+     "points": 1,
+     "topic": "a",
+     "answerSource": "key",
+     "explanation": "Radar sends out its own microwave pulses and times the echoes, so it is an active sensor.",
+     "context": "Ultraviolet, visible light, and radar are commonly used by passive and active sensors. Put each into the category that best describes which type of sensor uses it.",
+     "choices": [
+      "Active",
+      "Passive"
+     ],
+     "answer": 0
+    },
+    {
+     "id": "q1b",
+     "num": "1b",
+     "type": "mc",
+     "prompt": "Ultraviolet: which type of sensor uses it?",
+     "points": 1,
+     "topic": "a",
+     "answerSource": "key",
+     "explanation": "Ultraviolet sensors (e.g. ozone instruments) measure sunlight reflected or scattered by Earth, so they are passive.",
+     "context": "Ultraviolet, visible light, and radar are commonly used by passive and active sensors. Put each into the category that best describes which type of sensor uses it.",
+     "choices": [
+      "Active",
+      "Passive"
+     ],
+     "answer": 1
+    },
+    {
+     "id": "q1c",
+     "num": "1c",
+     "type": "mc",
+     "prompt": "Visible light: which type of sensor uses it?",
+     "points": 1,
+     "topic": "a",
+     "answerSource": "key",
+     "explanation": "Visible-light imagers record reflected sunlight; they emit nothing themselves, so they are passive.",
+     "context": "Ultraviolet, visible light, and radar are commonly used by passive and active sensors. Put each into the category that best describes which type of sensor uses it.",
+     "choices": [
+      "Active",
+      "Passive"
+     ],
+     "answer": 1
+    },
+    {
+     "id": "q2",
+     "num": "2",
+     "type": "mc",
+     "prompt": "What does the 'I' in LIDAR stand for?",
+     "points": 1,
+     "topic": "a",
+     "answerSource": "key",
+     "explanation": "LIDAR is Light Detection And Ranging; there is no word for the 'I', it comes from 'LIght'.",
+     "choices": [
+      "Imaging",
+      "Infrared",
+      "Doesn't stand for anything",
+      "Interval"
+     ],
+     "answer": 2
+    },
+    {
+     "id": "q3",
+     "num": "3",
+     "type": "mc",
+     "prompt": "How do optical imaging sensors create their images?",
+     "points": 1,
+     "topic": "a",
+     "answerSource": "key",
+     "explanation": "Optical imagers are passive: they record sunlight reflected from the surface. Timing a return signal is what active sensors (radar, lidar) do.",
+     "choices": [
+      "The time it takes for energy to travel to the surface and back",
+      "Passive sensors take in reflected light",
+      "Detecting the difference between two cells",
+      "Active sensors take in reflected light"
+     ],
+     "answer": 1
+    },
+    {
+     "id": "q4",
+     "num": "4",
+     "type": "mc",
+     "prompt": "Which color is not part of optical satellite imagery?",
+     "points": 1,
+     "topic": "a",
+     "answerSource": "key",
+     "explanation": "Optical satellite imagers have red, green and blue bands (plus infrared); yellow is not a standard band.",
+     "choices": [
+      "Blue",
+      "Red",
+      "Yellow",
+      "Green"
+     ],
+     "answer": 2
+    },
+    {
+     "id": "q5",
+     "num": "5",
+     "type": "free",
+     "prompt": "How does Satellite to Satellite Tracking Gravimetry work?",
+     "points": 2,
+     "topic": "a",
+     "answerSource": "key",
+     "explanation": "GRACE and GRACE-FO measure gravity by tracking the changing distance between two satellites, which respond to mass concentrations below them.",
+     "rubric": [
+      {
+       "text": "Uses two satellites flying one behind the other (e.g. GRACE), tracking the distance between them",
+       "pts": 1
+      },
+      {
+       "text": "Changes in that distance (a satellite speeds up/pulls ahead over a mass concentration where gravity is stronger) are used to map the gravity field",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Two satellites fly in the same orbit about 200 km apart and measure the distance between them very precisely with microwaves or lasers. When the lead satellite passes over a region of stronger gravity (more mass) it speeds up and pulls away, then the trailing one does; these tiny changes in separation map Earth's gravity field and changes in mass such as ice and groundwater."
+    },
+    {
+     "id": "q6",
+     "num": "6",
+     "type": "numeric",
+     "prompt": "A pulse is received 3.0×10⁻³ seconds after it bounces off the Earth's surface. In meters, what is the height of the satellite above the Earth's surface?",
+     "points": 2,
+     "topic": "a",
+     "answerSource": "key",
+     "explanation": "The time is for the round trip, so the height is c·t/2 = (3.0×10⁸ m/s)(3.0×10⁻³ s)/2 = 4.5×10⁵ m (450 km). Forgetting to halve gives 9.0×10⁵ m (partial credit on the key).",
+     "value": 450000.0,
+     "tol": 5000,
+     "unit": "m"
+    },
+    {
+     "id": "q7",
+     "num": "7",
+     "type": "mc",
+     "prompt": "What is ground based Doppler radar most limited by?",
+     "points": 1,
+     "topic": "a",
+     "answerSource": "key",
+     "explanation": "The radar beam travels in a straight line while Earth curves away, so far from the radar the beam passes above low-level weather.",
+     "choices": [
+      "Platform Motion",
+      "Camera Resolution",
+      "Clear skies",
+      "Earth's Curvature"
+     ],
+     "answer": 3
+    },
+    {
+     "id": "q8",
+     "num": "8",
+     "type": "mc",
+     "prompt": "What natural disaster is Airborne Doppler radar most likely to be used to map?",
+     "points": 1,
+     "topic": "a",
+     "answerSource": "key",
+     "explanation": "Hurricane hunter aircraft carry Doppler radar to map winds and rain inside hurricanes.",
+     "choices": [
+      "Forest Fires",
+      "Hurricanes",
+      "Volcanic Eruptions",
+      "Earthquakes"
+     ],
+     "answer": 1
+    },
+    {
+     "id": "q9",
+     "num": "9",
+     "type": "mc",
+     "prompt": "A major advantage of satellite-based Doppler radar is:",
+     "points": 1,
+     "topic": "a",
+     "answerSource": "key",
+     "explanation": "Looking down from space, a satellite radar is not blocked by mountains or limited by Earth's curvature the way ground radars are.",
+     "choices": [
+      "It is unaffected by terrain obstruction",
+      "It has higher resolution than ground radar",
+      "It does not require power",
+      "It works only during clear weather"
+     ],
+     "answer": 0
+    },
+    {
+     "id": "q10",
+     "num": "10",
+     "type": "free",
+     "prompt": "What is the difference between reflection and refraction?",
+     "points": 2,
+     "topic": "a",
+     "answerSource": "key",
+     "explanation": "Reflection returns the wave; refraction changes its direction as it travels through a boundary.",
+     "rubric": [
+      {
+       "text": "Reflection: light/energy bounces off (returns from) a surface",
+       "pts": 1
+      },
+      {
+       "text": "Refraction: light/energy bends as it passes into or through a different medium",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Reflection is energy bouncing back off a surface; refraction is energy bending as it passes from one medium into another (changing speed)."
+    },
+    {
+     "id": "q11",
+     "num": "11",
+     "type": "free",
+     "prompt": "What is spectroscopy?",
+     "points": 1,
+     "topic": "a",
+     "answerSource": "key",
+     "explanation": "Each substance absorbs and emits at characteristic wavelengths, which is how spectrometers identify gases.",
+     "rubric": [
+      {
+       "text": "The study of the interaction between matter and electromagnetic radiation (how matter absorbs/emits/scatters light at different wavelengths)",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Spectroscopy is the study of how matter interacts with electromagnetic radiation, for example which wavelengths a gas absorbs or emits."
+    },
+    {
+     "id": "q12",
+     "num": "12",
+     "type": "mc",
+     "prompt": "Which of these cannot easily be detected or measured by spectroscopy?",
+     "points": 1,
+     "topic": "a",
+     "answerSource": "key",
+     "explanation": "N₂ is a symmetric two-atom molecule with no changing dipole, so it has essentially no infrared or visible absorption bands to measure.",
+     "choices": [
+      "O₂",
+      "N₂",
+      "H₂O",
+      "CH₄"
+     ],
+     "answer": 1
+    },
+    {
+     "id": "q13",
+     "num": "13",
+     "type": "numeric",
+     "prompt": "If a blackbody radiates 3.0×10⁷ W/m², what is the temperature of the blackbody in Kelvin?",
+     "points": 2,
+     "topic": "a",
+     "answerSource": "key",
+     "explanation": "Stefan-Boltzmann: T = (j/σ)^¼ = (3.0×10⁷ / 5.67×10⁻⁸)^¼ = (5.29×10¹⁴)^¼ ≈ 4796 K.",
+     "value": 4796,
+     "tol": 5,
+     "unit": "K"
+    },
+    {
+     "id": "q14",
+     "num": "14",
+     "type": "short",
+     "prompt": "If a blackbody has the temperature from the problem above (about 4796 K), what color of visible light is produced? (Tiebreaker #1)",
+     "points": 1,
+     "topic": "a",
+     "answerSource": "key",
+     "explanation": "Wien's law: λmax = 2.898×10⁻³ m·K / 4796 K ≈ 604 nm, which is orange light.",
+     "accept": [
+      "orange",
+      "orange light",
+      "orange-red",
+      "red-orange"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Section 2: Climate Processes",
+   "questions": [
+    {
+     "id": "q15",
+     "num": "15",
+     "type": "mc",
+     "prompt": "What ocean(s) does El Niño affect?",
+     "points": 1,
+     "topic": "d",
+     "answerSource": "key",
+     "explanation": "El Niño is the warm phase of ENSO, defined by warming of the equatorial Pacific Ocean.",
+     "choices": [
+      "Pacific",
+      "Atlantic",
+      "Indian",
+      "Both b and c"
+     ],
+     "answer": 0
+    },
+    {
+     "id": "q16",
+     "num": "16",
+     "type": "free",
+     "prompt": "What causes or shows the start of the El Niño Southern Oscillation?",
+     "points": 2,
+     "topic": "d",
+     "answerSource": "key",
+     "explanation": "Weaker trade winds let warm water move east and suppress upwelling off Peru, which marks the onset of El Niño.",
+     "rubric": [
+      {
+       "text": "Trade winds weaken (or reverse)",
+       "pts": 1
+      },
+      {
+       "text": "Warm water builds up / spreads toward the eastern Pacific (South American coast)",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "The easterly trade winds weaken, so the warm surface water normally piled up in the western Pacific sloshes back east and builds up along the coast of South America."
+    },
+    {
+     "id": "q17",
+     "num": "17",
+     "type": "mc",
+     "prompt": "A negative Southern Oscillation Index indicates El Niño conditions.",
+     "points": 1,
+     "topic": "d",
+     "answerSource": "key",
+     "explanation": "The SOI compares pressure at Tahiti and Darwin; during El Niño pressure is lower at Tahiti and higher at Darwin, giving a negative SOI.",
+     "choices": [
+      "True",
+      "False"
+     ],
+     "answer": 0
+    },
+    {
+     "id": "q18",
+     "num": "18",
+     "type": "free",
+     "prompt": "During El Niño, what is the difference between the effect in the Eastern and Western regions (of the Pacific)?",
+     "points": 2,
+     "topic": "d",
+     "answerSource": "key",
+     "explanation": "The warm pool and the rising air that brings rain shift east during El Niño.",
+     "rubric": [
+      {
+       "text": "Eastern Pacific (South America) becomes wetter, with heavier rainfall",
+       "pts": 1
+      },
+      {
+       "text": "Western Pacific (Indonesia/Australia) becomes drier",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "The eastern Pacific gets warmer water and heavier rainfall (flooding in Peru/Ecuador), while the western Pacific (Indonesia, Australia) becomes drier, with drought."
+    },
+    {
+     "id": "q19",
+     "num": "19",
+     "type": "mc",
+     "prompt": "Which greenhouse gas has the highest global warming potential per molecule?",
+     "points": 1,
+     "topic": "d",
+     "answerSource": "key",
+     "explanation": "CFCs and HFCs have GWPs of thousands to over ten thousand times CO₂, far above methane (about 28-30).",
+     "choices": [
+      "CO₂",
+      "CH₄",
+      "SO₂",
+      "CFCs/HFCs"
+     ],
+     "answer": 3
+    },
+    {
+     "id": "q20",
+     "num": "20",
+     "type": "mc",
+     "prompt": "What do volcanic SO₂ emissions primarily contribute to?",
+     "points": 1,
+     "topic": "d",
+     "answerSource": "key",
+     "explanation": "SO₂ reacts to form sulfate aerosol droplets in the stratosphere, which reflect sunlight.",
+     "choices": [
+      "Ozone formation",
+      "Aerosol formation",
+      "Methane formation",
+      "Ozone destruction"
+     ],
+     "answer": 1
+    },
+    {
+     "id": "q21",
+     "num": "21",
+     "type": "mc",
+     "prompt": "Large volcanic eruptions generally cause: _____",
+     "points": 1,
+     "topic": "d",
+     "answerSource": "key",
+     "explanation": "Sulfate aerosols reflect sunlight for a year or two (e.g. Pinatubo cooled Earth about 0.5 °C), then fall out.",
+     "choices": [
+      "Long-term warming",
+      "Short-term warming",
+      "Short-term cooling",
+      "Long-term cooling"
+     ],
+     "answer": 2
+    },
+    {
+     "id": "q22",
+     "num": "22",
+     "type": "mc",
+     "prompt": "Which of the following largely contributes to the seasonal cycle of CO₂?",
+     "points": 1,
+     "topic": "d",
+     "answerSource": "key",
+     "explanation": "Northern Hemisphere plants take up CO₂ in summer and release it in winter, producing the yearly wiggle in the Keeling Curve.",
+     "choices": [
+      "Wildfires",
+      "Volcanic eruptions",
+      "Solar Cycles",
+      "Photosynthesis and plant respiration"
+     ],
+     "answer": 3
+    },
+    {
+     "id": "q23",
+     "num": "23",
+     "type": "mc",
+     "prompt": "Which circulation cell transports warm air from the equator towards 30° latitude?",
+     "points": 1,
+     "topic": "d",
+     "answerSource": "key",
+     "explanation": "Air rises at the equator and flows poleward aloft in the Hadley cell, sinking near 30°.",
+     "choices": [
+      "Hadley Cell",
+      "Polar Cell",
+      "Solar Cell",
+      "Walker Cell"
+     ],
+     "answer": 0
+    },
+    {
+     "id": "q24",
+     "num": "24",
+     "type": "mc",
+     "prompt": "Which of the following are carbon sinks?",
+     "points": 1,
+     "topic": "d",
+     "answerSource": "key",
+     "explanation": "Forests and oceans both absorb CO₂ from the air; power plants are a source.",
+     "choices": [
+      "Forests",
+      "Oceans",
+      "Power Plants",
+      "Both A and B"
+     ],
+     "answer": 3
+    },
+    {
+     "id": "q25",
+     "num": "25",
+     "type": "mc",
+     "prompt": "What are the two largest greenhouse gases involved in agriculture?",
+     "points": 1,
+     "topic": "d",
+     "answerSource": "key",
+     "explanation": "Agriculture's main emissions are methane (livestock, rice paddies) and nitrous oxide (fertilized soils, manure).",
+     "choices": [
+      "CO₂ and H₂O",
+      "CH₄ and N₂O",
+      "CH₄ and CO₂",
+      "H₂O and N₂O"
+     ],
+     "answer": 1
+    },
+    {
+     "id": "q26",
+     "num": "26",
+     "type": "mc",
+     "prompt": "Why does climate change increase the frequency of extreme rainfall events?",
+     "points": 1,
+     "topic": "d",
+     "answerSource": "key",
+     "explanation": "By the Clausius-Clapeyron relation air holds about 7% more water vapor per °C of warming, so storms can drop more rain.",
+     "choices": [
+      "Warmer air holds more moisture",
+      "Cooler air leads to less evaporation",
+      "Ocean salinity decreases",
+      "Clouds become less reflective"
+     ],
+     "answer": 0
+    },
+    {
+     "id": "q27",
+     "num": "27",
+     "type": "mc",
+     "prompt": "How does climate warming affect vegetation zones?",
+     "points": 1,
+     "topic": "d",
+     "answerSource": "key",
+     "explanation": "As temperatures rise, the conditions each biome needs move poleward and upslope, and the vegetation follows.",
+     "choices": [
+      "Vegetation zones remain fixed",
+      "Biomes shift toward the poles and to higher elevations",
+      "Forests expand toward the equator",
+      "Grasslands disappear entirely"
+     ],
+     "answer": 1
+    },
+    {
+     "id": "q28",
+     "num": "28",
+     "type": "mc",
+     "prompt": "Which biome is expected to expand under climate warming?",
+     "points": 1,
+     "topic": "d",
+     "answerSource": "key",
+     "explanation": "Expanding subtropical dry zones and higher evaporation are expected to enlarge deserts, while tundra shrinks.",
+     "choices": [
+      "Tundra",
+      "Boreal forest",
+      "Tropical rainforest",
+      "Deserts"
+     ],
+     "answer": 3
+    },
+    {
+     "id": "q29",
+     "num": "29",
+     "type": "mc",
+     "prompt": "Which of the following is a likely effect of climate change on forests?",
+     "points": 1,
+     "topic": "d",
+     "answerSource": "key",
+     "explanation": "Warming lengthens the growing season but also increases heat and drought stress, pests and fires.",
+     "choices": [
+      "Longer growing seasons but higher drought stress",
+      "No change in tree mortality",
+      "All forests grow faster",
+      "Trees become immune to pests"
+     ],
+     "answer": 0
+    },
+    {
+     "id": "q30",
+     "num": "30",
+     "type": "mc",
+     "prompt": "Species are most likely to survive climate change if they:",
+     "points": 1,
+     "topic": "d",
+     "answerSource": "key",
+     "explanation": "Generalists that tolerate a wide range of climates can cope with changing conditions.",
+     "choices": [
+      "Are slow migrating and highly specialized",
+      "Cannot adapt to temperature changes",
+      "Have wide climatic tolerance ranges",
+      "Are limited to small geographic areas"
+     ],
+     "answer": 2
+    },
+    {
+     "id": "q31",
+     "num": "31",
+     "type": "mc",
+     "prompt": "How do warmer oceans influence tropical cyclones (hurricanes)?",
+     "points": 1,
+     "topic": "d",
+     "answerSource": "key",
+     "explanation": "Warm ocean water is a hurricane's energy source, so warmer seas raise the maximum possible intensity.",
+     "choices": [
+      "They weaken them",
+      "They have no effect",
+      "They increase their potential intensity",
+      "They stop them from forming"
+     ],
+     "answer": 2
+    },
+    {
+     "id": "q32",
+     "num": "32",
+     "type": "mc",
+     "prompt": "What do volcanoes and wildfires have in common?",
+     "points": 1,
+     "topic": "d",
+     "answerSource": "key",
+     "explanation": "Both inject aerosol particles (sulfate, smoke) that reflect sunlight and cool the surface for a short time.",
+     "choices": [
+      "They release harmful long-term greenhouse gases",
+      "They release aerosols that produce short-term cooling effects",
+      "Greatly weaken the ozone layer",
+      "Reducing particulate matter"
+     ],
+     "answer": 1
+    }
+   ]
+  },
+  {
+   "title": "Section 3: Climate Change",
+   "questions": [
+    {
+     "id": "q33",
+     "num": "33",
+     "type": "mc",
+     "prompt": "A positive climate feedback loop:",
+     "points": 1,
+     "topic": "d",
+     "answerSource": "key",
+     "explanation": "A positive feedback reinforces whatever change started it (e.g. melting ice lowers albedo, causing more warming).",
+     "choices": [
+      "Amplifies the initial change",
+      "Suppresses CO₂ production",
+      "Amplifies cloud cover in the area",
+      "Amplifies CO₂ production"
+     ],
+     "answer": 0
+    },
+    {
+     "id": "q34",
+     "num": "34",
+     "type": "mc",
+     "prompt": "Greenhouse gases are always a negative forcing factor.",
+     "points": 1,
+     "topic": "e",
+     "answerSource": "key",
+     "explanation": "Added greenhouse gases trap outgoing infrared and are a positive (warming) radiative forcing.",
+     "choices": [
+      "True",
+      "False"
+     ],
+     "answer": 1
+    },
+    {
+     "id": "q35",
+     "num": "35",
+     "type": "free",
+     "prompt": "What is the difference in how low clouds and high clouds affect energy balance?",
+     "points": 1,
+     "topic": "e",
+     "answerSource": "key",
+     "explanation": "The balance between albedo (cooling) and greenhouse (warming) effects depends on cloud height and thickness.",
+     "rubric": [
+      {
+       "text": "Low clouds mainly reflect sunlight, cooling",
+       "pts": 0.5
+      },
+      {
+       "text": "High clouds mainly trap outgoing infrared (heat), warming",
+       "pts": 0.5
+      }
+     ],
+     "modelAnswer": "Low, thick clouds reflect a lot of sunlight and emit at nearly surface temperature, so they cool. High, thin cirrus let sunlight through but absorb Earth's infrared and emit little to space from their cold tops, so they warm."
+    },
+    {
+     "id": "q36",
+     "num": "36",
+     "type": "mc",
+     "prompt": "Which is not an example of a negative feedback loop?",
+     "points": 1,
+     "topic": "d",
+     "answerSource": "key",
+     "explanation": "Ice-albedo feedback is positive: warming melts ice, exposing darker surfaces that absorb more sunlight and warm further. The others return a system to a set point.",
+     "choices": [
+      "Thermoregulation",
+      "Ice-Albedo Feedback",
+      "Blood Pressure",
+      "Toilet Fill Valve"
+     ],
+     "answer": 1
+    },
+    {
+     "id": "q37",
+     "num": "37",
+     "type": "mc",
+     "prompt": "What is radiative forcing?",
+     "points": 1,
+     "topic": "e",
+     "answerSource": "key",
+     "explanation": "Radiative forcing is a change in the net (incoming minus outgoing) radiation at the top of the atmosphere/tropopause, in W/m².",
+     "choices": [
+      "Change in heat content of the Earth's core",
+      "Change in net radiation of the atmosphere",
+      "Change in moisture in the atmosphere",
+      "Change in cloud cover in an area"
+     ],
+     "answer": 1
+    },
+    {
+     "id": "q38",
+     "num": "38",
+     "type": "mc",
+     "prompt": "If Earth's surface temperature decreases, its emitted radiation:",
+     "points": 1,
+     "topic": "e",
+     "answerSource": "key",
+     "explanation": "By the Stefan-Boltzmann law, emitted flux = σT⁴, so it falls with the fourth power of temperature.",
+     "choices": [
+      "Stays constant",
+      "Decreases with temperature to the fourth power",
+      "Increases with temperature to the fourth power",
+      "Decreases exponentially"
+     ],
+     "answer": 1
+    },
+    {
+     "id": "q39",
+     "num": "39",
+     "type": "mc",
+     "prompt": "What equation can be used to calculate the change in the previous question (emitted radiation vs. temperature)?",
+     "points": 1,
+     "topic": "e",
+     "answerSource": "key",
+     "explanation": "The Stefan-Boltzmann law (j = σT⁴) relates total emitted radiation to temperature. (The test says 'question 6', meaning question 38.)",
+     "choices": [
+      "Stefan-Boltzmann Law",
+      "Rayleigh-Jeans Law",
+      "Wien's Law",
+      "Superposition Principle"
+     ],
+     "answer": 0
+    },
+    {
+     "id": "q40",
+     "num": "40",
+     "type": "mc",
+     "prompt": "Which wavelength does Earth primarily emit?",
+     "points": 1,
+     "topic": "e",
+     "answerSource": "key",
+     "explanation": "At about 288 K Earth emits mostly thermal infrared, peaking near 10 μm.",
+     "choices": [
+      "X-Rays",
+      "Ultraviolet",
+      "Infrared",
+      "Visible Light"
+     ],
+     "answer": 2
+    },
+    {
+     "id": "q41",
+     "num": "41",
+     "type": "mc",
+     "prompt": "Which wavelength does Earth primarily receive?",
+     "points": 1,
+     "topic": "e",
+     "answerSource": "corrected",
+     "explanation": "Corrected: the key says ultraviolet, but sunlight is only about 7-8% UV; about 43% is visible (not offered) and about 49% is near-infrared, so infrared is the best of these choices. The intended idea is that Earth receives shortwave sunlight and emits longwave infrared.",
+     "choices": [
+      "X-Rays",
+      "Ultraviolet",
+      "Infrared",
+      "Microwaves"
+     ],
+     "answer": 2
+    },
+    {
+     "id": "q42",
+     "num": "42",
+     "type": "mc",
+     "prompt": "Which surface has the highest albedo?",
+     "points": 1,
+     "topic": "e",
+     "answerSource": "key",
+     "explanation": "Fresh snow reflects about 80-90% of sunlight, far more than sand, leaves or water.",
+     "choices": [
+      "Water",
+      "Leaves",
+      "Snow",
+      "Sand"
+     ],
+     "answer": 2
+    },
+    {
+     "id": "q43",
+     "num": "43",
+     "type": "mc",
+     "prompt": "Describe clouds that would have a high albedo.",
+     "points": 1,
+     "topic": "e",
+     "answerSource": "key",
+     "explanation": "Thick clouds with many droplets reflect the most sunlight.",
+     "choices": [
+      "Thick clouds",
+      "Low altitude clouds",
+      "High Altitude clouds",
+      "No clouds have high albedo"
+     ],
+     "answer": 0
+    },
+    {
+     "id": "q44",
+     "num": "44",
+     "type": "mc",
+     "prompt": "What can these clouds do in our atmosphere?",
+     "points": 1,
+     "topic": "e",
+     "answerSource": "key",
+     "explanation": "Clouds both reflect sunlight (cooling) and absorb and re-emit infrared (warming). The test prints the last choice as 'Both A and C'.",
+     "choices": [
+      "Cool the Earth",
+      "Warm the Earth",
+      "Both A and B"
+     ],
+     "answer": 2
+    },
+    {
+     "id": "q45",
+     "num": "45",
+     "type": "free",
+     "prompt": "Explain your answer choice in Question 44 (what high-albedo clouds can do). (Tiebreaker #2)",
+     "points": 1,
+     "topic": "e",
+     "answerSource": "key",
+     "explanation": "Clouds have both an albedo effect and a greenhouse effect. (The test says 'Question 12', meaning question 44.)",
+     "rubric": [
+      {
+       "text": "Cool Earth by reflecting solar radiation back to space",
+       "pts": 0.5
+      },
+      {
+       "text": "Warm Earth by trapping/absorbing outgoing infrared heat",
+       "pts": 0.5
+      }
+     ],
+     "modelAnswer": "They can cool Earth by reflecting incoming sunlight back to space, and warm it by absorbing infrared radiation leaving the surface and re-emitting part of it back down."
+    },
+    {
+     "id": "q46",
+     "num": "46",
+     "type": "mc",
+     "prompt": "Using the function below, what is the change in temperature from hour 1 to hour 4?\nT(t) = 10 + 3t for 0 ≤ t < 2; T(t) = 16 + 1(t − 2) for 2 ≤ t ≤ 5",
+     "points": 1,
+     "topic": "e",
+     "answerSource": "key",
+     "explanation": "T(1) = 10 + 3 = 13°; T(4) = 16 + (4 − 2) = 18°. The change is 18 − 13 = 5°.",
+     "figures": [
+      {
+       "media": "image1.png"
+      }
+     ],
+     "choices": [
+      "2°",
+      "4°",
+      "5°",
+      "8°"
+     ],
+     "answer": 2
+    },
+    {
+     "id": "q47",
+     "num": "47",
+     "type": "mc",
+     "prompt": "Which equation describes constant heating or cooling over time?",
+     "points": 1,
+     "topic": "e",
+     "answerSource": "key",
+     "explanation": "A constant rate of change means temperature is a linear function of time: T = T₀ + kt.",
+     "choices": [
+      "T(t) = T₀e^(−kt)",
+      "T(t) = T₀ + kt",
+      "T(t) = T_env + (T₀ − T_env)e^(−kt)",
+      "T(t) = kT⁴"
+     ],
+     "answer": 1
+    },
+    {
+     "id": "q48",
+     "num": "48",
+     "type": "mc",
+     "prompt": "A piecewise-linear temperature function is used when:",
+     "points": 1,
+     "topic": "e",
+     "answerSource": "key",
+     "explanation": "Each piece has its own constant slope, so the function models a rate that switches at certain times.",
+     "choices": [
+      "The temperature changes at a constant rate",
+      "The heating or cooling rate changes at specific times",
+      "Temperature never changes",
+      "Cooling follows Newtonian decay"
+     ],
+     "answer": 1
+    },
+    {
+     "id": "q49",
+     "num": "49",
+     "type": "mc",
+     "prompt": "Which process is best modeled by exponential decay?",
+     "points": 1,
+     "topic": "e",
+     "answerSource": "key",
+     "explanation": "Newton's law of cooling: the temperature difference from the surroundings decays exponentially.",
+     "choices": [
+      "Sunlight warming a surface at constant rate",
+      "A sudden temperature drop that remains constant",
+      "A hot object cooling toward ambient air temperature",
+      "Clouds entering a region reducing albedo instantly"
+     ],
+     "answer": 2
+    },
+    {
+     "id": "q50",
+     "num": "50",
+     "type": "mc",
+     "prompt": "If a surface cools exponentially, what happens to the cooling rate over time?",
+     "points": 1,
+     "topic": "e",
+     "answerSource": "key",
+     "explanation": "The cooling rate is proportional to the remaining temperature difference, which keeps shrinking.",
+     "choices": [
+      "It increases linearly",
+      "It stays constant",
+      "It decreases",
+      "It becomes negative"
+     ],
+     "answer": 2
+    },
+    {
+     "id": "q51",
+     "num": "51",
+     "type": "numeric",
+     "prompt": "Suppose an area is 50% grass, with an albedo of 0.20, and 50% snow, with an albedo of 0.8. If at 3 p.m. there is 300 W/m² of incoming solar radiation, how much of it is reflected?",
+     "points": 3,
+     "topic": "e",
+     "answerSource": "key",
+     "explanation": "Average albedo = 0.5(0.20) + 0.5(0.80) = 0.50, so reflected = 0.50 × 300 = 150 W/m².",
+     "value": 150,
+     "tol": 1,
+     "unit": "W/m²"
+    },
+    {
+     "id": "q52_1",
+     "num": "52-1",
+     "type": "short",
+     "prompt": "Name process 1 in the nitrogen cycle diagram.",
+     "points": 0.5,
+     "topic": "d",
+     "answerSource": "key",
+     "explanation": "Bacteria convert nitrate (NO₃⁻) back to N₂/N₂O gas.",
+     "context": "The nitrogen cycle diagram (image sheet Figure 1) has numbered arrows: 1 (nitrate → nitrogen gas), 2 (nitrogen gas → organic nitrogen), 3 (organic nitrogen → ammonium), 4 (ammonium → nitrate).",
+     "figures": [
+      {
+       "src": 2,
+       "media": "image10.png"
+      }
+     ],
+     "accept": [
+      "denitrification"
+     ]
+    },
+    {
+     "id": "q52_2",
+     "num": "52-2",
+     "type": "short",
+     "prompt": "Name process 2 in the nitrogen cycle diagram.",
+     "points": 0.5,
+     "topic": "d",
+     "answerSource": "key",
+     "explanation": "N₂ gas is fixed by bacteria (or lightning/industry) into organic/biological nitrogen.",
+     "context": "The nitrogen cycle diagram (image sheet Figure 1) has numbered arrows: 1 (nitrate → nitrogen gas), 2 (nitrogen gas → organic nitrogen), 3 (organic nitrogen → ammonium), 4 (ammonium → nitrate).",
+     "figures": [
+      {
+       "src": 2,
+       "media": "image10.png"
+      }
+     ],
+     "accept": [
+      "nitrogen fixation",
+      "fixation",
+      "N fixation"
+     ]
+    },
+    {
+     "id": "q52_3",
+     "num": "52-3",
+     "type": "short",
+     "prompt": "Name process 3 in the nitrogen cycle diagram.",
+     "points": 0.5,
+     "topic": "d",
+     "answerSource": "key",
+     "explanation": "Decomposers break down organic nitrogen into ammonium (NH₄⁺).",
+     "context": "The nitrogen cycle diagram (image sheet Figure 1) has numbered arrows: 1 (nitrate → nitrogen gas), 2 (nitrogen gas → organic nitrogen), 3 (organic nitrogen → ammonium), 4 (ammonium → nitrate).",
+     "figures": [
+      {
+       "src": 2,
+       "media": "image10.png"
+      }
+     ],
+     "accept": [
+      "mineralization",
+      "ammonification"
+     ]
+    },
+    {
+     "id": "q52_4",
+     "num": "52-4",
+     "type": "short",
+     "prompt": "Name process 4 in the nitrogen cycle diagram.",
+     "points": 0.5,
+     "topic": "d",
+     "answerSource": "key",
+     "explanation": "Bacteria oxidize ammonium to nitrite and then nitrate.",
+     "context": "The nitrogen cycle diagram (image sheet Figure 1) has numbered arrows: 1 (nitrate → nitrogen gas), 2 (nitrogen gas → organic nitrogen), 3 (organic nitrogen → ammonium), 4 (ammonium → nitrate).",
+     "figures": [
+      {
+       "src": 2,
+       "media": "image10.png"
+      }
+     ],
+     "accept": [
+      "nitrification"
+     ]
+    },
+    {
+     "id": "q53",
+     "num": "53",
+     "type": "free",
+     "prompt": "The figure is a false color infrared composite. What does the red color in the image represent? If the red color is darker, what does this mean? What could the blue color in the image represent?",
+     "points": 3,
+     "topic": "c",
+     "answerSource": "key",
+     "explanation": "In a standard false-color composite NIR is shown as red, so plant cover glows red.",
+     "figures": [
+      {
+       "src": 2,
+       "media": "image3.png"
+      }
+     ],
+     "rubric": [
+      {
+       "text": "Red = vegetation (plants reflect near-infrared strongly)",
+       "pts": 1
+      },
+      {
+       "text": "Darker/more intense red = healthier or denser vegetation",
+       "pts": 1
+      },
+      {
+       "text": "Blue/blue-gray = bare soil, open fields, urban areas, roads or buildings",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Red shows vegetation, because healthy leaves reflect near-infrared, which is displayed as red. Deeper red means denser, healthier vegetation. Blue/cyan areas are surfaces with little vegetation: bare soil, fallow fields, roads, buildings and other urban areas."
+    },
+    {
+     "id": "q54_1",
+     "num": "54-1",
+     "type": "short",
+     "prompt": "The figures show the infrared (IR) absorbance spectra of 2 greenhouse gases. What is greenhouse gas #1 (first spectrum: sharp bands near 1300 cm⁻¹ and 3000 cm⁻¹)?",
+     "points": 1,
+     "topic": "a",
+     "answerSource": "key",
+     "explanation": "Methane absorbs at about 1306 cm⁻¹ (7.7 μm) and 3019 cm⁻¹ (3.3 μm), the two band groups in the first spectrum.",
+     "figures": [
+      {
+       "src": 2,
+       "media": "image6.png"
+      }
+     ],
+     "accept": [
+      "methane",
+      "CH4",
+      "CH₄"
+     ]
+    },
+    {
+     "id": "q54_2",
+     "num": "54-2",
+     "type": "short",
+     "prompt": "What is greenhouse gas #2 (second spectrum: broad band near 3300-3450 cm⁻¹, a peak near 1640 cm⁻¹ and a broad band near 700 cm⁻¹)?",
+     "points": 1,
+     "topic": "a",
+     "answerSource": "key",
+     "explanation": "The very strong broad O-H stretch near 3400 cm⁻¹ plus the bending band near 1640 cm⁻¹ are the signature of water.",
+     "figures": [
+      {
+       "src": 2,
+       "media": "image2.png"
+      }
+     ],
+     "accept": [
+      "water vapor",
+      "water",
+      "H2O",
+      "H₂O"
+     ]
+    },
+    {
+     "id": "q55",
+     "num": "55",
+     "type": "free",
+     "prompt": "The figure was taken with a microwave-based instrument. What is the natural event occurring in this image? What is the instrument specifically measuring? What does a color like purple versus blue mean?",
+     "points": 3,
+     "topic": "c",
+     "answerSource": "key",
+     "explanation": "Scatterometers such as QuikSCAT infer near-surface winds from how rough the ocean surface is.",
+     "figures": [
+      {
+       "src": 2,
+       "media": "image5.png"
+      }
+     ],
+     "rubric": [
+      {
+       "text": "Event: a hurricane (tropical cyclone)",
+       "pts": 1
+      },
+      {
+       "text": "Measuring ocean surface wind speed (and direction), e.g. with a scatterometer",
+       "pts": 1
+      },
+      {
+       "text": "Purple = high wind speed (40-50); blue = low wind speed (about 10)",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "It is a hurricane. The scatterometer measures sea surface wind speed and direction (from microwave backscatter off the wind-roughened ocean). Purple marks the strongest winds near the eye; blue marks much weaker winds."
+    }
+   ]
+  },
+  {
+   "title": "Section 4: Satellites",
+   "questions": [
+    {
+     "id": "q56",
+     "num": "56",
+     "type": "mc",
+     "prompt": "Which of the following satellites primarily measures ocean topography and sea level rise?",
+     "points": 1,
+     "topic": "a",
+     "answerSource": "key",
+     "explanation": "The Jason series (Jason-1, -2, -3) are radar altimeters that measure sea surface height.",
+     "choices": [
+      "Jason",
+      "Aura",
+      "CALIPSO",
+      "GRACE"
+     ],
+     "answer": 0
+    },
+    {
+     "id": "q57",
+     "num": "57",
+     "type": "mc",
+     "prompt": "Which of the following satellites primarily measures trace gases in the atmosphere?",
+     "points": 1,
+     "topic": "a",
+     "answerSource": "key",
+     "explanation": "Aura (OMI, MLS, TES, HIRDLS) was designed to measure ozone and other trace gases and air pollutants.",
+     "choices": [
+      "GOES",
+      "PACE",
+      "Aura",
+      "CALIPSO"
+     ],
+     "answer": 2
+    },
+    {
+     "id": "q58",
+     "num": "58",
+     "type": "mc",
+     "prompt": "Which satellite follows a sun synchronous orbit at a 98.2° inclination?",
+     "points": 1,
+     "topic": "b",
+     "answerSource": "corrected",
+     "explanation": "Corrected: the key marks Jason, but Jason flies a non-sun-synchronous 66° orbit and GOES is geostationary. CloudSat flew in the A-Train's sun-synchronous orbit at 98.2° (Suomi NPP is about 98.7°).",
+     "choices": [
+      "Jason",
+      "GOES",
+      "Suomi NPP",
+      "CloudSat"
+     ],
+     "answer": 3
+    },
+    {
+     "id": "q59",
+     "num": "59",
+     "type": "mc",
+     "prompt": "Which instrument measures Earth's radiative energy?",
+     "points": 1,
+     "topic": "e",
+     "answerSource": "key",
+     "explanation": "CERES (Clouds and the Earth's Radiant Energy System) measures reflected shortwave and emitted longwave radiation.",
+     "choices": [
+      "PACE",
+      "CERES",
+      "ATMS",
+      "CrIS"
+     ],
+     "answer": 1
+    },
+    {
+     "id": "q60",
+     "num": "60",
+     "type": "mc",
+     "prompt": "Which satellite carries a LiDAR instrument onboard?",
+     "points": 1,
+     "topic": "a",
+     "answerSource": "key",
+     "explanation": "CALIPSO carries the CALIOP lidar (CloudSat carries a radar).",
+     "choices": [
+      "Aura",
+      "CALIPSO",
+      "Suomi NPP",
+      "CloudSat"
+     ],
+     "answer": 1
+    },
+    {
+     "id": "q61",
+     "num": "61",
+     "type": "short",
+     "prompt": "What satellite took this data?",
+     "points": 1,
+     "topic": "c",
+     "answerSource": "key",
+     "explanation": "The curtain of backscatter showing the plume's height along the ground track is a CALIPSO lidar profile.",
+     "context": "Between March and June 2010, severe volcanic activity in Eyjafjallajökull, Iceland, disrupted air travel across Western Europe. 20 countries closed their airspace, affecting approximately 10,000,000 travelers. Questions 61-66 refer to the figure (a vertical profile of the volcanic plume over Europe).",
+     "figures": [
+      {
+       "src": 2,
+       "media": "image8.png"
+      }
+     ],
+     "accept": [
+      "CALIPSO",
+      "Cloud-Aerosol Lidar and Infrared Pathfinder Satellite Observations"
+     ]
+    },
+    {
+     "id": "q62",
+     "num": "62",
+     "type": "short",
+     "prompt": "Which instrument on this satellite collected this data?",
+     "points": 1,
+     "topic": "a",
+     "answerSource": "key",
+     "explanation": "CALIOP is CALIPSO's two-wavelength polarization lidar.",
+     "context": "Between March and June 2010, severe volcanic activity in Eyjafjallajökull, Iceland, disrupted air travel across Western Europe. 20 countries closed their airspace, affecting approximately 10,000,000 travelers. Questions 61-66 refer to the figure (a vertical profile of the volcanic plume over Europe).",
+     "figures": [
+      {
+       "src": 2,
+       "media": "image8.png"
+      }
+     ],
+     "accept": [
+      "CALIOP",
+      "Cloud-Aerosol Lidar with Orthogonal Polarization"
+     ]
+    },
+    {
+     "id": "q63",
+     "num": "63",
+     "type": "mc",
+     "prompt": "Is this instrument a form of LiDAR or RADAR?",
+     "points": 1,
+     "topic": "a",
+     "answerSource": "key",
+     "explanation": "CALIOP fires laser pulses (532 and 1064 nm), so it is a lidar.",
+     "context": "Between March and June 2010, severe volcanic activity in Eyjafjallajökull, Iceland, disrupted air travel across Western Europe. 20 countries closed their airspace, affecting approximately 10,000,000 travelers. Questions 61-66 refer to the figure (a vertical profile of the volcanic plume over Europe).",
+     "figures": [
+      {
+       "src": 2,
+       "media": "image8.png"
+      }
+     ],
+     "choices": [
+      "LiDAR",
+      "RADAR"
+     ],
+     "answer": 0
+    },
+    {
+     "id": "q64",
+     "num": "64",
+     "type": "mc",
+     "prompt": "Is this instrument active or passive?",
+     "points": 1,
+     "topic": "a",
+     "answerSource": "key",
+     "explanation": "A lidar sends out its own laser light and measures the return, so it is active.",
+     "context": "Between March and June 2010, severe volcanic activity in Eyjafjallajökull, Iceland, disrupted air travel across Western Europe. 20 countries closed their airspace, affecting approximately 10,000,000 travelers. Questions 61-66 refer to the figure (a vertical profile of the volcanic plume over Europe).",
+     "figures": [
+      {
+       "src": 2,
+       "media": "image8.png"
+      }
+     ],
+     "choices": [
+      "Active",
+      "Passive"
+     ],
+     "answer": 0
+    },
+    {
+     "id": "q65",
+     "num": "65",
+     "type": "free",
+     "prompt": "What are 2 variables measured by this instrument that are most important for distinguishing volcanic ash from other aerosols? (There are multiple correct answers.)",
+     "points": 2,
+     "topic": "a",
+     "answerSource": "key",
+     "explanation": "Ash is non-spherical and relatively large, which shows up in depolarization and the two-wavelength color ratio.",
+     "context": "Between March and June 2010, severe volcanic activity in Eyjafjallajökull, Iceland, disrupted air travel across Western Europe. 20 countries closed their airspace, affecting approximately 10,000,000 travelers. Questions 61-66 refer to the figure (a vertical profile of the volcanic plume over Europe).",
+     "figures": [
+      {
+       "src": 2,
+       "media": "image8.png"
+      }
+     ],
+     "rubric": [
+      {
+       "text": "One of: depolarization ratio, attenuated backscatter, color ratio, extinction coefficient, lidar ratio",
+       "pts": 1
+      },
+      {
+       "text": "A second, different one from that list",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Depolarization ratio (irregular ash particles depolarize the laser strongly) and color ratio (the 1064/532 nm backscatter ratio shows particle size). Attenuated backscatter, extinction coefficient and lidar ratio also count."
+    },
+    {
+     "id": "q66",
+     "num": "66",
+     "type": "numeric",
+     "prompt": "Suppose this satellite flies over Eyjafjallajökull, Iceland, at 1:30 AM local time. Winds in this region move the volcanic plume 25 km/hr eastward. Between two orbits that are exactly 16 days apart, how far does the plume shift?",
+     "points": 3,
+     "topic": "c",
+     "answerSource": "key",
+     "explanation": "16 days × 24 h/day = 384 h; 384 h × 25 km/h = 9,600 km.",
+     "context": "Between March and June 2010, severe volcanic activity in Eyjafjallajökull, Iceland, disrupted air travel across Western Europe. 20 countries closed their airspace, affecting approximately 10,000,000 travelers. Questions 61-66 refer to the figure (a vertical profile of the volcanic plume over Europe).",
+     "value": 9600,
+     "tol": 50,
+     "unit": "km"
+    },
+    {
+     "id": "q67",
+     "num": "67",
+     "type": "short",
+     "prompt": "What satellite does this image depict?",
+     "points": 1,
+     "topic": "a",
+     "answerSource": "key",
+     "explanation": "PACE (Plankton, Aerosol, Cloud, ocean Ecosystem) launched February 8, 2024.",
+     "context": "On February 8th, 2024, NASA launched a new satellite into space. It was built to replace aging Earth-ocean satellites with limited spectral resolution, which were unable to detect aerosol shapes or characteristics with high precision. Questions 67-70 refer to the figure (a labeled diagram of the satellite).",
+     "figures": [
+      {
+       "src": 2,
+       "media": "image4.jpg"
+      }
+     ],
+     "accept": [
+      "PACE",
+      "Plankton, Aerosol, Cloud, ocean Ecosystem"
+     ]
+    },
+    {
+     "id": "q68_1",
+     "num": "68-1",
+     "type": "short",
+     "prompt": "Label part 1 of the satellite (instrument, part, or component).",
+     "points": 0.5,
+     "topic": "a",
+     "answerSource": "key",
+     "explanation": "Part 1 is the large solar array.",
+     "context": "On February 8th, 2024, NASA launched a new satellite into space. It was built to replace aging Earth-ocean satellites with limited spectral resolution, which were unable to detect aerosol shapes or characteristics with high precision. Questions 67-70 refer to the figure (a labeled diagram of the satellite).",
+     "figures": [
+      {
+       "src": 2,
+       "media": "image4.jpg"
+      }
+     ],
+     "accept": [
+      "solar panel",
+      "solar panels",
+      "solar array"
+     ]
+    },
+    {
+     "id": "q68_2",
+     "num": "68-2",
+     "type": "short",
+     "prompt": "Label part 2 of the satellite (instrument, part, or component).",
+     "points": 0.5,
+     "topic": "a",
+     "answerSource": "key",
+     "explanation": "Part 2, the big instrument on top, is the Ocean Color Instrument, PACE's main hyperspectral sensor.",
+     "context": "On February 8th, 2024, NASA launched a new satellite into space. It was built to replace aging Earth-ocean satellites with limited spectral resolution, which were unable to detect aerosol shapes or characteristics with high precision. Questions 67-70 refer to the figure (a labeled diagram of the satellite).",
+     "figures": [
+      {
+       "src": 2,
+       "media": "image4.jpg"
+      }
+     ],
+     "accept": [
+      "OCI",
+      "Ocean Color Instrument"
+     ]
+    },
+    {
+     "id": "q68_3",
+     "num": "68-3",
+     "type": "short",
+     "prompt": "Label part 3 of the satellite (instrument, part, or component).",
+     "points": 0.5,
+     "topic": "a",
+     "answerSource": "key",
+     "explanation": "Part 3 is the Ka-band dish used to downlink science data.",
+     "context": "On February 8th, 2024, NASA launched a new satellite into space. It was built to replace aging Earth-ocean satellites with limited spectral resolution, which were unable to detect aerosol shapes or characteristics with high precision. Questions 67-70 refer to the figure (a labeled diagram of the satellite).",
+     "figures": [
+      {
+       "src": 2,
+       "media": "image4.jpg"
+      }
+     ],
+     "accept": [
+      "Ka-band antenna",
+      "Ka band antenna",
+      "data antenna",
+      "high gain antenna",
+      "Ka-band data antenna"
+     ]
+    },
+    {
+     "id": "q68_4",
+     "num": "68-4",
+     "type": "short",
+     "prompt": "Label part 4 of the satellite (instrument, part, or component).",
+     "points": 0.5,
+     "topic": "a",
+     "answerSource": "key",
+     "explanation": "Part 4 is the S-band antenna for commands and telemetry.",
+     "context": "On February 8th, 2024, NASA launched a new satellite into space. It was built to replace aging Earth-ocean satellites with limited spectral resolution, which were unable to detect aerosol shapes or characteristics with high precision. Questions 67-70 refer to the figure (a labeled diagram of the satellite).",
+     "figures": [
+      {
+       "src": 2,
+       "media": "image4.jpg"
+      }
+     ],
+     "accept": [
+      "S-band antenna",
+      "S band antenna",
+      "command antenna",
+      "S-band command antenna"
+     ]
+    },
+    {
+     "id": "q68_5",
+     "num": "68-5",
+     "type": "short",
+     "prompt": "Label part 5 of the satellite (instrument, part, or component).",
+     "points": 0.5,
+     "topic": "a",
+     "answerSource": "key",
+     "explanation": "Part 5 is HARP2, the Hyper-Angular Rainbow Polarimeter #2.",
+     "context": "On February 8th, 2024, NASA launched a new satellite into space. It was built to replace aging Earth-ocean satellites with limited spectral resolution, which were unable to detect aerosol shapes or characteristics with high precision. Questions 67-70 refer to the figure (a labeled diagram of the satellite).",
+     "figures": [
+      {
+       "src": 2,
+       "media": "image4.jpg"
+      }
+     ],
+     "accept": [
+      "HARP2",
+      "HARP 2",
+      "Hyper-Angular Rainbow Polarimeter"
+     ]
+    },
+    {
+     "id": "q68_6",
+     "num": "68-6",
+     "type": "short",
+     "prompt": "Label part 6 of the satellite (instrument, part, or component).",
+     "points": 0.5,
+     "topic": "a",
+     "answerSource": "key",
+     "explanation": "Part 6 is SPEXone, the multi-angle spectropolarimeter.",
+     "context": "On February 8th, 2024, NASA launched a new satellite into space. It was built to replace aging Earth-ocean satellites with limited spectral resolution, which were unable to detect aerosol shapes or characteristics with high precision. Questions 67-70 refer to the figure (a labeled diagram of the satellite).",
+     "figures": [
+      {
+       "src": 2,
+       "media": "image4.jpg"
+      }
+     ],
+     "accept": [
+      "SPEXone",
+      "SPEX one",
+      "SPEX"
+     ]
+    },
+    {
+     "id": "q69",
+     "num": "69",
+     "type": "short",
+     "prompt": "What instrument may be useful for detecting algae blooms or ice melting?",
+     "points": 1,
+     "topic": "a",
+     "answerSource": "key",
+     "explanation": "The Ocean Color Instrument measures hyperspectral ocean color, which reveals phytoplankton and algal blooms.",
+     "context": "On February 8th, 2024, NASA launched a new satellite into space. It was built to replace aging Earth-ocean satellites with limited spectral resolution, which were unable to detect aerosol shapes or characteristics with high precision. Questions 67-70 refer to the figure (a labeled diagram of the satellite).",
+     "figures": [
+      {
+       "src": 2,
+       "media": "image4.jpg"
+      }
+     ],
+     "accept": [
+      "OCI",
+      "Ocean Color Instrument"
+     ]
+    },
+    {
+     "id": "q70",
+     "num": "70",
+     "type": "short",
+     "prompt": "What instrument would be necessary for distinguishing pollution aerosols?",
+     "points": 1,
+     "topic": "a",
+     "answerSource": "key",
+     "explanation": "SPEXone's multi-angle polarimetry measures aerosol size, shape and composition, distinguishing pollution from dust or smoke. (HARP2 is also a polarimeter, but the key gives SPEXone.)",
+     "context": "On February 8th, 2024, NASA launched a new satellite into space. It was built to replace aging Earth-ocean satellites with limited spectral resolution, which were unable to detect aerosol shapes or characteristics with high precision. Questions 67-70 refer to the figure (a labeled diagram of the satellite).",
+     "figures": [
+      {
+       "src": 2,
+       "media": "image4.jpg"
+      }
+     ],
+     "accept": [
+      "SPEXone",
+      "SPEX one",
+      "SPEX"
+     ]
+    },
+    {
+     "id": "q71",
+     "num": "71",
+     "type": "numeric",
+     "prompt": "Estimate how much sunlight is absorbed by the ocean.",
+     "points": 2,
+     "topic": "e",
+     "answerSource": "claude",
+     "confidence": "low",
+     "explanation": "Only the 900 W/m² that gets through the smoke reaches the sea surface, and water absorbs nearly all of it (ocean albedo is only about 0.06, giving about 850 W/m²). The smoke itself removes 1360 − 900 = 460 W/m² (optical depth ln(1360/900) ≈ 0.41). The key gives no worked answer, so this interpretation is uncertain.",
+     "context": "Hypothetically, a wildfire in Chile produces a large smoke plume that drifts over the Atlantic Ocean near a coastal upwelling zone. Instrument 6 (on the PACE diagram) observes the smoke plume:\nIncoming measured sunlight = 1360 W/m²\nObserved surface light through atmosphere = 900 W/m²",
+     "value": 900,
+     "tol": 60,
+     "unit": "W/m²"
+    },
+    {
+     "id": "q72",
+     "num": "72",
+     "type": "numeric",
+     "prompt": "Predict the percentage reduction in phytoplankton productivity due to the smoke. (Hint: solve for P with and without smoke.) (Tiebreaker #4)",
+     "points": 2,
+     "topic": "c",
+     "answerSource": "key",
+     "explanation": "No smoke: P = 1000/1500 = 0.667. Smoke: P = 700/1200 = 0.583. Reduction = (0.667 − 0.583)/0.667 = 12.5% (the key rounds to 12.6%).",
+     "context": "Hypothetically, a wildfire in Chile produces a large smoke plume that drifts over the Atlantic Ocean near a coastal upwelling zone. Instrument 6 (on the PACE diagram) observes the smoke plume:\nIncoming measured sunlight = 1360 W/m²\nObserved surface light through atmosphere = 900 W/m²\nReduced light lowers phytoplankton productivity. Photosynthesis-irradiance relationship: P = Pmax · I / (I + Ik), where P = actual photosynthesis rate, Pmax = maximum rate under 100% light = 1 g C m⁻² day⁻¹, I = light intensity at the surface, Ik = light saturation parameter = 500 W/m². I(smoke) = 700 W/m², I(no smoke) = 1000 W/m².",
+     "value": 12.5,
+     "tol": 0.5,
+     "unit": "%"
+    },
+    {
+     "id": "q73_1",
+     "num": "73-1",
+     "type": "short",
+     "prompt": "Label orbit 1.",
+     "points": 0.5,
+     "topic": "b",
+     "answerSource": "key",
+     "explanation": "Orbit 1 is the elongated ellipse: a highly elliptical orbit.",
+     "context": "The figure shows four numbered satellite orbits around Earth: 1 (green ellipse), 2 (circle at about 1,000 km), 4 (circle at about 10,000 km) and 3 (circle at 35,768 km).",
+     "figures": [
+      {
+       "src": 2,
+       "media": "image1.jpg"
+      }
+     ],
+     "accept": [
+      "HEO",
+      "highly elliptical orbit",
+      "high elliptical orbit",
+      "elliptical orbit",
+      "Molniya"
+     ]
+    },
+    {
+     "id": "q73_2",
+     "num": "73-2",
+     "type": "short",
+     "prompt": "Label orbit 2.",
+     "points": 0.5,
+     "topic": "b",
+     "answerSource": "key",
+     "explanation": "Orbit 2, about 1,000 km up, is low Earth orbit.",
+     "context": "The figure shows four numbered satellite orbits around Earth: 1 (green ellipse), 2 (circle at about 1,000 km), 4 (circle at about 10,000 km) and 3 (circle at 35,768 km).",
+     "figures": [
+      {
+       "src": 2,
+       "media": "image1.jpg"
+      }
+     ],
+     "accept": [
+      "LEO",
+      "low Earth orbit"
+     ]
+    },
+    {
+     "id": "q73_3",
+     "num": "73-3",
+     "type": "short",
+     "prompt": "Label orbit 3.",
+     "points": 0.5,
+     "topic": "b",
+     "answerSource": "key",
+     "explanation": "Orbit 3, at about 35,786 km, is geostationary orbit.",
+     "context": "The figure shows four numbered satellite orbits around Earth: 1 (green ellipse), 2 (circle at about 1,000 km), 4 (circle at about 10,000 km) and 3 (circle at 35,768 km).",
+     "figures": [
+      {
+       "src": 2,
+       "media": "image1.jpg"
+      }
+     ],
+     "accept": [
+      "GEO",
+      "geostationary orbit",
+      "geosynchronous orbit"
+     ]
+    },
+    {
+     "id": "q73_4",
+     "num": "73-4",
+     "type": "short",
+     "prompt": "Label orbit 4.",
+     "points": 0.5,
+     "topic": "b",
+     "answerSource": "key",
+     "explanation": "Orbit 4, at about 10,000 km, is medium Earth orbit.",
+     "context": "The figure shows four numbered satellite orbits around Earth: 1 (green ellipse), 2 (circle at about 1,000 km), 4 (circle at about 10,000 km) and 3 (circle at 35,768 km).",
+     "figures": [
+      {
+       "src": 2,
+       "media": "image1.jpg"
+      }
+     ],
+     "accept": [
+      "MEO",
+      "medium Earth orbit",
+      "middle Earth orbit"
+     ]
+    },
+    {
+     "id": "q74",
+     "num": "74",
+     "type": "short",
+     "prompt": "What satellite or device created this image (change in drought from October 2019 to 2020)? (Tiebreaker #5)",
+     "points": 1,
+     "topic": "c",
+     "answerSource": "key",
+     "explanation": "The product is the ECOSTRESS L4 Evaporative Stress Index; ECOSTRESS is a thermal radiometer on the International Space Station.",
+     "figures": [
+      {
+       "src": 2,
+       "media": "image9.png"
+      }
+     ],
+     "accept": [
+      "ECOSTRESS",
+      "ECOsystem Spaceborne Thermal Radiometer Experiment on Space Station"
+     ]
+    },
+    {
+     "id": "q75",
+     "num": "75",
+     "type": "free",
+     "prompt": "Between 2019 and 2020, what change occurred in this region? What are some possible implications? List 2 harmful implications.",
+     "points": 2,
+     "topic": "c",
+     "answerSource": "key",
+     "explanation": "The Evaporative Stress Index compares actual to potential evapotranspiration; high values mean plants are short of water.",
+     "figures": [
+      {
+       "src": 2,
+       "media": "image9.png"
+      }
+     ],
+     "rubric": [
+      {
+       "text": "Change: evaporative/plant water stress increased (drought worsened) from 2019 to 2020",
+       "pts": 1
+      },
+      {
+       "text": "Two harmful implications, e.g. crop losses/lower yields, food or water shortages, plant die-off, wildfire risk, economic loss for farmers",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Evaporative stress rose sharply (more red) from October 2019 to October 2020, meaning plants were much more water-stressed: drought. Harmful implications include crop failure and lower yields, more irrigation demand and water shortages, vegetation die-off and greater wildfire risk."
+    },
+    {
+     "id": "q76",
+     "num": "76",
+     "type": "short",
+     "prompt": "What satellite created this image (top-of-atmosphere flux)?",
+     "points": 1,
+     "topic": "a",
+     "answerSource": "key",
+     "explanation": "The key gives Suomi NPP, which carries a CERES instrument measuring top-of-atmosphere radiative flux.",
+     "figures": [
+      {
+       "src": 2,
+       "media": "image7.jpg"
+      }
+     ],
+     "accept": [
+      "Suomi NPP",
+      "Suomi National Polar-orbiting Partnership",
+      "S-NPP",
+      "NPP"
+     ]
+    },
+    {
+     "id": "q77",
+     "num": "77",
+     "type": "free",
+     "prompt": "What is the nadir footprint size of the instrument that created this image? List one advantage of a large nadir footprint size. (Tiebreaker #6)",
+     "points": 2,
+     "topic": "b",
+     "answerSource": "key",
+     "explanation": "Coarse footprints trade spatial detail for coverage, which suits global energy-budget measurements.",
+     "figures": [
+      {
+       "src": 2,
+       "media": "image7.jpg"
+      }
+     ],
+     "rubric": [
+      {
+       "text": "About 24 km (CERES on Suomi NPP)",
+       "pts": 1
+      },
+      {
+       "text": "Advantage: covers more area / wider field of view / fewer passes needed for global coverage",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "CERES on Suomi NPP has a nadir footprint of about 24 km. A large footprint covers more area in each measurement, so the instrument maps the whole globe quickly and consistently."
+    },
+    {
+     "id": "q78",
+     "num": "78",
+     "type": "mc",
+     "prompt": "Is this image depicting shortwave or longwave flux?",
+     "points": 1,
+     "topic": "c",
+     "answerSource": "key",
+     "explanation": "The bright areas are clouds and snow reflecting sunlight, so the map shows shortwave flux.",
+     "figures": [
+      {
+       "src": 2,
+       "media": "image7.jpg"
+      }
+     ],
+     "choices": [
+      "Shortwave",
+      "Longwave"
+     ],
+     "answer": 0
+    },
+    {
+     "id": "q79",
+     "num": "79",
+     "type": "free",
+     "prompt": "What does a relatively high longwave flux mean? (Tiebreaker #7)",
+     "points": 1,
+     "topic": "e",
+     "answerSource": "key",
+     "explanation": "Emitted longwave depends on temperature (σT⁴), so warm, clear areas emit the most.",
+     "rubric": [
+      {
+       "text": "The surface/atmosphere is emitting a lot of infrared radiation (it is warm, e.g. clear skies over hot surfaces)",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "A high outgoing longwave flux means the surface or atmosphere is emitting a large amount of infrared radiation, usually because it is warm and not covered by cold, high cloud tops."
+    },
+    {
+     "id": "q80",
+     "num": "80",
+     "type": "free",
+     "prompt": "What does a relatively small shortwave flux mean?",
+     "points": 1,
+     "topic": "e",
+     "answerSource": "key",
+     "explanation": "Reflected shortwave flux is high over clouds, snow and deserts and low over dark ocean and forest.",
+     "rubric": [
+      {
+       "text": "Little shortwave (solar) radiation is reaching the sensor, e.g. a dark, low-albedo scene reflecting little sunlight",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Little shortwave radiation reaches the sensor: the scene reflects little sunlight (a dark surface like open ocean with few clouds) or receives little sunlight."
+    }
+   ]
+  }
+ ]
+}

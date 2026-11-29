@@ -10,10 +10,10 @@ Each test becomes one JSON file: `content/<event>/source/<test-id>.json`.
    Ids are short, lowercase, unique within the event (tournament + 2-digit year).
 3. `python tools/prep.py <event>` makes `content/<event>/prep/<slug>/` for every file (slug = file name lowercased, non-letters → `-`):
    - `text.txt`: the text, page by page (`=== PAGE n ===`), with image markers `[IMG p3i1 box=x0,y0,x1,y1]`
-     for PDFs or `[MEDIA image4.png]` for Word files.
+     for PDFs or `[MEDIA image4.png]` for Word and PowerPoint files.
    - `pages/p<n>.png`: a picture of every PDF page. **Look at these** whenever the text is unclear:
      tables, figures, answer markings, garbled symbols, or scanned pages with no text at all.
-   - `media/`: the pictures inside a Word file.
+   - `media/`: the pictures inside a Word or PowerPoint file.
 4. Write `content/<event>/source/<id>.json` (format below).
 5. `python tools/validate.py <event> <id>` and fix every ERROR. Warnings are worth reading too.
 6. `python tools/build.py <event>`, then check it in the browser (`python -m http.server 8000 -d site`).
@@ -108,6 +108,9 @@ Add `figures` whenever a question shows a picture, diagram, graph or table-as-im
   Word files (e.g. a test plus an image sheet), pictures are numbered separately in each, so add `"src"` for any
   picture that isn't from the first file: `{"src": 2, "media": "image5.png"}`. `.emf`/`.wmf` images
   convert when the build runs on Windows (they come out small); use them normally.
+- PowerPoint file (e.g. specimen or station slides): works like Word. Its `text.txt` goes slide by slide
+  (`=== SLIDE n ===`) with `[MEDIA imageN.png]` markers, and figures are `{"src": n, "media": "image7.png"}`.
+  Look at the pictures in its `media/` folder to check which slide/specimen each one is.
 
 ## What to skip
 

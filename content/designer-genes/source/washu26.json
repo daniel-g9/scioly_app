@@ -1,0 +1,2045 @@
+{
+ "id": "washu26",
+ "title": "WashU Invitational 2026",
+ "tournament": "WashU Invitational",
+ "year": 2026,
+ "division": "C",
+ "timeLimit": 50,
+ "officialKey": true,
+ "notes": "Answers come from the official key (289 points; the exam was dated February 8, 2026). Two key errors were fixed: the matching in questions 1-2 (the key swapped independent assortment and segregation) and question 29 (R = 0.4, not 0.6). The key gave partial credit for near-miss stage matches (13-24) and probabilities (10); here they are all-or-nothing. Question 10 was the first tiebreaker. Questions 65, 66, 69, 72 (lac/trp operons) and 79 (blue-white screening) are not in the 2027 rules.",
+ "skipped": [],
+ "sections": [
+  {
+   "title": "Section 1: Mendelian Genetics",
+   "questions": [
+    {
+     "id": "q1",
+     "num": "1",
+     "type": "mc",
+     "points": 1,
+     "topic": "a",
+     "answerSource": "corrected",
+     "context": "Match each of Mendel's Laws to its description.",
+     "prompt": "Law of Independent Assortment",
+     "explanation": "Independent assortment means alleles of different genes sort into gametes independently, so one trait's inheritance doesn't affect another's. The official key had this swapped with question 2 (it gave b); fixed here.",
+     "choices": [
+      "Inheritance of one trait does not impact the inheritance of another trait.",
+      "Offspring receive one allele from each parent",
+      "One allele can mask the phenotype of another allele, which is hidden"
+     ],
+     "answer": 0
+    },
+    {
+     "id": "q2",
+     "num": "2",
+     "type": "mc",
+     "points": 1,
+     "topic": "a",
+     "answerSource": "corrected",
+     "context": "Match each of Mendel's Laws to its description.",
+     "prompt": "Law of Segregation",
+     "explanation": "Segregation: the two alleles of a gene separate into different gametes, so each offspring gets one allele from each parent. The official key gave a (swapped with question 1); fixed here.",
+     "choices": [
+      "Inheritance of one trait does not impact the inheritance of another trait.",
+      "Offspring receive one allele from each parent",
+      "One allele can mask the phenotype of another allele, which is hidden"
+     ],
+     "answer": 1
+    },
+    {
+     "id": "q3",
+     "num": "3",
+     "type": "mc",
+     "points": 1,
+     "topic": "a",
+     "answerSource": "key",
+     "context": "Match each of Mendel's Laws to its description.",
+     "prompt": "Law of Dominance",
+     "explanation": "The law of dominance says a dominant allele masks the recessive allele in a heterozygote.",
+     "choices": [
+      "Inheritance of one trait does not impact the inheritance of another trait.",
+      "Offspring receive one allele from each parent",
+      "One allele can mask the phenotype of another allele, which is hidden"
+     ],
+     "answer": 2
+    },
+    {
+     "id": "q4",
+     "num": "4",
+     "type": "free",
+     "points": 2,
+     "topic": "a",
+     "answerSource": "key",
+     "context": "Mendel's laws: (1) Law of Independent Assortment, (2) Law of Segregation, (3) Law of Dominance. For each scenario, label which one of Mendel's laws is most violated, and briefly explain why. Each law is used only once.",
+     "prompt": "A person with type A blood has a child with a person with type B blood, and their daughter has AB blood type.",
+     "explanation": "Codominance of the IA and IB alleles means a heterozygote shows both phenotypes, which breaks the idea of one allele masking another.",
+     "rubric": [
+      {
+       "text": "Law of Dominance (3) is violated",
+       "pts": 1
+      },
+      {
+       "text": "Explanation: the A and B alleles are codominant, both expressed; neither masks the other",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Law of Dominance (3): the daughter expresses both the A and B alleles equally (codominance), so neither allele is masked."
+    },
+    {
+     "id": "q5",
+     "num": "5",
+     "type": "free",
+     "points": 2,
+     "topic": "a",
+     "answerSource": "key",
+     "context": "Mendel's laws: (1) Law of Independent Assortment, (2) Law of Segregation, (3) Law of Dominance. For each scenario, label which one of Mendel's laws is most violated, and briefly explain why. Each law is used only once.",
+     "prompt": "For pea plants, flower color and pea color are often inherited together, with offspring typically having the same combination of flower and pea color of their parents.",
+     "explanation": "Traits that travel together are behaving like linked genes, which violates independent assortment.",
+     "rubric": [
+      {
+       "text": "Law of Independent Assortment (1) is violated",
+       "pts": 1
+      },
+      {
+       "text": "Explanation: the two traits are inherited together (linked), not independently",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Law of Independent Assortment (1): the two traits are inherited together (as if the genes were linked), not independently."
+    },
+    {
+     "id": "q6",
+     "num": "6",
+     "type": "free",
+     "points": 2,
+     "topic": "a",
+     "answerSource": "key",
+     "context": "Mendel's laws: (1) Law of Independent Assortment, (2) Law of Segregation, (3) Law of Dominance. For each scenario, label which one of Mendel's laws is most violated, and briefly explain why. Each law is used only once.",
+     "prompt": "Nondisjunction occurs during meiosis, causing a child to develop with an additional copy of chromosome 21.",
+     "explanation": "Segregation requires the two alleles of each gene to separate into different gametes; nondisjunction is a failure of exactly that.",
+     "rubric": [
+      {
+       "text": "Law of Segregation (2) is violated",
+       "pts": 1
+      },
+      {
+       "text": "Explanation: both copies of chromosome 21 (and their alleles) went into the same gamete instead of separating",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Law of Segregation (2): in nondisjunction the two copies of chromosome 21 fail to separate, so a gamete gets both alleles of every gene on it instead of one."
+    },
+    {
+     "id": "q7",
+     "num": "7",
+     "type": "free",
+     "points": 6,
+     "topic": "a",
+     "answerSource": "key",
+     "context": "WashU bears have red or green fur, and pointed or round ears. Green and pointed ears are completely dominant for their respective phenotypes. A WashU bear that is heterozygous for both traits breeds with a WashU bear that has red fur and is homozygous for pointed ears (P1), and they produce offspring (F1). Assume independent assortment. Use F for fur color and E for ear shape.",
+     "prompt": "Fill in the Punnett square for the F1 generation of bears.",
+     "explanation": "The ffEE parent makes only fE gametes, so the F1 genotypes are just the dihybrid's four gametes each combined with fE.",
+     "rubric": [
+      {
+       "text": "Gametes of the dihybrid parent (FfEe): FE, Fe, fE, fe",
+       "pts": 1
+      },
+      {
+       "text": "Gametes of the red, homozygous pointed parent (ffEE): all fE",
+       "pts": 1
+      },
+      {
+       "text": "FE × fE boxes: FfEE",
+       "pts": 1
+      },
+      {
+       "text": "Fe × fE boxes: FfEe",
+       "pts": 1
+      },
+      {
+       "text": "fE × fE boxes: ffEE",
+       "pts": 1
+      },
+      {
+       "text": "fe × fE boxes: ffEe",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Cross FfEe × ffEE. The dihybrid makes FE, Fe, fE, fe; the other parent only makes fE. Every row of the square reads FfEE, FfEe, ffEE, ffEe, so F1 = 1/4 each of FfEE, FfEe, ffEE, ffEe (1/2 green, all pointed)."
+    },
+    {
+     "id": "q8",
+     "num": "8",
+     "type": "short",
+     "points": 5,
+     "topic": "a",
+     "answerSource": "key",
+     "context": "WashU bears have red or green fur, and pointed or round ears. Green and pointed ears are completely dominant for their respective phenotypes. A WashU bear that is heterozygous for both traits breeds with a WashU bear that has red fur and is homozygous for pointed ears (P1), and they produce offspring (F1). Assume independent assortment. Use F for fur color and E for ear shape.\nTwo bears from this F1 generation (FfEE, FfEe, ffEE or ffEe, each 1/4) breed.",
+     "prompt": "What is the probability their offspring (F2) has round ears?",
+     "explanation": "Round ears (ee) need both F1 parents to be Ee (1/2 × 1/2 = 1/4) and then an ee offspring (1/4): 1/4 × 1/4 = 1/16.",
+     "accept": [
+      "1/16",
+      "0.0625",
+      "6.25%"
+     ]
+    },
+    {
+     "id": "q9",
+     "num": "9",
+     "type": "short",
+     "points": 5,
+     "topic": "a",
+     "answerSource": "key",
+     "context": "WashU bears have red or green fur, and pointed or round ears. Green and pointed ears are completely dominant for their respective phenotypes. A WashU bear that is heterozygous for both traits breeds with a WashU bear that has red fur and is homozygous for pointed ears (P1), and they produce offspring (F1). Assume independent assortment. Use F for fur color and E for ear shape.\nTwo bears from this F1 generation (FfEE, FfEe, ffEE or ffEe, each 1/4) breed.",
+     "prompt": "What is the probability their offspring (F2) has green fur?",
+     "explanation": "Each F1 parent passes on F with probability 1/2 × 1/2 = 1/4, so the chance of no F from either is (3/4)² = 9/16, and green = 1 − 9/16 = 7/16.",
+     "accept": [
+      "7/16",
+      "0.4375",
+      "43.75%"
+     ]
+    },
+    {
+     "id": "q10",
+     "num": "10",
+     "type": "short",
+     "points": 14,
+     "topic": "a",
+     "answerSource": "key",
+     "context": "WashU bears have red or green fur, and pointed or round ears. Green and pointed ears are completely dominant for their respective phenotypes. A WashU bear that is heterozygous for both traits breeds with a WashU bear that has red fur and is homozygous for pointed ears (P1), and they produce offspring (F1). Assume independent assortment. Use F for fur color and E for ear shape.\nTwo bears from this F1 generation (FfEE, FfEe, ffEE or ffEe, each 1/4) breed.",
+     "prompt": "Tie breaker: A cub from the F2 generation has red fur and round ears. What is the probability that both of its parents (F1) had green fur and pointed ears?",
+     "explanation": "Round ears mean both parents were Ee, so both had pointed ears. For fur, a parent that passed on f is Ff with probability (1/2·1/2)/(1/2·1/2 + 1/2·1) = 1/3, so both green = (1/3)² = 1/9. (The key gave half credit for 1/7.)",
+     "accept": [
+      "1/9",
+      "0.111",
+      "0.11",
+      "11.1%"
+     ]
+    },
+    {
+     "id": "q11",
+     "num": "11",
+     "type": "free",
+     "points": 6,
+     "topic": "a",
+     "answerSource": "key",
+     "prompt": "Look at the pedigree (BRCA2 mutation carriers; affected individuals are shaded). Of the following modes of inheritance, which two can be eliminated as potential modes of inheritance for this pedigree? Briefly explain how you know. (Use the third through fifth generations.)\na. Autosomal dominant\nb. Autosomal recessive\nc. X-linked dominant\nd. X-linked recessive",
+     "figures": [
+      {
+       "src": 2,
+       "page": 1,
+       "imgs": [
+        "p1i1"
+       ]
+      }
+     ],
+     "explanation": "Male-to-male transmission rules out any X-linked mode, since a son gets his father's Y chromosome.",
+     "rubric": [
+      {
+       "text": "Does not eliminate a (autosomal dominant)",
+       "pts": 1
+      },
+      {
+       "text": "Does not eliminate b (autosomal recessive)",
+       "pts": 1
+      },
+      {
+       "text": "Eliminates c (X-linked dominant)",
+       "pts": 1
+      },
+      {
+       "text": "Eliminates d (X-linked recessive)",
+       "pts": 1
+      },
+      {
+       "text": "Explanation: there is male-to-male transmission (an affected father has an affected son), which is impossible for X-linked traits because a father gives his son a Y, not an X",
+       "pts": 2
+      }
+     ],
+     "modelAnswer": "c and d (both X-linked modes). An affected man in generation III has an affected son in generation IV. Fathers pass their X only to daughters, so male-to-male transmission rules out X-linked inheritance."
+    },
+    {
+     "id": "q12",
+     "num": "12",
+     "type": "free",
+     "points": 12,
+     "topic": "a",
+     "answerSource": "key",
+     "prompt": "Body color in silkworms is controlled by gene A, and pigment production is controlled by gene B. A silkworm with two copies of allele A will be black. A silkworm with one copy of A and a mutant allele (allele \"a\") will be grey. If it has two mutant alleles (but can still produce pigment), the silkworm will be beige. If a silkworm is recessive for gene B, it will be albino and cannot produce any body color, regardless of gene A. If you cross 2 grey silkworms that are heterozygous for gene B, what is the expected proportion for the possible phenotypes? List the possible phenotypes and their expected proportions.",
+     "explanation": "Gene B is epistatic: bb (1/4) is albino whatever gene A is. The other 3/4 split 1:2:1 for black, grey and beige by incomplete dominance at gene A.",
+     "rubric": [
+      {
+       "text": "Black: 3/16",
+       "pts": 3
+      },
+      {
+       "text": "Grey: 3/8 (6/16)",
+       "pts": 3
+      },
+      {
+       "text": "Beige: 3/16",
+       "pts": 3
+      },
+      {
+       "text": "Albino: 1/4 (4/16)",
+       "pts": 3
+      }
+     ],
+     "modelAnswer": "AaBb × AaBb. Albino (bb) = 1/4. Otherwise (3/4): AA black 1/4, Aa grey 1/2, aa beige 1/4. So black 3/16, grey 3/8, beige 3/16, albino 1/4 (3 : 6 : 3 : 4)."
+    }
+   ]
+  },
+  {
+   "title": "Section 2: Mitosis & Meiosis",
+   "questions": [
+    {
+     "id": "q13",
+     "num": "13",
+     "type": "mc",
+     "points": 3,
+     "topic": "b",
+     "answerSource": "key",
+     "context": "Descriptions of stages of mitosis and meiosis for an organism with 2n = 2026 chromosomes are given as the choices. Match the description to the correct stage of mitosis or meiosis. Each letter is used once.",
+     "prompt": "Prophase",
+     "explanation": "In mitotic prophase all 2,026 duplicated chromosomes condense; there is no pairing of homologs. (The key gave partial credit for the matching stage of the other division.)",
+     "choices": [
+      "All 2,026 chromosomes, each consisting of two sister chromatids, condense from chromatin into visible structures.",
+      "Chromosomes align individually at the metaphase plate, with a haploid chromosome set",
+      "Four genetically unique haploid cells are produced, each containing 1,013 chromosomes.",
+      "Homologous chromosomes separate and move to opposite poles. Each pole receives 1,013 chromosomes, but each chromosome consists of two sister chromatids.",
+      "In each cell, the 1,013 chromosomes condense.",
+      "Sister chromatids separate, temporarily doubling the chromosome number in each cell to 2,026 as chromatids move apart.",
+      "The 1,013 homologous pairs align at the metaphase plate.",
+      "The 2,026 chromosomes pair with their homologs, forming 1,013 homologous pairs.",
+      "The 2,026 duplicated chromosomes align individually along the metaphase plate.",
+      "The cell temporarily contains 4,052 individual chromosomes as chromatids are pulled toward opposite poles.",
+      "Two cells form, each haploid, though chromosomes remain duplicated.",
+      "Two nuclear envelopes reform, each enclosing 2,026 chromosomes. Cytoplasm divides, producing two identical daughter cells, each with a full diploid set."
+     ],
+     "answer": 0
+    },
+    {
+     "id": "q14",
+     "num": "14",
+     "type": "mc",
+     "points": 3,
+     "topic": "b",
+     "answerSource": "key",
+     "context": "Descriptions of stages of mitosis and meiosis for an organism with 2n = 2026 chromosomes are given as the choices. Match the description to the correct stage of mitosis or meiosis. Each letter is used once.",
+     "prompt": "Metaphase",
+     "explanation": "In mitotic metaphase all 2,026 duplicated chromosomes line up individually at the plate. (The key gave partial credit for the matching stage of the other division.)",
+     "choices": [
+      "All 2,026 chromosomes, each consisting of two sister chromatids, condense from chromatin into visible structures.",
+      "Chromosomes align individually at the metaphase plate, with a haploid chromosome set",
+      "Four genetically unique haploid cells are produced, each containing 1,013 chromosomes.",
+      "Homologous chromosomes separate and move to opposite poles. Each pole receives 1,013 chromosomes, but each chromosome consists of two sister chromatids.",
+      "In each cell, the 1,013 chromosomes condense.",
+      "Sister chromatids separate, temporarily doubling the chromosome number in each cell to 2,026 as chromatids move apart.",
+      "The 1,013 homologous pairs align at the metaphase plate.",
+      "The 2,026 chromosomes pair with their homologs, forming 1,013 homologous pairs.",
+      "The 2,026 duplicated chromosomes align individually along the metaphase plate.",
+      "The cell temporarily contains 4,052 individual chromosomes as chromatids are pulled toward opposite poles.",
+      "Two cells form, each haploid, though chromosomes remain duplicated.",
+      "Two nuclear envelopes reform, each enclosing 2,026 chromosomes. Cytoplasm divides, producing two identical daughter cells, each with a full diploid set."
+     ],
+     "answer": 8
+    },
+    {
+     "id": "q15",
+     "num": "15",
+     "type": "mc",
+     "points": 3,
+     "topic": "b",
+     "answerSource": "key",
+     "context": "Descriptions of stages of mitosis and meiosis for an organism with 2n = 2026 chromosomes are given as the choices. Match the description to the correct stage of mitosis or meiosis. Each letter is used once.",
+     "prompt": "Anaphase",
+     "explanation": "Mitotic anaphase splits 2,026 duplicated chromosomes into 4,052 separate chromatids. (The key gave partial credit for the matching stage of the other division.)",
+     "choices": [
+      "All 2,026 chromosomes, each consisting of two sister chromatids, condense from chromatin into visible structures.",
+      "Chromosomes align individually at the metaphase plate, with a haploid chromosome set",
+      "Four genetically unique haploid cells are produced, each containing 1,013 chromosomes.",
+      "Homologous chromosomes separate and move to opposite poles. Each pole receives 1,013 chromosomes, but each chromosome consists of two sister chromatids.",
+      "In each cell, the 1,013 chromosomes condense.",
+      "Sister chromatids separate, temporarily doubling the chromosome number in each cell to 2,026 as chromatids move apart.",
+      "The 1,013 homologous pairs align at the metaphase plate.",
+      "The 2,026 chromosomes pair with their homologs, forming 1,013 homologous pairs.",
+      "The 2,026 duplicated chromosomes align individually along the metaphase plate.",
+      "The cell temporarily contains 4,052 individual chromosomes as chromatids are pulled toward opposite poles.",
+      "Two cells form, each haploid, though chromosomes remain duplicated.",
+      "Two nuclear envelopes reform, each enclosing 2,026 chromosomes. Cytoplasm divides, producing two identical daughter cells, each with a full diploid set."
+     ],
+     "answer": 9
+    },
+    {
+     "id": "q16",
+     "num": "16",
+     "type": "mc",
+     "points": 3,
+     "topic": "b",
+     "answerSource": "key",
+     "context": "Descriptions of stages of mitosis and meiosis for an organism with 2n = 2026 chromosomes are given as the choices. Match the description to the correct stage of mitosis or meiosis. Each letter is used once.",
+     "prompt": "Telophase + Cytokinesis",
+     "explanation": "Mitosis ends with two identical diploid cells, each with 2,026 chromosomes. (The key gave partial credit for the matching stage of the other division.)",
+     "choices": [
+      "All 2,026 chromosomes, each consisting of two sister chromatids, condense from chromatin into visible structures.",
+      "Chromosomes align individually at the metaphase plate, with a haploid chromosome set",
+      "Four genetically unique haploid cells are produced, each containing 1,013 chromosomes.",
+      "Homologous chromosomes separate and move to opposite poles. Each pole receives 1,013 chromosomes, but each chromosome consists of two sister chromatids.",
+      "In each cell, the 1,013 chromosomes condense.",
+      "Sister chromatids separate, temporarily doubling the chromosome number in each cell to 2,026 as chromatids move apart.",
+      "The 1,013 homologous pairs align at the metaphase plate.",
+      "The 2,026 chromosomes pair with their homologs, forming 1,013 homologous pairs.",
+      "The 2,026 duplicated chromosomes align individually along the metaphase plate.",
+      "The cell temporarily contains 4,052 individual chromosomes as chromatids are pulled toward opposite poles.",
+      "Two cells form, each haploid, though chromosomes remain duplicated.",
+      "Two nuclear envelopes reform, each enclosing 2,026 chromosomes. Cytoplasm divides, producing two identical daughter cells, each with a full diploid set."
+     ],
+     "answer": 11
+    },
+    {
+     "id": "q17",
+     "num": "17",
+     "type": "mc",
+     "points": 3,
+     "topic": "b",
+     "answerSource": "key",
+     "context": "Descriptions of stages of mitosis and meiosis for an organism with 2n = 2026 chromosomes are given as the choices. Match the description to the correct stage of mitosis or meiosis. Each letter is used once.",
+     "prompt": "Prophase I",
+     "explanation": "Prophase I is when homologs pair up (synapsis), giving 1,013 homologous pairs. (The key gave partial credit for the matching stage of the other division.)",
+     "choices": [
+      "All 2,026 chromosomes, each consisting of two sister chromatids, condense from chromatin into visible structures.",
+      "Chromosomes align individually at the metaphase plate, with a haploid chromosome set",
+      "Four genetically unique haploid cells are produced, each containing 1,013 chromosomes.",
+      "Homologous chromosomes separate and move to opposite poles. Each pole receives 1,013 chromosomes, but each chromosome consists of two sister chromatids.",
+      "In each cell, the 1,013 chromosomes condense.",
+      "Sister chromatids separate, temporarily doubling the chromosome number in each cell to 2,026 as chromatids move apart.",
+      "The 1,013 homologous pairs align at the metaphase plate.",
+      "The 2,026 chromosomes pair with their homologs, forming 1,013 homologous pairs.",
+      "The 2,026 duplicated chromosomes align individually along the metaphase plate.",
+      "The cell temporarily contains 4,052 individual chromosomes as chromatids are pulled toward opposite poles.",
+      "Two cells form, each haploid, though chromosomes remain duplicated.",
+      "Two nuclear envelopes reform, each enclosing 2,026 chromosomes. Cytoplasm divides, producing two identical daughter cells, each with a full diploid set."
+     ],
+     "answer": 7
+    },
+    {
+     "id": "q18",
+     "num": "18",
+     "type": "mc",
+     "points": 3,
+     "topic": "b",
+     "answerSource": "key",
+     "context": "Descriptions of stages of mitosis and meiosis for an organism with 2n = 2026 chromosomes are given as the choices. Match the description to the correct stage of mitosis or meiosis. Each letter is used once.",
+     "prompt": "Metaphase I",
+     "explanation": "In metaphase I homologous pairs, not single chromosomes, line up at the plate. (The key gave partial credit for the matching stage of the other division.)",
+     "choices": [
+      "All 2,026 chromosomes, each consisting of two sister chromatids, condense from chromatin into visible structures.",
+      "Chromosomes align individually at the metaphase plate, with a haploid chromosome set",
+      "Four genetically unique haploid cells are produced, each containing 1,013 chromosomes.",
+      "Homologous chromosomes separate and move to opposite poles. Each pole receives 1,013 chromosomes, but each chromosome consists of two sister chromatids.",
+      "In each cell, the 1,013 chromosomes condense.",
+      "Sister chromatids separate, temporarily doubling the chromosome number in each cell to 2,026 as chromatids move apart.",
+      "The 1,013 homologous pairs align at the metaphase plate.",
+      "The 2,026 chromosomes pair with their homologs, forming 1,013 homologous pairs.",
+      "The 2,026 duplicated chromosomes align individually along the metaphase plate.",
+      "The cell temporarily contains 4,052 individual chromosomes as chromatids are pulled toward opposite poles.",
+      "Two cells form, each haploid, though chromosomes remain duplicated.",
+      "Two nuclear envelopes reform, each enclosing 2,026 chromosomes. Cytoplasm divides, producing two identical daughter cells, each with a full diploid set."
+     ],
+     "answer": 6
+    },
+    {
+     "id": "q19",
+     "num": "19",
+     "type": "mc",
+     "points": 3,
+     "topic": "b",
+     "answerSource": "key",
+     "context": "Descriptions of stages of mitosis and meiosis for an organism with 2n = 2026 chromosomes are given as the choices. Match the description to the correct stage of mitosis or meiosis. Each letter is used once.",
+     "prompt": "Anaphase I",
+     "explanation": "Anaphase I separates homologs; each pole gets 1,013 chromosomes still made of two chromatids. (The key gave partial credit for the matching stage of the other division.)",
+     "choices": [
+      "All 2,026 chromosomes, each consisting of two sister chromatids, condense from chromatin into visible structures.",
+      "Chromosomes align individually at the metaphase plate, with a haploid chromosome set",
+      "Four genetically unique haploid cells are produced, each containing 1,013 chromosomes.",
+      "Homologous chromosomes separate and move to opposite poles. Each pole receives 1,013 chromosomes, but each chromosome consists of two sister chromatids.",
+      "In each cell, the 1,013 chromosomes condense.",
+      "Sister chromatids separate, temporarily doubling the chromosome number in each cell to 2,026 as chromatids move apart.",
+      "The 1,013 homologous pairs align at the metaphase plate.",
+      "The 2,026 chromosomes pair with their homologs, forming 1,013 homologous pairs.",
+      "The 2,026 duplicated chromosomes align individually along the metaphase plate.",
+      "The cell temporarily contains 4,052 individual chromosomes as chromatids are pulled toward opposite poles.",
+      "Two cells form, each haploid, though chromosomes remain duplicated.",
+      "Two nuclear envelopes reform, each enclosing 2,026 chromosomes. Cytoplasm divides, producing two identical daughter cells, each with a full diploid set."
+     ],
+     "answer": 3
+    },
+    {
+     "id": "q20",
+     "num": "20",
+     "type": "mc",
+     "points": 3,
+     "topic": "b",
+     "answerSource": "key",
+     "context": "Descriptions of stages of mitosis and meiosis for an organism with 2n = 2026 chromosomes are given as the choices. Match the description to the correct stage of mitosis or meiosis. Each letter is used once.",
+     "prompt": "Telophase I + Cytokinesis",
+     "explanation": "Meiosis I produces two haploid cells whose chromosomes are still duplicated. (The key gave partial credit for the matching stage of the other division.)",
+     "choices": [
+      "All 2,026 chromosomes, each consisting of two sister chromatids, condense from chromatin into visible structures.",
+      "Chromosomes align individually at the metaphase plate, with a haploid chromosome set",
+      "Four genetically unique haploid cells are produced, each containing 1,013 chromosomes.",
+      "Homologous chromosomes separate and move to opposite poles. Each pole receives 1,013 chromosomes, but each chromosome consists of two sister chromatids.",
+      "In each cell, the 1,013 chromosomes condense.",
+      "Sister chromatids separate, temporarily doubling the chromosome number in each cell to 2,026 as chromatids move apart.",
+      "The 1,013 homologous pairs align at the metaphase plate.",
+      "The 2,026 chromosomes pair with their homologs, forming 1,013 homologous pairs.",
+      "The 2,026 duplicated chromosomes align individually along the metaphase plate.",
+      "The cell temporarily contains 4,052 individual chromosomes as chromatids are pulled toward opposite poles.",
+      "Two cells form, each haploid, though chromosomes remain duplicated.",
+      "Two nuclear envelopes reform, each enclosing 2,026 chromosomes. Cytoplasm divides, producing two identical daughter cells, each with a full diploid set."
+     ],
+     "answer": 10
+    },
+    {
+     "id": "q21",
+     "num": "21",
+     "type": "mc",
+     "points": 3,
+     "topic": "b",
+     "answerSource": "key",
+     "context": "Descriptions of stages of mitosis and meiosis for an organism with 2n = 2026 chromosomes are given as the choices. Match the description to the correct stage of mitosis or meiosis. Each letter is used once.",
+     "prompt": "Prophase II",
+     "explanation": "In prophase II each haploid cell condenses its 1,013 chromosomes. (The key gave partial credit for the matching stage of the other division.)",
+     "choices": [
+      "All 2,026 chromosomes, each consisting of two sister chromatids, condense from chromatin into visible structures.",
+      "Chromosomes align individually at the metaphase plate, with a haploid chromosome set",
+      "Four genetically unique haploid cells are produced, each containing 1,013 chromosomes.",
+      "Homologous chromosomes separate and move to opposite poles. Each pole receives 1,013 chromosomes, but each chromosome consists of two sister chromatids.",
+      "In each cell, the 1,013 chromosomes condense.",
+      "Sister chromatids separate, temporarily doubling the chromosome number in each cell to 2,026 as chromatids move apart.",
+      "The 1,013 homologous pairs align at the metaphase plate.",
+      "The 2,026 chromosomes pair with their homologs, forming 1,013 homologous pairs.",
+      "The 2,026 duplicated chromosomes align individually along the metaphase plate.",
+      "The cell temporarily contains 4,052 individual chromosomes as chromatids are pulled toward opposite poles.",
+      "Two cells form, each haploid, though chromosomes remain duplicated.",
+      "Two nuclear envelopes reform, each enclosing 2,026 chromosomes. Cytoplasm divides, producing two identical daughter cells, each with a full diploid set."
+     ],
+     "answer": 4
+    },
+    {
+     "id": "q22",
+     "num": "22",
+     "type": "mc",
+     "points": 3,
+     "topic": "b",
+     "answerSource": "key",
+     "context": "Descriptions of stages of mitosis and meiosis for an organism with 2n = 2026 chromosomes are given as the choices. Match the description to the correct stage of mitosis or meiosis. Each letter is used once.",
+     "prompt": "Metaphase II",
+     "explanation": "In metaphase II the haploid set of chromosomes lines up individually. (The key gave partial credit for the matching stage of the other division.)",
+     "choices": [
+      "All 2,026 chromosomes, each consisting of two sister chromatids, condense from chromatin into visible structures.",
+      "Chromosomes align individually at the metaphase plate, with a haploid chromosome set",
+      "Four genetically unique haploid cells are produced, each containing 1,013 chromosomes.",
+      "Homologous chromosomes separate and move to opposite poles. Each pole receives 1,013 chromosomes, but each chromosome consists of two sister chromatids.",
+      "In each cell, the 1,013 chromosomes condense.",
+      "Sister chromatids separate, temporarily doubling the chromosome number in each cell to 2,026 as chromatids move apart.",
+      "The 1,013 homologous pairs align at the metaphase plate.",
+      "The 2,026 chromosomes pair with their homologs, forming 1,013 homologous pairs.",
+      "The 2,026 duplicated chromosomes align individually along the metaphase plate.",
+      "The cell temporarily contains 4,052 individual chromosomes as chromatids are pulled toward opposite poles.",
+      "Two cells form, each haploid, though chromosomes remain duplicated.",
+      "Two nuclear envelopes reform, each enclosing 2,026 chromosomes. Cytoplasm divides, producing two identical daughter cells, each with a full diploid set."
+     ],
+     "answer": 1
+    },
+    {
+     "id": "q23",
+     "num": "23",
+     "type": "mc",
+     "points": 3,
+     "topic": "b",
+     "answerSource": "key",
+     "context": "Descriptions of stages of mitosis and meiosis for an organism with 2n = 2026 chromosomes are given as the choices. Match the description to the correct stage of mitosis or meiosis. Each letter is used once.",
+     "prompt": "Anaphase II",
+     "explanation": "Anaphase II separates sister chromatids, temporarily giving 2,026 chromosomes per cell. (The key gave partial credit for the matching stage of the other division.)",
+     "choices": [
+      "All 2,026 chromosomes, each consisting of two sister chromatids, condense from chromatin into visible structures.",
+      "Chromosomes align individually at the metaphase plate, with a haploid chromosome set",
+      "Four genetically unique haploid cells are produced, each containing 1,013 chromosomes.",
+      "Homologous chromosomes separate and move to opposite poles. Each pole receives 1,013 chromosomes, but each chromosome consists of two sister chromatids.",
+      "In each cell, the 1,013 chromosomes condense.",
+      "Sister chromatids separate, temporarily doubling the chromosome number in each cell to 2,026 as chromatids move apart.",
+      "The 1,013 homologous pairs align at the metaphase plate.",
+      "The 2,026 chromosomes pair with their homologs, forming 1,013 homologous pairs.",
+      "The 2,026 duplicated chromosomes align individually along the metaphase plate.",
+      "The cell temporarily contains 4,052 individual chromosomes as chromatids are pulled toward opposite poles.",
+      "Two cells form, each haploid, though chromosomes remain duplicated.",
+      "Two nuclear envelopes reform, each enclosing 2,026 chromosomes. Cytoplasm divides, producing two identical daughter cells, each with a full diploid set."
+     ],
+     "answer": 5
+    },
+    {
+     "id": "q24",
+     "num": "24",
+     "type": "mc",
+     "points": 3,
+     "topic": "b",
+     "answerSource": "key",
+     "context": "Descriptions of stages of mitosis and meiosis for an organism with 2n = 2026 chromosomes are given as the choices. Match the description to the correct stage of mitosis or meiosis. Each letter is used once.",
+     "prompt": "Telophase II + Cytokinesis",
+     "explanation": "Meiosis ends with four genetically unique haploid cells of 1,013 chromosomes. (The key gave partial credit for the matching stage of the other division.)",
+     "choices": [
+      "All 2,026 chromosomes, each consisting of two sister chromatids, condense from chromatin into visible structures.",
+      "Chromosomes align individually at the metaphase plate, with a haploid chromosome set",
+      "Four genetically unique haploid cells are produced, each containing 1,013 chromosomes.",
+      "Homologous chromosomes separate and move to opposite poles. Each pole receives 1,013 chromosomes, but each chromosome consists of two sister chromatids.",
+      "In each cell, the 1,013 chromosomes condense.",
+      "Sister chromatids separate, temporarily doubling the chromosome number in each cell to 2,026 as chromatids move apart.",
+      "The 1,013 homologous pairs align at the metaphase plate.",
+      "The 2,026 chromosomes pair with their homologs, forming 1,013 homologous pairs.",
+      "The 2,026 duplicated chromosomes align individually along the metaphase plate.",
+      "The cell temporarily contains 4,052 individual chromosomes as chromatids are pulled toward opposite poles.",
+      "Two cells form, each haploid, though chromosomes remain duplicated.",
+      "Two nuclear envelopes reform, each enclosing 2,026 chromosomes. Cytoplasm divides, producing two identical daughter cells, each with a full diploid set."
+     ],
+     "answer": 2
+    },
+    {
+     "id": "q25",
+     "num": "25",
+     "type": "free",
+     "points": 4.0,
+     "topic": "b",
+     "answerSource": "key",
+     "prompt": "Which is often more harmful, nondisjunction during meiosis I or meiosis II? Briefly explain why.",
+     "explanation": "Meiosis I nondisjunction affects every gamete from that meiosis, while meiosis II nondisjunction affects only half of them.",
+     "rubric": [
+      {
+       "text": "Meiosis I",
+       "pts": 1
+      },
+      {
+       "text": "Nondisjunction in meiosis I makes all 4 gametes aneuploid",
+       "pts": 1.5
+      },
+      {
+       "text": "Nondisjunction in meiosis II makes only 2 of the 4 gametes aneuploid (the other 2 are normal)",
+       "pts": 1.5
+      }
+     ],
+     "modelAnswer": "Meiosis I. If homologs fail to separate in meiosis I, all four gametes have the wrong chromosome number; if sister chromatids fail to separate in meiosis II, only two of the four gametes are abnormal."
+    },
+    {
+     "id": "q26",
+     "num": "26",
+     "type": "short",
+     "points": 2,
+     "topic": "b",
+     "answerSource": "key",
+     "prompt": "What genetic condition does the karyotype depict?",
+     "figures": [
+      {
+       "src": 2,
+       "page": 1,
+       "imgs": [
+        "p1i2"
+       ]
+      }
+     ],
+     "explanation": "There are three copies of chromosome 21, which is trisomy 21 (Down syndrome).",
+     "accept": [
+      "Down syndrome",
+      "trisomy 21",
+      "Down's syndrome",
+      "Downs syndrome"
+     ]
+    },
+    {
+     "id": "q27",
+     "num": "27",
+     "type": "free",
+     "points": 2,
+     "topic": "d",
+     "answerSource": "key",
+     "prompt": "Why might immune cells want V(D)J recombination to each express a unique receptor?",
+     "explanation": "V(D)J recombination shuffles gene segments so each lymphocyte makes a different receptor, giving broad pathogen coverage.",
+     "rubric": [
+      {
+       "text": "Each cell's unique receptor recognizes a different antigen, so the immune system as a whole can recognize a huge diversity of pathogens",
+       "pts": 2
+      }
+     ],
+     "modelAnswer": "If each B or T cell expresses a different receptor, each can detect a different antigen, so the population of immune cells covers an enormous range of possible pathogens."
+    }
+   ]
+  },
+  {
+   "title": "Section 3: Population and Evolutionary Genetics",
+   "questions": [
+    {
+     "id": "q28",
+     "num": "28",
+     "type": "mc",
+     "points": 2,
+     "topic": "c",
+     "answerSource": "key",
+     "prompt": "Which of the following is NOT an assumption of Hardy-Weinberg equilibrium?",
+     "explanation": "Hardy-Weinberg assumes no natural selection (equal fitness); selection is one of the forces that breaks equilibrium.",
+     "choices": [
+      "Equal fitness among genotypes",
+      "No migration",
+      "No mutation",
+      "Natural selection",
+      "Random mating"
+     ],
+     "answer": 3
+    },
+    {
+     "id": "q29",
+     "num": "29",
+     "type": "mc",
+     "points": 2,
+     "topic": "c",
+     "answerSource": "corrected",
+     "prompt": "In a population of 1,000 individuals, 360 have genotype rr and 480 have genotype Rr. What is the allele frequency of R?",
+     "explanation": "There are 1,000 − 360 − 480 = 160 RR, so R alleles = 2(160) + 480 = 800 of 2,000, giving R = 0.4. The official key gave 0.6, which is the frequency of r.",
+     "choices": [
+      "0.4",
+      "0.5",
+      "0.6",
+      "0.7"
+     ],
+     "answer": 0
+    },
+    {
+     "id": "q30",
+     "num": "30",
+     "type": "mc",
+     "points": 2,
+     "topic": "c",
+     "answerSource": "key",
+     "prompt": "In a population where the frequency of allele p = 0.7, what is the expected frequency of heterozygotes under HWE?",
+     "explanation": "q = 0.3, so 2pq = 2(0.7)(0.3) = 0.42.",
+     "choices": [
+      "0.09",
+      "0.21",
+      "0.42",
+      "0.49",
+      "0.51",
+      "0.91"
+     ],
+     "answer": 2
+    },
+    {
+     "id": "q31",
+     "num": "31",
+     "type": "mc",
+     "points": 2,
+     "topic": "c",
+     "answerSource": "key",
+     "prompt": "True or False: A population of 500 individuals with two alleles, A and a, where 225 individuals are AA and 225 are aa, is in HWE.",
+     "explanation": "p = q = 0.5, so HWE predicts 125 AA, 250 Aa, 125 aa. Only 50 are Aa, far too few heterozygotes, so the population is not in HWE.",
+     "choices": [
+      "True",
+      "False"
+     ],
+     "answer": 1
+    },
+    {
+     "id": "q32",
+     "num": "32",
+     "type": "mc",
+     "points": 2,
+     "topic": "c",
+     "answerSource": "key",
+     "prompt": "Natural selection primarily works by:",
+     "explanation": "The key's view: selection acts by removing individuals with less fit phenotypes, so it mainly works against disadvantageous alleles (purifying selection is the most common form).",
+     "choices": [
+      "Selecting for an advantageous allele",
+      "Selecting against a disadvantageous allele"
+     ],
+     "answer": 1
+    },
+    {
+     "id": "q33",
+     "num": "33",
+     "type": "mc",
+     "points": 2,
+     "topic": "c",
+     "answerSource": "key",
+     "prompt": "Genetic drift is:",
+     "explanation": "Drift is random sampling change in allele frequencies, strongest in small populations.",
+     "choices": [
+      "A directional change in allele frequencies due to natural or artificial selection",
+      "A random change in allele frequencies, especially in small populations",
+      "Increase in heterozygosity in a population as generations increase",
+      "The alteration of alleles from migration"
+     ],
+     "answer": 1
+    },
+    {
+     "id": "q34",
+     "num": "34",
+     "type": "mc",
+     "points": 2,
+     "topic": "c",
+     "answerSource": "key",
+     "prompt": "A small population moves to a new island and starts a new population. This is an example of:",
+     "explanation": "A few individuals starting a new population carry only a sample of the original alleles: the founder effect.",
+     "choices": [
+      "A bottleneck effect",
+      "Gene flow",
+      "Natural selection",
+      "The founder effect"
+     ],
+     "answer": 3
+    },
+    {
+     "id": "q35",
+     "num": "35",
+     "type": "mc",
+     "points": 2,
+     "topic": "c",
+     "answerSource": "key",
+     "prompt": "Two different additive genes influence plant height, with each dominant allele adding 2 cm to baseline height. What is the expected height of a plant with genotype AaBb?",
+     "explanation": "AaBb has two dominant alleles (A and B), each adding 2 cm: baseline + 4 cm.",
+     "choices": [
+      "Baseline",
+      "Baseline + 2 cm",
+      "Baseline + 4 cm",
+      "Baseline + 8 cm"
+     ],
+     "answer": 2
+    },
+    {
+     "id": "q36",
+     "num": "36",
+     "type": "mc",
+     "points": 2,
+     "topic": "c",
+     "answerSource": "key",
+     "prompt": "If V_G = 20 and V_P = 50, what is H²?",
+     "explanation": "Broad-sense heritability H² = V_G / V_P = 20/50 = 0.4.",
+     "choices": [
+      "0.2",
+      "0.4",
+      "0.5",
+      "0.6"
+     ],
+     "answer": 1
+    },
+    {
+     "id": "q37",
+     "num": "37",
+     "type": "mc",
+     "points": 2,
+     "topic": "c",
+     "answerSource": "key",
+     "prompt": "Narrow-sense heritability focuses on:",
+     "explanation": "h² = V_A / V_P, the additive part of genetic variance only.",
+     "choices": [
+      "All genetic effects (dominance, epistasis)",
+      "Only additive genetic variance",
+      "Environmental variance",
+      "Total phenotypic variance"
+     ],
+     "answer": 1
+    },
+    {
+     "id": "q38",
+     "num": "38",
+     "type": "multi",
+     "points": 3,
+     "topic": "c",
+     "answerSource": "key",
+     "context": "For each example, choose whether the pair of genes are homologs, paralogs and/or orthologs, or none. Select all that apply.",
+     "prompt": "Myoglobin gene in humans, myoglobin gene in chimpanzees",
+     "explanation": "The same gene in two species, separated by speciation: homologs and, specifically, orthologs.",
+     "choices": [
+      "Homologs",
+      "Paralogs",
+      "Orthologs",
+      "None"
+     ],
+     "answers": [
+      0,
+      2
+     ]
+    },
+    {
+     "id": "q39",
+     "num": "39",
+     "type": "multi",
+     "points": 3,
+     "topic": "c",
+     "answerSource": "key",
+     "context": "For each example, choose whether the pair of genes are homologs, paralogs and/or orthologs, or none. Select all that apply.",
+     "prompt": "Myoglobin gene in humans, hemoglobin gene in humans",
+     "explanation": "Two related genes in the same genome that arose by gene duplication: homologs and paralogs.",
+     "choices": [
+      "Homologs",
+      "Paralogs",
+      "Orthologs",
+      "None"
+     ],
+     "answers": [
+      0,
+      1
+     ]
+    },
+    {
+     "id": "q40",
+     "num": "40",
+     "type": "multi",
+     "points": 3,
+     "topic": "c",
+     "answerSource": "key",
+     "context": "For each example, choose whether the pair of genes are homologs, paralogs and/or orthologs, or none. Select all that apply.",
+     "prompt": "Myoglobin gene in humans, hemoglobin gene in chimpanzees",
+     "explanation": "They share ancestry (homologs), but they are different genes from a duplication, in different species, so they are neither orthologs nor true within-genome paralogs. The key accepts only homologs.",
+     "choices": [
+      "Homologs",
+      "Paralogs",
+      "Orthologs",
+      "None"
+     ],
+     "answers": [
+      0
+     ]
+    },
+    {
+     "id": "q41",
+     "num": "41",
+     "type": "mc",
+     "points": 3,
+     "topic": "c",
+     "answerSource": "key",
+     "prompt": "Use the phylogenetic tree of animals. This tree demonstrates:",
+     "figures": [
+      {
+       "src": 2,
+       "page": 1,
+       "imgs": [
+        "p1i3"
+       ]
+      }
+     ],
+     "explanation": "The key's answer: an animal phylogeny like this one reflects relationships based on the organisms' nuclear genomes, not organelle (mitochondrial) or plasmid DNA.",
+     "choices": [
+      "Extrachromosomal relationships",
+      "Nuclear relationships",
+      "Organellar relationships"
+     ],
+     "answer": 1
+    },
+    {
+     "id": "q42",
+     "num": "42",
+     "type": "mc",
+     "points": 3,
+     "topic": "c",
+     "answerSource": "key",
+     "prompt": "Use the phylogenetic tree of animals. Which clade is fully resolved?",
+     "figures": [
+      {
+       "src": 2,
+       "page": 1,
+       "imgs": [
+        "p1i3"
+       ]
+      }
+     ],
+     "explanation": "Lophotrochozoans (flatworms, molluscs, annelids) form an unresolved three-way polytomy, and Eumetazoans and Bilaterians contain it. Only the Cnidarian branch has no polytomy.",
+     "choices": [
+      "Eumetazoans",
+      "Bilaterians",
+      "Lophotrochozoans",
+      "Cnidarians"
+     ],
+     "answer": 3
+    },
+    {
+     "id": "q43",
+     "num": "43",
+     "type": "mc",
+     "points": 3,
+     "topic": "c",
+     "answerSource": "key",
+     "prompt": "Use the phylogenetic tree of animals. What trait defines Eumetazoans?",
+     "figures": [
+      {
+       "src": 2,
+       "page": 1,
+       "imgs": [
+        "p1i3"
+       ]
+      }
+     ],
+     "explanation": "On the tree, the 'true tissues' mark sits on the branch leading to Eumetazoa, separating them from sponges.",
+     "choices": [
+      "Bilateral symmetry",
+      "Radial symmetry",
+      "Bilateral and radial symmetry",
+      "True tissues",
+      "No true tissues"
+     ],
+     "answer": 3
+    },
+    {
+     "id": "q44",
+     "num": "44",
+     "type": "mc",
+     "points": 3,
+     "topic": "c",
+     "answerSource": "key",
+     "prompt": "Use the phylogenetic tree of animals. Deuterostomes are most closely related to:",
+     "figures": [
+      {
+       "src": 2,
+       "page": 1,
+       "imgs": [
+        "p1i3"
+       ]
+      }
+     ],
+     "explanation": "Ecdysozoans and Lophotrochozoans are sister groups (the protostomes), so both share the same most recent common ancestor with Deuterostomes.",
+     "choices": [
+      "Bilaterians",
+      "Cnidarians",
+      "Ecdysozoans",
+      "Lophotrochozoans",
+      "Ecdysozoans and Lophotrochozoans equally"
+     ],
+     "answer": 4
+    }
+   ]
+  },
+  {
+   "title": "Section 4: Molecular Biology of DNA",
+   "questions": [
+    {
+     "id": "q45",
+     "num": "45",
+     "type": "mc",
+     "points": 2,
+     "topic": "d",
+     "answerSource": "key",
+     "prompt": "Which carbon is the phosphate group in DNA attached to?",
+     "explanation": "A nucleotide's phosphate is attached to the 5' carbon of the sugar (it links to the next sugar's 3' OH in the backbone).",
+     "choices": [
+      "1'",
+      "2'",
+      "3'",
+      "4'",
+      "5'"
+     ],
+     "answer": 4
+    },
+    {
+     "id": "q46",
+     "num": "46",
+     "type": "mc",
+     "points": 2,
+     "topic": "d",
+     "answerSource": "key",
+     "prompt": "DNA replication is:",
+     "explanation": "Each new double helix keeps one parental strand and one new strand (Meselson-Stahl).",
+     "choices": [
+      "Conservative",
+      "Dispersive",
+      "Semi-conservative",
+      "None of the above"
+     ],
+     "answer": 2
+    },
+    {
+     "id": "q47",
+     "num": "47",
+     "type": "mc",
+     "points": 2,
+     "topic": "e",
+     "answerSource": "key",
+     "prompt": "Which transcription factor is not required for in-vitro eukaryotic transcription?",
+     "explanation": "RNA polymerase II's general transcription factors are TFIIA, B, D, E, F and H. TFIIC is a factor for RNA polymerase III, not II.",
+     "choices": [
+      "TFIIA",
+      "TFIIB",
+      "TFIIC",
+      "TFIID",
+      "TFIIE",
+      "TFIIF"
+     ],
+     "answer": 2
+    },
+    {
+     "id": "q48",
+     "num": "48",
+     "type": "mc",
+     "points": 2,
+     "topic": "d",
+     "answerSource": "key",
+     "prompt": "Which DNA repair mechanism corrects errors missed by proofreading?",
+     "explanation": "Mismatch repair fixes mispaired bases left behind after DNA polymerase's proofreading.",
+     "choices": [
+      "Base Excision Repair",
+      "Double-Strand Break Repair",
+      "Mismatch Repair",
+      "Nucleotide Excision Repair"
+     ],
+     "answer": 2
+    },
+    {
+     "id": "q49",
+     "num": "49",
+     "type": "mc",
+     "points": 2,
+     "topic": "d",
+     "answerSource": "key",
+     "prompt": "Okazaki fragments form on the:",
+     "explanation": "The lagging strand runs away from the fork, so it is made discontinuously in Okazaki fragments.",
+     "choices": [
+      "Lagging strand",
+      "Leading strand"
+     ],
+     "answer": 0
+    },
+    {
+     "id": "q50",
+     "num": "50",
+     "type": "mc",
+     "points": 2,
+     "topic": "d",
+     "answerSource": "key",
+     "prompt": "The enzyme that extends chromosome ends is:",
+     "explanation": "Telomerase uses its RNA template to add telomeric repeats to chromosome ends.",
+     "choices": [
+      "DNA Polymerase",
+      "Endonuclease",
+      "Exonuclease",
+      "Helicase",
+      "Telomerase"
+     ],
+     "answer": 4
+    },
+    {
+     "id": "q51",
+     "num": "51",
+     "type": "mc",
+     "points": 2,
+     "topic": "e",
+     "answerSource": "key",
+     "prompt": "Which region is most likely to be found first on a gene?",
+     "explanation": "Going 5' to 3', the promoter comes before the transcribed region (5' UTR, exons and introns, 3' UTR).",
+     "choices": [
+      "5' UTR",
+      "3' UTR",
+      "Exon",
+      "Intron",
+      "Promoter"
+     ],
+     "answer": 4
+    },
+    {
+     "id": "q52",
+     "num": "52",
+     "type": "mc",
+     "points": 2,
+     "topic": "d",
+     "answerSource": "key",
+     "prompt": "Overall, DNA is:",
+     "explanation": "The phosphate groups of the backbone carry negative charges.",
+     "choices": [
+      "Positively charged",
+      "Negatively charged",
+      "Neutral/no charge/hydrophobic"
+     ],
+     "answer": 1
+    },
+    {
+     "id": "q53",
+     "num": "53",
+     "type": "mc",
+     "points": 2,
+     "topic": "d",
+     "answerSource": "key",
+     "prompt": "Deletion, Duplication, Inversion, and Translocations are types of:",
+     "explanation": "These are structural changes to chromosomes: chromosomal rearrangements.",
+     "choices": [
+      "Causes of Uniparental Isodisomy",
+      "Chromosomal Rearrangements",
+      "Frameshift Mutations",
+      "Nondisjunction errors",
+      "Point mutations"
+     ],
+     "answer": 1
+    },
+    {
+     "id": "q54",
+     "num": "54",
+     "type": "mc",
+     "points": 2,
+     "topic": "d",
+     "answerSource": "key",
+     "prompt": "What quality must a DNA polymerase have in order to proofread?",
+     "explanation": "Proofreading removes a wrong nucleotide from the growing 3' end, which takes 3'→5' exonuclease activity.",
+     "choices": [
+      "3'→5' exonuclease activity",
+      "Activated after replication completes",
+      "Bound to the TATA box",
+      "Soluble at pH 1.00"
+     ],
+     "answer": 0
+    },
+    {
+     "id": "q55",
+     "num": "55",
+     "type": "free",
+     "points": 6,
+     "topic": "d",
+     "answerSource": "key",
+     "prompt": "Number the following structures in terms of size, from smallest (1) to largest (6).\na. Chromatin fiber\nb. Chromosome\nc. DNA helix\nd. DNA strand\ne. Nucleosome\nf. Nucleotide",
+     "explanation": "Nucleotides make a strand, two strands make the helix, the helix wraps histones into nucleosomes, which coil into chromatin fibers and finally chromosomes.",
+     "rubric": [
+      {
+       "text": "a. Chromatin fiber = 5",
+       "pts": 1
+      },
+      {
+       "text": "b. Chromosome = 6",
+       "pts": 1
+      },
+      {
+       "text": "c. DNA helix = 3",
+       "pts": 1
+      },
+      {
+       "text": "d. DNA strand = 2",
+       "pts": 1
+      },
+      {
+       "text": "e. Nucleosome = 4",
+       "pts": 1
+      },
+      {
+       "text": "f. Nucleotide = 1",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Nucleotide (1) < DNA strand (2) < DNA helix (3) < nucleosome (4) < chromatin fiber (5) < chromosome (6)."
+    },
+    {
+     "id": "q56",
+     "num": "56",
+     "type": "free",
+     "points": 5,
+     "topic": "d",
+     "answerSource": "key",
+     "prompt": "Number the following enzymes in the order in which they act during DNA replication at the replication fork, from first (1) to last (5).\na. DNA ligase\nb. DNA polymerase\nc. Helicase\nd. Primase\ne. Topoisomerase",
+     "explanation": "The key's order: helicase unwinds, topoisomerase relieves the supercoiling ahead of it, primase lays primers, polymerase extends them and ligase seals the nicks. Topoisomerase is sometimes placed first, since it works ahead of the fork.",
+     "rubric": [
+      {
+       "text": "a. DNA ligase = 5",
+       "pts": 1
+      },
+      {
+       "text": "b. DNA polymerase = 4",
+       "pts": 1
+      },
+      {
+       "text": "c. Helicase = 1",
+       "pts": 1
+      },
+      {
+       "text": "d. Primase = 3",
+       "pts": 1
+      },
+      {
+       "text": "e. Topoisomerase = 2",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Helicase (1), topoisomerase (2), primase (3), DNA polymerase (4), DNA ligase (5)."
+    },
+    {
+     "id": "q57",
+     "num": "57",
+     "type": "free",
+     "points": 3,
+     "topic": "d",
+     "answerSource": "key",
+     "prompt": "Number the following point mutations from least likely to be deleterious (1) to most likely (3).\na. Missense\nb. Nonsense\nc. Silent",
+     "explanation": "Silent mutations don't change the amino acid, missense changes one, and nonsense creates a premature stop codon.",
+     "rubric": [
+      {
+       "text": "a. Missense = 2",
+       "pts": 1
+      },
+      {
+       "text": "b. Nonsense = 3",
+       "pts": 1
+      },
+      {
+       "text": "c. Silent = 1",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Silent (1), missense (2), nonsense (3)."
+    },
+    {
+     "id": "q58",
+     "num": "58",
+     "type": "free",
+     "points": 4,
+     "topic": "d",
+     "answerSource": "key",
+     "prompt": "Is the sugar shown ribose or deoxyribose? How do you know?",
+     "figures": [
+      {
+       "page": 12,
+       "imgs": [
+        "p12i1"
+       ]
+      }
+     ],
+     "explanation": "The ring has OH groups on both the 2' and 3' carbons, which is ribose.",
+     "rubric": [
+      {
+       "text": "Ribose",
+       "pts": 2
+      },
+      {
+       "text": "Reason: it has an OH on the 2' carbon (deoxyribose has only H there)",
+       "pts": 2
+      }
+     ],
+     "modelAnswer": "Ribose: the 2' carbon carries a hydroxyl group; deoxyribose lacks the 2' OH."
+    },
+    {
+     "id": "q59",
+     "num": "59",
+     "type": "short",
+     "points": 2,
+     "topic": "e",
+     "answerSource": "key",
+     "prompt": "What region of a gene contains the polyadenylation signal?",
+     "explanation": "The AAUAAA polyadenylation signal lies in the 3' untranslated region.",
+     "accept": [
+      "3' UTR",
+      "3' untranslated region",
+      "3 prime UTR",
+      "3'UTR"
+     ]
+    },
+    {
+     "id": "q60",
+     "num": "60",
+     "type": "free",
+     "points": 4,
+     "topic": "d",
+     "answerSource": "key",
+     "prompt": "Which mutation is most likely to be deleterious: indel or substitution? Why?",
+     "explanation": "Frameshifts from indels disrupt the whole rest of the protein, while substitutions affect a single codon.",
+     "rubric": [
+      {
+       "text": "Indel",
+       "pts": 2
+      },
+      {
+       "text": "Reason: an indel (not a multiple of 3) causes a frameshift, changing every downstream codon and often creating a premature stop codon",
+       "pts": 2
+      }
+     ],
+     "modelAnswer": "Indel. Inserting or deleting bases shifts the reading frame, so all downstream amino acids change and a premature stop codon is likely; a substitution changes at most one codon."
+    },
+    {
+     "id": "q61",
+     "num": "61",
+     "type": "free",
+     "points": 4,
+     "topic": "e",
+     "answerSource": "key",
+     "prompt": "List two differences between heterochromatin and euchromatin.",
+     "explanation": "Packing density and transcriptional activity are the two classic contrasts.",
+     "rubric": [
+      {
+       "text": "Heterochromatin is tightly packed / condensed",
+       "pts": 1
+      },
+      {
+       "text": "Euchromatin is loosely packed / open",
+       "pts": 1
+      },
+      {
+       "text": "Heterochromatin is transcriptionally inactive (silent)",
+       "pts": 1
+      },
+      {
+       "text": "Euchromatin is transcriptionally active",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Heterochromatin is tightly condensed and transcriptionally silent; euchromatin is loosely packed and actively transcribed. (Other accepted contrasts: heterochromatin is gene-poor, found near centromeres and telomeres, and has H3K9 methylation.)"
+    },
+    {
+     "id": "q62",
+     "num": "62",
+     "type": "free",
+     "points": 6,
+     "topic": "d",
+     "answerSource": "key",
+     "prompt": "Of the bases A, C, G, T, which are purines? Which are pyrimidines? List one difference between pyrimidines and purines.",
+     "explanation": "A and G are double-ring purines; C, T (and U) are single-ring pyrimidines.",
+     "rubric": [
+      {
+       "text": "Purine: A",
+       "pts": 1
+      },
+      {
+       "text": "Purine: G",
+       "pts": 1
+      },
+      {
+       "text": "Pyrimidine: C",
+       "pts": 1
+      },
+      {
+       "text": "Pyrimidine: T",
+       "pts": 1
+      },
+      {
+       "text": "Difference: purines have two rings (larger); pyrimidines have one ring",
+       "pts": 2
+      }
+     ],
+     "modelAnswer": "Purines: adenine and guanine. Pyrimidines: cytosine and thymine. Purines are larger, double-ring bases; pyrimidines have a single ring."
+    }
+   ]
+  },
+  {
+   "title": "Section 5: Prokaryotic Gene Expression and Regulation",
+   "questions": [
+    {
+     "id": "q63",
+     "num": "63",
+     "type": "mc",
+     "points": 3,
+     "topic": "e",
+     "answerSource": "key",
+     "prompt": "Which of the following is a trans-regulatory element?",
+     "explanation": "An activator is a diffusible protein that acts in trans; enhancers, operators and promoters are DNA sequences that act in cis.",
+     "choices": [
+      "Activator",
+      "Enhancer",
+      "Operator",
+      "Promoter"
+     ],
+     "answer": 0
+    },
+    {
+     "id": "q64",
+     "num": "64",
+     "type": "mc",
+     "points": 3,
+     "topic": "e",
+     "answerSource": "key",
+     "prompt": "Which of the following proteins helps RNA polymerase locate the promoter in prokaryotes?",
+     "explanation": "The sigma factor of bacterial RNA polymerase recognizes the −35 and −10 promoter elements.",
+     "choices": [
+      "Repressor",
+      "Ribosome",
+      "Sigma factor",
+      "tRNA"
+     ],
+     "answer": 2
+    },
+    {
+     "id": "q65",
+     "num": "65",
+     "type": "mc",
+     "points": 3,
+     "topic": "e",
+     "answerSource": "key",
+     "prompt": "In the lac operon, transcription is activated when:",
+     "explanation": "Not in the 2027 rules. Allolactose binds the lac repressor, changing its shape so it releases the operator and transcription can proceed.",
+     "choices": [
+      "Allolactose binds the promoter",
+      "Allolactose binds the repressor",
+      "Glucose is high",
+      "Lactose is absent"
+     ],
+     "answer": 1
+    },
+    {
+     "id": "q66",
+     "num": "66",
+     "type": "mc",
+     "points": 3,
+     "topic": "e",
+     "answerSource": "key",
+     "prompt": "A mutation in the trp operon that would least impact regulation of tryptophan biosynthesis would be:",
+     "explanation": "Not in the 2027 rules. The leader sequence controls attenuation, which only fine-tunes expression (about 10-fold); losing the promoter blocks expression entirely and losing trpR or the operator abolishes repression.",
+     "choices": [
+      "Mutating the leader sequence to nonfunctional",
+      "Mutating the operator to nonfunctional",
+      "Mutating the promoter to nonfunctional",
+      "Mutating trpR to nonfunctional"
+     ],
+     "answer": 0
+    },
+    {
+     "id": "q67",
+     "num": "67",
+     "type": "free",
+     "points": 3,
+     "topic": "e",
+     "answerSource": "key",
+     "prompt": "Write the three components of genetic information as defined by the Central Dogma of Molecular Biology, in order.",
+     "explanation": "DNA is transcribed into RNA, which is translated into protein.",
+     "rubric": [
+      {
+       "text": "DNA",
+       "pts": 1
+      },
+      {
+       "text": "RNA",
+       "pts": 1
+      },
+      {
+       "text": "Protein",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "DNA → RNA → protein."
+    },
+    {
+     "id": "q68",
+     "num": "68",
+     "type": "free",
+     "points": 5,
+     "topic": "e",
+     "answerSource": "key",
+     "prompt": "In which stage of transcription (initiation, elongation, termination) is the process different between Rho-dependent and Rho-independent transcription? Briefly contrast the differences in that step.",
+     "explanation": "Both differ only in how bacterial transcription ends: a protein factor versus an RNA hairpin plus poly-U.",
+     "rubric": [
+      {
+       "text": "Termination",
+       "pts": 1
+      },
+      {
+       "text": "Rho-dependent: the Rho protein (helicase) binds the RNA, moves along it and dislodges RNA polymerase",
+       "pts": 2
+      },
+      {
+       "text": "Rho-independent (intrinsic): a GC-rich hairpin followed by a run of U's in the RNA makes the polymerase stall and release",
+       "pts": 2
+      }
+     ],
+     "modelAnswer": "Termination. In Rho-dependent termination, Rho binds the transcript, travels to the polymerase and pulls the RNA off. In Rho-independent termination, the RNA forms a GC-rich hairpin followed by a string of U's, so the polymerase pauses and the weak U-A pairs let the transcript fall off."
+    },
+    {
+     "id": "q69",
+     "num": "69",
+     "type": "free",
+     "points": 5.0,
+     "topic": "e",
+     "answerSource": "key",
+     "prompt": "Both the lac operon and trp operon have repressors. Briefly contrast how, under normal conditions, each repressor operates.",
+     "explanation": "Not in the 2027 rules. The lac operon is inducible (repressor active by default) and the trp operon is repressible (repressor needs tryptophan to be active).",
+     "rubric": [
+      {
+       "text": "Lac: LacI is active by default and binds the operator to block transcription when lactose is absent; inducer (allolactose) inactivates it",
+       "pts": 2.5
+      },
+      {
+       "text": "Trp: TrpR is inactive by default and binds the operator only when tryptophan (corepressor) is abundant",
+       "pts": 2.5
+      }
+     ],
+     "modelAnswer": "The lac repressor is active on its own and sits on the operator until allolactose binds and inactivates it (inducible). The trp repressor is inactive on its own and only binds the operator when tryptophan binds it as a corepressor (repressible)."
+    },
+    {
+     "id": "q70",
+     "num": "70",
+     "type": "free",
+     "points": 5,
+     "topic": "e",
+     "answerSource": "key",
+     "prompt": "A mutation causes a sequence that codes for a trans-regulator repressor to be translocated onto a segment of DNA far away from the gene BEAR that the repressor regulates. Would this likely affect the expression of the BEAR gene? Why or why not?",
+     "explanation": "Trans-acting factors work through a diffusible product, so their gene's location doesn't matter.",
+     "rubric": [
+      {
+       "text": "No",
+       "pts": 1
+      },
+      {
+       "text": "A trans-regulator is a diffusible product (protein) that moves through the cell",
+       "pts": 2
+      },
+      {
+       "text": "So its gene does not need to be near the target to regulate it",
+       "pts": 2
+      }
+     ],
+     "modelAnswer": "No. The repressor protein diffuses through the cell and finds its binding site wherever its gene is, so moving the gene doesn't stop it from regulating BEAR."
+    },
+    {
+     "id": "q71",
+     "num": "71",
+     "type": "free",
+     "points": 5,
+     "topic": "e",
+     "answerSource": "key",
+     "prompt": "A mutation in tRNAs causes them to be synthesized without the anticodon. How would this affect elongation of translation? Be sure to mention mRNA in your response.",
+     "explanation": "The anticodon is what lets a tRNA read the mRNA codon, so without it the ribosome cannot decode the message.",
+     "rubric": [
+      {
+       "text": "Elongation (adding amino acids to the chain) could not occur",
+       "pts": 2
+      },
+      {
+       "text": "Without an anticodon, the tRNA cannot base-pair with / recognize the mRNA codon",
+       "pts": 2
+      },
+      {
+       "text": "So amino acids cannot be added to the chain; no protein is made",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Elongation would stop: tRNAs recognize mRNA codons by anticodon-codon base pairing in the ribosome's A site. Without anticodons, no charged tRNA could be matched to a codon, so no amino acids would be added and no protein would be made."
+    },
+    {
+     "id": "q72",
+     "num": "72",
+     "type": "free",
+     "points": 5,
+     "topic": "e",
+     "answerSource": "key",
+     "prompt": "The lacI gene is not part of the lac operon, but it is still important for the regulation and function of the lac operon. Why?",
+     "explanation": "Not in the 2027 rules. lacI has its own promoter outside the operon but makes the repressor that controls it.",
+     "rubric": [
+      {
+       "text": "lacI is a trans-regulator (its product acts in trans)",
+       "pts": 2
+      },
+      {
+       "text": "lacI encodes the lac repressor, which binds the operator to block transcription when lactose is absent",
+       "pts": 3
+      }
+     ],
+     "modelAnswer": "lacI encodes the lac repressor, a diffusible (trans-acting) protein that binds the lac operator and blocks transcription when lactose is absent, so the operon is only expressed when an inducer is present."
+    }
+   ]
+  },
+  {
+   "title": "Section 6: Technology and Techniques",
+   "questions": [
+    {
+     "id": "q73",
+     "num": "73",
+     "type": "mc",
+     "points": 2,
+     "topic": "f",
+     "answerSource": "key",
+     "prompt": "Which component is not needed for PCR?",
+     "explanation": "PCR needs Mg²⁺ as the polymerase cofactor, not Ca²⁺.",
+     "choices": [
+      "Buffer solution",
+      "Ca²⁺ ions",
+      "Forward and Reverse Primers",
+      "Taq polymerase"
+     ],
+     "answer": 1
+    },
+    {
+     "id": "q74",
+     "num": "74",
+     "type": "mc",
+     "points": 2,
+     "topic": "f",
+     "answerSource": "key",
+     "prompt": "During the first step of PCR, which of the following occurs?",
+     "explanation": "The first step is denaturation (~95 °C), which breaks the hydrogen bonds holding the strands together.",
+     "choices": [
+      "DNA polymerase synthesizes new DNA strands",
+      "Hydrogen bonds between DNA strands are broken by heat",
+      "Primers bind to the template DNA",
+      "DNA fragments are separated by gel electrophoresis"
+     ],
+     "answer": 1
+    },
+    {
+     "id": "q75",
+     "num": "75",
+     "type": "mc",
+     "points": 2,
+     "topic": "f",
+     "answerSource": "key",
+     "prompt": "Which component is not needed for Gibson assembly?",
+     "explanation": "Gibson assembly joins fragments with overlapping ends using an exonuclease, a polymerase and a ligase; no restriction enzyme is needed.",
+     "choices": [
+      "DNA Fragments",
+      "DNA Ligase",
+      "DNA Polymerase",
+      "Exonuclease",
+      "Restriction Enzyme"
+     ],
+     "answer": 4
+    },
+    {
+     "id": "q76",
+     "num": "76",
+     "type": "mc",
+     "points": 2,
+     "topic": "f",
+     "answerSource": "key",
+     "prompt": "How many primers are typically used during Sanger sequencing?",
+     "explanation": "Sanger sequencing extends a single primer, so only one strand is copied.",
+     "choices": [
+      "0",
+      "1",
+      "2",
+      "4"
+     ],
+     "answer": 1
+    },
+    {
+     "id": "q77",
+     "num": "77",
+     "type": "mc",
+     "points": 2,
+     "topic": "f",
+     "answerSource": "key",
+     "prompt": "Which is not a typical feature of a plasmid used for molecular cloning?",
+     "explanation": "Ribosomes are made by the host cell; a plasmid carries DNA features like an MCS, ori, promoter and selectable marker.",
+     "choices": [
+      "Multiple cloning site for inserting the gene of interest",
+      "Origin of replication to allow the plasmid to replicate in the host",
+      "Promoter for driving expression of the inserted gene",
+      "Ribosome for protein synthesis",
+      "Selectable marker, such as an antibiotic resistance gene"
+     ],
+     "answer": 3
+    },
+    {
+     "id": "q78",
+     "num": "78",
+     "type": "free",
+     "points": 3,
+     "topic": "f",
+     "answerSource": "key",
+     "prompt": "List the three main steps of PCR.",
+     "explanation": "Heat separates the strands, primers anneal as it cools, then the polymerase extends them.",
+     "rubric": [
+      {
+       "text": "Denaturation",
+       "pts": 1
+      },
+      {
+       "text": "Annealing",
+       "pts": 1
+      },
+      {
+       "text": "Extension (elongation)",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Denaturation, annealing, extension."
+    },
+    {
+     "id": "q79",
+     "num": "79",
+     "type": "short",
+     "points": 2,
+     "topic": "f",
+     "answerSource": "key",
+     "prompt": "What gene is essential for blue-white screening in the context of molecular cloning?",
+     "explanation": "Not in the 2027 rules. Blue-white screening uses lacZ (lacZα): an insert in the MCS disrupts β-galactosidase, so colonies with an insert stay white on X-gal.",
+     "accept": [
+      "lacZ",
+      "lacZα",
+      "lacZ alpha",
+      "beta-galactosidase gene",
+      "β-galactosidase"
+     ]
+    },
+    {
+     "id": "q80",
+     "num": "80",
+     "type": "free",
+     "points": 4,
+     "topic": "f",
+     "answerSource": "key",
+     "prompt": "Explain the importance of fluorescent ddNTPs in Sanger sequencing.",
+     "explanation": "Chain termination makes fragments ending at every position, and the dye tells you which base ended each fragment.",
+     "rubric": [
+      {
+       "text": "ddNTPs lack a 3' OH, so they terminate the growing DNA strand",
+       "pts": 2
+      },
+      {
+       "text": "Each ddNTP's fluorescent label identifies the base at the end of each fragment, so the sequence can be read (e.g. by capillary electrophoresis)",
+       "pts": 2
+      }
+     ],
+     "modelAnswer": "Dideoxynucleotides lack the 3' OH, so when one is added the chain stops. Each of the four ddNTPs has a different fluorescent dye, so as the fragments are separated by size the color of each one reveals the base at that position."
+    },
+    {
+     "id": "q81",
+     "num": "81",
+     "type": "mc",
+     "points": 3,
+     "topic": "f",
+     "answerSource": "key",
+     "context": "You are studying the WASHU gene in a banana plant. Match each experimental technique to the research question it can be used to answer about the WASHU gene. Each question is used once.",
+     "prompt": "ChIP-Seq",
+     "explanation": "ChIP-seq pulls down a protein (e.g. a transcription factor) with its bound DNA, showing where it binds.",
+     "choices": [
+      "Can the banana plant live without WASHU being expressed?",
+      "Can WASHU be expressed in a prokaryote?",
+      "Can WASHU be replicated and stored for later experimentation?",
+      "Do any transcription factors bind to WASHU?",
+      "How is WASHU orientated in the banana plant genome?",
+      "How much is WASHU expressed in certain tissue of the banana plant?",
+      "What happens if we reduce WASHU expression?",
+      "What is the sequence of WASHU?"
+     ],
+     "answer": 3
+    },
+    {
+     "id": "q82",
+     "num": "82",
+     "type": "mc",
+     "points": 3,
+     "topic": "f",
+     "answerSource": "key",
+     "context": "You are studying the WASHU gene in a banana plant. Match each experimental technique to the research question it can be used to answer about the WASHU gene. Each question is used once.",
+     "prompt": "Gene Knockdown",
+     "explanation": "Knockdown (e.g. RNAi) reduces, but does not eliminate, expression.",
+     "choices": [
+      "Can the banana plant live without WASHU being expressed?",
+      "Can WASHU be expressed in a prokaryote?",
+      "Can WASHU be replicated and stored for later experimentation?",
+      "Do any transcription factors bind to WASHU?",
+      "How is WASHU orientated in the banana plant genome?",
+      "How much is WASHU expressed in certain tissue of the banana plant?",
+      "What happens if we reduce WASHU expression?",
+      "What is the sequence of WASHU?"
+     ],
+     "answer": 6
+    },
+    {
+     "id": "q83",
+     "num": "83",
+     "type": "mc",
+     "points": 3,
+     "topic": "f",
+     "answerSource": "key",
+     "context": "You are studying the WASHU gene in a banana plant. Match each experimental technique to the research question it can be used to answer about the WASHU gene. Each question is used once.",
+     "prompt": "Gene Knockout",
+     "explanation": "A knockout eliminates the gene entirely, testing whether the plant can survive without it.",
+     "choices": [
+      "Can the banana plant live without WASHU being expressed?",
+      "Can WASHU be expressed in a prokaryote?",
+      "Can WASHU be replicated and stored for later experimentation?",
+      "Do any transcription factors bind to WASHU?",
+      "How is WASHU orientated in the banana plant genome?",
+      "How much is WASHU expressed in certain tissue of the banana plant?",
+      "What happens if we reduce WASHU expression?",
+      "What is the sequence of WASHU?"
+     ],
+     "answer": 0
+    },
+    {
+     "id": "q84",
+     "num": "84",
+     "type": "mc",
+     "points": 3,
+     "topic": "f",
+     "answerSource": "key",
+     "context": "You are studying the WASHU gene in a banana plant. Match each experimental technique to the research question it can be used to answer about the WASHU gene. Each question is used once.",
+     "prompt": "Hi-C",
+     "explanation": "Hi-C maps 3D chromosome conformation, showing how a region is positioned and folded in the genome.",
+     "choices": [
+      "Can the banana plant live without WASHU being expressed?",
+      "Can WASHU be expressed in a prokaryote?",
+      "Can WASHU be replicated and stored for later experimentation?",
+      "Do any transcription factors bind to WASHU?",
+      "How is WASHU orientated in the banana plant genome?",
+      "How much is WASHU expressed in certain tissue of the banana plant?",
+      "What happens if we reduce WASHU expression?",
+      "What is the sequence of WASHU?"
+     ],
+     "answer": 4
+    },
+    {
+     "id": "q85",
+     "num": "85",
+     "type": "mc",
+     "points": 3,
+     "topic": "f",
+     "answerSource": "key",
+     "context": "You are studying the WASHU gene in a banana plant. Match each experimental technique to the research question it can be used to answer about the WASHU gene. Each question is used once.",
+     "prompt": "Molecular Cloning",
+     "explanation": "Cloning WASHU into an expression plasmid tests whether it can be expressed in bacteria.",
+     "choices": [
+      "Can the banana plant live without WASHU being expressed?",
+      "Can WASHU be expressed in a prokaryote?",
+      "Can WASHU be replicated and stored for later experimentation?",
+      "Do any transcription factors bind to WASHU?",
+      "How is WASHU orientated in the banana plant genome?",
+      "How much is WASHU expressed in certain tissue of the banana plant?",
+      "What happens if we reduce WASHU expression?",
+      "What is the sequence of WASHU?"
+     ],
+     "answer": 1
+    },
+    {
+     "id": "q86",
+     "num": "86",
+     "type": "mc",
+     "points": 3,
+     "topic": "f",
+     "answerSource": "key",
+     "context": "You are studying the WASHU gene in a banana plant. Match each experimental technique to the research question it can be used to answer about the WASHU gene. Each question is used once.",
+     "prompt": "PCR",
+     "explanation": "PCR amplifies (replicates) WASHU so copies can be stored for later experiments.",
+     "choices": [
+      "Can the banana plant live without WASHU being expressed?",
+      "Can WASHU be expressed in a prokaryote?",
+      "Can WASHU be replicated and stored for later experimentation?",
+      "Do any transcription factors bind to WASHU?",
+      "How is WASHU orientated in the banana plant genome?",
+      "How much is WASHU expressed in certain tissue of the banana plant?",
+      "What happens if we reduce WASHU expression?",
+      "What is the sequence of WASHU?"
+     ],
+     "answer": 2
+    },
+    {
+     "id": "q87",
+     "num": "87",
+     "type": "mc",
+     "points": 3,
+     "topic": "f",
+     "answerSource": "key",
+     "context": "You are studying the WASHU gene in a banana plant. Match each experimental technique to the research question it can be used to answer about the WASHU gene. Each question is used once.",
+     "prompt": "RNA-seq",
+     "explanation": "RNA-seq measures transcript levels, i.e. how much the gene is expressed in a tissue.",
+     "choices": [
+      "Can the banana plant live without WASHU being expressed?",
+      "Can WASHU be expressed in a prokaryote?",
+      "Can WASHU be replicated and stored for later experimentation?",
+      "Do any transcription factors bind to WASHU?",
+      "How is WASHU orientated in the banana plant genome?",
+      "How much is WASHU expressed in certain tissue of the banana plant?",
+      "What happens if we reduce WASHU expression?",
+      "What is the sequence of WASHU?"
+     ],
+     "answer": 5
+    },
+    {
+     "id": "q88",
+     "num": "88",
+     "type": "mc",
+     "points": 3,
+     "topic": "f",
+     "answerSource": "key",
+     "context": "You are studying the WASHU gene in a banana plant. Match each experimental technique to the research question it can be used to answer about the WASHU gene. Each question is used once.",
+     "prompt": "Sanger Sequencing",
+     "explanation": "Sanger sequencing determines the nucleotide sequence of the gene.",
+     "choices": [
+      "Can the banana plant live without WASHU being expressed?",
+      "Can WASHU be expressed in a prokaryote?",
+      "Can WASHU be replicated and stored for later experimentation?",
+      "Do any transcription factors bind to WASHU?",
+      "How is WASHU orientated in the banana plant genome?",
+      "How much is WASHU expressed in certain tissue of the banana plant?",
+      "What happens if we reduce WASHU expression?",
+      "What is the sequence of WASHU?"
+     ],
+     "answer": 7
+    },
+    {
+     "id": "q89",
+     "num": "89",
+     "type": "mc",
+     "points": 2,
+     "topic": "f",
+     "answerSource": "key",
+     "context": "You have both Nanopore sequencing and Illumina sequencing available. For each scenario, choose which technique would be preferred.",
+     "prompt": "You are sequencing the entirety of BRCA1 in one cycle, an approximately 81 kb gene.",
+     "explanation": "Nanopore produces very long reads (tens to hundreds of kb) that can span the whole gene; Illumina reads are only ~150-300 bp.",
+     "choices": [
+      "Nanopore",
+      "Illumina"
+     ],
+     "answer": 0
+    },
+    {
+     "id": "q90",
+     "num": "90",
+     "type": "mc",
+     "points": 2,
+     "topic": "f",
+     "answerSource": "key",
+     "context": "You have both Nanopore sequencing and Illumina sequencing available. For each scenario, choose which technique would be preferred.",
+     "prompt": "You are sequencing a component of CFTR, looking for a single point mutation to make a clinical diagnosis.",
+     "explanation": "Illumina's short reads have much higher per-base accuracy, which matters for calling a single point mutation clinically.",
+     "choices": [
+      "Nanopore",
+      "Illumina"
+     ],
+     "answer": 1
+    },
+    {
+     "id": "q91",
+     "num": "91",
+     "type": "mc",
+     "points": 2,
+     "topic": "f",
+     "answerSource": "key",
+     "context": "You have both Nanopore sequencing and Illumina sequencing available. For each scenario, choose which technique would be preferred.",
+     "prompt": "You are sequencing tumor tissue in the operating room and need results immediately to guide which tissue to remove.",
+     "explanation": "Nanopore reads out in real time on a portable device, so results are available within minutes to hours.",
+     "choices": [
+      "Nanopore",
+      "Illumina"
+     ],
+     "answer": 0
+    },
+    {
+     "id": "q92",
+     "num": "92",
+     "type": "mc",
+     "points": 2,
+     "topic": "f",
+     "answerSource": "key",
+     "context": "You have both Nanopore sequencing and Illumina sequencing available. For each scenario, choose which technique would be preferred.",
+     "prompt": "You are sequencing PAH, but do not have access to components needed for PCR.",
+     "explanation": "Nanopore can sequence native DNA without amplification; Illumina library prep relies on PCR / bridge amplification.",
+     "choices": [
+      "Nanopore",
+      "Illumina"
+     ],
+     "answer": 0
+    },
+    {
+     "id": "q93",
+     "num": "93",
+     "type": "mc",
+     "points": 2,
+     "topic": "f",
+     "answerSource": "key",
+     "context": "You have both Nanopore sequencing and Illumina sequencing available. For each scenario, choose which technique would be preferred.",
+     "prompt": "You are sequencing IGF2, and want to determine if it is methylated.",
+     "explanation": "Nanopore reads native DNA, so methylated bases change the current signal and can be detected directly; Illumina needs bisulfite conversion.",
+     "choices": [
+      "Nanopore",
+      "Illumina"
+     ],
+     "answer": 0
+    }
+   ]
+  }
+ ]
+}

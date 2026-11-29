@@ -1,0 +1,1085 @@
+{
+ "id": "ucr26",
+ "title": "UCR Highlander Invitational 2026",
+ "tournament": "UCR Highlander Invitational",
+ "year": 2026,
+ "division": "C",
+ "timeLimit": 50,
+ "officialKey": true,
+ "notes": "Answers come from the official key (114 points; the test was held January 24, 2026). The four tiebreakers (12, 25, 30, 35) were worth no points on the test; they count 1 point each here, so the total is 118. Key fixes: 26d (11 and 12 are obligate carriers, so every genotype in the pedigree is known), and 33a (the key said 'no random mating'). Questions 2, 14 and 29a-c are about operons, which are not in the 2027 rules.",
+ "skipped": [],
+ "sections": [
+  {
+   "title": "Multiple Choice",
+   "questions": [
+    {
+     "id": "q1",
+     "num": "1",
+     "type": "mc",
+     "points": 2,
+     "topic": "b",
+     "answerSource": "key",
+     "prompt": "During mitosis, microtubules attach to chromosomes at the:",
+     "explanation": "Spindle microtubules attach to the kinetochore, a protein complex assembled on the centromere.",
+     "choices": [
+      "kinetochore",
+      "centromere",
+      "centriole",
+      "centrosome"
+     ],
+     "answer": 0
+    },
+    {
+     "id": "q2",
+     "num": "2",
+     "type": "mc",
+     "points": 2,
+     "topic": "e",
+     "answerSource": "key",
+     "prompt": "Which of the following is NOT a part of the operon?",
+     "explanation": "Not in the 2027 rules. An operon is the promoter, operator and structural genes transcribed together; regulatory genes like lacI have their own promoter and lie outside the operon.",
+     "choices": [
+      "promoter",
+      "operator",
+      "structural genes",
+      "regulatory genes"
+     ],
+     "answer": 3
+    },
+    {
+     "id": "q3",
+     "num": "3",
+     "type": "mc",
+     "points": 2,
+     "topic": "a",
+     "answerSource": "key",
+     "prompt": "In frogs, smooth skin (S) is dominant to rough skin (s), and long tongues (L) are dominant to short tongues (l). A female frog who is recessive for both traits is mated with a rough-skinned male frog who is homozygous dominant for both traits. Assuming the S and L traits assort randomly from each other, what is the probability that they will have an offspring who has smooth skin and a short tongue?",
+     "explanation": "The female (ssll) only gives sl, and the male gives L in every gamete, so every offspring is Ll (long tongue). No offspring can have a short tongue, so the probability is 0. (The male's description is self-contradictory, but the answer is 0 either way.)",
+     "choices": [
+      "0/16",
+      "3/16",
+      "9/16",
+      "16/16"
+     ],
+     "answer": 0
+    },
+    {
+     "id": "q4",
+     "num": "4",
+     "type": "mc",
+     "points": 2,
+     "topic": "d",
+     "answerSource": "key",
+     "prompt": "mtDNA can code for which of the following proteins?",
+     "explanation": "Human mtDNA encodes 13 proteins of the electron transport chain, including cytochrome b and cytochrome c oxidase subunits.",
+     "choices": [
+      "lysosomal enzymes",
+      "pepsinogen",
+      "cytochrome enzymes",
+      "phosphatidylserine"
+     ],
+     "answer": 2
+    },
+    {
+     "id": "q5",
+     "num": "5",
+     "type": "mc",
+     "points": 2,
+     "topic": "b",
+     "answerSource": "key",
+     "prompt": "In an organism with a haploid number of 5, a heart cell would have __ chromosomes, a sperm cell at meiotic anaphase II would have __ chromosomes, and a newly formed zygote would have __ chromosomes.",
+     "explanation": "Somatic cells and zygotes are diploid (2n = 10); a cell in meiosis II is haploid, so it has a set of 5 chromosomes (each pole receives 5). Note: counting separated chromatids, the whole cell briefly holds 10 during anaphase II, but the key's intended answer is 5.",
+     "choices": [
+      "5; 10; 5",
+      "10; 5; 10",
+      "10; 10; 10",
+      "10; 5; 5"
+     ],
+     "answer": 1
+    },
+    {
+     "id": "q6",
+     "num": "6",
+     "type": "mc",
+     "points": 2,
+     "topic": "e",
+     "answerSource": "key",
+     "prompt": "Suppose that the DNA of a gene contains 6 motifs (X, R, Y, P, A, T, in that order). Motifs X and A are contained in the introns, and the rest in the exons. What is the order of motifs in the mature mRNA transcribed from that sequence?",
+     "explanation": "Splicing removes the introns (X and A) and joins the exons in their original order: R, Y, P, T.",
+     "choices": [
+      "TAPYRX",
+      "RYPT",
+      "XA",
+      "TPYR"
+     ],
+     "answer": 1
+    },
+    {
+     "id": "q7",
+     "num": "7",
+     "type": "mc",
+     "points": 2,
+     "topic": "c",
+     "answerSource": "key",
+     "prompt": "Sickle cell anemia is an autosomal recessive disorder caused by a mutation in the hemoglobin gene. Heterozygous carriers experience a selective advantage. Carriers of the sickle cell allele show increased resistance to which infectious disease?",
+     "explanation": "Heterozygotes resist Plasmodium (malaria), a classic example of heterozygote advantage (balancing selection).",
+     "choices": [
+      "yellow fever",
+      "dengue",
+      "malaria",
+      "zika"
+     ],
+     "answer": 2
+    },
+    {
+     "id": "q8",
+     "num": "8",
+     "type": "mc",
+     "points": 2,
+     "topic": "a",
+     "answerSource": "key",
+     "prompt": "A blue frog mates with a red frog. The offspring are all purple. What inheritance pattern does this display?",
+     "explanation": "An intermediate blended phenotype (purple) in heterozygotes is incomplete dominance; codominance would show both colors separately.",
+     "choices": [
+      "codominance",
+      "incomplete dominance",
+      "complementation",
+      "epistasis"
+     ],
+     "answer": 1
+    },
+    {
+     "id": "q9",
+     "num": "9",
+     "type": "mc",
+     "points": 2,
+     "topic": "f",
+     "answerSource": "key",
+     "prompt": "What does CRISPR stand for?",
+     "explanation": "CRISPR = Clustered Regularly Interspaced Short Palindromic Repeats.",
+     "choices": [
+      "clustered repetitive interspaced sequence palindromic regions",
+      "clustered regularly interspaced short palindromic repeats",
+      "clustered regulatory interspaced short palindromic regions",
+      "clustered repetitive interspaced short palindrome repeats"
+     ],
+     "answer": 1
+    },
+    {
+     "id": "q10",
+     "num": "10",
+     "type": "mc",
+     "points": 2,
+     "topic": "d",
+     "answerSource": "key",
+     "prompt": "Which of the following is NOT a pyrimidine?",
+     "explanation": "Guanine is a purine (two rings); T, C and U are pyrimidines.",
+     "choices": [
+      "thymine",
+      "cytosine",
+      "uracil",
+      "guanine"
+     ],
+     "answer": 3
+    },
+    {
+     "id": "q11",
+     "num": "11",
+     "type": "mc",
+     "points": 2,
+     "topic": "f",
+     "answerSource": "key",
+     "prompt": "Who invented PCR?",
+     "explanation": "Kary Mullis developed PCR in 1983 (Nobel Prize 1993).",
+     "choices": [
+      "Hermann Joseph Muller",
+      "Kary Mullis",
+      "Maurice Wilkins",
+      "Thomas Hunt Morgan"
+     ],
+     "answer": 1
+    },
+    {
+     "id": "q12",
+     "num": "12",
+     "type": "mc",
+     "points": 1,
+     "topic": "d",
+     "answerSource": "key",
+     "prompt": "TIEBREAKER: Which of the following is a type of polymorphism that occurs within the gene that causes Huntington's disease?",
+     "explanation": "Huntington's is caused by an expanded CAG trinucleotide repeat in HTT, a short tandem repeat polymorphism (STRP). Tiebreaker: worth no points on the test, 1 point here.",
+     "choices": [
+      "RFLP",
+      "EST",
+      "STRP",
+      "STS"
+     ],
+     "answer": 2
+    },
+    {
+     "id": "q13",
+     "num": "13",
+     "type": "mc",
+     "points": 2,
+     "topic": "b",
+     "answerSource": "key",
+     "prompt": "What role(s) do gap phases play in the cell cycle?",
+     "explanation": "The key's answer: G1 and G2 are when the cell grows and duplicates organelles, and they end in checkpoints that check DNA integrity. (Making cytoplasm is also part of growth, so the question is loosely worded.)",
+     "choices": [
+      "they allow cells to replicate organelles",
+      "they allow cells to be checked for genetic inconsistencies",
+      "they manufacture additional cytoplasm",
+      "2 of these are true"
+     ],
+     "answer": 3
+    },
+    {
+     "id": "q14",
+     "num": "14",
+     "type": "mc",
+     "points": 2,
+     "topic": "e",
+     "answerSource": "key",
+     "prompt": "What kind of operon is the trp operon, and how many structural genes does it code for?",
+     "explanation": "Not in the 2027 rules. The trp operon is repressible (controlled by the TrpR repressor) and has five structural genes, trpE, trpD, trpC, trpB and trpA.",
+     "choices": [
+      "repressor operon; 8",
+      "repressor operon; 5",
+      "activator operon; 8",
+      "activator operon; 5"
+     ],
+     "answer": 1
+    },
+    {
+     "id": "q15",
+     "num": "15",
+     "type": "mc",
+     "points": 2,
+     "topic": "f",
+     "answerSource": "key",
+     "prompt": "If a Sanger sequencing reaction is performed without including normal dNTPs, what would be the expected outcome in terms of the DNA fragments produced?",
+     "explanation": "With only ddNTPs, the first nucleotide added to the primer terminates it, so every product is the primer plus one base: a single fragment size.",
+     "choices": [
+      "only one size of DNA fragment would be produced",
+      "fragments would be produced but all would be the same length",
+      "a variety of fragment sizes would still be produced",
+      "no DNA fragments would be produced at all"
+     ],
+     "answer": 0
+    },
+    {
+     "id": "q16",
+     "num": "16",
+     "type": "mc",
+     "points": 2,
+     "topic": "c",
+     "answerSource": "key",
+     "prompt": "What is the difference between a lineage and a clade?",
+     "explanation": "A lineage is one ancestor-descendant line; a clade is an ancestor plus all of its descendants.",
+     "choices": [
+      "a lineage is defined by shared physical traits, while a clade is defined by ecological niche",
+      "a lineage represents a single line of descent, while a clade includes a common ancestor",
+      "a lineage contains multiple ancestors, while a clade contains genetically identical organisms",
+      "a lineage is a formal taxonomic rank, while a clade is informal"
+     ],
+     "answer": 1
+    },
+    {
+     "id": "q17",
+     "num": "17",
+     "type": "mc",
+     "points": 2,
+     "topic": "e",
+     "answerSource": "key",
+     "prompt": "Spliceosomes are NOT composed of which of the following?",
+     "explanation": "Spliceosomes are snRNPs (U-rich snRNAs plus proteins); introns are the substrate they remove, not part of them.",
+     "choices": [
+      "uridine",
+      "introns",
+      "snRNA",
+      "proteins"
+     ],
+     "answer": 1
+    },
+    {
+     "id": "q18",
+     "num": "18",
+     "type": "mc",
+     "points": 2,
+     "topic": "b",
+     "answerSource": "key",
+     "prompt": "During meiosis, sister chromatids separate during which phase?",
+     "explanation": "Homologs separate in anaphase I; sister chromatids separate in anaphase II.",
+     "choices": [
+      "anaphase I",
+      "anaphase II",
+      "telophase II",
+      "synapsis"
+     ],
+     "answer": 1
+    },
+    {
+     "id": "q19",
+     "num": "19",
+     "type": "mc",
+     "points": 2,
+     "topic": "e",
+     "answerSource": "key",
+     "prompt": "Viroids infect which of the following groups of organisms?",
+     "explanation": "Viroids are small circular non-coding RNAs that infect plants (e.g. potato spindle tuber viroid).",
+     "choices": [
+      "plants",
+      "animals",
+      "fungi",
+      "bacteria"
+     ],
+     "answer": 0
+    },
+    {
+     "id": "q20",
+     "num": "20",
+     "type": "mc",
+     "points": 2,
+     "topic": "a",
+     "answerSource": "key",
+     "prompt": "What is it called when an individual shows features characteristic of a genotype other than its own, but produced environmentally rather than genetically?",
+     "explanation": "A phenocopy is an environmentally caused phenotype that mimics a genetic one.",
+     "choices": [
+      "exome",
+      "pleiotropy",
+      "phenocopy",
+      "haplotype"
+     ],
+     "answer": 2
+    },
+    {
+     "id": "q21",
+     "num": "21",
+     "type": "mc",
+     "points": 2,
+     "topic": "d",
+     "answerSource": "key",
+     "prompt": "What functional group is found in RNA but not DNA?",
+     "explanation": "Ribose has a 2' hydroxyl group that deoxyribose lacks.",
+     "choices": [
+      "hydroxyl",
+      "carboxyl",
+      "sulfhydryls",
+      "carboxylic acids"
+     ],
+     "answer": 0
+    },
+    {
+     "id": "q22",
+     "num": "22",
+     "type": "mc",
+     "points": 2,
+     "topic": "b",
+     "answerSource": "key",
+     "prompt": "How many membranes does the nucleus have?",
+     "explanation": "The nuclear envelope is a double membrane (inner and outer).",
+     "choices": [
+      "1",
+      "2",
+      "5",
+      "10"
+     ],
+     "answer": 1
+    },
+    {
+     "id": "q23",
+     "num": "23",
+     "type": "mc",
+     "points": 2,
+     "topic": "d",
+     "answerSource": "key",
+     "prompt": "In which of the following does reverse transcriptase NOT occur naturally?",
+     "explanation": "Retroviruses use RT, eukaryotes have telomerase and retrotransposon RTs, and bacteria have RTs in retrons and group II introns.",
+     "choices": [
+      "prokaryotes",
+      "eukaryotes",
+      "retroviruses",
+      "all of the above use reverse transcriptase naturally"
+     ],
+     "answer": 3
+    },
+    {
+     "id": "q24",
+     "num": "24",
+     "type": "mc",
+     "points": 2,
+     "topic": "e",
+     "answerSource": "key",
+     "prompt": "What are inactive X chromosomes called?",
+     "explanation": "An inactivated, condensed X in female cells is a Barr body.",
+     "choices": [
+      "chromatin nodules",
+      "heterochromatin loops",
+      "epigenetic clusters",
+      "Barr bodies"
+     ],
+     "answer": 3
+    },
+    {
+     "id": "q25",
+     "num": "25",
+     "type": "mc",
+     "points": 1,
+     "topic": "b",
+     "answerSource": "key",
+     "prompt": "TIEBREAKER: Which of the following is NOT a stage of prophase I?",
+     "explanation": "Prophase I stages: leptotene, zygotene, pachytene, diplotene, diakinesis. 'Cohesotene' is made up. Tiebreaker: worth no points on the test, 1 point here.",
+     "choices": [
+      "leptotene",
+      "zygotene",
+      "cohesotene",
+      "diplotene"
+     ],
+     "answer": 2
+    }
+   ]
+  },
+  {
+   "title": "Free Response",
+   "questions": [
+    {
+     "id": "q26a",
+     "num": "26a",
+     "type": "short",
+     "points": 2,
+     "topic": "a",
+     "answerSource": "key",
+     "context": "The pedigree shows the inheritance of blue versus red eye color in a family. Blue eye color is an X-linked recessive trait. Filled symbols are individuals with blue eyes; open symbols have red eyes. Let Xᴮ = the allele for red eyes (dominant) and Xᵇ = the allele for blue eyes (recessive).",
+     "prompt": "What genotype does individual 7 have?",
+     "figures": [
+      {
+       "page": 6,
+       "imgs": [
+        "p6i1"
+       ]
+      }
+     ],
+     "explanation": "Individual 7 has red eyes but her daughter 10 is blue-eyed (XᵇXᵇ) and must have received an Xᵇ from her, so 7 is a carrier, XᴮXᵇ.",
+     "accept": [
+      "XᴮXᵇ",
+      "XBXb",
+      "X^B X^b",
+      "heterozygous carrier"
+     ]
+    },
+    {
+     "id": "q26b",
+     "num": "26b",
+     "type": "short",
+     "points": 2,
+     "topic": "a",
+     "answerSource": "key",
+     "context": "The pedigree shows the inheritance of blue versus red eye color in a family. Blue eye color is an X-linked recessive trait. Filled symbols are individuals with blue eyes; open symbols have red eyes. Let Xᴮ = the allele for red eyes (dominant) and Xᵇ = the allele for blue eyes (recessive).",
+     "prompt": "If individuals 7 and 8 had another daughter, what are the chances she'd be a carrier of the blue-eye allele?",
+     "figures": [
+      {
+       "page": 6,
+       "imgs": [
+        "p6i1"
+       ]
+      }
+     ],
+     "explanation": "7 is XᴮXᵇ and 8 is XᵇY. A daughter always gets Xᵇ from 8, and Xᴮ or Xᵇ from 7, so she is a carrier (XᴮXᵇ) half the time.",
+     "accept": [
+      "50%",
+      "1/2",
+      "0.5"
+     ]
+    },
+    {
+     "id": "q26c",
+     "num": "26c",
+     "type": "short",
+     "points": 2,
+     "topic": "a",
+     "answerSource": "key",
+     "context": "The pedigree shows the inheritance of blue versus red eye color in a family. Blue eye color is an X-linked recessive trait. Filled symbols are individuals with blue eyes; open symbols have red eyes. Let Xᴮ = the allele for red eyes (dominant) and Xᵇ = the allele for blue eyes (recessive).",
+     "prompt": "If individual 10 had a son with a red-eyed male, what is the probability that the son would have blue eyes?",
+     "figures": [
+      {
+       "page": 6,
+       "imgs": [
+        "p6i1"
+       ]
+      }
+     ],
+     "explanation": "10 is XᵇXᵇ, so every son gets an Xᵇ from her (and a Y from his father): 100% blue-eyed.",
+     "accept": [
+      "100%",
+      "1",
+      "1/1"
+     ]
+    },
+    {
+     "id": "q26d",
+     "num": "26d",
+     "type": "short",
+     "points": 2,
+     "topic": "a",
+     "answerSource": "corrected",
+     "context": "The pedigree shows the inheritance of blue versus red eye color in a family. Blue eye color is an X-linked recessive trait. Filled symbols are individuals with blue eyes; open symbols have red eyes. Let Xᴮ = the allele for red eyes (dominant) and Xᵇ = the allele for blue eyes (recessive).",
+     "prompt": "Which individuals on this pedigree do we NOT definitively know the genotypes of?",
+     "figures": [
+      {
+       "page": 6,
+       "imgs": [
+        "p6i1"
+       ]
+      }
+     ],
+     "explanation": "Every genotype can be worked out. Males show their genotype directly. 2 and 7 are carriers (they have blue-eyed children), 4 and 10 are XᵇXᵇ, 9 got Xᵇ from her mother 4, and 11 and 12 must be XᴮXᵇ because their father 8 gave them his Xᵇ. The official key said 11 and 12, but daughters of an affected father are obligate carriers.",
+     "accept": [
+      "none",
+      "no one",
+      "nobody",
+      "all genotypes are known",
+      "none of them"
+     ]
+    },
+    {
+     "id": "q27a",
+     "num": "27a",
+     "type": "short",
+     "points": 2,
+     "topic": "b",
+     "answerSource": "key",
+     "prompt": "Which genetic disorder is represented by this karyotype?",
+     "figures": [
+      {
+       "page": 7,
+       "imgs": [
+        "p7i1"
+       ]
+      }
+     ],
+     "explanation": "The sex chromosomes are XXY (47,XXY), which is Klinefelter syndrome.",
+     "accept": [
+      "Klinefelter syndrome",
+      "Klinefelter's syndrome",
+      "Klinefelters",
+      "XXY",
+      "47,XXY"
+     ]
+    },
+    {
+     "id": "q27b",
+     "num": "27b",
+     "type": "short",
+     "points": 2,
+     "topic": "b",
+     "answerSource": "key",
+     "prompt": "What is the gender (sex) of this individual?",
+     "figures": [
+      {
+       "page": 7,
+       "imgs": [
+        "p7i1"
+       ]
+      }
+     ],
+     "explanation": "The Y chromosome (SRY) makes an XXY individual male.",
+     "accept": [
+      "male",
+      "man",
+      "boy"
+     ]
+    },
+    {
+     "id": "q27c",
+     "num": "27c",
+     "type": "short",
+     "points": 3,
+     "topic": "b",
+     "answerSource": "key",
+     "prompt": "In karyotypes, G-banding is sometimes used to stain chromosomes for better identification and analysis. What does the G stand for in G-banding?",
+     "explanation": "G-banding uses Giemsa stain after trypsin treatment; AT-rich, gene-poor regions stain dark.",
+     "accept": [
+      "Giemsa",
+      "Giemsa stain"
+     ]
+    },
+    {
+     "id": "q28a",
+     "num": "28a",
+     "type": "free",
+     "points": 2,
+     "topic": "d",
+     "answerSource": "key",
+     "context": "Answer using the diagram of a DNA replication fork.",
+     "prompt": "Identify A. What is its function?",
+     "figures": [
+      {
+       "page": 8,
+       "imgs": [
+        "p8i1"
+       ]
+      }
+     ],
+     "explanation": "The wedge at the fork is helicase, separating the two strands.",
+     "rubric": [
+      {
+       "text": "Helicase",
+       "pts": 1
+      },
+      {
+       "text": "Unwinds the double helix / breaks hydrogen bonds between strands",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "A is helicase, which unwinds the DNA at the replication fork."
+    },
+    {
+     "id": "q28b",
+     "num": "28b",
+     "type": "free",
+     "points": 2,
+     "topic": "d",
+     "answerSource": "key",
+     "context": "Answer using the diagram of a DNA replication fork.",
+     "prompt": "Identify F. What is its function?",
+     "figures": [
+      {
+       "page": 8,
+       "imgs": [
+        "p8i1"
+       ]
+      }
+     ],
+     "explanation": "The enzyme sitting on the template strand making new DNA is DNA polymerase.",
+     "rubric": [
+      {
+       "text": "DNA polymerase",
+       "pts": 1
+      },
+      {
+       "text": "Synthesizes the new DNA strand (adds nucleotides 5'→3')",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "F is DNA polymerase (III), which synthesizes new DNA by adding nucleotides to the 3' end of the growing strand."
+    },
+    {
+     "id": "q28c",
+     "num": "28c",
+     "type": "free",
+     "points": 2,
+     "topic": "d",
+     "answerSource": "key",
+     "context": "Answer using the diagram of a DNA replication fork.",
+     "prompt": "Identify I. What is its function?",
+     "figures": [
+      {
+       "page": 8,
+       "imgs": [
+        "p8i1"
+       ]
+      }
+     ],
+     "explanation": "The ring ahead of the fork is topoisomerase.",
+     "rubric": [
+      {
+       "text": "Topoisomerase (gyrase)",
+       "pts": 1
+      },
+      {
+       "text": "Relieves supercoiling / tension ahead of the fork by cutting and rejoining DNA",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "I is topoisomerase, which relieves the supercoiling that builds up ahead of the fork."
+    },
+    {
+     "id": "q28d",
+     "num": "28d",
+     "type": "free",
+     "points": 2,
+     "topic": "d",
+     "answerSource": "key",
+     "context": "Answer using the diagram of a DNA replication fork.",
+     "prompt": "Which side is the lagging strand (C or D)? What are the names of the fragments that form on the lagging strand?",
+     "figures": [
+      {
+       "page": 8,
+       "imgs": [
+        "p8i1"
+       ]
+      }
+     ],
+     "explanation": "The key gives C; the strand made in short pieces away from the fork is the lagging strand, built from Okazaki fragments.",
+     "rubric": [
+      {
+       "text": "C",
+       "pts": 1
+      },
+      {
+       "text": "Okazaki fragments",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "C; the lagging strand is made in Okazaki fragments."
+    },
+    {
+     "id": "q28e",
+     "num": "28e",
+     "type": "free",
+     "points": 3.0,
+     "topic": "e",
+     "answerSource": "key",
+     "context": "Answer using the diagram of a DNA replication fork.",
+     "prompt": "The template strand is also known as the antisense strand. Why is it called this?",
+     "explanation": "The sense strand reads like the mRNA; the template is its complement, hence antisense.",
+     "rubric": [
+      {
+       "text": "Its sequence is complementary to the mRNA",
+       "pts": 1.5
+      },
+      {
+       "text": "The mRNA matches the other (coding/sense) strand, except U replaces T",
+       "pts": 1.5
+      }
+     ],
+     "modelAnswer": "Because its sequence is complementary to the mRNA transcribed from it; the mRNA has the same sequence as the other (sense, coding) strand, with U in place of T."
+    },
+    {
+     "id": "q29a",
+     "num": "29a",
+     "type": "short",
+     "points": 2,
+     "topic": "e",
+     "answerSource": "key",
+     "context": "Answer using the diagram of the lac operon.",
+     "prompt": "Name one segment of DNA downstream of the lacZ gene.",
+     "figures": [
+      {
+       "page": 9,
+       "imgs": [
+        "p9i1"
+       ]
+      }
+     ],
+     "explanation": "Not in the 2027 rules. lacY (permease) and lacA (transacetylase) follow lacZ in the operon.",
+     "accept": [
+      "lacY",
+      "lacA",
+      "lacY or lacA"
+     ]
+    },
+    {
+     "id": "q29b",
+     "num": "29b",
+     "type": "free",
+     "points": 2,
+     "topic": "e",
+     "answerSource": "key",
+     "context": "Answer using the diagram of the lac operon.",
+     "prompt": "The lac operon will be expressed at high levels if two conditions are met. What are these two conditions (what is unavailable and what is available)?",
+     "figures": [
+      {
+       "page": 9,
+       "imgs": [
+        "p9i1"
+       ]
+      }
+     ],
+     "explanation": "Not in the 2027 rules. High expression needs both CAP activation (low glucose) and relief of repression (lactose present).",
+     "rubric": [
+      {
+       "text": "Glucose is unavailable (low)",
+       "pts": 1
+      },
+      {
+       "text": "Lactose is available",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Glucose is absent (so cAMP-CAP activates) and lactose is present (so allolactose inactivates the repressor)."
+    },
+    {
+     "id": "q29c",
+     "num": "29c",
+     "type": "short",
+     "points": 3,
+     "topic": "e",
+     "answerSource": "key",
+     "context": "Answer using the diagram of the lac operon.",
+     "prompt": "CAP binds to a region of DNA just before the lac operon promoter and helps RNA polymerase attach to the promoter. What does CAP stand for?",
+     "figures": [
+      {
+       "page": 9,
+       "imgs": [
+        "p9i1"
+       ]
+      }
+     ],
+     "explanation": "Not in the 2027 rules. CAP = catabolite activator protein (also called CRP, cAMP receptor protein).",
+     "accept": [
+      "catabolite activator protein",
+      "catabolite gene activator protein",
+      "cAMP receptor protein"
+     ]
+    },
+    {
+     "id": "q30",
+     "num": "30",
+     "type": "short",
+     "points": 1,
+     "topic": "a",
+     "answerSource": "key",
+     "prompt": "TIEBREAKER: In the pedigree symbol shown, what do the two lines connecting the male and female indicate? (Only the technical term is accepted.)",
+     "figures": [
+      {
+       "page": 9,
+       "imgs": [
+        "p9i2"
+       ]
+      }
+     ],
+     "explanation": "A double line between partners marks a consanguineous mating (the partners are blood relatives). Tiebreaker: worth no points on the test, 1 point here.",
+     "accept": [
+      "consanguineous mating",
+      "consanguinity",
+      "consanguineous",
+      "consanguineous marriage",
+      "consanguineous union"
+     ]
+    },
+    {
+     "id": "q31a",
+     "num": "31a",
+     "type": "numeric",
+     "points": 4,
+     "topic": "a",
+     "answerSource": "key",
+     "context": "Winged lemurs (W) are dominant to non-winged (w), and brown ears (B) are dominant to gray ears (b). A WwBb and a wwbb lemur mate and produce:\nPhenotype | Number of offspring\nWinged, Brown | 26\nWinged, Gray | 14\nNon-winged, Brown | 16\nNon-winged, Gray | 20",
+     "prompt": "What is the percent recombination frequency for this cross?",
+     "explanation": "The most common classes (winged brown 26, non-winged gray 20) are parental; recombinants are 14 + 16 = 30 of 76, so RF = 30/76 × 100 ≈ 39.5%.",
+     "value": 39.5,
+     "tol": 0.5,
+     "unit": "%"
+    },
+    {
+     "id": "q31b",
+     "num": "31b",
+     "type": "free",
+     "points": 2,
+     "topic": "a",
+     "answerSource": "key",
+     "context": "Winged lemurs (W) are dominant to non-winged (w), and brown ears (B) are dominant to gray ears (b). A WwBb and a wwbb lemur mate and produce:\nPhenotype | Number of offspring\nWinged, Brown | 26\nWinged, Gray | 14\nNon-winged, Brown | 16\nNon-winged, Gray | 20",
+     "prompt": "Are the loci linked? Why or why not?",
+     "explanation": "Unlinked genes give 50% recombinants; anything clearly under 50% indicates linkage.",
+     "rubric": [
+      {
+       "text": "Yes, linked",
+       "pts": 1
+      },
+      {
+       "text": "Because the recombination frequency (39.5%) is less than 50%",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Yes: the recombination frequency is below 50%, so the parental combinations are inherited together more often than independent assortment predicts."
+    },
+    {
+     "id": "q32a",
+     "num": "32a",
+     "type": "short",
+     "points": 2,
+     "topic": "a",
+     "answerSource": "key",
+     "context": "Map distances for four genes on one chromosome:\nRelationship | Map unit distance\nA - F | 7 mu\nA - W | 21 mu\nW - E | 12 mu\nE - F | 2 mu",
+     "prompt": "What is most likely the order of genes on the organism's chromosome?",
+     "explanation": "A-F (7) + F-E (2) + E-W (12) = 21 = A-W, so the order is A-F-E-W (or W-E-F-A).",
+     "accept": [
+      "AFEW",
+      "WEFA",
+      "A-F-E-W",
+      "W-E-F-A"
+     ]
+    },
+    {
+     "id": "q32b",
+     "num": "32b",
+     "type": "numeric",
+     "points": 2,
+     "topic": "a",
+     "answerSource": "key",
+     "context": "Map distances for four genes on one chromosome:\nRelationship | Map unit distance\nA - F | 7 mu\nA - W | 21 mu\nW - E | 12 mu\nE - F | 2 mu",
+     "prompt": "What is the map distance between A and E?",
+     "explanation": "A-F + F-E = 7 + 2 = 9 map units.",
+     "value": 9,
+     "tol": 0,
+     "unit": "map units"
+    },
+    {
+     "id": "q32c",
+     "num": "32c",
+     "type": "free",
+     "points": 3.0,
+     "topic": "a",
+     "answerSource": "key",
+     "context": "Map distances for four genes on one chromosome:\nRelationship | Map unit distance\nA - F | 7 mu\nA - W | 21 mu\nW - E | 12 mu\nE - F | 2 mu",
+     "prompt": "Between which two genes would you expect the highest recombination frequency? Why?",
+     "explanation": "More distance means more room for a crossover between the genes.",
+     "rubric": [
+      {
+       "text": "A and W",
+       "pts": 1.5
+      },
+      {
+       "text": "They are farthest apart (21 mu), so crossovers between them are most likely",
+       "pts": 1.5
+      }
+     ],
+     "modelAnswer": "A and W, because they are the farthest apart on the map, and recombination frequency increases with distance."
+    },
+    {
+     "id": "q33a",
+     "num": "33a",
+     "type": "free",
+     "points": 2.0,
+     "topic": "c",
+     "answerSource": "corrected",
+     "context": "A scientist is studying a population of sheep that is in Hardy-Weinberg equilibrium. In this population, 32% of sheep are homozygous recessive for black wool (w); white wool (W) is dominant.",
+     "prompt": "What are the 5 basic Hardy-Weinberg assumptions?",
+     "explanation": "These five conditions keep allele frequencies constant. (The official key wrote 'no random mating', which is a typo: HWE requires random mating.)",
+     "rubric": [
+      {
+       "text": "No mutation",
+       "pts": 0.4
+      },
+      {
+       "text": "Random mating",
+       "pts": 0.4
+      },
+      {
+       "text": "No gene flow (migration)",
+       "pts": 0.4
+      },
+      {
+       "text": "Very large population (no genetic drift)",
+       "pts": 0.4
+      },
+      {
+       "text": "No natural selection",
+       "pts": 0.4
+      }
+     ],
+     "modelAnswer": "No mutation, random mating, no gene flow, a very large population, and no natural selection."
+    },
+    {
+     "id": "q33b",
+     "num": "33b",
+     "type": "free",
+     "points": 5,
+     "topic": "c",
+     "answerSource": "key",
+     "context": "A scientist is studying a population of sheep that is in Hardy-Weinberg equilibrium. In this population, 32% of sheep are homozygous recessive for black wool (w); white wool (W) is dominant.",
+     "prompt": "In a population of 15,000, calculate the percentage of homozygous dominant individuals and heterozygous individuals.",
+     "explanation": "Start from the homozygous recessive frequency q², take the square root, and use p = 1 − q. The key rounded to 18% and 49-50%; exact values are 18.9% and 49.1%.",
+     "rubric": [
+      {
+       "text": "q² = 0.32, so q = √0.32 ≈ 0.566 and p ≈ 0.434",
+       "pts": 1
+      },
+      {
+       "text": "Homozygous dominant p² ≈ 0.189 ≈ 18.9% (18-19%)",
+       "pts": 2
+      },
+      {
+       "text": "Heterozygous 2pq ≈ 0.491 ≈ 49.1% (49-50%)",
+       "pts": 2
+      }
+     ],
+     "modelAnswer": "q = √0.32 = 0.566, p = 0.434. Homozygous dominant p² = 0.189 (about 18.9%, roughly 2,830 sheep); heterozygous 2pq = 0.491 (about 49.1%, roughly 7,370 sheep)."
+    },
+    {
+     "id": "q33c",
+     "num": "33c",
+     "type": "numeric",
+     "points": 3,
+     "topic": "c",
+     "answerSource": "key",
+     "context": "A scientist is studying a population of sheep that is in Hardy-Weinberg equilibrium. In this population, 32% of sheep are homozygous recessive for black wool (w); white wool (W) is dominant.",
+     "prompt": "How many sheep in the population are expected to have white wool?",
+     "explanation": "White wool = everyone not ww: (1 − 0.32) × 15,000 = 10,200 sheep. (The key also accepted values from rounded p², 2pq.)",
+     "value": 10200,
+     "tol": 150
+    },
+    {
+     "id": "q34a",
+     "num": "34a",
+     "type": "numeric",
+     "points": 3,
+     "topic": "f",
+     "answerSource": "key",
+     "context": "A PCR reaction has 90% efficiency per cycle. There are initially 100 DNA molecules.",
+     "prompt": "How many molecules are there after 10 cycles?",
+     "explanation": "Each cycle multiplies by 1.9: N = 100 × 1.9¹⁰ = 100 × 613.1 ≈ 61,300 molecules.",
+     "value": 61300,
+     "tol": 300
+    },
+    {
+     "id": "q34b",
+     "num": "34b",
+     "type": "numeric",
+     "points": 3,
+     "topic": "f",
+     "answerSource": "key",
+     "context": "A PCR reaction has 90% efficiency per cycle. There are initially 100 DNA molecules.",
+     "prompt": "How many new DNA strands were synthesized during the 10th cycle only?",
+     "explanation": "N₉ = 100 × 1.9⁹ ≈ 32,270 and N₁₀ ≈ 61,310, so the 10th cycle made about 29,040 new molecules, each built on one new strand.",
+     "value": 29040,
+     "tol": 200
+    },
+    {
+     "id": "q34c",
+     "num": "34c",
+     "type": "numeric",
+     "points": 3,
+     "topic": "f",
+     "answerSource": "key",
+     "context": "A PCR reaction has 90% efficiency per cycle. There are initially 100 DNA molecules.",
+     "prompt": "If each molecule is 800 bp long, how many total base pairs exist after 10 cycles?",
+     "explanation": "61,300 × 800 bp ≈ 4.9 × 10⁷ bp (49,040,000).",
+     "value": 49040000,
+     "tol": 300000,
+     "unit": "bp"
+    },
+    {
+     "id": "q34d",
+     "num": "34d",
+     "type": "numeric",
+     "points": 3,
+     "topic": "f",
+     "answerSource": "key",
+     "context": "A PCR reaction has 90% efficiency per cycle. There are initially 100 DNA molecules.",
+     "prompt": "If Sanger sequencing reads 500 bp from this pool, how many identical sequences would be expected?",
+     "explanation": "The key's answer: all ~61,300 PCR products are copies of the same template, so they all give the same sequence.",
+     "value": 61300,
+     "tol": 300
+    },
+    {
+     "id": "q35",
+     "num": "35",
+     "type": "short",
+     "points": 1,
+     "topic": "e",
+     "answerSource": "key",
+     "prompt": "TIEBREAKER: There are only about 25 tRNAs in most prokaryotes when there are 64 different codons. This is because base-pairing rules are relaxed at the third base of the codon and the anticodon, which allows a single tRNA to bind more than one codon. What is this phenomenon called?",
+     "explanation": "Crick's wobble hypothesis: non-standard pairing (e.g. G-U, inosine) at the codon's third position lets one tRNA read several codons. Tiebreaker: worth no points on the test, 1 point here.",
+     "accept": [
+      "wobble",
+      "wobble hypothesis",
+      "wobble base pairing",
+      "wobble pairing"
+     ]
+    }
+   ]
+  }
+ ]
+}

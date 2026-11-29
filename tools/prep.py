@@ -5,7 +5,8 @@ For each file in content/<event>/raw/ (and raw/uploads/<id>/), writes content/<e
               "[IMG p<n>i<k> box=x0,y0,x1,y1]" (fractions of the page; same ids build.py crops by).
               Word: paragraphs and tables in reading order, with "[MEDIA imageN.png]" where pictures sit.
   pages/      PNG render of every PDF page (for reading figures and scanned pages)
-  media/      pictures pulled out of a .docx (build.py finds figures {"media": name} here)
+  media/      pictures pulled out of a .docx/.pptx (build.py finds figures {"media": name} here)
+              .pptx text comes slide by slide ("=== SLIDE n ===") with "[MEDIA imageN.png]" markers.
   info.json   {file, kind, pages, chars, images}
 
 Usage: python tools/prep.py <event> [--force]
@@ -90,6 +91,35 @@ def prep_docx(path, out):
     media = os.listdir(os.path.join(out, "media"))
     return {"kind": "docx", "pages": None, "chars": len(text), "images": len(media), "text": text}
 
+A = "{http://schemas.openxmlformats.org/drawingml/2006/main}"
+
+def prep_pptx(path, out):
+    """Slides in order ("=== SLIDE n ==="), text frames top to bottom, "[MEDIA imageN.png]" for pictures."""
+    z = zipfile.ZipFile(path)
+    os.makedirs(os.path.join(out, "media"), exist_ok=True)
+    for n in z.namelist():
+        if n.startswith("ppt/media/"):
+            open(os.path.join(out, "media", os.path.basename(n)), "wb").write(z.read(n))
+    slides = sorted((n for n in z.namelist() if re.match(r"ppt/slides/slide\d+\.xml$", n)),
+                    key=lambda n: int(re.search(r"(\d+)\.xml$", n).group(1)))
+    lines = []
+    for i, sn in enumerate(slides, 1):
+        rels = {}
+        rn = sn.replace("slides/", "slides/_rels/") + ".rels"
+        if rn in z.namelist():
+            for r in ET.fromstring(z.read(rn)):
+                rels[r.get("Id")] = r.get("Target")
+        lines.append(f"=== SLIDE {i} ===")
+        for el in ET.fromstring(z.read(sn)).iter():
+            if el.tag == A + "p":
+                t = "".join(x.text or "" for x in el.iter(A + "t")).strip()
+                if t: lines.append(t)
+            elif el.tag == A + "blip" and el.get(R + "embed") in rels:
+                lines.append(f"[MEDIA {os.path.basename(rels[el.get(R + 'embed')])}]")
+    text = "\n".join(lines)
+    return {"kind": "pptx", "pages": len(slides), "chars": len(text),
+            "images": len(os.listdir(os.path.join(out, "media"))), "text": text}
+
 def main():
     if len(sys.argv) < 2:
         sys.exit(__doc__)
@@ -98,7 +128,7 @@ def main():
     files = []
     for dirpath, _, names in os.walk(raw):
         for n in sorted(names):
-            if n.lower().endswith((".pdf", ".docx")):
+            if n.lower().endswith((".pdf", ".docx", ".pptx")):
                 files.append(os.path.join(dirpath, n))
     for path in files:
         rel = os.path.relpath(path, raw).replace(os.sep, "/")
@@ -107,7 +137,8 @@ def main():
         if os.path.exists(os.path.join(out, "info.json")) and not force:
             print(f"have  {slug}"); continue
         os.makedirs(out, exist_ok=True)
-        r = prep_pdf(path, out) if path.lower().endswith(".pdf") else prep_docx(path, out)
+        low = path.lower()
+        r = prep_pdf(path, out) if low.endswith(".pdf") else prep_pptx(path, out) if low.endswith(".pptx") else prep_docx(path, out)
         open(os.path.join(out, "text.txt"), "w", encoding="utf8").write(r.pop("text"))
         r["file"] = rel
         json.dump(r, open(os.path.join(out, "info.json"), "w"), indent=1)

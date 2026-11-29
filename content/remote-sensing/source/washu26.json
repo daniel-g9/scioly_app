@@ -1,0 +1,1403 @@
+{
+ "id": "washu26",
+ "title": "WashU Invitational 2026",
+ "tournament": "WashU Invitational",
+ "year": 2026,
+ "officialKey": true,
+ "notes": "Answers are from the official key (January 31, 2026); images are on the separate image sheet. One answer was corrected: Section 1 #6 (sunset colors come from Rayleigh scattering; the key said Mie). The three joke questions in Section 2 #6 (worth essentially 0 points) were left out, and the per-question points add to 90, not the 100 stated on the cover.",
+ "division": "C",
+ "timeLimit": 50,
+ "skipped": [
+  {
+   "num": "II-6a",
+   "reason": "joke question worth 10⁻⁴⁰ points (\"What is that white streak?\" answer: a boat)"
+  },
+  {
+   "num": "II-6b",
+   "reason": "joke question worth essentially 0 points (translate the Russian label: \"Ura Bay (Eastern Arm)\")"
+  },
+  {
+   "num": "II-6c",
+   "reason": "joke question (\"What did you have for breakfast?\")"
+  }
+ ],
+ "sections": [
+  {
+   "title": "Section 1: Instrumentation and Physics",
+   "questions": [
+    {
+     "id": "s1q1",
+     "num": "1",
+     "type": "mc",
+     "prompt": "What is the difference between active and passive sensors?",
+     "points": 1,
+     "topic": "a",
+     "answerSource": "key",
+     "explanation": "An active sensor supplies its own illumination (radar, lidar, a camera flash) and measures the return; a passive sensor only records energy that is reflected or emitted naturally.",
+     "choices": [
+      "Active sensors use energy, while passive sensors don't",
+      "Active sensors emit their own electromagnetic radiation, while passive sensors only receive electromagnetic radiation",
+      "Active sensors are controlled by humans, while passive sensors are fully autonomous",
+      "Active sensors suck and passive sensors don't"
+     ],
+     "answer": 1
+    },
+    {
+     "id": "s1q2",
+     "num": "2",
+     "type": "multi",
+     "prompt": "Which of the following are examples of active sensing? (Select all that apply.)",
+     "points": 2,
+     "topic": "a",
+     "answerSource": "key",
+     "explanation": "The flash and the radar gun send out their own energy and record what bounces back. Reflected sunlight, emitted thermal IR and your eyes are all passive.",
+     "choices": [
+      "A satellite measures reflected NIR from the sun",
+      "A camera takes a picture of a cute little dog with the flash on",
+      "A camera takes a picture of an ugly stupid cat with the flash off",
+      "A thermal imaging camera takes a picture of a boiling pot",
+      "A police officer uses their RADAR gun to measure the speed of a person driving 20 mph over the speed limit in a school zone",
+      "You looking at this paper right now"
+     ],
+     "answers": [
+      1,
+      4
+     ]
+    },
+    {
+     "id": "s1q3",
+     "num": "3",
+     "type": "mc",
+     "prompt": "Barack Obama is interested in a satellite that provides decent bandwidth and latency while also having a lower risk of collisions with other space objects. Which of the following orbits should he use?",
+     "points": 1,
+     "topic": "b",
+     "answerSource": "key",
+     "explanation": "Medium Earth orbit is a compromise: much lower latency than geostationary orbit, but far less crowded with satellites and debris than LEO.",
+     "choices": [
+      "Geostationary Orbit",
+      "MEO",
+      "LEO",
+      "HEO"
+     ],
+     "answer": 1
+    },
+    {
+     "id": "s1q4",
+     "num": "4",
+     "type": "mc",
+     "prompt": "Which of the following processes is responsible for a blue sky?",
+     "points": 1,
+     "topic": "a",
+     "answerSource": "key",
+     "explanation": "Rayleigh scattering by gas molecules (much smaller than the wavelength) goes as 1/λ⁴, so blue light is scattered across the sky far more than red.",
+     "choices": [
+      "Rayleigh scattering",
+      "Mie scattering",
+      "Compton scattering"
+     ],
+     "answer": 0
+    },
+    {
+     "id": "s1q5",
+     "num": "5",
+     "type": "mc",
+     "prompt": "Which of the following processes is responsible for white clouds?",
+     "points": 1,
+     "topic": "a",
+     "answerSource": "key",
+     "explanation": "Cloud droplets are about the size of visible wavelengths or larger, so Mie (and non-selective) scattering scatters all colors about equally, making clouds white.",
+     "choices": [
+      "Rayleigh scattering",
+      "Mie scattering",
+      "Compton scattering"
+     ],
+     "answer": 1
+    },
+    {
+     "id": "s1q6",
+     "num": "6",
+     "type": "mc",
+     "prompt": "Which of the following processes is responsible for the colors of the horizon during sunrise/sunset?",
+     "points": 1,
+     "topic": "a",
+     "answerSource": "corrected",
+     "explanation": "At sunrise/sunset sunlight crosses a long path of atmosphere and Rayleigh scattering removes most of the blue, leaving reds and oranges. The key marked Mie scattering; aerosols (Mie) can make sunsets more vivid, but the standard explanation of the colors is Rayleigh scattering.",
+     "choices": [
+      "Rayleigh scattering",
+      "Mie scattering",
+      "Compton scattering"
+     ],
+     "answer": 0
+    },
+    {
+     "id": "s1q7",
+     "num": "7",
+     "type": "mc",
+     "prompt": "True or False: Ice emits thermal infrared.",
+     "points": 1,
+     "topic": "a",
+     "answerSource": "key",
+     "explanation": "Every object above absolute zero emits radiation; ice at ~250-273 K emits mostly thermal infrared (peak near 11 μm), with a high emissivity.",
+     "choices": [
+      "True",
+      "False"
+     ],
+     "answer": 0
+    },
+    {
+     "id": "s1q8",
+     "num": "8",
+     "type": "mc",
+     "prompt": "Which of the following is the definition of a blackbody?",
+     "points": 2,
+     "topic": "a",
+     "answerSource": "key",
+     "explanation": "A blackbody is an idealization: a perfect absorber and perfect emitter whose emission depends only on its temperature (Planck's law). A constant emissivity below 1 describes a gray body.",
+     "choices": [
+      "A real-life object that emits radiation based solely on temperature",
+      "Any black object that emits radiation above absolute zero",
+      "An idealized object that absorbs 100% of incident EMR, regardless of intensity or angle and always emits EMR based solely on its temperature",
+      "Any object with a constant emissivity less than 1"
+     ],
+     "answer": 2
+    },
+    {
+     "id": "s1q9",
+     "num": "9",
+     "type": "multi",
+     "prompt": "Which of the following bands of the electromagnetic spectrum does atmospheric water vapor absorb the most of? (Select all that apply.)",
+     "points": 1,
+     "topic": "a",
+     "answerSource": "key",
+     "explanation": "Water vapor has strong absorption bands in the near-infrared (0.94, 1.1 μm), shortwave infrared (1.4, 1.9 μm) and thermal infrared (around 6.3 μm and beyond 20 μm). The visible and radio windows are nearly transparent.",
+     "choices": [
+      "Visible",
+      "NIR",
+      "TIR",
+      "Radio",
+      "SWIR"
+     ],
+     "answers": [
+      1,
+      2,
+      4
+     ]
+    },
+    {
+     "id": "s1q10",
+     "num": "10",
+     "type": "mc",
+     "prompt": "True or False: Blackbody radiation depends on the angle and intensity of incident light.",
+     "points": 1,
+     "topic": "a",
+     "answerSource": "key",
+     "explanation": "A blackbody's emission depends only on its temperature; it absorbs all incident light whatever its angle or intensity.",
+     "choices": [
+      "True",
+      "False"
+     ],
+     "answer": 1
+    },
+    {
+     "id": "s1q11",
+     "num": "11",
+     "type": "free",
+     "prompt": "Pingu the Penguin is concerned that his home (the South Pole) is melting away. He would like to have fast and relatively constant monitoring of the South Pole to measure surface albedo. What specific type of orbit should Pingu use, and why?",
+     "points": 2,
+     "topic": "b",
+     "answerSource": "key",
+     "explanation": "Polar orbits converge over the poles, so the polar regions get the most frequent coverage of anywhere on Earth.",
+     "rubric": [
+      {
+       "text": "Polar (near-polar, e.g. sun-synchronous) low Earth orbit",
+       "pts": 1
+      },
+      {
+       "text": "Reason: a polar orbit passes over the poles on every orbit, giving frequent revisits of the South Pole",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "A polar orbit: the satellite crosses over (or very near) the poles on every orbit, so the South Pole is imaged many times a day with short revisit times. Geostationary satellites can't see the poles."
+    },
+    {
+     "id": "s1q12",
+     "num": "12",
+     "type": "free",
+     "prompt": "Why can we (but still shouldn't) look directly at the sun during sunrise/sunset, but not during noon?",
+     "points": 2,
+     "topic": "a",
+     "answerSource": "key",
+     "explanation": "Path length through the atmosphere is greatest at low sun angles, so attenuation by scattering is greatest at sunrise and sunset.",
+     "rubric": [
+      {
+       "text": "At sunrise/sunset sunlight passes through a much longer path of atmosphere",
+       "pts": 1
+      },
+      {
+       "text": "so more of it is scattered (and absorbed), lowering the intensity reaching your eyes",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "When the sun is near the horizon its light travels through far more atmosphere than at noon. Along that long path much more of the light is scattered (Rayleigh and Mie) and absorbed, so the direct beam reaching your eyes is much dimmer."
+    },
+    {
+     "id": "s1q13",
+     "num": "13",
+     "type": "numeric",
+     "prompt": "Using Wien's Law, calculate the maximum emitted wavelength of a blackbody at FIVE MILLION Kelvin. Give your answer in nanometers (1 m = 10⁹ nm).",
+     "points": 1,
+     "topic": "a",
+     "answerSource": "key",
+     "explanation": "λmax = b/T = 2.898×10⁻³ m·K / 5×10⁶ K = 5.8×10⁻¹⁰ m = 0.58 nm (the key used b = 2.93×10⁻³ and got 0.586 nm; both are accepted). That is in the X-ray range.",
+     "value": 0.58,
+     "tol": 0.01,
+     "unit": "nm"
+    },
+    {
+     "id": "s1q14",
+     "num": "14",
+     "type": "numeric",
+     "prompt": "Using Stefan-Boltzmann's Law, calculate the radiant exitance of a blackbody at 12,000 K. Give your answer in W/m².",
+     "points": 1,
+     "topic": "a",
+     "answerSource": "key",
+     "explanation": "M = σT⁴ = 5.67×10⁻⁸ × (12,000)⁴ = 5.67×10⁻⁸ × 2.07×10¹⁶ ≈ 1.18×10⁹ W/m².",
+     "value": 1180000000.0,
+     "tol": 20000000.0,
+     "unit": "W/m²"
+    },
+    {
+     "id": "s1q15",
+     "num": "15",
+     "type": "free",
+     "prompt": "Would LEO or MEO constellations require more satellites to cover a large, equivalent area of Earth? Explain your reasoning.",
+     "points": 2,
+     "topic": "b",
+     "answerSource": "key",
+     "explanation": "Coverage footprint grows with altitude, so higher (MEO) satellites each cover more area and fewer are needed.",
+     "rubric": [
+      {
+       "text": "LEO",
+       "pts": 1
+      },
+      {
+       "text": "Lower satellites see a smaller footprint/field of view of Earth, so more are needed to cover the same area",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "LEO. A satellite in low Earth orbit is much closer to the surface, so each one sees a much smaller patch of Earth at a time; covering the same area needs many more LEO satellites than MEO satellites."
+    }
+   ]
+  },
+  {
+   "title": "Section 2: Image Interpretation and Analysis",
+   "context": "Refer to the image sheet for this section.",
+   "questions": [
+    {
+     "id": "s2q1a",
+     "num": "1a",
+     "type": "free",
+     "prompt": "What might the reason be for the diagonal gray lines spanning the image? (They are hard to see.)",
+     "points": 1,
+     "topic": "b",
+     "answerSource": "key",
+     "explanation": "Global images from a polar orbiter are mosaics of many swaths; any gap in coverage or missing data appears as a no-data stripe.",
+     "context": "Image 1 was taken by ATMS (Advanced Technology Microwave Sounder) aboard Suomi NPP (channel 18, 183 GHz). The scale in the bottom right is labeled \"Antenna Temperature\".",
+     "figures": [
+      {
+       "src": 2,
+       "page": 1,
+       "imgs": [
+        "p1i1"
+       ]
+      }
+     ],
+     "rubric": [
+      {
+       "text": "Gaps between orbital swaths: small strips of Earth were not covered by the polar-orbiting satellite, so those pixels have no data",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Suomi NPP is in a polar orbit and scans the Earth in swaths. Small strips are missed between swaths (or data was missing), so when the swaths are stitched into one global image those pixels have no data and show as gray lines."
+    },
+    {
+     "id": "s2q1b",
+     "num": "1b",
+     "type": "free",
+     "prompt": "Why might the scale in the bottom right be labeled \"Antenna Temperature\"?",
+     "points": 2,
+     "topic": "a",
+     "answerSource": "key",
+     "explanation": "Microwave radiometers report received power as brightness or antenna temperature, the temperature of a blackbody that would give the same signal.",
+     "context": "Image 1 was taken by ATMS (Advanced Technology Microwave Sounder) aboard Suomi NPP (channel 18, 183 GHz). The scale in the bottom right is labeled \"Antenna Temperature\".",
+     "figures": [
+      {
+       "src": 2,
+       "page": 1,
+       "imgs": [
+        "p1i1"
+       ]
+      }
+     ],
+     "rubric": [
+      {
+       "text": "ATMS is a passive microwave instrument; it measures the strength of microwave radiation received by its antenna, not heat directly",
+       "pts": 1
+      },
+      {
+       "text": "The signal strength is expressed as an equivalent (brightness/antenna) temperature; here it relates to the amount of atmospheric water vapor",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "ATMS doesn't measure temperature directly; it records the power of microwave radiation (here from water vapor at 183 GHz) received by its antenna. That power is converted to an equivalent blackbody 'antenna temperature', a more familiar scale; warmer colors correspond to more water vapor signal."
+    },
+    {
+     "id": "s2q1c",
+     "num": "1c",
+     "type": "free",
+     "prompt": "Identify what ATMS is measuring in the picture and ONE of its climatological consequences.",
+     "points": 2,
+     "topic": "d",
+     "answerSource": "key",
+     "explanation": "183 GHz is a strong water vapor absorption line used for humidity sounding; water vapor is a key greenhouse gas and feedback.",
+     "context": "Image 1 was taken by ATMS (Advanced Technology Microwave Sounder) aboard Suomi NPP (channel 18, 183 GHz). The scale in the bottom right is labeled \"Antenna Temperature\".",
+     "figures": [
+      {
+       "src": 2,
+       "page": 1,
+       "imgs": [
+        "p1i1"
+       ]
+      }
+     ],
+     "rubric": [
+      {
+       "text": "Atmospheric water vapor (humidity)",
+       "pts": 1
+      },
+      {
+       "text": "One consequence, e.g. water vapor is the most important greenhouse gas / amplifies warming (water vapor feedback), or drives clouds and precipitation",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "ATMS is measuring atmospheric water vapor (the 183 GHz water vapor absorption line). Water vapor is the most abundant greenhouse gas, responsible for about half of the greenhouse effect, and it amplifies warming through the water vapor feedback."
+    },
+    {
+     "id": "s2q2a",
+     "num": "2a",
+     "type": "short",
+     "prompt": "What is Aura measuring in this image?",
+     "points": 2,
+     "topic": "c",
+     "answerSource": "key",
+     "explanation": "This is the Antarctic ozone hole as seen by Aura's Ozone Monitoring Instrument (OMI): a large region of very low total ozone over Antarctica in spring.",
+     "context": "Image 2 was taken by Aura. The measured variable is atmospheric, and the landmass in the center is Antarctica.",
+     "figures": [
+      {
+       "src": 2,
+       "page": 1,
+       "imgs": [
+        "p1i2"
+       ]
+      }
+     ],
+     "accept": [
+      "ozone",
+      "ozone concentration",
+      "ozone depletion",
+      "the ozone hole",
+      "total column ozone",
+      "O3",
+      "O₃"
+     ]
+    },
+    {
+     "id": "s2q2b",
+     "num": "2b",
+     "type": "free",
+     "prompt": "Describe what the different colors represent (e.g. is purple \"more\" or \"less\").",
+     "points": 2,
+     "topic": "c",
+     "answerSource": "key",
+     "explanation": "Ozone maps use a scale from low (purple/blue) to high (red); the ozone hole is the purple region.",
+     "context": "Image 2 was taken by Aura. The measured variable is atmospheric, and the landmass in the center is Antarctica.",
+     "figures": [
+      {
+       "src": 2,
+       "page": 1,
+       "imgs": [
+        "p1i2"
+       ]
+      }
+     ],
+     "rubric": [
+      {
+       "text": "Purple/blue (cool colors) = low ozone concentration",
+       "pts": 1
+      },
+      {
+       "text": "Green/yellow/red (warm colors) = higher ozone concentration",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Cool colors (purple and blue) show low ozone; warm colors (yellow, red) show high ozone. The purple area over Antarctica is the ozone hole, surrounded by a ring of high ozone (red)."
+    },
+    {
+     "id": "s2q2c",
+     "num": "2c",
+     "type": "free",
+     "prompt": "Identify TWO human health consequences of the event shown in the image.",
+     "points": 2,
+     "topic": "d",
+     "answerSource": "key",
+     "explanation": "Ozone absorbs UV-B; thinning the ozone layer increases surface UV exposure and its health effects.",
+     "context": "Image 2 was taken by Aura. The measured variable is atmospheric, and the landmass in the center is Antarctica.",
+     "figures": [
+      {
+       "src": 2,
+       "page": 1,
+       "imgs": [
+        "p1i2"
+       ]
+      }
+     ],
+     "rubric": [
+      {
+       "text": "First consequence, e.g. increased risk of skin cancer / sunburn",
+       "pts": 1
+      },
+      {
+       "text": "Second consequence, e.g. eye damage such as cataracts, or a weakened immune system",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Less stratospheric ozone lets more UV-B reach the surface, which increases the risk of skin cancer (and sunburn) and of eye damage such as cataracts; it can also suppress the immune system."
+    },
+    {
+     "id": "s2q2d",
+     "num": "2d",
+     "type": "short",
+     "prompt": "Identify ONE man-made chemical that is responsible for the process depicted.",
+     "points": 1,
+     "topic": "d",
+     "answerSource": "key",
+     "explanation": "Chlorofluorocarbons (CFCs), along with halons and other chlorine/bromine compounds, release chlorine and bromine in the stratosphere that destroy ozone catalytically.",
+     "context": "Image 2 was taken by Aura. The measured variable is atmospheric, and the landmass in the center is Antarctica.",
+     "figures": [
+      {
+       "src": 2,
+       "page": 1,
+       "imgs": [
+        "p1i2"
+       ]
+      }
+     ],
+     "accept": [
+      "CFCs",
+      "chlorofluorocarbons",
+      "CFC",
+      "chlorofluorocarbon",
+      "freon",
+      "halons",
+      "carbon tetrachloride",
+      "methyl bromide",
+      "HCFCs",
+      "methyl chloroform"
+     ]
+    },
+    {
+     "id": "s2q3a",
+     "num": "3a",
+     "type": "short",
+     "prompt": "Given that MODIS used Bands 1 and 2 (red and NIR) to create the images, what might MODIS be measuring?",
+     "points": 2,
+     "topic": "c",
+     "answerSource": "key",
+     "explanation": "Red (B1) and near-infrared (B2) are the two bands of the NDVI: healthy vegetation absorbs red light for photosynthesis and strongly reflects NIR, so the pair measures vegetation.",
+     "context": "Image 3 shows images of Peru from 2009 and 2025 taken by MODIS aboard Terra, along with a table of MODIS bands (B1 Red 620-670 nm, B2 NIR 841-876 nm, B3 Blue, B4 Green, B5 NIR 1230-1250 nm, B6 and B7 SWIR).",
+     "figures": [
+      {
+       "src": 2,
+       "page": 2,
+       "box": [
+        0.11,
+        0.105,
+        0.62,
+        0.49
+       ]
+      }
+     ],
+     "accept": [
+      "vegetation",
+      "vegetation health",
+      "NDVI",
+      "vegetation index",
+      "vegetation cover",
+      "greenness",
+      "plant health",
+      "Normalized Difference Vegetation Index"
+     ]
+    },
+    {
+     "id": "s2q3b",
+     "num": "3b",
+     "type": "free",
+     "prompt": "In the context of your answer to part A, describe a change in Peru that happened between 2009 and 2025.",
+     "points": 1,
+     "topic": "c",
+     "answerSource": "key",
+     "explanation": "Darker, more extensive green in the 2025 image indicates denser vegetation than in 2009.",
+     "context": "Image 3 shows images of Peru from 2009 and 2025 taken by MODIS aboard Terra, along with a table of MODIS bands (B1 Red 620-670 nm, B2 NIR 841-876 nm, B3 Blue, B4 Green, B5 NIR 1230-1250 nm, B6 and B7 SWIR).",
+     "figures": [
+      {
+       "src": 2,
+       "page": 2,
+       "box": [
+        0.11,
+        0.105,
+        0.62,
+        0.49
+       ]
+      }
+     ],
+     "rubric": [
+      {
+       "text": "Vegetation (greenness) increased between 2009 and 2025",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "According to the key, the amount of vegetation increased: the 2025 image shows larger areas of darker, denser green."
+    },
+    {
+     "id": "s2q3c",
+     "num": "3c",
+     "type": "free",
+     "prompt": "Why is it important to keep track of information such as the metric in part A?",
+     "points": 1,
+     "topic": "c",
+     "answerSource": "key",
+     "explanation": "Vegetation indices are a key global record of ecosystem health and of the land carbon sink.",
+     "context": "Image 3 shows images of Peru from 2009 and 2025 taken by MODIS aboard Terra, along with a table of MODIS bands (B1 Red 620-670 nm, B2 NIR 841-876 nm, B3 Blue, B4 Green, B5 NIR 1230-1250 nm, B6 and B7 SWIR).",
+     "figures": [
+      {
+       "src": 2,
+       "page": 2,
+       "box": [
+        0.11,
+        0.105,
+        0.62,
+        0.49
+       ]
+      }
+     ],
+     "rubric": [
+      {
+       "text": "e.g. to monitor deforestation, habitat loss, ecosystem/crop health or carbon uptake",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Tracking vegetation lets us monitor deforestation and habitat loss, ecosystem and crop health, drought stress and how much carbon the land is absorbing."
+    },
+    {
+     "id": "s2q3d",
+     "num": "3d",
+     "type": "free",
+     "prompt": "Identify ONE effect the change in part B had on greenhouse gases.",
+     "points": 1,
+     "topic": "d",
+     "answerSource": "key",
+     "explanation": "Plants store carbon taken from atmospheric CO₂, so increased vegetation is a carbon sink.",
+     "context": "Image 3 shows images of Peru from 2009 and 2025 taken by MODIS aboard Terra, along with a table of MODIS bands (B1 Red 620-670 nm, B2 NIR 841-876 nm, B3 Blue, B4 Green, B5 NIR 1230-1250 nm, B6 and B7 SWIR).",
+     "figures": [
+      {
+       "src": 2,
+       "page": 2,
+       "box": [
+        0.11,
+        0.105,
+        0.62,
+        0.49
+       ]
+      }
+     ],
+     "rubric": [
+      {
+       "text": "More vegetation removes more CO₂ through photosynthesis, so greenhouse gas concentrations decrease (vegetation acts as a carbon sink)",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "More vegetation means more photosynthesis, which takes CO₂ out of the atmosphere; the region acts as a larger carbon sink and lowers greenhouse gas levels."
+    },
+    {
+     "id": "s2q4a",
+     "num": "4a",
+     "type": "free",
+     "prompt": "Given that this image was taken in the East China Sea, what do you think is being measured? What meteorological event is occurring?",
+     "points": 2,
+     "topic": "c",
+     "answerSource": "key",
+     "explanation": "Concentric isobars around a deep low (938-968 hPa) with an eyewall of high winds are the signature of a tropical cyclone.",
+     "context": "Image 4 shows WRF model output generated from data collected by CrIS (Cross-track Infrared Sounder), in the East China Sea region, at four times: (a) 1200 UTC Aug 30, MSLP 967 hPa; (b) 0000 UTC Aug 31, 968 hPa; (c) 0600 UTC Sept 1, 956 hPa; (d) 0600 UTC Sept 1, 938 hPa (WRF 6-h forecast). The color scale is in m/s.",
+     "figures": [
+      {
+       "src": 2,
+       "page": 2,
+       "imgs": [
+        "p2i4"
+       ]
+      }
+     ],
+     "rubric": [
+      {
+       "text": "Wind speed (the scale is in m/s)",
+       "pts": 1
+      },
+      {
+       "text": "A typhoon (tropical cyclone/hurricane)",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "The color scale is in m/s, so it shows wind speed, and the closed low-pressure contours with a ring of strongest winds around a calm eye show a typhoon (a tropical cyclone, called a hurricane in the Atlantic)."
+    },
+    {
+     "id": "s2q4b",
+     "num": "4b",
+     "type": "free",
+     "prompt": "Consider the timestamps. As time progresses, what happens to the event you identified in part A?",
+     "points": 2,
+     "topic": "c",
+     "answerSource": "key",
+     "explanation": "Falling central pressure and a widening area of high wind speeds mean the storm is intensifying.",
+     "context": "Image 4 shows WRF model output generated from data collected by CrIS (Cross-track Infrared Sounder), in the East China Sea region, at four times: (a) 1200 UTC Aug 30, MSLP 967 hPa; (b) 0000 UTC Aug 31, 968 hPa; (c) 0600 UTC Sept 1, 956 hPa; (d) 0600 UTC Sept 1, 938 hPa (WRF 6-h forecast). The color scale is in m/s.",
+     "figures": [
+      {
+       "src": 2,
+       "page": 2,
+       "imgs": [
+        "p2i4"
+       ]
+      }
+     ],
+     "rubric": [
+      {
+       "text": "The typhoon intensifies: central pressure drops (967 to 938 hPa)",
+       "pts": 1
+      },
+      {
+       "text": "and its strong winds grow larger/stronger",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "The typhoon gets larger and more powerful: the minimum sea level pressure falls from 967-968 hPa to 938 hPa and the area of strong winds expands."
+    },
+    {
+     "id": "s2q5a",
+     "num": "5a",
+     "type": "free",
+     "prompt": "Explain why Greenland is so different from the rest of the map.",
+     "points": 2,
+     "topic": "e",
+     "answerSource": "key",
+     "explanation": "Fresh snow and ice have the highest albedo of any natural surface.",
+     "context": "Image 5: Suomi NPP VIIRS Global Land Surface Albedo, July 1-31, 2015 (scale 0.00 to 1.00).",
+     "figures": [
+      {
+       "src": 2,
+       "page": 3,
+       "imgs": [
+        "p3i1"
+       ]
+      }
+     ],
+     "rubric": [
+      {
+       "text": "Greenland is covered by an ice sheet/snow",
+       "pts": 1
+      },
+      {
+       "text": "snow and ice have a very high albedo (reflect most sunlight)",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Greenland is almost entirely covered by its ice sheet. Snow and ice reflect most incoming sunlight, so its albedo (0.7-0.9) is far higher than other land surfaces in July."
+    },
+    {
+     "id": "s2q5b",
+     "num": "5b",
+     "type": "free",
+     "prompt": "What do warmer colors (red, orange, etc.) mean?",
+     "points": 2,
+     "topic": "c",
+     "answerSource": "key",
+     "explanation": "The color bar runs from 0 (blue, absorbs nearly everything) to 1 (red, reflects everything).",
+     "context": "Image 5: Suomi NPP VIIRS Global Land Surface Albedo, July 1-31, 2015 (scale 0.00 to 1.00).",
+     "figures": [
+      {
+       "src": 2,
+       "page": 3,
+       "imgs": [
+        "p3i1"
+       ]
+      }
+     ],
+     "rubric": [
+      {
+       "text": "Higher albedo",
+       "pts": 1
+      },
+      {
+       "text": "= the surface reflects more of the incoming solar radiation",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Warmer colors mean a higher albedo: the surface reflects a larger fraction of incoming sunlight."
+    },
+    {
+     "id": "s2q5c",
+     "num": "5c",
+     "type": "free",
+     "prompt": "Hypothesize why Northern Africa is more yellow than the rest of the continent.",
+     "points": 2,
+     "topic": "e",
+     "answerSource": "key",
+     "explanation": "Deserts have moderate-high albedo; dense vegetation is dark and absorbs most sunlight.",
+     "context": "Image 5: Suomi NPP VIIRS Global Land Surface Albedo, July 1-31, 2015 (scale 0.00 to 1.00).",
+     "figures": [
+      {
+       "src": 2,
+       "page": 3,
+       "imgs": [
+        "p3i1"
+       ]
+      }
+     ],
+     "rubric": [
+      {
+       "text": "Northern Africa is the Sahara Desert: dry, bright sand with little vegetation",
+       "pts": 1
+      },
+      {
+       "text": "Dry sand has a higher albedo than vegetated land/soil",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Northern Africa is the Sahara: bright, dry sand with almost no vegetation. Dry sand reflects much more sunlight (albedo ~0.3-0.4) than forests or grasslands, so it shows as yellow."
+    },
+    {
+     "id": "s2q5d",
+     "num": "5d",
+     "type": "free",
+     "prompt": "Notice the dark-blue splotches throughout the image (like the one above Iran). Propose an explanation for these differences from the rest of the image.",
+     "points": 2,
+     "topic": "e",
+     "answerSource": "key",
+     "explanation": "Water is one of the darkest natural surfaces (albedo below ~0.1 at high sun).",
+     "context": "Image 5: Suomi NPP VIIRS Global Land Surface Albedo, July 1-31, 2015 (scale 0.00 to 1.00).",
+     "figures": [
+      {
+       "src": 2,
+       "page": 3,
+       "imgs": [
+        "p3i1"
+       ]
+      }
+     ],
+     "rubric": [
+      {
+       "text": "They are bodies of water (lakes/inland seas such as the Caspian Sea)",
+       "pts": 1
+      },
+      {
+       "text": "Water absorbs most sunlight (especially infrared), so its albedo is very low",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "They are lakes and inland seas, such as the Caspian Sea above Iran. Water absorbs most incoming radiation, especially infrared, so its albedo is very low and it shows as dark blue."
+    },
+    {
+     "id": "s2q5e",
+     "num": "5e",
+     "type": "free",
+     "prompt": "Why is it important to take measurements like those in the image (what does it say about the climate)?",
+     "points": 1,
+     "topic": "e",
+     "answerSource": "key",
+     "explanation": "Surface albedo is a key term in Earth's energy budget and in the ice-albedo feedback.",
+     "context": "Image 5: Suomi NPP VIIRS Global Land Surface Albedo, July 1-31, 2015 (scale 0.00 to 1.00).",
+     "figures": [
+      {
+       "src": 2,
+       "page": 3,
+       "imgs": [
+        "p3i1"
+       ]
+      }
+     ],
+     "rubric": [
+      {
+       "text": "Albedo controls how much solar radiation is reflected vs. absorbed; tracking it shows net warming or cooling effects (higher albedo = cooling, lower = warming, e.g. ice loss)",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Albedo sets how much solar energy the surface reflects instead of absorbing. Higher albedo means more reflection and a cooling effect; lower albedo (e.g. melting ice, darkening surfaces) means more absorption and warming, so monitoring it helps track Earth's energy balance and feedbacks."
+    }
+   ]
+  },
+  {
+   "title": "Section 3: Climate Processes",
+   "questions": [
+    {
+     "id": "s3q1a",
+     "num": "1a",
+     "type": "mc",
+     "prompt": "Nitrogen",
+     "points": 0.5,
+     "topic": "d",
+     "answerSource": "key",
+     "explanation": "Nitrogen (N₂) makes up about 78% of dry air.",
+     "context": "Match the following gases with their corresponding atmospheric concentrations (0.5 point each).",
+     "choices": [
+      "78%",
+      "21%",
+      "1%",
+      "420 ppm",
+      "1.93 ppm",
+      "5.2 ppm"
+     ],
+     "answer": 0
+    },
+    {
+     "id": "s3q1b",
+     "num": "1b",
+     "type": "mc",
+     "prompt": "Argon",
+     "points": 0.5,
+     "topic": "d",
+     "answerSource": "key",
+     "explanation": "Argon is about 0.93% (~1%) of dry air.",
+     "context": "Match the following gases with their corresponding atmospheric concentrations (0.5 point each).",
+     "choices": [
+      "78%",
+      "21%",
+      "1%",
+      "420 ppm",
+      "1.93 ppm",
+      "5.2 ppm"
+     ],
+     "answer": 2
+    },
+    {
+     "id": "s3q1c",
+     "num": "1c",
+     "type": "mc",
+     "prompt": "Carbon dioxide",
+     "points": 0.5,
+     "topic": "d",
+     "answerSource": "key",
+     "explanation": "CO₂ is now about 420 ppm (2024-25).",
+     "context": "Match the following gases with their corresponding atmospheric concentrations (0.5 point each).",
+     "choices": [
+      "78%",
+      "21%",
+      "1%",
+      "420 ppm",
+      "1.93 ppm",
+      "5.2 ppm"
+     ],
+     "answer": 3
+    },
+    {
+     "id": "s3q1d",
+     "num": "1d",
+     "type": "mc",
+     "prompt": "Oxygen",
+     "points": 0.5,
+     "topic": "d",
+     "answerSource": "key",
+     "explanation": "Oxygen (O₂) is about 21% of dry air.",
+     "context": "Match the following gases with their corresponding atmospheric concentrations (0.5 point each).",
+     "choices": [
+      "78%",
+      "21%",
+      "1%",
+      "420 ppm",
+      "1.93 ppm",
+      "5.2 ppm"
+     ],
+     "answer": 1
+    },
+    {
+     "id": "s3q1e",
+     "num": "1e",
+     "type": "mc",
+     "prompt": "Methane",
+     "points": 0.5,
+     "topic": "d",
+     "answerSource": "key",
+     "explanation": "Methane is about 1.9 ppm (1,930 ppb).",
+     "context": "Match the following gases with their corresponding atmospheric concentrations (0.5 point each).",
+     "choices": [
+      "78%",
+      "21%",
+      "1%",
+      "420 ppm",
+      "1.93 ppm",
+      "5.2 ppm"
+     ],
+     "answer": 4
+    },
+    {
+     "id": "s3q1f",
+     "num": "1f",
+     "type": "mc",
+     "prompt": "Helium",
+     "points": 0.5,
+     "topic": "d",
+     "answerSource": "key",
+     "explanation": "Helium is about 5.2 ppm.",
+     "context": "Match the following gases with their corresponding atmospheric concentrations (0.5 point each).",
+     "choices": [
+      "78%",
+      "21%",
+      "1%",
+      "420 ppm",
+      "1.93 ppm",
+      "5.2 ppm"
+     ],
+     "answer": 5
+    },
+    {
+     "id": "s3q2",
+     "num": "2",
+     "type": "free",
+     "prompt": "Explain why CO₂ has greater fluctuations in Hawaii compared to the South Pole throughout the year despite having similar trends consistent with climate change.",
+     "points": 2,
+     "topic": "d",
+     "answerSource": "key",
+     "explanation": "The seasonal 'sawtooth' in CO₂ records comes from Northern Hemisphere land vegetation.",
+     "rubric": [
+      {
+       "text": "Hawaii (Mauna Loa) is in the Northern Hemisphere, which has much more land and vegetation; seasonal photosynthesis (summer drawdown) and respiration/decay (winter release) drive large swings",
+       "pts": 1
+      },
+      {
+       "text": "The South Pole/Southern Hemisphere has little land and vegetation (mostly ocean), so the seasonal cycle is small",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Mauna Loa samples Northern Hemisphere air, where there is far more land and vegetation. Plants draw CO₂ down in the growing season and release it through respiration and decay in winter, producing a large seasonal cycle. The South Pole sits in a hemisphere that is mostly ocean with little vegetation, so its seasonal swing is small, though the long-term rise is the same."
+    },
+    {
+     "id": "s3q3",
+     "num": "3",
+     "type": "mc",
+     "prompt": "El Niño events are characterized by:",
+     "points": 1,
+     "topic": "d",
+     "answerSource": "key",
+     "explanation": "During El Niño the trade winds weaken, warm water sloshes east, and upwelling off South America is suppressed, warming the eastern Pacific. The other choices describe La Niña.",
+     "choices": [
+      "Weakened trade winds and warmer Eastern Pacific waters",
+      "Strengthened trade winds in the Pacific",
+      "Cooler sea surface temperatures in the eastern Pacific",
+      "Increased upwelling along the South American coast"
+     ],
+     "answer": 0
+    },
+    {
+     "id": "s3q4",
+     "num": "4",
+     "type": "mc",
+     "prompt": "Which greenhouse gas contributes most to the natural greenhouse effect despite having a relatively short atmospheric residence time?",
+     "points": 1,
+     "topic": "d",
+     "answerSource": "key",
+     "explanation": "Water vapor causes about half of the natural greenhouse effect, yet a water molecule stays in the atmosphere only about 9 days on average.",
+     "choices": [
+      "Carbon dioxide",
+      "Water vapor",
+      "Methane",
+      "Nitrous oxide"
+     ],
+     "answer": 1
+    },
+    {
+     "id": "s3q5",
+     "num": "5",
+     "type": "mc",
+     "prompt": "Which anthropogenic activity has the largest direct impact on the nitrogen cycle?",
+     "points": 1,
+     "topic": "d",
+     "answerSource": "key",
+     "explanation": "The Haber-Bosch process for synthetic fertilizer fixes more reactive nitrogen than any other human activity, roughly doubling the natural rate of nitrogen fixation.",
+     "choices": [
+      "Fossil fuel combustion",
+      "Deforestation",
+      "Cement manufacturing",
+      "Synthetic fertilizer production"
+     ],
+     "answer": 3
+    },
+    {
+     "id": "s3q6",
+     "num": "6",
+     "type": "mc",
+     "prompt": "Which factor primarily controls the latitudinal distribution of major biomes?",
+     "points": 1,
+     "topic": "d",
+     "answerSource": "key",
+     "explanation": "Biomes are set mainly by climate: temperature and precipitation (as in a Whittaker diagram), both of which vary strongly with latitude.",
+     "choices": [
+      "Soil nutrient availability",
+      "Temperature and precipitation patterns",
+      "Atmospheric carbon dioxide concentration",
+      "Ocean salinity"
+     ],
+     "answer": 1
+    },
+    {
+     "id": "s3q7",
+     "num": "7",
+     "type": "mc",
+     "prompt": "Which factor most directly explains regional variation in aerosol effects?",
+     "points": 1,
+     "topic": "d",
+     "answerSource": "key",
+     "explanation": "Whether an aerosol cools or warms depends on what it is made of (reflective sulfate vs. absorbing black carbon) and on the brightness of the surface beneath it.",
+     "choices": [
+      "Global CO₂ concentration",
+      "Ocean salinity",
+      "Seasonal solar activity",
+      "Aerosol chemical composition and surface albedo"
+     ],
+     "answer": 3
+    },
+    {
+     "id": "s3q8",
+     "num": "8",
+     "type": "free",
+     "prompt": "Explain why atmospheric carbon dioxide exhibits a more uniform global distribution than methane.",
+     "points": 2,
+     "topic": "d",
+     "answerSource": "key",
+     "explanation": "Gases with lifetimes much longer than atmospheric mixing times become well mixed.",
+     "rubric": [
+      {
+       "text": "CO₂ has a long atmospheric lifetime (centuries)",
+       "pts": 1
+      },
+      {
+       "text": "so it is thoroughly mixed around the globe, while methane's shorter lifetime (~10 years) keeps it closer to its sources",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "CO₂ stays in the atmosphere for centuries, far longer than the year or two it takes air to mix between hemispheres, so it is evenly mixed. Methane is removed (by OH) in about a decade, so its concentration varies more with distance from sources such as wetlands and fossil fuel operations."
+    },
+    {
+     "id": "s3q9",
+     "num": "9",
+     "type": "free",
+     "prompt": "Explain how large-scale wildfires affect atmospheric composition and climate. Include both short-term and long-term impacts in your response.",
+     "points": 2,
+     "topic": "d",
+     "answerSource": "key",
+     "explanation": "Fires have a quick aerosol effect and a lasting greenhouse-gas and carbon-sink effect.",
+     "rubric": [
+      {
+       "text": "Short term: smoke aerosols (and soot) reflect/absorb sunlight, can cool the surface, alter clouds and degrade air quality",
+       "pts": 1
+      },
+      {
+       "text": "Long term: released CO₂ (and methane) adds to greenhouse gases and loss of vegetation reduces carbon uptake, amplifying warming (positive feedback)",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Wildfires release CO₂, methane, carbon monoxide, aerosols and trace gases. In the short term, smoke aerosols reflect sunlight and change cloud formation, cooling the surface locally, and degrade air quality. In the long term the greenhouse gases enhance the greenhouse effect, and the loss of forest reduces carbon uptake, a positive feedback that further amplifies warming."
+    },
+    {
+     "id": "s3q10",
+     "num": "10",
+     "type": "free",
+     "prompt": "Explain why atmospheric carbon dioxide growth rates often increase during strong El Niño events, even when human emissions remain constant.",
+     "points": 2,
+     "topic": "d",
+     "answerSource": "key",
+     "explanation": "El Niño mainly weakens the tropical land carbon sink, giving the record CO₂ growth rates seen in 1998, 2016 and 2023-24.",
+     "rubric": [
+      {
+       "text": "Warmer Pacific surface waters take up less CO₂ (and/or reduced upwelling changes ocean outgassing)",
+       "pts": 1
+      },
+      {
+       "text": "Drought in the tropics suppresses photosynthesis and increases wildfires, releasing more CO₂ from land",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "During El Niño, warmer surface waters absorb less CO₂, and drought and heat over tropical land (e.g. Indonesia, the Amazon) reduce photosynthesis and increase fires and respiration. The land and ocean sinks weaken, so CO₂ rises faster even if emissions don't change."
+    },
+    {
+     "id": "s3q11a",
+     "num": "11a",
+     "type": "numeric",
+     "prompt": "Calculate the carbon dioxide-equivalent emissions for methane (in tonnes CO₂e).",
+     "points": 2,
+     "topic": "d",
+     "answerSource": "key",
+     "explanation": "CO₂e = mass × GWP = 20,000 t × 28 = 560,000 tonnes CO₂e.",
+     "context": "The following greenhouse gases are emitted in a region each year: 1,000,000 tonnes of carbon dioxide; 20,000 tonnes of methane (GWP over 100 years = 28); 2,000 tonnes of nitrous oxide (GWP over 100 years = 265).",
+     "value": 560000,
+     "tol": 1000,
+     "unit": "tonnes CO₂e"
+    },
+    {
+     "id": "s3q11b",
+     "num": "11b",
+     "type": "numeric",
+     "prompt": "Calculate the carbon dioxide-equivalent emissions for nitrous oxide (in tonnes CO₂e).",
+     "points": 2,
+     "topic": "d",
+     "answerSource": "key",
+     "explanation": "CO₂e = mass × GWP = 2,000 t × 265 = 530,000 tonnes CO₂e.",
+     "context": "The following greenhouse gases are emitted in a region each year: 1,000,000 tonnes of carbon dioxide; 20,000 tonnes of methane (GWP over 100 years = 28); 2,000 tonnes of nitrous oxide (GWP over 100 years = 265).",
+     "value": 530000,
+     "tol": 1000,
+     "unit": "tonnes CO₂e"
+    }
+   ]
+  },
+  {
+   "title": "Section 4: Energy Balance Modeling and Climate Change",
+   "questions": [
+    {
+     "id": "s4q1",
+     "num": "1",
+     "type": "free",
+     "prompt": "What is the difference between elastic and inelastic scattering?",
+     "points": 2,
+     "topic": "a",
+     "answerSource": "key",
+     "explanation": "Elastic vs. inelastic is about whether photon energy (wavelength) is conserved.",
+     "rubric": [
+      {
+       "text": "Elastic: no energy is transferred, so the scattered light keeps its wavelength (e.g. Rayleigh, Mie)",
+       "pts": 1
+      },
+      {
+       "text": "Inelastic: energy is exchanged with the particle, so the wavelength changes (e.g. Raman, Compton)",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "In elastic scattering the photon keeps its energy, so the wavelength is unchanged (Rayleigh, Mie). In inelastic scattering energy is transferred between the photon and the particle, so the scattered wavelength changes (Raman, Compton)."
+    },
+    {
+     "id": "s4q2",
+     "num": "2",
+     "type": "mc",
+     "prompt": "Which type of scattering happens when the particle size is less than a tenth of the wavelength of the incoming light?",
+     "points": 1,
+     "topic": "a",
+     "answerSource": "key",
+     "explanation": "Rayleigh scattering applies to particles much smaller than the wavelength (gas molecules), and is strongly wavelength dependent (1/λ⁴).",
+     "choices": [
+      "Compton Scattering",
+      "Mie Scattering",
+      "Non-selective Scattering",
+      "Raman Scattering",
+      "Rayleigh Scattering"
+     ],
+     "answer": 4
+    },
+    {
+     "id": "s4q3",
+     "num": "3",
+     "type": "mc",
+     "prompt": "Which type of scattering happens when the particle size is around the wavelength of the incoming light?",
+     "points": 1,
+     "topic": "a",
+     "answerSource": "key",
+     "explanation": "Mie scattering occurs when particles (dust, smoke, droplets) are about the same size as the wavelength.",
+     "choices": [
+      "Compton Scattering",
+      "Mie Scattering",
+      "Non-selective Scattering",
+      "Raman Scattering",
+      "Rayleigh Scattering"
+     ],
+     "answer": 1
+    },
+    {
+     "id": "s4q4a",
+     "num": "4a",
+     "type": "numeric",
+     "prompt": "What is the intensity of the light the Earth absorbs, in W/m², on the illuminated side? (Round to the nearest tenth.)",
+     "points": 2,
+     "topic": "e",
+     "answerSource": "key",
+     "explanation": "Absorbed = S(1 − α) = 1361 × (1 − 0.30) = 952.7 W/m².",
+     "context": "The average intensity of the sunlight hitting the Earth is 1361 W/m² on the illuminated side; assume the albedo of the Earth is 0.30.",
+     "value": 952.7,
+     "tol": 0.5,
+     "unit": "W/m²"
+    },
+    {
+     "id": "s4q4b",
+     "num": "4b",
+     "type": "numeric",
+     "prompt": "What is the intensity of the light the Earth emits if its temperature is 300 K, in W/m², assuming it is a perfect blackbody? (Round to the nearest tenth.)",
+     "points": 2,
+     "topic": "e",
+     "answerSource": "key",
+     "explanation": "M = σT⁴ = 5.67×10⁻⁸ × 300⁴ = 5.67×10⁻⁸ × 8.1×10⁹ = 459.3 W/m².",
+     "context": "The average intensity of the sunlight hitting the Earth is 1361 W/m² on the illuminated side; assume the albedo of the Earth is 0.30.",
+     "value": 459.3,
+     "tol": 0.5,
+     "unit": "W/m²"
+    },
+    {
+     "id": "s4q4c",
+     "num": "4c",
+     "type": "numeric",
+     "prompt": "Using your previous answers, what is the radiative forcing (net energy imbalance) considering only the illuminated side of the Earth? (Round to the nearest whole number.)",
+     "points": 2,
+     "topic": "e",
+     "answerSource": "key",
+     "explanation": "Net = absorbed − emitted = 952.7 − 459.3 = 493.4 ≈ 493 W/m².",
+     "context": "The average intensity of the sunlight hitting the Earth is 1361 W/m² on the illuminated side; assume the albedo of the Earth is 0.30.",
+     "value": 493,
+     "tol": 1,
+     "unit": "W/m²"
+    },
+    {
+     "id": "s4q4d",
+     "num": "4d",
+     "type": "mc",
+     "prompt": "Is this positive or negative radiative forcing?",
+     "points": 1,
+     "topic": "e",
+     "answerSource": "key",
+     "explanation": "Absorbed energy exceeds emitted energy, so the net flux into the system is positive (a warming imbalance).",
+     "context": "The average intensity of the sunlight hitting the Earth is 1361 W/m² on the illuminated side; assume the albedo of the Earth is 0.30.",
+     "choices": [
+      "Positive",
+      "Negative"
+     ],
+     "answer": 0
+    },
+    {
+     "id": "s4q5",
+     "num": "5",
+     "type": "numeric",
+     "prompt": "If the Earth absorbs 800 W/m² averaged over its entire surface due to sunlight, what is its equilibrium temperature in Kelvin, assuming it is a perfect blackbody? (Round to the nearest whole number.)",
+     "points": 2,
+     "topic": "e",
+     "answerSource": "key",
+     "explanation": "At equilibrium σT⁴ = 800 W/m², so T = (800 / 5.67×10⁻⁸)^(1/4) = (1.41×10¹⁰)^(1/4) ≈ 345 K.",
+     "value": 345,
+     "tol": 1,
+     "unit": "K"
+    },
+    {
+     "id": "s4q6a",
+     "num": "6a",
+     "type": "mc",
+     "prompt": "What kind of cooling rate is this?",
+     "points": 1,
+     "topic": "e",
+     "answerSource": "key",
+     "explanation": "T = T₀e^(−kt) is exponential decay: the temperature drops by the same fraction each year.",
+     "context": "A planet is cooling down and its temperature is given by T(t) = T₀e^(−kt), where T₀ is the initial temperature, t is the time in years, and k is a constant.",
+     "choices": [
+      "Linear",
+      "Piecewise-Linear",
+      "Exponential",
+      "Quadratic",
+      "Logarithmic"
+     ],
+     "answer": 2
+    },
+    {
+     "id": "s4q6b",
+     "num": "6b",
+     "type": "numeric",
+     "prompt": "If k for this planet is 0.1 yr⁻¹, how long does it take for the temperature to be one-fifth of what it was originally, in years? (Round to the nearest tenth.)",
+     "points": 2,
+     "topic": "e",
+     "answerSource": "key",
+     "explanation": "1/5 = e^(−0.1t), so t = ln(5)/0.1 = 1.609/0.1 = 16.1 years.",
+     "context": "A planet is cooling down and its temperature is given by T(t) = T₀e^(−kt), where T₀ is the initial temperature, t is the time in years, and k is a constant.",
+     "value": 16.1,
+     "tol": 0.1,
+     "unit": "years"
+    },
+    {
+     "id": "s4q7",
+     "num": "7",
+     "type": "mc",
+     "prompt": "Which of the following represents a positive radiative forcing?",
+     "points": 1,
+     "topic": "e",
+     "answerSource": "key",
+     "explanation": "More CO₂ traps more outgoing longwave radiation, a positive (warming) forcing. Higher albedo, sulfate aerosols and low clouds all reflect sunlight and cool.",
+     "choices": [
+      "Increase in Earth's surface albedo",
+      "Large volcanic eruption producing sulfate aerosols",
+      "Increase in atmospheric CO₂ concentration",
+      "Increase in low-level cloud cover"
+     ],
+     "answer": 2
+    },
+    {
+     "id": "s4q8",
+     "num": "8",
+     "type": "mc",
+     "prompt": "Which surface has the highest albedo?",
+     "points": 1,
+     "topic": "e",
+     "answerSource": "key",
+     "explanation": "Ice and snow reflect most sunlight (albedo ~0.5-0.9), more than desert (~0.3-0.4), forest (~0.1-0.2) or ocean (~0.06).",
+     "choices": [
+      "Ocean",
+      "Ice-covered surface",
+      "Desert",
+      "Forest"
+     ],
+     "answer": 1
+    },
+    {
+     "id": "s4q9",
+     "num": "9",
+     "type": "mc",
+     "prompt": "If Earth's albedo increases, the equilibrium temperature of the planet will:",
+     "points": 1,
+     "topic": "e",
+     "answerSource": "key",
+     "explanation": "A higher albedo reflects more sunlight, so less energy is absorbed and the equilibrium temperature T = [S(1−α)/4σ]^(1/4) decreases.",
+     "choices": [
+      "Increase",
+      "Remain the same",
+      "Become unstable",
+      "Decrease"
+     ],
+     "answer": 3
+    },
+    {
+     "id": "s4q10",
+     "num": "10",
+     "type": "mc",
+     "prompt": "Which model best describes a constant rate of warming over time?",
+     "points": 1,
+     "topic": "e",
+     "answerSource": "key",
+     "explanation": "A constant rate means temperature changes by the same amount each unit of time: a straight line (linear).",
+     "choices": [
+      "Exponential",
+      "Sinusoidal",
+      "Linear",
+      "Logarithmic"
+     ],
+     "answer": 2
+    }
+   ]
+  }
+ ]
+}

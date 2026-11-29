@@ -1,0 +1,2012 @@
+{
+ "id": "ucr26",
+ "title": "UCR Highlander Invitational 2026",
+ "tournament": "UCR Highlander Invitational",
+ "year": 2026,
+ "officialKey": true,
+ "notes": "Answers are from the official key (January 24, 2026); images are on the separate image sheet. The per-question points add to 200, while the cover says 237. For 49 both 255.5 K (from unrounded T₁ = 254.6 K) and 255.9 K (from T₁ = 255 K) are accepted.",
+ "division": "C",
+ "timeLimit": 50,
+ "skipped": [],
+ "sections": [
+  {
+   "title": "Multiple Choice",
+   "context": "Each multiple-choice question is worth 2 points.",
+   "questions": [
+    {
+     "id": "q1",
+     "num": "1",
+     "type": "mc",
+     "prompt": "In GOES thermal IR (e.g., ~10-12 µm), colder brightness temperatures usually indicate:",
+     "points": 2,
+     "topic": "c",
+     "answerSource": "key",
+     "explanation": "Temperature drops with height in the troposphere, so very cold IR brightness temperatures come from high cloud tops, the signature of deep convection.",
+     "choices": [
+      "Warmer ocean surface",
+      "Higher cloud tops / deeper convection",
+      "Less cloud cover",
+      "Higher surface albedo"
+     ],
+     "answer": 1
+    },
+    {
+     "id": "q2",
+     "num": "2",
+     "type": "mc",
+     "prompt": "A key limitation of visible satellite imagery for monitoring extreme weather is:",
+     "points": 2,
+     "topic": "a",
+     "answerSource": "key",
+     "explanation": "Visible imagery records reflected sunlight, so it is useless at night; IR imagery works around the clock.",
+     "choices": [
+      "It cannot see temperature",
+      "It cannot see the ocean",
+      "It requires sunlight (daytime only)",
+      "It cannot detect clouds"
+     ],
+     "answer": 2
+    },
+    {
+     "id": "q3",
+     "num": "3",
+     "type": "mc",
+     "prompt": "Which pairing is most accurate?",
+     "points": 2,
+     "topic": "a",
+     "answerSource": "key",
+     "explanation": "CloudSat's 94 GHz cloud radar senses larger cloud and precipitation particles; CALIPSO's lidar (CALIOP) is sensitive to thin cirrus and aerosols. Both are active.",
+     "choices": [
+      "CloudSat best detects thin cirrus; CALIPSO best detects heavy rain",
+      "CloudSat best detects precipitation-sized particles; CALIPSO best detects thin clouds/aerosols",
+      "Both are passive sensors measuring reflected sunlight",
+      "CALIPSO best measures sea level; CloudSat best measures winds"
+     ],
+     "answer": 1
+    },
+    {
+     "id": "q4",
+     "num": "4",
+     "type": "mc",
+     "prompt": "A strong lidar return at ~8-12 km with weak return below could most plausibly indicate:",
+     "points": 2,
+     "topic": "c",
+     "answerSource": "key",
+     "explanation": "Backscatter at 8-12 km altitude comes from a high layer such as cirrus (or a lofted aerosol layer); the weaker return below means the layer attenuated the beam or the air below is clean.",
+     "choices": [
+      "A high, optically thin aerosol or cirrus layer",
+      "Ocean surface waves",
+      "Groundwater depletion",
+      "Strong greenhouse gas absorption"
+     ],
+     "answer": 0
+    },
+    {
+     "id": "q5",
+     "num": "5",
+     "type": "mc",
+     "prompt": "GPM is most directly associated with:",
+     "points": 2,
+     "topic": "a",
+     "answerSource": "key",
+     "explanation": "The Global Precipitation Measurement mission uses a dual-frequency precipitation radar and a microwave imager to map rain and snow.",
+     "choices": [
+      "Sea surface height anomalies",
+      "Precipitation structure and rainfall rates",
+      "CO₂ column mapping",
+      "Gravity field variations"
+     ],
+     "answer": 1
+    },
+    {
+     "id": "q6",
+     "num": "6",
+     "type": "mc",
+     "prompt": "A common reason satellite rainfall products (like IMERG) may differ from rain gauges is:",
+     "points": 2,
+     "topic": "c",
+     "answerSource": "key",
+     "explanation": "Satellites don't catch rain; they estimate it from microwave and IR signals using retrieval algorithms, which adds error compared with a gauge's direct point measurement.",
+     "choices": [
+      "Satellites only measure snowfall",
+      "Satellites infer rainfall indirectly from microwave/IR signals and algorithms",
+      "Gauges measure cloud-top height not rain",
+      "Satellites measure rainfall only over oceans"
+     ],
+     "answer": 1
+    },
+    {
+     "id": "q7",
+     "num": "7",
+     "type": "mc",
+     "prompt": "MODIS \"true color\" images are best described as:",
+     "points": 2,
+     "topic": "c",
+     "answerSource": "key",
+     "explanation": "True color combines the red, green and blue visible bands (MODIS bands 1, 4, 3) so the image looks as the eye would see it.",
+     "choices": [
+      "A single thermal band",
+      "A microwave composite",
+      "A visible-band composite approximating human vision",
+      "A lidar backscatter product"
+     ],
+     "answer": 2
+    },
+    {
+     "id": "q8",
+     "num": "8",
+     "type": "mc",
+     "prompt": "High AOD generally indicates:",
+     "points": 2,
+     "topic": "c",
+     "answerSource": "key",
+     "explanation": "Aerosol optical depth measures how much aerosols extinguish light through the column; a high AOD means hazy, aerosol-laden air.",
+     "choices": [
+      "Low aerosol loading / very clear air",
+      "Thick clouds only",
+      "More aerosols in the atmospheric column (hazy conditions)",
+      "Higher sea surface height"
+     ],
+     "answer": 2
+    },
+    {
+     "id": "q9",
+     "num": "9",
+     "type": "mc",
+     "prompt": "OCO-2 is primarily used to measure:",
+     "points": 2,
+     "topic": "a",
+     "answerSource": "key",
+     "explanation": "The Orbiting Carbon Observatory-2 uses grating spectrometers on CO₂ and O₂ absorption bands in reflected sunlight to retrieve XCO₂.",
+     "choices": [
+      "Surface wind speed",
+      "Column-averaged CO₂ (XCO₂) using spectroscopy",
+      "Sea level rise using radar",
+      "Cloud droplet size using lidar"
+     ],
+     "answer": 1
+    },
+    {
+     "id": "q10",
+     "num": "10",
+     "type": "mc",
+     "prompt": "Aura/OMI is commonly associated with mapping:",
+     "points": 2,
+     "topic": "a",
+     "answerSource": "key",
+     "explanation": "The Ozone Monitoring Instrument is a UV-visible spectrometer that maps ozone, NO₂, SO₂ and other trace gases.",
+     "choices": [
+      "Ocean salinity",
+      "Ozone and NO₂ (trace gases)",
+      "Sea surface height",
+      "Gravity anomalies"
+     ],
+     "answer": 1
+    },
+    {
+     "id": "q11",
+     "num": "11",
+     "type": "mc",
+     "prompt": "PACE's strongest \"headline\" capability among the listed topics is:",
+     "points": 2,
+     "topic": "a",
+     "answerSource": "key",
+     "explanation": "PACE (Plankton, Aerosol, Cloud, ocean Ecosystem) carries the hyperspectral Ocean Color Instrument for phytoplankton and ocean optics.",
+     "choices": [
+      "Ocean color / biological & optical properties (e.g., chlorophyll-related signals)",
+      "Gravity field changes",
+      "Doppler radar winds",
+      "Deep Earth interior structure"
+     ],
+     "answer": 0
+    },
+    {
+     "id": "q12",
+     "num": "12",
+     "type": "mc",
+     "prompt": "Jason-type missions most directly measure:",
+     "points": 2,
+     "topic": "a",
+     "answerSource": "key",
+     "explanation": "Jason-1/2/3 (and Sentinel-6) are radar altimeters that time radar pulses to the ocean surface to get sea surface height.",
+     "choices": [
+      "Sea surface temperature from emitted IR",
+      "Sea surface height using radar altimetry",
+      "Aerosol layers using lidar",
+      "CO₂ absorption in SWIR"
+     ],
+     "answer": 1
+    },
+    {
+     "id": "q13",
+     "num": "13",
+     "type": "mc",
+     "prompt": "GRACE is best described as measuring:",
+     "points": 2,
+     "topic": "a",
+     "answerSource": "key",
+     "explanation": "GRACE tracks tiny changes in the distance between twin satellites caused by variations in gravity, revealing movements of mass (ice, groundwater, ocean water).",
+     "choices": [
+      "Ocean color changes",
+      "Atmospheric gas absorption lines",
+      "Changes in Earth's gravity field related to mass redistribution",
+      "Visible reflectance of clouds"
+     ],
+     "answer": 2
+    },
+    {
+     "id": "q14",
+     "num": "14",
+     "type": "mc",
+     "prompt": "If satellite altimetry shows rising global mean sea level, and GRACE shows increased ocean mass, the difference (altimetry minus GRACE mass component) is mainly:",
+     "points": 2,
+     "topic": "d",
+     "answerSource": "key",
+     "explanation": "Altimetry sees total sea level rise; GRACE sees only the added mass. The remainder is steric rise, from thermal expansion and salinity (density) changes.",
+     "choices": [
+      "Instrument noise only",
+      "Steric sea level change (thermal expansion / density changes)",
+      "Cloud contamination",
+      "Vegetation greenness"
+     ],
+     "answer": 1
+    },
+    {
+     "id": "q15",
+     "num": "15",
+     "type": "mc",
+     "prompt": "ECOSTRESS primarily maps:",
+     "points": 2,
+     "topic": "a",
+     "answerSource": "key",
+     "explanation": "ECOSTRESS on the Space Station is a thermal infrared radiometer that maps land surface temperature at ~70 m to study plant water stress.",
+     "choices": [
+      "Land surface temperature (LST) at high spatial detail",
+      "Sea level rise",
+      "CO₂ columns",
+      "Aerosol optical depth over oceans only"
+     ],
+     "answer": 0
+    },
+    {
+     "id": "q16",
+     "num": "16",
+     "type": "mc",
+     "prompt": "Land surface temperature (LST) can be much higher than 2 m air temperature in cities mainly because:",
+     "points": 2,
+     "topic": "e",
+     "answerSource": "key",
+     "explanation": "Pavement and roofs absorb and store heat and have little evaporative cooling, so their skin temperature can far exceed the air temperature (the surface urban heat island).",
+     "choices": [
+      "LST is measured at night only",
+      "Urban surfaces store heat and have lower evapotranspiration than vegetation",
+      "Air temperature sensors are always wrong",
+      "LST ignores radiation physics"
+     ],
+     "answer": 1
+    },
+    {
+     "id": "q17",
+     "num": "17",
+     "type": "mc",
+     "prompt": "ATMS + CrIS together are most associated with:",
+     "points": 2,
+     "topic": "a",
+     "answerSource": "key",
+     "explanation": "On Suomi NPP and JPSS, the microwave sounder ATMS and the infrared sounder CrIS together retrieve vertical profiles of temperature and humidity.",
+     "choices": [
+      "Ocean chlorophyll mapping",
+      "Atmospheric temperature/moisture profiling and related retrievals",
+      "Gravity field mapping",
+      "Optical imaging of hurricanes at 1 m resolution"
+     ],
+     "answer": 1
+    },
+    {
+     "id": "q18",
+     "num": "18",
+     "type": "mc",
+     "prompt": "CERES is most directly about:",
+     "points": 2,
+     "topic": "e",
+     "answerSource": "key",
+     "explanation": "Clouds and the Earth's Radiant Energy System measures reflected solar and emitted thermal radiation at the top of the atmosphere.",
+     "choices": [
+      "Ocean wave height",
+      "Earth's radiation budget (reflected shortwave, emitted longwave, net fluxes)",
+      "CO₂ and CH₄ columns",
+      "Aerosol vertical profiles by lidar"
+     ],
+     "answer": 1
+    },
+    {
+     "id": "q19",
+     "num": "19",
+     "type": "mc",
+     "prompt": "Which situation is most likely to produce a cooling (negative) shortwave radiative effect at the top of the atmosphere?",
+     "points": 2,
+     "topic": "e",
+     "answerSource": "key",
+     "explanation": "Brighter sea ice replacing dark ocean reflects more sunlight, a negative shortwave effect. Black carbon over clouds warms, greenhouse gases act in the longwave, and fewer clouds reduce reflection.",
+     "choices": [
+      "Dark ocean replaced by brighter sea ice",
+      "Increase in absorbing black carbon above bright clouds (always cooling)",
+      "Increase in greenhouse gases trapping outgoing IR (shortwave cooling)",
+      "Decrease in cloud cover over bright desert"
+     ],
+     "answer": 0
+    },
+    {
+     "id": "q20",
+     "num": "20",
+     "type": "mc",
+     "prompt": "A piecewise-linear temperature record changes slope from 0.02 °C/yr to 0.01 °C/yr at year 20. The best interpretation is:",
+     "points": 2,
+     "topic": "e",
+     "answerSource": "key",
+     "explanation": "The slope is the warming rate; going from 0.02 to 0.01 °C/yr means warming continues but at half the rate.",
+     "choices": [
+      "Warming rate doubled after year 20",
+      "Warming rate halved after year 20",
+      "Temperature became constant after year 20",
+      "The sensor stopped working"
+     ],
+     "answer": 1
+    }
+   ]
+  },
+  {
+   "title": "Instrumentation & Physics",
+   "questions": [
+    {
+     "id": "q21a",
+     "num": "21a",
+     "type": "free",
+     "prompt": "Define active and passive remote sensing in one sentence each.",
+     "points": 2,
+     "topic": "a",
+     "answerSource": "key",
+     "explanation": "The difference is the energy source: the sensor itself (active) or the Sun/Earth (passive).",
+     "rubric": [
+      {
+       "text": "Active: the sensor emits its own energy (e.g. radar, lidar) and measures the return",
+       "pts": 1
+      },
+      {
+       "text": "Passive: the sensor measures naturally reflected or emitted radiation (e.g. sunlight, thermal IR)",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Active remote sensing: the instrument sends out its own energy (radar, lidar) and measures what comes back. Passive remote sensing: the instrument records energy that is naturally reflected (sunlight) or emitted (thermal) by the target."
+    },
+    {
+     "id": "q21b",
+     "num": "21b",
+     "type": "multi",
+     "prompt": "Of the following, which are typically active? (Select all that apply.)",
+     "points": 2,
+     "topic": "a",
+     "answerSource": "key",
+     "explanation": "Lidar emits laser pulses and a radar altimeter emits radar pulses. Radiometers and multispectral imagers are passive, and the key counts gravimetry (which infers gravity from satellite tracking) as not active.",
+     "choices": [
+      "LIDAR",
+      "Radiometer",
+      "Radar altimeter",
+      "Multispectral imager",
+      "Space-based gravimetry"
+     ],
+     "answers": [
+      0,
+      2
+     ]
+    },
+    {
+     "id": "q22a",
+     "num": "22a",
+     "type": "free",
+     "prompt": "Which channels are primarily reflected sunlight vs. Earth-emitted?",
+     "points": 2,
+     "topic": "a",
+     "answerSource": "key",
+     "explanation": "Below about 3-4 µm reflected solar radiation dominates; beyond that Earth's own thermal emission dominates.",
+     "context": "A satellite measures radiation at 0.65 µm (red), 1.6 µm (SWIR), and 11 µm (thermal IR).",
+     "rubric": [
+      {
+       "text": "Reflected sunlight: 0.65 µm and 1.6 µm",
+       "pts": 1
+      },
+      {
+       "text": "Earth-emitted: 11 µm",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "0.65 µm and 1.6 µm are dominated by reflected sunlight; 11 µm is thermal infrared emitted by Earth's surface and atmosphere."
+    },
+    {
+     "id": "q22b",
+     "num": "22b",
+     "type": "free",
+     "prompt": "For each channel, list one condition that would reduce the signal reaching the sensor.",
+     "points": 2,
+     "topic": "a",
+     "answerSource": "key",
+     "explanation": "Anything that scatters, absorbs or blocks the path, or a weak source (low illumination, cold or low-emissivity surface), reduces the signal.",
+     "context": "A satellite measures radiation at 0.65 µm (red), 1.6 µm (SWIR), and 11 µm (thermal IR).",
+     "rubric": [
+      {
+       "text": "0.65 µm: e.g. clouds, aerosol scattering, low sun angle / poor illumination (or for 1.6 µm: clouds, water vapor absorption, dark surface)",
+       "pts": 1
+      },
+      {
+       "text": "11 µm: e.g. clouds blocking the surface, high humidity/water vapor absorption, low emissivity or a cold surface",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "0.65 µm: clouds, haze/aerosols or low sun angle. 1.6 µm: clouds, water vapor absorption, aerosols or a dark (low-reflectance) surface. 11 µm: clouds that block the surface, strong humidity absorption, or emissivity differences."
+    },
+    {
+     "id": "q23a",
+     "num": "23a",
+     "type": "short",
+     "prompt": "What surface type is suggested by the sharp increase near 0.7 µm?",
+     "points": 2,
+     "topic": "c",
+     "answerSource": "key",
+     "explanation": "The 'red edge' (low red reflectance from chlorophyll absorption, then a jump to high NIR reflectance from leaf structure) is the signature of healthy green vegetation.",
+     "context": "A reflected-light spectrum from 0.4-2.5 µm shows: high reflectance in NIR (0.8-1.3 µm); a sharp increase from red (~0.68 µm) to NIR (~0.75 µm); strong dips near 1.4 µm and 1.9 µm.",
+     "accept": [
+      "healthy green vegetation",
+      "vegetation",
+      "green vegetation",
+      "plants",
+      "healthy vegetation",
+      "leaves",
+      "red edge"
+     ]
+    },
+    {
+     "id": "q23b",
+     "num": "23b",
+     "type": "short",
+     "prompt": "What is the most likely cause of the dips near 1.4 and 1.9 µm?",
+     "points": 2,
+     "topic": "a",
+     "answerSource": "key",
+     "explanation": "1.4 and 1.9 µm are strong water absorption bands: mostly atmospheric water vapor, plus water in the leaves.",
+     "context": "A reflected-light spectrum from 0.4-2.5 µm shows: high reflectance in NIR (0.8-1.3 µm); a sharp increase from red (~0.68 µm) to NIR (~0.75 µm); strong dips near 1.4 µm and 1.9 µm.",
+     "accept": [
+      "water absorption",
+      "water vapor absorption",
+      "water vapor",
+      "water",
+      "H2O absorption",
+      "H₂O",
+      "atmospheric water vapor",
+      "leaf water"
+     ]
+    },
+    {
+     "id": "q23c",
+     "num": "23c",
+     "type": "free",
+     "prompt": "Would these dips strengthen or weaken in very humid air? Why?",
+     "points": 2,
+     "topic": "a",
+     "answerSource": "key",
+     "explanation": "Absorption depth grows with the amount of absorber along the path.",
+     "context": "A reflected-light spectrum from 0.4-2.5 µm shows: high reflectance in NIR (0.8-1.3 µm); a sharp increase from red (~0.68 µm) to NIR (~0.75 µm); strong dips near 1.4 µm and 1.9 µm.",
+     "rubric": [
+      {
+       "text": "Strengthen",
+       "pts": 1
+      },
+      {
+       "text": "because there is more water vapor along the light path to absorb at those wavelengths",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "They would strengthen (get deeper), because more water vapor along the path absorbs more radiation at 1.4 and 1.9 µm."
+    },
+    {
+     "id": "q23d",
+     "num": "23d",
+     "type": "short",
+     "prompt": "Name one index that uses red and NIR to quantify \"greenness.\"",
+     "points": 2,
+     "topic": "c",
+     "answerSource": "key",
+     "explanation": "NDVI = (NIR − Red)/(NIR + Red); EVI and SAVI are variants that also use red and NIR.",
+     "context": "A reflected-light spectrum from 0.4-2.5 µm shows: high reflectance in NIR (0.8-1.3 µm); a sharp increase from red (~0.68 µm) to NIR (~0.75 µm); strong dips near 1.4 µm and 1.9 µm.",
+     "accept": [
+      "NDVI",
+      "Normalized Difference Vegetation Index",
+      "EVI",
+      "Enhanced Vegetation Index",
+      "SAVI",
+      "Soil-Adjusted Vegetation Index"
+     ]
+    },
+    {
+     "id": "q24a",
+     "num": "24a",
+     "type": "free",
+     "prompt": "Give two reasons the dip could truly indicate higher atmospheric CH₄.",
+     "points": 4,
+     "topic": "c",
+     "answerSource": "key",
+     "explanation": "Absorption depth depends on how much methane the light passes through: concentration times path length.",
+     "context": "A measured spectrum over land in SWIR shows a deep dip near a known methane absorption band.",
+     "rubric": [
+      {
+       "text": "e.g. a real CH₄ plume or regional enhancement (leak, wetland, landfill, livestock) increases the column",
+       "pts": 2
+      },
+      {
+       "text": "e.g. a longer optical path / viewing geometry increases real absorption, or clean retrieval conditions reveal the true signal",
+       "pts": 2
+      }
+     ],
+     "modelAnswer": "A true methane enhancement such as a plume from a leak, landfill, wetland or feedlot raises the CH₄ column and deepens absorption. A longer light path (high sun or view angle) can also genuinely increase absorption by the methane present, and clean conditions (no clouds or aerosols) make the real signal visible."
+    },
+    {
+     "id": "q24b",
+     "num": "24b",
+     "type": "free",
+     "prompt": "Give two reasons the dip could be an artifact (not real CH₄).",
+     "points": 4,
+     "topic": "c",
+     "answerSource": "key",
+     "explanation": "Retrievals must separate the gas signal from scattering, surface spectral features, other gases and instrument effects.",
+     "context": "A measured spectrum over land in SWIR shows a deep dip near a known methane absorption band.",
+     "rubric": [
+      {
+       "text": "e.g. subpixel clouds, thin cirrus or aerosol scattering changing the apparent path/absorption",
+       "pts": 2
+      },
+      {
+       "text": "e.g. surface reflectance mis-modeled, water vapor overlap, or calibration/noise/saturation problems",
+       "pts": 2
+      }
+     ],
+     "modelAnswer": "Artifacts include thin cirrus or aerosols changing the light path; surface reflectance features (e.g. minerals, some surfaces absorb in SWIR) that are mis-modeled; overlapping water vapor absorption with a wrong humidity profile; and calibration, noise or saturation issues."
+    },
+    {
+     "id": "q24c",
+     "num": "24c",
+     "type": "free",
+     "prompt": "Name one additional dataset/product you'd consult to check for artifacts.",
+     "points": 1,
+     "topic": "c",
+     "answerSource": "key",
+     "explanation": "Independent data on clouds, aerosols and humidity helps rule out the common artifacts.",
+     "context": "A measured spectrum over land in SWIR shows a deep dip near a known methane absorption band.",
+     "rubric": [
+      {
+       "text": "e.g. a cloud mask, aerosol optical depth, total column water vapor, retrieval quality flags, or coincident imagery (MODIS cloud/aerosol products)",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "A cloud mask, aerosol optical depth, total column water vapor, the retrieval's quality flags, or coincident imagery such as MODIS cloud and aerosol products."
+    },
+    {
+     "id": "q25a",
+     "num": "25a",
+     "type": "mc",
+     "prompt": "Strong UV absorption protects surface from UV",
+     "points": 2,
+     "topic": "a",
+     "answerSource": "key",
+     "explanation": "Stratospheric ozone absorbs UV-B and UV-C.",
+     "context": "Match each clue to the most likely species: CO₂, CH₄, O₃, H₂O, NO₂.",
+     "choices": [
+      "CO₂",
+      "CH₄",
+      "O₃",
+      "H₂O",
+      "NO₂"
+     ],
+     "answer": 2
+    },
+    {
+     "id": "q25b",
+     "num": "25b",
+     "type": "mc",
+     "prompt": "Highly variable, dominates humidity and many absorption bands",
+     "points": 2,
+     "topic": "a",
+     "answerSource": "key",
+     "explanation": "Water vapor varies hugely in space and time and has many absorption bands.",
+     "context": "Match each clue to the most likely species: CO₂, CH₄, O₃, H₂O, NO₂.",
+     "choices": [
+      "CO₂",
+      "CH₄",
+      "O₃",
+      "H₂O",
+      "NO₂"
+     ],
+     "answer": 3
+    },
+    {
+     "id": "q25c",
+     "num": "25c",
+     "type": "mc",
+     "prompt": "Strong greenhouse absorption band near 15 µm",
+     "points": 2,
+     "topic": "a",
+     "answerSource": "key",
+     "explanation": "CO₂'s bending-mode band at 15 µm is its main greenhouse absorption.",
+     "context": "Match each clue to the most likely species: CO₂, CH₄, O₃, H₂O, NO₂.",
+     "choices": [
+      "CO₂",
+      "CH₄",
+      "O₃",
+      "H₂O",
+      "NO₂"
+     ],
+     "answer": 0
+    },
+    {
+     "id": "q25d",
+     "num": "25d",
+     "type": "mc",
+     "prompt": "Useful SWIR absorption features for leak detection",
+     "points": 2,
+     "topic": "a",
+     "answerSource": "key",
+     "explanation": "Methane has SWIR bands near 1.65 and 2.3 µm used to find leaks.",
+     "context": "Match each clue to the most likely species: CO₂, CH₄, O₃, H₂O, NO₂.",
+     "choices": [
+      "CO₂",
+      "CH₄",
+      "O₃",
+      "H₂O",
+      "NO₂"
+     ],
+     "answer": 1
+    },
+    {
+     "id": "q25e",
+     "num": "25e",
+     "type": "mc",
+     "prompt": "Often mapped over cities and pollution plumes with strong visible absorption",
+     "points": 2,
+     "topic": "a",
+     "answerSource": "key",
+     "explanation": "NO₂ from combustion absorbs in the blue-visible and is mapped by OMI/TROPOMI over cities.",
+     "context": "Match each clue to the most likely species: CO₂, CH₄, O₃, H₂O, NO₂.",
+     "choices": [
+      "CO₂",
+      "CH₄",
+      "O₃",
+      "H₂O",
+      "NO₂"
+     ],
+     "answer": 4
+    },
+    {
+     "id": "q26a",
+     "num": "26a",
+     "type": "short",
+     "prompt": "Put these in order of increasing wavelength: microwave, visible, thermal infrared, ultraviolet.",
+     "points": 2,
+     "topic": "a",
+     "answerSource": "key",
+     "explanation": "Ultraviolet (<0.4 µm) < visible (0.4-0.7 µm) < thermal infrared (~3-15 µm) < microwave (mm to m).",
+     "accept": [
+      "ultraviolet, visible, thermal infrared, microwave",
+      "UV, visible, thermal infrared, microwave",
+      "ultraviolet visible thermal infrared microwave",
+      "UV, visible, TIR, microwave",
+      "ultraviolet < visible < thermal infrared < microwave"
+     ]
+    },
+    {
+     "id": "q26b",
+     "num": "26b",
+     "type": "free",
+     "prompt": "A gas shows an absorption spectrum. What does that mean physically (what happens to the incoming radiation)?",
+     "points": 2,
+     "topic": "a",
+     "answerSource": "key",
+     "explanation": "Absorption lines/bands are fingerprints of a molecule's allowed energy transitions.",
+     "rubric": [
+      {
+       "text": "The gas molecules absorb photons at specific wavelengths (matching their energy transitions)",
+       "pts": 1
+      },
+      {
+       "text": "so less radiation at those wavelengths is transmitted; the absorbed energy excites the molecules / becomes heat",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "The gas's molecules absorb photons only at specific wavelengths that match their electronic, vibrational or rotational energy transitions. Radiation at those wavelengths is removed from the beam (dips in the spectrum), and the energy goes into exciting the molecules, eventually becoming heat or being re-emitted."
+    },
+    {
+     "id": "q26c",
+     "num": "26c",
+     "type": "short",
+     "prompt": "One reason atmospheric scattering makes the sky appear blue involves stronger scattering at shorter wavelengths. Name the scattering type.",
+     "points": 1,
+     "topic": "a",
+     "answerSource": "key",
+     "explanation": "Rayleigh scattering by molecules scales as 1/λ⁴, so blue light is scattered much more than red.",
+     "accept": [
+      "Rayleigh scattering",
+      "Rayleigh"
+     ]
+    },
+    {
+     "id": "q27a",
+     "num": "27a",
+     "type": "mc",
+     "prompt": "Smooth curve with a single peak; no sharp features",
+     "points": 1,
+     "topic": "a",
+     "answerSource": "key",
+     "explanation": "A smooth single-peaked curve is a continuous (blackbody-like) spectrum.",
+     "context": "For each description, label the spectrum as continuous, absorption or emission.",
+     "choices": [
+      "Continuous",
+      "Absorption",
+      "Emission"
+     ],
+     "answer": 0
+    },
+    {
+     "id": "q27b",
+     "num": "27b",
+     "type": "mc",
+     "prompt": "Bright narrow peaks at specific wavelengths on a dark background",
+     "points": 1,
+     "topic": "a",
+     "answerSource": "key",
+     "explanation": "Bright lines on a dark background are an emission spectrum from a hot, thin gas.",
+     "context": "For each description, label the spectrum as continuous, absorption or emission.",
+     "choices": [
+      "Continuous",
+      "Absorption",
+      "Emission"
+     ],
+     "answer": 2
+    },
+    {
+     "id": "q27c",
+     "num": "27c",
+     "type": "mc",
+     "prompt": "Smooth spectrum with sharp dips at specific wavelengths",
+     "points": 1,
+     "topic": "a",
+     "answerSource": "key",
+     "explanation": "Dark lines cut into a continuum are an absorption spectrum.",
+     "context": "For each description, label the spectrum as continuous, absorption or emission.",
+     "choices": [
+      "Continuous",
+      "Absorption",
+      "Emission"
+     ],
+     "answer": 1
+    },
+    {
+     "id": "q27d",
+     "num": "27d",
+     "type": "mc",
+     "prompt": "Broad dips repeating in a pattern (band absorption)",
+     "points": 1,
+     "topic": "a",
+     "answerSource": "key",
+     "explanation": "Repeating broad dips are molecular absorption bands.",
+     "context": "For each description, label the spectrum as continuous, absorption or emission.",
+     "choices": [
+      "Continuous",
+      "Absorption",
+      "Emission"
+     ],
+     "answer": 1
+    },
+    {
+     "id": "q27e",
+     "num": "27e",
+     "type": "mc",
+     "prompt": "Spectrum that looks like a blackbody but \"notches\" are present",
+     "points": 1,
+     "topic": "a",
+     "answerSource": "key",
+     "explanation": "Notches in a blackbody curve are absorption features (e.g. gases in front of the source).",
+     "context": "For each description, label the spectrum as continuous, absorption or emission.",
+     "choices": [
+      "Continuous",
+      "Absorption",
+      "Emission"
+     ],
+     "answer": 1
+    },
+    {
+     "id": "q27f",
+     "num": "27f",
+     "type": "mc",
+     "prompt": "Thermal spectrum with broad peak around 10 µm from an object near room temperature",
+     "points": 1,
+     "topic": "a",
+     "answerSource": "key",
+     "explanation": "A ~300 K object emits a smooth thermal continuum peaking near 10 µm.",
+     "context": "For each description, label the spectrum as continuous, absorption or emission.",
+     "choices": [
+      "Continuous",
+      "Absorption",
+      "Emission"
+     ],
+     "answer": 0
+    },
+    {
+     "id": "q28a",
+     "num": "28a",
+     "type": "mc",
+     "prompt": "Which likely corresponds to the higher methane column?",
+     "points": 3,
+     "topic": "c",
+     "answerSource": "key",
+     "explanation": "In A the dip falls to 70% of the continuum (30% absorbed) vs 85% in B (15% absorbed). The deeper dip means more methane along the path.",
+     "context": "You observe two spectra over the same region. Spectrum A has a methane absorption dip that reaches 70% of the surrounding continuum. Spectrum B has a methane absorption dip that reaches 85% of the surrounding continuum. Assume all else equal.",
+     "choices": [
+      "Spectrum A",
+      "Spectrum B"
+     ],
+     "answer": 0
+    },
+    {
+     "id": "q28b",
+     "num": "28b",
+     "type": "free",
+     "prompt": "Give one reason \"all else equal\" might be false in real retrievals.",
+     "points": 4,
+     "topic": "c",
+     "answerSource": "key",
+     "explanation": "Absorption depth depends on more than the gas column, so the comparison is only fair if those other factors match.",
+     "context": "You observe two spectra over the same region. Spectrum A has a methane absorption dip that reaches 70% of the surrounding continuum. Spectrum B has a methane absorption dip that reaches 85% of the surrounding continuum. Assume all else equal.",
+     "rubric": [
+      {
+       "text": "e.g. different clouds/aerosols, path length or viewing geometry, surface reflectance, or humidity/temperature between the two observations",
+       "pts": 4
+      }
+     ],
+     "modelAnswer": "The two observations may differ in clouds or aerosols, viewing/solar geometry (path length), surface reflectance, or humidity and temperature, any of which changes the absorption depth."
+    },
+    {
+     "id": "q28c",
+     "num": "28c",
+     "type": "free",
+     "prompt": "List two confounders that change absorption depth without changing methane concentration.",
+     "points": 4,
+     "topic": "c",
+     "answerSource": "key",
+     "explanation": "These change the light path or the line shape, altering the dip without any change in methane.",
+     "context": "You observe two spectra over the same region. Spectrum A has a methane absorption dip that reaches 70% of the surrounding continuum. Spectrum B has a methane absorption dip that reaches 85% of the surrounding continuum. Assume all else equal.",
+     "rubric": [
+      {
+       "text": "First confounder, e.g. water vapor interference",
+       "pts": 2
+      },
+      {
+       "text": "Second confounder, e.g. aerosol/cloud contamination, surface albedo differences, or pressure/temperature broadening (path length/geometry)",
+       "pts": 2
+      }
+     ],
+     "modelAnswer": "Water vapor interference, aerosol or cloud contamination, differences in surface albedo, path length/viewing geometry, and pressure/temperature broadening of the lines."
+    },
+    {
+     "id": "q29a",
+     "num": "29a",
+     "type": "numeric",
+     "prompt": "Using Wien's Law, estimate Earth's peak emission wavelength if Earth's effective temperature is 288 K. Give your answer in µm.",
+     "points": 5,
+     "topic": "a",
+     "answerSource": "key",
+     "explanation": "λmax = 2898 µm·K / T = 2898 / 288 = 10.1 µm (thermal infrared).",
+     "value": 10.1,
+     "tol": 0.1,
+     "unit": "µm"
+    },
+    {
+     "id": "q29b",
+     "num": "29b",
+     "type": "free",
+     "prompt": "Using Stefan-Boltzmann, compare the emitted flux from surfaces at 288 K and 278 K by computing σ(288)⁴ / σ(278)⁴ = (288/278)⁴.",
+     "points": 5,
+     "topic": "e",
+     "answerSource": "key",
+     "explanation": "Because flux goes as T⁴, a 3.6% temperature difference gives about a 15% difference in emitted flux.",
+     "rubric": [
+      {
+       "text": "Uses F = σT⁴ with σ = 5.67×10⁻⁸ W/m²K⁴",
+       "pts": 1
+      },
+      {
+       "text": "F(288 K) ≈ 390.1 W/m²",
+       "pts": 1
+      },
+      {
+       "text": "F(278 K) ≈ 338.7 W/m²",
+       "pts": 1
+      },
+      {
+       "text": "Ratio (288/278)⁴ ≈ 1.152, i.e. about 15% more flux",
+       "pts": 1
+      },
+      {
+       "text": "Difference ≈ 51.4 W/m²",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "F(288) = 5.67×10⁻⁸ × 288⁴ ≈ 390.1 W/m²; F(278) = 5.67×10⁻⁸ × 278⁴ ≈ 338.7 W/m². Ratio = (288/278)⁴ ≈ 1.152, so the 288 K surface emits about 15.2% more, a difference of about 51.4 W/m²."
+    },
+    {
+     "id": "q29c",
+     "num": "29c",
+     "type": "free",
+     "prompt": "A wildfire smoke plume increases atmospheric absorption of outgoing IR. Does that tend to increase or decrease the surface temperature at equilibrium (all else equal)? Explain in 1-2 sentences.",
+     "points": 3,
+     "topic": "e",
+     "answerSource": "key",
+     "explanation": "Anything that absorbs outgoing longwave radiation acts like a greenhouse gas and warms the surface at equilibrium.",
+     "rubric": [
+      {
+       "text": "Increase",
+       "pts": 1
+      },
+      {
+       "text": "More outgoing IR is absorbed and re-emitted back toward the surface (stronger greenhouse trapping), so the surface must warm to restore balance",
+       "pts": 2
+      }
+     ],
+     "modelAnswer": "Increase. Absorbing more outgoing IR strengthens the greenhouse effect: the atmosphere re-radiates part of that energy back down, so the surface warms until outgoing and incoming energy balance again."
+    },
+    {
+     "id": "q30a",
+     "num": "30a",
+     "type": "free",
+     "prompt": "What is the key advantage of a sun-synchronous orbit for comparing imagery over time?",
+     "points": 2,
+     "topic": "b",
+     "answerSource": "key",
+     "explanation": "Consistent illumination makes multi-date comparisons (change detection) cleaner.",
+     "rubric": [
+      {
+       "text": "The satellite passes over each place at the same local solar time, so illumination (sun angle, shadows) is consistent between images",
+       "pts": 2
+      }
+     ],
+     "modelAnswer": "A sun-synchronous orbit crosses each latitude at the same local solar time every pass, so lighting conditions are consistent and changes between images reflect real surface change, not different sun angles."
+    },
+    {
+     "id": "q30b",
+     "num": "30b",
+     "type": "free",
+     "prompt": "Distinguish orbital period vs. revisit period (one sentence each).",
+     "points": 2,
+     "topic": "b",
+     "answerSource": "key",
+     "explanation": "A satellite completes many orbits before its ground track repeats over the same place.",
+     "rubric": [
+      {
+       "text": "Orbital period: the time to complete one orbit around Earth",
+       "pts": 1
+      },
+      {
+       "text": "Revisit period: the time between successive observations of the same location (depends on orbit, swath width and pointing)",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Orbital period is the time a satellite takes to go once around Earth (about 90-100 minutes in LEO). Revisit period is how long until it can observe the same spot again, which depends on the orbit, swath width and pointing (often days)."
+    },
+    {
+     "id": "q31a",
+     "num": "31a",
+     "type": "short",
+     "prompt": "Map cloud-top temperature at night",
+     "points": 1,
+     "topic": "a",
+     "answerSource": "key",
+     "explanation": "Thermal infrared measures emitted radiation, so it works at night and gives brightness temperature.",
+     "context": "For each task, pick the most appropriate spectral region (and be able to give one reason).",
+     "accept": [
+      "thermal infrared",
+      "TIR",
+      "thermal IR",
+      "infrared",
+      "longwave infrared",
+      "IR"
+     ]
+    },
+    {
+     "id": "q31b",
+     "num": "31b",
+     "type": "short",
+     "prompt": "Detect vegetation stress using \"greenness\" indices",
+     "points": 1,
+     "topic": "c",
+     "answerSource": "key",
+     "explanation": "Red and near-infrared (NDVI/EVI): healthy leaves absorb red and reflect NIR strongly.",
+     "context": "For each task, pick the most appropriate spectral region (and be able to give one reason).",
+     "accept": [
+      "visible and NIR",
+      "red and NIR",
+      "near infrared",
+      "NIR",
+      "visible/NIR",
+      "red and near-infrared"
+     ]
+    },
+    {
+     "id": "q31c",
+     "num": "31c",
+     "type": "short",
+     "prompt": "Retrieve CO₂/CH₄ using absorption in reflected sunlight",
+     "points": 1,
+     "topic": "a",
+     "answerSource": "key",
+     "explanation": "CO₂ and CH₄ have absorption bands in the shortwave infrared (1.6, 2.0, 2.3 µm) where reflected sunlight is still strong.",
+     "context": "For each task, pick the most appropriate spectral region (and be able to give one reason).",
+     "accept": [
+      "SWIR",
+      "shortwave infrared",
+      "short-wave infrared",
+      "near infrared and shortwave infrared"
+     ]
+    },
+    {
+     "id": "q31d",
+     "num": "31d",
+     "type": "short",
+     "prompt": "See precipitation structure through thick clouds",
+     "points": 1,
+     "topic": "a",
+     "answerSource": "key",
+     "explanation": "Microwaves (radar or passive microwave) penetrate clouds and interact with rain drops.",
+     "context": "For each task, pick the most appropriate spectral region (and be able to give one reason).",
+     "accept": [
+      "microwave",
+      "radar",
+      "microwave/radar",
+      "passive microwave"
+     ]
+    },
+    {
+     "id": "q31e",
+     "num": "31e",
+     "type": "short",
+     "prompt": "Monitor ozone column",
+     "points": 1,
+     "topic": "a",
+     "answerSource": "key",
+     "explanation": "Ozone absorbs strongly in the ultraviolet (the Hartley and Huggins bands), so UV spectrometers like OMI measure it.",
+     "context": "For each task, pick the most appropriate spectral region (and be able to give one reason).",
+     "accept": [
+      "ultraviolet",
+      "UV"
+     ]
+    },
+    {
+     "id": "q31f",
+     "num": "31f",
+     "type": "short",
+     "prompt": "Distinguish snow/ice from clouds in a daytime image",
+     "points": 1,
+     "topic": "c",
+     "answerSource": "key",
+     "explanation": "In the SWIR (~1.6 µm) snow and ice absorb and look dark while water clouds stay bright.",
+     "context": "For each task, pick the most appropriate spectral region (and be able to give one reason).",
+     "accept": [
+      "SWIR",
+      "shortwave infrared",
+      "short-wave infrared",
+      "1.6 µm"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Image Interpretation",
+   "context": "Refer to the image sheet for these questions.",
+   "questions": [
+    {
+     "id": "q32a",
+     "num": "32a",
+     "type": "free",
+     "prompt": "Identify two visible features you expect to see in a mature tropical cyclone (e.g., \"eye,\" \"spiral bands,\" etc.).",
+     "points": 2,
+     "topic": "c",
+     "answerSource": "key",
+     "explanation": "These are the classic structural features of a mature hurricane/typhoon in visible imagery.",
+     "context": "Image A: MODIS (Aqua) visible/true-color image of a tropical cyclone.",
+     "figures": [
+      {
+       "src": 2,
+       "page": 1,
+       "imgs": [
+        "p1i1"
+       ]
+      }
+     ],
+     "rubric": [
+      {
+       "text": "First feature: eye, eyewall, spiral rainbands or central dense overcast",
+       "pts": 1
+      },
+      {
+       "text": "A second, different feature from that list",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "An eye (clear circular center), the eyewall (ring of thick, bright cloud around it), spiral rainbands curving into the center, and a central dense overcast."
+    },
+    {
+     "id": "q32b",
+     "num": "32b",
+     "type": "free",
+     "prompt": "Name one major limitation of visible imagery for storm monitoring.",
+     "points": 2,
+     "topic": "a",
+     "answerSource": "key",
+     "explanation": "Visible sensors are passive and rely on reflected sunlight.",
+     "context": "Image A: MODIS (Aqua) visible/true-color image of a tropical cyclone.",
+     "figures": [
+      {
+       "src": 2,
+       "page": 1,
+       "imgs": [
+        "p1i1"
+       ]
+      }
+     ],
+     "rubric": [
+      {
+       "text": "It needs sunlight, so it can't be used at night (or: it doesn't directly measure cloud-top temperature/intensity)",
+       "pts": 2
+      }
+     ],
+     "modelAnswer": "Visible imagery works only in daylight because it relies on reflected sunlight. It also doesn't measure cloud-top temperature, so intensity has to be inferred indirectly."
+    },
+    {
+     "id": "q32c",
+     "num": "32c",
+     "type": "free",
+     "prompt": "If you want to estimate cloud-top temperature, what type of band/sensor would you use instead (visible vs IR vs microwave)? Why?",
+     "points": 2,
+     "topic": "a",
+     "answerSource": "key",
+     "explanation": "Emitted IR relates directly to temperature through Planck's law.",
+     "context": "Image A: MODIS (Aqua) visible/true-color image of a tropical cyclone.",
+     "figures": [
+      {
+       "src": 2,
+       "page": 1,
+       "imgs": [
+        "p1i1"
+       ]
+      }
+     ],
+     "rubric": [
+      {
+       "text": "Thermal infrared (~10-12 µm)",
+       "pts": 1
+      },
+      {
+       "text": "because cloud tops emit thermal IR in proportion to their temperature (brightness temperature); visible can't measure this",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Thermal infrared (~10-12 µm). Cloud tops emit thermal IR according to their temperature, so the brightness temperature measures how cold, and thus how high, the cloud tops are, day or night."
+    },
+    {
+     "id": "q32d",
+     "num": "32d",
+     "type": "free",
+     "prompt": "Give one way climate change can influence hurricane-related hazards (choose: rainfall rate, storm surge/sea level, intensity potential, or rapid intensification), and explain the physical link in 1-2 sentences.",
+     "points": 2,
+     "topic": "d",
+     "answerSource": "key",
+     "explanation": "Warming affects hurricanes through ocean heat, atmospheric moisture and sea level.",
+     "context": "Image A: MODIS (Aqua) visible/true-color image of a tropical cyclone.",
+     "figures": [
+      {
+       "src": 2,
+       "page": 1,
+       "imgs": [
+        "p1i1"
+       ]
+      }
+     ],
+     "rubric": [
+      {
+       "text": "Names one hazard",
+       "pts": 1
+      },
+      {
+       "text": "Correct physical link, e.g. warmer air holds more moisture (~7%/°C) so heavier rain; sea level rise raises storm surge; warmer SSTs supply more heat energy for stronger storms/rapid intensification",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Rainfall rate: a warmer atmosphere holds about 7% more water vapor per °C, so storms can produce heavier rain. (Or: higher sea level makes storm surge reach farther inland; warmer sea surface temperatures supply more latent heat, raising potential intensity and the chance of rapid intensification.)"
+    },
+    {
+     "id": "q33a",
+     "num": "33a",
+     "type": "mc",
+     "prompt": "Is CALIOP (lidar) an active or passive instrument?",
+     "points": 1,
+     "topic": "a",
+     "answerSource": "key",
+     "explanation": "CALIOP fires laser pulses and measures the light scattered back, so it is active.",
+     "context": "Image B: CALIPSO/CALIOP total attenuated backscatter (vertical curtain), altitude vs. distance.",
+     "figures": [
+      {
+       "src": 2,
+       "page": 2,
+       "imgs": [
+        "p2i1"
+       ]
+      }
+     ],
+     "choices": [
+      "Active",
+      "Passive"
+     ],
+     "answer": 0
+    },
+    {
+     "id": "q33b",
+     "num": "33b",
+     "type": "free",
+     "prompt": "What quantity does a lidar \"backscatter\" curtain most directly reveal: horizontal distribution only, vertical distribution only, or both? Explain.",
+     "points": 2,
+     "topic": "c",
+     "answerSource": "key",
+     "explanation": "Timing each laser return gives the height of the scatterers; successive pulses build up the along-track curtain.",
+     "context": "Image B: CALIPSO/CALIOP total attenuated backscatter (vertical curtain), altitude vs. distance.",
+     "figures": [
+      {
+       "src": 2,
+       "page": 2,
+       "imgs": [
+        "p2i1"
+       ]
+      }
+     ],
+     "rubric": [
+      {
+       "text": "Both / the vertical profile along the ground track (height vs. along-track distance)",
+       "pts": 1
+      },
+      {
+       "text": "It shows at what altitude the scattering particles (clouds, aerosols) are along the path",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "The curtain is a cross-section: altitude versus distance along the satellite's track. It mainly reveals the vertical distribution of clouds and aerosols, along the track (so both height and along-track position)."
+    },
+    {
+     "id": "q33c",
+     "num": "33c",
+     "type": "mc",
+     "prompt": "In a lidar curtain, a bright layer near low altitude could be:",
+     "points": 1,
+     "topic": "c",
+     "answerSource": "key",
+     "explanation": "A strong low-altitude return is typical of aerosols (dust, smoke, pollution) in the boundary layer.",
+     "context": "Image B: CALIPSO/CALIOP total attenuated backscatter (vertical curtain), altitude vs. distance.",
+     "figures": [
+      {
+       "src": 2,
+       "page": 2,
+       "imgs": [
+        "p2i1"
+       ]
+      }
+     ],
+     "choices": [
+      "Dust/aerosol",
+      "Ocean waves",
+      "Gravity anomalies"
+     ],
+     "answer": 0
+    },
+    {
+     "id": "q33d",
+     "num": "33d",
+     "type": "free",
+     "prompt": "Give two reasons a spaceborne lidar is useful for climate studies of aerosols (think: radiative forcing, cloud interactions, altitude of layers, etc.).",
+     "points": 4,
+     "topic": "c",
+     "answerSource": "key",
+     "explanation": "Passive sensors see column totals; lidar adds the vertical dimension needed for forcing and cloud-interaction studies.",
+     "context": "Image B: CALIPSO/CALIOP total attenuated backscatter (vertical curtain), altitude vs. distance.",
+     "figures": [
+      {
+       "src": 2,
+       "page": 2,
+       "imgs": [
+        "p2i1"
+       ]
+      }
+     ],
+     "rubric": [
+      {
+       "text": "e.g. aerosols scatter/absorb sunlight (direct radiative forcing) and lidar measures where they are",
+       "pts": 2
+      },
+      {
+       "text": "e.g. aerosols act as cloud condensation nuclei (indirect effects), and layer altitude above vs. below clouds changes the sign/size of forcing; lidar gives the vertical placement",
+       "pts": 2
+      }
+     ],
+     "modelAnswer": "Lidar gives the vertical profile of aerosols, which matters because aerosols scatter and absorb sunlight (direct forcing), act as cloud condensation nuclei and change clouds (indirect effects), and their altitude relative to clouds (above vs. below) changes the sign and magnitude of their forcing. It also works over bright surfaces and at night."
+    },
+    {
+     "id": "q33e",
+     "num": "33e",
+     "type": "mc",
+     "prompt": "Suppose the lidar detects an aerosol layer sitting above a low cloud deck. Would that layer tend to increase or decrease planetary albedo?",
+     "points": 1,
+     "topic": "e",
+     "answerSource": "key",
+     "explanation": "It depends on the aerosol type: absorbing aerosols (smoke, black carbon) above bright clouds darken the scene and lower albedo (warming), while mostly scattering aerosols (sulfate) add reflection.",
+     "context": "Image B: CALIPSO/CALIOP total attenuated backscatter (vertical curtain), altitude vs. distance.",
+     "figures": [
+      {
+       "src": 2,
+       "page": 2,
+       "imgs": [
+        "p2i1"
+       ]
+      }
+     ],
+     "choices": [
+      "Increase",
+      "Decrease",
+      "Depends"
+     ],
+     "answer": 2
+    },
+    {
+     "id": "q34a",
+     "num": "34a",
+     "type": "short",
+     "prompt": "GRACE-type missions infer mass change by tracking changes in Earth's ________ field.",
+     "points": 1,
+     "topic": "a",
+     "answerSource": "key",
+     "explanation": "GRACE measures changes in Earth's gravity field, which are interpreted as mass redistribution (ice, water).",
+     "context": "Image C: GRACE observations of Greenland ice mass change: a map of ice loss (meters water equivalent relative to 2002; dark red = −4, white = +0.5) and a time series from May 2002 (0) to Aug 2016 (−3748 Gt), average mass loss 281 Gt/year.",
+     "figures": [
+      {
+       "src": 2,
+       "page": 2,
+       "imgs": [
+        "p2i2"
+       ]
+      }
+     ],
+     "accept": [
+      "gravity",
+      "gravitational",
+      "gravity field",
+      "gravitational field"
+     ]
+    },
+    {
+     "id": "q34b",
+     "num": "34b",
+     "type": "free",
+     "prompt": "In Figure C, orange/red areas indicate (choose one): mass gain / mass loss. Explain.",
+     "points": 2,
+     "topic": "c",
+     "answerSource": "key",
+     "explanation": "Red/orange corresponds to the negative end of the scale.",
+     "context": "Image C: GRACE observations of Greenland ice mass change: a map of ice loss (meters water equivalent relative to 2002; dark red = −4, white = +0.5) and a time series from May 2002 (0) to Aug 2016 (−3748 Gt), average mass loss 281 Gt/year.",
+     "figures": [
+      {
+       "src": 2,
+       "page": 2,
+       "imgs": [
+        "p2i2"
+       ]
+      }
+     ],
+     "rubric": [
+      {
+       "text": "Mass loss",
+       "pts": 1
+      },
+      {
+       "text": "Explanation: the scale shows negative meters of water equivalent; the time series falls steadily (−3748 Gt by 2016), with the largest losses at the coastal margins",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Mass loss. The color scale runs negative (down to −4 m water equivalent) for red, and the time series shows a steady decline to −3748 Gt; the strongest losses are along the coastal margins where outlet glaciers discharge ice."
+    },
+    {
+     "id": "q34c",
+     "num": "34c",
+     "type": "numeric",
+     "prompt": "If Greenland loses 3000 gigatons (Gt) of ice (assume it becomes ocean water), estimate global mean sea level rise using the conversion 360 Gt ≈ 1 mm GMSL.",
+     "points": 3,
+     "topic": "c",
+     "answerSource": "key",
+     "explanation": "GMSL rise = 3000 Gt ÷ 360 Gt/mm ≈ 8.33 mm.",
+     "context": "Image C: GRACE observations of Greenland ice mass change: a map of ice loss (meters water equivalent relative to 2002; dark red = −4, white = +0.5) and a time series from May 2002 (0) to Aug 2016 (−3748 Gt), average mass loss 281 Gt/year.",
+     "figures": [
+      {
+       "src": 2,
+       "page": 2,
+       "imgs": [
+        "p2i2"
+       ]
+      }
+     ],
+     "value": 8.33,
+     "tol": 0.05,
+     "unit": "mm"
+    },
+    {
+     "id": "q34d",
+     "num": "34d",
+     "type": "free",
+     "prompt": "Give two reasons GRACE is powerful for climate monitoring compared with just optical images of ice extent.",
+     "points": 3,
+     "topic": "c",
+     "answerSource": "key",
+     "explanation": "Ice extent can stay the same while the ice sheet thins and loses enormous mass.",
+     "context": "Image C: GRACE observations of Greenland ice mass change: a map of ice loss (meters water equivalent relative to 2002; dark red = −4, white = +0.5) and a time series from May 2002 (0) to Aug 2016 (−3748 Gt), average mass loss 281 Gt/year.",
+     "figures": [
+      {
+       "src": 2,
+       "page": 2,
+       "imgs": [
+        "p2i2"
+       ]
+      }
+     ],
+     "rubric": [
+      {
+       "text": "It measures total mass change (volume/thickness), not just area or extent",
+       "pts": 1
+      },
+      {
+       "text": "It detects loss even when the surface looks unchanged (and works through clouds/darkness)",
+       "pts": 1
+      },
+      {
+       "text": "It links directly to the ocean mass contribution to sea level rise (with altimetry)",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "GRACE measures the total mass of ice lost, not just its area, so it catches thinning that optical images can't see; it works regardless of clouds or polar darkness; and mass loss converts directly into sea level contribution."
+    },
+    {
+     "id": "q35a",
+     "num": "35a",
+     "type": "mc",
+     "prompt": "Jason-type missions primarily measure sea surface height using:",
+     "points": 1,
+     "topic": "a",
+     "answerSource": "key",
+     "explanation": "Jason satellites carry radar altimeters that time radar pulses to the sea surface.",
+     "context": "Image D: Jason-3 and Jason-2 sea level anomalies for February 12-22, 2016 (scale −25 to +25 cm).",
+     "figures": [
+      {
+       "src": 2,
+       "page": 3,
+       "imgs": [
+        "p3i1"
+       ]
+      }
+     ],
+     "choices": [
+      "Spectroscopy",
+      "Radar altimetry",
+      "Lidar backscatter"
+     ],
+     "answer": 1
+    },
+    {
+     "id": "q35b",
+     "num": "35b",
+     "type": "short",
+     "prompt": "In sea level anomaly maps, large warm ENSO events often show higher-than-normal sea level in parts of the equatorial Pacific due to thermal expansion and water piling up by winds/currents. In Figure D, what climate pattern is highlighted?",
+     "points": 1,
+     "topic": "c",
+     "answerSource": "key",
+     "explanation": "The strong positive anomalies across the eastern equatorial Pacific in February 2016 are the signature of the 2015-16 El Niño.",
+     "context": "Image D: Jason-3 and Jason-2 sea level anomalies for February 12-22, 2016 (scale −25 to +25 cm).",
+     "figures": [
+      {
+       "src": 2,
+       "page": 3,
+       "imgs": [
+        "p3i1"
+       ]
+      }
+     ],
+     "accept": [
+      "El Niño",
+      "El Nino",
+      "ENSO",
+      "El Niño-Southern Oscillation",
+      "the 2015-2016 El Niño"
+     ]
+    },
+    {
+     "id": "q35c",
+     "num": "35c",
+     "type": "free",
+     "prompt": "Explain (in 2-3 sentences) why sea surface height anomalies can be related to ocean heat content.",
+     "points": 4,
+     "topic": "d",
+     "answerSource": "key",
+     "explanation": "Thermal expansion links ocean heat content to sea level.",
+     "context": "Image D: Jason-3 and Jason-2 sea level anomalies for February 12-22, 2016 (scale −25 to +25 cm).",
+     "figures": [
+      {
+       "src": 2,
+       "page": 3,
+       "imgs": [
+        "p3i1"
+       ]
+      }
+     ],
+     "rubric": [
+      {
+       "text": "Warmer water expands (thermal expansion / steric rise)",
+       "pts": 2
+      },
+      {
+       "text": "so more heat stored in the upper ocean raises sea surface height; circulation moving warm water also redistributes SSH",
+       "pts": 2
+      }
+     ],
+     "modelAnswer": "Seawater expands when it warms, so a column of ocean that holds more heat stands taller (steric height increase). Higher-than-normal sea surface height therefore marks regions with more heat stored in the upper ocean, and currents moving warm water around shift SSH regionally."
+    },
+    {
+     "id": "q35d",
+     "num": "35d",
+     "type": "free",
+     "prompt": "Give examples of two climate-change-relevant questions/patterns you could study with multi-decade altimetry records.",
+     "points": 3,
+     "topic": "d",
+     "answerSource": "key",
+     "explanation": "Decades of altimetry reveal trends that a single snapshot cannot.",
+     "context": "Image D: Jason-3 and Jason-2 sea level anomalies for February 12-22, 2016 (scale −25 to +25 cm).",
+     "figures": [
+      {
+       "src": 2,
+       "page": 3,
+       "imgs": [
+        "p3i1"
+       ]
+      }
+     ],
+     "rubric": [
+      {
+       "text": "First example, e.g. long-term global mean sea level rise and its acceleration",
+       "pts": 1.5
+      },
+      {
+       "text": "Second example, e.g. coastal flooding/storm surge risk, ENSO/regional SSH changes, ocean circulation and heat redistribution",
+       "pts": 1.5
+      }
+     ],
+     "modelAnswer": "Long-term global mean sea level rise and whether it is accelerating; regional sea level trends affecting storm surge and coastal flooding risk; changes in ENSO and ocean circulation (shifts in where heat is stored)."
+    }
+   ]
+  },
+  {
+   "title": "Climate Processes",
+   "questions": [
+    {
+     "id": "q36",
+     "num": "36",
+     "type": "free",
+     "prompt": "Name two greenhouse gases.",
+     "points": 2,
+     "topic": "d",
+     "answerSource": "key",
+     "explanation": "Greenhouse gases absorb and emit thermal infrared radiation.",
+     "rubric": [
+      {
+       "text": "First: CO₂, CH₄, N₂O, H₂O, O₃, CFCs/HFCs or SF₆",
+       "pts": 1
+      },
+      {
+       "text": "Second, different gas from the list",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Carbon dioxide (CO₂) and methane (CH₄). Others: nitrous oxide, water vapor, ozone, CFCs/HFCs."
+    },
+    {
+     "id": "q37",
+     "num": "37",
+     "type": "short",
+     "prompt": "In general, many aerosols (like sulfates) tend to cool climate by increasing ________.",
+     "points": 1,
+     "topic": "d",
+     "answerSource": "key",
+     "explanation": "Sulfate aerosols scatter sunlight back to space (and brighten clouds), increasing Earth's albedo.",
+     "accept": [
+      "albedo",
+      "reflectivity",
+      "planetary albedo",
+      "reflection of sunlight",
+      "reflectance"
+     ]
+    },
+    {
+     "id": "q38",
+     "num": "38",
+     "type": "short",
+     "prompt": "Name one major aerosol source (natural or human).",
+     "points": 1,
+     "topic": "d",
+     "answerSource": "key",
+     "explanation": "Natural: volcanoes, desert dust, sea spray, wildfires. Human: fossil fuel burning, industry, biomass burning.",
+     "accept": [
+      "volcanoes",
+      "desert dust",
+      "sea spray",
+      "sea salt",
+      "biomass burning",
+      "wildfires",
+      "industry",
+      "fossil fuel combustion",
+      "dust",
+      "volcanic eruptions",
+      "vehicle exhaust",
+      "smoke"
+     ]
+    },
+    {
+     "id": "q39a",
+     "num": "39a",
+     "type": "free",
+     "prompt": "During El Niño, does the central/eastern equatorial Pacific tend to be warmer or cooler than average? Explain.",
+     "points": 4,
+     "topic": "d",
+     "answerSource": "key",
+     "explanation": "El Niño is the warm phase of ENSO.",
+     "rubric": [
+      {
+       "text": "Warmer",
+       "pts": 1
+      },
+      {
+       "text": "The trade winds weaken (or reverse)",
+       "pts": 1
+      },
+      {
+       "text": "Upwelling of cold water off South America is reduced",
+       "pts": 1
+      },
+      {
+       "text": "Warm surface water shifts eastward, raising SSTs in the central/eastern Pacific",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Warmer. The trade winds weaken or even reverse, so warm surface water from the western Pacific spreads east and the normal upwelling of cold water off South America is suppressed, raising sea surface temperatures in the central and eastern Pacific."
+    },
+    {
+     "id": "q39b",
+     "num": "39b",
+     "type": "free",
+     "prompt": "Give two ways ENSO can shift regional precipitation patterns.",
+     "points": 3,
+     "topic": "d",
+     "answerSource": "key",
+     "explanation": "ENSO changes where tropical heating drives rising air, which reorganizes rainfall and storm tracks worldwide.",
+     "rubric": [
+      {
+       "text": "First way, e.g. shifts the rising branch of the Walker circulation/convection eastward (rain moves from Indonesia/Australia to the central/eastern Pacific and Peru)",
+       "pts": 1.5
+      },
+      {
+       "text": "Second way, e.g. shifts the jet stream and storm tracks (wetter southern US, drought in Australia/Indonesia, southern Africa)",
+       "pts": 1.5
+      }
+     ],
+     "modelAnswer": "El Niño shifts tropical convection and the Walker circulation east, so heavy rain moves from Indonesia and Australia (which get drought) to the central Pacific and coastal Peru (floods). It also shifts the jet stream and storm tracks, for example bringing a wetter winter to the southern United States."
+    },
+    {
+     "id": "q40",
+     "num": "40",
+     "type": "free",
+     "prompt": "Name one fast carbon reservoir/flux (days-years) and one slow carbon reservoir (centuries-millennia).",
+     "points": 2,
+     "topic": "d",
+     "answerSource": "key",
+     "explanation": "The carbon cycle has fast biological/surface exchanges and slow geological ones.",
+     "rubric": [
+      {
+       "text": "Fast: e.g. atmosphere, vegetation, surface ocean, photosynthesis/respiration",
+       "pts": 1
+      },
+      {
+       "text": "Slow: e.g. deep ocean, sediments, rocks (carbonates), fossil fuels",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Fast: the atmosphere, vegetation and the surface ocean exchange carbon over days to years (photosynthesis and respiration). Slow: the deep ocean, sediments, carbonate rocks and fossil fuels hold carbon for centuries to millions of years."
+    },
+    {
+     "id": "q41",
+     "num": "41",
+     "type": "free",
+     "prompt": "Explain in 1-2 sentences how warming oceans can change atmospheric CO₂.",
+     "points": 2,
+     "topic": "d",
+     "answerSource": "key",
+     "explanation": "Gas solubility decreases as water temperature rises.",
+     "rubric": [
+      {
+       "text": "Warmer water holds less dissolved CO₂ (lower solubility)",
+       "pts": 1
+      },
+      {
+       "text": "so ocean uptake decreases or CO₂ outgasses (and stronger stratification reduces mixing), raising atmospheric CO₂",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "CO₂ is less soluble in warmer water, so warming oceans absorb less CO₂ or even release it; increased stratification also slows the mixing that carries carbon to depth. Both leave more CO₂ in the atmosphere, a positive feedback."
+    },
+    {
+     "id": "q42",
+     "num": "42",
+     "type": "short",
+     "prompt": "Excess fertilizer can increase emissions of which strong greenhouse gas?",
+     "points": 1,
+     "topic": "d",
+     "answerSource": "key",
+     "explanation": "Soil microbes convert excess nitrogen fertilizer to nitrous oxide (N₂O), a greenhouse gas about 265-300 times as potent as CO₂.",
+     "accept": [
+      "nitrous oxide",
+      "N2O",
+      "N₂O"
+     ]
+    },
+    {
+     "id": "q43",
+     "num": "43",
+     "type": "free",
+     "prompt": "Describe one pathway by which nitrogen pollution affects ecosystems and why that matters for climate/ecology.",
+     "points": 3,
+     "topic": "d",
+     "answerSource": "key",
+     "explanation": "Nitrogen loading is a major driver of coastal dead zones.",
+     "rubric": [
+      {
+       "text": "Excess nitrogen runoff causes eutrophication / algal blooms",
+       "pts": 1
+      },
+      {
+       "text": "Decomposition of blooms causes hypoxia / dead zones that kill aquatic life",
+       "pts": 1
+      },
+      {
+       "text": "This matters because it disrupts ecosystems and alters carbon cycling and greenhouse gas emissions (e.g. N₂O, CH₄)",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Fertilizer nitrogen runs off into rivers and coastal waters, causing eutrophication: algal blooms that, when they decompose, use up oxygen and create hypoxic dead zones. This kills fish and alters ecosystems, and changes carbon cycling and emissions of trace gases such as N₂O."
+    },
+    {
+     "id": "q44",
+     "num": "44",
+     "type": "free",
+     "prompt": "Give one mechanism by which wildfire smoke can affect climate on short timescales (radiation/cloud effects).",
+     "points": 2,
+     "topic": "d",
+     "answerSource": "key",
+     "explanation": "Smoke aerosols have direct (radiation) and indirect (cloud) effects.",
+     "rubric": [
+      {
+       "text": "Smoke aerosols scatter/absorb sunlight (direct effect) or act as cloud condensation nuclei that change cloud properties (indirect effect)",
+       "pts": 2
+      }
+     ],
+     "modelAnswer": "Smoke particles scatter and absorb sunlight, cooling the surface beneath and warming the smoke layer aloft; they also act as cloud condensation nuclei, changing cloud brightness and lifetime."
+    },
+    {
+     "id": "q45",
+     "num": "45",
+     "type": "short",
+     "prompt": "Name one remote-sensing observable that could indicate vegetation stress or biome shift.",
+     "points": 2,
+     "topic": "c",
+     "answerSource": "key",
+     "explanation": "Vegetation indices (NDVI, EVI), land surface temperature, solar-induced fluorescence, leaf area index or fire activity all track plant health and biome changes.",
+     "accept": [
+      "NDVI",
+      "EVI",
+      "land surface temperature",
+      "LST",
+      "solar-induced fluorescence",
+      "SIF",
+      "leaf area index",
+      "LAI",
+      "fire radiative power",
+      "vegetation index",
+      "evapotranspiration"
+     ]
+    },
+    {
+     "id": "q46",
+     "num": "46",
+     "type": "free",
+     "prompt": "What causes ocean acidification?",
+     "points": 2,
+     "topic": "d",
+     "answerSource": "key",
+     "explanation": "About a quarter of human CO₂ emissions dissolve into the ocean.",
+     "rubric": [
+      {
+       "text": "The ocean absorbs atmospheric CO₂, which forms carbonic acid",
+       "pts": 1
+      },
+      {
+       "text": "releasing H⁺ ions and lowering pH",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "The ocean absorbs CO₂ from the atmosphere; CO₂ + H₂O forms carbonic acid, which releases hydrogen ions and lowers the pH (and carbonate ion concentration)."
+    },
+    {
+     "id": "q47",
+     "num": "47",
+     "type": "free",
+     "prompt": "How does ocean acidification relate to coral bleaching?",
+     "points": 2,
+     "topic": "d",
+     "answerSource": "key",
+     "explanation": "Warming and acidification are separate stresses that combine to harm reefs.",
+     "rubric": [
+      {
+       "text": "Bleaching is mainly caused by heat stress (corals expel their symbiotic algae)",
+       "pts": 1
+      },
+      {
+       "text": "Acidification reduces carbonate ions, weakening calcification/skeletons, which worsens coral resilience and recovery",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Bleaching itself is mainly caused by heat stress, which makes corals expel their symbiotic algae (zooxanthellae). Acidification reduces carbonate ions, so corals build weaker skeletons (and reefs can dissolve), making them less able to withstand and recover from bleaching."
+    }
+   ]
+  },
+  {
+   "title": "Energy Balance Modeling & Climate Change",
+   "questions": [
+    {
+     "id": "q48a",
+     "num": "48a",
+     "type": "numeric",
+     "prompt": "Compute the absorbed solar flux (W/m²).",
+     "points": 3,
+     "topic": "e",
+     "answerSource": "key",
+     "explanation": "(1 − 0.30) × 1361 / 4 = 0.70 × 340.25 = 238.2 W/m².",
+     "context": "Assume Earth is a sphere with albedo A = 0.30. Ignore the greenhouse effect. Absorbed solar per unit area: (1 − A)S/4. Emitted IR: σT⁴. (Use S = 1361 W/m².)",
+     "value": 238,
+     "tol": 1.5,
+     "unit": "W/m²"
+    },
+    {
+     "id": "q48b",
+     "num": "48b",
+     "type": "numeric",
+     "prompt": "Solve for the equilibrium temperature T.",
+     "points": 3,
+     "topic": "e",
+     "answerSource": "key",
+     "explanation": "σT⁴ = 238.2, so T = (238.2 / 5.67×10⁻⁸)^(1/4) ≈ 254.6 ≈ 255 K.",
+     "context": "Assume Earth is a sphere with albedo A = 0.30. Ignore the greenhouse effect. Absorbed solar per unit area: (1 − A)S/4. Emitted IR: σT⁴. (Use S = 1361 W/m².)",
+     "value": 255,
+     "tol": 1,
+     "unit": "K"
+    },
+    {
+     "id": "q49",
+     "num": "49",
+     "type": "numeric",
+     "prompt": "If albedo decreases from 0.30 to 0.29 (less reflective), estimate the new equilibrium temperature T₂, using T ∝ (1 − A)^(1/4). You may use your value from the previous question.",
+     "points": 4,
+     "topic": "e",
+     "answerSource": "key",
+     "explanation": "T₂ = T₁ × (0.71/0.70)^(1/4) = T₁ × 1.0036, an increase of about 0.9 K. With T₁ = 254.6 K this gives 255.5 K (255.9 K if you start from a rounded 255 K); both are accepted.",
+     "value": 255.5,
+     "tol": 0.5,
+     "unit": "K"
+    },
+    {
+     "id": "q50a",
+     "num": "50a",
+     "type": "mc",
+     "prompt": "Increasing CO₂ from fossil fuels",
+     "points": 1,
+     "topic": "e",
+     "answerSource": "key",
+     "explanation": "Human CO₂ emissions are an external change to the energy balance: a forcing.",
+     "context": "Label each as primarily a forcing or a feedback.",
+     "choices": [
+      "Forcing",
+      "Feedback"
+     ],
+     "answer": 0
+    },
+    {
+     "id": "q50b",
+     "num": "50b",
+     "type": "mc",
+     "prompt": "Sea ice melts → albedo decreases",
+     "points": 1,
+     "topic": "e",
+     "answerSource": "key",
+     "explanation": "Ice melt is a response to warming that amplifies it: the ice-albedo feedback.",
+     "context": "Label each as primarily a forcing or a feedback.",
+     "choices": [
+      "Forcing",
+      "Feedback"
+     ],
+     "answer": 1
+    },
+    {
+     "id": "q50c",
+     "num": "50c",
+     "type": "mc",
+     "prompt": "Volcanic sulfate aerosol injection",
+     "points": 1,
+     "topic": "e",
+     "answerSource": "key",
+     "explanation": "Volcanic aerosols are an external (natural) forcing.",
+     "context": "Label each as primarily a forcing or a feedback.",
+     "choices": [
+      "Forcing",
+      "Feedback"
+     ],
+     "answer": 0
+    },
+    {
+     "id": "q51",
+     "num": "51",
+     "type": "numeric",
+     "prompt": "A toy model for global temperature anomaly (°C) is: from year 0 to 20, T(t) = 0.02t; from year 20 to 50, T(t) = 0.4 + 0.01(t − 20). Compute T(50).",
+     "points": 3,
+     "topic": "e",
+     "answerSource": "key",
+     "explanation": "T(50) = 0.4 + 0.01 × (50 − 20) = 0.4 + 0.30 = 0.70 °C.",
+     "value": 0.7,
+     "tol": 0.01,
+     "unit": "°C"
+    },
+    {
+     "id": "q52",
+     "num": "52",
+     "type": "free",
+     "prompt": "How does volcanic activity affect aerosols?",
+     "points": 2,
+     "topic": "d",
+     "answerSource": "key",
+     "explanation": "Stratospheric sulfate aerosols from big eruptions are a major natural cooling forcing.",
+     "rubric": [
+      {
+       "text": "Eruptions inject SO₂ (and ash) into the stratosphere, which forms sulfate aerosols",
+       "pts": 1
+      },
+      {
+       "text": "that raise AOD and reflect sunlight, causing short-term (1-3 year) cooling",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Large eruptions inject SO₂ and ash high into the atmosphere; the SO₂ turns into sulfate aerosols that increase aerosol optical depth and reflect sunlight, cooling the surface for a year or two (e.g. Pinatubo 1991)."
+    }
+   ]
+  }
+ ]
+}
