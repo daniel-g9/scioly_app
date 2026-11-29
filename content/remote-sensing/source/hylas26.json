@@ -1,0 +1,858 @@
+{
+ "id": "hylas26",
+ "title": "HylasSO Satellite 2026",
+ "tournament": "HylasSO Satellite",
+ "year": 2026,
+ "officialKey": "partial",
+ "notes": "From the 2026 HylasSO Satellite B/C tournament (December 7, 2025), a Scilympiad export. Multiple-choice answers are from the official key; the key gives no answers for the two free-response questions (46 and 47), so their model answers were written by Claude. The snow table for 47 is cropped from the key.",
+ "division": "C",
+ "timeLimit": 50,
+ "skipped": [],
+ "sections": [
+  {
+   "title": "Multiple Choice",
+   "questions": [
+    {
+     "id": "q1",
+     "num": "1",
+     "type": "mc",
+     "prompt": "Which of the following remote sensing instruments is passive?",
+     "points": 1,
+     "topic": "a",
+     "answerSource": "key",
+     "explanation": "An infrared radiometer only records thermal radiation emitted by the scene; SAR, lidar and Doppler radar all transmit their own pulses.",
+     "choices": [
+      "Synthetic Aperture Radar",
+      "LiDAR altimeter",
+      "Infrared radiometer",
+      "Doppler weather radar"
+     ],
+     "answer": 2
+    },
+    {
+     "id": "q2",
+     "num": "2",
+     "type": "mc",
+     "prompt": "What is a key difference between LiDAR and radar?",
+     "points": 1,
+     "topic": "a",
+     "answerSource": "key",
+     "explanation": "Both are active ranging systems; lidar uses laser light (UV-visible-NIR) while radar uses microwaves/radio waves, which (unlike lidar) penetrate clouds.",
+     "choices": [
+      "LiDAR uses laser light, while radar uses radio/microwave wavelengths",
+      "LiDAR is passive but radar is active",
+      "Radar can only be space based, LiDAR only ground based",
+      "Radar is unaffected by clouds, while LiDAR penetrates clouds easily"
+     ],
+     "answer": 0
+    },
+    {
+     "id": "q3",
+     "num": "3",
+     "type": "mc",
+     "prompt": "In satellite radar altimetry, the primary measurement is obtained by determining what?",
+     "points": 1,
+     "topic": "a",
+     "answerSource": "key",
+     "explanation": "Range = c × (round-trip time)/2; subtracting the range from the precisely known orbit height gives surface height.",
+     "choices": [
+      "The round trip travel time of a radar pulse from satellite to Earth's surface and back",
+      "The Doppler frequency shift of the returned radar signal",
+      "The change in polarization of the reflected signal",
+      "The angle between incident and reflected radar beam"
+     ],
+     "answer": 0
+    },
+    {
+     "id": "q4",
+     "num": "4",
+     "type": "mc",
+     "prompt": "Weather radars measure the motion of precipitation by analyzing what?",
+     "points": 1,
+     "topic": "a",
+     "answerSource": "key",
+     "explanation": "Doppler radars measure the frequency/phase shift of echoes from moving raindrops to get their radial velocity.",
+     "choices": [
+      "Attenuation of the radar signal through rain",
+      "The time delay of pulse returns",
+      "The change in signal polarization after reflection",
+      "The frequency (or phase) shift of the reflected radar waves due to the Doppler effect"
+     ],
+     "answer": 3
+    },
+    {
+     "id": "q5",
+     "num": "5",
+     "type": "mc",
+     "prompt": "Which term refers to the weakening of a remote sensing signal as it passes through the atmosphere due to absorption and scattering?",
+     "points": 1,
+     "topic": "a",
+     "answerSource": "key",
+     "explanation": "Attenuation is the loss of signal strength from absorption plus scattering along the path.",
+     "choices": [
+      "Refraction",
+      "Attenuation",
+      "Specular reflection",
+      "Insolation"
+     ],
+     "answer": 1
+    },
+    {
+     "id": "q6",
+     "num": "6",
+     "type": "mc",
+     "prompt": "A spectrometer aboard a satellite observes sunlight after it passes through Earth's atmosphere. The recorded spectrum shows numerous dark lines overlaid on the Sun's continuous spectrum. What is this an example of, and what can it tell us?",
+     "points": 1,
+     "topic": "a",
+     "answerSource": "key",
+     "explanation": "Dark lines on a continuum form an absorption spectrum; each gas absorbs at its own wavelengths, so the lines identify and quantify atmospheric gases.",
+     "choices": [
+      "An absorption spectrum; it reveals the presence of specific gases that absorb at certain wavelengths",
+      "An emission spectrum; it shows gases emitting light at those wavelengths",
+      "A continuous blackbody spectrum; it indicates Earth's surface temperature",
+      "A reflected spectrum; it directly measures surface color only"
+     ],
+     "answer": 0
+    },
+    {
+     "id": "q7",
+     "num": "7",
+     "type": "mc",
+     "prompt": "Which of the following laws can be used to calculate the total power radiated per unit area by an object given its absolute temperature, and by what factor would that power increase if the object's temperature doubled?",
+     "points": 1,
+     "topic": "a",
+     "answerSource": "key",
+     "explanation": "M = σT⁴, so doubling T multiplies the power by 2⁴ = 16.",
+     "choices": [
+      "Stefan-Boltzmann law; power would increase by a factor of 8",
+      "Stefan-Boltzmann law; power would increase by a factor of 16",
+      "Planck's Law integrated over all wavelengths; power would increase by a factor of 2",
+      "Wien's Displacement law; power would increase by a factor of 4"
+     ],
+     "answer": 1
+    },
+    {
+     "id": "q8",
+     "num": "8",
+     "type": "mc",
+     "prompt": "If a satellite orbit is raised from low Earth orbit to a much higher altitude, how does this generally affect the satellite's orbital period and spatial resolution?",
+     "points": 1,
+     "topic": "b",
+     "answerSource": "key",
+     "explanation": "By Kepler's third law the period grows with orbit size (T² ∝ a³), and a higher sensor sees a larger ground area per pixel, so resolution gets coarser.",
+     "choices": [
+      "No significant effect on either",
+      "Increases orbital period and improves spatial resolution",
+      "Decreases orbital period and worsens spatial resolution",
+      "Increases the orbital period and worsens spatial resolution"
+     ],
+     "answer": 3
+    },
+    {
+     "id": "q9",
+     "num": "9",
+     "type": "mc",
+     "prompt": "Which statement about geostationary orbits is true?",
+     "points": 1,
+     "topic": "b",
+     "answerSource": "key",
+     "explanation": "A geostationary orbit is the special geosynchronous orbit that is circular, equatorial and has zero inclination, so the satellite stays over one point. Choice A describes an inclined geosynchronous (not geostationary) orbit, and a 24-hour period fixes the altitude at ~35,786 km.",
+     "choices": [
+      "A geosynchronous orbit at approximately 35,786 km altitude where the satellite's orbital period matches Earth's rotation, though small inclinations cause the satellite to trace a figure-8 pattern",
+      "A geosynchronous orbit in Earth's equatorial plane with essentially zero inclination, so the satellite appears fixed above a single point on the equator",
+      "Any circular orbit with a 24-hour period in the equatorial plane, regardless of altitude",
+      "A sun-synchronous orbit at high altitude that maintains constant orientation relative to the sun while remaining stationary over one point on Earth"
+     ],
+     "answer": 1
+    },
+    {
+     "id": "q10",
+     "num": "10",
+     "type": "mc",
+     "prompt": "Which combination of factors primarily determines the ground sample distance for a satellite camera?",
+     "points": 1,
+     "topic": "b",
+     "answerSource": "key",
+     "explanation": "GSD ≈ altitude × IFOV (in radians): the angle each detector sees projected onto the ground from that height.",
+     "choices": [
+      "The detector's radiometric resolution and lens aperture",
+      "The satellite's orbital inclination and period",
+      "The sensor's instantaneous field of view and the satellite's altitude",
+      "The Earth's rotation rate and the satellite's speed"
+     ],
+     "answer": 2
+    },
+    {
+     "id": "q11",
+     "num": "11",
+     "type": "mc",
+     "prompt": "Which of the following is an example of a negative radiative forcing on Earth's climate?",
+     "points": 1,
+     "topic": "e",
+     "answerSource": "key",
+     "explanation": "Stratospheric sulfate aerosols reflect sunlight, reducing energy input: a negative (cooling) forcing. The others all warm.",
+     "choices": [
+      "Increased black carbon aerosols from biomass burning, which absorb incoming solar radiation",
+      "Melting of Arctic sea ice, which decreases surface albedo and increases solar absorption",
+      "Large volcanic eruptions injecting sulfate aerosols into the stratosphere, which reflect incoming solar radiation",
+      "Increased tropospheric ozone concentrations from pollution, which absorb both solar and terrestrial radiation"
+     ],
+     "answer": 2
+    },
+    {
+     "id": "q12",
+     "num": "12",
+     "type": "mc",
+     "prompt": "Which scenario below is a positive climate feedback loop?",
+     "points": 1,
+     "topic": "e",
+     "answerSource": "key",
+     "explanation": "The ice-albedo loop amplifies the original warming, so it is a positive feedback. B and D are negative feedbacks, and C is a forcing, not a feedback.",
+     "choices": [
+      "Warming melts polar ice, which lowers surface albedo and leads to more solar absorption and further warming",
+      "Warmer temperatures increase low, thick clouds, which reflect more incoming sunlight and help cool the surface",
+      "Increased CO₂ directly causes warming by trapping heat",
+      "Warming increases water vapor, which leads to more low, thick clouds that reflect sunlight and cool the surface"
+     ],
+     "answer": 0
+    },
+    {
+     "id": "q13",
+     "num": "13",
+     "type": "mc",
+     "prompt": "Which law is used to compute the flux of radiation emitted by Earth given its temperature, and how is this law applied in climate models?",
+     "points": 1,
+     "topic": "e",
+     "answerSource": "key",
+     "explanation": "The Stefan-Boltzmann law (εσT⁴) gives the outgoing longwave flux in energy balance models.",
+     "choices": [
+      "Wien's Law; it's used to find Earth's peak emission wavelength",
+      "Stefan-Boltzmann law; it's used to estimate Earth's outgoing longwave radiation",
+      "Kirchhoff's Law; it equates Earth's albedo to emission",
+      "Newton's Law of Cooling; it gives the rate Earth cools linearly with temperature"
+     ],
+     "answer": 1
+    },
+    {
+     "id": "q14",
+     "num": "14",
+     "type": "mc",
+     "prompt": "If Earth's average albedo were to increase from 0.30 to 0.35, all else being equal, what would happen to Earth's equilibrium temperature?",
+     "points": 1,
+     "topic": "e",
+     "answerSource": "key",
+     "explanation": "Higher albedo means less absorbed sunlight, (1 − A)S/4, so the equilibrium temperature falls (from ~255 K to ~250 K).",
+     "choices": [
+      "It would decrease, because less solar radiation is absorbed by Earth's surface/atmosphere",
+      "It would increase, because more sunlight is reflected to space",
+      "It would remain the same, as albedo doesn't affect temperature",
+      "It would initially decrease, then increase due to a positive feedback"
+     ],
+     "answer": 0
+    },
+    {
+     "id": "q15",
+     "num": "15",
+     "type": "mc",
+     "prompt": "How do clouds affect Earth's radiative balance?",
+     "points": 1,
+     "topic": "e",
+     "answerSource": "key",
+     "explanation": "Low thick clouds are bright and warm-topped (net cooling); high thin cirrus let sunlight through but emit IR from cold tops, trapping heat (net warming).",
+     "choices": [
+      "All clouds have roughly the same effect on climate, regardless of their altitude and thickness",
+      "Low, thick clouds mainly warm the climate because they absorb most incoming solar radiation",
+      "Low, thick clouds generally cool the climate by reflecting sunlight, whereas high, thin clouds tend to warm the climate by trapping outgoing infrared radiation",
+      "Clouds are much less important than radiation, so they are usually ignored in climate models"
+     ],
+     "answer": 2
+    },
+    {
+     "id": "q16",
+     "num": "16",
+     "type": "mc",
+     "prompt": "What does Earth's ~33 °C difference between average surface temperature (~15 °C) and effective radiating temperature (~−18 °C) represent?",
+     "points": 1,
+     "topic": "e",
+     "answerSource": "key",
+     "explanation": "Without greenhouse gases Earth would sit near its effective temperature of 255 K (−18 °C); the natural greenhouse effect raises the surface to ~288 K (15 °C).",
+     "choices": [
+      "The short-term variability in global temperature due to internal climate processes like El Niño",
+      "The combined effect of Earth's rotation and uneven heating between day and night",
+      "The difference between temperatures at Earth's surface and the altitude from which most infrared radiation escapes to space",
+      "The natural greenhouse effect of Earth's atmosphere, which warms the surface by about 33 °C"
+     ],
+     "answer": 3
+    },
+    {
+     "id": "q17",
+     "num": "17",
+     "type": "mc",
+     "prompt": "If Earth emits less infrared energy to space than the solar energy it absorbs, what will happen to Earth's average temperature?",
+     "points": 1,
+     "topic": "e",
+     "answerSource": "key",
+     "explanation": "A positive energy imbalance warms the planet; as it warms it emits more (σT⁴) until outgoing again equals absorbed.",
+     "choices": [
+      "It will decrease",
+      "It will increase until a new equilibrium is reached",
+      "It will remain stable",
+      "It will oscillate unpredictably"
+     ],
+     "answer": 1
+    },
+    {
+     "id": "q18",
+     "num": "18",
+     "type": "mc",
+     "prompt": "Climate models often simulate how quickly Earth approaches a new equilibrium after a forcing change. A common finding is that the warming follows an exponential-like curve. What does this imply about the rate of warming?",
+     "points": 1,
+     "topic": "e",
+     "answerSource": "key",
+     "explanation": "An exponential approach ΔT(1 − e^(−t/τ)) has its steepest slope at the start, slowing as the gap to equilibrium shrinks.",
+     "choices": [
+      "Most of the warming happens relatively early; the rate of warming is fastest soon after the forcing is applied and then slows as the system gradually approaches its new equilibrium temperature",
+      "The rate of warming is nearly constant in time, so the temperature increases by about the same amount each decade until equilibrium is reached",
+      "The rate of warming is very small at first and then steadily increases, becoming largest close to the new equilibrium temperature",
+      "The exponential-like behavior means the temperature response is dominated by internal variability, so there is no systematic trend toward a new equilibrium"
+     ],
+     "answer": 0
+    },
+    {
+     "id": "q19",
+     "num": "19",
+     "type": "mc",
+     "prompt": "Which satellite uses laser pulses to profile thin clouds and atmospheric aerosols in vertical cross section, providing high resolution height information?",
+     "points": 1,
+     "topic": "a",
+     "answerSource": "key",
+     "explanation": "CALIPSO carries CALIOP, a two-wavelength lidar that profiles thin clouds and aerosols.",
+     "choices": [
+      "CloudSat",
+      "CALIPSO",
+      "Suomi NPP",
+      "Terra/MODIS"
+     ],
+     "answer": 1
+    },
+    {
+     "id": "q20",
+     "num": "20",
+     "type": "mc",
+     "prompt": "CloudSat is a satellite in the \"A-Train\" constellation. What is CloudSat's primary instrument and what does it observe?",
+     "points": 1,
+     "topic": "a",
+     "answerSource": "key",
+     "explanation": "CloudSat's Cloud Profiling Radar operates at 94 GHz and measures the vertical structure of clouds and light precipitation.",
+     "choices": [
+      "A spaceborne LiDAR system that measures the vertical distribution of thin clouds and aerosols with high sensitivity",
+      "A 94-GHz cloud profiling radar; it measures the vertical structure and internal reflectivity of clouds, including information related to cloud thickness and precipitation",
+      "A microwave radiometer that retrieves column water vapor and cloud liquid water along the ground track",
+      "A nadir viewing infrared sounder that retrieves atmospheric temperature and humidity profiles"
+     ],
+     "answer": 1
+    },
+    {
+     "id": "q21",
+     "num": "21",
+     "type": "mc",
+     "prompt": "GOES satellites are primarily used for which purpose?",
+     "points": 1,
+     "topic": "a",
+     "answerSource": "key",
+     "explanation": "Geostationary Operational Environmental Satellites stare at the same hemisphere, imaging weather every few minutes.",
+     "choices": [
+      "Providing detailed measurements of Earth's gravity field to study mass redistribution",
+      "Continuously monitoring clouds, storms, and other weather phenomena over the same region of Earth for forecasting and nowcasting",
+      "Mapping global atmospheric greenhouse gas concentrations along a sun synchronous orbit",
+      "Measuring changes in polar ice thickness using nadir-pointing radar altimetry"
+     ],
+     "answer": 1
+    },
+    {
+     "id": "q22",
+     "num": "22",
+     "type": "mc",
+     "prompt": "The Global Precipitation Measurement (GPM) mission has advanced our ability to measure precipitation. What instruments does GPM carry and what does it measure?",
+     "points": 1,
+     "topic": "a",
+     "answerSource": "key",
+     "explanation": "The GPM Core Observatory carries the Dual-frequency Precipitation Radar (Ku/Ka band) and the GPM Microwave Imager. (D describes SMAP.)",
+     "choices": [
+      "A spaceborne LiDAR system that detects cloud tops and aerosol layers, from which precipitation is inferred indirectly",
+      "A pair of microwave radiometers in geostationary orbit that provide continuous cloud-top temperature measurements",
+      "A dual frequency precipitation radar and a multi-channel microwave imager that retrieve three-dimensional rain and snowfall structure and surface precipitation rates",
+      "An L-band radiometer and radar system designed primarily to retrieve global soil moisture and freeze-thaw state"
+     ],
+     "answer": 2
+    },
+    {
+     "id": "q23",
+     "num": "23",
+     "type": "mc",
+     "prompt": "MODIS, aboard satellites like Aqua and Terra, provides data for all of the following except:",
+     "points": 1,
+     "topic": "a",
+     "answerSource": "key",
+     "explanation": "MODIS produces cloud, aerosol, fire, land and ocean color products, but no satellite can reliably predict earthquakes.",
+     "choices": [
+      "Cloud cover and cloud top temperature maps",
+      "Aerosol optical depth and locations of wildfires",
+      "Detection of thermal anomalies and surface changes that can be used for reliable short-term earthquake prediction",
+      "Land surface and ocean color imagery"
+     ],
+     "answer": 2
+    },
+    {
+     "id": "q24",
+     "num": "24",
+     "type": "mc",
+     "prompt": "The PACE mission is designed primarily to:",
+     "points": 1,
+     "topic": "a",
+     "answerSource": "key",
+     "explanation": "PACE (Plankton, Aerosol, Cloud, ocean Ecosystem) carries a hyperspectral ocean color instrument and two polarimeters.",
+     "choices": [
+      "Track plate motions with high precision GPS to improve models of tectonic deformation and earthquake hazard",
+      "Provide detailed measurements of Earth's gravity field to infer changes in ice sheets and groundwater storage",
+      "Use active radar sounding to map seafloor bathymetry and submarine topography on a global scale",
+      "Measure ocean color to assess phytoplankton and marine ecosystems, while also observing aerosols and clouds' properties"
+     ],
+     "answer": 3
+    },
+    {
+     "id": "q25",
+     "num": "25",
+     "type": "mc",
+     "prompt": "To monitor global sea level rise, which satellite missions and instruments are most directly used?",
+     "points": 1,
+     "topic": "a",
+     "answerSource": "key",
+     "explanation": "Radar altimeters measure sea surface height directly; the TOPEX/Jason/Sentinel-6 record since 1992 is the backbone of global sea level monitoring (GRACE only gives the mass part).",
+     "choices": [
+      "Satellite radar altimeters on missions such as TOPEX/Poseidon, the Jason series, and Sentinel-6 / Michael Freilich, which precisely measure sea surface height along the ground track",
+      "Satellite gravimetry missions like GRACE and GRACE-FO, which detect changes in Earth's gravity field due to shifting water and ice masses",
+      "Multispectral imagers such as MODIS on Terra and Aqua, which map coastlines, ocean color, and coastal flooding events",
+      "Atmospheric composition sensors such as OCO-2, which measure CO₂ concentrations that influence long-term sea level"
+     ],
+     "answer": 0
+    },
+    {
+     "id": "q26",
+     "num": "26",
+     "type": "mc",
+     "prompt": "The GRACE twin-satellite mission detects minute changes in Earth's gravitational field. What climate-relevant phenomenon has GRACE been able to observe directly?",
+     "points": 1,
+     "topic": "a",
+     "answerSource": "key",
+     "explanation": "GRACE measures mass redistribution: ice sheet and glacier loss, groundwater depletion and ocean mass changes.",
+     "choices": [
+      "Changes in atmospheric CO₂ concentrations",
+      "Solar irradiance variations affecting climate",
+      "Wind speeds over the ocean surface",
+      "Loss of ice mass from ice sheets and glaciers, as well as changes in groundwater storage, by measuring the changing gravity as mass is redistributed"
+     ],
+     "answer": 3
+    },
+    {
+     "id": "q27",
+     "num": "27",
+     "type": "mc",
+     "prompt": "OCO-2 is a NASA satellite devoted to measuring:",
+     "points": 1,
+     "topic": "a",
+     "answerSource": "key",
+     "explanation": "The Orbiting Carbon Observatory-2 measures column-averaged CO₂ from reflected sunlight.",
+     "choices": [
+      "Ozone depletion in the stratosphere",
+      "Ocean chlorophyll levels",
+      "Atmospheric CO₂ concentrations across the globe",
+      "Soil moisture content"
+     ],
+     "answer": 2
+    },
+    {
+     "id": "q28",
+     "num": "28",
+     "type": "mc",
+     "prompt": "NASA's Aura satellite is primarily focused on:",
+     "points": 1,
+     "topic": "a",
+     "answerSource": "key",
+     "explanation": "Aura (OMI, MLS, TES, HIRDLS) is NASA's atmospheric chemistry mission: ozone, air quality and climate gases.",
+     "choices": [
+      "Monitoring atmospheric chemistry, including ozone layer health, air quality, and greenhouse gases",
+      "Taking high resolution photos of Earth's surface",
+      "Measuring Earth's gravity",
+      "Storm tracking and weather forecasting"
+     ],
+     "answer": 0
+    },
+    {
+     "id": "q29",
+     "num": "29",
+     "type": "mc",
+     "prompt": "Suomi NPP is a weather and climate satellite. Which is a correct description of Suomi NPP?",
+     "points": 1,
+     "topic": "a",
+     "answerSource": "key",
+     "explanation": "Suomi NPP, launched in October 2011 into a sun-synchronous polar orbit, carries VIIRS, CrIS, ATMS, OMPS and CERES.",
+     "choices": [
+      "A polar orbiting satellite launched in 2011 carrying instruments that collect data on weather, atmospheric temperature, humidity, and Earth's radiation budget",
+      "A geostationary satellite in the GOES program that uses imagers and sounders from a fixed point above the equator to provide continuous full-disk views of one hemisphere for operational weather monitoring",
+      "A pair of satellites flying in tandem to track tiny changes in Earth's gravity field and infer mass redistribution in ice sheets, oceans, and groundwater over time",
+      "A data-relay and communications satellite in high Earth orbit that supports near-real-time transfer of scientific measurements from multiple low-Earth-orbit spacecraft to ground stations"
+     ],
+     "answer": 0
+    },
+    {
+     "id": "q30",
+     "num": "30",
+     "type": "mc",
+     "prompt": "CERES instruments aboard satellites like Terra, Aqua, and Suomi NPP are designed to measure:",
+     "points": 1,
+     "topic": "e",
+     "answerSource": "key",
+     "explanation": "Clouds and the Earth's Radiant Energy System measures reflected shortwave and emitted longwave radiation at the top of the atmosphere.",
+     "choices": [
+      "CO₂ concentrations",
+      "Earth's radiation budget",
+      "Cosmic ray flux at the top of atmosphere",
+      "Earth's magnetic field"
+     ],
+     "answer": 1
+    },
+    {
+     "id": "q31",
+     "num": "31",
+     "type": "mc",
+     "prompt": "ECOSTRESS is an instrument mounted on the International Space Station. What does ECOSTRESS primarily measure, and why is that useful for climate and ecosystem studies?",
+     "points": 1,
+     "topic": "a",
+     "answerSource": "key",
+     "explanation": "ECOSTRESS is a thermal infrared radiometer that measures plant temperature to estimate evapotranspiration and water stress.",
+     "choices": [
+      "High-resolution land surface temperature and plant water use, to see how vegetation responds to heat and limited water",
+      "Vertical profiles of stratospheric ozone, to track changes in the ozone layer",
+      "Ocean salinity patterns, to monitor long-term changes in the global water cycle",
+      "Heat flow from Earth's deep interior, to study core and mantle dynamics"
+     ],
+     "answer": 0
+    },
+    {
+     "id": "q32",
+     "num": "32",
+     "type": "mc",
+     "prompt": "When interpreting satellite infrared imagery of weather systems, how do high, cold cloud tops of strong thunderstorms typically appear compared to warm surfaces?",
+     "points": 1,
+     "topic": "c",
+     "answerSource": "key",
+     "explanation": "By convention IR images are inverted so cold (high) cloud tops are bright white and warm surfaces are dark, making them look like visible images.",
+     "choices": [
+      "Temperature doesn't affect infrared imagery brightness",
+      "High clouds look dark on IR, and hot surfaces look bright",
+      "High cold clouds appear bright white on IR images, while warm land/ocean surfaces appear darker",
+      "Infrared weather images use the same coloring as visible light"
+     ],
+     "answer": 2
+    },
+    {
+     "id": "q33",
+     "num": "33",
+     "type": "mc",
+     "prompt": "Among the following, which greenhouse gas currently contributes the largest share of anthropogenic warming of the climate?",
+     "points": 1,
+     "topic": "d",
+     "answerSource": "key",
+     "explanation": "CO₂ causes about two-thirds of the human-caused increase in radiative forcing from long-lived greenhouse gases.",
+     "choices": [
+      "Carbon dioxide",
+      "Methane",
+      "Nitrous oxide",
+      "Chlorofluorocarbons"
+     ],
+     "answer": 0
+    },
+    {
+     "id": "q34",
+     "num": "34",
+     "type": "mc",
+     "prompt": "Global CO₂ measurements show a sawtooth seasonal cycle. What causes atmospheric CO₂ to drop to its annual minimum during Northern Hemisphere late summer?",
+     "points": 1,
+     "topic": "d",
+     "answerSource": "key",
+     "explanation": "The Northern Hemisphere has most of the land vegetation; its summer photosynthesis draws CO₂ down to a minimum around September-October.",
+     "choices": [
+      "Widespread plant growth and photosynthesis in the Northern Hemisphere summer remove CO₂ from the atmosphere, exceeding respiration emissions during that period",
+      "Ocean waters cool in summer and absorb more CO₂ from the atmosphere than they release",
+      "Human fossil fuel emissions reach their lowest levels in mid-summer globally",
+      "Increased solar activity in summer chemically destroys more CO₂ in the atmosphere"
+     ],
+     "answer": 0
+    },
+    {
+     "id": "q35",
+     "num": "35",
+     "type": "mc",
+     "prompt": "Major volcanic eruptions can introduce gases and aerosols into the stratosphere. What is a typical short-term climate effect of a large explosive volcanic eruption like Mount Pinatubo?",
+     "points": 1,
+     "topic": "d",
+     "answerSource": "key",
+     "explanation": "Pinatubo (1991) put ~15-20 Mt of SO₂ into the stratosphere and cooled global temperature by about 0.5 °C for 1-2 years.",
+     "choices": [
+      "Little to no global climate effect, since volcanic particles and gases remain only in the troposphere",
+      "Global surface warming of several degrees due to massive CO₂ release from the volcano",
+      "Global surface cooling for 1-3 years due to sulfate aerosols reflecting incoming sunlight",
+      "Significant ozone layer recovery, as volcanic gases neutralize CFCs"
+     ],
+     "answer": 2
+    },
+    {
+     "id": "q36",
+     "num": "36",
+     "type": "mc",
+     "prompt": "El Niño events disrupt normal Pacific climate patterns. Which regional impact is typically associated with a strong El Niño?",
+     "points": 1,
+     "topic": "d",
+     "answerSource": "key",
+     "explanation": "Convection shifts east with the warm water, bringing floods to coastal Ecuador/Peru and drought to Indonesia and Australia. El Niño warms global temperature and dries southern Africa and the Amazon.",
+     "choices": [
+      "Cooling of global average temperature because warm water spreads out and releases less heat",
+      "Unusually wet conditions across southern Africa and the Amazon Basin during El Niño years",
+      "Stronger Atlantic hurricanes due to warmer Pacific Ocean temperatures",
+      "Increased rainfall and flooding in coastal Ecuador and northern Peru, and simultaneous drought in Indonesia and Australia"
+     ],
+     "answer": 3
+    },
+    {
+     "id": "q37",
+     "num": "37",
+     "type": "mc",
+     "prompt": "Why do El Niño conditions tend to suppress Atlantic hurricane activity?",
+     "points": 1,
+     "topic": "d",
+     "answerSource": "key",
+     "explanation": "El Niño strengthens upper-level westerly winds over the tropical Atlantic, increasing vertical wind shear that tears developing hurricanes apart.",
+     "choices": [
+      "El Niño strengthens high altitude winds over the Atlantic, which disrupts the vertical development of hurricanes",
+      "El Niño causes Atlantic ocean surface temperatures to drop below the threshold for hurricane formation",
+      "High pressure over the Atlantic during El Niño deflects storms away before they intensify",
+      "El Niño increases Saharan dust transport, which absorbs moisture and prevents storm formation"
+     ],
+     "answer": 0
+    },
+    {
+     "id": "q38",
+     "num": "38",
+     "type": "mc",
+     "prompt": "Two satellites, A and B, both measure global sea surface height using radar altimetry. Satellite A samples each ground track once every 10 days, while Satellite B samples every 35 days but with finer vertical precision in sea surface height. Which statement best describes their relative strengths for climate-scale sea level studies?",
+     "points": 1,
+     "topic": "b",
+     "answerSource": "key",
+     "explanation": "Frequent sampling resolves short-term variability while high precision pins down small long-term trends; combining them (as with Jason plus other altimeters) gives the best record.",
+     "choices": [
+      "Satellite A is better because shorter repeat time is always more important than accuracy",
+      "Satellite B is better because higher vertical precision is always more important than sampling frequency",
+      "A combination of A's frequent sampling and B's high precision provides the most robust picture of long-term sea level change",
+      "Neither satellite is useful for climate studies because sea level varies too much on short time scales"
+     ],
+     "answer": 2
+    },
+    {
+     "id": "q39",
+     "num": "39",
+     "type": "mc",
+     "prompt": "CERES instruments measure Earth's outgoing longwave radiation and reflected shortwave radiation at the top of the atmosphere. Which pair of changes in CERES observations would most strongly imply that Earth is gaining heat?",
+     "points": 1,
+     "topic": "e",
+     "answerSource": "key",
+     "explanation": "Net heating = absorbed solar − OLR. Less reflected shortwave means more absorbed sunlight, and with OLR unchanged the extra energy accumulates.",
+     "choices": [
+      "Increased reflected shortwave and increased outgoing longwave",
+      "Decreased reflected shortwave and increased outgoing longwave",
+      "Decreased reflected shortwave and nearly unchanged outgoing longwave",
+      "Increased reflected shortwave and decreased outgoing longwave"
+     ],
+     "answer": 2
+    },
+    {
+     "id": "q40",
+     "num": "40",
+     "type": "mc",
+     "prompt": "ECOSTRESS data show that during a severe heatwave, mid-day plant canopy temperatures in a region are much higher than nearby air temperatures, and evapotranspiration rates drop sharply compared to normal years. What does this indicate about plant water stress and its potential feedback on local climate?",
+     "points": 1,
+     "topic": "c",
+     "answerSource": "key",
+     "explanation": "Water-stressed plants close their stomata, cutting evapotranspiration; without evaporative cooling the canopy heats up, worsening the heatwave.",
+     "choices": [
+      "Plants are well watered; high canopy temperatures mean they are cooling the air through extra evaporation",
+      "Plants are water-stressed; reduced evaporation limits cooling and can exacerbate local heat extremes",
+      "Plant water stress is low, so ECOSTRESS cannot detect any climate feedback",
+      "Plants are absorbing more CO₂, which automatically cools the region regardless of temperature"
+     ],
+     "answer": 1
+    },
+    {
+     "id": "q41",
+     "num": "41",
+     "type": "mc",
+     "prompt": "A satellite-derived aerosol optical depth (AOD) product shows unusually high AOD values over a region downwind of a large industrial area for several weeks. Which of the following climate-relevant conclusions is most justified from this observation alone?",
+     "points": 1,
+     "topic": "c",
+     "answerSource": "key",
+     "explanation": "High AOD means more aerosol scattering and absorption, so less sunlight reaches the surface (dimming and local cooling). The other claims don't follow from AOD alone.",
+     "choices": [
+      "The region must be experiencing strong surface warming from the aerosols",
+      "The aerosols are likely increasing reflection of sunlight, contributing to local short-term cooling at the surface",
+      "The aerosols are removing CO₂ from the atmosphere, reducing greenhouse warming",
+      "The aerosols guarantee increased rainfall over the region"
+     ],
+     "answer": 1
+    },
+    {
+     "id": "q42",
+     "num": "42",
+     "type": "mc",
+     "prompt": "Two satellites carry identical cameras with the same instantaneous field of view (IFOV). Satellite A orbits at 700 km altitude, and Satellite B orbits at 1,400 km altitude. Ignoring other effects, how do their ground sample distances (GSDs) compare?",
+     "points": 1,
+     "topic": "b",
+     "answerSource": "key",
+     "explanation": "GSD = H × IFOV, so doubling the altitude (700 → 1,400 km) doubles the GSD.",
+     "choices": [
+      "Satellite B's GSD is half that of Satellite A",
+      "Satellite B's GSD is the same as Satellite A's",
+      "Satellite B's GSD is twice that of Satellite A",
+      "GSD depends only on pixel size on the detector, not altitude"
+     ],
+     "answer": 2
+    },
+    {
+     "id": "q43",
+     "num": "43",
+     "type": "mc",
+     "prompt": "Strong El Niño events have a measurable influence on the global carbon cycle. What is one observed effect of a major El Niño on atmospheric CO₂?",
+     "points": 1,
+     "topic": "d",
+     "answerSource": "key",
+     "explanation": "El Niño droughts and fires weaken the tropical land sink, so CO₂ grows faster (e.g. the record rises in 1998 and 2015-16).",
+     "choices": [
+      "CO₂ levels drop significantly as warmer oceans during El Niño absorb excess carbon from the air",
+      "CO₂ rises faster because tropical drought and heat suppress plant uptake and lead to fires, causing more carbon to remain in the atmosphere",
+      "There is little to no change in CO₂ growth rate, since the carbon cycle is insensitive to short-term climate variations",
+      "CO₂ is drawn down faster because El Niño driven cloud cover boosts photosynthesis globally"
+     ],
+     "answer": 1
+    },
+    {
+     "id": "q44",
+     "num": "44",
+     "type": "mc",
+     "prompt": "Which statement best describes what happens to the human emitted CO₂ in the global carbon cycle today?",
+     "points": 1,
+     "topic": "d",
+     "answerSource": "key",
+     "explanation": "The airborne fraction is about 45%; the ocean takes up roughly a quarter and land vegetation roughly 30%.",
+     "choices": [
+      "Only about half of CO₂ emissions remain in the atmosphere; the rest is taken up by land plants and the oceans as carbon sinks",
+      "Virtually all CO₂ emitted by human activities accumulates in the atmosphere, with negligible absorption by natural systems",
+      "The oceans absorb over 90% of our CO₂ emissions each year, preventing most atmospheric buildup",
+      "Wildfires and volcanic eruptions offset human CO₂ by consuming an equal amount of carbon annually"
+     ],
+     "answer": 0
+    },
+    {
+     "id": "q45",
+     "num": "45",
+     "type": "mc",
+     "prompt": "Global sea level is rising as Earth's climate warms. What are the two primary drivers of global mean sea level rise?",
+     "points": 1,
+     "topic": "d",
+     "answerSource": "key",
+     "explanation": "Thermal expansion and melting land ice (glaciers and ice sheets) dominate; melting sea ice is already floating and barely changes sea level.",
+     "choices": [
+      "Pumping of groundwater for agriculture, which directly raises sea level globally",
+      "Increased rainfall over oceans and more rivers draining into the sea",
+      "Melting of sea ice and the expansion of ocean basins due to plate tectonics",
+      "Thermal expansion of seawater as the oceans warm, and added water from melting land ice"
+     ],
+     "answer": 3
+    }
+   ]
+  },
+  {
+   "title": "Free Response",
+   "questions": [
+    {
+     "id": "q46",
+     "num": "46",
+     "type": "free",
+     "prompt": "A hurricane is approaching the U.S. coast. A scientist wants to use three satellites to monitor it:\n- GOES: geostationary satellite with visible and infrared imagers\n- GPM (Global Precipitation Measurement): mission with a dual-frequency precipitation radar\n- MODIS: instrument on Aqua, a sun-synchronous polar-orbiting satellite\n\na. For each of the three satellites, state whether its main instrument is active or passive, and briefly explain why.\nb. Compare the orbit type and coverage of GOES vs. Aqua/MODIS. Why is it useful to have both geostationary and polar-orbiting data for a fast-changing storm?\nc. Describe one specific kind of information each system can provide about the hurricane (GOES, GPM, MODIS). Explain how combining all three helps scientists better understand the storm and its impacts.",
+     "points": 1,
+     "topic": "a",
+     "answerSource": "claude",
+     "confidence": "medium",
+     "explanation": "The test's key has no answer for this question; this model answer follows the standard instrument and orbit facts.",
+     "rubric": [
+      {
+       "text": "a. GOES imagers: passive (record reflected sunlight/emitted IR); GPM radar: active (sends microwave pulses, measures echoes); MODIS: passive",
+       "pts": 0.25
+      },
+      {
+       "text": "b. GOES stays over one spot ~35,786 km up, imaging every few minutes but at coarser resolution; Aqua is low (~705 km) and polar, giving finer detail and global coverage but only ~twice a day; together they give both frequent updates and detail",
+       "pts": 0.25
+      },
+      {
+       "text": "c. One kind of information from each: GOES = track, cloud-top temperatures, intensity trends/rapid intensification; GPM = 3-D rain structure and rain rates (eyewall, rainbands); MODIS = high-resolution cloud structure, SST/aerosol context",
+       "pts": 0.25
+      },
+      {
+       "text": "c. Combining them links the storm's evolution (GOES) with its internal rain structure (GPM) and detailed surface/cloud context (MODIS) to better forecast intensity, rainfall flooding and impacts",
+       "pts": 0.25
+      }
+     ],
+     "modelAnswer": "a. GOES's imagers are passive: they record reflected sunlight and emitted infrared. GPM's Dual-frequency Precipitation Radar is active: it sends microwave pulses and measures the echoes from raindrops. MODIS is passive: it records reflected and emitted radiation in 36 bands.\nb. GOES sits in geostationary orbit about 35,786 km above the equator, watching the same hemisphere continuously and imaging the storm every few minutes (as often as every 30-60 seconds), but at coarser resolution. Aqua is in a ~705 km sun-synchronous polar orbit, giving finer spatial detail and global coverage but only about two passes a day. A fast-changing storm needs GOES's constant updates, while the polar orbiter adds detailed snapshots.\nc. GOES tracks the storm's motion, cloud-top temperatures and intensity changes in near real time; GPM shows the 3-D structure of the rain (eyewall, rainbands) and rain rates under the clouds; MODIS gives high-resolution views of cloud structure and context such as sea surface temperature and aerosols. Together they connect the storm's track and intensity with its rainfall and environment, improving forecasts of intensification, flooding and storm surge impacts."
+    },
+    {
+     "id": "q47",
+     "num": "47",
+     "type": "free",
+     "prompt": "a. Describe two clear trends you see in the table over time. Then, using the ideas of albedo and energy balance, explain in your own words how the changes in snow cover are related to the changes in surface temperature.\nb. Explain the snow-albedo feedback in this region, using this case as your example. In 2-3 sentences, show how an initial warming can lead to additional warming.\nc. Name two different satellite instruments or data types that could be used to keep monitoring this region in the future. For each one, state what it measures and how that measurement would help scientists understand the ongoing climate or ecological impacts in this mountain area.",
+     "points": 1,
+     "topic": "c",
+     "answerSource": "claude",
+     "confidence": "high",
+     "explanation": "The test's key has no answer for this question; this model answer follows directly from the table and the snow-albedo feedback.",
+     "context": "You are analyzing satellite data for a mid-latitude mountain region that used to stay snow-covered for most of the winter. The table shows March averages from a combination of satellites for three different years:\nYear | Area snow-covered (%) | Mean surface albedo (0-1) | Mean land surface temp (°C)\n2000 | 80 | 0.65 | -3\n2010 | 65 | 0.55 | -1\n2020 | 50 | 0.45 | +1",
+     "figures": [
+      {
+       "src": 1,
+       "page": 9,
+       "imgs": [
+        "p9i1"
+       ]
+      }
+     ],
+     "rubric": [
+      {
+       "text": "a. Trends: snow cover falls (80% → 50%), albedo falls (0.65 → 0.45) while land surface temperature rises (−3 → +1 °C)",
+       "pts": 0.25
+      },
+      {
+       "text": "a. Explanation: less snow exposes darker ground, so albedo drops and more sunlight is absorbed; the extra absorbed energy raises the surface temperature",
+       "pts": 0.25
+      },
+      {
+       "text": "b. Snow-albedo feedback: initial warming melts snow → lower albedo → more absorption → more warming → more melting (a self-reinforcing positive feedback)",
+       "pts": 0.25
+      },
+      {
+       "text": "c. Two instruments/data types with what they measure and why, e.g. MODIS/VIIRS snow cover and albedo, Landsat/ECOSTRESS land surface temperature, NDVI for vegetation change, GRACE or SAR/lidar for snow water storage and snow depth",
+       "pts": 0.25
+      }
+     ],
+     "modelAnswer": "a. From 2000 to 2020 the snow-covered area fell from 80% to 50% and the mean albedo fell from 0.65 to 0.45, while the March land surface temperature rose from −3 °C to +1 °C. Snow is very reflective; as it disappears, darker rock, soil and vegetation are exposed, so the surface reflects less and absorbs more sunlight. That extra absorbed energy shifts the energy balance toward warming, raising the surface temperature.\nb. An initial warming melts some snow, which lowers the albedo of the region. The darker surface absorbs more solar energy and warms further, which melts even more snow, so the initial warming is amplified: a positive feedback.\nc. MODIS or VIIRS: daily snow cover and surface albedo, to track how fast the snowpack is shrinking and how the energy balance is changing. Landsat thermal or ECOSTRESS: land surface temperature at fine resolution, to map warming and heat stress on mountain vegetation. (Also: NDVI from Landsat/Sentinel-2 for vegetation moving upslope; GRACE or SAR/lidar for snow water storage and snow depth, important for downstream water supply.)"
+    }
+   ]
+  }
+ ]
+}

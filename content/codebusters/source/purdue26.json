@@ -1,0 +1,352 @@
+{
+ "id": "purdue26",
+ "title": "Purdue Invitational 2026",
+ "tournament": "Purdue Invitational",
+ "year": 2026,
+ "division": "C",
+ "timeLimit": 50,
+ "officialKey": true,
+ "notes": "Purdue University Science Olympiad (PUSO) Invitational 2026 (2025-26 season), Division C. Answers are from the official key, checked by decoding each cipher. The three Hill cipher questions were left out because Hill isn't in the 2027 rules, and the timed-question and special bonuses aren't scored.",
+ "skipped": [
+  {
+   "num": "1",
+   "reason": "Hill cipher isn't in the 2027 rules"
+  },
+  {
+   "num": "13",
+   "reason": "Hill cipher isn't in the 2027 rules"
+  },
+  {
+   "num": "14",
+   "reason": "Hill cipher isn't in the 2027 rules"
+  },
+  {
+   "num": "Timed bonus",
+   "reason": "timing bonus and special-bonus points aren't scored here"
+  }
+ ],
+ "sections": [
+  {
+   "title": "Codebusters",
+   "questions": [
+    {
+     "id": "qtimed",
+     "num": "Timed",
+     "type": "cipher",
+     "prompt": "Decode the following Aristocrat encoded using a K1 alphabet, which is a line from Purdue's fight song. (On the real test this was the timed question.)",
+     "points": 325,
+     "topic": "a",
+     "ciphertext": "PJKH WGH FHKQYJ BPJHJ ZPJ BKLKYP YFHJKIY QZY AKTTJD,\nNQTTJI BQZP RWD WGH AWQMJY HKQYJ.",
+     "answer": "HEAR OUR PRAISE WHERE THE WABASH SPREADS ITS VALLEY, FILLED WITH JOY OUR VOICES RAISE.",
+     "answerSource": "key",
+     "explanation": "K1 Aristocrat. ZPJ is THE and WGH (twice) is OUR; BKLKYP (pattern ABCBDA) is WABASH, and FHKQYJ / HKQYJ are PRAISE / RAISE."
+    },
+    {
+     "id": "q2",
+     "num": "2",
+     "type": "cipher",
+     "prompt": "Solve this K1 Xenocrypt, which is a translation of a quote by Anne Frank.",
+     "points": 379,
+     "topic": "b",
+     "ciphertext": "BDN WKJKELVVZMZ NM BDN XKPLN CNXRK BDN NMANJKJ XL DX\nMNRDXPZ AKJK NWANIKJ K WNTZJKJ NV WDXPZ.",
+     "answer": "QUÉ MARAVILLOSO ES QUE NADIE TENGA QUE ESPERAR NI UN SEGUNDO PARA EMPEZAR A MEJORAR EL MUNDO.",
+     "answerSource": "key",
+     "explanation": "K1 Spanish Xenocrypt. BDN (three times) is QUE, K alone is A and N is E; WKJKELVVZMZ (MARAVILLOSO) has the double L. Translation: How wonderful it is that no one has to wait even a second to start improving the world."
+    },
+    {
+     "id": "q3",
+     "num": "3",
+     "type": "cipher",
+     "prompt": "Solve this Aristocrat encoded with a K2 alphabet, which is a quote from Purdue President Mung Chiang's inaugural speech.",
+     "points": 222,
+     "topic": "a",
+     "ciphertext": "VCTK QTJMQTI GX RLJMHZRTKRX, GLDHTOJZFTOP RCLLPT QL\nZDJ CDBCTO ZKI QLSRC QCT AZRT LA QCT JLLK.",
+     "answer": "WHEN TEMPTED BY COMPLACENCY, BOILERMAKERS CHOOSE TO AIM HIGHER AND TOUCH THE FACE OF THE MOON.",
+     "answerSource": "key",
+     "explanation": "K2 Aristocrat. QCT (twice) is THE and T is E; GLDHTOJZFTOP is BOILERMAKERS, a natural guess for a Purdue quote."
+    },
+    {
+     "id": "q4",
+     "num": "4",
+     "type": "cipher",
+     "prompt": "Solve this K2 Xenocrypt, which is a quote by Pablo Neruda describing the source of our happiness.",
+     "points": 358,
+     "topic": "b",
+     "ciphertext": "FZ NIFBABPZP IQ BJRIOBLO, JL IWRIOBLO; MLO FL RZJRL,\nJL PIMIJPI PI FL ÑTI RIJIGLQ, QBJL PI FL ÑTI QLGLQ.",
+     "answer": "LA FELICIDAD ES INTERIOR, NO EXTERIOR; POR LO TANTO, NO DEPENDE DE LO QUE TENEMOS, SINO DE LO QUE SOMOS.",
+     "answerSource": "key",
+     "explanation": "K2 Spanish Xenocrypt. FL ÑTI (twice) is LO QUE, and BJRIOBLO / IWRIOBLO are INTERIOR / EXTERIOR. Translation: Happiness is internal, not external; therefore, it does not depend on what we have, but on what we are."
+    },
+    {
+     "id": "q5",
+     "num": "5",
+     "type": "cipher",
+     "prompt": "Find the keyword that was used to create this K3 Aristocrat, which is a quote by Amelia Earhart. The keyword is 5 letters long. (Only the keyword is graded.)",
+     "points": 362,
+     "topic": "a",
+     "ciphertext": "XPNQO NATV VSZ VP FP VIJOHT LT NQO ILWQ VSJQF. XIQO\nVIQZ GLJB, VIQJS GLJBASQ NATV CQ CAV L DILBBQOHQ VP\nPVIQST.",
+     "answer": "EQUAL",
+     "answerSource": "key",
+     "explanation": "The plaintext is: WOMEN MUST TRY TO DO THINGS AS MEN HAVE TRIED. WHEN THEY FAIL, THEIR FAILURE MUST BE BUT A CHALLENGE TO OTHERS. In a K3 alphabet both alphabets are the same keyed alphabet, shifted; filling in the table recovers EQUALBCDFGH..., so the keyword is EQUAL.",
+     "freeErrors": 0
+    },
+    {
+     "id": "q6",
+     "num": "6",
+     "type": "cipher",
+     "prompt": "Solve this Aristocrat, which is a line from the Purdue Hymn.",
+     "points": 150,
+     "topic": "a",
+     "ciphertext": "KASFD WE PRD XMWMFR, JB CMNDY RSSFJDT AMBY, FPMBYF\nSAY LQTYQD, FDTDBD MBY VTMBY.",
+     "answer": "CLOSE BY THE WABASH, IN FAMED HOOSIER LAND, STANDS OLD PURDUE, SERENE AND GRAND.",
+     "answerSource": "key",
+     "explanation": "Aristocrat. PRD is THE and MBY is AND; XMWMFR is WABASH again, and LQTYQD (PURDUE) has the repeated U."
+    },
+    {
+     "id": "q7",
+     "num": "7",
+     "type": "cipher",
+     "prompt": "Solve this cryptarithm regarding the mental state of Purdue University students. Use the values 36097 5072 978214 to show your solution.",
+     "points": 165,
+     "topic": "i",
+     "ciphertext": "   PURDUE\n+ COLLEGE\n---------\n  CHOPPED\n\nDecode: 36097 5072 978214",
+     "answer": "GROUP COPE UPHELD",
+     "answerSource": "key",
+     "explanation": "PURDUE + COLLEGE = CHOPPED solves as O=0, L=1, E=2, G=3, D=4, C=5, R=6, P=7, H=8, U=9 (796492 + 5011232 = 5807724). So 36097 = GROUP, 5072 = COPE and 978214 = UPHELD.",
+     "freeErrors": 0
+    },
+    {
+     "id": "q8",
+     "num": "8",
+     "type": "cipher",
+     "prompt": "Solve this basketball-related Baconian that broke my heart as a Midwest native. The first four letters of the plaintext are THEI.",
+     "points": 194,
+     "topic": "c",
+     "ciphertext": "NABOCDEPQRFGSHIJTKLMAUVBCDEFWXGYHIJKLMABCZNDEFGHIJKOP\nQLMABCDEFGRHIJSKLTMABCUDEFVWGXHIJKYLMAZNBCODEPFGHQIRS\nJKLMATUBVCWDXYZEFNGHIOPQJKRLMABSCTDUEFGHVWIJKLMABCXDY\nEZFGHNIOJPKLMABCQDEFRSGHTIUJVWKLMXABCDEFGYHIJKZLMNABO\nPCQDRESTFUGHIVJKLWXMABYCZDEFGNOHIJKPQLRMASBCDTUVEFWGH\nIXYZJKNLOMABCDEPFQRGHSTIUJKVLWMAXBYZCDENOFGPHIJQRSKTL\nMAUBCDVWEXYFGHZIJKLMABNCDEF",
+     "answer": "THE INDIANA PACERS WENT FROM THE FINALS LAST YEAR TO MISSING THE PLAYOFFS THIS YEAR.",
+     "answerSource": "key",
+     "explanation": "Baconian (24-letter alphabet) with two alphabets woven together: letters A to M (cycling ABC...M) are A and letters N to Z (cycling NOP...Z) are B. NABOC = BAABA = T, DEPQR = AABBB = H."
+    },
+    {
+     "id": "q9",
+     "num": "9",
+     "type": "cipher",
+     "prompt": "Solve this subtraction cryptarithm involving team balance and cohesion. Use the values 4059055215 7657 2 53824 to show your solution.",
+     "points": 210,
+     "topic": "i",
+     "ciphertext": "   LIQUID\n-    TEAM\n--------\n    MELTS\n\nDecode: 4059055215 7657 2 53824",
+     "answer": "DISMISSALS TEST A SQUAD",
+     "answerSource": "key",
+     "explanation": "LIQUID - TEAM = MELTS solves as I=0, L=1, A=2, Q=3, D=4, S=5, E=6, T=7, U=8, M=9 (103804 - 7629 = 96175). So the values read DISMISSALS TEST A SQUAD.",
+     "freeErrors": 0
+    },
+    {
+     "id": "q10",
+     "num": "10",
+     "type": "cipher",
+     "prompt": "Decrypt this Nihilist Substitution cipher about an Indiana sports legend using Polybius key BIRD and keyword CELTIC.",
+     "points": 125,
+     "topic": "f",
+     "ciphertext": "56 56 53 66   66 56 66   37 45 66\n44 36 32 44 64 66 26   65 46 44\n43 66 55 65   75 57 77   96 27 55 65   66 67   87 56 36 75\n67 73   88 37 43 34 44   47 78 26   75 56 67   53 59 46 65\n35 57   44 88   23 75   53 57 47 67 24 55 45   37 45 79 57 55 35",
+     "answer": "ONCE YOU ARE LABELED THE BEST, YOU WANT TO STAY UP THERE, AND YOU CAN'T DO IT BY LOAFING AROUND.",
+     "answerSource": "key",
+     "explanation": "Polybius square from BIRD (rows BIRDA / CEFGH / KLMNO / PQSTU / VWXYZ). CELTIC gives the key numbers 21 22 32 44 12 21; subtract in turn: 56 - 21 = 35 = O, 56 - 22 = 34 = N, 53 - 32 = 21 = C."
+    },
+    {
+     "id": "q11",
+     "num": "11",
+     "type": "cipher",
+     "prompt": "Decrypt this 5x5 Checkerboard cipher about strategy board games using row keyword DIALS, column keyword MOVES and Polybius key CHECKMATE.",
+     "points": 155,
+     "topic": "g",
+     "ciphertext": "AO AE LE IO DV IM IE   AS IS\nDM DO DV DM DE DV LV LE   AS LV\nDM AV IM LE LE AO DM IM AV   DM DO DV LE LE,   AO\nLM LV DV IS DV LV   IS AO SM DV   IE AO DS DV AE LE AO AS AE IM AV\nDM DO DV LE LE   SO AO IO DO   DS LS AV IO AO SM DV LV LE DV\nIO AO DS DV   IO LV IM SM DV AV",
+     "answer": "INSTEAD OF CHECKERS OR CLASSICAL CHESS, I PREFER FIVE DIMENSIONAL CHESS WITH MULTIVERSE TIME TRAVEL.",
+     "answerSource": "key",
+     "explanation": "Checkerboard: square from CHECKMATE (CHEKM / ATBDF / GILNO / PQRSU / VWXYZ); the first letter of each pair gives the row from DIALS and the second the column from MOVES. AO = row 3, column 2 = I; AE = row 3, column 4 = N."
+    },
+    {
+     "id": "q12",
+     "num": "12",
+     "type": "cipher",
+     "prompt": "Decode this Nihilist Substitution cipher with Polybius key CRYPTOGRAPHY and keyword INCONSEQUENTIALITY. The quote is from Frank Abagnale.",
+     "points": 333,
+     "topic": "f",
+     "ciphertext": "49 67 43   42 86 86 45\n89 83 43 94 27 66\n34 62 76 29 64 49 75 23   55 88   66 75 76   66 56 66 30   68 68\n92 77 29 54 85 65 33 53 74   86 53 55 86 64 74   49 77   46\n86 57 48 45   57 86 42   46 94 57 66 76 82   47 96 47 77 38 54\n67 47 45 49   94 54 52 75 57   47 68 83   54 55 36 85 66 72",
+     "answer": "THE ONLY SECURE COMPUTER IS ONE THAT IS UNPLUGGED, LOCKED IN A SAFE, AND BURIED TWENTY FEET UNDER THE GROUND.",
+     "answerSource": "key",
+     "explanation": "Polybius square from CRYPTOGRAPHY (rows CRYPT / OGAHB / DEFIK / LMNQS / UVWXZ). The 18-letter keyword INCONSEQUENTIALITY gives 34 43 11 21 43 45 ...; subtract in turn: 49 - 34 = 15 = T, 67 - 43 = 24 = H, 43 - 11 = 32 = E."
+    },
+    {
+     "id": "q15",
+     "num": "15",
+     "type": "cipher",
+     "prompt": "Decrypt this Porta cipher about Indiana motorsports with keyword INDYCAR.",
+     "points": 240,
+     "topic": "e",
+     "ciphertext": "CNS DGEYDX UFOAY LLWL VNK KCSF ERAVHFM\nQNJB VAYBRLV OM EGNTZYKUMT URAQTSF LK\nXOFM BFV IT HVR LYODHK GPAXS GBBLB OM\nHVR NZHOX DNXV",
+     "answer": "THE PURDUE GRAND PRIX HAS OVER SEVENTY CARS COMPETE IN QUALIFYING MATCHES TO EARN ONE OF THE THIRTY-THREE SPOTS IN THE FINAL RACE.",
+     "answerSource": "key",
+     "explanation": "Porta with keyword INDYCAR written over the letters again and again. C under I gives T, N under N gives H, S under D gives E; HVR (THE) shows up twice because it falls under the same key letters."
+    },
+    {
+     "id": "q16",
+     "num": "16",
+     "type": "cipher",
+     "prompt": "Solve this Complete Columnar transposition cipher about Purdue aerospace clubs with a crib of ROCKETS.",
+     "points": 211,
+     "topic": "h",
+     "ciphertext": "PRSFC EAAHT XURFD TAHIU EHUCM IRNML DOGEO EITLA\nLNTEP AANEH ALNRO REONE ISBLC EDPFE NCTUA KTSGR\nFETTD CSR",
+     "answer": "PURDUE SPACE PROGRAM OFFERS NINE DIFFERENT TECHNICAL TEAMS THAT ALL BUILD AND LAUNCH ROCKETS TOGETHER",
+     "answerSource": "key",
+     "explanation": "Complete columnar with 8 columns (88 letters = 8 columns of 11; the last letter is X padding). Cut the ciphertext into 11-letter columns and order them so ROCKETS reads across."
+    },
+    {
+     "id": "q17",
+     "num": "17",
+     "type": "cipher",
+     "prompt": "A quote by France A. Córdova has been encoded using the Complete Columnar cipher for you to decode. You are told that the quote has TAUGHT somewhere in it.",
+     "points": 310,
+     "topic": "h",
+     "ciphertext": "SEUEE TOFIL LIHOX UHPXC UAREV BHLHX TOYDR ATVRU\nWNBNS IPOUI SYEVR IRYGX IHTRE HHOEO SEDIR RAUPE\nGLSYE EEPEX OTREN AUOCI LCETX",
+     "answer": "IT IS OUR HOPE THAT YOUR PURDUE EXPERIENCE HAS TAUGHT YOU A LOVE FOR SERVICE. YOUR LIVES WILL BE ENRICHED BY HELPING OTHERS.",
+     "answerSource": "key",
+     "explanation": "Complete columnar with 7 columns (105 letters = 7 columns of 15; the last 5 letters are X padding). Cut the ciphertext into 15-letter columns and order them so TAUGHT reads across."
+    },
+    {
+     "id": "q18",
+     "num": "18",
+     "type": "cipher",
+     "prompt": "A quote by Stephen Sprouse has been encoded using the Complete Columnar cipher for you to decode. You are told that the quote has KIND somewhere in it.",
+     "points": 152,
+     "topic": "h",
+     "ciphertext": "EILUD ANISA DMDCX GUCMI AKODR AAALX IWNUS IADNT\nLFLPE RPOBN NIFUI NRNAX",
+     "answer": "I GREW UP IN COLUMBUS, INDIANA, A KIND OF INDUSTRIAL AND FARMLAND PLACE.",
+     "answerSource": "key",
+     "explanation": "Complete columnar with 4 columns (60 letters = 4 columns of 15; the last 3 letters are X padding). Cut the ciphertext into 15-letter columns and order them so KIND reads across."
+    },
+    {
+     "id": "q19",
+     "num": "19",
+     "type": "cipher",
+     "prompt": "The following symbols are a Baconian cipher of a quote by Mitch Daniels. You are told that the deciphered text contains LEAP somewhere.",
+     "points": 265,
+     "topic": "c",
+     "ciphertext": "ꝕꝑꝔ₽Ᵽꝓꝑ₽ꝒⱣꝑꝕꝔ₽ⱣꝓꝒꝑꝕꝔ₽ꝓꝒⱣꝕꝔꝓꝑ₽ⱣꝒꝕꝑꝔꝓ₽ꝒⱣꝕꝔꝓꝑ₽ꝒⱣꝑꝕꝔꝓꝒꝕ₽Ꝕ\nⱣꝓꝒꝕꝔꝑ₽ꝓꝒⱣꝕꝑꝔ₽Ᵽꝓꝑ₽ꝒꝕꝔꝓⱣꝒꝑꝕꝔꝓꝒꝕꝔꝓ₽ꝒꝕꝔꝓꝒꝕꝔⱣꝑꝓꝒꝕꝔ₽Ᵽꝓꝑ₽ꝒⱣ\nꝕꝔꝑꝓꝒꝕꝔꝓꝒꝕ₽ꝔꝓⱣꝒꝑꝕꝔꝓꝒ₽ⱣꝕꝔꝓꝒꝑ₽ꝕⱣꝔꝓꝑꝒꝕꝔ₽ⱣꝑꝓꝒꝕꝔꝓ₽ꝒꝕⱣꝔꝓꝒꝑ₽\nꝕꝔⱣꝓꝒꝕꝔꝓꝒꝕꝔꝓꝑ₽ꝒꝕⱣꝔꝓꝑꝒꝕ₽ꝔⱣꝓꝒꝕꝑꝔꝓꝒꝕꝔꝓꝒꝕ₽ⱣꝑꝔ",
+     "answer": "MOVE THE WORLD FORWARD BY TAKING THAT GIANT LEAP.",
+     "answerSource": "key",
+     "explanation": "Baconian (24-letter alphabet): the P's with a curl or flourish (Ꝓ ꝓ Ꝕ ꝕ) are A and the P's with a straight stroke (₽ Ᵽ ꝑ) are B. The first five symbols ꝕ ꝑ Ꝕ ₽ Ᵽ give ABABB = M."
+    },
+    {
+     "id": "q20",
+     "num": "20",
+     "type": "cipher",
+     "prompt": "Solve this K1 Patristocrat, which is a quote by James R. Vaught. You are told that the quote has WORLD somewhere in it.",
+     "points": 592,
+     "topic": "a",
+     "ciphertext": "NFJVQ IWMUQ ILSMZ QVQEG EFFGH IJKGL MIFYK PGSQA\nFIVPM KPVJG QIMVV CFYGF EGSJL AFIVP FZQIG SQHML\nGFKQS YKPIQ PEJEG CCQMI L",
+     "answer": "BOILERMAKERS HAVE LEFT FOOTPRINTS AROUND THE WORLD, AND LITERALLY OUT OF THIS WORLD, OVER THE PAST ONE HUNDRED FIFTY YEARS.",
+     "answerSource": "key",
+     "explanation": "K1 Patristocrat (the plain alphabet is keyed with FOOTPRINTS). WORLD = AFIVP appears twice; NFJVQIWMUQIL at the start is BOILERMAKERS."
+    },
+    {
+     "id": "q21",
+     "num": "21",
+     "type": "cipher",
+     "prompt": "A quote by Mung Chiang has been encoded using the K3 Aristocrat cipher for you to decode. What was the keyword used to encode the cipher? (Only the keyword is graded.)",
+     "points": 314,
+     "topic": "a",
+     "ciphertext": "JZ'F ZGI AGX XEIC ZGI AGPZ. RXL WIIB ZX FLKKXCZ RXLC\nZIPV ZX PNNXVKHJFG RXLC VJFFJXW. HJEJWQ JF QJEJWQ.",
+     "answer": "LEADERSHIP",
+     "answerSource": "key",
+     "explanation": "The plaintext is: IT'S THE WHO OVER THE WHAT. YOU NEED TO SUPPORT YOUR TEAM TO ACCOMPLISH YOUR MISSION. LIVING IS GIVING. In a K3 alphabet both alphabets are the same keyed alphabet, shifted; filling in the table recovers LEADRSHIPBC..., so the keyword is LEADERSHIP.",
+     "freeErrors": 0
+    },
+    {
+     "id": "q22",
+     "num": "22",
+     "type": "cipher",
+     "prompt": "A quote by Wilbur Wright has been encoded using the K1 Aristocrat cipher for you to decode. What was the K1 keyword used to encode it? (Only the keyword is graded.)",
+     "points": 183,
+     "topic": "a",
+     "ciphertext": "VW MRKJ LWIKL RV I NIGU. EWAK LZKHVPZQ WO RVZHGGHNZ\nIVJ NQIKINZHK CRGG PRBH EWA WXXWKZAVRZRHL ZW GHIJ.",
+     "answer": "LEADERS",
+     "answerSource": "key",
+     "explanation": "The plaintext is: NO BIRD SOARS IN A CALM. YOUR STRENGTH OF INTELLECT AND CHARACTER WILL GIVE YOU OPPORTUNITIES TO LEAD. In a K1 alphabet the keyword is in the plain alphabet; writing the cipher letter under each plain letter shows the plain alphabet keyed with LEADERS (LEADRS...).",
+     "freeErrors": 0
+    },
+    {
+     "id": "q23",
+     "num": "23",
+     "type": "cipher",
+     "prompt": "The following quote needs to be decoded with the Porta cipher with a keyword of LIFE.",
+     "points": 139,
+     "topic": "e",
+     "ciphertext": "B Y T N S\nB E S W X\nC T W K U\nR S D E X\nJ J X D U\nK H P M U\nX R W T T\nC B R X L\nB H X D S\nJ X N Q D\nD X J J A\nT M W T R\nB B P U W\nC J X A R\nO X M R V",
+     "answer": "THE LAST DEGREE OF CAUTION IS COWARDICE. CERTAINTY IS AN ILLUSION, PERFECT SAFETY IS A MIRAG",
+     "answerSource": "key",
+     "explanation": "Porta with keyword LIFE written over the letters again and again. B under L gives T, Y under I gives H, T under F gives E. The 75 letters stop at MIRAG: the final E of MIRAGE was cut off on the test."
+    },
+    {
+     "id": "q24",
+     "num": "24",
+     "type": "cipher",
+     "prompt": "Astronomers notice this cryptic message echoing from deep within the space chasm. It's actually a quote by famous Purdue University alumnus Neil Armstrong, encoded with a Porta cipher using a keyword of DIPLOMA. What does it say?",
+     "points": 353,
+     "topic": "e",
+     "ciphertext": "W CONGQ JS'AY YHOAU CH BOX ZAKG TYVNGBY\nNM'M VM COW GTGGAY JZ AUS YARUH OSZGY\nMI SOTY UOTYZVGYYM. VF'B VG MNR MRMCKX\nBT YPA XXRB ZGIYL FADS... EY'LR\nDVJCPLRR CH VH AUSBY BOOAUB QCLA NE\nBUQTIA EFPR AJFFAYST.",
+     "answer": "I THINK WE'RE GOING TO THE MOON BECAUSE IT'S IN THE NATURE OF THE HUMAN BEING TO FACE CHALLENGES. IT'S BY THE NATURE OF HIS DEEP INNER SOUL... WE'RE REQUIRED TO DO THESE THINGS JUST AS SALMON SWIM UPSTREAM.",
+     "answerSource": "key",
+     "explanation": "Porta with keyword DIPLOMA written over the letters again and again (apostrophes skipped). W under D gives I, C under I gives T, O under P gives H."
+    },
+    {
+     "id": "q25",
+     "num": "25",
+     "type": "cipher",
+     "prompt": "Solve this K1 Aristocrat with the keyword EARTHLING, decoding to a quote by famous Purdue University alumnus Neil Armstrong.",
+     "points": 340,
+     "topic": "a",
+     "ciphertext": "B WK, WCG VQVX RBAA EV, W RZBYV OLFJO, MLFJVY\nMXLYVFYLX, CVXGT VCDBCVVX.",
+     "answer": "I AM, AND EVER WILL BE, A WHITE SOCKS, POCKET PROTECTOR, NERDY ENGINEER.",
+     "answerSource": "key",
+     "explanation": "K1 Aristocrat: write the plain alphabet keyed with EARTHLING (EARTHLINGBCDF...) and slide the straight alphabet under it. B and W alone are I and A; VCDBCVVX (ENGINEER) has the double E."
+    },
+    {
+     "id": "q26",
+     "num": "26",
+     "type": "cipher",
+     "prompt": "A quote from Purdue University president Mung Chiang's inaugural message has been received. You are told that the quote has BOILERMAKERS in it corresponding to the encoded text V G K S T G A H L N F U E S C, meaning A = .x.; C = .xx; E = .-.; F = -.-; G = ..x; H = -.x; K = ---; L = --x; N = .-x; S = x..; T = x.-; U = x.x; V = x-.. What does it say?",
+     "points": 450,
+     "topic": "d",
+     "ciphertext": "O  S  G  B  C  F  B  L  H  I  A  H  K  V  X  B  G\nT  M  B  S  G\nV  H  P  A  M  D  T  G  B  B  H  A  G\nV  G  K  S  T  G  A  H  L  N  F  U  E  S  C\nN  F  B  Y  L  G  M  P\nZ  L  O  B  S  W  S  S  B  R",
+     "answer": "WHEN CONFRONTED WITH CHALLENGES, BOILERMAKERS ACT WITH OPTIMISM.",
+     "answerSource": "key",
+     "explanation": "Fractionated Morse with keyword PIGEON (P = ..., I = ..-, G = ..x, E = .-., O = .--, N = .-x). The crib gives 13 table entries; the rows break at word boundaries, which helps place WHEN, WITH and CHALLENGES."
+    },
+    {
+     "id": "q27",
+     "num": "27",
+     "type": "cipher",
+     "prompt": "Solve this K2 Aristocrat decoding to a lyric from a song that's become a \"vocal stim\" for some social media users. You've been given the codeword: COPYRIGHTS.",
+     "points": 450,
+     "topic": "a",
+     "ciphertext": "V AVGUML HUFH UMFSMO UFL F YUPOM HP KFZZ DPT TY HP\nUPZL F KPOSMIGFHVPO FJPTH YIPJZMCG QMHHVO' HPTQU.",
+     "answer": "I WISHED THAT HEAVEN HAD A PHONE TO CALL YOU UP TO HOLD A CONVERSATION ABOUT PROBLEMS GETTIN' TOUGH.",
+     "answerSource": "key",
+     "explanation": "K2 Aristocrat: the cipher alphabet is keyed with COPYRIGHTS (COPYRIGHTSABDE...), slid under the straight plain alphabet. V and F alone are I and A, HP (three times) is TO."
+    },
+    {
+     "id": "q28",
+     "num": "28",
+     "type": "cipher",
+     "prompt": "Decode this 5x5 Checkerboard cipher taken from the famous 90s comic, Calvin and Hobbes. You've been given the Polybius key DISCOVERY.",
+     "points": 232,
+     "topic": "g",
+     "ciphertext": "RC ME UE HF HS\nRC UA OE OF US\nUE RC US UC US\nOC HF OC HS RF\nOE UA US HE UA\nRF HS HS MA UA\nRC UC HS OF UA\nOA HS HF UA OF\nHC",
+     "answer": "WHY DO WE PLAY WAR AND NOT PEACE? TOO FEW ROLE MODELS.",
+     "answerSource": "key",
+     "explanation": "Checkerboard: square from DISCOVERY (DISCO / VERYA / BFGHK / LMNPQ / TUWXZ), row keyword HUMOR and column keyword FACES. RC = row 5, column 3 = W; ME = row 3, column 4 = H."
+    }
+   ]
+  }
+ ]
+}

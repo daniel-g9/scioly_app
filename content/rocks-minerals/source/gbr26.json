@@ -1,0 +1,1290 @@
+{
+ "id": "gbr26",
+ "title": "Greenbrier Invitational 2026",
+ "tournament": "Greenbrier Invitational",
+ "year": 2026,
+ "division": "C",
+ "timeLimit": 50,
+ "officialKey": true,
+ "notes": "Greenbrier Invitational, January 10, 2026. Answers are from the official key; photos come from the station image sheet. One key answer was corrected: malachite, not azurite, is the more stable copper carbonate at Earth's surface (question 55); question 56 was reworded to match.",
+ "skipped": [],
+ "sections": [
+  {
+   "title": "Station A [5]",
+   "questions": [
+    {
+     "id": "q1",
+     "num": "1",
+     "type": "short",
+     "prompt": "What rock is shown in Image 1?",
+     "points": 1,
+     "topic": "c",
+     "answerSource": "key",
+     "explanation": "Pale, frothy, glassy rock full of tiny vesicles: pumice.",
+     "figures": [
+      {
+       "src": 2,
+       "page": 1,
+       "box": [
+        0.17,
+        0.05,
+        0.83,
+        0.479
+       ]
+      }
+     ],
+     "accept": [
+      "pumice"
+     ]
+    },
+    {
+     "id": "q2",
+     "num": "2",
+     "type": "short",
+     "prompt": "What rock is shown in Image 2?",
+     "points": 1,
+     "topic": "c",
+     "answerSource": "key",
+     "explanation": "Reddish-to-dark rock with large, coarse vesicles: scoria.",
+     "figures": [
+      {
+       "src": 2,
+       "page": 1,
+       "box": [
+        0.123,
+        0.471,
+        0.877,
+        0.9
+       ]
+      }
+     ],
+     "accept": [
+      "scoria",
+      "red scoria"
+     ]
+    },
+    {
+     "id": "q3",
+     "num": "3",
+     "type": "mc",
+     "prompt": "Which of these two rocks is denser than water?",
+     "points": 1,
+     "topic": "c",
+     "answerSource": "key",
+     "context": "Image 1 is pumice and Image 2 is scoria.",
+     "explanation": "Pumice's sealed vesicles let it float; scoria has thicker walls and sinks.",
+     "figures": [
+      {
+       "src": 2,
+       "page": 1,
+       "box": [
+        0.17,
+        0.05,
+        0.83,
+        0.479
+       ]
+      },
+      {
+       "src": 2,
+       "page": 1,
+       "box": [
+        0.123,
+        0.471,
+        0.877,
+        0.9
+       ]
+      }
+     ],
+     "choices": [
+      "1",
+      "2",
+      "Neither",
+      "Both"
+     ],
+     "answer": 1
+    },
+    {
+     "id": "q4",
+     "num": "4",
+     "type": "short",
+     "prompt": "The color difference between these two rocks reflects differing amounts of what common compound?",
+     "points": 1,
+     "topic": "c",
+     "answerSource": "key",
+     "context": "Image 1 is pumice and Image 2 is scoria.",
+     "explanation": "Light pumice is silica-rich (felsic); dark scoria is lower in silica and richer in Fe-Mg minerals.",
+     "accept": [
+      "silica",
+      "SiO₂",
+      "SiO2",
+      "silicon dioxide"
+     ]
+    },
+    {
+     "id": "q5",
+     "num": "5",
+     "type": "mc",
+     "prompt": "Based on your answer to the previous question, which rock is more felsic?",
+     "points": 1,
+     "topic": "c",
+     "answerSource": "key",
+     "context": "Image 1 is pumice and Image 2 is scoria.",
+     "explanation": "Felsic means silica-rich and light-colored: pumice.",
+     "choices": [
+      "1",
+      "2"
+     ],
+     "answer": 0
+    }
+   ]
+  },
+  {
+   "title": "Station B [9]",
+   "questions": [
+    {
+     "id": "q6",
+     "num": "6",
+     "type": "short",
+     "prompt": "You perform a streak test on the object in Image 1 and it shows up red-brown. What mineral is causing this?",
+     "points": 1,
+     "topic": "a",
+     "answerSource": "key",
+     "explanation": "A red-brown streak is diagnostic of hematite (Fe₂O₃); the specimen is a banded iron formation.",
+     "figures": [
+      {
+       "src": 2,
+       "page": 2,
+       "box": [
+        0.141,
+        0.05,
+        0.859,
+        0.479
+       ]
+      }
+     ],
+     "accept": [
+      "hematite",
+      "haematite"
+     ]
+    },
+    {
+     "id": "q7",
+     "num": "7",
+     "type": "mc",
+     "prompt": "Was the structure in Image 1 formed in a marine, fluvial, or terrestrial environment?",
+     "points": 1,
+     "topic": "d",
+     "answerSource": "key",
+     "explanation": "Banded iron formations precipitated on the ancient sea floor as oxygen reacted with dissolved iron.",
+     "figures": [
+      {
+       "src": 2,
+       "page": 2,
+       "box": [
+        0.141,
+        0.05,
+        0.859,
+        0.479
+       ]
+      }
+     ],
+     "choices": [
+      "Marine",
+      "Fluvial",
+      "Terrestrial"
+     ],
+     "answer": 0
+    },
+    {
+     "id": "q8",
+     "num": "8",
+     "type": "short",
+     "prompt": "You perform a hardness test on the objects in Image 2, and they register as a 9 on the Mohs scale. What mineral are these?",
+     "points": 1,
+     "topic": "a",
+     "answerSource": "key",
+     "explanation": "Mohs 9 is corundum (Al₂O₃); red and blue crystals are its gem varieties.",
+     "figures": [
+      {
+       "src": 2,
+       "page": 2,
+       "box": [
+        0.196,
+        0.471,
+        0.804,
+        0.9
+       ]
+      }
+     ],
+     "accept": [
+      "corundum"
+     ]
+    },
+    {
+     "id": "q9",
+     "num": "9",
+     "type": "short",
+     "prompt": "What type of crystal structure is seen in Image 2?",
+     "points": 1,
+     "topic": "a",
+     "answerSource": "key",
+     "explanation": "Corundum forms six-sided barrel-shaped crystals; it is trigonal, in the hexagonal crystal family.",
+     "figures": [
+      {
+       "src": 2,
+       "page": 2,
+       "box": [
+        0.196,
+        0.471,
+        0.804,
+        0.9
+       ]
+      }
+     ],
+     "accept": [
+      "hexagonal",
+      "trigonal",
+      "hexagonal (trigonal)",
+      "rhombohedral"
+     ]
+    },
+    {
+     "id": "q10",
+     "num": "10",
+     "type": "short",
+     "prompt": "Both minerals in this station include which element as their anions?",
+     "points": 2,
+     "topic": "b",
+     "answerSource": "key",
+     "context": "Image 1 is a banded iron formation colored by hematite (Fe₂O₃); Image 2 shows corundum (Al₂O₃) crystals.",
+     "explanation": "Hematite (Fe₂O₃) and corundum (Al₂O₃) are both oxides, with O²⁻ as the anion.",
+     "accept": [
+      "oxygen",
+      "O",
+      "O²⁻",
+      "oxide"
+     ]
+    },
+    {
+     "id": "q11",
+     "num": "11",
+     "type": "numeric",
+     "prompt": "Both of these minerals have what amount of positive charge (give an integer) on their cations?",
+     "points": 1,
+     "topic": "b",
+     "answerSource": "key",
+     "context": "Image 1 is a banded iron formation colored by hematite (Fe₂O₃); Image 2 shows corundum (Al₂O₃) crystals.",
+     "explanation": "Fe³⁺ in hematite and Al³⁺ in corundum: two cations balance three O²⁻ in X₂O₃.",
+     "value": 3,
+     "tol": 0
+    },
+    {
+     "id": "q12",
+     "num": "12",
+     "type": "free",
+     "prompt": "Image 2 shows which two gemstone varieties of this mineral?",
+     "points": 2,
+     "topic": "a",
+     "answerSource": "key",
+     "explanation": "Red corundum (colored by Cr) is ruby; other colors, especially blue (Fe and Ti), are sapphire.",
+     "figures": [
+      {
+       "src": 2,
+       "page": 2,
+       "box": [
+        0.196,
+        0.471,
+        0.804,
+        0.9
+       ]
+      }
+     ],
+     "rubric": [
+      {
+       "text": "Ruby",
+       "pts": 1
+      },
+      {
+       "text": "Sapphire",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Ruby (red) and sapphire (blue)."
+    }
+   ]
+  },
+  {
+   "title": "Station C [9]",
+   "questions": [
+    {
+     "id": "q13",
+     "num": "13",
+     "type": "short",
+     "prompt": "What mineral is shown in Image 1?",
+     "points": 2,
+     "topic": "a",
+     "answerSource": "key",
+     "explanation": "Black-brown, shiny, flaky sheets that peel apart: biotite mica. (The key gives 1 point for just 'mica'.)",
+     "figures": [
+      {
+       "src": 2,
+       "page": 3,
+       "box": [
+        0.215,
+        0.05,
+        0.785,
+        0.479
+       ]
+      }
+     ],
+     "accept": [
+      "biotite",
+      "biotite mica",
+      "black mica"
+     ]
+    },
+    {
+     "id": "q14",
+     "num": "14",
+     "type": "short",
+     "prompt": "What type of cleavage does this mineral have?",
+     "points": 1,
+     "topic": "a",
+     "answerSource": "key",
+     "context": "Image 1 is biotite.",
+     "explanation": "Micas have one perfect basal cleavage, so they split into thin sheets.",
+     "accept": [
+      "basal",
+      "basal cleavage",
+      "perfect basal",
+      "one direction"
+     ]
+    },
+    {
+     "id": "q15",
+     "num": "15",
+     "type": "short",
+     "prompt": "What mineral is shown in Image 2?",
+     "points": 1,
+     "topic": "a",
+     "answerSource": "key",
+     "explanation": "Olive-green glassy granular crystals: olivine.",
+     "figures": [
+      {
+       "src": 2,
+       "page": 3,
+       "box": [
+        0.227,
+        0.471,
+        0.773,
+        0.9
+       ]
+      }
+     ],
+     "accept": [
+      "olivine",
+      "peridot",
+      "forsterite"
+     ]
+    },
+    {
+     "id": "q16",
+     "num": "16",
+     "type": "free",
+     "prompt": "This mineral is a solid solution series. Which two elements replace each other in its chemical structure?",
+     "points": 2,
+     "topic": "b",
+     "answerSource": "key",
+     "context": "Image 2 is olivine.",
+     "explanation": "Olivine, (Mg,Fe)₂SiO₄, ranges from forsterite (Mg) to fayalite (Fe).",
+     "rubric": [
+      {
+       "text": "Magnesium (Mg)",
+       "pts": 1
+      },
+      {
+       "text": "Iron (Fe)",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Magnesium and iron (forsterite Mg₂SiO₄ to fayalite Fe₂SiO₄)."
+    },
+    {
+     "id": "q17",
+     "num": "17",
+     "type": "short",
+     "prompt": "Both of these minerals are related to which branch of Bowen's Reaction Series?",
+     "points": 1,
+     "topic": "c",
+     "answerSource": "key",
+     "context": "Image 1 is biotite and Image 2 is olivine.",
+     "explanation": "Olivine → pyroxene → amphibole → biotite make up the discontinuous branch.",
+     "accept": [
+      "discontinuous",
+      "discontinuous branch",
+      "discontinuous series"
+     ]
+    },
+    {
+     "id": "q18",
+     "num": "18",
+     "type": "free",
+     "prompt": "What is the primary difference in the formation circumstances between the two minerals in this station?",
+     "points": 2,
+     "topic": "c",
+     "answerSource": "key",
+     "context": "Image 1 is biotite and Image 2 is olivine.",
+     "explanation": "Olivine crystallizes first from hot mafic magma; biotite crystallizes much later, at lower temperature, as the magma cools.",
+     "rubric": [
+      {
+       "text": "Rate of cooling / temperature of crystallization (key answer); 1 point for a partial idea",
+       "pts": 2
+      }
+     ],
+     "modelAnswer": "They crystallize at different points in the cooling of a magma: olivine forms first at very high temperature (~1200 °C+) and biotite forms later at much lower temperature (key: rate of cooling)."
+    }
+   ]
+  },
+  {
+   "title": "Station D [7]",
+   "questions": [
+    {
+     "id": "q19",
+     "num": "19",
+     "type": "short",
+     "prompt": "The three images shown here are all variants of what broader category?",
+     "points": 1,
+     "topic": "d",
+     "answerSource": "key",
+     "explanation": "Anthracite, lignite and bituminous are ranks of coal.",
+     "figures": [
+      {
+       "src": 2,
+       "page": 4,
+       "box": [
+        0.125,
+        0.05,
+        0.498,
+        0.312
+       ]
+      },
+      {
+       "src": 2,
+       "page": 4,
+       "box": [
+        0.502,
+        0.099,
+        0.875,
+        0.312
+       ]
+      },
+      {
+       "src": 2,
+       "page": 4,
+       "box": [
+        0.267,
+        0.303,
+        0.733,
+        0.733
+       ]
+      }
+     ],
+     "accept": [
+      "coal",
+      "coals"
+     ]
+    },
+    {
+     "id": "q20",
+     "num": "20",
+     "type": "short",
+     "prompt": "What rock is shown in Image 1?",
+     "points": 1,
+     "topic": "d",
+     "answerSource": "key",
+     "explanation": "Shiny, almost metallic black coal: anthracite.",
+     "figures": [
+      {
+       "src": 2,
+       "page": 4,
+       "box": [
+        0.125,
+        0.05,
+        0.498,
+        0.312
+       ]
+      }
+     ],
+     "accept": [
+      "anthracite",
+      "anthracite coal",
+      "hard coal"
+     ]
+    },
+    {
+     "id": "q21",
+     "num": "21",
+     "type": "short",
+     "prompt": "What rock is shown in Image 2?",
+     "points": 1,
+     "topic": "d",
+     "answerSource": "key",
+     "explanation": "Dull, brownish-black, crumbly coal: lignite.",
+     "figures": [
+      {
+       "src": 2,
+       "page": 4,
+       "box": [
+        0.502,
+        0.099,
+        0.875,
+        0.312
+       ]
+      }
+     ],
+     "accept": [
+      "lignite",
+      "lignite coal",
+      "brown coal"
+     ]
+    },
+    {
+     "id": "q22",
+     "num": "22",
+     "type": "short",
+     "prompt": "What rock is shown in Image 3?",
+     "points": 1,
+     "topic": "d",
+     "answerSource": "key",
+     "explanation": "Black coal with dull and bright layers: bituminous.",
+     "figures": [
+      {
+       "src": 2,
+       "page": 4,
+       "box": [
+        0.267,
+        0.303,
+        0.733,
+        0.733
+       ]
+      }
+     ],
+     "accept": [
+      "bituminous",
+      "bituminous coal",
+      "soft coal"
+     ]
+    },
+    {
+     "id": "q23",
+     "num": "23",
+     "type": "short",
+     "prompt": "These three types of rocks are primarily differentiated by what compositional factor?",
+     "points": 1,
+     "topic": "d",
+     "answerSource": "key",
+     "context": "Image 1 is anthracite, Image 2 lignite and Image 3 bituminous coal.",
+     "explanation": "Coal rank rises (lignite → bituminous → anthracite) as burial drives off water and volatiles and carbon content increases.",
+     "accept": [
+      "carbon",
+      "carbon content",
+      "amount of carbon",
+      "percent carbon"
+     ]
+    },
+    {
+     "id": "q24",
+     "num": "24",
+     "type": "free",
+     "prompt": "What is the relationship between the factor from the previous question and the flammability and energy output of these three types of rocks?",
+     "points": 2,
+     "topic": "d",
+     "answerSource": "key",
+     "context": "Image 1 is anthracite, Image 2 lignite and Image 3 bituminous coal.",
+     "explanation": "More carbon and fewer volatiles mean coal is harder to ignite but releases more heat per kilogram.",
+     "rubric": [
+      {
+       "text": "Higher carbon content is less flammable (harder to ignite)",
+       "pts": 1
+      },
+      {
+       "text": "and has more energy (higher heat output)",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Higher-carbon coal (anthracite) is less flammable, because it has fewer volatiles, but releases more energy when burned; low-carbon lignite ignites easily but gives the least energy."
+    }
+   ]
+  },
+  {
+   "title": "Station E [8]",
+   "questions": [
+    {
+     "id": "q25",
+     "num": "25",
+     "type": "short",
+     "prompt": "You test the hardness of the mineral in Image 1 and find that it is a 6 on the Mohs scale. What mineral is this?",
+     "points": 2,
+     "topic": "a",
+     "answerSource": "key",
+     "explanation": "Pink, blocky crystals with hardness 6 are potassium feldspar (orthoclase).",
+     "figures": [
+      {
+       "src": 2,
+       "page": 5,
+       "box": [
+        0.122,
+        0.05,
+        0.878,
+        0.479
+       ]
+      }
+     ],
+     "accept": [
+      "potassium feldspar",
+      "orthoclase",
+      "orthoclase feldspar",
+      "K-feldspar",
+      "alkali feldspar",
+      "microcline"
+     ]
+    },
+    {
+     "id": "q26",
+     "num": "26",
+     "type": "mc",
+     "prompt": "Compared to other varieties of the general type of mineral, the particular mineral in Image 1 is _____ resistant to chemical weathering.",
+     "points": 1,
+     "topic": "a",
+     "answerSource": "key",
+     "context": "Image 1 is potassium feldspar (orthoclase).",
+     "explanation": "K-feldspar crystallizes at lower temperature than plagioclase, so it is more stable at the surface (Goldich series).",
+     "choices": [
+      "More",
+      "Less",
+      "Similarly"
+     ],
+     "answer": 0
+    },
+    {
+     "id": "q27",
+     "num": "27",
+     "type": "short",
+     "prompt": "What mineral is shown in Image 2?",
+     "points": 1,
+     "topic": "a",
+     "answerSource": "key",
+     "explanation": "Soft, white, earthy clay: kaolinite.",
+     "figures": [
+      {
+       "src": 2,
+       "page": 5,
+       "box": [
+        0.225,
+        0.471,
+        0.775,
+        0.9
+       ]
+      }
+     ],
+     "accept": [
+      "kaolinite",
+      "kaolin",
+      "china clay"
+     ]
+    },
+    {
+     "id": "q28",
+     "num": "28",
+     "type": "free",
+     "prompt": "The mineral in Image 2 is a phyllosilicate. Is this mineral hydrated, and if so, with what chemical group?",
+     "points": 2,
+     "topic": "b",
+     "answerSource": "key",
+     "context": "Image 2 is kaolinite.",
+     "explanation": "Kaolinite, Al₂Si₂O₅(OH)₄, contains hydroxyl groups.",
+     "rubric": [
+      {
+       "text": "Yes",
+       "pts": 1
+      },
+      {
+       "text": "Hydroxide (OH) groups",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Yes; it contains hydroxide (OH) groups: Al₂Si₂O₅(OH)₄."
+    },
+    {
+     "id": "q29",
+     "num": "29",
+     "type": "free",
+     "prompt": "How are the minerals from Images 1 and 2 related?",
+     "points": 2,
+     "topic": "f",
+     "answerSource": "key",
+     "context": "Image 1 is potassium feldspar; Image 2 is kaolinite.",
+     "explanation": "Chemical weathering (hydrolysis) of feldspar produces kaolinite clay.",
+     "rubric": [
+      {
+       "text": "Weathering",
+       "pts": 1
+      },
+      {
+       "text": "of feldspar (Image 1) produces kaolinite (Image 2)",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Kaolinite forms from the chemical weathering (hydrolysis) of feldspar."
+    }
+   ]
+  },
+  {
+   "title": "Station F [6]",
+   "context": "Images 1 and 2 show gold and pyrite (not necessarily in that order).",
+   "questions": [
+    {
+     "id": "q30",
+     "num": "30",
+     "type": "mc",
+     "prompt": "Suppose you are trying to distinguish Images 1 and 2 as gold vs. pyrite. Which mineral is denser?",
+     "points": 1,
+     "topic": "a",
+     "answerSource": "key",
+     "explanation": "Gold's specific gravity is about 19.3, versus about 5 for pyrite.",
+     "choices": [
+      "Gold",
+      "Pyrite"
+     ],
+     "answer": 0
+    },
+    {
+     "id": "q31",
+     "num": "31",
+     "type": "short",
+     "prompt": "What kind of crystal structure does pyrite have?",
+     "points": 1,
+     "topic": "a",
+     "answerSource": "key",
+     "explanation": "Pyrite is isometric, forming cubes and pyritohedra.",
+     "accept": [
+      "cubic",
+      "isometric"
+     ]
+    },
+    {
+     "id": "q32",
+     "num": "32",
+     "type": "short",
+     "prompt": "What kind of crystal structure does gold have?",
+     "points": 1,
+     "topic": "a",
+     "answerSource": "key",
+     "explanation": "The key's answer is none/amorphous. (Strictly, gold is cubic (face-centered); natural gold is usually shapeless nuggets and flakes.)",
+     "accept": [
+      "none",
+      "amorphous",
+      "none/amorphous",
+      "cubic",
+      "isometric"
+     ]
+    },
+    {
+     "id": "q33",
+     "num": "33",
+     "type": "mc",
+     "prompt": "Which mineral is harder?",
+     "points": 1,
+     "topic": "a",
+     "answerSource": "key",
+     "explanation": "Pyrite is 6-6.5 on the Mohs scale; gold is only 2.5-3.",
+     "choices": [
+      "Gold",
+      "Pyrite"
+     ],
+     "answer": 1
+    },
+    {
+     "id": "q34",
+     "num": "34",
+     "type": "mc",
+     "prompt": "Which image is gold?",
+     "points": 2,
+     "topic": "a",
+     "answerSource": "key",
+     "explanation": "Image 1 has sharp, brassy, crystal faces (pyrite); Image 2 is soft-looking, rich yellow, shapeless gold.",
+     "figures": [
+      {
+       "src": 2,
+       "page": 6,
+       "box": [
+        0.199,
+        0.05,
+        0.801,
+        0.479
+       ]
+      },
+      {
+       "src": 2,
+       "page": 6,
+       "box": [
+        0.169,
+        0.471,
+        0.831,
+        0.9
+       ]
+      }
+     ],
+     "choices": [
+      "1",
+      "2"
+     ],
+     "answer": 1
+    }
+   ]
+  },
+  {
+   "title": "Station G [7]",
+   "questions": [
+    {
+     "id": "q35",
+     "num": "35",
+     "type": "short",
+     "prompt": "What rock is shown in Image 1?",
+     "points": 3,
+     "topic": "e",
+     "answerSource": "key",
+     "explanation": "Coarse, sparkly, foliated rock rich in silvery mica flakes: muscovite mica schist. (Key: 1 point each for muscovite, mica, schist.)",
+     "figures": [
+      {
+       "src": 2,
+       "page": 7,
+       "box": [
+        0.078,
+        0.05,
+        0.922,
+        0.603
+       ]
+      }
+     ],
+     "accept": [
+      "muscovite mica schist",
+      "muscovite schist",
+      "mica schist",
+      "schist"
+     ]
+    },
+    {
+     "id": "q36",
+     "num": "36",
+     "type": "short",
+     "prompt": "What process formed the rock in Image 1?",
+     "points": 1,
+     "topic": "e",
+     "answerSource": "key",
+     "context": "Image 1 is muscovite mica schist.",
+     "explanation": "Schist is a metamorphic rock.",
+     "accept": [
+      "metamorphism",
+      "regional metamorphism",
+      "metamorphic"
+     ]
+    },
+    {
+     "id": "q37",
+     "num": "37",
+     "type": "mc",
+     "prompt": "Is the rock in Image 1 foliated?",
+     "points": 1,
+     "topic": "e",
+     "answerSource": "key",
+     "context": "Image 1 is muscovite mica schist.",
+     "explanation": "Schist has schistosity: parallel-aligned mica flakes.",
+     "choices": [
+      "Yes",
+      "No"
+     ],
+     "answer": 0
+    },
+    {
+     "id": "q38",
+     "num": "38",
+     "type": "free",
+     "prompt": "What is the main difference in formation conditions between foliated and non-foliated rocks?",
+     "points": 2,
+     "topic": "e",
+     "answerSource": "key",
+     "explanation": "Directed (differential) pressure aligns platy minerals into foliation; heat alone produces non-foliated rocks.",
+     "rubric": [
+      {
+       "text": "Foliation needs higher (directed) pressure; 1 point for just 'pressure'",
+       "pts": 2
+      }
+     ],
+     "modelAnswer": "Foliated rocks form under higher, directed pressure (as in regional metamorphism), which aligns minerals; non-foliated rocks form mainly from heat with little directed pressure."
+    }
+   ]
+  },
+  {
+   "title": "Station H [6]",
+   "questions": [
+    {
+     "id": "q39",
+     "num": "39",
+     "type": "short",
+     "prompt": "What mineral is shown in Image 1?",
+     "points": 1,
+     "topic": "a",
+     "answerSource": "key",
+     "explanation": "Pale pink, massive, translucent quartz: rose quartz.",
+     "figures": [
+      {
+       "src": 2,
+       "page": 8,
+       "box": [
+        0.148,
+        0.05,
+        0.852,
+        0.479
+       ]
+      }
+     ],
+     "accept": [
+      "rose quartz",
+      "quartz"
+     ]
+    },
+    {
+     "id": "q40",
+     "num": "40",
+     "type": "short",
+     "prompt": "What mineral is shown in Image 2?",
+     "points": 1,
+     "topic": "a",
+     "answerSource": "key",
+     "explanation": "Flashes of spectral color (play-of-color) mark precious opal.",
+     "figures": [
+      {
+       "src": 2,
+       "page": 8,
+       "box": [
+        0.179,
+        0.471,
+        0.821,
+        0.9
+       ]
+      }
+     ],
+     "accept": [
+      "opal",
+      "precious opal",
+      "black opal"
+     ]
+    },
+    {
+     "id": "q41",
+     "num": "41",
+     "type": "short",
+     "prompt": "These two minerals are both composed of what oxide compound?",
+     "points": 1,
+     "topic": "b",
+     "answerSource": "key",
+     "context": "Image 1 is rose quartz; Image 2 is opal.",
+     "explanation": "Quartz is SiO₂ and opal is SiO₂·nH₂O.",
+     "accept": [
+      "silica",
+      "SiO₂",
+      "SiO2",
+      "silicon dioxide"
+     ]
+    },
+    {
+     "id": "q42",
+     "num": "42",
+     "type": "mc",
+     "prompt": "Compared to other minerals, this compound is generally _____ resistant to weathering.",
+     "points": 1,
+     "topic": "a",
+     "answerSource": "key",
+     "context": "Image 1 is rose quartz; Image 2 is opal.",
+     "explanation": "Quartz is one of the most weathering-resistant common minerals, which is why sand is mostly quartz.",
+     "choices": [
+      "More",
+      "Less",
+      "Similarly"
+     ],
+     "answer": 0
+    },
+    {
+     "id": "q43",
+     "num": "43",
+     "type": "mc",
+     "prompt": "Which of these minerals, if any, are hydrated?",
+     "points": 1,
+     "topic": "b",
+     "answerSource": "key",
+     "context": "Image 1 is rose quartz; Image 2 is opal.",
+     "explanation": "Opal contains water (SiO₂·nH₂O); quartz does not.",
+     "choices": [
+      "1",
+      "2",
+      "Both",
+      "Neither"
+     ],
+     "answer": 1
+    },
+    {
+     "id": "q44",
+     "num": "44",
+     "type": "short",
+     "prompt": "What type of crystal habit does the mineral in Image 1 typically have?",
+     "points": 1,
+     "topic": "a",
+     "answerSource": "key",
+     "context": "Image 1 is rose quartz; Image 2 is opal.",
+     "explanation": "Rose quartz almost always occurs as massive pieces without crystal faces (well-formed crystals are rare).",
+     "accept": [
+      "massive",
+      "massive habit"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Station I [5]",
+   "questions": [
+    {
+     "id": "q45",
+     "num": "45",
+     "type": "short",
+     "prompt": "What rock is shown in Image 1?",
+     "points": 1,
+     "topic": "d",
+     "answerSource": "key",
+     "explanation": "Light gray-white, fine-grained rock chunks: limestone.",
+     "figures": [
+      {
+       "src": 2,
+       "page": 9,
+       "box": [
+        0.078,
+        0.05,
+        0.922,
+        0.496
+       ]
+      }
+     ],
+     "accept": [
+      "limestone"
+     ]
+    },
+    {
+     "id": "q46",
+     "num": "46",
+     "type": "short",
+     "prompt": "How does the rock in Image 1 respond to acid?",
+     "points": 1,
+     "topic": "d",
+     "answerSource": "key",
+     "context": "Image 1 is limestone.",
+     "explanation": "Calcite in limestone fizzes and dissolves in dilute HCl, releasing CO₂.",
+     "accept": [
+      "it dissolves",
+      "dissolves",
+      "fizzes",
+      "effervesces",
+      "bubbles",
+      "it fizzes"
+     ]
+    },
+    {
+     "id": "q47",
+     "num": "47",
+     "type": "mc",
+     "prompt": "Which of the three major rock types does the rock in Image 1 belong to?",
+     "points": 1,
+     "topic": "d",
+     "answerSource": "key",
+     "context": "Image 1 is limestone.",
+     "explanation": "Limestone is a sedimentary rock.",
+     "choices": [
+      "Igneous",
+      "Sedimentary",
+      "Metamorphic"
+     ],
+     "answer": 1
+    },
+    {
+     "id": "q48",
+     "num": "48",
+     "type": "short",
+     "prompt": "The rock in Image 1 is a protolith primarily of what other rock on the list?",
+     "points": 1,
+     "topic": "e",
+     "answerSource": "key",
+     "context": "Image 1 is limestone.",
+     "explanation": "Metamorphism recrystallizes limestone into marble.",
+     "accept": [
+      "marble"
+     ]
+    },
+    {
+     "id": "q49",
+     "num": "49",
+     "type": "mc",
+     "prompt": "Is the rock in Image 1 clastic or biochemical?",
+     "points": 1,
+     "topic": "d",
+     "answerSource": "key",
+     "context": "Image 1 is limestone.",
+     "explanation": "Most limestone is built from shells and skeletons of marine organisms: biochemical.",
+     "choices": [
+      "Clastic",
+      "Biochemical"
+     ],
+     "answer": 1
+    }
+   ]
+  },
+  {
+   "title": "Station J [8]",
+   "questions": [
+    {
+     "id": "q50",
+     "num": "50",
+     "type": "short",
+     "prompt": "What is the green mineral in Image 1?",
+     "points": 1,
+     "topic": "a",
+     "answerSource": "key",
+     "explanation": "The green crust around the crystals is malachite.",
+     "figures": [
+      {
+       "src": 2,
+       "page": 10,
+       "box": [
+        0.173,
+        0.05,
+        0.827,
+        0.797
+       ]
+      }
+     ],
+     "accept": [
+      "malachite"
+     ]
+    },
+    {
+     "id": "q51",
+     "num": "51",
+     "type": "short",
+     "prompt": "What is the blue mineral in Image 1?",
+     "points": 1,
+     "topic": "a",
+     "answerSource": "key",
+     "explanation": "Deep blue prismatic crystals are azurite.",
+     "figures": [
+      {
+       "src": 2,
+       "page": 10,
+       "box": [
+        0.173,
+        0.05,
+        0.827,
+        0.797
+       ]
+      }
+     ],
+     "accept": [
+      "azurite"
+     ]
+    },
+    {
+     "id": "q52",
+     "num": "52",
+     "type": "short",
+     "prompt": "Both of these minerals share which metallic element in their composition?",
+     "points": 1,
+     "topic": "b",
+     "answerSource": "key",
+     "context": "Image 1 shows azurite (blue) with malachite (green).",
+     "explanation": "Malachite Cu₂CO₃(OH)₂ and azurite Cu₃(CO₃)₂(OH)₂ are copper carbonates.",
+     "accept": [
+      "copper",
+      "Cu"
+     ]
+    },
+    {
+     "id": "q53",
+     "num": "53",
+     "type": "free",
+     "prompt": "What is the difference in composition between these minerals in terms of their metal content?",
+     "points": 2,
+     "topic": "b",
+     "answerSource": "key",
+     "context": "Image 1 shows azurite (blue) with malachite (green).",
+     "explanation": "Azurite has 3 Cu per formula unit, Cu₃(CO₃)₂(OH)₂, versus 2 in malachite, Cu₂CO₃(OH)₂.",
+     "rubric": [
+      {
+       "text": "Azurite has more copper per formula unit",
+       "pts": 1
+      },
+      {
+       "text": "specifically 1.5 times as much (3:2 Cu)",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Azurite, Cu₃(CO₃)₂(OH)₂, has 3 copper atoms per formula unit versus 2 in malachite, Cu₂CO₃(OH)₂: 1.5 times (3:2) as much."
+    },
+    {
+     "id": "q54",
+     "num": "54",
+     "type": "mc",
+     "prompt": "How many of these two minerals are hydrated?",
+     "points": 1,
+     "topic": "b",
+     "answerSource": "key",
+     "context": "Image 1 shows azurite (blue) with malachite (green).",
+     "explanation": "Both contain hydroxide (OH) groups, which the key counts as hydrated.",
+     "choices": [
+      "0",
+      "1",
+      "2 (both)"
+     ],
+     "answer": 2
+    },
+    {
+     "id": "q55",
+     "num": "55",
+     "type": "short",
+     "prompt": "Which mineral (give the name) is more stable at the Earth's surface?",
+     "points": 1,
+     "topic": "b",
+     "answerSource": "corrected",
+     "context": "Image 1 shows azurite (blue) with malachite (green).",
+     "explanation": "Corrected: the key says azurite, but malachite is the more stable phase at normal surface CO₂ levels; azurite commonly alters to malachite (which is the conversion question 56 describes).",
+     "accept": [
+      "malachite"
+     ]
+    },
+    {
+     "id": "q56",
+     "num": "56",
+     "type": "short",
+     "prompt": "Sometimes, crystals of one mineral in this station convert into those of the other (azurite into malachite). What is the name of the resulting nonstandard crystal habit pattern?",
+     "points": 1,
+     "topic": "a",
+     "answerSource": "key",
+     "context": "Image 1 shows azurite (blue) with malachite (green).",
+     "explanation": "A mineral that replaces another while keeping its crystal shape is a pseudomorph (e.g., malachite after azurite).",
+     "accept": [
+      "pseudomorph",
+      "pseudomorphism",
+      "pseudomorphic",
+      "pseudomorph (malachite after azurite)"
+     ]
+    }
+   ]
+  }
+ ]
+}

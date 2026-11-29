@@ -1,0 +1,268 @@
+{
+  "id": "gbr26",
+  "title": "Greenbrier Invitational 2026",
+  "tournament": "Greenbrier Invitational",
+  "year": 2026,
+  "division": "C",
+  "timeLimit": 50,
+  "officialKey": true,
+  "notes": "Greenbrier Invitational, January 10, 2026 (2025-26 season). Answers are from the official key, checked by decoding each cipher. The Hill cipher question was left out because Hill isn't in the 2027 rules, and the timed-question and special bonuses aren't scored. Question 18's printed hint (starts with WHAT) is wrong; the quote starts with WHEN.",
+  "skipped": [
+    {
+      "num": "19",
+      "reason": "Hill cipher isn't in the 2027 rules"
+    },
+    {
+      "num": "Timed bonus",
+      "reason": "timing bonus and special-bonus points aren't scored here"
+    }
+  ],
+  "sections": [
+    {
+      "title": "Codebusters",
+      "questions": [
+        {
+          "id": "qtimed",
+          "num": "Timed",
+          "type": "cipher",
+          "prompt": "Giants QB Jameis Winston told us his plans for this year in an interview. The audio, however, was Timed and encoded as an Aristocrat. (On the real test this was the timed question.)",
+          "points": 250,
+          "topic": "a",
+          "ciphertext": "TF SIKV WZ MI SBM ABMMBO BPBOF FBKO KLJ\nZMKMWZMWDKVVF MRKM RKZ RKXXBLBJ WL K VIM IU\nJWUUBOBLM MRWLSZ.",
+          "answer": "MY GOAL IS TO GET BETTER EVERY YEAR AND STATISTICALLY THAT HAS HAPPENED IN A LOT OF DIFFERENT THINGS.",
+          "answerSource": "key",
+          "explanation": "Aristocrat. K alone is A, B is E, and MRKM is THAT; ABMMBO BPBOF FBKO is BETTER EVERY YEAR."
+        },
+        {
+          "id": "q1",
+          "num": "1",
+          "type": "cipher",
+          "prompt": "I hope you passed geometry because that will help you solve this Baconian cipher.",
+          "points": 250,
+          "topic": "c",
+          "ciphertext": "□♡▲□★▲●★▲□♡▲□♡⬭●★▲□♡⬭□★⬭□★▲●♡⬭□♡⬭□♡▲●♡⬭□★▲●★▲●★▲●★▲\n□♡⬭●★⬭□★▲●★▲□♡▲□★⬭□★⬭□★▲□♡⬭●★▲□♡⬭●★▲●★▲●★▲□★▲□★⬭●★⬭\n□★▲□★▲●♡▲●♡▲□♡▲□♡▲●★▲●★⬭□★▲□★⬭□★▲□♡⬭●★⬭□♡⬭□★⬭●★⬭●★▲\n●♡⬭□★⬭●★⬭●♡▲",
+          "answer": "I JUST HOPE THIS CIPHER DIDN'T TRIP YOU UP",
+          "answerSource": "key",
+          "explanation": "Baconian with shapes: the straight-edged shapes (□ ▲ ★) are A and the curved ones (♡ ● ⬭) are B. Group the 165 symbols in fives with the 24-letter alphabet (ABAAA = I, ...)."
+        },
+        {
+          "id": "q2",
+          "num": "2",
+          "type": "cipher",
+          "prompt": "My Ethics professor talked about Eric Hoffer but started talking in k2 Aristocrat encoded gibberish for a quote. What did he say?",
+          "points": 180,
+          "topic": "a",
+          "ciphertext": "AOK OFZJKMA FZPAOUKAPI AW UFMAKZ PM AOFA BOPIO\nKVFGSKM TM AW IWTVA WTZ GSKMMPVNM.",
+          "answer": "THE HARDEST ARITHMETIC TO MASTER IS THAT WHICH ENABLES US TO COUNT OUR BLESSINGS.",
+          "answerSource": "key",
+          "explanation": "K2 Aristocrat. AOK is THE and AOFA is THAT; AW (twice) is TO and GSKMMPVNM is BLESSINGS."
+        },
+        {
+          "id": "q3",
+          "num": "3",
+          "type": "cipher",
+          "prompt": "Decrypt this Porta cipher using a keyword of RICH.",
+          "points": 180,
+          "topic": "e",
+          "ciphertext": "QWWXV UOTGP ZQJWA BZESB DXWBT CVQLW WKYBN UMJOD\nLAOSL ZHUOZ DOKFA ETUTY FUNUV CFBVT FYAV",
+          "answer": "IF I HAD A DOLLAR FOR EVERY GIRL THAT FINDS ME UNATTRACTIVE, GIRLS WOULD FIND ME ATTRACTIVE",
+          "answerSource": "key",
+          "explanation": "Porta with keyword RICH repeated over the letters; each key letter picks a row of the Porta table (R = Q/R row, I = I/J row, and so on)."
+        },
+        {
+          "id": "q4",
+          "num": "4",
+          "type": "cipher",
+          "prompt": "Some life advice by Robert Brault was corrupted in communication into an Aristocrat. What did he mean?",
+          "points": 270,
+          "topic": "a",
+          "ciphertext": "OB ANU UBM ANUSU MGUHB’A NWPU AG FU WBEGBU ING\nXBMUSHAWBMH EGX. ANUSU TXHA NWH AG FU HGRUGBU ING\nIWBAH AG.",
+          "answer": "IN THE END THERE DOESN’T HAVE TO BE ANYONE WHO UNDERSTANDS YOU. THERE JUST HAS TO BE SOMEONE WHO WANTS TO.",
+          "answerSource": "key",
+          "explanation": "Aristocrat. ANU is THE and ANUSU (twice) is THERE; AG FU (twice) is TO BE and ING is WHO."
+        },
+        {
+          "id": "q5",
+          "num": "5",
+          "type": "cipher",
+          "prompt": "Solve this witty quote encoded by a Checkerboard cipher with the polybius key “PAY”.",
+          "points": 300,
+          "topic": "g",
+          "ciphertext": "GR GM GR EM DE\nRM ED RD EE RR\nGR EA EA ED RE\nGA RR GM ED EA\nED EM RA GR EE\nED ED EM EA DD\nEA EM EE ED EA\nRR ED EM EA GR\nGD GD RR EM ED\nEM RR RE ED EE\nEE GR EM EA",
+          "answer": "A CAT WHO DREAMS OF BECOMING A LION MUST LOSE ITS APPETITE FOR RATS.",
+          "answerSource": "key",
+          "explanation": "Checkerboard: the row keyword is GREED (E stands for two rows, so pairs starting with E have two possible letters) and the column keyword is DREAM. Fill the square from PAY (PAYBC DEFGH ...); context picks between the two E rows."
+        },
+        {
+          "id": "q6",
+          "num": "6",
+          "type": "cipher",
+          "prompt": "NBA player Patty Mills said this in Australia and it got converted into a k3 Aristocrat on its way here. We know he said “INSPIRE” somewhere in there. What did he actually say?",
+          "points": 350,
+          "topic": "a",
+          "ciphertext": "L JS FGSEX QN HCFIX FW F TCSIBWWLSRFP FRA PBFCR ZFNW\nXS JBX GBXXBC, XCNLRJ XS HFCCN QNWBPI LR F ZFN XKFX\nL XKLRO HFR LRWTLCB SXKBCW.",
+          "answer": "I GO ABOUT MY CRAFT AS A PROFESSIONAL AND LEARN WAYS TO GET BETTER, TRYING TO CARRY MYSELF IN A WAY THAT I THINK CAN INSPIRE OTHERS.",
+          "answerSource": "key",
+          "explanation": "K3 Aristocrat. INSPIRE is LRWTLCB; L alone is I and F alone is A, and XS (twice) is TO."
+        },
+        {
+          "id": "q7",
+          "num": "7",
+          "type": "cipher",
+          "prompt": "Here is a Porta message using a keyword of JOY. Decode it.",
+          "points": 100,
+          "topic": "e",
+          "ciphertext": "CHNVV ZPSUJ ECDOZ EYHKV QRSXZ G",
+          "answer": "TO BE BALLIN' YOU HAVE TO BE ALL IN",
+          "answerSource": "key",
+          "explanation": "Porta with keyword JOY repeated over the letters; J, O and Y pick the I/J, O/P and Y/Z rows of the Porta table."
+        },
+        {
+          "id": "q8",
+          "num": "8",
+          "type": "cipher",
+          "prompt": "Russell Baker accidentally baked his quote into a k1 Aristocrat. Unbake it and tell me what he said?",
+          "points": 250,
+          "topic": "a",
+          "ciphertext": "ZXZIRRD, YHGGOFRH YNOTMX YNIY IGH JUTH BOYN YNH\nHCKZXH YNIY VGUMGHXX GHWZOGHX YNHS IGH TUY GHIRRD\nVGUMGHXX IY IRR, FZY PZXY YHGGOFRH YNOTMX.",
+          "answer": "USUALLY, TERRIBLE THINGS THAT ARE DONE WITH THE EXCUSE THAT PROGRESS REQUIRES THEM ARE NOT REALLY PROGRESS AT ALL, BUT JUST TERRIBLE THINGS.",
+          "answerSource": "key",
+          "explanation": "K1 Aristocrat. YNH is THE and YNIY (twice) is THAT; YHGGOFRH YNOTMX (twice) is TERRIBLE THINGS."
+        },
+        {
+          "id": "q9",
+          "num": "9",
+          "type": "cipher",
+          "prompt": "Solve this Baconian.",
+          "points": 200,
+          "topic": "c",
+          "ciphertext": "65456567654545454565456545654565456567454565474567\n45654745454547456747474765676547474547456547454745\n4747474765654565654547474547454765474565",
+          "answer": "SPACE IS NEVER COMPLETELY SILENT",
+          "answerSource": "key",
+          "explanation": "Baconian with digits: 4 and 5 are A, 6 and 7 are B. Group the 140 digits in fives with the 24-letter alphabet (65456 = BAAAB = S, ...); NEVER decodes as NEUER because U and V share a code."
+        },
+        {
+          "id": "q10",
+          "num": "10",
+          "type": "cipher",
+          "prompt": "Decrypt this using a Nihilist Substitution Cipher with a keyword of KNOW and polybius key of THINK.",
+          "points": 150,
+          "topic": "f",
+          "ciphertext": "30 28 70 104 48 39 59 84 40\n27 79 66 ' 26   45 78 77 40\n68 70 97   27 35 86 77   26 49   76 73 69\n35 46 63 40 28 46 65 50 28",
+          "answer": "KNOWLEDGE ISN'T FREE. YOU HAVE TO PAY ATTENTION.",
+          "answerSource": "key",
+          "explanation": "Nihilist: build the Polybius square from THINK (THINK then the rest of the alphabet), turn the repeating keyword KNOW into square numbers, and subtract them from the ciphertext numbers to get each letter's row and column."
+        },
+        {
+          "id": "q11",
+          "num": "11",
+          "type": "cipher",
+          "prompt": "Decode this quote encoded by a Baconian cipher where the last three letters are “est”.",
+          "points": 220,
+          "topic": "c",
+          "ciphertext": "EATEN AGREE AGENT FOUND ALTER AGAIN DAISY DAILY AGENT\nEMAIL DAIRY APPLY AUDIO ALLOW BELLY ADOPT BURNS BOATS\nJOINT MARCH LOSES SHELL GIFTS CLUES ANNOY LIKED ADMIT\nBIRTH LOYAL DIARY",
+          "answer": "THE SMARTEST PEOPLE ARE THE LAZIEST",
+          "answerSource": "key",
+          "explanation": "Baconian word cipher: each 5-letter word is one plaintext letter, and each letter stands for A or B (A, B, C, G, H, I, M, N, O, S, T, U, Y are A; D, E, F, J, K, L, P, R, W are B). The crib EST fixes the last three words."
+        },
+        {
+          "id": "q12",
+          "num": "12",
+          "type": "cipher",
+          "prompt": "LeBron James became LeSpanish James and said this. However, his quote was encoded as a k1 Xenocrypt. Please tell me what my goat said.",
+          "points": 400,
+          "topic": "b",
+          "ciphertext": "SF HGJHN LFTF YP LJMJ MPJ EZNGJ TP ZSHPTF MPJ NU NS\nKJSFULNYHF.",
+          "answer": "LO TRATE COMO SI CADA DIA FUERA MI ULTIMO DIA EN EL BALONCESTO.",
+          "answerSource": "key",
+          "explanation": "K1 Spanish Xenocrypt. MPJ (twice) is DIA, and LJMJ is CADA; KJSFULNYHF is BALONCESTO (basketball). (Translation: I treated it as if every day were my last day in basketball.)"
+        },
+        {
+          "id": "q13",
+          "num": "13",
+          "type": "cipher",
+          "prompt": "Solve this tiring cryptarithm (base 10 addition) and decode what the values 5679 49678 stand for.",
+          "points": 300,
+          "topic": "i",
+          "ciphertext": "GAIT + STRIDE + STAGGER = SAUNTER\n\nDecode: 5679 49678",
+          "answer": "GEAR TREAD",
+          "answerSource": "key",
+          "explanation": "7514 + 248186 + 2475569 = 2731269, so N=0, I=1, S=2, U=3, T=4, G=5, E=6, A=7, D=8, R=9. Then 5679 = GEAR and 49678 = TREAD.",
+          "freeErrors": 0
+        },
+        {
+          "id": "q14",
+          "num": "14",
+          "type": "cipher",
+          "prompt": "George W. Bush interrupts your bad golf session and gives you some great advice. However, its encoded as a K2 Patristocrat. Decode it to improve your golf skills.",
+          "points": 400,
+          "topic": "a",
+          "ciphertext": "QZQEC CVZLN WWZLL BNCEF MGELL IHKMV ZWUNL ZQZMK\nNLMEF MGZLA ECCHB HNKLQ EFO",
+          "answer": "WE WILL BE SUCCESSFUL IN THIS SPORT BECAUSE WE TRUST IN THE SKILL OF OUR SWING.",
+          "answerSource": "key",
+          "explanation": "K2 Patristocrat. QZ (WE) appears twice; the doubled letters help: CC is the LL of WILL and SKILL, and WW and LL are the CC and SS of SUCCESSFUL."
+        },
+        {
+          "id": "q15",
+          "num": "15",
+          "type": "cipher",
+          "prompt": "Solve this extremely relatable quote encoded as a Fractionated Morse cipher with the crib text “SLEEP”.",
+          "points": 450,
+          "topic": "d",
+          "ciphertext": "LUONVZMDZQWMCHS\nQNJWOEZVLDTWKQNZP\nYEMKTPCYUNCIGWOEZ\nUEMTZCHECVK\nWZYDSBF",
+          "answer": "SOMETIMES I WAKE UP AND THEN JUST LOOK AROUND AND GO BACK TO SLEEP.",
+          "answerSource": "key",
+          "explanation": "Fractionated Morse with keyword LAZY (alphabet LAZYBCDEF...). SLEEP is the last word: write it in Morse and line it up with the end of the ciphertext to start the table."
+        },
+        {
+          "id": "q16",
+          "num": "16",
+          "type": "cipher",
+          "prompt": "This quote was in a VHS tape of Muhammad Ali but the audio got corrupted as a k2 Aristocrat. What does he say?",
+          "points": 250,
+          "topic": "a",
+          "ciphertext": "KBWIW SIW EF GCWSJLIWJ OE S YOZBK TLK JFDW FY DQ\nYOZBKJ BSMW TWWE S GCWSJLIW KF NOE.",
+          "answer": "THERE ARE NO PLEASURES IN A FIGHT BUT SOME OF MY FIGHTS HAVE BEEN A PLEASURE TO WIN.",
+          "answerSource": "key",
+          "explanation": "K2 Aristocrat. S alone is A, W is E (11 times), and GCWSJLIW(J) appears twice (PLEASURE, PLEASURES), as does YOZBK (FIGHT)."
+        },
+        {
+          "id": "q17",
+          "num": "17",
+          "type": "cipher",
+          "prompt": "Decrypt the following cipher text that has been encoded using the Nihilist Substitution Cipher with a keyword of GOAL and polybius key of MONEY.",
+          "points": 200,
+          "topic": "f",
+          "ciphertext": "44 24   32 56 76 57 35 78\n63 24 74   50 43 63   46 70 64 53\n54 80   76 44 35   57 74 26 42 59   54 24 32 49 75\n37 54 78 75 57",
+          "answer": "NO MATTER HOW YOU FLIP IT, THE BREAD COMES FIRST.",
+          "answerSource": "key",
+          "explanation": "Nihilist: build the Polybius square from MONEY, turn the repeating keyword GOAL into square numbers, and subtract them from the ciphertext numbers to get each letter's row and column."
+        },
+        {
+          "id": "q18",
+          "num": "18",
+          "type": "cipher",
+          "prompt": "You were scouted by Nick Saban but you will only be offered an athletic scholarship if you decode his quote encoded as a k1 Aristocrat. (The test's hint said it starts with “WHAT”, but it actually starts with WHEN.)",
+          "points": 500,
+          "topic": "a",
+          "ciphertext": "EQIVM WCQKD IKAMA BIUMW CJIBR VKZWC BRVIW PEQKB\nARUXW ZBKVB KVOMW CAXIV OUWZI BRUIW VBQRV TRVJW\nPEQKB EWCHO UKTIR BNIBB IZ",
+          "answer": "WHEN YOU HAVE A SYSTEM, YOU GET IN A ROUTINE OF WHAT'S IMPORTANT AND YOU SPEND MORE TIME ON THINKING OF WHAT WOULD MAKE IT BETTER.",
+          "answerSource": "key",
+          "explanation": "K1 alphabet with the word spaces removed. EQIV is WHEN (the printed hint WHAT is wrong); EQKB (WHAT) appears twice later, and I is E."
+        },
+        {
+          "id": "q20",
+          "num": "20",
+          "type": "cipher",
+          "prompt": "In his non-chalant post game interview, Eagles QB Jalen Hurts describes his mentality but it is encoded as an Aristocrat cipher. What did he say?",
+          "points": 300,
+          "topic": "a",
+          "ciphertext": "GQGIR RGMI SL M VGP EDMHHGVBG. MVT GQGIR RGMI, ADZLG\nVGP EDMHHGVBGL IGUWSIG M VGP PZIJ GADSE MVT M VGP\nCMSAD.",
+          "answer": "EVERY YEAR IS A NEW CHALLENGE. AND EVERY YEAR, THOSE NEW CHALLENGES REQUIRE A NEW WORK ETHIC AND A NEW FAITH.",
+          "answerSource": "key",
+          "explanation": "Aristocrat. M alone is A and VGP (four times) is NEW; GQGIR RGMI (twice) is EVERY YEAR."
+        }
+      ]
+    }
+  ]
+}

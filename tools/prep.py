@@ -130,9 +130,13 @@ def main():
         for n in sorted(names):
             if n.lower().endswith((".pdf", ".docx", ".pptx")):
                 files.append(os.path.join(dirpath, n))
+    seen = {}
     for path in files:
         rel = os.path.relpath(path, raw).replace(os.sep, "/")
         slug = slugify(rel.replace("/", "-"))
+        if slug in seen:   # e.g. "exam.pdf" and "exam.docx": both would write the same prep folder
+            print(f"SKIP  {rel}: same prep folder as {seen[slug]}; rename one of them"); continue
+        seen[slug] = rel
         out = os.path.join(ROOT, "content", ev, "prep", slug)
         if os.path.exists(os.path.join(out, "info.json")) and not force:
             print(f"have  {slug}"); continue

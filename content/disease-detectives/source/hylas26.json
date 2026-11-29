@@ -1,0 +1,798 @@
+{
+ "id": "hylas26",
+ "title": "HylasSO Satellite 2026",
+ "tournament": "HylasSO Satellite",
+ "year": 2026,
+ "division": "C",
+ "timeLimit": 50,
+ "officialKey": true,
+ "notes": "From the 2026 HylasSO Satellite B/C tournament (December 7, 2025), a Scilympiad export. Answers come from its key; questions 16 and 32 were corrected (attack rate 50%, secondary attack rate 75%). The coleslaw relative risk in question 39 can't be fully worked out from the data given; the key assumes 5 ill non-eaters. Several questions are anatomy and cell biology rather than epidemiology.",
+ "skipped": [],
+ "sections": [
+  {
+   "title": "Multiple Choice and True/False",
+   "questions": [
+    {
+     "id": "q1",
+     "num": "1",
+     "type": "mc",
+     "prompt": "Predict the symptoms of someone who has 31% less folding in their inner mitochondrial membrane.",
+     "points": 1,
+     "topic": "a",
+     "choices": [
+      "Excessive heat production and increased ATP levels",
+      "Severe reduction in ATP production leading to muscle weakness and fatigue",
+      "Increased neurotransmitter release due to more ion channels",
+      "Faster cellular respiration and improved endurance"
+     ],
+     "answer": 1,
+     "answerSource": "key",
+     "explanation": "Cristae (folds) give the inner membrane its surface area for the electron transport chain and ATP synthase; less folding means less ATP, so energy-hungry muscle tires and weakens."
+    },
+    {
+     "id": "q2",
+     "num": "2",
+     "type": "mc",
+     "prompt": "What might happen if the receptor channel on the presynaptic neuron does not function.",
+     "points": 1,
+     "topic": "a",
+     "choices": [
+      "Neurotransmitters flood the synapse uncontrollably",
+      "Calcium cannot enter, so neurotransmitter release is greatly reduced or absent",
+      "The postsynaptic neuron becomes permanently depolarized",
+      "Myelin sheath formation increases"
+     ],
+     "answer": 1,
+     "answerSource": "key",
+     "explanation": "The key treats this as the voltage-gated Ca²⁺ channel of the presynaptic terminal. Ca²⁺ influx triggers vesicle fusion, so without it little or no neurotransmitter is released."
+    },
+    {
+     "id": "q3",
+     "num": "3",
+     "type": "mc",
+     "prompt": "A patient shows progressive muscle weakness and reduced reflexes. Biopsies reveal that presynaptic neurons fail to release enough acetylcholine despite normal ACh production. Which defect best explains this condition?",
+     "points": 1,
+     "topic": "a",
+     "choices": [
+      "Ligand-gated Na⁺ channels in the postsynaptic membrane are blocked",
+      "Voltage-gated Ca²⁺ channels in the presynaptic terminal fail to open",
+      "Vesicles contain improperly folded acetylcholine receptors",
+      "Pruning of dendrites reduces action potential initiation"
+     ],
+     "answer": 1,
+     "answerSource": "key",
+     "explanation": "ACh is made normally but not released, which points to failed Ca²⁺ entry at the presynaptic terminal (as in Lambert-Eaton syndrome)."
+    },
+    {
+     "id": "q4",
+     "num": "4",
+     "type": "mc",
+     "prompt": "Which disease could be caused by a mutant enzyme that breaks down dopamine much more slowly, leading to dopamine buildup in the synaptic cleft and repeated stimulation of postsynaptic neurons?",
+     "points": 1,
+     "topic": "a",
+     "choices": [
+      "Parkinson's disease",
+      "Major depressive disorder",
+      "Schizophrenia",
+      "Huntington's disease"
+     ],
+     "answer": 2,
+     "answerSource": "key",
+     "explanation": "Excess dopamine signaling is linked to schizophrenia (the dopamine hypothesis); Parkinson's is caused by too little dopamine."
+    },
+    {
+     "id": "q5",
+     "num": "5",
+     "type": "mc",
+     "prompt": "A patient's Myelin sheath diameter has been reduced by 25%. Predict the potential symptoms.",
+     "points": 1,
+     "topic": "a",
+     "choices": [
+      "Faster nerve conduction and heightened reflexes",
+      "Complete loss of neurotransmitter synthesis",
+      "Slower action potential conduction causing delayed reflexes and tingling",
+      "Permanent hyperpolarization of all neurons"
+     ],
+     "answer": 2,
+     "answerSource": "key",
+     "explanation": "Myelin insulates axons and allows saltatory conduction; thinner myelin slows conduction, causing delayed reflexes and abnormal sensations such as tingling."
+    },
+    {
+     "id": "q6",
+     "num": "6",
+     "type": "mc",
+     "prompt": "A patient has a mutation in a SNARE-protein gene that prevents vesicles from binding to the presynaptic membrane. Which cellular event is directly impaired?",
+     "points": 1,
+     "topic": "a",
+     "choices": [
+      "Establishing resting membrane potential",
+      "Exocytosis of neurotransmitters",
+      "Reuptake of neurotransmitters via transporters",
+      "Opening Na⁺ channels on the postsynaptic membrane"
+     ],
+     "answer": 1,
+     "answerSource": "key",
+     "explanation": "SNARE proteins dock and fuse vesicles with the membrane, which is required for exocytosis of neurotransmitter."
+    },
+    {
+     "id": "q7",
+     "num": "7",
+     "type": "mc",
+     "prompt": "What is one correct statement about ATP involvement in muscle contraction.",
+     "points": 1,
+     "topic": "a",
+     "choices": [
+      "ATP is required for the detachment of the Myosin head",
+      "ATP is required for the sarcoplasmic reticulum to release Ca2+",
+      "ATP is required to move tropomyosin out of the way of binding sites on the actin filament",
+      "ATP induces the release of acetylcholine into the synaptic cleft signaling muscle contraction"
+     ],
+     "answer": 0,
+     "answerSource": "key",
+     "explanation": "ATP binding releases the myosin head from actin (without it, rigor mortis). Ca²⁺ release is triggered by the action potential, and Ca²⁺ binding to troponin moves tropomyosin."
+    },
+    {
+     "id": "q8",
+     "num": "8",
+     "type": "mc",
+     "prompt": "A person has mutated T tubules that are shorter than normal, predict his symptoms.",
+     "points": 1,
+     "topic": "a",
+     "choices": [
+      "Muscle contractions become weak because action potentials can't reach the fiber interior effectively",
+      "Excess calcium release causes constant muscle cramping",
+      "Muscles contract too quickly and uncontrollably",
+      "Motor neurons fail to release acetylcholine"
+     ],
+     "answer": 0,
+     "answerSource": "key",
+     "explanation": "T tubules carry the action potential deep into the fiber to trigger Ca²⁺ release from the sarcoplasmic reticulum; shorter tubules mean weaker contractions."
+    },
+    {
+     "id": "q9",
+     "num": "9",
+     "type": "mc",
+     "prompt": "Predict the symptoms of a mutated Sodium Potassium Pump that takes twice as long to restore the sodium potassium concentration gradient.",
+     "points": 1,
+     "topic": "a",
+     "choices": [
+      "Action potentials fire more rapidly and neurons become hyperexcitable",
+      "Neurons recover more slowly, causing slower reflexes and muscle fatigue",
+      "Cells become permanently depolarized with no effect on firing rate",
+      "ATP consumption decreases significantly"
+     ],
+     "answer": 1,
+     "answerSource": "key",
+     "explanation": "The Na⁺/K⁺ pump restores the ion gradients that action potentials depend on; slower restoration slows recovery, so signaling and reflexes slow and muscles tire."
+    },
+    {
+     "id": "q10",
+     "num": "10",
+     "type": "mc",
+     "prompt": "What is the cause of Type II Diabetes.",
+     "points": 1,
+     "topic": "a",
+     "choices": [
+      "Pancreas can't produce glucose",
+      "Insulin receptors are broken",
+      "GLUT4 transporters do not move to the membrane",
+      "Beta domain cannot phosphorylate itself"
+     ],
+     "answer": 1,
+     "answerSource": "key",
+     "explanation": "Type 2 diabetes is insulin resistance: cells respond poorly to insulin. The key's 'insulin receptors are broken' simplifies this; much of the real defect is in signaling after the receptor, which also reduces GLUT4 movement to the membrane."
+    },
+    {
+     "id": "q11",
+     "num": "11",
+     "type": "mc",
+     "prompt": "Which of the following is an example of active surveillance?",
+     "points": 1,
+     "topic": "b",
+     "choices": [
+      "Hospitals send weekly automated reports of influenza cases",
+      "The health department calls physicians to ask about recent measles cases",
+      "Researchers analyze insurance billing data for pneumonia",
+      "A lab database is automatically searched for Salmonella isolates"
+     ],
+     "answer": 1,
+     "answerSource": "key",
+     "explanation": "In active surveillance the health department reaches out to providers to find cases."
+    },
+    {
+     "id": "q12",
+     "num": "12",
+     "type": "mc",
+     "prompt": "The clinical approach to disease focuses on __________, while the public health approach focuses on __________.",
+     "points": 1,
+     "topic": "a",
+     "choices": [
+      "Populations; individuals",
+      "Individuals; populations",
+      "Prevention; diagnosis",
+      "Surveillance; treatment"
+     ],
+     "answer": 1,
+     "answerSource": "key",
+     "explanation": "Clinicians treat individual patients; public health works at the level of populations."
+    },
+    {
+     "id": "q13",
+     "num": "13",
+     "type": "mc",
+     "prompt": "The preclinical stage of disease occurs when:",
+     "points": 1,
+     "topic": "a",
+     "choices": [
+      "No pathogenic exposure has occurred",
+      "Symptoms begin but diagnosis is uncertain",
+      "Recovery is complete but sequelae remain",
+      "Pathologic changes have begun but symptoms are not yet present"
+     ],
+     "answer": 3,
+     "answerSource": "key",
+     "explanation": "In the natural history of disease, the preclinical (subclinical) stage starts with pathologic changes and lasts until symptoms appear."
+    },
+    {
+     "id": "q14",
+     "num": "14",
+     "type": "mc",
+     "prompt": "A standard outbreak case definition should include:",
+     "points": 1,
+     "topic": "c",
+     "choices": [
+      "Risk factors, diagnosis, and cost",
+      "Place, time, person, and clinical criteria",
+      "Exposure source, symptoms, and treatment",
+      "Reproductive number, prevalence, and person characteristics"
+     ],
+     "answer": 1,
+     "answerSource": "key",
+     "explanation": "An outbreak case definition has clinical criteria restricted by person, place and time."
+    },
+    {
+     "id": "q15",
+     "num": "15",
+     "type": "mc",
+     "prompt": "A steep upslope followed by a gradual downslope on an epi curve most commonly indicates:",
+     "points": 1,
+     "topic": "c",
+     "choices": [
+      "Point-source outbreak",
+      "Continuous exposure",
+      "Propagated outbreak",
+      "Mixed epidemic"
+     ],
+     "answer": 0,
+     "answerSource": "key",
+     "explanation": "A single short exposure produces a steep rise and a more gradual tail (the log-normal shape of incubation periods)."
+    },
+    {
+     "id": "q16",
+     "num": "16",
+     "type": "mc",
+     "prompt": "At a school event, 40 of 200 attendees eat potato salad, and 20 of those 40 become ill. What is the attack rate among those who ate potato salad?",
+     "points": 1,
+     "topic": "e",
+     "choices": [
+      "10%",
+      "20%",
+      "40%",
+      "50%"
+     ],
+     "answer": 3,
+     "answerSource": "corrected",
+     "explanation": "Corrected: the key says 20%. The attack rate among potato salad eaters is ill / ate = 20 / 40 = 50%. (40/200 = 20% is the share of attendees who ate it.)"
+    },
+    {
+     "id": "q17",
+     "num": "17",
+     "type": "mc",
+     "prompt": "Which scenario is best suited for a case-control study?",
+     "points": 1,
+     "topic": "d",
+     "choices": [
+      "Studying a rare cancer linked to a chemical exposure",
+      "Determining incidence of asthma in a city",
+      "Following 5,000 infants to examine breastfeeding outcomes",
+      "Testing the effectiveness of a vaccine"
+     ],
+     "answer": 0,
+     "answerSource": "key",
+     "explanation": "Case-control studies start from cases, which makes them efficient for rare diseases."
+    },
+    {
+     "id": "q18",
+     "num": "18",
+     "type": "mc",
+     "prompt": "Would the breakage of the G1 checkpoint potentially cause cancer?",
+     "points": 1,
+     "topic": "a",
+     "choices": [
+      "True",
+      "False"
+     ],
+     "answer": 0,
+     "answerSource": "key",
+     "explanation": "The G1 checkpoint (controlled by p53 and Rb) stops damaged cells from entering S phase; losing it lets cells with DNA damage keep dividing."
+    },
+    {
+     "id": "q19",
+     "num": "19",
+     "type": "mc",
+     "prompt": "Would the breakage of the G2 checkpoint potentially cause cancer?",
+     "points": 1,
+     "topic": "a",
+     "choices": [
+      "True",
+      "False"
+     ],
+     "answer": 0,
+     "answerSource": "key",
+     "explanation": "The G2 checkpoint stops cells with damaged or incompletely copied DNA from entering mitosis; losing it lets mutations pile up."
+    },
+    {
+     "id": "q20",
+     "num": "20",
+     "type": "mc",
+     "prompt": "Why might the point mutation of a control element of the oncogene lead to cancer?",
+     "points": 1,
+     "topic": "a",
+     "choices": [
+      "Higher than normal levels of growth-stimulating proteins",
+      "M Checkpoint is disabled",
+      "Reduction in tumor suppressor genes like p53",
+      "Cells enter G1 phase forever and keep gaining weight"
+     ],
+     "answer": 0,
+     "answerSource": "key",
+     "explanation": "A mutation in a control element (promoter or enhancer) of a proto-oncogene can increase its expression, producing too much growth-stimulating protein."
+    },
+    {
+     "id": "q21",
+     "num": "21",
+     "type": "mc",
+     "prompt": "Researchers find a correlation between coffee consumption and lung cancer. Smokers tend to drink more coffee. Smoking is acting as a:",
+     "points": 1,
+     "topic": "d",
+     "choices": [
+      "Bias",
+      "Confounder",
+      "Effect modifier",
+      "Causal factor"
+     ],
+     "answer": 1,
+     "answerSource": "key",
+     "explanation": "Smoking is associated with coffee drinking and independently causes lung cancer, so it confounds the coffee-cancer association."
+    },
+    {
+     "id": "q22",
+     "num": "22",
+     "type": "mc",
+     "prompt": "Which Bradford Hill criterion is best demonstrated when increased exposure produces increased risk?",
+     "points": 1,
+     "topic": "d",
+     "choices": [
+      "Analogy",
+      "Temporality",
+      "Biological gradient",
+      "Consistency"
+     ],
+     "answer": 2,
+     "answerSource": "key",
+     "explanation": "A dose-response relationship is the biological gradient criterion."
+    },
+    {
+     "id": "q23",
+     "num": "23",
+     "type": "mc",
+     "prompt": "A randomized controlled trial differs from an observational study because:",
+     "points": 1,
+     "topic": "d",
+     "choices": [
+      "Researchers measure outcomes",
+      "Participants are assigned exposures",
+      "Confounding cannot occur",
+      "It requires large sample sizes"
+     ],
+     "answer": 1,
+     "answerSource": "key",
+     "explanation": "In an RCT the investigator assigns the exposure (randomly); in observational studies exposure happens on its own."
+    },
+    {
+     "id": "q24",
+     "num": "24",
+     "type": "mc",
+     "prompt": "Which attribute of surveillance refers to how well the system captures actual cases?",
+     "points": 1,
+     "topic": "b",
+     "choices": [
+      "Acceptability",
+      "Flexibility",
+      "Sensitivity",
+      "Representativeness"
+     ],
+     "answer": 2,
+     "answerSource": "key",
+     "explanation": "Sensitivity is the proportion of true cases the system detects."
+    },
+    {
+     "id": "q25",
+     "num": "25",
+     "type": "mc",
+     "prompt": "If participants cannot accurately remember what they ate before becoming ill, which bias occurs?",
+     "points": 1,
+     "topic": "d",
+     "choices": [
+      "Recall bias",
+      "Selection bias",
+      "Measurement bias",
+      "Reporting bias"
+     ],
+     "answer": 0,
+     "answerSource": "key",
+     "explanation": "Inaccurate memory of past exposures is recall bias."
+    },
+    {
+     "id": "q26",
+     "num": "26",
+     "type": "mc",
+     "prompt": "During an outbreak, the early hypothesis is usually based on:",
+     "points": 1,
+     "topic": "c",
+     "choices": [
+      "Laboratory confirmation",
+      "Multivariate logistic regression",
+      "Descriptive epidemiology (person, place, time)",
+      "Experimental trials"
+     ],
+     "answer": 2,
+     "answerSource": "key",
+     "explanation": "Hypotheses come from describing cases by person, place and time, then are tested with analytic studies."
+    },
+    {
+     "id": "q27",
+     "num": "27",
+     "type": "mc",
+     "prompt": "Which step occurs first during an outbreak investigation?",
+     "points": 1,
+     "topic": "c",
+     "choices": [
+      "Generate hypotheses",
+      "Conduct environmental testing",
+      "Establish case definition",
+      "Verify the diagnosis and confirm the outbreak"
+     ],
+     "answer": 3,
+     "answerSource": "key",
+     "explanation": "Investigators first make sure the diagnosis is right and that there really are more cases than expected."
+    },
+    {
+     "id": "q28",
+     "num": "28",
+     "type": "mc",
+     "prompt": "An epi curve shows an initial sharp spike of cases followed by multiple progressively taller waves spaced one incubation period apart. This pattern most strongly suggests:",
+     "points": 1,
+     "topic": "c",
+     "choices": [
+      "Continuous common source",
+      "Point source only",
+      "Propagated transmission following a point source introduction",
+      "A sporadic set of unrelated cases"
+     ],
+     "answer": 2,
+     "answerSource": "key",
+     "explanation": "An initial point-source spike followed by growing waves one incubation period apart is a mixed outbreak: a common-source start followed by person-to-person spread."
+    },
+    {
+     "id": "q29",
+     "num": "29",
+     "type": "mc",
+     "prompt": "A cohort study of a Salmonella outbreak reveals an RR = 0.62 for people who ate the chicken dish. What is the correct interpretation?",
+     "points": 1,
+     "topic": "e",
+     "choices": [
+      "Chicken dish is protective",
+      "Chicken dish is the likely cause",
+      "No association exists",
+      "RR < 1 indicates confounding must be present"
+     ],
+     "answer": 0,
+     "answerSource": "key",
+     "explanation": "RR < 1 means those who ate the chicken had lower risk, i.e. a protective (negative) association (if statistically significant)."
+    },
+    {
+     "id": "q30",
+     "num": "30",
+     "type": "mc",
+     "prompt": "When stratifying a dataset removes an apparent association between exposure and disease, this most likely indicates:",
+     "points": 1,
+     "topic": "d",
+     "choices": [
+      "Overmatching",
+      "Confounding",
+      "Surveillance bias",
+      "Ecological fallacy"
+     ],
+     "answer": 1,
+     "answerSource": "key",
+     "explanation": "If the association disappears within strata of a third variable, that variable was confounding the crude association."
+    },
+    {
+     "id": "q31",
+     "num": "31",
+     "type": "mc",
+     "prompt": "During an outbreak of meningococcal disease, the health department creates a very broad case definition. Which is most likely?",
+     "points": 1,
+     "topic": "c",
+     "choices": [
+      "Increased specificity, decreased sensitivity",
+      "Increased sensitivity, decreased specificity",
+      "Misclassification bias will be minimized",
+      "Attack rates will decrease"
+     ],
+     "answer": 1,
+     "answerSource": "key",
+     "explanation": "A loose definition catches more true cases (sensitive) but also more non-cases (less specific)."
+    },
+    {
+     "id": "q32",
+     "num": "32",
+     "type": "mc",
+     "prompt": "A measles case in a household exposes 8 susceptible family members. Six become infected. What is the secondary attack rate?",
+     "points": 1,
+     "topic": "e",
+     "choices": [
+      "6%",
+      "12%",
+      "60%",
+      "75%"
+     ],
+     "answer": 3,
+     "answerSource": "corrected",
+     "explanation": "Corrected: the key says 60%. Secondary attack rate = secondary cases / susceptible contacts = 6 / 8 = 75%."
+    },
+    {
+     "id": "q33",
+     "num": "33",
+     "type": "mc",
+     "prompt": "Researchers want to investigate whether a newly discovered tick species is causing rising rates of Babesia infections. They begin by selecting people with and without Babesia and then investigate past exposure to the tick. What type of study is this?",
+     "points": 1,
+     "topic": "d",
+     "choices": [
+      "Cohort",
+      "Case-control",
+      "Cross-sectional",
+      "Ecological"
+     ],
+     "answer": 1,
+     "answerSource": "key",
+     "explanation": "Choosing subjects by disease status and looking back at exposure is a case-control study."
+    },
+    {
+     "id": "q34",
+     "num": "34",
+     "type": "mc",
+     "prompt": "Which scenario illustrates an ecological fallacy?",
+     "points": 1,
+     "topic": "d",
+     "choices": [
+      "A country with high smoking rates has high lung cancer, but individuals with lung cancer do not necessarily smoke",
+      "Individuals exposed to cats have increased toxoplasmosis",
+      "Researchers find disease incidence differs between two age groups",
+      "A single case misclassified as confirmed"
+     ],
+     "answer": 0,
+     "answerSource": "key",
+     "explanation": "The ecological fallacy is assuming that an association seen in group-level data holds for individuals."
+    },
+    {
+     "id": "q35",
+     "num": "35",
+     "type": "mc",
+     "prompt": "Which Bradford Hill criterion does not need to be satisfied for causation?",
+     "points": 1,
+     "topic": "d",
+     "choices": [
+      "Plausibility",
+      "Temporality",
+      "Strength of association",
+      "Consistency"
+     ],
+     "answer": 0,
+     "answerSource": "key",
+     "explanation": "Temporality is the only criterion that is required. The key picks plausibility (biological knowledge may not exist yet), though strength and consistency aren't strictly required either."
+    },
+    {
+     "id": "q36",
+     "num": "36",
+     "type": "mc",
+     "prompt": "A disease has R₀ = 0.9 in a community. Which conclusion is correct?",
+     "points": 1,
+     "topic": "e",
+     "choices": [
+      "The disease will grow exponentially",
+      "Each case infects more than one person",
+      "Control measures should focus on environmental reservoirs",
+      "The outbreak will likely die out over time"
+     ],
+     "answer": 3,
+     "answerSource": "key",
+     "explanation": "With R₀ < 1 each case produces fewer than one new case on average, so transmission fades out."
+    },
+    {
+     "id": "q37",
+     "num": "37",
+     "type": "mc",
+     "prompt": "Investigators conclude a food is not associated with illness because cases cannot recall eating it, even though store receipts later show they did. This is an example of:",
+     "points": 1,
+     "topic": "d",
+     "choices": [
+      "Measurement bias",
+      "Recall bias",
+      "Selection bias",
+      "Reporting bias"
+     ],
+     "answer": 1,
+     "answerSource": "key",
+     "explanation": "Cases misremembering their exposures is recall bias."
+    }
+   ]
+  },
+  {
+   "title": "Marine Biology Camp Outbreak",
+   "context": "A sudden spike in gastrointestinal illness occurs among attendees at a 3-day coastal marine biology camp. Symptoms include vomiting, diarrhea, and cramps. Investigators perform interviews, collect menus, run stool PCR tests, and map exposures.\nData provided:\n- 120 campers attended\n- Day 1 dinner included: shrimp tacos, coleslaw, rice, and lemonade\n- Lab results show norovirus in 8 stool samples\n- Epi curve reveals an abrupt rise in cases 24–36 hours after Day 1 dinner\nFood | Ill | Exposed\nShrimp tacos | 45 | 60\nColeslaw | 40 | 95\nRice | 15 | 110\nLemonade | 18 | 120",
+   "questions": [
+    {
+     "id": "q38",
+     "num": "38",
+     "type": "free",
+     "prompt": "Identify the most likely vehicle of infection. Justify your answer with two pieces of evidence from the scenario.",
+     "points": 1,
+     "topic": "c",
+     "rubric": [
+      {
+       "text": "Shrimp tacos",
+       "pts": 0.5
+      },
+      {
+       "text": "Evidence: highest attack rate (45/60 = 75%) and an abrupt rise 24-36 h after Day 1 dinner (point source at that meal)",
+       "pts": 0.5
+      }
+     ],
+     "modelAnswer": "Shrimp tacos. Their attack rate, 45/60 = 75%, is the highest of all the foods, and the epi curve's abrupt rise 24-36 hours after Day 1 dinner fits a point source at that meal (and the norovirus incubation period).",
+     "answerSource": "key",
+     "explanation": "The food with the highest attack rate among eaters, served at the meal that fits the incubation period, is the prime suspect."
+    },
+    {
+     "id": "q39",
+     "num": "39",
+     "type": "free",
+     "prompt": "Calculate the relative risk for coleslaw. Show work and interpret the value in context.",
+     "points": 1,
+     "topic": "e",
+     "rubric": [
+      {
+       "text": "AR among coleslaw eaters = 40/95 = 42.1%; RR = AR exposed / AR unexposed",
+       "pts": 0.5
+      },
+      {
+       "text": "RR ≈ 2.1 using the key's assumption of 5 ill among the 25 who didn't eat coleslaw (AR 20%); interpretation: coleslaw eaters had about twice the risk, but its attack rate is well below shrimp tacos'",
+       "pts": 0.5
+      }
+     ],
+     "modelAnswer": "AR among coleslaw eaters = 40/95 = 0.421. 120 − 95 = 25 people didn't eat coleslaw. The data don't give how many of them got sick; the key assumes 5 (AR = 5/25 = 0.20), giving RR = 0.421 / 0.20 ≈ 2.1: coleslaw eaters had about twice the risk of non-eaters, though much less than the shrimp taco association.",
+     "answerSource": "key",
+     "explanation": "Note: the data don't give ill counts for non-eaters, and they don't fully fit together (lemonade shows only 18 ill of 120, yet 45 taco eaters were ill), so the key's 2.11 rests on an assumption."
+    },
+    {
+     "id": "q40",
+     "num": "40",
+     "type": "free",
+     "prompt": "The epi curve suggests what type of outbreak? Explain how the curve supports your classification.",
+     "points": 1,
+     "topic": "c",
+     "rubric": [
+      {
+       "text": "Point-source outbreak; sudden sharp rise 24-36 h after one meal then decline, consistent with a single shared exposure",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "A point-source outbreak: cases rise abruptly 24-36 hours after the suspected meal and then decline, which is what a single exposure affecting many people at once looks like.",
+     "answerSource": "key",
+     "explanation": "The cases cluster within one incubation period of a single event."
+    },
+    {
+     "id": "q41",
+     "num": "41",
+     "type": "free",
+     "prompt": "Provide one environmental control measure and one surveillance action the health department should implement to prevent recurrence and monitor future risk.",
+     "points": 1,
+     "topic": "f",
+     "rubric": [
+      {
+       "text": "Environmental control (e.g. food handler handwashing/exclusion of ill workers, thorough cooking of seafood, disinfecting surfaces with bleach)",
+       "pts": 0.5
+      },
+      {
+       "text": "Surveillance action (e.g. active surveillance of attendees for GI illness, stool testing for confirmation, reporting system for future camps)",
+       "pts": 0.5
+      }
+     ],
+     "modelAnswer": "Environmental: enforce handwashing, exclude ill food handlers, cook seafood thoroughly and disinfect kitchen surfaces. Surveillance: actively contact campers to report GI illness and collect stool samples for lab confirmation so future outbreaks are caught early.",
+     "answerSource": "key",
+     "explanation": "Norovirus spreads easily through food handlers and surfaces, so hygiene plus active case finding is key."
+    }
+   ]
+  },
+  {
+   "title": "Robotics Competition Exposure",
+   "context": "A three day robotics competition is held at Mountain View School. On Day 2, several students begin experiencing: tingling in hands and feet, difficulty focusing, muscle weakness, loss of deep tendon reflexes, slowed reaction times, and mild blurred vision. By day three, twenty students have reported similar symptoms.\nPreliminary findings: all affected students spent extended time in Pit Zone B, where robots were being soldered and repaired. Environmental testing later reveals that a malfunctioning ventilation system caused accumulation of organophosphate vapors released from a banned coolant used in one team's robot. Organophosphates inhibit acetylcholinesterase.",
+   "questions": [
+    {
+     "id": "q42",
+     "num": "42",
+     "type": "free",
+     "prompt": "Explain the effect of organophosphates on the neurons.",
+     "points": 1,
+     "topic": "a",
+     "rubric": [
+      {
+       "text": "Organophosphates inhibit acetylcholinesterase, the enzyme that breaks down ACh in the synaptic cleft",
+       "pts": 0.5
+      },
+      {
+       "text": "ACh accumulates, causing prolonged stimulation of nicotinic and muscarinic receptors",
+       "pts": 0.5
+      }
+     ],
+     "modelAnswer": "Organophosphates inhibit acetylcholinesterase, which normally breaks down acetylcholine in the synaptic cleft. ACh builds up and keeps stimulating nicotinic and muscarinic receptors on neurons and muscles.",
+     "answerSource": "key",
+     "explanation": "Without AChE, the signal at cholinergic synapses can't be switched off."
+    },
+    {
+     "id": "q43",
+     "num": "43",
+     "type": "free",
+     "prompt": "Using your answer in part A, explain how this may lead to the symptoms shown.",
+     "points": 1,
+     "topic": "a",
+     "rubric": [
+      {
+       "text": "Excess ACh overstimulates neuromuscular junctions, leading to fatigue/weakness, slowed reactions and lost reflexes",
+       "pts": 0.5
+      },
+      {
+       "text": "Effects on peripheral nerves, autonomic control of the eye and the CNS explain tingling, blurred vision and difficulty focusing",
+       "pts": 0.5
+      }
+     ],
+     "modelAnswer": "Constant ACh stimulation overstimulates and then fatigues muscles (depolarizing block), causing weakness, slowed reactions and loss of reflexes. Disrupted peripheral nerve signaling causes tingling, excess ACh in autonomic control of the eye blurs vision, and effects in the central nervous system make it hard to focus.",
+     "answerSource": "key",
+     "explanation": "Overstimulation of cholinergic synapses eventually blocks normal signaling."
+    },
+    {
+     "id": "q44",
+     "num": "44",
+     "type": "free",
+     "prompt": "Researchers want to perform an experiment on mice just to verify the effect of organophosphate on the inhibition of acetylcholinesterase. Researchers isolate acetylcholinesterase in a neutral buffer solution and add liquid organophosphates to the solution. Suggest both a positive and negative control for this experiment.",
+     "points": 1,
+     "topic": "d",
+     "rubric": [
+      {
+       "text": "Positive control: a known AChE inhibitor (e.g. physostigmine, neostigmine) that should reduce enzyme activity",
+       "pts": 0.5
+      },
+      {
+       "text": "Negative control: AChE in neutral buffer only, no organophosphate",
+       "pts": 0.5
+      }
+     ],
+     "modelAnswer": "Positive control: add a known AChE inhibitor such as physostigmine to show that the assay can detect inhibition. Negative control: AChE in neutral buffer with no organophosphate, to show that any change in activity is due to the organophosphate.",
+     "answerSource": "key",
+     "explanation": "A positive control shows the assay can detect an effect; a negative control shows what happens with no treatment."
+    }
+   ]
+  }
+ ]
+}

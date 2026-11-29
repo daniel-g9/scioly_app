@@ -120,8 +120,8 @@ a{color:var(--brand)}
 @keyframes pulse{50%{opacity:.6}}
 .prog{height:4px;background:var(--bg2)}
 .prog>div{height:100%;background:linear-gradient(90deg,var(--brand),var(--brand2));transition:width .3s}
-.qlayout{display:grid;grid-template-columns:250px 1fr;gap:22px;padding-top:22px;padding-bottom:60px}
-@media (max-width:860px){.qlayout{grid-template-columns:1fr}.nav{order:2}}
+.qlayout{display:grid;grid-template-columns:250px minmax(0,1fr);gap:22px;padding-top:22px;padding-bottom:60px}
+@media (max-width:860px){.qlayout{grid-template-columns:minmax(0,1fr)}.nav{order:2}}
 .nav{position:sticky;top:84px;align-self:start;background:var(--card);border-radius:var(--r);box-shadow:var(--shadow);padding:16px;max-height:calc(100vh - 104px);overflow:auto}
 @media (max-width:860px){.nav{position:static;max-height:none}}
 .nav h4{margin:0 0 10px;font-size:13px;text-transform:uppercase;letter-spacing:.08em;color:var(--ink3)}
@@ -251,5 +251,6 @@ canvas#fx{position:fixed;inset:0;pointer-events:none;z-index:70}
 .uplist{display:grid;gap:8px;margin-top:10px}
 .uprow{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:10px 12px;border-radius:11px;background:var(--bg2);font-size:14px}
 .ctext{font:600 15.5px/1.75 ui-monospace,"Cascadia Mono",Consolas,monospace;background:var(--bg2);border-radius:12px;padding:12px 14px;margin:0 0 16px;white-space:pre-wrap;word-break:break-word;letter-spacing:.08em}
+.ctext.nowrap{white-space:pre;word-break:normal;overflow-x:auto}  /* aligned layouts (cryptarithms, mark lines): scroll, don't wrap */
 textarea.inp.cipher{font-family:ui-monospace,"Cascadia Mono",Consolas,monospace;text-transform:uppercase;letter-spacing:.06em;min-height:110px}
 .nq.wide{grid-column:span 2;font-size:11px;padding:0 4px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}

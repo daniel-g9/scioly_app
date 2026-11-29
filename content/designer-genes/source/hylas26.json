@@ -1,0 +1,655 @@
+{
+ "id": "hylas26",
+ "title": "HylasSO Satellite 2026",
+ "tournament": "HylasSO Satellite",
+ "year": 2026,
+ "division": "C",
+ "timeLimit": 50,
+ "officialKey": true,
+ "notes": "From the 2026 HylasSO Satellite B/C tournament (December 7, 2025), a Scilympiad export. Answers come from the Scilympiad answer key: marked choices for 1-20 and the key's expected answers for the free-response questions 21-32 (46 points). Questions 5 and 9 are about bacterial operons, which are not in the 2027 rules.",
+ "skipped": [],
+ "sections": [
+  {
+   "title": "Multiple Choice",
+   "questions": [
+    {
+     "id": "q1",
+     "num": "1",
+     "type": "mc",
+     "points": 1,
+     "topic": "e",
+     "answerSource": "key",
+     "prompt": "Which of the following best describes the function of the Mediator complex in eukaryotic transcription?",
+     "explanation": "Mediator is a large coactivator that bridges activators bound at enhancers to RNA polymerase II and the general transcription factors at the promoter. CTD phosphorylation is done by TFIIH (CDK7).",
+     "choices": [
+      "It phosphorylates RNA polymerase II at the C-terminal domain",
+      "It links transcription factors bound at enhancers to the pre-initiation complex",
+      "It facilitates chromatin looping by acetylating histones",
+      "It unwinds DNA at the promoter region"
+     ],
+     "answer": 1
+    },
+    {
+     "id": "q2",
+     "num": "2",
+     "type": "mc",
+     "points": 1,
+     "topic": "f",
+     "answerSource": "key",
+     "prompt": "In the CRISPR-Cas9 system, the protospacer adjacent motif (PAM) sequence is required because:",
+     "explanation": "The bacterium's own CRISPR array has no PAM next to its spacers, so requiring a PAM keeps Cas9 from cutting its own genome.",
+     "choices": [
+      "It provides the template for guide RNA transcription",
+      "It allows Cas9 to distinguish self from non-self DNA",
+      "It recruits helicase activity to the target site",
+      "It stabilizes the Cas9-sgRNA complex after cleavage"
+     ],
+     "answer": 1
+    },
+    {
+     "id": "q3",
+     "num": "3",
+     "type": "mc",
+     "points": 1,
+     "topic": "d",
+     "answerSource": "key",
+     "prompt": "Which DNA repair pathway primarily fixes double-strand breaks during the G1 phase of the cell cycle?",
+     "explanation": "In G1 there is no sister chromatid to use as a template, so breaks are repaired by NHEJ; HR is used in S and G2.",
+     "choices": [
+      "Base excision repair",
+      "Homologous recombination",
+      "Nucleotide excision repair",
+      "Non-homologous end joining"
+     ],
+     "answer": 3
+    },
+    {
+     "id": "q4",
+     "num": "4",
+     "type": "mc",
+     "points": 1,
+     "topic": "e",
+     "answerSource": "key",
+     "prompt": "Alternative splicing is most often regulated by:",
+     "explanation": "SR proteins and hnRNPs bind splicing enhancers and silencers near exon-intron junctions to promote or block use of splice sites.",
+     "choices": [
+      "Promoter methylation patterns",
+      "RNA-binding proteins recognizing exon-intron junctions",
+      "DNA helicases during transcription elongation",
+      "Ribosome-associated proteins during translation"
+     ],
+     "answer": 1
+    },
+    {
+     "id": "q5",
+     "num": "5",
+     "type": "mc",
+     "points": 1,
+     "topic": "e",
+     "answerSource": "key",
+     "prompt": "A missense mutation in the lacI gene that prevents its product from binding to the operator would result in:",
+     "explanation": "Not in the 2027 rules. If the repressor can't bind the operator, nothing blocks RNA polymerase, so lacZYA is expressed all the time (constitutively).",
+     "choices": [
+      "Constitutive expression of lacZYA",
+      "Repression of lacZYA at all times",
+      "No change in operon activity",
+      "Inducible expression only in presence of glucose"
+     ],
+     "answer": 0
+    },
+    {
+     "id": "q6",
+     "num": "6",
+     "type": "mc",
+     "points": 1,
+     "topic": "e",
+     "answerSource": "key",
+     "prompt": "The primary reason histone H3K27me3 is associated with gene silencing is because it:",
+     "explanation": "H3K27me3 is made by PRC2 and read by PRC1 (and PRC2 itself), which compact chromatin and keep genes silenced.",
+     "choices": [
+      "Recruits DNA methyltransferases",
+      "Inhibits RNA polymerase II elongation directly",
+      "Serves as a docking site for Polycomb Repressive Complexes",
+      "Blocks TATA-binding protein access to the promoter"
+     ],
+     "answer": 2
+    },
+    {
+     "id": "q7",
+     "num": "7",
+     "type": "mc",
+     "points": 1,
+     "topic": "e",
+     "answerSource": "key",
+     "prompt": "In RNA interference (RNAi), the RISC complex uses which type of RNA to guide mRNA degradation?",
+     "explanation": "A guide strand of siRNA (or miRNA) loaded into RISC base-pairs with the target mRNA, which Argonaute then cleaves.",
+     "choices": [
+      "siRNA",
+      "piRNA",
+      "snRNA",
+      "rRNA"
+     ],
+     "answer": 0
+    },
+    {
+     "id": "q8",
+     "num": "8",
+     "type": "mc",
+     "points": 1,
+     "topic": "d",
+     "answerSource": "key",
+     "prompt": "Which enzyme is directly responsible for maintaining telomere length in germline cells?",
+     "explanation": "Telomerase (TERT plus its RNA template) adds telomeric repeats to chromosome ends.",
+     "choices": [
+      "DNA polymerase δ",
+      "Telomerase reverse transcriptase",
+      "Primase",
+      "Topoisomerase I"
+     ],
+     "answer": 1
+    },
+    {
+     "id": "q9",
+     "num": "9",
+     "type": "mc",
+     "points": 1,
+     "topic": "e",
+     "answerSource": "key",
+     "prompt": "Which of the following is not a component of a bacterial operon?",
+     "explanation": "Not in the 2027 rules. A bacterial operon is a promoter, operator and structural genes; enhancers are distant regulatory elements typical of eukaryotes.",
+     "choices": [
+      "Operator",
+      "Promoter",
+      "Enhancer",
+      "Structural genes"
+     ],
+     "answer": 2
+    },
+    {
+     "id": "q10",
+     "num": "10",
+     "type": "mc",
+     "points": 1,
+     "topic": "d",
+     "answerSource": "key",
+     "prompt": "In an Ames test, a positive result indicates:",
+     "explanation": "The Ames test uses His⁻ Salmonella; a mutagen causes reversions that let colonies grow without histidine.",
+     "choices": [
+      "The compound increases bacterial growth rate",
+      "The compound is mutagenic and can revert auxotrophic mutations",
+      "The compound inhibits DNA polymerase",
+      "The compound interferes with protein synthesis"
+     ],
+     "answer": 1
+    },
+    {
+     "id": "q11",
+     "num": "11",
+     "type": "mc",
+     "points": 1,
+     "topic": "e",
+     "answerSource": "key",
+     "prompt": "Epigenetic inheritance differs from genetic inheritance because it:",
+     "explanation": "Epigenetic changes (DNA methylation, histone marks) alter gene expression heritably without changing the DNA sequence, and they are often reversible.",
+     "choices": [
+      "Involves changes in DNA sequence",
+      "Is restricted to germline cells",
+      "Depends on histone or DNA modifications without altering nucleotide sequence",
+      "Cannot be reversed"
+     ],
+     "answer": 2
+    },
+    {
+     "id": "q12",
+     "num": "12",
+     "type": "mc",
+     "points": 1,
+     "topic": "e",
+     "answerSource": "key",
+     "prompt": "Which enzyme (complex) catalyzes the conversion of pre-mRNA to mature mRNA in eukaryotes?",
+     "explanation": "The key's answer: the spliceosome (a ribonucleoprotein) removes introns, the main step in turning pre-mRNA into mature mRNA. Capping and polyadenylation also happen but by other enzymes.",
+     "choices": [
+      "Spliceosome",
+      "RNase P",
+      "Poly(A) polymerase",
+      "RNA polymerase II"
+     ],
+     "answer": 0
+    },
+    {
+     "id": "q13",
+     "num": "13",
+     "type": "mc",
+     "points": 1,
+     "topic": "e",
+     "answerSource": "key",
+     "prompt": "The Shine-Dalgarno sequence in prokaryotes is functionally analogous to which element in eukaryotes?",
+     "explanation": "Both sit just upstream of the start codon and help the ribosome find where to start translation. (The 5' cap also helps recruit ribosomes, but the Kozak sequence is the sequence-level analogue.)",
+     "choices": [
+      "Intronic branch point",
+      "5′ cap structure",
+      "3′ UTR poly(A) tail",
+      "Kozak sequence"
+     ],
+     "answer": 3
+    },
+    {
+     "id": "q14",
+     "num": "14",
+     "type": "mc",
+     "points": 1,
+     "topic": "f",
+     "answerSource": "key",
+     "prompt": "Which of the following DNA sequencing technologies detects nucleotide incorporation by pH changes?",
+     "explanation": "Ion Torrent detects the H⁺ released when a nucleotide is incorporated, using a semiconductor pH sensor.",
+     "choices": [
+      "Sanger sequencing",
+      "Illumina sequencing",
+      "Ion Torrent sequencing",
+      "Nanopore sequencing"
+     ],
+     "answer": 2
+    },
+    {
+     "id": "q15",
+     "num": "15",
+     "type": "mc",
+     "points": 1,
+     "topic": "e",
+     "answerSource": "key",
+     "prompt": "In a eukaryotic gene, a nonsense mutation early in the coding sequence often triggers:",
+     "explanation": "A premature stop codon upstream of an exon junction complex marks the mRNA for nonsense-mediated decay.",
+     "choices": [
+      "RNA editing",
+      "Nonsense-mediated mRNA decay",
+      "Exon skipping",
+      "Ribosomal frameshifting"
+     ],
+     "answer": 1
+    },
+    {
+     "id": "q16",
+     "num": "16",
+     "type": "mc",
+     "points": 1,
+     "topic": "b",
+     "answerSource": "key",
+     "prompt": "During meiotic recombination, the Spo11 protein functions to:",
+     "explanation": "Spo11, a topoisomerase-like enzyme, makes the programmed double-strand breaks that start meiotic recombination.",
+     "choices": [
+      "Form double-strand breaks in DNA",
+      "Resolve Holliday junctions",
+      "Catalyze strand invasion",
+      "Recruit cohesin complexes"
+     ],
+     "answer": 0
+    },
+    {
+     "id": "q17",
+     "num": "17",
+     "type": "mc",
+     "points": 1,
+     "topic": "d",
+     "answerSource": "key",
+     "prompt": "Which of the following best explains why mitochondrial DNA accumulates mutations faster than nuclear DNA?",
+     "explanation": "mtDNA has limited repair, little or no recombination, and sits near reactive oxygen species from the electron transport chain, so mutations build up quickly.",
+     "choices": [
+      "Lack of recombination and limited repair mechanisms",
+      "Higher GC content",
+      "Larger genome size",
+      "More effective proofreading by DNA polymerase γ"
+     ],
+     "answer": 0
+    },
+    {
+     "id": "q18",
+     "num": "18",
+     "type": "mc",
+     "points": 1,
+     "topic": "d",
+     "answerSource": "key",
+     "prompt": "The enzyme reverse transcriptase lacks which critical function of DNA polymerases?",
+     "explanation": "Reverse transcriptase has no 3'→5' proofreading, which is why retroviruses like HIV mutate so fast.",
+     "choices": [
+      "Template dependence",
+      "Primer requirement",
+      "3′→5′ exonuclease proofreading activity",
+      "Strand displacement synthesis"
+     ],
+     "answer": 2
+    },
+    {
+     "id": "q19",
+     "num": "19",
+     "type": "mc",
+     "points": 1,
+     "topic": "f",
+     "answerSource": "key",
+     "prompt": "In gene editing, base editors differ from standard CRISPR-Cas9 systems in that they:",
+     "explanation": "Base editors fuse a Cas9 nickase (or dead Cas9) to a deaminase, chemically converting one base (C→T or A→G) without a double-strand break or donor template.",
+     "choices": [
+      "Introduce double-strand breaks more efficiently",
+      "Replace nucleotides via deaminase activity without cutting both DNA strands",
+      "Are unable to target single nucleotides",
+      "Require homologous recombination templates"
+     ],
+     "answer": 1
+    },
+    {
+     "id": "q20",
+     "num": "20",
+     "type": "mc",
+     "points": 1,
+     "topic": "c",
+     "answerSource": "key",
+     "prompt": "In population genetics, a high F_ST value between populations typically indicates:",
+     "explanation": "F_ST measures how much of the genetic variation lies between populations; high values mean the populations differ strongly (little gene flow).",
+     "choices": [
+      "High gene flow",
+      "Genetic homogeneity",
+      "Strong population differentiation",
+      "Random mating"
+     ],
+     "answer": 2
+    }
+   ]
+  },
+  {
+   "title": "Free Response",
+   "questions": [
+    {
+     "id": "q21",
+     "num": "21",
+     "type": "free",
+     "points": 2.0,
+     "topic": "f",
+     "answerSource": "key",
+     "prompt": "Describe how you would design a CRISPR-Cas9 experiment to knock out gene X in a diploid mammalian cell line. What controls would you include to verify that your knockout worked and that no off-target effects dominate?",
+     "explanation": "An early-exon indel causes a frameshift; controls separate the effect of losing gene X from effects of the editing process itself.",
+     "rubric": [
+      {
+       "text": "Design: a gRNA (unique 20-nt sequence next to a PAM) targeting an early exon of gene X; deliver Cas9 + gRNA (optional HDR template)",
+       "pts": 0.5
+      },
+      {
+       "text": "Controls: non-targeting gRNA and mock-transfection controls",
+       "pts": 0.5
+      },
+      {
+       "text": "Verify knockout: PCR + sequencing of the locus for indels (both alleles) and qPCR/Western blot for loss of mRNA/protein",
+       "pts": 0.5
+      },
+      {
+       "text": "Off-target check: sequence predicted off-target sites (or whole genome), compare multiple clones/gRNAs, or use a high-fidelity Cas9",
+       "pts": 0.5
+      }
+     ],
+     "modelAnswer": "Design a gRNA with a unique 20-nt target next to a PAM in an early exon of gene X, and deliver Cas9 + gRNA (optionally with a repair template for HDR). Include a non-targeting gRNA control and a mock-transfection control (and a template-only control if using HDR). Confirm the knockout by PCR-amplifying and sequencing the target locus to find indels on both alleles, and by qPCR or Western blot showing loss of mRNA or protein, plus a functional assay. Check off-target effects by sequencing predicted off-target sites or whole genomes of clones, comparing several independent clones, and optionally using a high-fidelity Cas9."
+    },
+    {
+     "id": "q22",
+     "num": "22",
+     "type": "free",
+     "points": 3,
+     "topic": "f",
+     "answerSource": "key",
+     "prompt": "You perform PCR using primers that flank a region containing a possible insertion/deletion polymorphism (indel). After gel electrophoresis, you observe two bands in sample A (one at 500 bp, one at 520 bp), but only a single 520 bp band in sample B. Interpret these results. What could be the genotypes of A and B? What are potential complications in your interpretation?",
+     "explanation": "Two bands mean two different alleles; one band means one allele size (homozygous), unless an allele failed to amplify.",
+     "rubric": [
+      {
+       "text": "Sample A is heterozygous: one 500 bp allele and one 520 bp allele (differing by a 20 bp indel)",
+       "pts": 1
+      },
+      {
+       "text": "Sample B is homozygous for the 520 bp allele",
+       "pts": 1
+      },
+      {
+       "text": "Complication, e.g. PCR bias toward the shorter product, heteroduplex bands, mosaicism / non-clonal cells, allele dropout, or poor resolution of close sizes",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "A is heterozygous: one allele gives 500 bp and the other 520 bp, a 20 bp indel. B is homozygous for the 520 bp allele (either the wild-type or the insertion allele). Complications: PCR can favor the shorter product, secondary structure or GC-rich sequence can cause allele dropout (making a heterozygote look homozygous), heteroduplexes can make extra bands, and somatic mosaicism in non-clonal samples can confuse the picture."
+    },
+    {
+     "id": "q23",
+     "num": "23",
+     "type": "free",
+     "points": 2.0,
+     "topic": "f",
+     "answerSource": "key",
+     "prompt": "Describe how differential gene expression between two conditions (e.g. treated vs control cells) could be assayed using RNA-Seq. Outline the main steps from sample collection to data analysis, and discuss how you would account for technical and biological variation.",
+     "explanation": "Replicates measure biological variability so that real expression differences can be told apart from noise.",
+     "rubric": [
+      {
+       "text": "Wet lab: isolate RNA, check quality, build libraries (poly-A selection or rRNA depletion), sequence",
+       "pts": 0.5
+      },
+      {
+       "text": "Analysis: map reads to a reference, count reads per gene, normalize (TPM/RPKM, DESeq2 size factors)",
+       "pts": 0.5
+      },
+      {
+       "text": "Statistics: differential expression test (e.g. DESeq2/edgeR) with multiple-testing correction (FDR/Benjamini-Hochberg)",
+       "pts": 0.5
+      },
+      {
+       "text": "Variation: biological replicates per condition (plus technical replicates, randomization, spike-ins, batch correction)",
+       "pts": 0.5
+      }
+     ],
+     "modelAnswer": "Isolate total RNA from treated and control cells, check quality (e.g. Bioanalyzer), make libraries by poly-A selection or rRNA depletion, and sequence. Map reads to the reference genome, count reads per gene, normalize, and test for differential expression with a count-based model (DESeq2, edgeR), correcting for multiple testing (Benjamini-Hochberg FDR). Handle variation with several independent biological replicates per condition, technical replicates if possible, randomized processing, spike-in controls, and batch-effect correction (e.g. PCA and batch covariates)."
+    },
+    {
+     "id": "q24",
+     "num": "24",
+     "type": "free",
+     "points": 2.0,
+     "topic": "c",
+     "answerSource": "key",
+     "prompt": "A population of insects shows two alleles (A and a) at a locus. In generation 0, frequencies are p(A) = 0.7, q(a) = 0.3. Under Hardy-Weinberg assumptions, what are the genotype frequencies expected in generation 1? Suppose after several generations you observe genotype frequencies that deviate from expectation: what evolutionary forces might explain the deviation, and how might you test for them?",
+     "explanation": "One generation of random mating gives HW proportions; each violated assumption suggests a specific test.",
+     "rubric": [
+      {
+       "text": "AA = p² = 0.49, Aa = 2pq = 0.42, aa = q² = 0.09",
+       "pts": 1
+      },
+      {
+       "text": "Forces: non-random mating (inbreeding), selection, drift, gene flow, mutation (or sampling error)",
+       "pts": 0.5
+      },
+      {
+       "text": "Tests: e.g. study mating patterns, measure genotype fitness, track allele frequencies over generations, estimate Ne, test for migration / population structure, use large samples",
+       "pts": 0.5
+      }
+     ],
+     "modelAnswer": "AA = 0.49, Aa = 2(0.7)(0.3) = 0.42, aa = 0.09. Deviations could come from non-random mating (inbreeding or assortative mating), selection, genetic drift in a small population, gene flow, mutation, or sampling error. To test: observe mating patterns, measure the fitness of each genotype, track allele frequencies over generations, estimate effective population size, look for migrants or population structure, and genotype a large sample."
+    },
+    {
+     "id": "q25",
+     "num": "25",
+     "type": "free",
+     "points": 2,
+     "topic": "d",
+     "answerSource": "key",
+     "prompt": "Explain how a frameshift mutation early in the coding region of a gene can have more severe phenotypic consequences than a missense mutation near the C-terminus. Include in your answer the molecular mechanisms of translation and the concept of protein domains.",
+     "explanation": "How much of the protein, and which domains, a mutation affects determines how severe it is.",
+     "rubric": [
+      {
+       "text": "Frameshift: ribosomes read codons in triplets, so an indel shifts the frame and changes every downstream amino acid, usually hitting a premature stop (truncation and/or NMD)",
+       "pts": 1
+      },
+      {
+       "text": "Missense near the C-terminus changes only one amino acid, often outside critical functional domains, so the protein may keep most function",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Ribosomes read mRNA three bases at a time from the start codon, so an early insertion or deletion shifts the reading frame and scrambles every downstream amino acid, usually reaching a premature stop codon. The result is a truncated, misfolded protein missing its functional domains, or no protein at all because of nonsense-mediated decay. A missense mutation near the C-terminus changes a single amino acid; if it lies outside the key folded or catalytic domains, the protein often keeps most of its function."
+    },
+    {
+     "id": "q26",
+     "num": "26",
+     "type": "free",
+     "points": 2,
+     "topic": "f",
+     "answerSource": "key",
+     "prompt": "In a plasmid cloning experiment, you digest both plasmid vector and insert with the same restriction enzyme (producing compatible overhangs), ligate, then transform into bacteria. Only a small fraction (<1%) of colonies have the correct insert orientation. Propose at least three reasons for this low efficiency and how you might improve the yield of correct clones.",
+     "explanation": "Single-enzyme cloning allows self-ligation and both insert orientations; directional cloning and dephosphorylation fix most of this.",
+     "rubric": [
+      {
+       "text": "Reasons: vector self-ligation (recircularization without insert); insert can ligate in either orientation; inefficient ligation/transformation (bad vector:insert ratio, impure DNA, poor competent cells)",
+       "pts": 1
+      },
+      {
+       "text": "Fixes: dephosphorylate the vector; directional cloning with two different enzymes; gel-purify and optimize the molar ratio, use high-efficiency cells, screen more colonies / use selection",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Reasons: (1) the vector re-ligates to itself without an insert, (2) with one enzyme the insert can go in either orientation, (3) ligation or transformation is inefficient (impure DNA, poor vector:insert ratio, low-efficiency competent cells). Fixes: dephosphorylate the vector (e.g. with CIP) to stop self-ligation; use two different enzymes for directional cloning; gel-purify the fragments and optimize the molar ratio; use high-efficiency competent cells; include a vector-only control and screen more colonies by colony PCR or restriction digest."
+    },
+    {
+     "id": "q27",
+     "num": "27",
+     "type": "free",
+     "points": 3.0,
+     "topic": "e",
+     "answerSource": "key",
+     "prompt": "Define epigenetics. Provide at least three molecular mechanisms by which epigenetic regulation can alter gene expression. Describe an experimental strategy to determine whether altered expression of gene Y in diseased vs healthy tissue is due to epigenetic changes.",
+     "explanation": "Showing a correlation needs both mark and expression data; showing causation needs an intervention on the marks.",
+     "rubric": [
+      {
+       "text": "Definition: heritable changes in gene expression without changes in DNA sequence",
+       "pts": 0.5
+      },
+      {
+       "text": "Three mechanisms, e.g. DNA (CpG) methylation, histone modifications (acetylation/methylation), chromatin remodeling, non-coding RNAs",
+       "pts": 1
+      },
+      {
+       "text": "Measure marks at gene Y in both tissues: bisulfite sequencing, ChIP-seq/ChIP-qPCR for histone marks, ATAC-seq, alongside RNA-seq/qPCR for expression",
+       "pts": 1
+      },
+      {
+       "text": "Test causation: demethylating agents (5-aza) or HDAC inhibitors / targeted epigenome editing restore expression",
+       "pts": 0.5
+      }
+     ],
+     "modelAnswer": "Epigenetics is the study of heritable changes in gene expression that don't involve changes to the DNA sequence. Mechanisms: DNA methylation at CpG sites, histone modifications (acetylation, methylation), ATP-dependent chromatin remodeling, and non-coding RNAs (miRNA, lncRNA). Strategy: from diseased and healthy tissue, do bisulfite sequencing at gene Y's promoter, ChIP-seq for histone marks (e.g. H3K27ac, H3K9me3, H3K27me3), ATAC-seq for accessibility, and RNA-seq or qPCR for expression; check that the DNA sequence is unchanged. Then treat cell models with a demethylating agent or HDAC inhibitor (or use dCas9 epigenome editors) to see if changing the marks changes gene Y's expression."
+    },
+    {
+     "id": "q28",
+     "num": "28",
+     "type": "free",
+     "points": 2,
+     "topic": "c",
+     "answerSource": "key",
+     "prompt": "Explain how you would use phylogenetic analysis to infer whether two similar genes in different species are orthologs or paralogs. What data would you gather, and what kinds of phylogenetic tree patterns would support each scenario?",
+     "explanation": "Orthologs are separated by speciation and paralogs by duplication; the tree shows which kind of node separates them.",
+     "rubric": [
+      {
+       "text": "Data: sequences of the genes and related homologs from several species; align and build a tree (ML/Bayesian)",
+       "pts": 1
+      },
+      {
+       "text": "Patterns: orthologs, the split between them matches a speciation node (genes group by gene family, following the species tree); paralogs, the split is a duplication node (each gene copy forms its own clade containing several species, or copies cluster within one lineage). Synteny etc. as support",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Collect nucleotide or protein sequences of both genes and their homologs from several species, align them, and build a tree (maximum likelihood or Bayesian). If the two genes diverged at a speciation event (their split matches the species tree), they are orthologs. If they diverged at a gene duplication (each copy forms its own clade containing several species, or copies cluster within one lineage), they are paralogs. Synteny, chromosome location and exon-intron structure give extra support."
+    },
+    {
+     "id": "q29",
+     "num": "29",
+     "type": "free",
+     "points": 2.0,
+     "topic": "f",
+     "answerSource": "key",
+     "prompt": "You are provided with DNA microarray data comparing expression of 10,000 genes between two conditions. Describe how you would process and analyze this data to identify significantly differentially expressed genes, controlling for false positives. What statistical tests and corrections would you apply?",
+     "explanation": "At p < 0.05, about 500 of 10,000 genes would come up as false positives without a multiple-testing correction.",
+     "rubric": [
+      {
+       "text": "Preprocessing: background correction, log transform, normalization (e.g. quantile), filter low-quality probes",
+       "pts": 0.5
+      },
+      {
+       "text": "Per-gene test (t-test or linear model, e.g. limma) comparing conditions",
+       "pts": 0.5
+      },
+      {
+       "text": "Multiple-testing correction, e.g. Benjamini-Hochberg FDR (or Bonferroni)",
+       "pts": 0.5
+      },
+      {
+       "text": "Thresholds (adjusted p < 0.05 plus fold-change cutoff) and validation (qPCR)",
+       "pts": 0.5
+      }
+     ],
+     "modelAnswer": "Background-correct, log-transform and normalize the intensities (e.g. quantile normalization), and filter out low-quality or low-signal probes. Test each gene (t-test or a moderated linear model such as limma, with batch covariates), then correct for testing 10,000 genes with a false discovery rate method like Benjamini-Hochberg. Call genes with adjusted p < 0.05 and a fold-change cutoff differentially expressed, and validate top hits by qPCR."
+    },
+    {
+     "id": "q30",
+     "num": "30",
+     "type": "free",
+     "points": 2,
+     "topic": "e",
+     "answerSource": "key",
+     "prompt": "In a eukaryotic cell, a particular gene's pre-mRNA is alternatively spliced, giving rise to two isoforms: one including exon 3, and one skipping it. How might such alternative splicing evolve, and what evolutionary advantages might alternative splicing confer at the population or species level?",
+     "explanation": "Splicing changes let one gene make several proteins, a cheap route to new functions.",
+     "rubric": [
+      {
+       "text": "Origin: mutations in splice sites or splicing enhancers/silencers, exon duplication, or changes in splicing factors; kept if advantageous",
+       "pts": 1
+      },
+      {
+       "text": "Advantages: more protein diversity without more genes; tissue/stage-specific isoforms; finer regulation; flexibility to adapt",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Alternative splicing can arise from mutations that weaken or create splice sites, change exonic or intronic splicing enhancers and silencers, duplicate exons, or alter splicing-factor levels; new isoforms persist if they are beneficial or neutral. Advantages: more proteome diversity from a limited number of genes, tissue- or stage-specific isoforms, finer control of gene function, and raw material for adaptation (new isoforms can be tried without losing the original)."
+    },
+    {
+     "id": "q31",
+     "num": "31",
+     "type": "free",
+     "points": 2,
+     "topic": "a",
+     "answerSource": "key",
+     "prompt": "Describe the molecular basis for mitochondrial (maternal) inheritance, and explain how mutations in mitochondrial DNA (mtDNA) differ in their evolutionary dynamics from nuclear DNA mutations.",
+     "explanation": "Uniparental, haploid, non-recombining inheritance changes how drift and selection act on mtDNA.",
+     "rubric": [
+      {
+       "text": "Basis: the egg supplies the mitochondria; sperm mitochondria are destroyed or excluded at fertilization, so mtDNA comes from the mother",
+       "pts": 1
+      },
+      {
+       "text": "Dynamics: mtDNA is haploid and hardly recombines, so it has a smaller effective population size (stronger drift), higher mutation rate, less efficient purging; heteroplasmy and bottlenecks",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Mitochondria are inherited from the egg; the sperm's few mitochondria are tagged and degraded after fertilization, so all mtDNA is maternal. mtDNA is haploid, uniparental and essentially non-recombining, so its effective population size is about a quarter of nuclear DNA's and drift is stronger. It mutates faster (limited repair, ROS), deleterious mutations are purged less efficiently (Muller's ratchet), and heteroplasmy plus the germline bottleneck add selection at the organelle and cell level."
+    },
+    {
+     "id": "q32",
+     "num": "32",
+     "type": "free",
+     "points": 2,
+     "topic": "f",
+     "answerSource": "key",
+     "prompt": "Explain how random mutagenesis and targeted mutagenesis differ. Give an example of when each would be used. What are the advantages and disadvantages of each?",
+     "explanation": "Random approaches find genes (forward genetics); targeted approaches test known genes (reverse genetics).",
+     "rubric": [
+      {
+       "text": "Random mutagenesis: genome- or gene-wide untargeted mutations (chemicals like EMS, UV, transposons, error-prone PCR), used for forward genetic screens / directed evolution; unbiased but many irrelevant mutations and hard to map",
+       "pts": 1
+      },
+      {
+       "text": "Targeted mutagenesis: precise change at a chosen site (CRISPR, site-directed mutagenesis, homologous recombination), used to test a specific hypothesis; precise but needs prior knowledge and can miss unexpected effects",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Random mutagenesis makes untargeted mutations (EMS, UV, transposon insertions, error-prone PCR). It is used for forward genetic screens or directed evolution: unbiased and can reveal unexpected genes, but most mutations are irrelevant and finding the causal one is laborious. Targeted mutagenesis changes a chosen site (CRISPR-Cas9, site-directed mutagenesis, homologous recombination). It is used to test a hypothesis, e.g. knock out a gene or change one residue: precise, but it needs prior knowledge of the sequence and can miss unanticipated effects, and efficiency or delivery can be hard."
+    }
+   ]
+  }
+ ]
+}

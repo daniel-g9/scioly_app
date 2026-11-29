@@ -1,0 +1,2390 @@
+{
+ "id": "umso26",
+ "title": "University of Michigan Invitational 2026",
+ "tournament": "University of Michigan Invitational",
+ "year": 2026,
+ "division": "C",
+ "timeLimit": 50,
+ "officialKey": true,
+ "notes": "Answers and point values come from the official key; tiebreakers (TB) are 7(c)(v), 11(a), 2(c), 6(k), 5(c)(ii). Three calculations were corrected (5c-ii herd immunity threshold, and the incidence proportion and person-time incidence rate in 6g), several prevention-level and chain-of-infection answers also accept a common alternative, and the 3e case definition is worth 5 points as printed on the test.",
+ "skipped": [],
+ "sections": [
+  {
+   "title": "Case Study A: There's Something in the Water",
+   "questions": [
+    {
+     "id": "q1a",
+     "num": "1a",
+     "type": "short",
+     "prompt": "Which epidemiologist identified the spread of disease from the Broad Street pump in Soho, London?",
+     "points": 1,
+     "topic": "a",
+     "context": "Discovery of pathogens through wastewater testing has been an epidemiological precedent since the 1800s.",
+     "answerSource": "key",
+     "explanation": "John Snow traced the 1854 Soho cholera outbreak to the Broad Street pump.",
+     "accept": [
+      "John Snow",
+      "Snow",
+      "Dr. John Snow"
+     ]
+    },
+    {
+     "id": "q1b",
+     "num": "1b",
+     "type": "short",
+     "prompt": "Which visual aid did that scientist pioneer the use of?",
+     "points": 1,
+     "topic": "b",
+     "context": "Discovery of pathogens through wastewater testing has been an epidemiological precedent since the 1800s.",
+     "answerSource": "key",
+     "explanation": "Snow plotted each cholera death on a spot map, which showed cases clustered around the pump.",
+     "accept": [
+      "spot map",
+      "dot map",
+      "map",
+      "disease map",
+      "cholera map"
+     ]
+    },
+    {
+     "id": "q1c",
+     "num": "1c",
+     "type": "mc",
+     "prompt": "Select the disease responsible for the outbreak described above.",
+     "points": 1,
+     "topic": "a",
+     "context": "Discovery of pathogens through wastewater testing has been an epidemiological precedent since the 1800s.",
+     "answerSource": "key",
+     "explanation": "The 1854 Broad Street outbreak was cholera (Vibrio cholerae) spread through contaminated water.",
+     "choices": [
+      "Typhoid",
+      "Cholera",
+      "Legionnaires' disease",
+      "Dysentery"
+     ],
+     "answer": 1
+    },
+    {
+     "id": "q1d",
+     "num": "1d",
+     "type": "multi",
+     "prompt": "If an investigator becomes ill after contact with wastewater, which mode(s) of transmission describe the disease? Select all that apply. (All-or-nothing scoring.)",
+     "points": 2,
+     "topic": "a",
+     "context": "Discovery of pathogens through wastewater testing has been an epidemiological precedent since the 1800s.",
+     "answerSource": "key",
+     "explanation": "Wastewater is a contaminated inanimate vehicle, so transmission is indirect and vehicleborne.",
+     "choices": [
+      "Direct",
+      "Indirect",
+      "Contact",
+      "Airborne",
+      "Droplet",
+      "Vehicleborne",
+      "Mechanical vector",
+      "Biological vector"
+     ],
+     "answers": [
+      1,
+      5
+     ]
+    },
+    {
+     "id": "q1e",
+     "num": "1e",
+     "type": "short",
+     "prompt": "Which type of surveillance does wastewater testing fall under?",
+     "points": 2,
+     "topic": "b",
+     "context": "Discovery of pathogens through wastewater testing has been an epidemiological precedent since the 1800s.",
+     "answerSource": "key",
+     "explanation": "Wastewater testing samples the environment rather than people, so it is environmental surveillance.",
+     "accept": [
+      "environmental surveillance",
+      "environmental",
+      "wastewater surveillance",
+      "wastewater-based epidemiology"
+     ]
+    },
+    {
+     "id": "q1f",
+     "num": "1f",
+     "type": "short",
+     "prompt": "Name the agency that oversees wastewater monitoring in the United States. (Tiebreaker)",
+     "points": 1,
+     "topic": "b",
+     "context": "Discovery of pathogens through wastewater testing has been an epidemiological precedent since the 1800s.",
+     "answerSource": "key",
+     "explanation": "CDC's National Wastewater Surveillance System (NWSS, launched 2020) coordinates U.S. wastewater monitoring. The key answer is NWSS (strictly a CDC program rather than a separate agency).",
+     "accept": [
+      "National Wastewater Surveillance System",
+      "NWSS",
+      "CDC National Wastewater Surveillance System",
+      "Centers for Disease Control and Prevention",
+      "CDC"
+     ]
+    },
+    {
+     "id": "q1g",
+     "num": "1g",
+     "type": "short",
+     "prompt": "Identify the level of prevention that wastewater testing generally falls under.",
+     "points": 2,
+     "topic": "f",
+     "context": "Discovery of pathogens through wastewater testing has been an epidemiological precedent since the 1800s.",
+     "answerSource": "key",
+     "explanation": "Wastewater testing is about early detection of disease spreading in a community, which the key classifies as secondary prevention.",
+     "accept": [
+      "secondary prevention",
+      "secondary"
+     ]
+    },
+    {
+     "id": "q1h",
+     "num": "1h",
+     "type": "short",
+     "prompt": "H3N2 particles are detected in the Huron River. Thus, a patient in the region must, at minimum, be in which stage of the natural history of disease?",
+     "points": 2,
+     "topic": "a",
+     "context": "Discovery of pathogens through wastewater testing has been an epidemiological precedent since the 1800s.",
+     "answerSource": "key",
+     "explanation": "People shed virus before symptoms start, so detection only proves someone is at least infected, i.e. in the subclinical stage.",
+     "accept": [
+      "stage of subclinical disease",
+      "subclinical disease",
+      "subclinical",
+      "subclinical stage",
+      "preclinical stage",
+      "incubation period"
+     ]
+    },
+    {
+     "id": "q1i",
+     "num": "1i",
+     "type": "short",
+     "prompt": "The flu particles have most likely just completed which stage of the chain of infection to enter the waterway?",
+     "points": 2,
+     "topic": "a",
+     "context": "Discovery of pathogens through wastewater testing has been an epidemiological precedent since the 1800s.",
+     "answerSource": "key",
+     "explanation": "Virus leaves the infected host (e.g. in feces or respiratory secretions washed down drains) through the portal of exit.",
+     "accept": [
+      "portal of exit",
+      "exit"
+     ]
+    },
+    {
+     "id": "q2a",
+     "num": "2a",
+     "type": "short",
+     "prompt": "Is this study assessing the efficacy or effectiveness of the two materials?",
+     "points": 1,
+     "topic": "d",
+     "context": "One major limitation of wastewater testing is the distance between sampling sites and laboratories for analysis. To address this, a September 2025 study compared how well a portable nanoparticle modified polymerase chain reaction (RT-RPA) test detected SARS-CoV-2 particles compared to the gold-standard RT-qPCR (Huang et al.).\nRT-RPA result | RT-qPCR + | RT-qPCR -\nRT-RPA + | 39 | 0\nRT-RPA - | 2 | 21",
+     "answerSource": "key",
+     "explanation": "The tests are compared under controlled laboratory conditions, which measures efficacy rather than real-world effectiveness.",
+     "accept": [
+      "efficacy"
+     ]
+    },
+    {
+     "id": "q2b",
+     "num": "2b",
+     "type": "numeric",
+     "prompt": "Calculate the sensitivity of the test to two decimal places. Show your work.",
+     "points": 3,
+     "topic": "e",
+     "context": "One major limitation of wastewater testing is the distance between sampling sites and laboratories for analysis. To address this, a September 2025 study compared how well a portable nanoparticle modified polymerase chain reaction (RT-RPA) test detected SARS-CoV-2 particles compared to the gold-standard RT-qPCR (Huang et al.).\nRT-RPA result | RT-qPCR + | RT-qPCR -\nRT-RPA + | 39 | 0\nRT-RPA - | 2 | 21",
+     "answerSource": "key",
+     "explanation": "Sensitivity = TP/(TP + FN) = 39/(39 + 2) = 39/41 ≈ 0.95.",
+     "value": 0.95,
+     "tol": 0.005
+    },
+    {
+     "id": "q2c",
+     "num": "2c",
+     "type": "short",
+     "prompt": "The study also used a receiver operating characteristic (ROC) curve, which plots the true positive rate against the false positive rate. Based on this information, which axis represents sensitivity? (Tiebreaker)",
+     "points": 1,
+     "topic": "e",
+     "context": "One major limitation of wastewater testing is the distance between sampling sites and laboratories for analysis. To address this, a September 2025 study compared how well a portable nanoparticle modified polymerase chain reaction (RT-RPA) test detected SARS-CoV-2 particles compared to the gold-standard RT-qPCR (Huang et al.).\nRT-RPA result | RT-qPCR + | RT-qPCR -\nRT-RPA + | 39 | 0\nRT-RPA - | 2 | 21",
+     "answerSource": "key",
+     "explanation": "An ROC curve plots true positive rate (sensitivity) on the y-axis against false positive rate (1 - specificity) on the x-axis.",
+     "accept": [
+      "y-axis",
+      "y axis",
+      "vertical axis",
+      "y",
+      "true positive rate axis"
+     ]
+    },
+    {
+     "id": "q2d",
+     "num": "2d",
+     "type": "numeric",
+     "prompt": "Calculate the negative predictive value of the test to two decimal places. Show your work.",
+     "points": 3,
+     "topic": "e",
+     "context": "One major limitation of wastewater testing is the distance between sampling sites and laboratories for analysis. To address this, a September 2025 study compared how well a portable nanoparticle modified polymerase chain reaction (RT-RPA) test detected SARS-CoV-2 particles compared to the gold-standard RT-qPCR (Huang et al.).\nRT-RPA result | RT-qPCR + | RT-qPCR -\nRT-RPA + | 39 | 0\nRT-RPA - | 2 | 21",
+     "answerSource": "key",
+     "explanation": "NPV = TN/(TN + FN) = 21/(21 + 2) = 21/23 ≈ 0.91.",
+     "value": 0.91,
+     "tol": 0.005
+    },
+    {
+     "id": "q2e",
+     "num": "2e",
+     "type": "short",
+     "prompt": "Does this assessment of SARS-CoV-2 presence fall under the clinical or public health approach to healthcare?",
+     "points": 1,
+     "topic": "a",
+     "context": "One major limitation of wastewater testing is the distance between sampling sites and laboratories for analysis. To address this, a September 2025 study compared how well a portable nanoparticle modified polymerase chain reaction (RT-RPA) test detected SARS-CoV-2 particles compared to the gold-standard RT-qPCR (Huang et al.).\nRT-RPA result | RT-qPCR + | RT-qPCR -\nRT-RPA + | 39 | 0\nRT-RPA - | 2 | 21",
+     "answerSource": "key",
+     "explanation": "Testing community wastewater looks at the population, not individual patients, so it is a public health approach.",
+     "accept": [
+      "public health",
+      "public health approach"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Case Study B: Marburg Outbreak",
+   "questions": [
+    {
+     "id": "q3a",
+     "num": "3a",
+     "type": "short",
+     "prompt": "What is the specific type of table shown called?",
+     "points": 1,
+     "topic": "c",
+     "context": "On November 17, 2025, Ethiopia, a country of 132.1 million people, confirmed an ongoing Marburg virus outbreak. The virus has high fatality rates and, like the related Ebolavirus, is highly infectious and pathogenic, with an average incubation period of 5-10 days. Illness is marked by flu-like symptoms and severe hemorrhaging. At the time of the announcement, there were 17 suspected cases and three deaths. Information regarding selected patients is shown below.\nID | Sex | Age | Symptoms | ELISA IgM\n1 | F | 36 | Muscle aches, unexplainable bleeding | Processing\n2 | F | 51 | Sore throat, muscle aches, bloodshot eyes | +\n3 | M | 67 | Chest rash, severe headache, muscle aches | +\n4 | F | 28 | Severe headache, high fever, internal bleeding | Not tested\n5 | M | 22 | Muscle aches, bloodshot eyes, diffuse rash | -",
+     "answerSource": "key",
+     "explanation": "A table with one row per case and columns for person, clinical and lab details is a line listing.",
+     "accept": [
+      "line listing",
+      "line list"
+     ]
+    },
+    {
+     "id": "q3b",
+     "num": "3b",
+     "type": "free",
+     "prompt": "Why is the terminology \"outbreak\" used despite the relatively low number of cases?",
+     "points": 2,
+     "topic": "c",
+     "context": "On November 17, 2025, Ethiopia, a country of 132.1 million people, confirmed an ongoing Marburg virus outbreak. The virus has high fatality rates and, like the related Ebolavirus, is highly infectious and pathogenic, with an average incubation period of 5-10 days. Illness is marked by flu-like symptoms and severe hemorrhaging. At the time of the announcement, there were 17 suspected cases and three deaths. Information regarding selected patients is shown below.\nID | Sex | Age | Symptoms | ELISA IgM\n1 | F | 36 | Muscle aches, unexplainable bleeding | Processing\n2 | F | 51 | Sore throat, muscle aches, bloodshot eyes | +\n3 | M | 67 | Chest rash, severe headache, muscle aches | +\n4 | F | 28 | Severe headache, high fever, internal bleeding | Not tested\n5 | M | 22 | Muscle aches, bloodshot eyes, diffuse rash | -",
+     "answerSource": "key",
+     "explanation": "Outbreak is defined relative to the expected baseline, not by an absolute case count.",
+     "rubric": [
+      {
+       "text": "The number of cases exceeds",
+       "pts": 1
+      },
+      {
+       "text": "the expected/normal (baseline) number for that place and time",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "An outbreak is any occurrence of cases in excess of what is normally expected. Marburg is not normally present in Ethiopia, so even 17 cases is far above the expected number (zero)."
+    },
+    {
+     "id": "q3c",
+     "num": "3c",
+     "type": "short",
+     "prompt": "Does Marburg virus have a high or low virulence?",
+     "points": 1,
+     "topic": "a",
+     "context": "On November 17, 2025, Ethiopia, a country of 132.1 million people, confirmed an ongoing Marburg virus outbreak. The virus has high fatality rates and, like the related Ebolavirus, is highly infectious and pathogenic, with an average incubation period of 5-10 days. Illness is marked by flu-like symptoms and severe hemorrhaging. At the time of the announcement, there were 17 suspected cases and three deaths. Information regarding selected patients is shown below.\nID | Sex | Age | Symptoms | ELISA IgM\n1 | F | 36 | Muscle aches, unexplainable bleeding | Processing\n2 | F | 51 | Sore throat, muscle aches, bloodshot eyes | +\n3 | M | 67 | Chest rash, severe headache, muscle aches | +\n4 | F | 28 | Severe headache, high fever, internal bleeding | Not tested\n5 | M | 22 | Muscle aches, bloodshot eyes, diffuse rash | -",
+     "answerSource": "key",
+     "explanation": "Virulence is the ability to cause severe disease or death; Marburg's very high fatality rate means high virulence.",
+     "accept": [
+      "high",
+      "high virulence"
+     ]
+    },
+    {
+     "id": "q3d",
+     "num": "3d",
+     "type": "short",
+     "prompt": "Consider a disease that is instead highly virulent but has an infectivity of zero. What type of disease would it likely be?",
+     "points": 2,
+     "topic": "a",
+     "context": "On November 17, 2025, Ethiopia, a country of 132.1 million people, confirmed an ongoing Marburg virus outbreak. The virus has high fatality rates and, like the related Ebolavirus, is highly infectious and pathogenic, with an average incubation period of 5-10 days. Illness is marked by flu-like symptoms and severe hemorrhaging. At the time of the announcement, there were 17 suspected cases and three deaths. Information regarding selected patients is shown below.\nID | Sex | Age | Symptoms | ELISA IgM\n1 | F | 36 | Muscle aches, unexplainable bleeding | Processing\n2 | F | 51 | Sore throat, muscle aches, bloodshot eyes | +\n3 | M | 67 | Chest rash, severe headache, muscle aches | +\n4 | F | 28 | Severe headache, high fever, internal bleeding | Not tested\n5 | M | 22 | Muscle aches, bloodshot eyes, diffuse rash | -",
+     "answerSource": "key",
+     "explanation": "A disease with zero infectivity cannot spread between people, so it is a non-communicable (typically chronic) disease; the key answer is chronic.",
+     "accept": [
+      "chronic disease",
+      "chronic",
+      "noncommunicable disease",
+      "non-communicable",
+      "non-infectious disease",
+      "noninfectious"
+     ]
+    },
+    {
+     "id": "q3e",
+     "num": "3e",
+     "type": "free",
+     "prompt": "Construct a working case definition for this outbreak. Be as specific as possible.",
+     "points": 5,
+     "topic": "c",
+     "context": "On November 17, 2025, Ethiopia, a country of 132.1 million people, confirmed an ongoing Marburg virus outbreak. The virus has high fatality rates and, like the related Ebolavirus, is highly infectious and pathogenic, with an average incubation period of 5-10 days. Illness is marked by flu-like symptoms and severe hemorrhaging. At the time of the announcement, there were 17 suspected cases and three deaths. Information regarding selected patients is shown below.\nID | Sex | Age | Symptoms | ELISA IgM\n1 | F | 36 | Muscle aches, unexplainable bleeding | Processing\n2 | F | 51 | Sore throat, muscle aches, bloodshot eyes | +\n3 | M | 67 | Chest rash, severe headache, muscle aches | +\n4 | F | 28 | Severe headache, high fever, internal bleeding | Not tested\n5 | M | 22 | Muscle aches, bloodshot eyes, diffuse rash | -",
+     "answerSource": "key",
+     "explanation": "A good case definition includes person, place, time, clinical criteria and laboratory criteria. The test lists this as 5 points (the key header says 4, but its rubric has 5 items).",
+     "rubric": [
+      {
+       "text": "Person: individuals/people",
+       "pts": 1
+      },
+      {
+       "text": "Place: in Ethiopia",
+       "pts": 1
+      },
+      {
+       "text": "Time: illness onset after about November 7, 2025 (the key's date)",
+       "pts": 1
+      },
+      {
+       "text": "Clinical: flu-like symptoms and severe hemorrhaging",
+       "pts": 1
+      },
+      {
+       "text": "Lab: confirmatory/positive laboratory test for Marburg virus (key: half credit for any item less specific than this)",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "A case is a person in Ethiopia with onset after November 7, 2025 of flu-like symptoms (fever, headache, muscle aches) and severe hemorrhaging, confirmed by a positive laboratory test (e.g. ELISA IgM or RT-PCR) for Marburg virus."
+    },
+    {
+     "id": "q3f1",
+     "num": "3f-1",
+     "type": "mc",
+     "prompt": "Classify patient 1 according to the working case definition.",
+     "points": 1,
+     "topic": "c",
+     "context": "On November 17, 2025, Ethiopia, a country of 132.1 million people, confirmed an ongoing Marburg virus outbreak. The virus has high fatality rates and, like the related Ebolavirus, is highly infectious and pathogenic, with an average incubation period of 5-10 days. Illness is marked by flu-like symptoms and severe hemorrhaging. At the time of the announcement, there were 17 suspected cases and three deaths. Information regarding selected patients is shown below.\nID | Sex | Age | Symptoms | ELISA IgM\n1 | F | 36 | Muscle aches, unexplainable bleeding | Processing\n2 | F | 51 | Sore throat, muscle aches, bloodshot eyes | +\n3 | M | 67 | Chest rash, severe headache, muscle aches | +\n4 | F | 28 | Severe headache, high fever, internal bleeding | Not tested\n5 | M | 22 | Muscle aches, bloodshot eyes, diffuse rash | -",
+     "answerSource": "key",
+     "explanation": "Hemorrhagic symptoms (unexplained bleeding) but the IgM test is still processing, so not yet confirmed: probable.",
+     "choices": [
+      "Confirmed",
+      "Probable",
+      "Suspected",
+      "Not a case"
+     ],
+     "answer": 1
+    },
+    {
+     "id": "q3f2",
+     "num": "3f-2",
+     "type": "mc",
+     "prompt": "Classify patient 2 according to the working case definition.",
+     "points": 1,
+     "topic": "c",
+     "context": "On November 17, 2025, Ethiopia, a country of 132.1 million people, confirmed an ongoing Marburg virus outbreak. The virus has high fatality rates and, like the related Ebolavirus, is highly infectious and pathogenic, with an average incubation period of 5-10 days. Illness is marked by flu-like symptoms and severe hemorrhaging. At the time of the announcement, there were 17 suspected cases and three deaths. Information regarding selected patients is shown below.\nID | Sex | Age | Symptoms | ELISA IgM\n1 | F | 36 | Muscle aches, unexplainable bleeding | Processing\n2 | F | 51 | Sore throat, muscle aches, bloodshot eyes | +\n3 | M | 67 | Chest rash, severe headache, muscle aches | +\n4 | F | 28 | Severe headache, high fever, internal bleeding | Not tested\n5 | M | 22 | Muscle aches, bloodshot eyes, diffuse rash | -",
+     "answerSource": "key",
+     "explanation": "Positive ELISA IgM with compatible symptoms: confirmed.",
+     "choices": [
+      "Confirmed",
+      "Probable",
+      "Suspected",
+      "Not a case"
+     ],
+     "answer": 0
+    },
+    {
+     "id": "q3f3",
+     "num": "3f-3",
+     "type": "mc",
+     "prompt": "Classify patient 3 according to the working case definition.",
+     "points": 1,
+     "topic": "c",
+     "context": "On November 17, 2025, Ethiopia, a country of 132.1 million people, confirmed an ongoing Marburg virus outbreak. The virus has high fatality rates and, like the related Ebolavirus, is highly infectious and pathogenic, with an average incubation period of 5-10 days. Illness is marked by flu-like symptoms and severe hemorrhaging. At the time of the announcement, there were 17 suspected cases and three deaths. Information regarding selected patients is shown below.\nID | Sex | Age | Symptoms | ELISA IgM\n1 | F | 36 | Muscle aches, unexplainable bleeding | Processing\n2 | F | 51 | Sore throat, muscle aches, bloodshot eyes | +\n3 | M | 67 | Chest rash, severe headache, muscle aches | +\n4 | F | 28 | Severe headache, high fever, internal bleeding | Not tested\n5 | M | 22 | Muscle aches, bloodshot eyes, diffuse rash | -",
+     "answerSource": "key",
+     "explanation": "Positive ELISA IgM with compatible symptoms: confirmed.",
+     "choices": [
+      "Confirmed",
+      "Probable",
+      "Suspected",
+      "Not a case"
+     ],
+     "answer": 0
+    },
+    {
+     "id": "q3f4",
+     "num": "3f-4",
+     "type": "mc",
+     "prompt": "Classify patient 4 according to the working case definition.",
+     "points": 1,
+     "topic": "c",
+     "context": "On November 17, 2025, Ethiopia, a country of 132.1 million people, confirmed an ongoing Marburg virus outbreak. The virus has high fatality rates and, like the related Ebolavirus, is highly infectious and pathogenic, with an average incubation period of 5-10 days. Illness is marked by flu-like symptoms and severe hemorrhaging. At the time of the announcement, there were 17 suspected cases and three deaths. Information regarding selected patients is shown below.\nID | Sex | Age | Symptoms | ELISA IgM\n1 | F | 36 | Muscle aches, unexplainable bleeding | Processing\n2 | F | 51 | Sore throat, muscle aches, bloodshot eyes | +\n3 | M | 67 | Chest rash, severe headache, muscle aches | +\n4 | F | 28 | Severe headache, high fever, internal bleeding | Not tested\n5 | M | 22 | Muscle aches, bloodshot eyes, diffuse rash | -",
+     "answerSource": "key",
+     "explanation": "Classic symptoms with internal bleeding but no lab test: probable.",
+     "choices": [
+      "Confirmed",
+      "Probable",
+      "Suspected",
+      "Not a case"
+     ],
+     "answer": 1
+    },
+    {
+     "id": "q3f5",
+     "num": "3f-5",
+     "type": "mc",
+     "prompt": "Classify patient 5 according to the working case definition.",
+     "points": 1,
+     "topic": "c",
+     "context": "On November 17, 2025, Ethiopia, a country of 132.1 million people, confirmed an ongoing Marburg virus outbreak. The virus has high fatality rates and, like the related Ebolavirus, is highly infectious and pathogenic, with an average incubation period of 5-10 days. Illness is marked by flu-like symptoms and severe hemorrhaging. At the time of the announcement, there were 17 suspected cases and three deaths. Information regarding selected patients is shown below.\nID | Sex | Age | Symptoms | ELISA IgM\n1 | F | 36 | Muscle aches, unexplainable bleeding | Processing\n2 | F | 51 | Sore throat, muscle aches, bloodshot eyes | +\n3 | M | 67 | Chest rash, severe headache, muscle aches | +\n4 | F | 28 | Severe headache, high fever, internal bleeding | Not tested\n5 | M | 22 | Muscle aches, bloodshot eyes, diffuse rash | -",
+     "answerSource": "key",
+     "explanation": "A negative ELISA IgM rules the patient out.",
+     "choices": [
+      "Confirmed",
+      "Probable",
+      "Suspected",
+      "Not a case"
+     ],
+     "answer": 3
+    },
+    {
+     "id": "q3g",
+     "num": "3g",
+     "type": "numeric",
+     "prompt": "Assume all of the suspected cases are eventually confirmed. Compute the case fatality rate for the outbreak. Show your work.",
+     "points": 4,
+     "topic": "e",
+     "context": "On November 17, 2025, Ethiopia, a country of 132.1 million people, confirmed an ongoing Marburg virus outbreak. The virus has high fatality rates and, like the related Ebolavirus, is highly infectious and pathogenic, with an average incubation period of 5-10 days. Illness is marked by flu-like symptoms and severe hemorrhaging. At the time of the announcement, there were 17 suspected cases and three deaths. Information regarding selected patients is shown below.\nID | Sex | Age | Symptoms | ELISA IgM\n1 | F | 36 | Muscle aches, unexplainable bleeding | Processing\n2 | F | 51 | Sore throat, muscle aches, bloodshot eyes | +\n3 | M | 67 | Chest rash, severe headache, muscle aches | +\n4 | F | 28 | Severe headache, high fever, internal bleeding | Not tested\n5 | M | 22 | Muscle aches, bloodshot eyes, diffuse rash | -",
+     "answerSource": "key",
+     "explanation": "CFR = deaths / cases = 3/17 ≈ 0.176 = 17.6% (the key gives a point for expressing it as a percentage).",
+     "value": 17.6,
+     "tol": 0.1,
+     "unit": "%"
+    },
+    {
+     "id": "q3h",
+     "num": "3h",
+     "type": "free",
+     "prompt": "The reported fatality rate was 88%. Based on the natural history and spectrum of disease, why does the observed fatality rate make sense?",
+     "points": 2,
+     "topic": "e",
+     "context": "On November 17, 2025, Ethiopia, a country of 132.1 million people, confirmed an ongoing Marburg virus outbreak. The virus has high fatality rates and, like the related Ebolavirus, is highly infectious and pathogenic, with an average incubation period of 5-10 days. Illness is marked by flu-like symptoms and severe hemorrhaging. At the time of the announcement, there were 17 suspected cases and three deaths. Information regarding selected patients is shown below.\nID | Sex | Age | Symptoms | ELISA IgM\n1 | F | 36 | Muscle aches, unexplainable bleeding | Processing\n2 | F | 51 | Sore throat, muscle aches, bloodshot eyes | +\n3 | M | 67 | Chest rash, severe headache, muscle aches | +\n4 | F | 28 | Severe headache, high fever, internal bleeding | Not tested\n5 | M | 22 | Muscle aches, bloodshot eyes, diffuse rash | -",
+     "answerSource": "key",
+     "explanation": "CFR computed during an ongoing outbreak is biased low because outcomes lag behind diagnosis.",
+     "rubric": [
+      {
+       "text": "It is early in the outbreak",
+       "pts": 1
+      },
+      {
+       "text": "Many cases are still in the subclinical/early clinical stage, OR few have progressed yet to recovery, disability or death",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "It is early in the outbreak: most of the 17 cases are still in the subclinical or early clinical stage and haven't reached the outcome stage (death or recovery) yet, so the 17.6% observed now underestimates the eventual (~88%) fatality rate."
+    },
+    {
+     "id": "q3i",
+     "num": "3i",
+     "type": "short",
+     "prompt": "Health professionals are recommended to avoid exposure to contaminated bodily fluids. Identify the most likely mode of transmission for Marburg virus.",
+     "points": 2,
+     "topic": "a",
+     "context": "On November 17, 2025, Ethiopia, a country of 132.1 million people, confirmed an ongoing Marburg virus outbreak. The virus has high fatality rates and, like the related Ebolavirus, is highly infectious and pathogenic, with an average incubation period of 5-10 days. Illness is marked by flu-like symptoms and severe hemorrhaging. At the time of the announcement, there were 17 suspected cases and three deaths. Information regarding selected patients is shown below.\nID | Sex | Age | Symptoms | ELISA IgM\n1 | F | 36 | Muscle aches, unexplainable bleeding | Processing\n2 | F | 51 | Sore throat, muscle aches, bloodshot eyes | +\n3 | M | 67 | Chest rash, severe headache, muscle aches | +\n4 | F | 28 | Severe headache, high fever, internal bleeding | Not tested\n5 | M | 22 | Muscle aches, bloodshot eyes, diffuse rash | -",
+     "answerSource": "key",
+     "explanation": "Marburg spreads through direct contact with blood and body fluids of infected people.",
+     "accept": [
+      "direct contact",
+      "direct",
+      "contact",
+      "direct transmission",
+      "person-to-person contact"
+     ]
+    },
+    {
+     "id": "q3j",
+     "num": "3j",
+     "type": "short",
+     "prompt": "Subrecommendations indicate that soiled bedsheets are also to be avoided. In the context of disease transmission, what role do the bedsheets serve?",
+     "points": 2,
+     "topic": "a",
+     "context": "On November 17, 2025, Ethiopia, a country of 132.1 million people, confirmed an ongoing Marburg virus outbreak. The virus has high fatality rates and, like the related Ebolavirus, is highly infectious and pathogenic, with an average incubation period of 5-10 days. Illness is marked by flu-like symptoms and severe hemorrhaging. At the time of the announcement, there were 17 suspected cases and three deaths. Information regarding selected patients is shown below.\nID | Sex | Age | Symptoms | ELISA IgM\n1 | F | 36 | Muscle aches, unexplainable bleeding | Processing\n2 | F | 51 | Sore throat, muscle aches, bloodshot eyes | +\n3 | M | 67 | Chest rash, severe headache, muscle aches | +\n4 | F | 28 | Severe headache, high fever, internal bleeding | Not tested\n5 | M | 22 | Muscle aches, bloodshot eyes, diffuse rash | -",
+     "answerSource": "key",
+     "explanation": "An inanimate object that carries an infectious agent from one person to another is a fomite.",
+     "accept": [
+      "fomite",
+      "fomites",
+      "vehicle",
+      "inanimate object"
+     ]
+    },
+    {
+     "id": "q4a",
+     "num": "4a",
+     "type": "mc",
+     "prompt": "If the second equation represents the change in the number of infected individuals, which of the following statements is true as an outbreak begins?",
+     "points": 1,
+     "topic": "e",
+     "context": "Viral transmission is a popular candidate for compartmental modeling because of its intrinsically dynamic behavior: cases are relatively easily categorized into healthy, ill, and recovered. Consider the SIR model, where S represents the susceptible population, I the infected population, and R the recovered or \"removed\" population. N is the sum of these three groups. β and γ are constants.\ndS/dt = -(β/N)·I·S\ndI/dt = (β/N)·I·S - γI\ndR/dt = γI",
+     "answerSource": "key",
+     "explanation": "For I to grow, dI/dt > 0, i.e. (β/N)S > γ. Early on S ≈ N, so β > γ.",
+     "choices": [
+      "β < γ",
+      "β = γ",
+      "β > γ"
+     ],
+     "answer": 2
+    },
+    {
+     "id": "q4b",
+     "num": "4b",
+     "type": "free",
+     "prompt": "Derive an expression in terms of β and γ for the average number of people getting infected early on in an outbreak. Show your work, which should include five steps that simplify to an inequality setting the final expression greater than 1.",
+     "points": 5,
+     "topic": "e",
+     "context": "Viral transmission is a popular candidate for compartmental modeling because of its intrinsically dynamic behavior: cases are relatively easily categorized into healthy, ill, and recovered. Consider the SIR model, where S represents the susceptible population, I the infected population, and R the recovered or \"removed\" population. N is the sum of these three groups. β and γ are constants.\ndS/dt = -(β/N)·I·S\ndI/dt = (β/N)·I·S - γI\ndR/dt = γI",
+     "answerSource": "key",
+     "explanation": "β is the transmission rate and 1/γ the infectious period, so β/γ = R₀; an outbreak grows only if R₀ > 1.",
+     "rubric": [
+      {
+       "text": "Set dI/dt > 0: (β/N)IS - γI > 0",
+       "pts": 1
+      },
+      {
+       "text": "Rearrange: (β/N)IS > γI",
+       "pts": 1
+      },
+      {
+       "text": "Divide by I: (β/N)S > γ",
+       "pts": 1
+      },
+      {
+       "text": "Rearrange: β/γ > N/S",
+       "pts": 1
+      },
+      {
+       "text": "Simplify (early on S ≈ N): β/γ > 1, so R₀ = β/γ",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "dI/dt > 0 → (β/N)IS - γI > 0 → (β/N)IS > γI → (β/N)S > γ → β/γ > N/S → early in an outbreak S ≈ N, so β/γ > 1. The expression β/γ is R₀, the average number of secondary infections per case."
+    },
+    {
+     "id": "q4c",
+     "num": "4c",
+     "type": "free",
+     "prompt": "Should epidemiologists expect the rate of infection to increase as an outbreak progresses? Give one brief reason.",
+     "points": 2,
+     "topic": "e",
+     "context": "Viral transmission is a popular candidate for compartmental modeling because of its intrinsically dynamic behavior: cases are relatively easily categorized into healthy, ill, and recovered. Consider the SIR model, where S represents the susceptible population, I the infected population, and R the recovered or \"removed\" population. N is the sum of these three groups. β and γ are constants.\ndS/dt = -(β/N)·I·S\ndI/dt = (β/N)·I·S - γI\ndR/dt = γI",
+     "answerSource": "key",
+     "explanation": "In the SIR model, infection depends on contacts between I and S; depleting S slows transmission.",
+     "rubric": [
+      {
+       "text": "No",
+       "pts": 1
+      },
+      {
+       "text": "Reason, e.g.: the susceptible pool S shrinks so dI/dt falls; the recovered/immune pool grows; prevention measures reduce transmission; susceptibles are no longer as widely available",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "No. As the outbreak continues, S decreases (people become infected and then recovered/immune), so the term (β/N)IS shrinks and the rate of new infections eventually falls."
+    },
+    {
+     "id": "q5a",
+     "num": "5a",
+     "type": "short",
+     "prompt": "What stage of prevention do vaccines typically fall under?",
+     "points": 1,
+     "topic": "f",
+     "context": "Although there are no vaccines approved for Marburg virus yet, Phase 2 trials are ongoing for a candidate. Vaccine effectiveness is linked to the infectivity of a disease. For Marburg virus, 1.6 secondary cases arise, on average, from a single case.",
+     "answerSource": "key",
+     "explanation": "Vaccines prevent infection before it occurs, which is primary prevention.",
+     "accept": [
+      "primary prevention",
+      "primary"
+     ]
+    },
+    {
+     "id": "q5bi",
+     "num": "5b-i",
+     "type": "short",
+     "prompt": "What is the name for this number?",
+     "points": 1,
+     "topic": "a",
+     "context": "Although there are no vaccines approved for Marburg virus yet, Phase 2 trials are ongoing for a candidate. Vaccine effectiveness is linked to the infectivity of a disease. For Marburg virus, 1.6 secondary cases arise, on average, from a single case.",
+     "answerSource": "key",
+     "explanation": "The average number of secondary cases from one case in a fully susceptible population is R₀.",
+     "accept": [
+      "basic reproductive number",
+      "R0",
+      "R naught",
+      "R₀",
+      "basic reproduction number",
+      "basic reproductive rate",
+      "basic reproduction ratio"
+     ]
+    },
+    {
+     "id": "q5bii",
+     "num": "5b-ii",
+     "type": "free",
+     "prompt": "Why is this value for diseases rarely below 1?",
+     "points": 2,
+     "topic": "a",
+     "context": "Although there are no vaccines approved for Marburg virus yet, Phase 2 trials are ongoing for a candidate. Vaccine effectiveness is linked to the infectivity of a disease. For Marburg virus, 1.6 secondary cases arise, on average, from a single case.",
+     "answerSource": "key",
+     "explanation": "Diseases we keep seeing are those able to sustain transmission.",
+     "rubric": [
+      {
+       "text": "If it were below 1 the disease would die out naturally",
+       "pts": 1
+      },
+      {
+       "text": "because fewer people are infected each generation",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "When R₀ < 1, each case produces fewer than one new case, so each generation of infections is smaller than the last and the disease dies out; diseases that persist (and that we observe) therefore have R₀ ≥ 1."
+    },
+    {
+     "id": "q5biii",
+     "num": "5b-iii",
+     "type": "numeric",
+     "prompt": "What is the herd immunity threshold for Marburg virus? Show your work.",
+     "points": 2,
+     "topic": "f",
+     "context": "Although there are no vaccines approved for Marburg virus yet, Phase 2 trials are ongoing for a candidate. Vaccine effectiveness is linked to the infectivity of a disease. For Marburg virus, 1.6 secondary cases arise, on average, from a single case.",
+     "answerSource": "key",
+     "explanation": "HIT = 1 - 1/R₀ = 1 - 1/1.6 = 0.375 = 37.5%.",
+     "value": 37.5,
+     "tol": 0.5,
+     "unit": "%"
+    },
+    {
+     "id": "q5ci",
+     "num": "5c-i",
+     "type": "free",
+     "prompt": "A common benchmark for vaccine efficacy is 95%. Which quantity would have to decrease in the study for the Marburg vaccine efficacy to increase? Include what that value measures in the study.",
+     "points": 2,
+     "topic": "f",
+     "context": "Although there are no vaccines approved for Marburg virus yet, Phase 2 trials are ongoing for a candidate. Vaccine effectiveness is linked to the infectivity of a disease. For Marburg virus, 1.6 secondary cases arise, on average, from a single case. Suppose the vaccine currently in clinical trials has an efficacy of 78%.",
+     "answerSource": "key",
+     "explanation": "VE = (ARU - ARV)/ARU = 1 - ARV/ARU.",
+     "rubric": [
+      {
+       "text": "Relative risk (risk ratio)",
+       "pts": 1
+      },
+      {
+       "text": "of illness in the vaccinated compared with the unvaccinated (attack rate vaccinated / attack rate unvaccinated)",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "The relative risk: VE = 1 - RR, where RR is the risk (attack rate) of illness among vaccinated people divided by the risk among unvaccinated people. A lower RR means higher efficacy."
+    },
+    {
+     "id": "q5cii",
+     "num": "5c-ii",
+     "type": "numeric",
+     "prompt": "Find the new herd immunity threshold, accounting for the current vaccine efficacy. Round to the nearest tenth and express your answer as a percentage. (Tiebreaker)",
+     "points": 2,
+     "topic": "f",
+     "context": "Although there are no vaccines approved for Marburg virus yet, Phase 2 trials are ongoing for a candidate. Vaccine effectiveness is linked to the infectivity of a disease. For Marburg virus, 1.6 secondary cases arise, on average, from a single case. Suppose the vaccine currently in clinical trials has an efficacy of 78%.",
+     "answerSource": "corrected",
+     "explanation": "Critical vaccination coverage = (1 - 1/R₀)/VE = 0.375/0.78 = 0.4808 ≈ 48.1%. The key's setup is right but its answer (40.1%) is an arithmetic slip.",
+     "value": 48.1,
+     "tol": 0.1,
+     "unit": "%"
+    }
+   ]
+  },
+  {
+   "title": "Case Study C: Inexorably Joined in an Unholy Meat Obelisk",
+   "context": "Consider the excerpt below.\nIntroduction: Food processing has been hypothesised to play a role in cancer development; however, data from large-scale epidemiological studies are scarce. This study investigated the association between dietary intake according to the amount of food processing and risk of cancer at 25 anatomical sites using data from the European Prospective Investigation into Cancer and Nutrition (EPIC) study.\nMethods: This study used data from EPIC which recruited participants between March 18, 1991, and July 2, 2001, from 23 centres in ten European countries. Participant eligibility was based on geographical or administrative boundaries. Participants were excluded if they had a cancer diagnosis before recruitment, had missing information for the NOVA food processing classification, or were within the top and bottom 1% for ratio of energy intake to energy requirement. Validated dietary questionnaires were used to obtain information on food and drink consumption. Participants with cancer were identified using cancer registries or during follow-up from a combination of sources, including cancer and pathology centres, health insurance records, and active follow-up of participants. We performed a substitution analysis to assess the effect of replacing 10% of processed foods and ultra-processed foods with 10% of minimally processed foods on cancer risk at 25 anatomical sites using Cox proportional hazard models.\nFindings: 521324 participants were recruited into EPIC, and 450111 were included in this analysis (318686 [70.8%] participants were female individuals and 131425 [29.2%] were male individuals). In a multivariate model adjusted for sex, smoking, education, physical activity, height, and diabetes, a substitution of 10% of processed foods with an equal amount of minimally processed foods was associated with reduced risk of overall cancer (hazard ratio 0.96, 95% CI 0.95-0.97), head and neck cancers (0.80, 0.75-0.85), oesophageal squamous cell carcinoma (0.57, 0.51-0.64), colon cancer (0.88, 0.85-0.92), rectal cancer (0.90, 0.85-0.94), hepatocellular carcinoma (0.77, 0.68-0.87), and postmenopausal breast cancer (0.93, 0.90-0.97). The substitution of 10% of ultra-processed foods with 10% of minimally processed foods was associated with a reduced risk of head and neck cancers (0.80, 0.74-0.88), colon cancer (0.93, 0.89-0.97), and hepatocellular carcinoma (0.73, 0.62-0.86). Most of these associations remained significant when models were additionally adjusted for BMI, alcohol and dietary intake, and quality. This study suggests that the replacement of processed and ultra-processed foods and drinks with an equal amount of minimally processed foods might reduce the risk of various cancer types.",
+   "questions": [
+    {
+     "id": "q6a",
+     "num": "6a",
+     "type": "free",
+     "prompt": "What study design was used in this example? Be as specific as possible.",
+     "points": 2,
+     "topic": "d",
+     "answerSource": "key",
+     "explanation": "Participants without cancer were classified by diet at baseline and followed forward for cancer incidence.",
+     "rubric": [
+      {
+       "text": "Prospective",
+       "pts": 1
+      },
+      {
+       "text": "Cohort",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "A prospective cohort study (EPIC enrolled cancer-free participants, measured diet, and followed them for cancer)."
+    },
+    {
+     "id": "q6b",
+     "num": "6b",
+     "type": "short",
+     "prompt": "What is the appropriate measure of association for the study?",
+     "points": 1,
+     "topic": "e",
+     "answerSource": "key",
+     "explanation": "Cohort studies use relative risk (risk ratio); this study reports hazard ratios, a time-to-event form of relative risk. (The key gives 0.5 for odds ratio if you said case-control in 6a.)",
+     "accept": [
+      "relative risk",
+      "risk ratio",
+      "RR",
+      "hazard ratio",
+      "HR",
+      "rate ratio"
+     ]
+    },
+    {
+     "id": "q6c",
+     "num": "6c",
+     "type": "free",
+     "prompt": "Interpret the given confidence interval for hepatocellular carcinoma when 10% of ultra-processed foods are substituted with 10% of minimally processed foods.",
+     "points": 4,
+     "topic": "e",
+     "answerSource": "key",
+     "explanation": "A 95% CI gives the range of plausible values for the true measure; an interval entirely below 1 indicates a protective association.",
+     "rubric": [
+      {
+       "text": "We are 95% confident",
+       "pts": 1
+      },
+      {
+       "text": "that the true risk (hazard) of hepatocellular carcinoma with the minimally processed substitution (half credit if 'true' / actual value is not indicated)",
+       "pts": 1
+      },
+      {
+       "text": "relative to the risk with ultra-processed food consumption",
+       "pts": 1
+      },
+      {
+       "text": "lies between 0.62 and 0.86 times",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "We are 95% confident that the true hazard ratio for hepatocellular carcinoma after substituting 10% of ultra-processed foods with minimally processed foods, relative to keeping the ultra-processed foods, is between 0.62 and 0.86 (a 14-38% lower risk). Since the interval excludes 1, the reduction is statistically significant."
+    },
+    {
+     "id": "q6d",
+     "num": "6d",
+     "type": "short",
+     "prompt": "What type of prevention is the intervention described in the text referring to?",
+     "points": 2,
+     "topic": "f",
+     "answerSource": "key",
+     "explanation": "Changing diet to prevent cancer from developing in healthy people is primary prevention.",
+     "accept": [
+      "primary prevention",
+      "primary"
+     ]
+    },
+    {
+     "id": "q6e",
+     "num": "6e",
+     "type": "free",
+     "prompt": "From the perspective of public health action at the statewide level, there are myriad preventive strategies that could be derived from this finding. Insurers support the implementation of some revisions to secondary prevention, while primary healthcare providers advocate for more wide-ranging, accessible prevention strategies. Provide one example of both.",
+     "points": 4,
+     "topic": "f",
+     "answerSource": "key",
+     "explanation": "Secondary prevention = earlier detection through screening; broad, accessible strategies = education and primary prevention.",
+     "rubric": [
+      {
+       "text": "Insurers (secondary prevention): expand the at-risk groups recommended for cancer screening",
+       "pts": 1
+      },
+      {
+       "text": "...to include people who consume high levels of processed foods (connects to the study)",
+       "pts": 1
+      },
+      {
+       "text": "Primary healthcare providers: general education/awareness campaigns",
+       "pts": 1
+      },
+      {
+       "text": "...on the risks (or definitions) of ultra-processed food consumption",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Insurers: expand covered cancer screening (e.g. earlier colonoscopy or liver screening) to people with high processed/ultra-processed food intake. Primary care providers: statewide education campaigns on what ultra-processed foods are and their cancer risks, encouraging minimally processed diets."
+    },
+    {
+     "id": "q6f",
+     "num": "6f",
+     "type": "free",
+     "prompt": "Explain the difference between statistical significance and public health significance in the context of this study. Include the effect of sample size.",
+     "points": 2,
+     "topic": "d",
+     "answerSource": "key",
+     "explanation": "Large samples make small effects significant; significance is not the same as importance.",
+     "rubric": [
+      {
+       "text": "Statistical significance is a computed result (p-value/CI) that depends heavily on sample size",
+       "pts": 1
+      },
+      {
+       "text": "With a huge sample (450,111 people), even tiny differences (e.g. HR 0.96 for overall cancer) can be statistically significant without being meaningful in practice; conversely something important for public health may lack the sample size to reach statistical significance",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Statistical significance only says an association is unlikely to be due to chance, and it depends strongly on sample size: with 450,111 participants, even a 4% reduction in overall cancer (HR 0.96) is significant. Public health significance asks whether the effect is large enough, and affects enough people, to matter in practice; a small effect can be statistically significant but unimportant, and an important effect may not reach significance in a small study."
+    },
+    {
+     "id": "q6g1",
+     "num": "6g-IP",
+     "type": "numeric",
+     "prompt": "Assume the average date of enrollment in the study was Jan. 1, 1996. If by July 1 2006, 3257 participants developed cancer out of only those used in the analysis with an average diagnosis date of Jan. 1, 2000, calculate the incidence proportion for cancer development over this period (as cases per person). Use the appropriate units.",
+     "points": 3,
+     "topic": "e",
+     "answerSource": "corrected",
+     "explanation": "Incidence proportion = new cases / population at risk = 3257/450,111 ≈ 0.0072 cases per person (0.72%, or 7.2 per 1,000). The key writes '0.72 cases per capita', which is the percentage written as if it were a proportion; the proportion is 0.0072.",
+     "value": 0.00724,
+     "tol": 0.0001,
+     "unit": "cases per person"
+    },
+    {
+     "id": "q6g2",
+     "num": "6g-IR",
+     "type": "numeric",
+     "prompt": "Using the same information (average enrollment Jan. 1, 1996; 3257 cases among the 450,111 analyzed participants with an average diagnosis date of Jan. 1, 2000; follow-up through July 1, 2006), calculate the incidence rate for cancer development over this period. Use the appropriate units.",
+     "points": 5,
+     "topic": "e",
+     "answerSource": "corrected",
+     "confidence": "medium",
+     "explanation": "Incidence rate = cases / person-time. Cases contribute about 4 years each (1996 to 2000) and the 446,854 non-cases about 10.5 years each (1996 to mid-2006): 3257×4 + 446,854×10.5 ≈ 4,705,000 person-years, so IR = 3257/4,705,000 ≈ 0.69 per 1,000 person-years. The key instead divides by 450,111 × 4 years to get 1.81 per 1,000 person-years, which wrongly stops counting everyone's follow-up at the average diagnosis date.",
+     "value": 0.692,
+     "tol": 0.02,
+     "unit": "cases per 1,000 person-years"
+    },
+    {
+     "id": "q6h",
+     "num": "6h",
+     "type": "short",
+     "prompt": "Levels of food processing in this study were defined by the NOVA scale, which ranges from 1-4 with 1 being the least processed and 4 being the most. What type of scale does this represent?",
+     "points": 1,
+     "topic": "e",
+     "answerSource": "key",
+     "explanation": "Ordered categories without equal measured spacing form an ordinal scale.",
+     "accept": [
+      "ordinal scale",
+      "ordinal",
+      "ordinal categorical"
+     ]
+    },
+    {
+     "id": "q6i",
+     "num": "6i",
+     "type": "short",
+     "prompt": "What type of surveillance system best describes routine linkage of cancer cases to national/international registries?",
+     "points": 1,
+     "topic": "b",
+     "answerSource": "key",
+     "explanation": "Registries receive routine reports from hospitals and pathology labs without the health agency actively seeking cases, which the key calls passive surveillance.",
+     "accept": [
+      "passive surveillance",
+      "passive"
+     ]
+    },
+    {
+     "id": "q6j",
+     "num": "6j",
+     "type": "free",
+     "prompt": "Can the epidemiological triad still apply to chronic diseases? If not, explain why. If so, evaluate the different components as it pertains to this study.",
+     "points": 4,
+     "topic": "a",
+     "answerSource": "key",
+     "explanation": "The triad can be adapted to chronic disease by treating the exposure as the agent.",
+     "rubric": [
+      {
+       "text": "Yes",
+       "pts": 1
+      },
+      {
+       "text": "Agent: (ultra-)processed foods",
+       "pts": 1
+      },
+      {
+       "text": "Host: the consumers/participants (and their characteristics)",
+       "pts": 1
+      },
+      {
+       "text": "Environment: risk factors such as preexisting conditions, socioeconomic factors, food environment",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Yes. Agent: processed and ultra-processed foods. Host: the people consuming them, with their own susceptibility (age, sex, genetics, BMI). Environment: the conditions that shape exposure, such as socioeconomic status, food availability and preexisting conditions."
+    },
+    {
+     "id": "q6k",
+     "num": "6k",
+     "type": "free",
+     "prompt": "In cases where the epidemiological triad is not best suited for modeling the causes of disease, Rothman's Causal Pies can be used. Arrange race, gender, genetics and exposures into the appropriate visual given that these three factors, together, may lead to cancer, and supposing that this particular form of cancer requires genetic involvement. (Tiebreaker)",
+     "points": 3,
+     "topic": "d",
+     "answerSource": "key",
+     "explanation": "In Rothman's model each complete pie is a sufficient cause made of component causes; a component found in every pie is a necessary cause.",
+     "rubric": [
+      {
+       "text": "A single circle (pie)",
+       "pts": 1
+      },
+      {
+       "text": "divided into three slices",
+       "pts": 1
+      },
+      {
+       "text": "labeled race, gender, and genetics/exposures",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Draw one pie (circle) split into three component causes: race, gender, and genetics/exposures. Together the three complete the pie, i.e. form a sufficient cause; because genetics is required, it appears in every pie (a necessary cause)."
+    },
+    {
+     "id": "q6l",
+     "num": "6l",
+     "type": "short",
+     "prompt": "What is the vocabulary for the arrangement of causes described in the previous part?",
+     "points": 1,
+     "topic": "d",
+     "answerSource": "key",
+     "explanation": "A complete set of component causes that inevitably produces disease is a sufficient cause.",
+     "accept": [
+      "sufficient cause",
+      "sufficient",
+      "sufficient component cause model"
+     ]
+    },
+    {
+     "id": "q6m",
+     "num": "6m",
+     "type": "short",
+     "prompt": "Secondary prevention is crucial for early detection of cancer and minimization of potential harm. During which stage of the natural history of disease is secondary prevention attempting to detect illness?",
+     "points": 1,
+     "topic": "f",
+     "answerSource": "key",
+     "explanation": "Screening finds disease after pathologic changes begin but before symptoms appear: the subclinical stage.",
+     "accept": [
+      "stage of subclinical disease",
+      "subclinical disease",
+      "subclinical",
+      "preclinical stage",
+      "presymptomatic stage"
+     ]
+    },
+    {
+     "id": "q7ai",
+     "num": "7a-i",
+     "type": "free",
+     "prompt": "The Bradford Hill Criteria is helpful for determining causation of disease. However, certain criteria cannot always be used. Identify a case where the following criterion cannot be used: Experiment.",
+     "points": 1,
+     "topic": "d",
+     "answerSource": "key",
+     "explanation": "Many harmful exposures can only be studied observationally.",
+     "rubric": [
+      {
+       "text": "Any reasonable case, e.g.: it would be unethical to assign a harmful exposure (smoking, ultra-processed diet); it's unrealistic to manipulate the variable; or why an experiment doesn't prove causation",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Experimental evidence can't be used when deliberately exposing people would be unethical, such as randomly assigning people to smoke or to eat a carcinogenic diet for decades."
+    },
+    {
+     "id": "q7aii",
+     "num": "7a-ii",
+     "type": "free",
+     "prompt": "Identify a case where the following Bradford Hill criterion cannot be used: Dose-response gradient.",
+     "points": 1,
+     "topic": "d",
+     "answerSource": "key",
+     "explanation": "Not all causal relationships are monotonic.",
+     "rubric": [
+      {
+       "text": "Any reasonable case, e.g.: threshold effects (a minimum dose is needed, then all-or-nothing); ceiling effect; host acclimatization/tolerance; any reason more exposure may not mean more disease",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Dose-response fails for threshold or all-or-none exposures, e.g. an infection that requires a minimum infectious dose and then causes disease regardless of further exposure, or an allergen where any exposure triggers a reaction."
+    },
+    {
+     "id": "q7bi",
+     "num": "7b-i",
+     "type": "free",
+     "prompt": "Some Bradford-Hill criteria can be adapted to aid evaluation with the GRADE approach. For the criterion Temporality, answer with (a) what the criterion could look like in a GRADE approach and (b) what results mean for the conclusions of a GRADE analysis.",
+     "points": 2,
+     "topic": "d",
+     "answerSource": "key",
+     "explanation": "GRADE rates the certainty of a body of evidence; designs that follow people forward in time support causal claims better.",
+     "rubric": [
+      {
+       "text": "(a) Compare study designs that track variables over time (e.g. cohort, RCT) with those that collect data at one point (cross-sectional)",
+       "pts": 1
+      },
+      {
+       "text": "(b) Studies that account for time provide stronger evidence (higher certainty)",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "(a) Evidence is weighted by whether the design establishes that exposure preceded outcome (longitudinal designs vs cross-sectional). (b) Studies that establish temporality give higher-certainty evidence for causation."
+    },
+    {
+     "id": "q7bii",
+     "num": "7b-ii",
+     "type": "free",
+     "prompt": "For the criterion Consistency, answer with (a) what the criterion could look like in a GRADE approach and (b) what results mean for the conclusions of a GRADE analysis.",
+     "points": 2,
+     "topic": "d",
+     "answerSource": "key",
+     "explanation": "Inconsistency is one of GRADE's five reasons to rate evidence down.",
+     "rubric": [
+      {
+       "text": "(a) Similar results across different studies, populations and/or researchers (low inconsistency/heterogeneity)",
+       "pts": 1
+      },
+      {
+       "text": "(b) Consistent results strengthen the evidence for causation (inconsistency downgrades certainty)",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "(a) Checking whether effect estimates agree across studies (heterogeneity). (b) Consistent findings raise certainty; unexplained inconsistency lowers the GRADE rating."
+    },
+    {
+     "id": "q7biii",
+     "num": "7b-iii",
+     "type": "free",
+     "prompt": "For the criterion Strength of association, answer with (a) what the criterion could look like in a GRADE approach and (b) what results mean for the conclusions of a GRADE analysis.",
+     "points": 2,
+     "topic": "d",
+     "answerSource": "key",
+     "explanation": "The key answers with p-values; strictly, strength of association is the magnitude of the effect (GRADE's 'large effect' upgrade), so either idea is reasonable.",
+     "rubric": [
+      {
+       "text": "(a) The p-value/significance of the data (or the magnitude of the effect estimate)",
+       "pts": 1
+      },
+      {
+       "text": "(b) Low p-values (or large effects) strengthen causation / certainty",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "(a) Looking at the size and statistical significance of the effect (e.g. a large RR with a small p-value). (b) A strong, significant association increases certainty; GRADE can even rate observational evidence up for a large effect."
+    },
+    {
+     "id": "q7ci",
+     "num": "7c-i",
+     "type": "multi",
+     "prompt": "Select all of the following variables that are confounders. (All-or-nothing scoring.)",
+     "points": 2,
+     "topic": "d",
+     "context": "The figure partially reproduces information found in the EPIC study, showing processed food and cancer as the exposure and outcome, respectively.",
+     "figures": [
+      {
+       "page": 9,
+       "imgs": [
+        "p9i1"
+       ]
+      }
+     ],
+     "answerSource": "key",
+     "explanation": "Race causes both processed food intake and (through high BMI) cancer, opening a backdoor path, so it is a confounder. High BMI and chronic inflammation lie on the causal path from processed food (mediators), and alcohol affects cancer but not processed food intake.",
+     "choices": [
+      "Race",
+      "High BMI",
+      "Chronic inflammation",
+      "Alcohol"
+     ],
+     "answers": [
+      0
+     ]
+    },
+    {
+     "id": "q7cii",
+     "num": "7c-ii",
+     "type": "short",
+     "prompt": "Identify the competing exposure(s).",
+     "points": 2,
+     "topic": "d",
+     "context": "The figure partially reproduces information found in the EPIC study, showing processed food and cancer as the exposure and outcome, respectively.",
+     "figures": [
+      {
+       "page": 9,
+       "imgs": [
+        "p9i1"
+       ]
+      }
+     ],
+     "answerSource": "key",
+     "explanation": "A competing exposure affects the outcome but is not related to the exposure; alcohol points to BMI, inflammation and cancer but not to processed food.",
+     "accept": [
+      "alcohol"
+     ]
+    },
+    {
+     "id": "q7ciii",
+     "num": "7c-iii",
+     "type": "free",
+     "prompt": "Suppose researchers run a regression relating cancer (C) to chronic inflammation (I) and alcohol (A) as follows: C ∼ βI + γA. What does the coefficient β quantify?",
+     "points": 3,
+     "topic": "d",
+     "context": "The figure partially reproduces information found in the EPIC study, showing processed food and cancer as the exposure and outcome, respectively.",
+     "figures": [
+      {
+       "page": 9,
+       "imgs": [
+        "p9i1"
+       ]
+      }
+     ],
+     "answerSource": "key",
+     "explanation": "Adjusting for alcohol closes the backdoor path I ← alcohol → C.",
+     "rubric": [
+      {
+       "text": "The magnitude of the causal (direct) effect",
+       "pts": 2
+      },
+      {
+       "text": "that chronic inflammation (I) has on cancer (C), adjusting for alcohol",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "β is the estimated effect of chronic inflammation on cancer, holding alcohol constant: since alcohol is the only confounder of the I → C relationship in the DAG, β estimates the causal effect of inflammation on cancer."
+    },
+    {
+     "id": "q7civ",
+     "num": "7c-iv",
+     "type": "short",
+     "prompt": "There is a fallacy where the coefficient γ may be interpreted in the same manner as β. What is it called?",
+     "points": 1,
+     "topic": "d",
+     "context": "The figure partially reproduces information found in the EPIC study, showing processed food and cancer as the exposure and outcome, respectively.",
+     "figures": [
+      {
+       "page": 9,
+       "imgs": [
+        "p9i1"
+       ]
+      }
+     ],
+     "answerSource": "key",
+     "explanation": "The Table 2 fallacy is interpreting every coefficient in an adjusted model as a total causal effect. γ is only the direct effect of alcohol (with the path through inflammation blocked).",
+     "accept": [
+      "Table 2 fallacy",
+      "table two fallacy",
+      "table 2"
+     ]
+    },
+    {
+     "id": "q7cv",
+     "num": "7c-v",
+     "type": "short",
+     "prompt": "For the original EPIC study, which epidemiological ratio, risk, or proportion best aligns with the meaning of the coefficient β? (Tiebreaker)",
+     "points": 2,
+     "topic": "e",
+     "context": "The figure partially reproduces information found in the EPIC study, showing processed food and cancer as the exposure and outcome, respectively.",
+     "figures": [
+      {
+       "page": 9,
+       "imgs": [
+        "p9i1"
+       ]
+      }
+     ],
+     "answerSource": "key",
+     "explanation": "β expresses the strength of the exposure-outcome association, which in EPIC corresponds to the relative risk (reported as a hazard ratio).",
+     "accept": [
+      "relative risk",
+      "risk ratio",
+      "RR",
+      "hazard ratio",
+      "HR"
+     ]
+    },
+    {
+     "id": "q7cvi",
+     "num": "7c-vi",
+     "type": "free",
+     "prompt": "In the context of the natural history and progression of disease, why are DAGs necessarily acyclic?",
+     "points": 2,
+     "topic": "d",
+     "context": "The figure partially reproduces information found in the EPIC study, showing processed food and cancer as the exposure and outcome, respectively.",
+     "figures": [
+      {
+       "page": 9,
+       "imgs": [
+        "p9i1"
+       ]
+      }
+     ],
+     "answerSource": "key",
+     "explanation": "Causes must precede effects, so no path can return to its start.",
+     "rubric": [
+      {
+       "text": "Time moves forward with each node (arrow) passed",
+       "pts": 1
+      },
+      {
+       "text": "A disease (outcome) can't/needn't loop back to cause its original cause",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Arrows represent cause preceding effect in time, so following arrows always moves forward in time; a cycle would require an outcome to cause something that happened before it, which is impossible (or irrelevant to the disease process)."
+    }
+   ]
+  },
+  {
+   "title": "Case Study D: Listeria? I Hardly Even Know 'Er!",
+   "questions": [
+    {
+     "id": "q8a",
+     "num": "8a",
+     "type": "short",
+     "prompt": "Which study design was used?",
+     "points": 1,
+     "topic": "d",
+     "context": "A product supplied by Nate's Fine Foods, Inc. tested positive for Listeria monocytogenes in September 2025. After some of these products were served at an internal Fishigan Science Olympiad event, its organizers decided to conduct a study to confirm the source of the outbreak. Out of the 50 people who attended the event, 34 became ill. Investigators were nevertheless able to quickly contact attendees to ask what they ate at the event. Their data (number who ate each item) are reproduced below.\nItem | Healthy | Ill\nShrimp scampi pasta | 6 | 23\nFish tacos | 15 | 1\nCheese pizza | 16 | 5\nCaesar salad | 14 | 33\nChorizo burgers | 12 | 2\nPink lemonade | 15 | 27",
+     "answerSource": "key",
+     "explanation": "The key says case-control (ill vs healthy attendees compared on what they ate). Because every attendee of a small, defined event was contacted, a retrospective cohort is also a defensible answer.",
+     "accept": [
+      "case-control study",
+      "case-control",
+      "case control",
+      "retrospective cohort study",
+      "retrospective cohort"
+     ]
+    },
+    {
+     "id": "q8ba",
+     "num": "8b-1",
+     "type": "numeric",
+     "prompt": "Compute the appropriate measure of risk (the key uses the odds ratio) for shrimp scampi pasta. Show your work.",
+     "points": 2,
+     "topic": "e",
+     "context": "A product supplied by Nate's Fine Foods, Inc. tested positive for Listeria monocytogenes in September 2025. After some of these products were served at an internal Fishigan Science Olympiad event, its organizers decided to conduct a study to confirm the source of the outbreak. Out of the 50 people who attended the event, 34 became ill. Investigators were nevertheless able to quickly contact attendees to ask what they ate at the event. Their data (number who ate each item) are reproduced below.\nItem | Healthy | Ill\nShrimp scampi pasta | 6 | 23\nFish tacos | 15 | 1\nCheese pizza | 16 | 5\nCaesar salad | 14 | 33\nChorizo burgers | 12 | 2\nPink lemonade | 15 | 27",
+     "answerSource": "key",
+     "explanation": "OR = (ill who ate × healthy who didn't) / (healthy who ate × ill who didn't) = (23×10)/(6×11) = 3.485. 'Didn't eat' counts come from 34 ill and 16 healthy attendees. No units (it's a ratio).",
+     "value": 3.485,
+     "tol": 0.035
+    },
+    {
+     "id": "q8bb",
+     "num": "8b-2",
+     "type": "numeric",
+     "prompt": "Compute the appropriate measure of risk (the key uses the odds ratio) for Caesar salad. Show your work.",
+     "points": 2,
+     "topic": "e",
+     "context": "A product supplied by Nate's Fine Foods, Inc. tested positive for Listeria monocytogenes in September 2025. After some of these products were served at an internal Fishigan Science Olympiad event, its organizers decided to conduct a study to confirm the source of the outbreak. Out of the 50 people who attended the event, 34 became ill. Investigators were nevertheless able to quickly contact attendees to ask what they ate at the event. Their data (number who ate each item) are reproduced below.\nItem | Healthy | Ill\nShrimp scampi pasta | 6 | 23\nFish tacos | 15 | 1\nCheese pizza | 16 | 5\nCaesar salad | 14 | 33\nChorizo burgers | 12 | 2\nPink lemonade | 15 | 27",
+     "answerSource": "key",
+     "explanation": "OR = (ill who ate × healthy who didn't) / (healthy who ate × ill who didn't) = (33×2)/(14×1) = 4.714. 'Didn't eat' counts come from 34 ill and 16 healthy attendees. No units (it's a ratio).",
+     "value": 4.714,
+     "tol": 0.047
+    },
+    {
+     "id": "q8bc",
+     "num": "8b-3",
+     "type": "numeric",
+     "prompt": "Compute the appropriate measure of risk (the key uses the odds ratio) for pink lemonade. Show your work.",
+     "points": 2,
+     "topic": "e",
+     "context": "A product supplied by Nate's Fine Foods, Inc. tested positive for Listeria monocytogenes in September 2025. After some of these products were served at an internal Fishigan Science Olympiad event, its organizers decided to conduct a study to confirm the source of the outbreak. Out of the 50 people who attended the event, 34 became ill. Investigators were nevertheless able to quickly contact attendees to ask what they ate at the event. Their data (number who ate each item) are reproduced below.\nItem | Healthy | Ill\nShrimp scampi pasta | 6 | 23\nFish tacos | 15 | 1\nCheese pizza | 16 | 5\nCaesar salad | 14 | 33\nChorizo burgers | 12 | 2\nPink lemonade | 15 | 27",
+     "answerSource": "key",
+     "explanation": "OR = (ill who ate × healthy who didn't) / (healthy who ate × ill who didn't) = (27×1)/(15×7) = 0.257. 'Didn't eat' counts come from 34 ill and 16 healthy attendees. No units (it's a ratio).",
+     "value": 0.257,
+     "tol": 0.003
+    },
+    {
+     "id": "q8c",
+     "num": "8c",
+     "type": "free",
+     "prompt": "Interpret the meaning of the measure of risk for shrimp scampi pasta.",
+     "points": 3,
+     "topic": "e",
+     "context": "A product supplied by Nate's Fine Foods, Inc. tested positive for Listeria monocytogenes in September 2025. After some of these products were served at an internal Fishigan Science Olympiad event, its organizers decided to conduct a study to confirm the source of the outbreak. Out of the 50 people who attended the event, 34 became ill. Investigators were nevertheless able to quickly contact attendees to ask what they ate at the event. Their data (number who ate each item) are reproduced below.\nItem | Healthy | Ill\nShrimp scampi pasta | 6 | 23\nFish tacos | 15 | 1\nCheese pizza | 16 | 5\nCaesar salad | 14 | 33\nChorizo burgers | 12 | 2\nPink lemonade | 15 | 27",
+     "answerSource": "key",
+     "explanation": "An odds ratio compares odds of the outcome (or of exposure) between groups; OR > 1 means a positive association.",
+     "rubric": [
+      {
+       "text": "The odds of getting sick among those who ate shrimp scampi pasta",
+       "pts": 1
+      },
+      {
+       "text": "are 3.485 times (or whatever value you computed)",
+       "pts": 1
+      },
+      {
+       "text": "the odds of getting sick among those who did not eat it",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "The odds of illness among attendees who ate the shrimp scampi pasta were about 3.5 times the odds of illness among those who did not eat it."
+    },
+    {
+     "id": "q9ai",
+     "num": "9a-i",
+     "type": "free",
+     "prompt": "The first test is the gold standard of bacterial typing, pulsed-field gel electrophoresis (PFGE). Which feature of PFGE is responsible for its relatively high resolution?",
+     "points": 2,
+     "topic": "c",
+     "answerSource": "key",
+     "explanation": "Ordinary constant-field electrophoresis cannot separate very large fragments.",
+     "rubric": [
+      {
+       "text": "An electric field",
+       "pts": 1
+      },
+      {
+       "text": "that periodically changes direction (pulsed/alternating)",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Its pulsed electric field that periodically changes direction, forcing large DNA fragments to reorient so fragments of different (very large) sizes separate."
+    },
+    {
+     "id": "q9bi",
+     "num": "9b-i",
+     "type": "short",
+     "prompt": "To obtain more accurate results, the team turns towards whole-genome sequencing. The lab that performs the sequencing turns over its data through a standardized system to federal authorities. What is this system called?",
+     "points": 1,
+     "topic": "b",
+     "answerSource": "key",
+     "explanation": "PulseNet is CDC's national laboratory network for foodborne disease subtyping, now based on whole-genome sequencing.",
+     "accept": [
+      "PulseNet",
+      "Pulse Net"
+     ]
+    },
+    {
+     "id": "q9c",
+     "num": "9c",
+     "type": "short",
+     "prompt": "Which features of the sequenced genome can be used to trace related outbreaks?",
+     "points": 2,
+     "topic": "c",
+     "answerSource": "key",
+     "explanation": "Isolates that differ by only a few SNPs are closely related and likely share a source (the key gives 1 point for partial answers like point mutations).",
+     "accept": [
+      "single nucleotide polymorphisms",
+      "SNPs",
+      "SNP",
+      "single-nucleotide polymorphism",
+      "point mutations",
+      "allele differences",
+      "cgMLST alleles"
+     ]
+    },
+    {
+     "id": "q10a",
+     "num": "10a",
+     "type": "short",
+     "prompt": "What role does the pasta serve in the chain of infection?",
+     "points": 1,
+     "topic": "a",
+     "context": "Shrimp scampi pasta was eventually identified as home to significant levels of L. monocytogenes. On the other hand, Caesar salad had no detectable colonies present.",
+     "answerSource": "key",
+     "explanation": "The key calls the contaminated pasta the reservoir: the place where the Listeria lived and multiplied before reaching people.",
+     "accept": [
+      "reservoir",
+      "source",
+      "reservoir/source"
+     ]
+    },
+    {
+     "id": "q10b",
+     "num": "10b",
+     "type": "short",
+     "prompt": "What role does the pasta serve in the context of Listeria transmission?",
+     "points": 1,
+     "topic": "a",
+     "context": "Shrimp scampi pasta was eventually identified as home to significant levels of L. monocytogenes. On the other hand, Caesar salad had no detectable colonies present.",
+     "answerSource": "key",
+     "explanation": "Contaminated food that carries the agent to many people is a vehicle (indirect vehicleborne transmission).",
+     "accept": [
+      "vehicle",
+      "common vehicle",
+      "vehicleborne",
+      "food vehicle"
+     ]
+    },
+    {
+     "id": "q10c",
+     "num": "10c",
+     "type": "free",
+     "prompt": "Assuming the tests were completely accurate, what could explain the relative strengths of association between the pasta and salad?",
+     "points": 2,
+     "topic": "c",
+     "context": "A product supplied by Nate's Fine Foods, Inc. tested positive for Listeria monocytogenes in September 2025. After some of these products were served at an internal Fishigan Science Olympiad event, its organizers decided to conduct a study to confirm the source of the outbreak. Out of the 50 people who attended the event, 34 became ill. Investigators were nevertheless able to quickly contact attendees to ask what they ate at the event. Their data (number who ate each item) are reproduced below.\nItem | Healthy | Ill\nShrimp scampi pasta | 6 | 23\nFish tacos | 15 | 1\nCheese pizza | 16 | 5\nCaesar salad | 14 | 33\nChorizo burgers | 12 | 2\nPink lemonade | 15 | 27\n\nShrimp scampi pasta was eventually identified as home to significant levels of L. monocytogenes. On the other hand, Caesar salad had no detectable colonies present.",
+     "answerSource": "key",
+     "explanation": "A non-contaminated item eaten alongside the real vehicle can show a strong spurious association.",
+     "rubric": [
+      {
+       "text": "People who ate pasta were also likely to eat salad",
+       "pts": 1
+      },
+      {
+       "text": "while people who didn't eat pasta were less likely to eat salad (so the pasta's risk 'transfers' to the salad, e.g. they were served together; confounding)",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Most people who ate the pasta also ate the salad (perhaps they were served together), and those who skipped the pasta tended to skip the salad. The salad's high odds ratio is therefore borrowed from the pasta: confounding by the true vehicle."
+    },
+    {
+     "id": "q11a",
+     "num": "11a",
+     "type": "short",
+     "prompt": "Which epi curve (a-d) best represents the expected shape of this outbreak? (Tiebreaker)",
+     "points": 1,
+     "topic": "c",
+     "context": "Event organizers created histograms of cases over the timeframe of the outbreak (curves a-d).",
+     "figures": [
+      {
+       "page": 11,
+       "imgs": [
+        "p11i1"
+       ]
+      }
+     ],
+     "answerSource": "key",
+     "explanation": "A single contaminated meal is a point-source exposure, which produces a single peak like curve b.",
+     "accept": [
+      "b",
+      "curve b"
+     ]
+    },
+    {
+     "id": "q11b",
+     "num": "11b",
+     "type": "free",
+     "prompt": "Identify each of the epi curve forms.",
+     "points": 4,
+     "topic": "c",
+     "context": "Event organizers created histograms of cases over the timeframe of the outbreak (curves a-d).",
+     "figures": [
+      {
+       "page": 11,
+       "imgs": [
+        "p11i1"
+       ]
+      }
+     ],
+     "answerSource": "key",
+     "explanation": "Epi curve shapes reflect how people were exposed.",
+     "rubric": [
+      {
+       "text": "a: propagated",
+       "pts": 1
+      },
+      {
+       "text": "b: point source",
+       "pts": 1
+      },
+      {
+       "text": "c: continuous common source",
+       "pts": 1
+      },
+      {
+       "text": "d: intermittent common source",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "a = propagated (successive waves), b = point source (one sharp peak), c = continuous common source (a long plateau), d = intermittent common source (irregular bursts)."
+    },
+    {
+     "id": "q11c",
+     "num": "11c",
+     "type": "short",
+     "prompt": "What is the terminology for disease frequencies that can be modeled by curve c?",
+     "points": 1,
+     "topic": "a",
+     "context": "Event organizers created histograms of cases over the timeframe of the outbreak (curves a-d).",
+     "figures": [
+      {
+       "page": 11,
+       "imgs": [
+        "p11i1"
+       ]
+      }
+     ],
+     "answerSource": "key",
+     "explanation": "The key reads curve c's steady, persistent level of cases as endemic (constant presence) occurrence.",
+     "accept": [
+      "endemic",
+      "endemic disease",
+      "endemicity"
+     ]
+    },
+    {
+     "id": "q11d",
+     "num": "11d",
+     "type": "free",
+     "prompt": "Identify the incubation periods for all curves. Give answers as a single length, not a range. If finding the incubation period is not possible, write \"N/A\".",
+     "points": 4,
+     "topic": "e",
+     "context": "Event organizers created histograms of cases over the timeframe of the outbreak (curves a-d).",
+     "figures": [
+      {
+       "page": 11,
+       "imgs": [
+        "p11i1"
+       ]
+      }
+     ],
+     "answerSource": "key",
+     "explanation": "For propagated outbreaks the spacing between waves approximates the incubation period; for continuous and intermittent sources the exposure times are unknown.",
+     "rubric": [
+      {
+       "text": "a: about 10 days (±1)",
+       "pts": 1
+      },
+      {
+       "text": "b: about 10 days (±1)",
+       "pts": 1
+      },
+      {
+       "text": "c: N/A",
+       "pts": 1
+      },
+      {
+       "text": "d: N/A",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "a: ~10 days (peaks are about 10 days apart); b: ~10 days (from the start of the outbreak to the peak); c: N/A; d: N/A."
+    },
+    {
+     "id": "q11e",
+     "num": "11e",
+     "type": "short",
+     "prompt": "Provide an example of a disease that could produce the pattern observed in curve a.",
+     "points": 2,
+     "topic": "c",
+     "context": "Event organizers created histograms of cases over the timeframe of the outbreak (curves a-d).",
+     "figures": [
+      {
+       "page": 11,
+       "imgs": [
+        "p11i1"
+       ]
+      }
+     ],
+     "answerSource": "key",
+     "explanation": "Curve a is propagated, so any person-to-person transmissible disease (influenza, COVID-19, measles, the common cold) fits.",
+     "accept": [
+      "influenza",
+      "flu",
+      "COVID-19",
+      "measles",
+      "common cold",
+      "chickenpox",
+      "pertussis",
+      "norovirus",
+      "mumps",
+      "any person-to-person transmissible disease"
+     ]
+    },
+    {
+     "id": "q12a",
+     "num": "12a",
+     "type": "free",
+     "prompt": "Use the previous information to partially construct a GRADE evidence profile for a recommendation relevant to this case study. Identify the most likely evidence-based recommendation that results from this outbreak.",
+     "points": 2,
+     "topic": "f",
+     "answerSource": "key",
+     "explanation": "The key's answer is a food recall; the key lists +1 for this 2-point question.",
+     "rubric": [
+      {
+       "text": "Food recall (recall the contaminated Nate's Fine Foods product / shrimp scampi pasta)",
+       "pts": 2
+      }
+     ],
+     "modelAnswer": "Recall the contaminated Nate's Fine Foods product (and stop serving the shrimp scampi pasta)."
+    },
+    {
+     "id": "q12bi",
+     "num": "12b-i",
+     "type": "mc",
+     "prompt": "Designate the following burden of the outcome as an assumed or corresponding risk: Risk of illness after evidence-based recommendation implemented.",
+     "points": 1,
+     "topic": "e",
+     "answerSource": "key",
+     "explanation": "In a GRADE summary of findings, the corresponding risk is the risk with the intervention (here, after the recommendation).",
+     "choices": [
+      "Assumed risk",
+      "Corresponding risk"
+     ],
+     "answer": 1
+    },
+    {
+     "id": "q12bii",
+     "num": "12b-ii",
+     "type": "mc",
+     "prompt": "Designate the following burden of the outcome as an assumed or corresponding risk: Measure of risk listed in retrospective summary of outbreak.",
+     "points": 1,
+     "topic": "e",
+     "answerSource": "key",
+     "explanation": "The key calls this a corresponding risk. (In GRADE the assumed risk is the baseline/control risk and the corresponding risk is the risk with the intervention.)",
+     "choices": [
+      "Assumed risk",
+      "Corresponding risk"
+     ],
+     "answer": 1
+    },
+    {
+     "id": "q12biii",
+     "num": "12b-iii",
+     "type": "mc",
+     "prompt": "Designate the following burden of the outcome as an assumed or corresponding risk: Measure of risk for consuming shrimp scampi pasta at Fishigan SO event.",
+     "points": 1,
+     "topic": "e",
+     "answerSource": "key",
+     "explanation": "The risk from eating the pasta, before any recommendation, is the baseline (assumed) risk.",
+     "choices": [
+      "Assumed risk",
+      "Corresponding risk"
+     ],
+     "answer": 0
+    }
+   ]
+  },
+  {
+   "title": "Case Study E: American Policy Is a Flat Circle",
+   "context": "Epidemiology is, at its core, the confluence of statistics, biology, and bureaucracy. Enjoy the following brief and highly oversimplified introductions to three American scourges of varying historical significance.",
+   "questions": [
+    {
+     "id": "q13a",
+     "num": "13a",
+     "type": "short",
+     "prompt": "When analyzing this pandemic from a modern perspective, which case designation should early San Francisco plague victims receive?",
+     "points": 1,
+     "topic": "c",
+     "context": "File 1: The third bubonic plague pandemic began in 1855, reaching major port city Hong Kong in 1894. Plague symptoms include high fever, weakness, and distinct pus-filled buboes. However, U.S. Marine Hospital Service chief surgeon James Gassaway played off early plague deaths as pneumonia as early as 1898 in San Francisco.",
+     "answerSource": "key",
+     "explanation": "Symptoms and a route of infection can be inferred, but laboratory diagnosis is impossible now, so they are suspected cases.",
+     "accept": [
+      "suspected",
+      "suspect",
+      "suspected case",
+      "possible",
+      "possible case"
+     ]
+    },
+    {
+     "id": "q13bi",
+     "num": "13b-i",
+     "type": "short",
+     "prompt": "Identify which Bradford-Hill criterion is met: Cases of the bubonic plague in Hong Kong follow an identical natural history to cases in San Francisco.",
+     "points": 1,
+     "topic": "d",
+     "context": "File 1: The third bubonic plague pandemic began in 1855, reaching major port city Hong Kong in 1894. Plague symptoms include high fever, weakness, and distinct pus-filled buboes. However, U.S. Marine Hospital Service chief surgeon James Gassaway played off early plague deaths as pneumonia as early as 1898 in San Francisco.",
+     "answerSource": "key",
+     "explanation": "The same findings in different places and populations show consistency.",
+     "accept": [
+      "consistency"
+     ]
+    },
+    {
+     "id": "q13bii",
+     "num": "13b-ii",
+     "type": "short",
+     "prompt": "Identify which Bradford-Hill criterion is met: Murine typhus is connected to fleas in the western seaboard of the U.S.",
+     "points": 1,
+     "topic": "d",
+     "context": "File 1: The third bubonic plague pandemic began in 1855, reaching major port city Hong Kong in 1894. Plague symptoms include high fever, weakness, and distinct pus-filled buboes. However, U.S. Marine Hospital Service chief surgeon James Gassaway played off early plague deaths as pneumonia as early as 1898 in San Francisco.",
+     "answerSource": "key",
+     "explanation": "A similar, already-accepted relationship (another flea-borne disease) supports plague-flea causation by analogy.",
+     "accept": [
+      "analogy"
+     ]
+    },
+    {
+     "id": "q13biii",
+     "num": "13b-iii",
+     "type": "short",
+     "prompt": "Identify which Bradford-Hill criterion is met: Plague transmission from fleas is hypothesized to occur via biofilm-induced regurgitation.",
+     "points": 1,
+     "topic": "d",
+     "context": "File 1: The third bubonic plague pandemic began in 1855, reaching major port city Hong Kong in 1894. Plague symptoms include high fever, weakness, and distinct pus-filled buboes. However, U.S. Marine Hospital Service chief surgeon James Gassaway played off early plague deaths as pneumonia as early as 1898 in San Francisco.",
+     "answerSource": "key",
+     "explanation": "A biological mechanism for how the cause produces the effect provides plausibility.",
+     "accept": [
+      "biological plausibility",
+      "plausibility"
+     ]
+    },
+    {
+     "id": "q13c",
+     "num": "13c",
+     "type": "short",
+     "prompt": "What role does the flea serve in the context of disease transmission?",
+     "points": 1,
+     "topic": "a",
+     "context": "File 1: The third bubonic plague pandemic began in 1855, reaching major port city Hong Kong in 1894. Plague symptoms include high fever, weakness, and distinct pus-filled buboes. However, U.S. Marine Hospital Service chief surgeon James Gassaway played off early plague deaths as pneumonia as early as 1898 in San Francisco.",
+     "answerSource": "key",
+     "explanation": "Yersinia pestis multiplies in the flea's gut (forming a blocking biofilm) before transmission, so the flea is a biological vector.",
+     "accept": [
+      "biological vector",
+      "vector"
+     ]
+    },
+    {
+     "id": "q13di",
+     "num": "13d-i",
+     "type": "free",
+     "prompt": "Identify the single feature that distinguishes quarantine from isolation.",
+     "points": 1,
+     "topic": "f",
+     "context": "File 1: The third bubonic plague pandemic began in 1855, reaching major port city Hong Kong in 1894. Plague symptoms include high fever, weakness, and distinct pus-filled buboes. However, U.S. Marine Hospital Service chief surgeon James Gassaway played off early plague deaths as pneumonia as early as 1898 in San Francisco.\nJoseph Kinyoun, who had earlier directed the United States Hygienic Laboratory that preceded the NIH, ran a quarantine station in San Francisco Bay.",
+     "answerSource": "key",
+     "explanation": "Quarantine does not assume illness.",
+     "rubric": [
+      {
+       "text": "Isolation separates people known to be ill (confirmed cases); quarantine separates exposed people who are not known to be ill",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Illness status: isolation is for people who are sick/confirmed infected, while quarantine restricts healthy people who were exposed and might become ill."
+    },
+    {
+     "id": "q13dii",
+     "num": "13d-ii",
+     "type": "short",
+     "prompt": "For ships with deceased crew members or stowaways, postmortem cultures confirmed disease. Which scientist would argue this is evidence for causation?",
+     "points": 1,
+     "topic": "a",
+     "context": "File 1: The third bubonic plague pandemic began in 1855, reaching major port city Hong Kong in 1894. Plague symptoms include high fever, weakness, and distinct pus-filled buboes. However, U.S. Marine Hospital Service chief surgeon James Gassaway played off early plague deaths as pneumonia as early as 1898 in San Francisco.\nJoseph Kinyoun, who had earlier directed the United States Hygienic Laboratory that preceded the NIH, ran a quarantine station in San Francisco Bay.",
+     "answerSource": "key",
+     "explanation": "Isolating the organism in culture from diseased individuals is part of Koch's postulates.",
+     "accept": [
+      "Robert Koch",
+      "Koch"
+     ]
+    },
+    {
+     "id": "q13diii",
+     "num": "13d-iii",
+     "type": "short",
+     "prompt": "Where is the chain of infection broken by the quarantine?",
+     "points": 1,
+     "topic": "f",
+     "context": "File 1: The third bubonic plague pandemic began in 1855, reaching major port city Hong Kong in 1894. Plague symptoms include high fever, weakness, and distinct pus-filled buboes. However, U.S. Marine Hospital Service chief surgeon James Gassaway played off early plague deaths as pneumonia as early as 1898 in San Francisco.\nJoseph Kinyoun, who had earlier directed the United States Hygienic Laboratory that preceded the NIH, ran a quarantine station in San Francisco Bay.",
+     "answerSource": "key",
+     "explanation": "The key says portal of entry: separating potentially infectious people from susceptible hosts keeps the agent from entering new hosts. Many references describe quarantine as interrupting the mode of transmission, so that is also accepted here.",
+     "accept": [
+      "portal of entry",
+      "entry",
+      "mode of transmission",
+      "transmission"
+     ]
+    },
+    {
+     "id": "q13div",
+     "num": "13d-iv",
+     "type": "multi",
+     "prompt": "Which of the following values is appropriate to determine the length of a quarantine? Select all that apply.",
+     "points": 1,
+     "topic": "f",
+     "context": "File 1: The third bubonic plague pandemic began in 1855, reaching major port city Hong Kong in 1894. Plague symptoms include high fever, weakness, and distinct pus-filled buboes. However, U.S. Marine Hospital Service chief surgeon James Gassaway played off early plague deaths as pneumonia as early as 1898 in San Francisco.\nJoseph Kinyoun, who had earlier directed the United States Hygienic Laboratory that preceded the NIH, ran a quarantine station in San Francisco Bay.",
+     "answerSource": "key",
+     "explanation": "Quarantine lasts as long as an exposed person might still develop disease: the (maximum) incubation period, which is the same span as the stage of subclinical disease.",
+     "choices": [
+      "Incubation period",
+      "Duration of the stage of subclinical disease",
+      "Duration of the stage of clinical disease",
+      "Prodromal period",
+      "Infectious period",
+      "Time until diagnosis"
+     ],
+     "answers": [
+      0,
+      1
+     ]
+    },
+    {
+     "id": "q14a",
+     "num": "14a",
+     "type": "short",
+     "prompt": "What is the type of transmission exhibited by the pregnancy/breastfeeding node?",
+     "points": 1,
+     "topic": "a",
+     "context": "File 2: America's HIV/AIDS epidemic began in the 1980s and continues to the present. Due to a series of staggering policy failures at the federal level and popular misinformation on its spread, the disease proliferated in marginalized populations. Use the extremely simplified directed acyclic graphs to answer the following parts.",
+     "figures": [
+      {
+       "page": 14,
+       "imgs": [
+        "p14i1",
+        "p14i2"
+       ]
+      }
+     ],
+     "answerSource": "key",
+     "explanation": "Transmission from mother to child during pregnancy, birth or breastfeeding is vertical.",
+     "accept": [
+      "vertical transmission",
+      "vertical",
+      "mother-to-child",
+      "perinatal"
+     ]
+    },
+    {
+     "id": "q14b",
+     "num": "14b",
+     "type": "free",
+     "prompt": "Following initial symptomatic infection, HIV undergoes periods of dormancy. How does this violate the conventional natural history of disease?",
+     "points": 2,
+     "topic": "a",
+     "context": "File 2: America's HIV/AIDS epidemic began in the 1980s and continues to the present. Due to a series of staggering policy failures at the federal level and popular misinformation on its spread, the disease proliferated in marginalized populations. Use the extremely simplified directed acyclic graphs to answer the following parts.",
+     "answerSource": "key",
+     "explanation": "Chronic latent infections don't follow a one-way path to an outcome.",
+     "rubric": [
+      {
+       "text": "Instead of ending in recovery, disability or death",
+       "pts": 1
+      },
+      {
+       "text": "individuals remain indefinitely in a clinical or subclinical state of disease (cycling between them)",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "The conventional natural history moves from susceptibility through subclinical and clinical disease to an outcome (recovery, disability or death). With HIV, people don't reach that endpoint; after acute illness they stay infected, moving back into a long subclinical (latent) phase."
+    },
+    {
+     "id": "q14c",
+     "num": "14c",
+     "type": "free",
+     "prompt": "For students, the HIV epidemic is an excellent mathematical simplification of the SIR model. What characteristic of the natural history of HIV lends itself to this?",
+     "points": 2,
+     "topic": "e",
+     "context": "File 2: America's HIV/AIDS epidemic began in the 1980s and continues to the present. Due to a series of staggering policy failures at the federal level and popular misinformation on its spread, the disease proliferated in marginalized populations. Use the extremely simplified directed acyclic graphs to answer the following parts.",
+     "answerSource": "key",
+     "explanation": "Without recovery, γ ≈ 0 for an SIR model of HIV.",
+     "rubric": [
+      {
+       "text": "There is essentially no recovered (R) population to consider: infected people never recover/become immune (an SI model)",
+       "pts": 2
+      }
+     ],
+     "modelAnswer": "HIV infection is lifelong, so nobody moves into the recovered compartment; the R compartment is negligible and the model reduces to S and I."
+    },
+    {
+     "id": "q14d",
+     "num": "14d",
+     "type": "free",
+     "prompt": "Consider the graph on the right. Which type of prevention is PEP? What about PrEP?",
+     "points": 2,
+     "topic": "f",
+     "context": "File 2: America's HIV/AIDS epidemic began in the 1980s and continues to the present. Due to a series of staggering policy failures at the federal level and popular misinformation on its spread, the disease proliferated in marginalized populations. Use the extremely simplified directed acyclic graphs to answer the following parts.",
+     "figures": [
+      {
+       "page": 14,
+       "imgs": [
+        "p14i1",
+        "p14i2"
+       ]
+      }
+     ],
+     "answerSource": "key",
+     "explanation": "Some sources also call PEP primary prevention, since it is given before infection becomes established; the key uses secondary.",
+     "rubric": [
+      {
+       "text": "PEP: secondary",
+       "pts": 1
+      },
+      {
+       "text": "PrEP: primary",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Per the key: PEP (post-exposure prophylaxis) is secondary prevention because it is given after exposure, and PrEP (pre-exposure prophylaxis) is primary because it prevents infection before exposure."
+    },
+    {
+     "id": "q14e",
+     "num": "14e",
+     "type": "short",
+     "prompt": "Needle exchange programs attempt to break the link between IV drug use and shared needles. What type of prevention is this?",
+     "points": 1,
+     "topic": "f",
+     "context": "File 2: America's HIV/AIDS epidemic began in the 1980s and continues to the present. Due to a series of staggering policy failures at the federal level and popular misinformation on its spread, the disease proliferated in marginalized populations. Use the extremely simplified directed acyclic graphs to answer the following parts.",
+     "figures": [
+      {
+       "page": 14,
+       "imgs": [
+        "p14i1",
+        "p14i2"
+       ]
+      }
+     ],
+     "answerSource": "key",
+     "explanation": "The key says primordial (it changes the conditions that create the risk factor, shared needles). Most references would call needle exchange primary prevention (harm reduction preventing infection in people already at risk), so both are accepted.",
+     "accept": [
+      "primordial",
+      "primordial prevention",
+      "primary",
+      "primary prevention"
+     ]
+    },
+    {
+     "id": "q14f",
+     "num": "14f",
+     "type": "short",
+     "prompt": "AZT stops HIV from replicating. What type of prevention is this?",
+     "points": 1,
+     "topic": "f",
+     "context": "File 2: America's HIV/AIDS epidemic began in the 1980s and continues to the present. Due to a series of staggering policy failures at the federal level and popular misinformation on its spread, the disease proliferated in marginalized populations. Use the extremely simplified directed acyclic graphs to answer the following parts.",
+     "answerSource": "key",
+     "explanation": "Treating established infection to slow progression and limit complications is tertiary prevention.",
+     "accept": [
+      "tertiary",
+      "tertiary prevention"
+     ]
+    },
+    {
+     "id": "q14gi",
+     "num": "14g-i",
+     "type": "short",
+     "prompt": "Identify the type of prevention: Educating students as young as third grade on HIV transmission.",
+     "points": 1,
+     "topic": "f",
+     "context": "File 2: America's HIV/AIDS epidemic began in the 1980s and continues to the present. Due to a series of staggering policy failures at the federal level and popular misinformation on its spread, the disease proliferated in marginalized populations. Use the extremely simplified directed acyclic graphs to answer the following parts.\nSurgeon General of the Reagan administration C. Everett Koop released a 36-page report recommending a few key prevention methods.",
+     "answerSource": "key",
+     "explanation": "Educating children before risk behaviors develop prevents the risk factors themselves: primordial prevention.",
+     "accept": [
+      "primordial",
+      "primordial prevention"
+     ]
+    },
+    {
+     "id": "q14gii",
+     "num": "14g-ii",
+     "type": "short",
+     "prompt": "Identify the type of prevention: Confidential testing for marginalized groups such as queer, drug-using, and racial minority populations.",
+     "points": 1,
+     "topic": "f",
+     "context": "File 2: America's HIV/AIDS epidemic began in the 1980s and continues to the present. Due to a series of staggering policy failures at the federal level and popular misinformation on its spread, the disease proliferated in marginalized populations. Use the extremely simplified directed acyclic graphs to answer the following parts.\nSurgeon General of the Reagan administration C. Everett Koop released a 36-page report recommending a few key prevention methods.",
+     "answerSource": "key",
+     "explanation": "Testing detects existing infection early: secondary prevention.",
+     "accept": [
+      "secondary",
+      "secondary prevention"
+     ]
+    },
+    {
+     "id": "q14giii",
+     "num": "14g-iii",
+     "type": "short",
+     "prompt": "Identify the type of prevention: Abstinence.",
+     "points": 1,
+     "topic": "f",
+     "context": "File 2: America's HIV/AIDS epidemic began in the 1980s and continues to the present. Due to a series of staggering policy failures at the federal level and popular misinformation on its spread, the disease proliferated in marginalized populations. Use the extremely simplified directed acyclic graphs to answer the following parts.\nSurgeon General of the Reagan administration C. Everett Koop released a 36-page report recommending a few key prevention methods.",
+     "answerSource": "key",
+     "explanation": "The key says primordial (the risk behavior never occurs). Abstinence is also commonly classed as primary prevention (avoiding exposure), so both are accepted.",
+     "accept": [
+      "primordial",
+      "primordial prevention",
+      "primary",
+      "primary prevention"
+     ]
+    },
+    {
+     "id": "q14giv",
+     "num": "14g-iv",
+     "type": "short",
+     "prompt": "Identify the type of prevention: Practicing safe sex.",
+     "points": 1,
+     "topic": "f",
+     "context": "File 2: America's HIV/AIDS epidemic began in the 1980s and continues to the present. Due to a series of staggering policy failures at the federal level and popular misinformation on its spread, the disease proliferated in marginalized populations. Use the extremely simplified directed acyclic graphs to answer the following parts.\nSurgeon General of the Reagan administration C. Everett Koop released a 36-page report recommending a few key prevention methods.",
+     "answerSource": "key",
+     "explanation": "Condoms prevent infection during an at-risk behavior: primary prevention.",
+     "accept": [
+      "primary",
+      "primary prevention"
+     ]
+    },
+    {
+     "id": "q14gv",
+     "num": "14g-v",
+     "type": "short",
+     "prompt": "Koop notably did not include the idea to create a national registry of individuals diagnosed with AIDS, popular among the president's advisors. Taking the registry as a survey study, which bias would it likely suffer?",
+     "points": 1,
+     "topic": "d",
+     "context": "File 2: America's HIV/AIDS epidemic began in the 1980s and continues to the present. Due to a series of staggering policy failures at the federal level and popular misinformation on its spread, the disease proliferated in marginalized populations. Use the extremely simplified directed acyclic graphs to answer the following parts.\nSurgeon General of the Reagan administration C. Everett Koop released a 36-page report recommending a few key prevention methods.",
+     "answerSource": "key",
+     "explanation": "Because of stigma, people would avoid testing or registering, so those who participate differ from those who don't: volunteer (self-selection) bias.",
+     "accept": [
+      "volunteer bias",
+      "self-selection bias",
+      "selection bias",
+      "non-response bias",
+      "nonresponse bias",
+      "participation bias"
+     ]
+    },
+    {
+     "id": "q14gvi",
+     "num": "14g-vi",
+     "type": "short",
+     "prompt": "Suppose the registry aimed to show the distribution of AIDS diagnoses across the country. Which type of data representation is most appropriate?",
+     "points": 2,
+     "topic": "e",
+     "context": "File 2: America's HIV/AIDS epidemic began in the 1980s and continues to the present. Due to a series of staggering policy failures at the federal level and popular misinformation on its spread, the disease proliferated in marginalized populations. Use the extremely simplified directed acyclic graphs to answer the following parts.\nSurgeon General of the Reagan administration C. Everett Koop released a 36-page report recommending a few key prevention methods.",
+     "answerSource": "key",
+     "explanation": "Rates by state or region are best shown on a choropleth (area-shaded) map.",
+     "accept": [
+      "choropleth map",
+      "choropleth",
+      "area map",
+      "shaded map",
+      "map"
+     ]
+    },
+    {
+     "id": "q14h",
+     "num": "14h",
+     "type": "free",
+     "prompt": "Note that the graph on the right represents prevention strategies, not causative factors. What is the relationship between types of strategies and the ancestors of HIV prevention? What is the significance of the amount of children each node has?",
+     "points": 3,
+     "topic": "f",
+     "context": "File 2: America's HIV/AIDS epidemic began in the 1980s and continues to the present. Due to a series of staggering policy failures at the federal level and popular misinformation on its spread, the disease proliferated in marginalized populations. Use the extremely simplified directed acyclic graphs to answer the following parts.",
+     "figures": [
+      {
+       "page": 14,
+       "imgs": [
+        "p14i1",
+        "p14i2"
+       ]
+      }
+     ],
+     "answerSource": "key",
+     "explanation": "Upstream nodes in a prevention DAG correspond to earlier levels of prevention.",
+     "rubric": [
+      {
+       "text": "All strategies are ancestors of the HIV prevention node",
+       "pts": 1
+      },
+      {
+       "text": "The number of children/steps a strategy has before reaching HIV prevention indicates its prevention level",
+       "pts": 1
+      },
+      {
+       "text": "More children (more steps) generally means an earlier level (primordial/primary)",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Every strategy is an ancestor of HIV prevention. Strategies further upstream (with more descendant nodes before HIV prevention, like medical funding) act earlier, at primordial/primary levels, while those pointing directly at HIV prevention (PEP, AZT) act later."
+    },
+    {
+     "id": "q15a",
+     "num": "15a",
+     "type": "short",
+     "prompt": "Provide the name that completes the tag Secretary of the Department of Health and Human Services (A).",
+     "points": 1,
+     "topic": "a",
+     "context": "File 3: As much as epidemiology relies on empirical scientific principles, it is also defined by its policymaking aspects.",
+     "figures": [
+      {
+       "page": 15,
+       "imgs": [
+        "p15i1"
+       ]
+      }
+     ],
+     "answerSource": "key",
+     "explanation": "As of the tournament (early 2026), the HHS Secretary was Robert F. Kennedy Jr., sworn in February 2025.",
+     "accept": [
+      "Robert F. Kennedy Jr.",
+      "RFK Jr.",
+      "Robert Kennedy",
+      "RFK",
+      "Robert F. Kennedy",
+      "Robert Francis Kennedy Jr.",
+      "Kennedy"
+     ]
+    },
+    {
+     "id": "q15b",
+     "num": "15b",
+     "type": "short",
+     "prompt": "Which Atlanta-based agency fills in label (B)? Provide its full name, not an acronym.",
+     "points": 1,
+     "topic": "a",
+     "context": "File 3: As much as epidemiology relies on empirical scientific principles, it is also defined by its policymaking aspects.",
+     "figures": [
+      {
+       "page": 15,
+       "imgs": [
+        "p15i1"
+       ]
+      }
+     ],
+     "answerSource": "key",
+     "explanation": "CDC is the Centers for Disease Control and Prevention (note the 's' in Centers), headquartered in Atlanta.",
+     "accept": [
+      "Centers for Disease Control and Prevention"
+     ]
+    },
+    {
+     "id": "q15c",
+     "num": "15c",
+     "type": "short",
+     "prompt": "The two data types listed at the bottom of the tree are collected as workplaces and hospitals submit data to the state. Which type of surveillance is this?",
+     "points": 1,
+     "topic": "b",
+     "context": "File 3: As much as epidemiology relies on empirical scientific principles, it is also defined by its policymaking aspects.",
+     "figures": [
+      {
+       "page": 15,
+       "imgs": [
+        "p15i1"
+       ]
+      }
+     ],
+     "answerSource": "key",
+     "explanation": "Reports sent in routinely by providers, without the health department seeking them, are passive surveillance.",
+     "accept": [
+      "passive surveillance",
+      "passive"
+     ]
+    },
+    {
+     "id": "q15d",
+     "num": "15d",
+     "type": "short",
+     "prompt": "However, some diseases and conditions are required to be reported directly to Agency B itself. Which system facilitates this?",
+     "points": 2,
+     "topic": "b",
+     "context": "File 3: As much as epidemiology relies on empirical scientific principles, it is also defined by its policymaking aspects.",
+     "figures": [
+      {
+       "page": 15,
+       "imgs": [
+        "p15i1"
+       ]
+      }
+     ],
+     "answerSource": "key",
+     "explanation": "Notifiable diseases are reported to CDC through the National Notifiable Diseases Surveillance System (NNDSS).",
+     "accept": [
+      "National Notifiable Diseases Surveillance System",
+      "NNDSS",
+      "National Notifiable Disease Surveillance System"
+     ]
+    },
+    {
+     "id": "q15e",
+     "num": "15e",
+     "type": "short",
+     "prompt": "Suppose the state hopes to identify cases of a rare disease that has characteristic signs. Which type of surveillance should be used?",
+     "points": 2,
+     "topic": "b",
+     "context": "File 3: As much as epidemiology relies on empirical scientific principles, it is also defined by its policymaking aspects.",
+     "answerSource": "key",
+     "explanation": "The key says syndromic: surveillance based on characteristic signs/symptoms can flag the disease before diagnoses are confirmed.",
+     "accept": [
+      "syndromic surveillance",
+      "syndromic"
+     ]
+    },
+    {
+     "id": "q15f",
+     "num": "15f",
+     "type": "short",
+     "prompt": "A widespread outbreak has occurred. To reduce the total amount of data received, which type of surveillance should the state implement?",
+     "points": 2,
+     "topic": "b",
+     "context": "File 3: As much as epidemiology relies on empirical scientific principles, it is also defined by its policymaking aspects.",
+     "answerSource": "key",
+     "explanation": "Sentinel surveillance collects data from a selected set of reporting sites, giving trend information with far less data.",
+     "accept": [
+      "sentinel surveillance",
+      "sentinel"
+     ]
+    },
+    {
+     "id": "q15gi",
+     "num": "15g-i",
+     "type": "free",
+     "prompt": "Name the three components of the descriptive triad and pair them each with the corresponding details of the case definition.",
+     "points": 4,
+     "topic": "c",
+     "context": "Suppose Agency B analyzes some data and creates the following outbreak case definition: Previously healthy individuals who have, in the past two weeks, developed either eschar and skin lesions or pneumonia and respiratory dysfunction following exposure to material shipped to the United States containing anthrax toxin. Either culture of Bacillus spp. producing anthrax toxin or significant antibody titers are acceptable confirmatory lab results.",
+     "answerSource": "key",
+     "explanation": "Descriptive epidemiology characterizes cases by person, place and time.",
+     "rubric": [
+      {
+       "text": "Person: previously healthy individuals",
+       "pts": 1
+      },
+      {
+       "text": "Place: the United States (material shipped to the U.S.)",
+       "pts": 1
+      },
+      {
+       "text": "Time: in the past two weeks",
+       "pts": 1
+      },
+      {
+       "text": "All three components correctly paired with details from the definition",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Person: previously healthy individuals. Place: the United States (exposure to material shipped to the U.S.). Time: within the past two weeks."
+    },
+    {
+     "id": "q15gii",
+     "num": "15g-ii",
+     "type": "free",
+     "prompt": "Surveillance case definitions differ slightly from the example above. List the three classifications a surveillance case definition would include and their likely descriptions for this case study.",
+     "points": 6,
+     "topic": "b",
+     "context": "Suppose Agency B analyzes some data and creates the following outbreak case definition: Previously healthy individuals who have, in the past two weeks, developed either eschar and skin lesions or pneumonia and respiratory dysfunction following exposure to material shipped to the United States containing anthrax toxin. Either culture of Bacillus spp. producing anthrax toxin or significant antibody titers are acceptable confirmatory lab results.",
+     "answerSource": "key",
+     "explanation": "Surveillance definitions grade certainty as confirmed, probable and suspected.",
+     "rubric": [
+      {
+       "text": "Confirmed case",
+       "pts": 1
+      },
+      {
+       "text": "Confirmed: lab confirmation (culture of toxin-producing Bacillus or significant antibody titers) plus clinical criteria",
+       "pts": 1
+      },
+      {
+       "text": "Probable case",
+       "pts": 1
+      },
+      {
+       "text": "Probable: two of lab evidence, epidemiologic link (exposure to contaminated material), clinical criteria (without full confirmation)",
+       "pts": 1
+      },
+      {
+       "text": "Suspected/possible case",
+       "pts": 1
+      },
+      {
+       "text": "Suspected: clinical criteria only (eschar/skin lesions or pneumonia/respiratory dysfunction)",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Confirmed: compatible illness plus lab confirmation (culture of anthrax-toxin-producing Bacillus or significant antibody titers). Probable: compatible illness with an epidemiologic link to contaminated material (or supportive lab evidence) but no confirmatory test. Suspected: compatible clinical illness (eschar and skin lesions, or pneumonia and respiratory dysfunction) only."
+    },
+    {
+     "id": "q15giii",
+     "num": "15g-iii",
+     "type": "short",
+     "prompt": "Using data collected about cases under this case definition, Agency B begins to develop recommendations for the FDA to follow when approving treatments. Which step of the surveillance process is this?",
+     "points": 1,
+     "topic": "b",
+     "context": "Suppose Agency B analyzes some data and creates the following outbreak case definition: Previously healthy individuals who have, in the past two weeks, developed either eschar and skin lesions or pneumonia and respiratory dysfunction following exposure to material shipped to the United States containing anthrax toxin. Either culture of Bacillus spp. producing anthrax toxin or significant antibody titers are acceptable confirmatory lab results.",
+     "answerSource": "key",
+     "explanation": "The key says data interpretation (drawing conclusions from analyzed data). Developing recommendations is also arguably the dissemination/link-to-action step, so those are accepted too.",
+     "accept": [
+      "data interpretation",
+      "interpretation",
+      "link to action",
+      "dissemination"
+     ]
+    },
+    {
+     "id": "q15giv",
+     "num": "15g-iv",
+     "type": "short",
+     "prompt": "When following the process of an outbreak investigation, should descriptive epidemiology or analytic epidemiology come first?",
+     "points": 1,
+     "topic": "c",
+     "answerSource": "key",
+     "explanation": "Descriptive epidemiology (person, place, time) generates hypotheses, which analytic studies then test.",
+     "accept": [
+      "descriptive",
+      "descriptive epidemiology"
+     ]
+    },
+    {
+     "id": "q15gv",
+     "num": "15g-v",
+     "type": "short",
+     "prompt": "Which step of outbreak investigation is most logically followed by shoe leather epidemiology?",
+     "points": 2,
+     "topic": "c",
+     "answerSource": "key",
+     "explanation": "Shoe-leather epidemiology is the field work itself, which comes right after step 1, preparing for field work.",
+     "accept": [
+      "prepare for field work",
+      "preparing for field work",
+      "step 1",
+      "preparation for fieldwork"
+     ]
+    },
+    {
+     "id": "q16",
+     "num": "16",
+     "type": "short",
+     "prompt": "Provide the term for any group of cases, including the ones observed in anthrax.",
+     "points": 1,
+     "topic": "c",
+     "answerSource": "key",
+     "explanation": "A cluster is an aggregation of cases in time and/or place, whether or not it exceeds the expected number.",
+     "accept": [
+      "cluster"
+     ]
+    },
+    {
+     "id": "q17a",
+     "num": "17a",
+     "type": "short",
+     "prompt": "In other outbreaks, anthrax is associated with deer-skin drums. Which types of outbreaks are these?",
+     "points": 1,
+     "topic": "a",
+     "context": "A leading theory for the 2001 \"Amerithrax\" bioterrorism attacks is that Dr. Bruce Ivins mailed samples of anthrax spores that he cultivated in his lab. Identify the vocabulary that describes other possible origins of infection.",
+     "answerSource": "key",
+     "explanation": "Anthrax from animal hides is transmitted from animals to humans: a zoonosis.",
+     "accept": [
+      "zoonotic",
+      "zoonosis",
+      "zoonotic outbreak"
+     ]
+    },
+    {
+     "id": "q17b",
+     "num": "17b",
+     "type": "free",
+     "prompt": "What is an outbreak with this origin called? What is the inciting event called?",
+     "points": 2,
+     "topic": "a",
+     "context": "A leading theory for the 2001 \"Amerithrax\" bioterrorism attacks is that Dr. Bruce Ivins mailed samples of anthrax spores that he cultivated in his lab. Identify the vocabulary that describes other possible origins of infection.",
+     "answerSource": "key",
+     "explanation": "Epizootic is the animal counterpart of an epidemic.",
+     "rubric": [
+      {
+       "text": "Epizootic (outbreak in animals)",
+       "pts": 1
+      },
+      {
+       "text": "Spillover event",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "An outbreak among animals is an epizootic; the event in which the pathogen jumps from animals to humans is a spillover event."
+    },
+    {
+     "id": "q17c",
+     "num": "17c",
+     "type": "short",
+     "prompt": "Anthrax, thankfully, cannot be spread through childbirth. What type of transmission is this?",
+     "points": 1,
+     "topic": "a",
+     "context": "A leading theory for the 2001 \"Amerithrax\" bioterrorism attacks is that Dr. Bruce Ivins mailed samples of anthrax spores that he cultivated in his lab. Identify the vocabulary that describes other possible origins of infection.",
+     "answerSource": "key",
+     "explanation": "Transmission from mother to child (during pregnancy, childbirth or breastfeeding) is vertical.",
+     "accept": [
+      "vertical transmission",
+      "vertical",
+      "perinatal",
+      "mother-to-child"
+     ]
+    }
+   ]
+  }
+ ]
+}

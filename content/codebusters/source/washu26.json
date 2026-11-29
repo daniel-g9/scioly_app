@@ -1,0 +1,323 @@
+{
+ "id": "washu26",
+ "title": "WashU Invitational 2026",
+ "tournament": "WashU Invitational",
+ "year": 2026,
+ "division": "C",
+ "timeLimit": 50,
+ "officialKey": true,
+ "notes": "WashU Invitational, January 31, 2026 (2025-26 season), Division C. Answers are from the official key, checked by decoding each cipher. The two Hill cipher questions were left out because Hill isn't in the 2027 rules, and the timed-question and special bonuses aren't scored; the timed question had no fixed point value on the test, so it is worth 250 here.",
+ "skipped": [
+  {
+   "num": "3",
+   "reason": "Hill cipher isn't in the 2027 rules"
+  },
+  {
+   "num": "25",
+   "reason": "Hill cipher isn't in the 2027 rules"
+  },
+  {
+   "num": "Timed bonus",
+   "reason": "timing bonus and special-bonus points aren't scored here"
+  }
+ ],
+ "sections": [
+  {
+   "title": "Codebusters",
+   "questions": [
+    {
+     "id": "qtimed",
+     "num": "Timed",
+     "type": "cipher",
+     "prompt": "Solve this Aristocrat, a quote by George Washington. (On the real test this was the timed question.)",
+     "points": 250,
+     "topic": "a",
+     "ciphertext": "JVFFRBWLL QWFWBQL EPNW MFPB YJW RBYWNBVA UNVEW PU V\nFWNLPB'L PSB ERBQ, YJVB PB YJW WOYWNBVAL RB YJW\nSPNAQ.",
+     "answer": "HAPPINESS DEPENDS MORE UPON THE INTERNAL FRAME OF A PERSON'S OWN MIND, THAN ON THE EXTERNALS IN THE WORLD.",
+     "answerSource": "key",
+     "explanation": "Aristocrat. YJW (three times) is THE and V alone is A; the possessive FWNLPB'L (PERSON'S) and the double letters in JVFFRBWLL (HAPPINESS) help."
+    },
+    {
+     "id": "q1",
+     "num": "1",
+     "type": "cipher",
+     "prompt": "Solve this Aristocrat to decode a quote from Samwise Gamgee.",
+     "points": 237,
+     "topic": "a",
+     "ciphertext": "QLQV TSJDVQOO PKOB ZSOO. S VQU TSR UCXX MWPQ. SVT\nUFQV BFQ OKV OFCVQO CB UCXX OFCVQ WKB BFQ MXQSJQJ.",
+     "answer": "EVEN DARKNESS MUST PASS. A NEW DAY WILL COME. AND WHEN THE SUN SHINES IT WILL SHINE OUT THE CLEARER.",
+     "answerSource": "key",
+     "explanation": "Aristocrat. S alone is A, BFQ is THE and UCXX (twice) is WILL; QLQV, with the pattern ABAC, is EVEN."
+    },
+    {
+     "id": "q2",
+     "num": "2",
+     "type": "cipher",
+     "prompt": "This quote from Ray Bradbury was encoded using a K2 Patristocrat cipher.",
+     "points": 580,
+     "topic": "a",
+     "ciphertext": "YNWPR NPWYR AEATP BULRL RWRFP YBWSL BWARA QLEWT\nLNVPG PNLRR PFPTP HCVLW RLROL TBWYL RWRBP TCTPB\nLBWAR AQBUL BEWTL NVP",
+     "answer": "SCIENCE IS NO MORE THAN AN INVESTIGATION OF A MIRACLE WE CAN NEVER EXPLAIN, AND ART IS AN INTERPRETATION OF THAT MIRACLE.",
+     "answerSource": "key",
+     "explanation": "K2 Patristocrat (the cipher alphabet is keyed with VERACITY). P is E, R is N and L is A; MIRACLE appears twice, and INVESTIGATION and INTERPRETATION share the -ATION ending."
+    },
+    {
+     "id": "q4",
+     "num": "4",
+     "type": "cipher",
+     "prompt": "Solve this Porta cipher using the keyword ADORN to decode a quote from author C. S. Lewis.",
+     "points": 153,
+     "topic": "e",
+     "ciphertext": "G V Y J X N D\nY V W B L Y F\nC V S C K T O\nA A L X I S K\nD A U W G O B\nA F P T F B G\nR F I J F O Z\nT A E C Z L",
+     "answer": "THERE ARE A DOZEN VIEWS ABOUT EVERYTHING UNTIL YOU KNOW THE ANSWER.",
+     "answerSource": "key",
+     "explanation": "Porta with keyword ADORN: write ADORN over the letters again and again and look each letter up in the Porta table row for its key letter (A and B share a row, C and D share one, and so on). G under A gives T, V under D gives H, Y under O gives E."
+    },
+    {
+     "id": "q5",
+     "num": "5",
+     "type": "cipher",
+     "prompt": "This quote from Rick Riordan was encoded using Nihilist Substitution with Polybius key MANIFESTO and keyword FALSE. What does it say?",
+     "points": 194,
+     "topic": "f",
+     "ciphertext": "38 46 62 66 42 29 34\n53 63 73 27 66 63 34\n73 27 66 65 67 44 30\n36 85 45 55 39 34 62\n53 62 36 63 62 66 42\n28 36 86 55 55 38 36\n56 36 34 47 26 64",
+     "answer": "THERE IS ALWAYS A WAY OUT FOR THOSE CLEVER ENOUGH TO FIND IT.",
+     "answerSource": "key",
+     "explanation": "Polybius square from MANIFESTO (rows MANIF / ESTOB / CDGHK / LPQRU / VWXYZ). FALSE gives the key numbers 15 12 41 22 21; subtract them in turn: 38 - 15 = 23 = T, 46 - 12 = 34 = H, 62 - 41 = 21 = E."
+    },
+    {
+     "id": "q6",
+     "num": "6",
+     "type": "cipher",
+     "prompt": "This quote about true accomplishment has been encoded with a K2 Spanish Xenocrypt. What does it say?",
+     "points": 437,
+     "topic": "b",
+     "ciphertext": "ÑO ÑGWAU SU YÑ BWNÑ RUT OU KOAU IDÑ VKHKY OOÑQKNU,\nYWSU RUT OK NWPÑTÑSMWK RUYWAWEK IDÑ BKTIDÑY ÑS ÑO\nBDSNU.",
+     "answer": "EL ÉXITO NO SE MIDE POR LO ALTO QUE HAYAS LLEGADO, SINO POR LA DIFERENCIA POSITIVA QUE MARQUES EN EL MUNDO.",
+     "answerSource": "key",
+     "explanation": "K2 Spanish Xenocrypt. Ñ is E (the most common letter), IDÑ (twice) is QUE and RUT (twice) is POR; ÑO and ÑS are EL and EN."
+    },
+    {
+     "id": "q7",
+     "num": "7",
+     "type": "cipher",
+     "prompt": "Decode a quote by Marcel Proust, encrypted as an Aristocrat using a K1 alphabet. What does it say?",
+     "points": 235,
+     "topic": "a",
+     "ciphertext": "RV CKJ'O ZVBVGQV RGNCKW; RV WPNO CGNBKQVZ GO DKZ\nKPZNVIQVN YDOVZ Y HKPZJVT OFYO JK KJV BYJ OYAV DKZ\nPN KZ NLYZV PN.",
+     "answer": "WE DON'T RECEIVE WISDOM; WE MUST DISCOVER IT FOR OURSELVES AFTER A JOURNEY THAT NO ONE CAN TAKE FOR US OR SPARE US.",
+     "answerSource": "key",
+     "explanation": "K1 Aristocrat. Y alone is A and V is E; CKJ'O is DON'T, RV (twice) is WE and PN (twice) is US."
+    },
+    {
+     "id": "q8",
+     "num": "8",
+     "type": "cipher",
+     "prompt": "Decrypt this Columnar transposition of a quote from Sherlock Holmes. The quote has REMAINS somewhere in it.",
+     "points": 232,
+     "topic": "h",
+     "ciphertext": "NMHSA EOMLE TONIB EAERM HXEIT SHRHI BBUUA MLVIV\nOUEXW ETPEE NEBST HLEOW RSRAT RYIEI TMWPE TH",
+     "answer": "WHEN YOU ELIMINATE THE IMPOSSIBLE, WHATEVER REMAINS, HOWEVER IMPROBABLE, MUST BE THE TRUTH.",
+     "answerSource": "key",
+     "explanation": "Complete columnar with 7 columns (77 letters = 7 columns of 11; the last 2 letters are X padding). Cut the ciphertext into 11-letter columns and arrange them so REMAINS reads across."
+    },
+    {
+     "id": "q9",
+     "num": "9",
+     "type": "cipher",
+     "prompt": "Given this cryptarithm, determine what the values 76945 8312 decode to.",
+     "points": 272,
+     "topic": "i",
+     "ciphertext": "   CIPHER\n+ OPINION\n---------\n  PROMISE\n\nDecode: 76945 8312",
+     "answer": "OCHRE PINS",
+     "answerSource": "key",
+     "explanation": "CIPHER + OPINION = PROMISE solves as M=0, N=1, S=2, I=3, R=4, E=5, C=6, O=7, P=8, H=9 (638954 + 7831371 = 8470325). So 76945 = OCHRE and 8312 = PINS.",
+     "freeErrors": 0
+    },
+    {
+     "id": "q10",
+     "num": "10",
+     "type": "cipher",
+     "prompt": "Decrypt this Fractionated Morse cipher, which encodes a quote from Alice in Wonderland. The message includes the sequence NONSENSE somewhere in it.",
+     "points": 445,
+     "topic": "d",
+     "ciphertext": "I  R  B  I  Q  I  O  D  Y  P  S  W  K  F  M  A  I\nW  K  M  Z  L  S  Z  J  S  V\nY  Q  O  N  F  E  L  Q  I  I  F  G\nY  J  H  Q  K  D  V  B  D  N\nZ  A  J  F  C  U  F  C  U",
+     "answer": "IF I HAD A WORLD OF MY OWN, EVERYTHING WOULD BE NONSENSE.",
+     "answerSource": "key",
+     "explanation": "Fractionated Morse with keyword CRIMSON (C = ..., R = ..-, I = ..x, M = .-., S = .--, O = .-x, N = .x.). Write NONSENSE in Morse (x between letters) and line it up with the last cipher letters to start the table, then work backwards."
+    },
+    {
+     "id": "q11",
+     "num": "11",
+     "type": "cipher",
+     "prompt": "Decrypt this Baconian that contains a line from Star Wars spoken by Obi-Wan Kenobi. It begins with the word MANY. (Each group of five letters is one plaintext letter.)",
+     "points": 272,
+     "topic": "c",
+     "ciphertext": "CURVE DAILY DOWRY WAGER THORN DREAM WISER BLOWN SANDS\nPLANS EARLY WIDOW GRANT STEEP MARCO PANTS A DEAL\nDRYER SHIPS DELTA CHOIR TREND MAYOR SWORN TYING DRESS\nAGENT I TELL ROOTS BRAVE LUNCH IF HIS SPOKE VIDEO\nFLATS COMET KEVIN BETTY REPLY GATES QUOTE CRUSH PIANO\nBUILD LIFTS GLORY",
+     "answer": "MANY OF THE TRUTHS WE CLING TO DEPEND ON OUR POINT OF VIEW.",
+     "answerSource": "key",
+     "explanation": "Baconian word cipher (24-letter alphabet). MANY tells you the A/B value of letters: A, B, C, D, I, K, L, Q, R, S, T, Y count as A and E, F, G, H, M, N, O, P, U, V, W as B. CURVE = ABABB = M, DAILY = AAAAA = A, and so on."
+    },
+    {
+     "id": "q12",
+     "num": "12",
+     "type": "cipher",
+     "prompt": "George Santayana was often heard to say the following phrase, which has been encoded as a Checkerboard with a Polybius key of UNIVERSAL. What does it say?",
+     "points": 301,
+     "topic": "g",
+     "ciphertext": "AD NI ES NA SI\nEE RI EE AD ND\nEE AD SI RS ES\nRI RS AE AD SI\nEE SI SA NE RE\nSI RS ES EE ED\nSI ES AA AA ES\nRI SI",
+     "answer": "SKEPTICISM IS THE CHASTITY OF THE INTELLECT.",
+     "answerSource": "key",
+     "explanation": "Checkerboard: 5x5 square from UNIVERSAL (UNIVE / RSALB / CDFGH / KMOPQ / TWXYZ), row keyword EARNS and column keyword IDEAS. AD = row 2, column 2 = S; NI = row 4, column 1 = K; ES = row 1, column 5 = E."
+    },
+    {
+     "id": "q13",
+     "num": "13",
+     "type": "cipher",
+     "prompt": "The following quote by Calderón de la Barca in Spanish needs to be decoded with the Xenocrypt cipher using a K1 alphabet. What does it say?",
+     "points": 610,
+     "topic": "b",
+     "ciphertext": "LSR TGLWTYS, LSR WYQZKR, LSR UTAATYS, O VG QROYK\nZTVS VW IVJLVHY; JLV XYBR GR MTBR VW WLVHY, O GYW\nWLVHYW, WLVHYW WYS.",
+     "answer": "UNA ILUSIÓN, UNA SOMBRA, UNA FICCIÓN, Y EL MAYOR BIEN ES PEQUEÑO; QUE TODA LA VIDA ES SUEÑO, Y LOS SUEÑOS, SUEÑOS SON.",
+     "answerSource": "key",
+     "explanation": "K1 Spanish Xenocrypt with keyword MANIFESTO. LSR (three times) is UNA and O alone is Y; WLVHY and WLVHYW are SUEÑO and SUEÑOS, from the play La vida es sueño."
+    },
+    {
+     "id": "q14",
+     "num": "14",
+     "type": "cipher",
+     "prompt": "A quote said to be by Carl Sagan, encrypted with a Nihilist Substitution with a keyword of UNEARTH and Polybius key of CREATIONS. What does it say?",
+     "points": 233,
+     "topic": "f",
+     "ciphertext": "60 57 26 59 35\n36 85 58 35 37\n27 36 28 47 87\n47 36 27 33 30\n68 58 35 38 27\n35 36 67 68 46\n35 26 46 37 58\n60 44 54 27 54\n28 46 58 64 67\n35 35 46 55 77\n55 26 26 25 38\n49",
+     "answer": "THE UNIVERSE SEEMS NEITHER BENIGN NOR HOSTILE, MERELY INDIFFERENT.",
+     "answerSource": "key",
+     "explanation": "Polybius square from CREATIONS (rows CREAT / IONSB / DFGHK / LMPQU / VWXYZ). UNEARTH gives the key numbers 45 23 13 14 12 15 34; subtract in turn: 60 - 45 = 15 = T, 57 - 23 = 34 = H, 26 - 13 = 13 = E."
+    },
+    {
+     "id": "q15",
+     "num": "15",
+     "type": "cipher",
+     "prompt": "A quote by Franklin D. Roosevelt, written in an Aristocrat using a K3 alphabet. What was the K3 keyword used to encode it? (5 letters; only the keyword is graded.)",
+     "points": 434,
+     "topic": "a",
+     "ciphertext": "FGS ZLXD FGJLV BS GOAS FZ USOI JN USOI JFNSXU, BGJQG\nTOIOXDESN TIZVISNN KLXSNN YSF BJFG QOXY ISNZXAS.",
+     "answer": "THINK",
+     "answerSource": "key",
+     "explanation": "The plaintext is: THE ONLY THING WE HAVE TO FEAR IS FEAR ITSELF, WHICH PARALYZES PROGRESS UNLESS MET WITH CALM RESOLVE. In a K3 alphabet the plain and cipher alphabets are the same keyed alphabet, shifted; filling in the table shows the keyed alphabet THINKABCDEFGJLMOPQRSUVWXYZ, so the keyword is THINK.",
+     "freeErrors": 0
+    },
+    {
+     "id": "q16",
+     "num": "16",
+     "type": "cipher",
+     "prompt": "A phrase by Ralph Waldo Emerson has been encoded using the Porta cipher using a keyword of TRAIL. What does it say?",
+     "points": 121,
+     "topic": "e",
+     "ciphertext": "ZG AKB PG JYWIZ GYW GVGY RWD YVSZ; OB\nZIJLRRV APRAW KPRAW RK AK KWLU.",
+     "answer": "DO NOT GO WHERE THE PATH MAY LEAD; GO INSTEAD WHERE THERE IS NO PATH.",
+     "answerSource": "key",
+     "explanation": "Porta with keyword TRAIL repeated over the letters (spaces and punctuation skipped). Z under T gives D, G under R gives O; WHERE and PATH each appear twice."
+    },
+    {
+     "id": "q17",
+     "num": "17",
+     "type": "cipher",
+     "prompt": "A message encrypted using a K2 alphabet with the Patristocrat cipher has been received. What does it say?",
+     "points": 635,
+     "topic": "a",
+     "ciphertext": "INHAP SHSMU ZHQUS HLUPS LPQNL RNIIN YNHXR PBOIH\nQUXNK NILHU SLFLI TXFUA BRNSC TNALU PSNMJ FENIA\nUALNS LMPTJ LHSMI NOXNK LUPS",
+     "answer": "REASON AND IMAGINATION TOGETHER REVEAL HOW FRAGILE CERTAINTY TRULY IS WHEN QUESTIONED BY PERSISTENT DOUBT AND REFLECTION.",
+     "answerSource": "key",
+     "explanation": "K2 Patristocrat (the cipher alphabet is keyed with SPECIALTY). N is E, L is T and H is A; the -TION ending (LUPS) appears several times, including at the very end."
+    },
+    {
+     "id": "q18",
+     "num": "18",
+     "type": "cipher",
+     "prompt": "A quote by Winston S. Churchill, encoded as an Aristocrat. What does it say?",
+     "points": 272,
+     "topic": "a",
+     "ciphertext": "JMYYPJJ WJ VXU CWVGO CGWOMFP WJ VXU CGUGO WU WJ UAP\nYXMFGIP UX YXVUWVMP UAGU UFMOS RGUUPFJ.",
+     "answer": "SUCCESS IS NOT FINAL FAILURE IS NOT FATAL IT IS THE COURAGE TO CONTINUE THAT TRULY MATTERS.",
+     "answerSource": "key",
+     "explanation": "Aristocrat. WJ VXU (twice) is IS NOT, UAP is THE, and JMYYPJJ (pattern ABCCDAA) is SUCCESS."
+    },
+    {
+     "id": "q19",
+     "num": "19",
+     "type": "cipher",
+     "prompt": "A quote, written in a cryptarithm. What do the values 6920857 decode to?",
+     "points": 259,
+     "topic": "i",
+     "ciphertext": "   READ\n+ WRITE\n-------\n  SKILL\n\nDecode: 6920857",
+     "answer": "REALIST",
+     "answerSource": "key",
+     "explanation": "READ + WRITE = SKILL has several arithmetic solutions; the key's is L=0, D=1, A=2, K=3, W=4, S=5, R=6, T=7, I=8, E=9 (6921 + 46879 = 53800), the one that makes 6920857 a word: REALIST.",
+     "freeErrors": 0
+    },
+    {
+     "id": "q20",
+     "num": "20",
+     "type": "cipher",
+     "prompt": "A famous phrase by Søren Kierkegaard has been encoded as a Baconian cipher. What does it say?",
+     "points": 224,
+     "topic": "c",
+     "ciphertext": "setnardtstaretnstdartsteartstarndtstenadrentstdaerntd\nestartnstdaretsndtenartstdearntsdtartestandrtestndaer\nndtestandrtsteartstartnstdarentdstartsteartstarndetst\nn",
+     "answer": "LIFE CAN ONLY BE UNDERSTOOD BACKWARDS.",
+     "answerSource": "key",
+     "explanation": "Baconian (24-letter alphabet): s, t, a and r stand for A and e, n and d stand for B. Grouping the 160 letters in fives, setna = ABABA = L and rdtst = ABAAA = I."
+    },
+    {
+     "id": "q21",
+     "num": "21",
+     "type": "cipher",
+     "prompt": "This quote contains Sally's advice to Lightning McQueen and is encoded using a Complete Columnar cipher. The quote has FAILURE somewhere in it. What does it say?",
+     "points": 293,
+     "topic": "h",
+     "ciphertext": "DFEFN NVNNI FOTET EERIA CUCXA EDVHH HXRBO IAAAX\nOAANG CECFU AHEOE XTLRT HYHX",
+     "answer": "DON'T FEAR FAILURE. BE AFRAID OF NOT HAVING THE CHANCE. YOU HAVE THE CHANCE!",
+     "answerSource": "key",
+     "explanation": "Complete columnar with 8 columns (64 letters = 8 columns of 8; the last 5 letters are X padding). Cut the ciphertext into 8-letter columns and order them so FAILURE reads across."
+    },
+    {
+     "id": "q22",
+     "num": "22",
+     "type": "cipher",
+     "prompt": "This Patristocrat by Clive James was encoded using a K1 alphabet. What does it say?",
+     "points": 494,
+     "topic": "a",
+     "ciphertext": "YEDDE SWUSW UNSTN WUSWU EQPGD EVNVU OPUWN DUOPR\nSZDEH RSZNO TRQQU VUSOW MUUTW NWUSW UEQPG DEVRW\nAGWOY EDDES WUSWU TNSYR SZ",
+     "answer": "COMMON SENSE AND A SENSE OF HUMOR ARE THE SAME THING, MOVING AT DIFFERENT SPEEDS. A SENSE OF HUMOR IS JUST COMMON SENSE, DANCING.",
+     "answerSource": "key",
+     "explanation": "K1 Patristocrat (the plain alphabet is keyed with PATHFINDERS). WUSWU (SENSE) repeats four times, and YEDDES (COMMON) appears at the start and again near the end."
+    },
+    {
+     "id": "q23",
+     "num": "23",
+     "type": "cipher",
+     "prompt": "A quote from Ferris Bueller has been encoded as a Baconian. Every letter of the repeated word Region has a small mark under it; the line under each row of text shows those marks: u = a cup, n = a cap, w and m = double arches. What does it say?",
+     "points": 311,
+     "topic": "c",
+     "ciphertext": "RegionRegionRegionRegionRegionRegionRegionRegionRegion\numuwumuwnwnwuwnwuwuwumumuwnwuwnwumumuwnwumumuwumuwuwum\nRegionRegionRegionRegionRegionRegionRegionRegionRegion\nuwumnmumuwuwnwnwuwumnwnwuwnwuwnwumnmuwuwuwnmuwuwumnmuw\nRegionRegionRegionRegionRegionRegionRegionRegionRegion\numnwumumuwnmumnmuwnwuwuwumnwuwumnwumnmuwnwnwumuwumnmuw\nRegionRegionRegionRegionRegionRegionRegionRegionRegion\nnwuwnmuwnwuwnwnmumumuwumuwumuwnmnwnwuwuwnmuwumnmnwuwnw\nRegionRegionRegionRegion\nuwnwuwnmnwnmumumnwnwnwnw",
+     "answer": "IT'S A LITTLE CHILDISH AND STUPID, BUT THEN, SO IS HIGH SCHOOL.",
+     "answerSource": "key",
+     "explanation": "Baconian (24-letter alphabet) hidden in the marks: marks that open upward (u and w) are A and marks that open downward (n and m) are B. The first five marks u m u w u give ABAAA = I and the next five m u w n w give BAABA = T.",
+     "noWrap": true
+    },
+    {
+     "id": "q24",
+     "num": "24",
+     "type": "cipher",
+     "prompt": "Solve this quote by Theodore Roosevelt that has been encoded using the Aristocrat cipher. What does it say?",
+     "points": 262,
+     "topic": "a",
+     "ciphertext": "NI NV SRI ITH WANINW DTR WRBSIV; SRI ITH JQS DTR\nXRNSIV RBI TRD ITH VIARSY JQS VIBJPUHV",
+     "answer": "IT IS NOT THE CRITIC WHO COUNTS; NOT THE MAN WHO POINTS OUT HOW THE STRONG MAN STUMBLES",
+     "answerSource": "key",
+     "explanation": "Aristocrat. ITH (four times) is THE, SRI is NOT and DTR is WHO; WANINW (CRITIC) has the repeated I and C."
+    }
+   ]
+  }
+ ]
+}

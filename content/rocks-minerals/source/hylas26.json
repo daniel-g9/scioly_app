@@ -1,0 +1,1028 @@
+{
+ "id": "hylas26",
+ "title": "HylasSO Satellite 2026",
+ "tournament": "HylasSO Satellite",
+ "year": 2026,
+ "division": "C",
+ "timeLimit": 50,
+ "officialKey": "partial",
+ "notes": "From the 2026 HylasSO Satellite B/C tournament (December 7, 2025), a Scilympiad export. Answers are from the key, which left 8 written questions blank (3, 8, 10, 12, 22, 23, 24, 47); those were answered by Claude. Pictures are taken from the key.",
+ "skipped": [],
+ "sections": [
+  {
+   "title": "Rocks and Minerals",
+   "questions": [
+    {
+     "id": "q1",
+     "num": "1",
+     "type": "mc",
+     "prompt": "In which of the following igneous rock types are there little or no crystals present?",
+     "points": 1,
+     "topic": "c",
+     "answerSource": "key",
+     "explanation": "Vitreous (glassy) rocks like obsidian cooled too fast for crystals to grow.",
+     "choices": [
+      "Phaneritic",
+      "Vitreous",
+      "Aphanitic",
+      "Porphyritic"
+     ],
+     "answer": 1
+    },
+    {
+     "id": "q2",
+     "num": "2",
+     "type": "mc",
+     "prompt": "Diatomite is both of which of the following?",
+     "points": 1,
+     "topic": "d",
+     "answerSource": "key",
+     "explanation": "Diatomite is made of the silica shells of diatoms (organic/biochemical) and is white and very light.",
+     "choices": [
+      "Organic; very light in color and weight",
+      "Clastic; contains limestone and often fossils",
+      "Organic; contains limestone and often fossils",
+      "Clastic; very light in color and weight"
+     ],
+     "answer": 0
+    },
+    {
+     "id": "q3",
+     "num": "3",
+     "type": "free",
+     "prompt": "Based on the graph, give an example of conditions that would result in the formation of blueschist.",
+     "points": 1,
+     "topic": "e",
+     "answerSource": "claude",
+     "confidence": "high",
+     "explanation": "Blueschist forms where cold oceanic crust is pushed deep quickly, so pressure rises while temperature stays low. (No key answer was given.)",
+     "figures": [
+      {
+       "src": 1,
+       "page": 1,
+       "imgs": [
+        "p1i1"
+       ]
+      }
+     ],
+     "rubric": [
+      {
+       "text": "Low temperature (about 100-400 °C) with high pressure / great depth (about 20-35 km), as along a subduction zone gradient",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Low temperature (roughly 200-400 °C) at high pressure, about 20-35 km deep: the conditions along the subduction-zone gradient (path c)."
+    },
+    {
+     "id": "q4",
+     "num": "4",
+     "type": "mc",
+     "prompt": "Which of the following is a porphyritic rock?",
+     "points": 1,
+     "topic": "c",
+     "answerSource": "key",
+     "explanation": "The key's answer is pegmatite, presumably for its mix of very large crystals; strictly, pegmatites are called pegmatitic (uniformly very coarse), and granite is the rock on this list most often porphyritic.",
+     "choices": [
+      "Diorite",
+      "Granite",
+      "Gabbro",
+      "Pegmatite"
+     ],
+     "answer": 3
+    },
+    {
+     "id": "q5",
+     "num": "5",
+     "type": "mc",
+     "prompt": "What is a feature of an extrusive rock?",
+     "points": 1,
+     "topic": "c",
+     "answerSource": "key",
+     "explanation": "Extrusive rocks erupt onto the surface and cool quickly, giving small crystals or glass.",
+     "choices": [
+      "Large mineral crystals forming inside",
+      "Cool slowly after a volcanic eruption",
+      "Cool quickly after volcanic eruption",
+      "Form large crystals of feldspar"
+     ],
+     "answer": 2
+    },
+    {
+     "id": "q6",
+     "num": "6",
+     "type": "mc",
+     "prompt": "Phanerites form ______ resulting in ______?",
+     "points": 1,
+     "topic": "c",
+     "answerSource": "key",
+     "explanation": "Phaneritic rocks cool slowly underground, so crystals grow large enough to see.",
+     "choices": [
+      "slowly, large crystals",
+      "quickly, small crystals",
+      "quickly, large crystals",
+      "slowly, small crystals"
+     ],
+     "answer": 0
+    },
+    {
+     "id": "q7",
+     "num": "7",
+     "type": "mc",
+     "prompt": "Aphanitic rocks cool quickly once they…",
+     "points": 1,
+     "topic": "c",
+     "answerSource": "key",
+     "explanation": "Aphanitic rocks cool fast at or just below the surface.",
+     "choices": [
+      "Make contact with water",
+      "Make contact with the atmosphere, or are just below the ground",
+      "Make contact with life",
+      "Make contact with other aphanitic rocks far below the surface"
+     ],
+     "answer": 1
+    },
+    {
+     "id": "q8",
+     "num": "8",
+     "type": "free",
+     "prompt": "Explain within one sentence what it means for a rock to be bimodal.",
+     "points": 1,
+     "topic": "c",
+     "answerSource": "claude",
+     "confidence": "medium",
+     "explanation": "\"Bimodal\" means two peaks in a distribution. In this test's context (igneous textures) it most likely refers to two distinct crystal sizes. (No key answer was given.)",
+     "rubric": [
+      {
+       "text": "Its grains (or compositions) fall into two distinct groups, e.g., two crystal sizes (large phenocrysts in a fine groundmass) or two distinct compositions (e.g., basalt and rhyolite)",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "A bimodal rock has two distinct populations, such as two clearly different grain sizes (as in a porphyritic rock or a sandstone with two grain sizes) rather than a continuous range."
+    },
+    {
+     "id": "q9",
+     "num": "9",
+     "type": "mc",
+     "prompt": "Both extrusive and intrusive rocks can be porphyritic because/when…",
+     "points": 1,
+     "topic": "c",
+     "answerSource": "key",
+     "explanation": "Porphyritic texture records two cooling stages: slow cooling grows large crystals, then faster cooling forms the fine groundmass.",
+     "choices": [
+      "Temperature is not a factor for crystal formation in porphyritic rocks",
+      "Temperature changes during cooling"
+     ],
+     "answer": 1
+    },
+    {
+     "id": "q10",
+     "num": "10",
+     "type": "free",
+     "prompt": "Describe the difference between an aphanitic matrix and an aphanitic texture.",
+     "points": 1,
+     "topic": "c",
+     "answerSource": "claude",
+     "confidence": "medium",
+     "explanation": "Texture describes the whole rock; matrix is only the background part. (No key answer was given.)",
+     "rubric": [
+      {
+       "text": "Aphanitic texture: the whole rock is fine-grained; aphanitic matrix: only the fine-grained groundmass surrounding larger crystals (phenocrysts) in a porphyritic rock",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "An aphanitic texture describes a rock that is fine-grained throughout (e.g., basalt). An aphanitic matrix is the fine-grained groundmass around larger phenocrysts in a porphyritic rock (e.g., andesite porphyry)."
+    },
+    {
+     "id": "q11",
+     "num": "11",
+     "type": "mc",
+     "prompt": "Rhyolite is made out of the same material as obsidian and is therefore:",
+     "points": 1,
+     "topic": "c",
+     "answerSource": "key",
+     "explanation": "Rhyolite, like obsidian, is a felsic volcanic (extrusive) rock.",
+     "choices": [
+      "Extrusive",
+      "Intrusive"
+     ],
+     "answer": 0
+    },
+    {
+     "id": "q12",
+     "num": "12",
+     "type": "free",
+     "prompt": "Explain why color is not a reliable way to identify minerals.",
+     "points": 1,
+     "topic": "a",
+     "answerSource": "claude",
+     "confidence": "high",
+     "explanation": "Weathering and tarnish also change surface color. (No key answer was given.)",
+     "rubric": [
+      {
+       "text": "Many minerals vary in color because of trace impurities or defects (e.g., quartz), and different minerals can share the same color",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Many minerals come in several colors because small amounts of impurities or crystal defects change their color (quartz can be clear, purple, pink or smoky), and different minerals can look the same color, so color alone can't identify a mineral; streak is more reliable."
+    },
+    {
+     "id": "q13",
+     "num": "13",
+     "type": "mc",
+     "prompt": "Magnetism is caused by…",
+     "points": 1,
+     "topic": "a",
+     "answerSource": "key",
+     "explanation": "Magnetism comes from the spin and motion of (unpaired) electrons.",
+     "choices": [
+      "Movement of electrons within an atom",
+      "Movement of protons switching with neutrons",
+      "Atoms colliding with other atoms at correct orientation",
+      "Atoms colliding with sufficient energy"
+     ],
+     "answer": 0
+    },
+    {
+     "id": "q14",
+     "num": "14",
+     "type": "mc",
+     "prompt": "Which of the following has conchoidal fracture (the test said \"cleavage\")?",
+     "points": 1,
+     "topic": "c",
+     "answerSource": "key",
+     "explanation": "Obsidian, a glass, breaks with smooth, curved conchoidal fracture.",
+     "choices": [
+      "Scoria",
+      "Limestone",
+      "Obsidian",
+      "Diatomite"
+     ],
+     "answer": 2
+    },
+    {
+     "id": "q15",
+     "num": "15",
+     "type": "mc",
+     "prompt": "How can you identify basalt?",
+     "points": 1,
+     "topic": "c",
+     "answerSource": "key",
+     "explanation": "Basalt is a dark, fine-grained extrusive rock that may have phenocrysts of plagioclase, olivine or pyroxene.",
+     "choices": [
+      "Is an intrusive rock and therefore contains a mix of light minerals",
+      "Very dark, contains phenocrysts of ilmenite",
+      "Is an intrusive rock and therefore contains a phaneritic matrix of feldspars, olivine or other dark minerals",
+      "Very dark, contains phenocrysts of feldspars, olivine or other dark minerals"
+     ],
+     "answer": 3
+    },
+    {
+     "id": "q16",
+     "num": "16",
+     "type": "free",
+     "prompt": "What do basalt and arkose have in common?",
+     "points": 1,
+     "topic": "f",
+     "answerSource": "key",
+     "explanation": "Arkose is a feldspar-rich sandstone; basalt is mostly plagioclase and pyroxene.",
+     "rubric": [
+      {
+       "text": "Both contain (are made largely of) feldspar",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Both are made largely of feldspar (plagioclase in basalt, K-feldspar in arkose)."
+    },
+    {
+     "id": "q17",
+     "num": "17",
+     "type": "mc",
+     "prompt": "What is a difference between chalk limestone and crystalline limestone?",
+     "points": 1,
+     "topic": "d",
+     "answerSource": "key",
+     "explanation": "Chalk is soft, porous and crumbly; crystalline limestone is harder and denser.",
+     "choices": [
+      "Chalk is white whereas crystalline is tinted gray",
+      "Chalk is softer whereas crystalline could be described as hard",
+      "Chalk is smoother whereas crystalline is extremely rough"
+     ],
+     "answer": 1
+    },
+    {
+     "id": "q18",
+     "num": "18",
+     "type": "mc",
+     "prompt": "Dolostone contains a mixture of what other sedimentary rock?",
+     "points": 1,
+     "topic": "d",
+     "answerSource": "key",
+     "explanation": "Dolostone forms when limestone is altered by Mg-rich fluids, so the two are often mixed.",
+     "choices": [
+      "Limestone",
+      "Diatomite",
+      "Bituminous Coal",
+      "Marble"
+     ],
+     "answer": 0
+    },
+    {
+     "id": "q19",
+     "num": "19",
+     "type": "mc",
+     "prompt": "Coquina can be described as…",
+     "points": 1,
+     "topic": "d",
+     "answerSource": "key",
+     "explanation": "Coquina is a limestone made of loosely cemented shell fragments.",
+     "choices": [
+      "A clastically formed limestone of shell fossils",
+      "An organically formed clastic rock made up of sediments of arkose",
+      "A hard sedimentary rock",
+      "Extremely dense and heavy"
+     ],
+     "answer": 0
+    },
+    {
+     "id": "q20",
+     "num": "20",
+     "type": "mc",
+     "prompt": "Sandstone is made mainly from what?",
+     "points": 1,
+     "topic": "d",
+     "answerSource": "key",
+     "explanation": "Most sandstone is made of quartz sand grains.",
+     "choices": [
+      "Quartz",
+      "Olivine",
+      "Spodumene",
+      "Scoria"
+     ],
+     "answer": 0
+    },
+    {
+     "id": "q21",
+     "num": "21",
+     "type": "mc",
+     "prompt": "Lignite coal is made from…",
+     "points": 1,
+     "topic": "d",
+     "answerSource": "key",
+     "explanation": "Peat (partially decayed plant matter) buried and compressed becomes lignite.",
+     "choices": [
+      "Decomposed animal fibers",
+      "Naturally compressed peat",
+      "Pure compressed carbonic gasses",
+      "A mixture of water and bone"
+     ],
+     "answer": 1
+    },
+    {
+     "id": "q22",
+     "num": "22",
+     "type": "free",
+     "prompt": "Explain why sandstone is not a foliated rock despite its differing layers of color.",
+     "points": 1,
+     "topic": "d",
+     "answerSource": "claude",
+     "confidence": "high",
+     "explanation": "Foliation is a metamorphic term; sedimentary layering is called bedding or stratification. (No key answer was given.)",
+     "rubric": [
+      {
+       "text": "Its layers are sedimentary bedding from deposition, not foliation, which is alignment of minerals by directed pressure in metamorphic rocks",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Sandstone's layers are bedding: sediment deposited in successive layers. Foliation is a metamorphic texture made when directed pressure aligns platy minerals, which sandstone has not undergone."
+    },
+    {
+     "id": "q23",
+     "num": "23",
+     "type": "short",
+     "prompt": "Identify the extrusive igneous rock below. Its mineral assemblage mainly contains quartz, sanidine and plagioclase.",
+     "points": 1,
+     "topic": "c",
+     "answerSource": "claude",
+     "confidence": "high",
+     "explanation": "Quartz plus sanidine and plagioclase make a felsic extrusive rock: rhyolite (this one shows flow banding). (No key answer was given.)",
+     "figures": [
+      {
+       "src": 1,
+       "page": 5,
+       "imgs": [
+        "p5i1"
+       ]
+      }
+     ],
+     "accept": [
+      "rhyolite",
+      "flow-banded rhyolite"
+     ]
+    },
+    {
+     "id": "q24",
+     "num": "24",
+     "type": "short",
+     "prompt": "Identify the chemical sedimentary rock below.",
+     "points": 1,
+     "topic": "d",
+     "answerSource": "claude",
+     "confidence": "medium",
+     "explanation": "The next question says this rock forms by dolomitization, so it is dolostone, a gray chemical sedimentary rock. (No key answer was given; limestone is possible from the photo alone.)",
+     "figures": [
+      {
+       "src": 1,
+       "page": 5,
+       "imgs": [
+        "p5i2"
+       ]
+      }
+     ],
+     "accept": [
+      "dolostone",
+      "dolomite rock",
+      "dolomite"
+     ]
+    },
+    {
+     "id": "q25",
+     "num": "25",
+     "type": "mc",
+     "prompt": "The rock above (question 24) can be formed via dolomitization from what rock?",
+     "points": 1,
+     "topic": "d",
+     "answerSource": "key",
+     "explanation": "Dolomitization replaces calcite in limestone with dolomite as Mg-rich water passes through.",
+     "figures": [
+      {
+       "src": 1,
+       "page": 5,
+       "imgs": [
+        "p5i2"
+       ]
+      }
+     ],
+     "choices": [
+      "Sandstone",
+      "Limestone",
+      "Breccia",
+      "Diorite"
+     ],
+     "answer": 1
+    },
+    {
+     "id": "q26",
+     "num": "26",
+     "type": "mc",
+     "prompt": "Why does obsidian not have cleavage?",
+     "points": 1,
+     "topic": "c",
+     "answerSource": "key",
+     "explanation": "Cleavage follows planes in a crystal structure; obsidian is glass, with no crystal structure.",
+     "choices": [
+      "Because it has a high silica percent composition",
+      "Because it has a high melting point",
+      "Because it is cooled over a long period of time",
+      "Because it lacks a crystalline structure"
+     ],
+     "answer": 3
+    },
+    {
+     "id": "q27",
+     "num": "27",
+     "type": "mc",
+     "prompt": "Which of the following minerals forms as a result of cooling of magma?",
+     "points": 1,
+     "topic": "c",
+     "answerSource": "key",
+     "explanation": "Olivine is the first mineral to crystallize from cooling mafic magma (Bowen's reaction series).",
+     "choices": [
+      "Barite",
+      "Talc",
+      "Olivine",
+      "Opal"
+     ],
+     "answer": 2
+    },
+    {
+     "id": "q28",
+     "num": "28",
+     "type": "mc",
+     "prompt": "Why has the type of banding shown come about?",
+     "points": 1,
+     "topic": "e",
+     "answerSource": "key",
+     "explanation": "The folded light and dark bands of this gneiss/migmatite formed as heat and pressure segregated light and dark minerals (metamorphic differentiation).",
+     "figures": [
+      {
+       "src": 1,
+       "page": 6,
+       "imgs": [
+        "p6i1"
+       ]
+      }
+     ],
+     "choices": [
+      "Metamorphic differentiation",
+      "Magnetic tensions",
+      "Sediment layer differences",
+      "Tight crystal structure"
+     ],
+     "answer": 0
+    },
+    {
+     "id": "q29",
+     "num": "29",
+     "type": "mc",
+     "prompt": "Which of the following minerals is prominent in the rock shown?",
+     "points": 1,
+     "topic": "d",
+     "answerSource": "key",
+     "explanation": "The cream-white rock is limestone, made mostly of calcite.",
+     "figures": [
+      {
+       "src": 1,
+       "page": 7,
+       "imgs": [
+        "p7i1"
+       ]
+      }
+     ],
+     "choices": [
+      "Calcite",
+      "Feldspar",
+      "Topaz",
+      "Fluorite"
+     ],
+     "answer": 0
+    },
+    {
+     "id": "q30",
+     "num": "30",
+     "type": "mc",
+     "prompt": "Which of the following ions is the mineral from #29 formed from? (The test said #28 but means the mineral in #29.)",
+     "points": 1,
+     "topic": "b",
+     "answerSource": "key",
+     "explanation": "Calcite is calcium carbonate, CaCO₃: Ca²⁺ and CO₃²⁻ ions.",
+     "choices": [
+      "Carbonate and calcium",
+      "Nitrate and silver",
+      "Silicate and iron"
+     ],
+     "answer": 0
+    },
+    {
+     "id": "q31",
+     "num": "31",
+     "type": "free",
+     "prompt": "Explain the difference between aragonite and calcite. Discuss at least three differences in your response.",
+     "points": 1,
+     "topic": "b",
+     "answerSource": "key",
+     "explanation": "Same chemistry, different crystal structures lead to different physical properties.",
+     "rubric": [
+      {
+       "text": "Any three correct differences, e.g., crystal system (aragonite orthorhombic vs. calcite trigonal), hardness (3.5-4 vs. 3), density (≈2.9-3.0 vs. 2.7 g/cm³), habit (acicular/pseudo-hexagonal vs. rhombohedral/dogtooth), stability (aragonite less stable, reverts to calcite)",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Both are CaCO₃ (polymorphs). Aragonite is orthorhombic, harder (3.5-4), denser (about 3.0 g/cm³), often acicular or pseudo-hexagonal, less stable (slowly reverts to calcite), and common in shells and caves. Calcite is trigonal, hardness 3, density 2.7 g/cm³, rhombohedral or dogtooth crystals, more stable, and the main mineral of limestone."
+    },
+    {
+     "id": "q32",
+     "num": "32",
+     "type": "mc",
+     "prompt": "What is the structure (habit) of the mineral shown?",
+     "points": 1,
+     "topic": "a",
+     "answerSource": "key",
+     "explanation": "Pyrite here forms a cluster of cubes.",
+     "figures": [
+      {
+       "src": 1,
+       "page": 7,
+       "imgs": [
+        "p7i2"
+       ]
+      }
+     ],
+     "choices": [
+      "Cubic",
+      "Bladed",
+      "Hopper",
+      "Rosette"
+     ],
+     "answer": 0
+    },
+    {
+     "id": "q33",
+     "num": "33",
+     "type": "mc",
+     "prompt": "Which mineral is prominent in both shale and limestone?",
+     "points": 1,
+     "topic": "d",
+     "answerSource": "key",
+     "explanation": "Calcite is the main mineral of limestone and is common in calcareous shales; of the choices it is the only one found in both. (Shale is mostly clay and quartz.)",
+     "choices": [
+      "Sulfur",
+      "Augite",
+      "Calcite",
+      "Epidote"
+     ],
+     "answer": 2
+    },
+    {
+     "id": "q34",
+     "num": "34",
+     "type": "mc",
+     "prompt": "What is the approximate Mohs hardness of the mineral shown? Its specific gravity is approximately 7.2-7.6.",
+     "points": 1,
+     "topic": "a",
+     "answerSource": "key",
+     "explanation": "SG 7.2-7.6 and a lead-gray metallic luster mean galena, hardness about 2.5.",
+     "figures": [
+      {
+       "src": 1,
+       "page": 8,
+       "imgs": [
+        "p8i1"
+       ]
+      }
+     ],
+     "choices": [
+      "7.5-8.0",
+      "9.5-10.0",
+      "4.5-5.0",
+      "2.5-3.0"
+     ],
+     "answer": 3
+    },
+    {
+     "id": "q35",
+     "num": "35",
+     "type": "mc",
+     "prompt": "What happens when the mineral shown is rubbed against the mineral shown in #32? The specific gravity of the mineral shown is around 3.9-4.2.",
+     "points": 1,
+     "topic": "a",
+     "answerSource": "key",
+     "explanation": "With SG ≈4 this dark mineral is sphalerite (hardness 3.5-4), softer than pyrite (6-6.5), so it gets scratched.",
+     "figures": [
+      {
+       "src": 1,
+       "page": 8,
+       "imgs": [
+        "p8i2"
+       ]
+      }
+     ],
+     "choices": [
+      "It will cause the mineral in #32 to scratch because its Mohs hardness is greater",
+      "It will cause the mineral in #32 to scratch because its Mohs hardness is lesser",
+      "It will scratch because its Mohs hardness is lesser than the mineral in #32",
+      "It will scratch because its Mohs hardness is greater than the mineral in #32"
+     ],
+     "answer": 2
+    },
+    {
+     "id": "q36",
+     "num": "36",
+     "type": "mc",
+     "prompt": "Which one of the following is not likely to have a high specific gravity?",
+     "points": 1,
+     "topic": "a",
+     "answerSource": "key",
+     "explanation": "Albite (SG ≈2.6) is a light silicate; barite (4.5), magnetite (5.2) and hematite (5.3) are heavy.",
+     "choices": [
+      "Barite",
+      "Albite",
+      "Magnetite",
+      "Hematite"
+     ],
+     "answer": 1
+    },
+    {
+     "id": "q37",
+     "num": "37",
+     "type": "mc",
+     "prompt": "What causes the mineral shown to display its color?",
+     "points": 1,
+     "topic": "a",
+     "answerSource": "key",
+     "explanation": "Opal's play of color comes from diffraction of light by tiny, orderly stacked silica spheres.",
+     "figures": [
+      {
+       "src": 1,
+       "page": 9,
+       "imgs": [
+        "p9i1"
+       ]
+      }
+     ],
+     "choices": [
+      "Water",
+      "Silica spheres",
+      "Porous structure",
+      "Set crystal structure"
+     ],
+     "answer": 1
+    },
+    {
+     "id": "q38",
+     "num": "38",
+     "type": "mc",
+     "prompt": "Identify the mineral shown.",
+     "points": 1,
+     "topic": "a",
+     "answerSource": "key",
+     "explanation": "Lead-gray, metallic, blocky cubic crystals are galena.",
+     "figures": [
+      {
+       "src": 1,
+       "page": 10,
+       "imgs": [
+        "p10i1"
+       ]
+      }
+     ],
+     "choices": [
+      "Pyrite",
+      "Beryl",
+      "Galena",
+      "Calcite"
+     ],
+     "answer": 2
+    },
+    {
+     "id": "q39",
+     "num": "39",
+     "type": "mc",
+     "prompt": "What is the common name of the mineral shown?",
+     "points": 1,
+     "topic": "a",
+     "answerSource": "key",
+     "explanation": "Dark, resinous-to-submetallic tetrahedral crystals are sphalerite.",
+     "figures": [
+      {
+       "src": 1,
+       "page": 10,
+       "imgs": [
+        "p10i2"
+       ]
+      }
+     ],
+     "choices": [
+      "Sphalerite",
+      "Topaz",
+      "Magnetite",
+      "Sulfur"
+     ],
+     "answer": 0
+    },
+    {
+     "id": "q40",
+     "num": "40",
+     "type": "mc",
+     "prompt": "What is the streak of the mineral shown, which has perfect basal cleavage?",
+     "points": 1,
+     "topic": "a",
+     "answerSource": "key",
+     "explanation": "A pale green, translucent mineral with perfect basal cleavage leaves a white to pale green streak.",
+     "figures": [
+      {
+       "src": 1,
+       "page": 11,
+       "imgs": [
+        "p11i1"
+       ]
+      }
+     ],
+     "choices": [
+      "White/pale green",
+      "Bright red/blood orange",
+      "Dark blue/pink",
+      "Dark green/blue",
+      "Lead gray"
+     ],
+     "answer": 0
+    },
+    {
+     "id": "q41",
+     "num": "41",
+     "type": "mc",
+     "prompt": "What is the Mohs hardness of the pure mineral shown?",
+     "points": 1,
+     "topic": "a",
+     "answerSource": "key",
+     "explanation": "The purple crystals are amethyst (quartz), hardness 7.",
+     "figures": [
+      {
+       "src": 1,
+       "page": 11,
+       "imgs": [
+        "p11i2"
+       ]
+      }
+     ],
+     "choices": [
+      "3.5-4",
+      "7",
+      "5",
+      "1.5-2"
+     ],
+     "answer": 1
+    },
+    {
+     "id": "q42",
+     "num": "42",
+     "type": "mc",
+     "prompt": "Which of the following is most likely not used for construction and manufacturing?",
+     "points": 1,
+     "topic": "f",
+     "answerSource": "key",
+     "explanation": "Slate (roofing, tiles), limestone (cement, building stone) and basalt (aggregate) are widely used; rhyolite is rarely used.",
+     "choices": [
+      "Rhyolite",
+      "Slate",
+      "Limestone",
+      "Basalt"
+     ],
+     "answer": 0
+    },
+    {
+     "id": "q43",
+     "num": "43",
+     "type": "mc",
+     "prompt": "A student spills 0.5 M hydrochloric acid on an unknown mineral specimen, which is in crystal form and not powdered. The specimen effervesces very quickly. What is the specimen most likely to be?",
+     "points": 1,
+     "topic": "a",
+     "answerSource": "key",
+     "explanation": "Calcite fizzes vigorously in cold dilute HCl; dolomite fizzes only weakly unless powdered.",
+     "choices": [
+      "Quartz",
+      "Fluorite",
+      "Calcite",
+      "Dolomite"
+     ],
+     "answer": 2
+    },
+    {
+     "id": "q44",
+     "num": "44",
+     "type": "mc",
+     "prompt": "The mineral shown has a hardness of 6 on the Mohs scale. Which is it most likely to be?",
+     "points": 1,
+     "topic": "a",
+     "answerSource": "key",
+     "explanation": "Royal blue with white veins and hardness 5.5-6 is sodalite.",
+     "figures": [
+      {
+       "src": 1,
+       "page": 12,
+       "imgs": [
+        "p12i1"
+       ]
+      }
+     ],
+     "choices": [
+      "Sodalite",
+      "Augite",
+      "Azurite",
+      "Corundum"
+     ],
+     "answer": 0
+    },
+    {
+     "id": "q45",
+     "num": "45",
+     "type": "mc",
+     "prompt": "The aluminum-oxide mineral shown has a hexagonal prismatic habit and comes in many different colors. What is its hardness on the Mohs scale most close to?",
+     "points": 1,
+     "topic": "a",
+     "answerSource": "key",
+     "explanation": "Aluminum oxide is corundum, hardness 9.",
+     "figures": [
+      {
+       "src": 1,
+       "page": 13,
+       "imgs": [
+        "p13i1"
+       ]
+      }
+     ],
+     "choices": [
+      "1",
+      "3",
+      "7",
+      "9"
+     ],
+     "answer": 3
+    },
+    {
+     "id": "q46",
+     "num": "46",
+     "type": "short",
+     "prompt": "A polymorph mineral with a hardness of 3.5-4 on the Mohs scale is composed of calcium carbonate. What is it most likely to be?",
+     "points": 1,
+     "topic": "b",
+     "answerSource": "key",
+     "explanation": "Aragonite (CaCO₃, hardness 3.5-4) is the harder polymorph of calcite (hardness 3).",
+     "accept": [
+      "aragonite"
+     ]
+    },
+    {
+     "id": "q47",
+     "num": "47",
+     "type": "free",
+     "prompt": "Explain the rock cycle, including the three types of rocks, how they connect to each other and form, and at least the terms uplift, erosion, deposition and pressure.",
+     "points": 1,
+     "topic": "f",
+     "answerSource": "claude",
+     "confidence": "high",
+     "explanation": "The rock cycle shows that rocks are continually recycled by internal (heat, pressure, melting) and surface (weathering, erosion, deposition) processes. (No key answer was given.)",
+     "rubric": [
+      {
+       "text": "Correctly describes all three rock types forming and connecting: igneous from cooling magma; sedimentary from weathering/erosion, deposition and compaction/cementation; metamorphic from heat and pressure; melting back to magma; uses uplift, erosion, deposition and pressure correctly",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Magma cools and crystallizes into igneous rock. Uplift exposes rocks at the surface, where weathering and erosion break them into sediment; the sediment is transported and deposited, then buried, compacted and cemented into sedimentary rock. Heat and pressure from burial or tectonics change any rock into metamorphic rock, and enough heat melts rock back into magma. Any rock type can become any other along these paths."
+    },
+    {
+     "id": "q48",
+     "num": "48",
+     "type": "short",
+     "prompt": "The mineral habit shown can be described as:",
+     "points": 1,
+     "topic": "a",
+     "answerSource": "key",
+     "explanation": "Long needle-like crystals spraying out from a point (here stibnite) are acicular and radiating.",
+     "figures": [
+      {
+       "src": 1,
+       "page": 14,
+       "imgs": [
+        "p14i1"
+       ]
+      }
+     ],
+     "accept": [
+      "acicular",
+      "radiating",
+      "radiating acicular",
+      "needle-like"
+     ]
+    },
+    {
+     "id": "q49",
+     "num": "49",
+     "type": "free",
+     "prompt": "The mineral shown is a borate. Explain one of its uses and describe at least two properties.",
+     "points": 1,
+     "topic": "a",
+     "answerSource": "key",
+     "explanation": "The key accepts many uses and properties. (Its hardness of 4-4.5 is likely a mistake; ulexite is about 2.5.)",
+     "figures": [
+      {
+       "src": 1,
+       "page": 14,
+       "imgs": [
+        "p14i2"
+       ]
+      }
+     ],
+     "rubric": [
+      {
+       "text": "A use (e.g., transmitting images like fiber optics, a source of boron for fertilizer, detergents, glass) and two properties (e.g., boron-oxygen composition, hardness about 2.5, silky fibrous habit, water soluble)",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "This is ulexite (\"TV rock\"), a borate. Use: its fibers transmit images like optical fibers (also a source of boron for fertilizer, detergents and glass). Properties: soft (Mohs about 2.5), silky, fibrous white crystals, slightly water soluble, made of boron and oxygen with sodium and calcium."
+    },
+    {
+     "id": "q50",
+     "num": "50",
+     "type": "short",
+     "prompt": "The mineral shown is copper iron sulfide with a hardness of 3.5 to 4 on the Mohs scale. What is this mineral?",
+     "points": 1,
+     "topic": "a",
+     "answerSource": "key",
+     "explanation": "Brassy yellow copper iron sulfide (CuFeS₂) is chalcopyrite.",
+     "figures": [
+      {
+       "src": 1,
+       "page": 15,
+       "imgs": [
+        "p15i1"
+       ]
+      }
+     ],
+     "accept": [
+      "chalcopyrite"
+     ]
+    }
+   ]
+  }
+ ]
+}

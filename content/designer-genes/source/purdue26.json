@@ -1,0 +1,1180 @@
+{
+ "id": "purdue26",
+ "title": "Purdue Invitational 2026",
+ "tournament": "Purdue Invitational",
+ "year": 2026,
+ "division": "C",
+ "timeLimit": 50,
+ "officialKey": true,
+ "notes": "Answers come from the official key. The exam says the multiple choice is worth 54 points (27 × 2) and the free response 63, so the total is 117 (the key's cover says 115). Three key answers were fixed: 8 (the tree has 17 branching points, not 19), 10 (pink flowers, not speckled, is incomplete dominance) and 19 (none of the printed choices is right, so it is asked here as a free response). Question 27 uses the key's choices, because the printed exam had a typo (46/100 for 48/100). Tiebreakers: free-response score, then 18, 4 and FR 6.",
+ "skipped": [],
+ "sections": [
+  {
+   "title": "Section 1: Multiple Choice",
+   "questions": [
+    {
+     "id": "q1",
+     "num": "1",
+     "type": "mc",
+     "points": 2,
+     "topic": "a",
+     "answerSource": "key",
+     "prompt": "If eye color is a Mendelian trait, what is the probability that a child of someone with brown eyes (genotype Bb) and someone with green eyes will have green eyes?",
+     "explanation": "Green is recessive, so the green-eyed parent is bb. Bb × bb gives bb half the time: 2/4.",
+     "choices": [
+      "1/4",
+      "2/4",
+      "3/4",
+      "4/4"
+     ],
+     "answer": 1
+    },
+    {
+     "id": "q2",
+     "num": "2",
+     "type": "mc",
+     "points": 2,
+     "topic": "b",
+     "answerSource": "key",
+     "prompt": "What is the end result of meiosis?",
+     "explanation": "Two divisions with one round of DNA replication give four haploid cells.",
+     "choices": [
+      "2 haploid cells",
+      "4 haploid cells",
+      "2 diploid cells",
+      "4 diploid cells"
+     ],
+     "answer": 1
+    },
+    {
+     "id": "q3",
+     "num": "3",
+     "type": "mc",
+     "points": 2,
+     "topic": "c",
+     "answerSource": "key",
+     "prompt": "Assume Hardy-Weinberg is met. In a population of 200 humans, brown eyes are dominant and blue eyes are recessive. If 140 people are homozygous for brown eyes, approximately how many people have blue eyes?",
+     "explanation": "p² = 140/200 = 0.70, so p ≈ 0.837 and q ≈ 0.163. Blue-eyed = q² ≈ 0.027 × 200 ≈ 5 people.",
+     "choices": [
+      "5 people",
+      "10 people",
+      "30 people",
+      "60 people"
+     ],
+     "answer": 0
+    },
+    {
+     "id": "q4",
+     "num": "4",
+     "type": "mc",
+     "points": 2,
+     "topic": "f",
+     "answerSource": "key",
+     "prompt": "Sarah wants to visualize the DNA fragments she separated using gel electrophoresis under UV light. Which stain should she choose? (Tiebreaker 3)",
+     "explanation": "Ethidium bromide intercalates into DNA and fluoresces orange under UV light.",
+     "choices": [
+      "Methylene Blue",
+      "Ethidium bromide",
+      "Gram's Iodine",
+      "Trypan Blue"
+     ],
+     "answer": 1
+    },
+    {
+     "id": "q5",
+     "num": "5",
+     "type": "mc",
+     "points": 2,
+     "topic": "b",
+     "answerSource": "key",
+     "prompt": "What is the end result of mitosis?",
+     "explanation": "Mitosis gives two genetically identical cells with the same (diploid) chromosome number as the parent.",
+     "choices": [
+      "2 haploid cells",
+      "4 haploid cells",
+      "2 diploid cells",
+      "4 diploid cells"
+     ],
+     "answer": 2
+    },
+    {
+     "id": "q6",
+     "num": "6",
+     "type": "mc",
+     "points": 2,
+     "topic": "c",
+     "answerSource": "key",
+     "prompt": "Use the phylogenetic tree (salamanders; numbered nodes 1-4). What is the closest common ancestor between mabeei and laterale?",
+     "figures": [
+      {
+       "page": 3,
+       "imgs": [
+        "p3i1"
+       ]
+      }
+     ],
+     "explanation": "Mabeei is in the upper clade and laterale in the lower clade; the two clades first join at node 4.",
+     "choices": [
+      "1",
+      "2",
+      "3",
+      "4"
+     ],
+     "answer": 3
+    },
+    {
+     "id": "q7",
+     "num": "7",
+     "type": "mc",
+     "points": 2,
+     "topic": "c",
+     "answerSource": "key",
+     "prompt": "Use the phylogenetic tree. Which organisms are most related to gracile?",
+     "figures": [
+      {
+       "page": 3,
+       "imgs": [
+        "p3i1"
+       ]
+      }
+     ],
+     "explanation": "Gracile shares node 3 with maculatum, and that pair is sister to talpoideum.",
+     "choices": [
+      "Maculatum and talpoideum",
+      "Jeffersonianum and tigrinum",
+      "Macrodactylum and maculatum",
+      "Talpoideum and macrodactylum"
+     ],
+     "answer": 0
+    },
+    {
+     "id": "q8",
+     "num": "8",
+     "type": "mc",
+     "points": 2,
+     "topic": "c",
+     "answerSource": "corrected",
+     "prompt": "Use the phylogenetic tree. How many speciation events occurred in the phylogenetic tree?",
+     "figures": [
+      {
+       "page": 3,
+       "imgs": [
+        "p3i1"
+       ]
+      }
+     ],
+     "explanation": "Each branching point (internal node) is a speciation event. The tree has 19 tips but only 17 branching points, because the root is a three-way split. The official key gave 19, which is the number of tips. If you count the three-way root as two events, you get 18, never 19.",
+     "choices": [
+      "17",
+      "18",
+      "19",
+      "20"
+     ],
+     "answer": 0
+    },
+    {
+     "id": "q9",
+     "num": "9",
+     "type": "mc",
+     "points": 2,
+     "topic": "b",
+     "answerSource": "key",
+     "prompt": "What is the difference between mitosis and meiosis?",
+     "explanation": "Meiosis makes gametes in germline cells; mitosis divides somatic cells. Both have metaphase.",
+     "choices": [
+      "Meiosis occurs in somatic cells and mitosis occurs in germline cells",
+      "Meiosis occurs in germline cells and mitosis occurs in somatic cells",
+      "Mitosis contains metaphase while meiosis doesn't",
+      "Meiosis contains metaphase while mitosis doesn't"
+     ],
+     "answer": 1
+    },
+    {
+     "id": "q10",
+     "num": "10",
+     "type": "mc",
+     "points": 2,
+     "topic": "a",
+     "answerSource": "corrected",
+     "prompt": "Which of these is an example of incomplete dominance?",
+     "explanation": "Incomplete dominance gives a blended intermediate (pink). Red-and-white speckles show both alleles separately, which is codominance; the official key chose the speckled flower, which contradicts its own answer to question 17.",
+     "choices": [
+      "A white flower (rr) crossing with a red flower (RR) to make a red flower",
+      "A white flower (rr) crossing with a red flower (RR) to make a red and white speckled flower",
+      "A white flower (rr) crossing with a red flower (RR) to make a white flower",
+      "A white flower (rr) crossing with a red flower (RR) to make a pink flower"
+     ],
+     "answer": 3
+    },
+    {
+     "id": "q11",
+     "num": "11",
+     "type": "mc",
+     "points": 2,
+     "topic": "a",
+     "answerSource": "key",
+     "prompt": "Why are men impacted by X-linked traits more often?",
+     "explanation": "Males are hemizygous for X-linked genes, so a single recessive allele is expressed; females need two.",
+     "choices": [
+      "Men have fewer chromosomes than women",
+      "Men have one X chromosome and one Y chromosome, so they only need one copy of the gene with the trait for the trait to be present, rather than women who need two copies of the gene",
+      "Men have two X chromosomes, and since all X-linked traits are dominant, they are more likely to inherit the trait",
+      "Men need two copies of a gene with an X-linked trait for it to be expressed, while women need three"
+     ],
+     "answer": 1
+    },
+    {
+     "id": "q12",
+     "num": "12",
+     "type": "mc",
+     "points": 2,
+     "topic": "c",
+     "answerSource": "key",
+     "prompt": "The Hardy-Weinberg equation describes:",
+     "explanation": "p² + 2pq + q² = 1 gives expected genotype frequencies when no evolutionary forces act.",
+     "choices": [
+      "Mutation rates in a population",
+      "Genotype frequencies under no evolutionary forces",
+      "Gene flow between two populations",
+      "Differences in fitness"
+     ],
+     "answer": 1
+    },
+    {
+     "id": "q13",
+     "num": "13",
+     "type": "mc",
+     "points": 2,
+     "topic": "b",
+     "answerSource": "key",
+     "prompt": "What are homologous chromosomes?",
+     "explanation": "Homologs carry the same genes in the same order (one from each parent) but can carry different alleles.",
+     "choices": [
+      "Matching pairs of chromosomes that are similar but have differences in DNA",
+      "Matching pairs of chromosomes with identical DNA",
+      "Chromosomes 1 and 2 on a karyotype",
+      "Another word for allosomal chromosomes"
+     ],
+     "answer": 0
+    },
+    {
+     "id": "q14",
+     "num": "14",
+     "type": "mc",
+     "points": 2,
+     "topic": "a",
+     "answerSource": "key",
+     "prompt": "Brown eyes are dominant to green eyes and brown hair is dominant to red hair. What is the probability that a person who is heterozygous for brown eyes and has red hair and a person with green eyes who is heterozygous for brown hair will have a child with green eyes and red hair?",
+     "explanation": "Eyes: Bb × bb gives green 1/2. Hair: hh × Hh gives red 1/2. Both: 1/2 × 1/2 = 1/4 = 4/16.",
+     "choices": [
+      "1/16",
+      "4/16",
+      "8/16",
+      "12/16"
+     ],
+     "answer": 1
+    },
+    {
+     "id": "q15",
+     "num": "15",
+     "type": "mc",
+     "points": 2,
+     "topic": "a",
+     "answerSource": "key",
+     "prompt": "What type of inheritance is shown by the pedigree?",
+     "figures": [
+      {
+       "page": 5,
+       "imgs": [
+        "p5i1"
+       ]
+      }
+     ],
+     "explanation": "Unaffected 3 and 4 have affected son 9, so it can't be dominant. Autosomal recessive fits, and so does X-linked recessive: affected mother 1 has only affected sons, and carrier daughter 4 has an affected son. So two modes fit.",
+     "choices": [
+      "Autosomal recessive",
+      "Autosomal dominant",
+      "X-linked recessive",
+      "Two of the above"
+     ],
+     "answer": 3
+    },
+    {
+     "id": "q16",
+     "num": "16",
+     "type": "mc",
+     "points": 2,
+     "topic": "a",
+     "answerSource": "key",
+     "prompt": "Using the pedigree, what is the genotype of individual 4?",
+     "figures": [
+      {
+       "page": 5,
+       "imgs": [
+        "p5i1"
+       ]
+      }
+     ],
+     "explanation": "Individual 4 is unaffected but has an affected mother and an affected son, so she must be a carrier (Aa). (The printed test listed 'Aa' twice; the third choice is shown here as aa.)",
+     "choices": [
+      "AA",
+      "Aa",
+      "aa"
+     ],
+     "answer": 1
+    },
+    {
+     "id": "q17",
+     "num": "17",
+     "type": "mc",
+     "points": 2,
+     "topic": "a",
+     "answerSource": "key",
+     "prompt": "Flowers exhibit incomplete dominance, where red is homozygous dominant and white is homozygous recessive. What will the phenotype of an Rr genotype be?",
+     "explanation": "With incomplete dominance the heterozygote is intermediate: pink.",
+     "choices": [
+      "Red flowers",
+      "White flowers",
+      "Red and white speckled flowers",
+      "Pink flowers"
+     ],
+     "answer": 3
+    },
+    {
+     "id": "q18",
+     "num": "18",
+     "type": "mc",
+     "points": 2,
+     "topic": "c",
+     "answerSource": "key",
+     "prompt": "In a population, the frequency of allele a is 0.3. Assuming Hardy-Weinberg equilibrium, what is the expected frequency of heterozygotes? (Tiebreaker 2)",
+     "explanation": "p = 0.7, q = 0.3, so 2pq = 0.42.",
+     "choices": [
+      "0.21",
+      "0.30",
+      "0.42",
+      "0.493"
+     ],
+     "answer": 2
+    },
+    {
+     "id": "q19",
+     "num": "19",
+     "type": "free",
+     "points": 2,
+     "topic": "a",
+     "answerSource": "corrected",
+     "prompt": "Using the pedigree (assume autosomal recessive inheritance): if individual 12 has a child with a person who is heterozygous for this trait, what is the probability that their child does NOT have the trait? Give the answer for both possible genotypes of individual 12.\n(The printed choices were: a. 0/4 if 12 is Aa, 2/4 if AA; b. 1/4 if Aa, 0/4 if AA; c. 3/4 if Aa, 1/4 if AA; d. 2/4 if Aa, 4/4 if AA. None of them is fully correct.)",
+     "figures": [
+      {
+       "page": 5,
+       "imgs": [
+        "p5i1"
+       ]
+      }
+     ],
+     "explanation": "Aa × Aa gives 1/4 aa (affected), so 3/4 are unaffected; AA × Aa never gives aa. The official key chose d (2/4 if Aa, 4/4 if AA), but 2/4 is wrong for Aa × Aa; none of the printed choices is fully correct, so it is asked here as a free response.",
+     "rubric": [
+      {
+       "text": "If 12 is Aa: Aa × Aa gives an unaffected child 3/4 of the time",
+       "pts": 1
+      },
+      {
+       "text": "If 12 is AA: AA × Aa gives an unaffected child 4/4 (100%) of the time",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "3/4 if individual 12 is Aa; 4/4 if individual 12 is AA."
+    },
+    {
+     "id": "q20",
+     "num": "20",
+     "type": "mc",
+     "points": 2,
+     "topic": "a",
+     "answerSource": "key",
+     "prompt": "On a pedigree, what does it mean if the shape is shaded in?",
+     "explanation": "Shaded symbols mark affected individuals; carriers are sometimes half-shaded or dotted.",
+     "choices": [
+      "The individual has the trait",
+      "The individual doesn't have the trait",
+      "The individual is a carrier for the trait",
+      "The individual is male"
+     ],
+     "answer": 0
+    },
+    {
+     "id": "q21",
+     "num": "21",
+     "type": "mc",
+     "points": 2,
+     "topic": "a",
+     "answerSource": "key",
+     "prompt": "What did Gregor Mendel use to conduct his experiments on inheritance?",
+     "explanation": "Mendel crossed garden pea plants (Pisum sativum).",
+     "choices": [
+      "Bees",
+      "Pea plants",
+      "Wild flowers",
+      "Rabbits"
+     ],
+     "answer": 1
+    },
+    {
+     "id": "q22",
+     "num": "22",
+     "type": "mc",
+     "points": 2,
+     "topic": "e",
+     "answerSource": "key",
+     "prompt": "Which of the following statements about euchromatin is incorrect?",
+     "explanation": "Acetylation neutralizes histone charge and opens chromatin. Methylation is usually linked to heterochromatin (e.g. H3K9me, H3K27me), though some marks like H3K4me are activating, so d is the intended 'incorrect' statement.",
+     "choices": [
+      "Euchromatin is less densely packed",
+      "Euchromatin allows DNA to actively be transcribed",
+      "DNA can be converted to euchromatin through histone acetylation",
+      "DNA can be converted to euchromatin through histone methylation"
+     ],
+     "answer": 3
+    },
+    {
+     "id": "q23",
+     "num": "23",
+     "type": "mc",
+     "points": 2,
+     "topic": "b",
+     "answerSource": "key",
+     "prompt": "Use the karyotype. In which set of chromosomes is the abnormality present?",
+     "figures": [
+      {
+       "page": 6,
+       "imgs": [
+        "p6i1"
+       ]
+      }
+     ],
+     "explanation": "There are three copies of chromosome 21.",
+     "choices": [
+      "Chromosome 5",
+      "Chromosome 11",
+      "Chromosome 20",
+      "Chromosome 21"
+     ],
+     "answer": 3
+    },
+    {
+     "id": "q24",
+     "num": "24",
+     "type": "mc",
+     "points": 2,
+     "topic": "b",
+     "answerSource": "key",
+     "prompt": "Use the karyotype. What is the cause of this abnormality?",
+     "figures": [
+      {
+       "page": 6,
+       "imgs": [
+        "p6i1"
+       ]
+      }
+     ],
+     "explanation": "An extra whole chromosome (trisomy) usually comes from nondisjunction during meiosis.",
+     "choices": [
+      "Frameshift mutation",
+      "Nondisjunction",
+      "Deletion",
+      "Translocation"
+     ],
+     "answer": 1
+    },
+    {
+     "id": "q25",
+     "num": "25",
+     "type": "mc",
+     "points": 2,
+     "topic": "b",
+     "answerSource": "key",
+     "prompt": "Use the karyotype. What disorder is commonly associated with this abnormality?",
+     "figures": [
+      {
+       "page": 6,
+       "imgs": [
+        "p6i1"
+       ]
+      }
+     ],
+     "explanation": "Trisomy 21 causes Down syndrome.",
+     "choices": [
+      "Klinefelter syndrome",
+      "Turner syndrome",
+      "Triple X syndrome",
+      "Down syndrome"
+     ],
+     "answer": 3
+    },
+    {
+     "id": "q26",
+     "num": "26",
+     "type": "mc",
+     "points": 2,
+     "topic": "c",
+     "answerSource": "key",
+     "prompt": "Which of the following correctly describes the founder effect?",
+     "explanation": "A small founding group carries only a sample of the source population's alleles, so it has less diversity.",
+     "choices": [
+      "A group isolated from a larger population that has more genetic diversity than the original population",
+      "A group isolated from a larger population that has less genetic diversity than the original population",
+      "A group being added to an existing population, where the new population has more genetic diversity",
+      "A group being added to an existing population, where the new population has less genetic diversity"
+     ],
+     "answer": 1
+    },
+    {
+     "id": "q27",
+     "num": "27",
+     "type": "mc",
+     "points": 2,
+     "topic": "c",
+     "answerSource": "key",
+     "prompt": "In a population of chinchillas, brown fur is dominant and white fur is recessive. If 36 out of 100 chinchillas have white fur, what is the frequency of heterozygotes if Hardy-Weinberg is met?",
+     "explanation": "q² = 0.36, so q = 0.6, p = 0.4, and 2pq = 0.48 = 48/100. (The printed exam showed 46/100 as choice c; the key's 48/100 is correct.)",
+     "choices": [
+      "16/100",
+      "28/100",
+      "48/100",
+      "52/100"
+     ],
+     "answer": 2
+    }
+   ]
+  },
+  {
+   "title": "Section 2: Free Response",
+   "questions": [
+    {
+     "id": "fr1",
+     "num": "1",
+     "type": "free",
+     "points": 5,
+     "topic": "c",
+     "answerSource": "key",
+     "prompt": "What are the 5 conditions for Hardy-Weinberg equilibrium?",
+     "explanation": "Each condition removes one evolutionary force that could change allele frequencies.",
+     "rubric": [
+      {
+       "text": "No mutation",
+       "pts": 1
+      },
+      {
+       "text": "Random mating",
+       "pts": 1
+      },
+      {
+       "text": "No natural selection",
+       "pts": 1
+      },
+      {
+       "text": "No genetic drift / large population size",
+       "pts": 1
+      },
+      {
+       "text": "No gene flow / migration",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "No mutation, random mating, no natural selection, a very large population (no drift), and no gene flow (migration)."
+    },
+    {
+     "id": "q2a",
+     "num": "2a",
+     "type": "free",
+     "points": 2,
+     "topic": "a",
+     "answerSource": "key",
+     "prompt": "Labrador coat colors can be influenced by epistatic genes. What are epistatic genes?",
+     "explanation": "Epistasis is an interaction between two different genes, where one hides the other's effect.",
+     "rubric": [
+      {
+       "text": "They inhibit / suppress / mask expression",
+       "pts": 1
+      },
+      {
+       "text": "...of a different gene (another locus)",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "An epistatic gene masks or suppresses the expression of a different gene. In Labradors, ee dogs are yellow whatever their B genotype."
+    },
+    {
+     "id": "q2b",
+     "num": "2b",
+     "type": "free",
+     "points": 6,
+     "topic": "a",
+     "answerSource": "key",
+     "context": "In Labradors, B (black) is dominant to b (brown), and gene E is epistatic: ee dogs are yellow regardless of B. A black lab with genotype BbEe is bred with a brown lab with genotype bbEe.",
+     "prompt": "What is the probability that they will produce a yellow puppy? Show the entire dihybrid cross.",
+     "explanation": "Only the E gene matters for yellow; Ee × Ee gives ee one quarter of the time.",
+     "rubric": [
+      {
+       "text": "Correct gametes: BE, Be, bE, be from BbEe and bE, be from bbEe",
+       "pts": 1
+      },
+      {
+       "text": "Correct Punnett square (BbEE, BbEe, bbEE, bbEe, Bbee, bbee ...)",
+       "pts": 3
+      },
+      {
+       "text": "Answer: 4/16 = 1/4",
+       "pts": 2
+      }
+     ],
+     "modelAnswer": "Gametes: BbEe gives BE, Be, bE, be; bbEe gives bE, be. Yellow requires ee: Ee × Ee gives ee 1/4, so P(yellow) = 4/16 = 1/4."
+    },
+    {
+     "id": "q2c",
+     "num": "2c",
+     "type": "short",
+     "points": 2,
+     "topic": "a",
+     "answerSource": "key",
+     "context": "In Labradors, B (black) is dominant to b (brown), and gene E is epistatic: ee dogs are yellow regardless of B. A black lab with genotype BbEe is bred with a brown lab with genotype bbEe.",
+     "prompt": "What is the probability that they produce a brown lab?",
+     "explanation": "Brown is bbE_: P(bb) = 1/2 (Bb × bb) and P(E_) = 3/4, so 1/2 × 3/4 = 3/8.",
+     "accept": [
+      "3/8",
+      "6/16",
+      "0.375",
+      "37.5%"
+     ]
+    },
+    {
+     "id": "q3_1",
+     "num": "3.1",
+     "type": "mc",
+     "points": 0.5,
+     "topic": "e",
+     "answerSource": "key",
+     "context": "Match the following terms relating to transcription to their correct definitions or functions.",
+     "prompt": "Promoter",
+     "explanation": "The promoter is the DNA sequence where RNA polymerase binds to start transcription.",
+     "choices": [
+      "The sequence of DNA that is identical to pre-mRNA for a gene, differing only in that thymine changes to uracil",
+      "A sequence of adenine bases that helps to protect mRNA from damage",
+      "A specific sequence of DNA that indicates where RNA polymerase should attach to begin transcription of a specific gene",
+      "The sequence of DNA that is used to code for pre-mRNA",
+      "The coding regions of mRNA that remain after pre-mRNA matures",
+      "An enzyme that splits DNA and codes for pre-mRNA on one strand",
+      "Non-coding regions that need to be spliced out of mRNA before translation can occur",
+      "A modified guanine that protects the mRNA from degradation and lets ribosomes find and attach to the mRNA to begin translation"
+     ],
+     "answer": 2
+    },
+    {
+     "id": "q3_2",
+     "num": "3.2",
+     "type": "mc",
+     "points": 0.5,
+     "topic": "e",
+     "answerSource": "key",
+     "context": "Match the following terms relating to transcription to their correct definitions or functions.",
+     "prompt": "5' Cap",
+     "explanation": "The 5' cap is a 7-methylguanosine that protects mRNA and helps ribosomes bind.",
+     "choices": [
+      "The sequence of DNA that is identical to pre-mRNA for a gene, differing only in that thymine changes to uracil",
+      "A sequence of adenine bases that helps to protect mRNA from damage",
+      "A specific sequence of DNA that indicates where RNA polymerase should attach to begin transcription of a specific gene",
+      "The sequence of DNA that is used to code for pre-mRNA",
+      "The coding regions of mRNA that remain after pre-mRNA matures",
+      "An enzyme that splits DNA and codes for pre-mRNA on one strand",
+      "Non-coding regions that need to be spliced out of mRNA before translation can occur",
+      "A modified guanine that protects the mRNA from degradation and lets ribosomes find and attach to the mRNA to begin translation"
+     ],
+     "answer": 7
+    },
+    {
+     "id": "q3_3",
+     "num": "3.3",
+     "type": "mc",
+     "points": 0.5,
+     "topic": "e",
+     "answerSource": "key",
+     "context": "Match the following terms relating to transcription to their correct definitions or functions.",
+     "prompt": "RNA polymerase",
+     "explanation": "RNA polymerase unwinds DNA and synthesizes RNA from the template strand.",
+     "choices": [
+      "The sequence of DNA that is identical to pre-mRNA for a gene, differing only in that thymine changes to uracil",
+      "A sequence of adenine bases that helps to protect mRNA from damage",
+      "A specific sequence of DNA that indicates where RNA polymerase should attach to begin transcription of a specific gene",
+      "The sequence of DNA that is used to code for pre-mRNA",
+      "The coding regions of mRNA that remain after pre-mRNA matures",
+      "An enzyme that splits DNA and codes for pre-mRNA on one strand",
+      "Non-coding regions that need to be spliced out of mRNA before translation can occur",
+      "A modified guanine that protects the mRNA from degradation and lets ribosomes find and attach to the mRNA to begin translation"
+     ],
+     "answer": 5
+    },
+    {
+     "id": "q3_4",
+     "num": "3.4",
+     "type": "mc",
+     "points": 0.5,
+     "topic": "e",
+     "answerSource": "key",
+     "context": "Match the following terms relating to transcription to their correct definitions or functions.",
+     "prompt": "Poly-A tail",
+     "explanation": "The poly-A tail is a string of adenines that protects mRNA from degradation.",
+     "choices": [
+      "The sequence of DNA that is identical to pre-mRNA for a gene, differing only in that thymine changes to uracil",
+      "A sequence of adenine bases that helps to protect mRNA from damage",
+      "A specific sequence of DNA that indicates where RNA polymerase should attach to begin transcription of a specific gene",
+      "The sequence of DNA that is used to code for pre-mRNA",
+      "The coding regions of mRNA that remain after pre-mRNA matures",
+      "An enzyme that splits DNA and codes for pre-mRNA on one strand",
+      "Non-coding regions that need to be spliced out of mRNA before translation can occur",
+      "A modified guanine that protects the mRNA from degradation and lets ribosomes find and attach to the mRNA to begin translation"
+     ],
+     "answer": 1
+    },
+    {
+     "id": "q3_5",
+     "num": "3.5",
+     "type": "mc",
+     "points": 0.5,
+     "topic": "e",
+     "answerSource": "key",
+     "context": "Match the following terms relating to transcription to their correct definitions or functions.",
+     "prompt": "Introns",
+     "explanation": "Introns are non-coding sequences spliced out of pre-mRNA.",
+     "choices": [
+      "The sequence of DNA that is identical to pre-mRNA for a gene, differing only in that thymine changes to uracil",
+      "A sequence of adenine bases that helps to protect mRNA from damage",
+      "A specific sequence of DNA that indicates where RNA polymerase should attach to begin transcription of a specific gene",
+      "The sequence of DNA that is used to code for pre-mRNA",
+      "The coding regions of mRNA that remain after pre-mRNA matures",
+      "An enzyme that splits DNA and codes for pre-mRNA on one strand",
+      "Non-coding regions that need to be spliced out of mRNA before translation can occur",
+      "A modified guanine that protects the mRNA from degradation and lets ribosomes find and attach to the mRNA to begin translation"
+     ],
+     "answer": 6
+    },
+    {
+     "id": "q3_6",
+     "num": "3.6",
+     "type": "mc",
+     "points": 0.5,
+     "topic": "e",
+     "answerSource": "key",
+     "context": "Match the following terms relating to transcription to their correct definitions or functions.",
+     "prompt": "Exons",
+     "explanation": "Exons are the sequences that remain in mature mRNA.",
+     "choices": [
+      "The sequence of DNA that is identical to pre-mRNA for a gene, differing only in that thymine changes to uracil",
+      "A sequence of adenine bases that helps to protect mRNA from damage",
+      "A specific sequence of DNA that indicates where RNA polymerase should attach to begin transcription of a specific gene",
+      "The sequence of DNA that is used to code for pre-mRNA",
+      "The coding regions of mRNA that remain after pre-mRNA matures",
+      "An enzyme that splits DNA and codes for pre-mRNA on one strand",
+      "Non-coding regions that need to be spliced out of mRNA before translation can occur",
+      "A modified guanine that protects the mRNA from degradation and lets ribosomes find and attach to the mRNA to begin translation"
+     ],
+     "answer": 4
+    },
+    {
+     "id": "q3_7",
+     "num": "3.7",
+     "type": "mc",
+     "points": 0.5,
+     "topic": "e",
+     "answerSource": "key",
+     "context": "Match the following terms relating to transcription to their correct definitions or functions.",
+     "prompt": "Template strand",
+     "explanation": "The template (antisense) strand is read by RNA polymerase to make pre-mRNA.",
+     "choices": [
+      "The sequence of DNA that is identical to pre-mRNA for a gene, differing only in that thymine changes to uracil",
+      "A sequence of adenine bases that helps to protect mRNA from damage",
+      "A specific sequence of DNA that indicates where RNA polymerase should attach to begin transcription of a specific gene",
+      "The sequence of DNA that is used to code for pre-mRNA",
+      "The coding regions of mRNA that remain after pre-mRNA matures",
+      "An enzyme that splits DNA and codes for pre-mRNA on one strand",
+      "Non-coding regions that need to be spliced out of mRNA before translation can occur",
+      "A modified guanine that protects the mRNA from degradation and lets ribosomes find and attach to the mRNA to begin translation"
+     ],
+     "answer": 3
+    },
+    {
+     "id": "q3_8",
+     "num": "3.8",
+     "type": "mc",
+     "points": 0.5,
+     "topic": "e",
+     "answerSource": "key",
+     "context": "Match the following terms relating to transcription to their correct definitions or functions.",
+     "prompt": "Coding strand",
+     "explanation": "The coding (sense) strand has the same sequence as the pre-mRNA, with T in place of U.",
+     "choices": [
+      "The sequence of DNA that is identical to pre-mRNA for a gene, differing only in that thymine changes to uracil",
+      "A sequence of adenine bases that helps to protect mRNA from damage",
+      "A specific sequence of DNA that indicates where RNA polymerase should attach to begin transcription of a specific gene",
+      "The sequence of DNA that is used to code for pre-mRNA",
+      "The coding regions of mRNA that remain after pre-mRNA matures",
+      "An enzyme that splits DNA and codes for pre-mRNA on one strand",
+      "Non-coding regions that need to be spliced out of mRNA before translation can occur",
+      "A modified guanine that protects the mRNA from degradation and lets ribosomes find and attach to the mRNA to begin translation"
+     ],
+     "answer": 0
+    },
+    {
+     "id": "fr4",
+     "num": "4",
+     "type": "free",
+     "points": 2,
+     "topic": "e",
+     "answerSource": "key",
+     "prompt": "Describe two different ways in which RNA polymerase is terminated from continuing to make mRNA.",
+     "explanation": "Any two distinct mechanisms count: a hairpin, a termination factor/protein, or cleavage plus degradation (Pol II).",
+     "rubric": [
+      {
+       "text": "Way 1, e.g. the transcribed RNA forms a hairpin (GC-rich stem loop, often followed by U's) that makes RNA polymerase detach",
+       "pts": 1
+      },
+      {
+       "text": "Way 2, e.g. a termination protein (Rho in bacteria, termination factors for Pol I/III), or for Pol II the RNA is cleaved at the poly-A site and the remaining RNA is degraded (torpedo model)",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "1) Intrinsic termination: the RNA forms a GC-rich hairpin followed by a run of U's, which makes the polymerase stall and release. 2) Factor-dependent termination: a protein (Rho in bacteria; termination factors for Pol I and III) releases the polymerase. For eukaryotic Pol II, the pre-mRNA is cleaved after the poly-A signal and an exonuclease degrades the trailing RNA, knocking off the polymerase."
+    },
+    {
+     "id": "q5a",
+     "num": "5a",
+     "type": "free",
+     "points": 6,
+     "topic": "b",
+     "answerSource": "key",
+     "prompt": "Draw and label a simple diagram of all the main phases in meiosis I and II. It is not necessary to show crossing over.",
+     "explanation": "The key gave 0.5 point per correctly drawn phase, 1 for showing four haploid cells, and points for labels; correct names in the wrong order lost 2 points.",
+     "rubric": [
+      {
+       "text": "Prophase I, metaphase I, anaphase I, telophase I drawn correctly (homologs pairing, lining up as pairs, separating)",
+       "pts": 2
+      },
+      {
+       "text": "Prophase II, metaphase II, anaphase II, telophase II drawn correctly (single chromosomes lining up, sister chromatids separating)",
+       "pts": 2
+      },
+      {
+       "text": "Four haploid cells shown at the end",
+       "pts": 1
+      },
+      {
+       "text": "All phases labelled in the correct order",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Meiosis I: prophase I (homologs pair), metaphase I (pairs line up at the plate), anaphase I (homologs separate), telophase I (two haploid cells with duplicated chromosomes). Meiosis II: prophase II, metaphase II (chromosomes line up singly), anaphase II (sister chromatids separate), telophase II (four haploid cells)."
+    },
+    {
+     "id": "q5b",
+     "num": "5b",
+     "type": "short",
+     "points": 2,
+     "topic": "b",
+     "answerSource": "key",
+     "prompt": "In your meiosis diagram, draw a box around the phase where crossing over occurs. Which phase is it?",
+     "explanation": "Crossing over happens between paired homologs (synapsis) in prophase I, specifically pachytene.",
+     "accept": [
+      "Prophase I",
+      "prophase 1",
+      "pachytene"
+     ]
+    },
+    {
+     "id": "q6a",
+     "num": "6a",
+     "type": "free",
+     "points": 4,
+     "topic": "f",
+     "answerSource": "key",
+     "context": "A biotechnology company is deciding which sequencing platform to invest in for a new genomics project. The research team is debating between Illumina's next-generation sequencing (NGS) systems and Oxford Nanopore's third-generation sequencing devices. (Question 6 is Tiebreaker 4.)",
+     "prompt": "Describe the major Illumina NGS platforms (e.g. MiSeq, NextSeq, NovaSeq).",
+     "explanation": "The platforms share the same chemistry and differ mainly in throughput and scale.",
+     "rubric": [
+      {
+       "text": "Names the platforms (MiSeq, NextSeq, NovaSeq)",
+       "pts": 1
+      },
+      {
+       "text": "MiSeq: lowest throughput, for small genomes, amplicons, targeted panels",
+       "pts": 1
+      },
+      {
+       "text": "NextSeq: mid-range throughput, for RNA-seq, exomes, medium projects",
+       "pts": 1
+      },
+      {
+       "text": "NovaSeq: ultra-high throughput, for large whole-genome and population studies",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "MiSeq: low throughput, for small genomes, amplicon sequencing and targeted panels. NextSeq: mid-range throughput, for RNA-seq, exomes and medium-scale projects. NovaSeq: ultra-high throughput, for large whole-genome sequencing and population studies."
+    },
+    {
+     "id": "q6b",
+     "num": "6b",
+     "type": "free",
+     "points": 4,
+     "topic": "f",
+     "answerSource": "key",
+     "context": "A biotechnology company is deciding which sequencing platform to invest in for a new genomics project. The research team is debating between Illumina's next-generation sequencing (NGS) systems and Oxford Nanopore's third-generation sequencing devices. (Question 6 is Tiebreaker 4.)",
+     "prompt": "What is the core Illumina workflow (sequencing by synthesis) that these platforms share?",
+     "explanation": "Sequencing by synthesis reads one base per cycle by imaging the fluorescent nucleotides added to amplified clusters.",
+     "rubric": [
+      {
+       "text": "DNA is fragmented and ligated to adapters",
+       "pts": 1
+      },
+      {
+       "text": "Fragments bind a flow cell and undergo bridge amplification into clusters of identical copies",
+       "pts": 1
+      },
+      {
+       "text": "Cyclic reversible terminator chemistry: fluorescently labelled nucleotides added one base at a time",
+       "pts": 1
+      },
+      {
+       "text": "A camera images the fluorescence after each cycle to read the base; millions of clusters read in parallel",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "DNA is fragmented and adapters are ligated on. The fragments bind to a flow cell and are bridge-amplified into clusters of identical copies. Each cycle adds one fluorescent reversible-terminator nucleotide, a camera records the color of every cluster, and the terminator is removed before the next cycle. Millions to billions of clusters are read in parallel, giving accurate short reads."
+    },
+    {
+     "id": "q6ci",
+     "num": "6c-i",
+     "type": "free",
+     "points": 3.0,
+     "topic": "f",
+     "answerSource": "key",
+     "context": "A biotechnology company is deciding which sequencing platform to invest in for a new genomics project. The research team is debating between Illumina's next-generation sequencing (NGS) systems and Oxford Nanopore's third-generation sequencing devices. (Question 6 is Tiebreaker 4.)",
+     "prompt": "Compare Illumina sequencing with Oxford Nanopore sequencing in terms of how the sequencing reaction is performed.",
+     "explanation": "Optical sequencing-by-synthesis versus electrical sensing of single molecules.",
+     "rubric": [
+      {
+       "text": "Illumina: sequencing by synthesis on amplified, fragmented DNA, read by fluorescence imaging",
+       "pts": 1.5
+      },
+      {
+       "text": "Nanopore: single native DNA strands pass through a protein nanopore; changes in electrical current identify bases, in real time with no amplification",
+       "pts": 1.5
+      }
+     ],
+     "modelAnswer": "Illumina uses sequencing by synthesis on fragmented, PCR-amplified DNA, imaging fluorescent nucleotides. Nanopore threads single native DNA molecules through a protein pore in a membrane and reads bases from changes in ionic current, in real time and without amplification."
+    },
+    {
+     "id": "q6cii",
+     "num": "6c-ii",
+     "type": "free",
+     "points": 3.0,
+     "topic": "f",
+     "answerSource": "key",
+     "context": "A biotechnology company is deciding which sequencing platform to invest in for a new genomics project. The research team is debating between Illumina's next-generation sequencing (NGS) systems and Oxford Nanopore's third-generation sequencing devices. (Question 6 is Tiebreaker 4.)",
+     "prompt": "Compare Illumina and Oxford Nanopore sequencing in terms of the type and length of data each produces.",
+     "explanation": "Short and accurate versus long and noisier.",
+     "rubric": [
+      {
+       "text": "Illumina: short reads (~75-300 bp)",
+       "pts": 0.5
+      },
+      {
+       "text": "Illumina: very high accuracy (>99.9%)",
+       "pts": 0.5
+      },
+      {
+       "text": "Illumina: massive numbers of short reads",
+       "pts": 0.5
+      },
+      {
+       "text": "Nanopore: ultra-long reads (10-100+ kb, some >1 Mb)",
+       "pts": 0.5
+      },
+      {
+       "text": "Nanopore: lower raw accuracy (~90-98%), improving",
+       "pts": 0.5
+      },
+      {
+       "text": "Nanopore: long contiguous stretches good for structural variants/assembly",
+       "pts": 0.5
+      }
+     ],
+     "modelAnswer": "Illumina: huge numbers of short (75-300 bp), highly accurate (>99.9%) reads. Nanopore: ultra-long reads (10-100 kb or more, sometimes over 1 Mb) with lower raw accuracy (about 90-98%), ideal for spanning repeats and structural variants."
+    },
+    {
+     "id": "q6ciii",
+     "num": "6c-iii",
+     "type": "free",
+     "points": 3.0,
+     "topic": "f",
+     "answerSource": "key",
+     "context": "A biotechnology company is deciding which sequencing platform to invest in for a new genomics project. The research team is debating between Illumina's next-generation sequencing (NGS) systems and Oxford Nanopore's third-generation sequencing devices. (Question 6 is Tiebreaker 4.)",
+     "prompt": "Compare Illumina and Oxford Nanopore sequencing in terms of the kinds of biological questions or research applications each is best suited for.",
+     "explanation": "Match the strength (accuracy versus read length and speed) to the application.",
+     "rubric": [
+      {
+       "text": "Illumina, at least one application with reasoning (e.g. SNP/small indel calling, RNA-seq, exome, microbiome, population genomics, all needing high accuracy)",
+       "pts": 1.5
+      },
+      {
+       "text": "Nanopore, at least one application with reasoning (e.g. de novo assembly, structural variants and repeats, full-length transcripts, rapid field/clinical sequencing, direct methylation detection)",
+       "pts": 1.5
+      }
+     ],
+     "modelAnswer": "Illumina suits work that needs high per-base accuracy and depth: variant calling (SNPs, small indels), RNA-seq, exome and microbiome sequencing, population genomics. Nanopore suits work that needs long reads or speed: de novo genome assembly, structural variants and repeats, full-length transcripts, rapid field or clinical diagnostics, and detecting methylation directly from the signal."
+    },
+    {
+     "id": "q6d",
+     "num": "6d",
+     "type": "free",
+     "points": 3,
+     "topic": "f",
+     "answerSource": "key",
+     "context": "A biotechnology company is deciding which sequencing platform to invest in for a new genomics project. The research team is debating between Illumina's next-generation sequencing (NGS) systems and Oxford Nanopore's third-generation sequencing devices. (Question 6 is Tiebreaker 4.)",
+     "prompt": "If the company's primary goal is to assemble a highly repetitive plant genome, which platform would be more appropriate? Justify your answer.",
+     "explanation": "Repeats longer than the read length can't be assembled, so long reads win.",
+     "rubric": [
+      {
+       "text": "Oxford Nanopore",
+       "pts": 1
+      },
+      {
+       "text": "Justification: long reads span entire repeat regions that short Illumina reads can't place, giving more contiguous assemblies",
+       "pts": 2
+      }
+     ],
+     "modelAnswer": "Oxford Nanopore. Repetitive plant genomes have long repeat elements that short Illumina reads can't place uniquely, while Nanopore's long reads span whole repeats, producing more contiguous assemblies and resolving structural variants."
+    },
+    {
+     "id": "q7a",
+     "num": "7a",
+     "type": "short",
+     "points": 2,
+     "topic": "a",
+     "answerSource": "key",
+     "context": "Use the pedigree for hair color. Brown hair is dominant (B), blond hair is recessive (bb). Shaded symbols have blond hair.",
+     "prompt": "What is the genotype of individual V-5?",
+     "figures": [
+      {
+       "page": 15,
+       "imgs": [
+        "p15i1"
+       ]
+      }
+     ],
+     "explanation": "V-5 has brown hair but his mother III-5 is blond (bb), so he must carry one b: Bb.",
+     "accept": [
+      "Bb",
+      "heterozygous"
+     ]
+    },
+    {
+     "id": "q7b",
+     "num": "7b",
+     "type": "free",
+     "points": 2,
+     "topic": "a",
+     "answerSource": "key",
+     "context": "Use the pedigree for hair color. Brown hair is dominant (B), blond hair is recessive (bb). Shaded symbols have blond hair.",
+     "prompt": "What possible genotype(s) could individual V-4 have?",
+     "figures": [
+      {
+       "page": 15,
+       "imgs": [
+        "p15i1"
+       ]
+      }
+     ],
+     "explanation": "V-4 has brown hair. Her parents III-1 and III-2 must both be Bb (they have a blond son, V-1), so she could be BB (1/3) or Bb (2/3).",
+     "rubric": [
+      {
+       "text": "BB",
+       "pts": 1
+      },
+      {
+       "text": "Bb",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "BB or Bb."
+    },
+    {
+     "id": "q7c",
+     "num": "7c",
+     "type": "free",
+     "points": 4,
+     "topic": "a",
+     "answerSource": "key",
+     "context": "Use the pedigree for hair color. Brown hair is dominant (B), blond hair is recessive (bb). Shaded symbols have blond hair.",
+     "prompt": "If individual V-5 has a child with a homozygous brown-haired person, what is the probability that they have a homozygous recessive child? Show your work.",
+     "figures": [
+      {
+       "page": 15,
+       "imgs": [
+        "p15i1"
+       ]
+      }
+     ],
+     "explanation": "The homozygous brown partner can only pass on B, so no child can be bb.",
+     "rubric": [
+      {
+       "text": "Punnett square headings: B, b (V-5) and B, B (partner)",
+       "pts": 1
+      },
+      {
+       "text": "Correct cross: BB, Bb, BB, Bb",
+       "pts": 1
+      },
+      {
+       "text": "Answer: 0%",
+       "pts": 2
+      }
+     ],
+     "modelAnswer": "Bb × BB gives 1/2 BB and 1/2 Bb, so there is a 0% chance of a bb child."
+    },
+    {
+     "id": "q7d",
+     "num": "7d",
+     "type": "free",
+     "points": 6,
+     "topic": "a",
+     "answerSource": "key",
+     "context": "Use the pedigree for hair color. Brown hair is dominant (B), blond hair is recessive (bb). Shaded symbols have blond hair.",
+     "prompt": "Individual V-5 also has a widow's peak (pp). He has a child with a blond-haired person who doesn't have a widow's peak (Pp). What is the probability that the child has blond hair and a widow's peak? Fill in the entire Punnett square.",
+     "figures": [
+      {
+       "page": 15,
+       "imgs": [
+        "p15i1"
+       ]
+      }
+     ],
+     "explanation": "Treat each gene separately: Bb × bb gives bb 1/2 and pp × Pp gives pp 1/2; multiply to get 1/4.",
+     "rubric": [
+      {
+       "text": "Correct gametes: Bp, bp (V-5) and bP, bp (partner)",
+       "pts": 1
+      },
+      {
+       "text": "Correct Punnett square: BbPp, Bbpp, bbPp, bbpp in equal proportions",
+       "pts": 3
+      },
+      {
+       "text": "Answer: 4/16 = 1/4",
+       "pts": 2
+      }
+     ],
+     "modelAnswer": "Bbpp × bbPp. Blond (bb) = 1/2 and widow's peak (pp) = 1/2, so blond with a widow's peak = 1/4 (4/16)."
+    }
+   ]
+  }
+ ]
+}

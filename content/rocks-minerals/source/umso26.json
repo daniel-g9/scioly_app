@@ -1,0 +1,2156 @@
+{
+ "id": "umso26",
+ "title": "University of Michigan Invitational 2026",
+ "tournament": "University of Michigan Invitational",
+ "year": 2026,
+ "division": "C",
+ "timeLimit": 50,
+ "officialKey": true,
+ "notes": "Answers are from the official key. The station sheet only has pictures for Station 9 (thin sections); the specimen photos for the other stations and the 20 projected Station 13 rocks aren't in the files, so those identification questions were skipped and the follow-ups name the specimen. Two key answers were corrected (wollastonite's formula, extracting lead from galena), and one unkeyed question (10.11) was answered by Claude.",
+ "skipped": [
+  {
+   "num": "2.1",
+   "reason": "identify Rock A (willemite); the station's specimen photos are missing from the station sheet (its page for this station is blank)"
+  },
+  {
+   "num": "2.2",
+   "reason": "identify Rock B (wollastonite); the station's specimen photos are missing from the station sheet (its page for this station is blank)"
+  },
+  {
+   "num": "3.1 (identifications)",
+   "reason": "the 4 points for identifying Rock A (copper) and Rock B (quartz); the station's specimen photos are missing from the station sheet (its page for this station is blank). The 2-point industry part is kept"
+  },
+  {
+   "num": "4.2",
+   "reason": "identify the station rock (granite); the station's specimen photos are missing from the station sheet (its page for this station is blank)"
+  },
+  {
+   "num": "5.1",
+   "reason": "identify Mineral A (zircon); the station's specimen photos are missing from the station sheet (its page for this station is blank)"
+  },
+  {
+   "num": "5.2",
+   "reason": "identify Mineral B (K-feldspar/plagioclase); the station's specimen photos are missing from the station sheet (its page for this station is blank)"
+  },
+  {
+   "num": "6.1",
+   "reason": "identify Rock A (shale); the station's specimen photos are missing from the station sheet (its page for this station is blank)"
+  },
+  {
+   "num": "7.1",
+   "reason": "identify Rock A (conglomerate); the station's specimen photos are missing from the station sheet (its page for this station is blank)"
+  },
+  {
+   "num": "7.2",
+   "reason": "identify Rock B (limestone); the station's specimen photos are missing from the station sheet (its page for this station is blank)"
+  },
+  {
+   "num": "8.1",
+   "reason": "identify Mineral A (olivine); the station's specimen photos are missing from the station sheet (its page for this station is blank)"
+  },
+  {
+   "num": "8.8",
+   "reason": "identify Rock B (prehnite); the station's specimen photos are missing from the station sheet (its page for this station is blank)"
+  },
+  {
+   "num": "9.4",
+   "reason": "identify Mineral A (labradorite); the specimen itself has no photo in the files (image C only labels it 'lab')"
+  },
+  {
+   "num": "10.2",
+   "reason": "identify Mineral A (azurite); the station's specimen photos are missing from the station sheet (its page for this station is blank)"
+  },
+  {
+   "num": "10.3",
+   "reason": "identify Mineral B (malachite); the station's specimen photos are missing from the station sheet (its page for this station is blank)"
+  },
+  {
+   "num": "10.4",
+   "reason": "identify Mineral C (chrysocolla); the station's specimen photos are missing from the station sheet (its page for this station is blank)"
+  },
+  {
+   "num": "10.5",
+   "reason": "identify Mineral D (aragonite); the station's specimen photos are missing from the station sheet (its page for this station is blank)"
+  },
+  {
+   "num": "11.1",
+   "reason": "identify Mineral A (sulfur); the station's specimen photos are missing from the station sheet (its page for this station is blank)"
+  },
+  {
+   "num": "11.2",
+   "reason": "identify Mineral B (pyrite); the station's specimen photos are missing from the station sheet (its page for this station is blank)"
+  },
+  {
+   "num": "13.1-13.20",
+   "reason": "Station 13 rock ID (20 specimens, 40 pts) was projected on a screen; those pictures aren't in the files"
+  }
+ ],
+ "sections": [
+  {
+   "title": "Station 1: Acid and Flame Tests [24]",
+   "questions": [
+    {
+     "id": "s1q1",
+     "num": "1.1",
+     "type": "free",
+     "prompt": "HCl is dropped onto an unknown rock sample. The sample effervesces vigorously. (a) Identify the most likely rock type and dominant mineral responsible for this reaction. (b) Explain the chemical mechanism (chemical equation) underlying the reaction, including the products formed and why gas evolution occurs.",
+     "points": 9,
+     "topic": "d",
+     "answerSource": "key",
+     "explanation": "Vigorous fizzing in cold dilute HCl is the classic test for calcite (CaCO₃), the main mineral of limestone and marble.",
+     "rubric": [
+      {
+       "text": "(a) Limestone (or marble), made mostly of calcite / CaCO₃",
+       "pts": 2
+      },
+      {
+       "text": "(b) Equation: CaCO₃ + 2HCl → CaCl₂ + H₂O + CO₂",
+       "pts": 3
+      },
+      {
+       "text": "Explanation: carbonate ions react with the acid (H⁺) to produce CO₂ gas, which escapes as the bubbles",
+       "pts": 4
+      }
+     ],
+     "modelAnswer": "(a) Limestone (or marble), dominated by calcite, CaCO₃. (b) CaCO₃(s) + 2HCl(aq) → CaCl₂(aq) + H₂O(l) + CO₂(g). H⁺ from the acid attacks the carbonate ion, forming carbonic acid that breaks down to water and carbon dioxide; the CO₂ gas escapes as bubbles (effervescence)."
+    },
+    {
+     "id": "s1q2",
+     "num": "1.2",
+     "type": "mc",
+     "prompt": "When HCl reacts with carbonate rock, the rock effervescence occurs primarily because:",
+     "points": 2,
+     "topic": "b",
+     "answerSource": "key",
+     "explanation": "CO₃²⁻ + 2H⁺ → H₂O + CO₂; the escaping CO₂ makes the fizz.",
+     "choices": [
+      "HCl dissolves silicate minerals, releasing O₂ gas",
+      "HCl reduces sulfate ions to hydrogen gas",
+      "Carbonate ions react with H⁺ to produce carbon dioxide gas",
+      "The acid neutralizes hydroxides to form steam"
+     ],
+     "answer": 2
+    },
+    {
+     "id": "s1q3",
+     "num": "1.3",
+     "type": "mc",
+     "prompt": "Arrange the following minerals from highest to lowest reactivity with HCl: (1) Calcite (2) Dolomite (3) Quartz",
+     "points": 2,
+     "topic": "a",
+     "answerSource": "key",
+     "explanation": "Calcite fizzes vigorously, dolomite only weakly (or when powdered), and quartz does not react.",
+     "choices": [
+      "1 → 2 → 3",
+      "2 → 1 → 3",
+      "3 → 2 → 1",
+      "2 → 3 → 1",
+      "3 → 1 → 2"
+     ],
+     "answer": 0
+    },
+    {
+     "id": "s1q4",
+     "num": "1.4",
+     "type": "mc",
+     "prompt": "True or False: Gypsum and zeolites can be readily dissolved by using dilute hydrochloric acid and visible effervescence.",
+     "points": 1,
+     "topic": "a",
+     "answerSource": "key",
+     "explanation": "Gypsum is a sulfate and zeolites are silicates; neither contains carbonate, so neither effervesces in dilute HCl.",
+     "choices": [
+      "True",
+      "False"
+     ],
+     "answer": 1
+    },
+    {
+     "id": "s1q5",
+     "num": "1.5",
+     "type": "mc",
+     "prompt": "During a flame test, a mineral sample containing sodium impurities produces a bright yellow color. Which of the following options best explains this observation?",
+     "points": 2,
+     "topic": "b",
+     "answerSource": "key",
+     "explanation": "Flame heat excites sodium's electrons; as they drop back to lower energy levels they emit light at about 589 nm (yellow).",
+     "choices": [
+      "The heat of the flame ionizes sodium atoms, emitting photons as electrons fall to lower energy levels",
+      "Sodium reacts with atmospheric nitrogen to form a yellow oxide compound",
+      "Sodium ions form a colloid that fluoresces under UV radiation",
+      "The yellow color arises from the oxidation of sulfur compounds"
+     ],
+     "answer": 0
+    },
+    {
+     "id": "s1q6",
+     "num": "1.6",
+     "type": "free",
+     "prompt": "Tiebreaker: Describe the acid-carbonate reaction mechanism at the molecular level. Include the role of proton transfer and intermediate species. Why does powdered dolomite show a stronger reaction with HCl than massive dolomite?",
+     "points": 8,
+     "topic": "b",
+     "answerSource": "key",
+     "explanation": "Protons convert carbonate to carbonic acid, which decomposes to CO₂ and water; powder exposes far more surface area to the acid.",
+     "rubric": [
+      {
+       "text": "Proton transfer: H⁺ from HCl protonates carbonate (CO₃²⁻ → HCO₃⁻ → H₂CO₃), forming carbonic acid as the intermediate, which breaks down to H₂O + CO₂",
+       "pts": 4
+      },
+      {
+       "text": "Massive dolomite reacts slowly: its crystal lattice is more ordered and Mg²⁺ stabilizes the lattice",
+       "pts": 3
+      },
+      {
+       "text": "Powdered dolomite has smaller grains/more surface area, so H⁺ penetrates and diffuses faster, giving visible effervescence",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "H⁺ ions from HCl transfer to carbonate ions, first making bicarbonate (HCO₃⁻) and then carbonic acid (H₂CO₃), the intermediate, which decomposes to H₂O and CO₂ gas. Massive dolomite reacts slowly because its ordered lattice, stabilized by Mg²⁺, resists attack; powdering it creates far more surface area so H⁺ reaches more carbonate at once and the reaction visibly fizzes."
+    }
+   ]
+  },
+  {
+   "title": "Station 2: Fluorescent Silicates [26]",
+   "questions": [
+    {
+     "id": "s2q3",
+     "num": "2.3",
+     "type": "free",
+     "prompt": "Describe one property of both rocks that distinguishes them from each other.",
+     "points": 3,
+     "topic": "a",
+     "answerSource": "key",
+     "context": "Station 2 had two specimens (no photos in the files): Rock A willemite, Rock B wollastonite.",
+     "explanation": "Willemite and wollastonite differ in composition (Zn vs Ca), fluorescence, hardness, crystal system, habit and density.",
+     "rubric": [
+      {
+       "text": "Names a distinguishing property (formula, fluorescence color, hardness, crystal system, habit, fracture, specific gravity, uses, reactivity)",
+       "pts": 1
+      },
+      {
+       "text": "Correctly explains it for both, e.g., willemite Zn₂SiO₄ fluoresces bright green, wollastonite CaSiO₃ yellow-orange; willemite H 5.5 vs wollastonite 4.5-5; willemite trigonal and granular vs wollastonite triclinic and fibrous/acicular; SG 3.9-4.2 vs 2.8-2.9",
+       "pts": 2
+      }
+     ],
+     "modelAnswer": "Fluorescence: under shortwave UV willemite glows bright green while wollastonite glows yellow-orange (if at all). (Others: willemite is Zn₂SiO₄, trigonal, granular, SG ~4; wollastonite is CaSiO₃, triclinic, fibrous/acicular, SG ~2.9.)"
+    },
+    {
+     "id": "s2q4",
+     "num": "2.4",
+     "type": "mc",
+     "prompt": "Rock A and B are both silicate minerals. Which best describes their compositional difference?",
+     "points": 2,
+     "topic": "b",
+     "answerSource": "key",
+     "context": "Station 2 had two specimens (no photos in the files): Rock A willemite, Rock B wollastonite.",
+     "explanation": "Willemite is zinc silicate, Zn₂SiO₄; wollastonite is calcium silicate, CaSiO₃.",
+     "choices": [
+      "Rock A is a calcium carbonate, B is a zinc silicate",
+      "A is a zinc silicate, B is a calcium silicate",
+      "A is a hydrate silicate, B is an oxide",
+      "A contains carbonate groups, B contains phosphate groups"
+     ],
+     "answer": 1
+    },
+    {
+     "id": "s2q5",
+     "num": "2.5",
+     "type": "mc",
+     "prompt": "True or False: Under shortwave UV light, both Rock A and B fluoresce with equal intensity and color.",
+     "points": 1,
+     "topic": "a",
+     "answerSource": "key",
+     "context": "Station 2 had two specimens (no photos in the files): Rock A willemite, Rock B wollastonite.",
+     "explanation": "Willemite fluoresces intense green; wollastonite fluoresces weaker yellow-orange or not at all.",
+     "choices": [
+      "True",
+      "False"
+     ],
+     "answer": 1
+    },
+    {
+     "id": "s2q6",
+     "num": "2.6",
+     "type": "free",
+     "prompt": "Explain the trace elements in both rocks and how crystal structure influences why they may or may not fluoresce.",
+     "points": 4,
+     "topic": "b",
+     "answerSource": "key",
+     "context": "Station 2 had two specimens (no photos in the files): Rock A willemite, Rock B wollastonite.",
+     "explanation": "Fluorescence needs an activator ion (usually Mn²⁺) sitting in a lattice site that lets UV-excited electrons relax by emitting visible light.",
+     "rubric": [
+      {
+       "text": "Identifies the activator trace element: Mn²⁺ (or Eu²⁺); half credit for other rare-earth ions",
+       "pts": 1
+      },
+      {
+       "text": "Crystal structure: fluorescence depends on whether the lattice can host the trace ion in suitable sites (e.g., substituting for Zn²⁺/Ca²⁺)",
+       "pts": 1
+      },
+      {
+       "text": "UV light excites electrons; as they fall back to a lower energy state they release visible light",
+       "pts": 2
+      }
+     ],
+     "modelAnswer": "Both can contain trace Mn²⁺, the activator. In willemite Mn²⁺ substitutes for Zn²⁺ in a site that lets it emit efficiently, so it glows bright green; wollastonite's Ca sites host Mn less effectively, so it fluoresces weakly (yellow-orange) or not at all. UV light excites the activator's electrons, and when they drop back to a lower energy level they emit visible light."
+    },
+    {
+     "id": "s2q7",
+     "num": "2.7",
+     "type": "mc",
+     "prompt": "\"Yooperlites\" found along the shores of Lake Superior are typically:",
+     "points": 2,
+     "topic": "c",
+     "answerSource": "key",
+     "explanation": "Yooperlites are syenite cobbles containing fluorescent sodalite that glows orange under UV.",
+     "choices": [
+      "Quartz-rich granites with feldspar inclusions",
+      "Syenite rocks containing fluorescent willemite-like sodalite minerals",
+      "Dolomitic limestones with high calcite content",
+      "Basalts containing wollastonite and pyroxene"
+     ],
+     "answer": 1
+    },
+    {
+     "id": "s2q8",
+     "num": "2.8",
+     "type": "mc",
+     "prompt": "Match one of the minerals with its correct description:",
+     "points": 2,
+     "topic": "b",
+     "answerSource": "key",
+     "context": "Station 2 had two specimens (no photos in the files): Rock A willemite, Rock B wollastonite.",
+     "explanation": "Rock A, willemite, is a zinc silicate; the other choices mix up the two minerals.",
+     "choices": [
+      "Rock A: calcium silicate, yellow fluorescent under UV",
+      "Rock B: green fluorescence under UV, calcium silicate with fibrous habit",
+      "Rock A: calcium silicate, fibrous habit",
+      "Rock A: zinc silicate"
+     ],
+     "answer": 3
+    },
+    {
+     "id": "s2q9",
+     "num": "2.9",
+     "type": "free",
+     "prompt": "Tiebreaker: Write each chemical formula for Rock A and B, then describe how their cations influence their bonding and environment of formation/optical properties.",
+     "points": 4,
+     "topic": "b",
+     "answerSource": "corrected",
+     "context": "Station 2 had two specimens (no photos in the files): Rock A willemite, Rock B wollastonite.",
+     "explanation": "Corrected: the key lists wollastonite as CaSiO₄; its formula is CaSiO₃ (a single-chain silicate).",
+     "rubric": [
+      {
+       "text": "Formulas: willemite Zn₂SiO₄ and wollastonite CaSiO₃ (half credit if one is right)",
+       "pts": 1
+      },
+      {
+       "text": "Bonding: willemite is a nesosilicate (isolated SiO₄ tetrahedra bonded to Zn²⁺); wollastonite is an inosilicate (single chains) with weaker Ca-O bonds, so it cleaves easily",
+       "pts": 1
+      },
+      {
+       "text": "Environment: willemite in oxidized, Zn-rich metamorphosed or hydrothermal deposits; wollastonite in high-temperature contact metamorphism (skarns) of limestone with silica",
+       "pts": 1
+      },
+      {
+       "text": "Optics: Zn (with Mn activator) gives willemite bright green fluorescence and a higher refractive index; wollastonite has lower RI and fluoresces only with trace Mn²⁺",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Willemite Zn₂SiO₄; wollastonite CaSiO₃. Willemite has isolated SiO₄ tetrahedra bonded to Zn²⁺ (strong local charge fields), while wollastonite is a single-chain silicate with weaker Ca-O bonds, making it cleave easily. Willemite forms in oxidized zinc-rich metamorphic/hydrothermal deposits (e.g., Franklin, NJ); wollastonite forms when limestone reacts with silica during high-temperature contact metamorphism (skarns). The heavy Zn cation gives willemite a higher refractive index and efficient green fluorescence; wollastonite has a lower RI and fluoresces only with trace Mn²⁺."
+    }
+   ]
+  },
+  {
+   "title": "Station 3: Copper and Quartz [28]",
+   "questions": [
+    {
+     "id": "s3q1",
+     "num": "3.1",
+     "type": "short",
+     "prompt": "What industry are both of these rocks/minerals used in?",
+     "points": 2,
+     "topic": "f",
+     "answerSource": "key",
+     "context": "Station 3 had two specimens (no photos in the files): Rock A native copper, Rock B quartz.",
+     "explanation": "Copper is used for wiring and circuits; quartz crystals are used as oscillators and as the source of silicon for chips: electronics.",
+     "accept": [
+      "electronics",
+      "electronics industry",
+      "electrical",
+      "electronic"
+     ]
+    },
+    {
+     "id": "s3q2",
+     "num": "3.2",
+     "type": "free",
+     "prompt": "How do the atomic structures of both explain their vastly different electrical conductivities?",
+     "points": 2,
+     "topic": "b",
+     "answerSource": "key",
+     "context": "Station 3 had two specimens (no photos in the files): Rock A native copper, Rock B quartz.",
+     "explanation": "Metallic bonding gives copper a sea of delocalized electrons; quartz's covalent Si-O bonds hold every electron in place.",
+     "rubric": [
+      {
+       "text": "Bond type: copper has metallic bonding while quartz has covalent (Si-O) bonding",
+       "pts": 1
+      },
+      {
+       "text": "Copper has free/delocalized electrons that carry current; quartz has none, so it is an insulator",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Copper is held together by metallic bonds with a 'sea' of delocalized electrons that move freely and conduct electricity. Quartz is a network of strong covalent Si-O bonds in which electrons are locked in bonds, so it is an insulator."
+    },
+    {
+     "id": "s3q3",
+     "num": "3.3",
+     "type": "short",
+     "prompt": "Looking at another native element (lead), how do you extract it from galena most commonly?",
+     "points": 1,
+     "topic": "f",
+     "answerSource": "corrected",
+     "explanation": "Corrected: the key says 'ore crusher'. Galena is crushed and concentrated (froth flotation), then roasted and smelted to reduce it to lead metal; smelting is the extraction step.",
+     "accept": [
+      "smelting",
+      "roasting and smelting",
+      "roasting then smelting",
+      "crushing, froth flotation and smelting",
+      "smelt",
+      "ore crusher",
+      "crushing"
+     ]
+    },
+    {
+     "id": "s3q4a",
+     "num": "3.4a",
+     "type": "free",
+     "prompt": "Quartz is formed in _____ and _____ conditions.",
+     "points": 2,
+     "topic": "f",
+     "answerSource": "key",
+     "explanation": "Quartz crystallizes from felsic magma and also recrystallizes or grows in metamorphic rocks (and hydrothermal veins).",
+     "rubric": [
+      {
+       "text": "Igneous",
+       "pts": 1
+      },
+      {
+       "text": "Metamorphic",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Igneous and metamorphic."
+    },
+    {
+     "id": "s3q4b",
+     "num": "3.4b",
+     "type": "short",
+     "prompt": "Copper often forms in _____ veins.",
+     "points": 1,
+     "topic": "f",
+     "answerSource": "key",
+     "explanation": "Native copper and copper ores are deposited by hot fluids in hydrothermal veins.",
+     "accept": [
+      "hydrothermal",
+      "hydrothermal veins"
+     ]
+    },
+    {
+     "id": "s3q5",
+     "num": "3.5",
+     "type": "mc",
+     "prompt": "Explain how the two rocks are used in the industry you identified above and how their physical or chemical properties make them suitable for different roles.",
+     "points": 3,
+     "topic": "b",
+     "answerSource": "key",
+     "context": "Station 3 had two specimens (no photos in the files): Rock A native copper, Rock B quartz.",
+     "explanation": "Quartz (trigonal) is anisotropic: its properties vary with direction, which is what makes it piezoelectric. Copper is cubic and isotropic, conducting equally in all directions.",
+     "choices": [
+      "Quartz is anisotropic and copper isotropic. Quartz has a crystalline structure where its atoms are arranged in a regular, periodic manner that lacks certain symmetries. As a result, its physical and optical properties vary.",
+      "Quartz is isotropic and copper anisotropic. Quartz has a crystalline structure where its atoms are arranged in a regular, periodic manner that lacks certain symmetries. As a result, its physical and optical properties vary."
+     ],
+     "answer": 0
+    },
+    {
+     "id": "s3q6",
+     "num": "3.6",
+     "type": "mc",
+     "prompt": "How do you extract, refine, and prepare each for their industrial uses?",
+     "points": 2,
+     "topic": "f",
+     "answerSource": "key",
+     "context": "Station 3 had two specimens (no photos in the files): Rock A native copper, Rock B quartz.",
+     "explanation": "Copper ore goes through flotation, smelting to matte, converting to blister copper and electrorefining; quartz is reduced with carbon to metallurgical silicon and zone-refined.",
+     "choices": [
+      "Rock A is extracted by electrolysis of copper(II) sulfate solution while B is melted directly from sand to pure silicon dioxide (used in microchips)",
+      "Rock A is concentrated by froth flotation, smelted to produce matte, converted to blister, and then refined electrolytically. Rock B is mined, purified by chemical reduction with carbon at high temperatures to produce metallurgical-grade silicon, then further refined by zone refining for semiconductor use.",
+      "Rock A is extracted by reducing copper oxide with hydrogen gas, while B is dissolved in acid and recrystallized to produce silicon for semiconductors.",
+      "Both rocks are refined using the Hall-Héroult process because both involve reduction of oxides by electrolysis in molten cryolite."
+     ],
+     "answer": 1
+    },
+    {
+     "id": "s3q7",
+     "num": "3.7",
+     "type": "mc",
+     "prompt": "Why would Rock B exhibit piezoelectric behavior while Rock A does not?",
+     "points": 2,
+     "topic": "a",
+     "answerSource": "key",
+     "context": "Station 3 had two specimens (no photos in the files): Rock A native copper, Rock B quartz.",
+     "explanation": "Piezoelectricity requires a crystal structure without a center of symmetry, so stress separates positive and negative charge; quartz has this, cubic copper does not.",
+     "choices": [
+      "Rock B is an insulator while A is a conductor, and only insulators can produce current when stressed.",
+      "Rock B lacks a center of symmetry in its crystal lattice, allowing charge displacement under stress.",
+      "Rock A atoms are heavier and cannot move under stress, while Rock B silicon and oxygen atoms are mobile.",
+      "Rock A contains metallic bonds that automatically neutralize any charge imbalance produced by stress."
+     ],
+     "answer": 1
+    },
+    {
+     "id": "s3q8",
+     "num": "3.8",
+     "type": "mc",
+     "prompt": "Tiebreaker: Using band theory, explain why copper has a partially filled conduction band while quartz has a large band gap.",
+     "points": 2,
+     "topic": "b",
+     "answerSource": "key",
+     "context": "Station 3 had two specimens (no photos in the files): Rock A native copper, Rock B quartz.",
+     "explanation": "In metals the valence and conduction bands overlap, so electrons move freely; quartz has a band gap of about 9 eV.",
+     "choices": [
+      "Rock A has a large band gap that prevents electrons from moving, while B has overlapping bands that allow electron flow.",
+      "Rock A's conduction and valence bands overlap, giving it free moving electrons, while B has a large band gap that keeps electrons tightly bound.",
+      "Rock B contains metal atoms that absorb light, while A's silicon-oxygen bonds let light pass through.",
+      "Rock A and B have the same band structure, but A's color makes it look metallic."
+     ],
+     "answer": 1
+    },
+    {
+     "id": "s3q9",
+     "num": "3.9",
+     "type": "mc",
+     "prompt": "How does Rock B relate to function in oscillators?",
+     "points": 3,
+     "topic": "f",
+     "answerSource": "key",
+     "context": "Station 3 had two specimens (no photos in the files): Rock A native copper, Rock B quartz.",
+     "explanation": "A quartz crystal vibrates at a precise resonant frequency when driven by voltage (piezoelectric effect), which keeps time in watches and radios.",
+     "choices": [
+      "Its high electrical conductivity allows current to flow with minimal resistance, maintaining constant voltage",
+      "Its non-centrosymmetric crystal structure enables mechanical vibrations to generate and respond to electrical fields, producing a stable oscillation frequency.",
+      "Its metallic bonding allows free electrons to resonate with alternating current signals",
+      "Its large band gap allows visible light to pass through, preventing energy loss in the circuit"
+     ],
+     "answer": 1
+    },
+    {
+     "id": "s3q10",
+     "num": "3.10",
+     "type": "mc",
+     "prompt": "Compare the specific heat capacities of these two minerals and how the property affects their performance in high-temperature electronic systems.",
+     "points": 2,
+     "topic": "a",
+     "answerSource": "key",
+     "context": "Station 3 had two specimens (no photos in the files): Rock A native copper, Rock B quartz.",
+     "explanation": "Quartz (~0.74 J/g·K) has about twice copper's specific heat (~0.385 J/g·K), so it resists temperature change better.",
+     "choices": [
+      "Rock B has higher specific heat capacity, so it resists temperature changes better than A, making it more stable at high temperatures",
+      "B has a higher specific heat capacity, so it heats up more slowly than A.",
+      "Both rocks have very low specific heat capacities, so they overheat easily.",
+      "Both rocks have equal specific heat capacities, so temperature has no effect on performance."
+     ],
+     "answer": 0
+    }
+   ]
+  },
+  {
+   "title": "Station 4: Rock Cycle [18]",
+   "questions": [
+    {
+     "id": "s4q1",
+     "num": "4.1",
+     "type": "free",
+     "prompt": "Using your knowledge of plate tectonics, explain how the rock cycle is not a closed system and how the dynamic nature of the Earth's lithosphere drives the transformation of rocks through a cycle of creation, destruction and metamorphosis.",
+     "points": 4,
+     "topic": "f",
+     "answerSource": "key",
+     "explanation": "Plate motions recycle rock (melting at subduction zones, uplift and erosion, burial and metamorphism), powered by energy from the Sun and Earth's interior.",
+     "rubric": [
+      {
+       "text": "Explains the cycle driven by plate tectonics: subduction/melting makes magma and new igneous rock, uplift exposes rock to weathering into sediment, burial and collision cause metamorphism",
+       "pts": 2
+      },
+      {
+       "text": "Not closed: energy enters from outside the rock system, from the Sun (drives weathering/erosion) and Earth's internal heat (drives melting/metamorphism); material is also exchanged with mantle, oceans and atmosphere",
+       "pts": 2
+      }
+     ],
+     "modelAnswer": "Plates create new crust at ridges and destroy it at subduction zones, where rock melts to form magma and igneous rock; collisions bury and squeeze rock into metamorphic rock; uplift exposes rock to weathering and erosion that make sediment and sedimentary rock. The cycle is not closed because it is driven by outside energy (solar energy powers weathering and erosion, Earth's internal heat powers melting and metamorphism) and material is exchanged with the mantle, oceans and atmosphere."
+    },
+    {
+     "id": "s4q3",
+     "num": "4.3",
+     "type": "free",
+     "prompt": "What is the composition of this rock? (three minerals)",
+     "points": 3,
+     "topic": "c",
+     "answerSource": "key",
+     "context": "The rock at this station (no photo in the files) is granite.",
+     "explanation": "Granite is made mainly of quartz, feldspar (K-feldspar and plagioclase) and mica (biotite/muscovite), often with hornblende.",
+     "rubric": [
+      {
+       "text": "Quartz",
+       "pts": 1
+      },
+      {
+       "text": "Feldspar",
+       "pts": 1
+      },
+      {
+       "text": "Mica (biotite/muscovite) or hornblende",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Quartz, feldspar, and mica."
+    },
+    {
+     "id": "s4q4",
+     "num": "4.4",
+     "type": "free",
+     "prompt": "This rock when weathered forms _____ and then when compacted and cemented forms _____.",
+     "points": 2,
+     "topic": "f",
+     "answerSource": "key",
+     "context": "The rock at this station (no photo in the files) is granite.",
+     "explanation": "Weathering breaks granite into sediment (mostly quartz sand and clay); lithified quartz sand becomes sandstone (arkose if feldspar-rich).",
+     "rubric": [
+      {
+       "text": "Sediments (sand)",
+       "pts": 1
+      },
+      {
+       "text": "Sandstone (arkose also fine)",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Sediments, then sandstone."
+    },
+    {
+     "id": "s4q5",
+     "num": "4.5",
+     "type": "short",
+     "prompt": "When metamorphosed, this rock forms:",
+     "points": 1,
+     "topic": "e",
+     "answerSource": "key",
+     "context": "The rock at this station (no photo in the files) is granite.",
+     "explanation": "High-grade metamorphism of granite aligns its minerals into bands: (granite) gneiss.",
+     "accept": [
+      "gneiss",
+      "granite gneiss",
+      "orthogneiss"
+     ]
+    },
+    {
+     "id": "s4q6",
+     "num": "4.6",
+     "type": "mc",
+     "prompt": "True or False: This rock cannot demonstrate all the major transitions of the rock cycle.",
+     "points": 1,
+     "topic": "f",
+     "answerSource": "key",
+     "context": "The rock at this station (no photo in the files) is granite.",
+     "explanation": "Granite can weather to sediment and sandstone, metamorphose to gneiss, and melt back to magma, so it can show all the major transitions.",
+     "choices": [
+      "True",
+      "False"
+     ],
+     "answer": 1
+    },
+    {
+     "id": "s4q7",
+     "num": "4.7",
+     "type": "mc",
+     "prompt": "Explain how the rock you identified can transform into the rock determined in question 5, and how this process changes the rock texture and mineral alignment.",
+     "points": 2,
+     "topic": "e",
+     "answerSource": "key",
+     "context": "The rock at this station (no photo in the files) is granite.",
+     "explanation": "Heat and directed pressure recrystallize granite and segregate its minerals into light and dark bands (gneissic foliation).",
+     "choices": [
+      "By melting and cooling quickly",
+      "Through weathering and erosion that smooth out mineral grains",
+      "Through heat and pressure that cause recrystallization and mineral alignment into bands.",
+      "By exposure to wind, which polishes the minerals into stripes."
+     ],
+     "answer": 2
+    },
+    {
+     "id": "s4q8",
+     "num": "4.8",
+     "type": "mc",
+     "prompt": "Why is the rock you identified often used as a teaching example for the rock cycle, and what limitations does it have in illustrating real-world geological timescales?",
+     "points": 2,
+     "topic": "f",
+     "answerSource": "key",
+     "context": "The rock at this station (no photo in the files) is granite.",
+     "explanation": "Granite can be followed into sedimentary and metamorphic rocks, but those changes take millions of years.",
+     "choices": [
+      "It shows all rock types in one sample, but it changes too fast to model.",
+      "It demonstrates how igneous rock can become metamorphic or sedimentary, but real changes take millions of years.",
+      "It forms instantly when magma cools, but it's too simple to show the full cycle.",
+      "It's colorful and easy to identify but it never changes in nature."
+     ],
+     "answer": 1
+    }
+   ]
+  },
+  {
+   "title": "Station 5: Geochronology [31]",
+   "questions": [
+    {
+     "id": "s5q3",
+     "num": "5.3",
+     "type": "mc",
+     "prompt": "True or False: Some of the oldest materials on Earth are Mineral A grains.",
+     "points": 1,
+     "topic": "f",
+     "answerSource": "key",
+     "context": "The specimens at this station (no photos in the files) are Mineral A zircon and Mineral B K-feldspar (or plagioclase).",
+     "explanation": "Detrital zircons from the Jack Hills, Western Australia, are about 4.4 billion years old, the oldest known terrestrial material.",
+     "choices": [
+      "True",
+      "False"
+     ],
+     "answer": 0
+    },
+    {
+     "id": "s5q4",
+     "num": "5.4",
+     "type": "short",
+     "prompt": "What is the mineral group of both of these minerals?",
+     "points": 2,
+     "topic": "b",
+     "answerSource": "key",
+     "context": "The specimens at this station (no photos in the files) are Mineral A zircon and Mineral B K-feldspar (or plagioclase).",
+     "explanation": "Zircon (ZrSiO₄) is a nesosilicate and feldspars are framework silicates: both silicates.",
+     "accept": [
+      "silicates",
+      "silicate"
+     ]
+    },
+    {
+     "id": "s5q5",
+     "num": "5.5",
+     "type": "free",
+     "prompt": "What dating method do you use for Mineral A and why?",
+     "points": 3,
+     "topic": "f",
+     "answerSource": "key",
+     "context": "The specimens at this station (no photos in the files) are Mineral A zircon and Mineral B K-feldspar (or plagioclase).",
+     "explanation": "Zircon takes in uranium (and thorium) when it crystallizes, so its decay to lead can be measured.",
+     "rubric": [
+      {
+       "text": "Uranium-lead (U-Pb) dating",
+       "pts": 1
+      },
+      {
+       "text": "Because zircon contains trace uranium and thorium (taken in at crystallization)",
+       "pts": 2
+      }
+     ],
+     "modelAnswer": "Uranium-lead (U-Pb) dating, because zircon incorporates trace uranium and thorium when it crystallizes, which decay to lead at known rates."
+    },
+    {
+     "id": "s5q6",
+     "num": "5.6",
+     "type": "mc",
+     "prompt": "True or False: Pb in Mineral A is not present when it is first formed.",
+     "points": 1,
+     "topic": "b",
+     "answerSource": "key",
+     "context": "The specimens at this station (no photos in the files) are Mineral A zircon and Mineral B K-feldspar (or plagioclase).",
+     "explanation": "Pb²⁺ does not fit zircon's lattice, so essentially all lead in zircon comes from radioactive decay of U and Th.",
+     "choices": [
+      "True",
+      "False"
+     ],
+     "answer": 0
+    },
+    {
+     "id": "s5q7",
+     "num": "5.7",
+     "type": "free",
+     "prompt": "Mineral B contains _____ which decays to _____ and _____.",
+     "points": 3,
+     "topic": "f",
+     "answerSource": "key",
+     "context": "The specimens at this station (no photos in the files) are Mineral A zircon and Mineral B K-feldspar (or plagioclase).",
+     "explanation": "⁴⁰K decays to ⁴⁰Ar (electron capture, ~11%) and ⁴⁰Ca (beta decay, ~89%).",
+     "rubric": [
+      {
+       "text": "Potassium (K / ⁴⁰K)",
+       "pts": 1
+      },
+      {
+       "text": "Argon (⁴⁰Ar)",
+       "pts": 1
+      },
+      {
+       "text": "Calcium (⁴⁰Ca)",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Potassium-40, which decays to argon-40 and calcium-40."
+    },
+    {
+     "id": "s5q8",
+     "num": "5.8",
+     "type": "free",
+     "prompt": "When is the dating for Mineral B typically used?",
+     "points": 2,
+     "topic": "f",
+     "answerSource": "key",
+     "context": "The specimens at this station (no photos in the files) are Mineral A zircon and Mineral B K-feldspar (or plagioclase).",
+     "explanation": "K-Ar / Ar-Ar dating of feldspar is used to date volcanic rocks and cooling of igneous/metamorphic rocks.",
+     "rubric": [
+      {
+       "text": "Dating volcanic (igneous) rocks",
+       "pts": 1
+      },
+      {
+       "text": "or metamorphic rocks, where the feldspar crystallized/cooled",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Dating volcanic or metamorphic rocks in which the feldspar crystallized (cooling ages)."
+    },
+    {
+     "id": "s5q9",
+     "num": "5.9",
+     "type": "mc",
+     "prompt": "Why is Mineral A one of the most reliable minerals for radiometric dating?",
+     "points": 2,
+     "topic": "f",
+     "answerSource": "key",
+     "context": "The specimens at this station (no photos in the files) are Mineral A zircon and Mineral B K-feldspar (or plagioclase).",
+     "explanation": "Zircon accepts U but rejects Pb, is very durable and has a high closure temperature, so its clock starts cleanly and stays closed.",
+     "choices": [
+      "It easily loses radioactive elements, making it simple to reset its age during metamorphism",
+      "It traps uranium and excludes lead when it forms, allowing accurate measurement of radioactive decay over billions of years",
+      "It contains mostly carbon, which is ideal for dating young fossils and organic materials",
+      "It is metallic and conducts electricity, making it easy to measure isotope ratios"
+     ],
+     "answer": 1
+    },
+    {
+     "id": "s5q10",
+     "num": "5.10",
+     "type": "mc",
+     "prompt": "A granite sample contains zircon, biotite and K-feldspar. How could you use multiple isotopic systems to determine both the crystallization and cooling history of the rock?",
+     "points": 2,
+     "topic": "f",
+     "answerSource": "key",
+     "explanation": "Zircon U-Pb has a very high closure temperature (crystallization age); K-Ar or Rb-Sr in biotite and K-feldspar close at lower temperatures (cooling ages).",
+     "choices": [
+      "Use U-Pb dating on zircon to find when the magma crystallized and K-Ar or Rb-Sr dating on biotite and K-feldspar to find when the rock cooled below closure temperatures.",
+      "Use carbon dating in all three minerals to determine when the granite formed",
+      "Use only zircon because all minerals record the same temperature and time of formation",
+      "Use U-Pb dating on feldspar because of its rapid cooling and K-Ar on zircon to measure sedimentation rates."
+     ],
+     "answer": 0
+    },
+    {
+     "id": "s5q11",
+     "num": "5.11",
+     "type": "free",
+     "prompt": "Fill in the blanks in the table (one point per blank).",
+     "points": 10,
+     "topic": "f",
+     "answerSource": "key",
+     "context": "Rock/Mineral | Isotope system | Parent → Daughter | Typical use | Timescale\nBasalt | (1) | (2) | Volcanic eruption dating | 10⁵-10⁹ yr\n(3) | U-Pb | (4) | (5) | Up to 4.4 Ga\n(6), mica | K-Ar / (7) | ⁴⁰K → ⁴⁰Ar | (8) | 10⁵-10⁹ yr\n(9) | U-Pb or K-Ar | Multiple systems | (10) | 10⁸-10⁹ yr",
+     "explanation": "Each isotope system suits different materials: K-Ar/Ar-Ar for volcanic rocks and micas/feldspars, U-Pb for zircon, and several systems combined for granites.",
+     "rubric": [
+      {
+       "text": "(1) K-Ar or ⁴⁰Ar/³⁹Ar",
+       "pts": 1
+      },
+      {
+       "text": "(2) ⁴⁰K → ⁴⁰Ar",
+       "pts": 1
+      },
+      {
+       "text": "(3) Zircon",
+       "pts": 1
+      },
+      {
+       "text": "(4) ²³⁸U → ²⁰⁶Pb and ²³⁵U → ²⁰⁷Pb (half point for one)",
+       "pts": 1
+      },
+      {
+       "text": "(5) Igneous crystallization ages",
+       "pts": 1
+      },
+      {
+       "text": "(6) K-feldspar",
+       "pts": 1
+      },
+      {
+       "text": "(7) ⁴⁰Ar/³⁹Ar",
+       "pts": 1
+      },
+      {
+       "text": "(8) Cooling ages of igneous/metamorphic rocks",
+       "pts": 1
+      },
+      {
+       "text": "(9) Granite",
+       "pts": 1
+      },
+      {
+       "text": "(10) Formation age of continental crust",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Basalt: K-Ar / ⁴⁰Ar-³⁹Ar, ⁴⁰K → ⁴⁰Ar. Zircon: ²³⁸U → ²⁰⁶Pb and ²³⁵U → ²⁰⁷Pb, igneous crystallization ages. K-feldspar, mica: K-Ar / ⁴⁰Ar-³⁹Ar, cooling ages of igneous/metamorphic rocks. Granite: formation age of continental crust."
+    }
+   ]
+  },
+  {
+   "title": "Station 6: Metamorphic Grade [26]",
+   "questions": [
+    {
+     "id": "s6q2",
+     "num": "6.2",
+     "type": "free",
+     "prompt": "Rock A is the protolith for _____, which with increasing temperature and pressure becomes _____, then _____, and finally _____.",
+     "points": 4,
+     "topic": "e",
+     "answerSource": "key",
+     "context": "The specimens on the table (no photos in the files) are Rock A shale, Rock B quartzite, Rock C kyanite and Rock D muscovite.",
+     "explanation": "The pelitic (shale) sequence: slate → phyllite → schist → gneiss as metamorphic grade rises.",
+     "rubric": [
+      {
+       "text": "Slate",
+       "pts": 1
+      },
+      {
+       "text": "Phyllite",
+       "pts": 1
+      },
+      {
+       "text": "Schist",
+       "pts": 1
+      },
+      {
+       "text": "Gneiss",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Slate, then phyllite, then schist, and finally gneiss."
+    },
+    {
+     "id": "s6q3",
+     "num": "6.3",
+     "type": "mc",
+     "prompt": "If sandstone is subjected to high heat and pressure, it recrystallizes to form which rock on the table?",
+     "points": 3,
+     "topic": "e",
+     "answerSource": "key",
+     "context": "The specimens on the table (no photos in the files) are Rock A shale, Rock B quartzite, Rock C kyanite and Rock D muscovite.",
+     "explanation": "Quartz sandstone recrystallizes into quartzite.",
+     "choices": [
+      "Rock A (shale)",
+      "Rock B (quartzite)",
+      "Rock C (kyanite)",
+      "Rock D (muscovite)"
+     ],
+     "answer": 1
+    },
+    {
+     "id": "s6q4",
+     "num": "6.4",
+     "type": "mc",
+     "prompt": "Which rock on the table exhibits low-grade metamorphism?",
+     "points": 3,
+     "topic": "e",
+     "answerSource": "key",
+     "context": "The specimens on the table (no photos in the files) are Rock A shale, Rock B quartzite, Rock C kyanite and Rock D muscovite.",
+     "explanation": "The key's answer is muscovite (Rock D), a mica that forms at low to medium metamorphic grade (white mica in slates and phyllites).",
+     "choices": [
+      "Rock A (shale)",
+      "Rock B (quartzite)",
+      "Rock C (kyanite)",
+      "Rock D (muscovite)"
+     ],
+     "answer": 3
+    },
+    {
+     "id": "s6q5a",
+     "num": "6.5a",
+     "type": "mc",
+     "prompt": "Which rock on the table exhibits high-grade metamorphism?",
+     "points": 1,
+     "topic": "e",
+     "answerSource": "key",
+     "context": "The specimens on the table (no photos in the files) are Rock A shale, Rock B quartzite, Rock C kyanite and Rock D muscovite.",
+     "explanation": "Kyanite is an aluminosilicate index mineral of medium- to high-pressure metamorphism.",
+     "choices": [
+      "Rock A (shale)",
+      "Rock B (quartzite)",
+      "Rock C (kyanite)",
+      "Rock D (muscovite)"
+     ],
+     "answer": 2
+    },
+    {
+     "id": "s6q5b",
+     "num": "6.5b",
+     "type": "short",
+     "prompt": "What will this high-grade rock (Rock C) form into with further metamorphism?",
+     "points": 1,
+     "topic": "e",
+     "answerSource": "key",
+     "context": "The specimens on the table (no photos in the files) are Rock A shale, Rock B quartzite, Rock C kyanite and Rock D muscovite.",
+     "explanation": "At higher temperature kyanite converts to its polymorph sillimanite.",
+     "accept": [
+      "sillimanite"
+     ]
+    },
+    {
+     "id": "s6q6a",
+     "num": "6.6a",
+     "type": "free",
+     "prompt": "Fill in the blanks of this reaction: Chlorite + _____ → _____ + H₂O",
+     "points": 2,
+     "topic": "e",
+     "answerSource": "key",
+     "explanation": "Chlorite reacts with quartz to make garnet and release water as metamorphic grade increases.",
+     "rubric": [
+      {
+       "text": "Quartz",
+       "pts": 1
+      },
+      {
+       "text": "Garnet",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Chlorite + quartz → garnet + H₂O"
+    },
+    {
+     "id": "s6q6b",
+     "num": "6.6b",
+     "type": "short",
+     "prompt": "Chlorite indicates what kind of metamorphic environment?",
+     "points": 2,
+     "topic": "e",
+     "answerSource": "key",
+     "explanation": "Chlorite is a low-grade index mineral (greenschist facies).",
+     "accept": [
+      "low grade",
+      "low-grade",
+      "low grade metamorphism",
+      "greenschist facies",
+      "greenschist"
+     ]
+    },
+    {
+     "id": "s6q7",
+     "num": "6.7",
+     "type": "mc",
+     "prompt": "If a high-grade metamorphic rock appears and forms into another rock (as in question 5), what kind of environment was it experiencing?",
+     "points": 2,
+     "topic": "e",
+     "answerSource": "key",
+     "context": "The specimens on the table (no photos in the files) are Rock A shale, Rock B quartzite, Rock C kyanite and Rock D muscovite.",
+     "explanation": "The key's answer is contact metamorphism near an igneous intrusion (kyanite turns into sillimanite with heating at relatively steady pressure).",
+     "choices": [
+      "Burial metamorphism deep within a subduction zone",
+      "Contact metamorphism near an igneous intrusion",
+      "Regional metamorphism during continental collision",
+      "Hydrothermal metamorphism along a mid-ocean ridge"
+     ],
+     "answer": 1
+    },
+    {
+     "id": "s6q8",
+     "num": "6.8",
+     "type": "free",
+     "prompt": "Arrange these textures from low to high grade metamorphism: gneissic, slaty, phyllitic, schistose.",
+     "points": 4,
+     "topic": "e",
+     "answerSource": "key",
+     "explanation": "Grain size and foliation coarsen with grade: slaty cleavage → phyllitic sheen → schistosity → gneissic banding.",
+     "rubric": [
+      {
+       "text": "1st: slaty",
+       "pts": 1
+      },
+      {
+       "text": "2nd: phyllitic",
+       "pts": 1
+      },
+      {
+       "text": "3rd: schistose",
+       "pts": 1
+      },
+      {
+       "text": "4th: gneissic",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Slaty → phyllitic → schistose → gneissic"
+    },
+    {
+     "id": "s6q9",
+     "num": "6.9",
+     "type": "mc",
+     "prompt": "A metamorphic rock contains garnet, staurolite and biotite with a schistose texture. What was the likely protolith, and what grade of metamorphism does this represent?",
+     "points": 2,
+     "topic": "e",
+     "answerSource": "key",
+     "explanation": "Garnet and staurolite need an Al-rich (pelitic, shale) protolith and medium-to-high grade regional metamorphism.",
+     "choices": [
+      "Basalt, low-grade metamorphism",
+      "Limestone, contact metamorphism",
+      "Shale, medium- to high-grade regional metamorphism",
+      "Sandstone, low-grade metamorphism"
+     ],
+     "answer": 2
+    }
+   ]
+  },
+  {
+   "title": "Station 7: Sedimentary Environments [16]",
+   "questions": [
+    {
+     "id": "s7q3",
+     "num": "7.3",
+     "type": "free",
+     "prompt": "Fill in the table (one point per blank).",
+     "points": 5,
+     "topic": "d",
+     "answerSource": "key",
+     "context": "The specimens at this station (no photos in the files) are Rock A conglomerate and Rock B limestone (fossiliferous).\nRock | Grain size | Energy and environment implication\n(1) | Organic matter accumulation | (2)\nRock B | (3) | Low energy marine (reefs, warm shallow seas), biochemical precipitation of CaCO₃\nRock A | (4) | (5)",
+     "explanation": "Grain size records transport energy: coarse rounded clasts need strong currents; coal and micrite form in quiet water.",
+     "rubric": [
+      {
+       "text": "(1) Coal",
+       "pts": 1
+      },
+      {
+       "text": "(2) Low-energy, anoxic swamp/bog where plant material is preserved (reducing conditions)",
+       "pts": 1
+      },
+      {
+       "text": "(3) Micritic to fossiliferous (fine lime mud with fossils)",
+       "pts": 1
+      },
+      {
+       "text": "(4) Coarse, rounded clasts (gravel)",
+       "pts": 1
+      },
+      {
+       "text": "(5) High energy (rivers, alluvial fans): strong currents able to move large particles",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "(1) Coal; (2) low-energy anoxic swamp or bog where plant matter is preserved; (3) micritic to fossiliferous; (4) coarse, rounded clasts; (5) high-energy rivers or alluvial fans with strong currents."
+    },
+    {
+     "id": "s7q4",
+     "num": "7.4",
+     "type": "mc",
+     "prompt": "Fine-grained, well-laminated shale implies what about water movement and distance from the source?",
+     "points": 2,
+     "topic": "d",
+     "answerSource": "key",
+     "explanation": "Clay settles only from still water, typically far from the source where coarser grains have already dropped out.",
+     "choices": [
+      "High-energy environment, close to the source, with rapid sediment deposition.",
+      "Low-energy environment, close to the source, where coarse particles settled quickly",
+      "Very low-energy environment, far from the source, allowing fine particles to slowly settle out of suspension",
+      "High-energy environment, far from the source, with strong currents sorting the sediment"
+     ],
+     "answer": 2
+    },
+    {
+     "id": "s7q5",
+     "num": "7.5",
+     "type": "free",
+     "prompt": "If energy in a deposition system gradually decreases, what sequence of sedimentary rocks might you expect vertically? Is this an upward or downward sequence?",
+     "points": 4,
+     "topic": "d",
+     "answerSource": "key",
+     "explanation": "As energy drops, deposited grains get finer over time, so younger (higher) layers are finer: a fining-upward sequence.",
+     "rubric": [
+      {
+       "text": "Conglomerate (or breccia) first/at the bottom",
+       "pts": 1
+      },
+      {
+       "text": "Sandstone in the middle",
+       "pts": 1
+      },
+      {
+       "text": "Shale at the top",
+       "pts": 1
+      },
+      {
+       "text": "Upward sequence (fining upward)",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Conglomerate → sandstone → shale, an upward (fining-upward) sequence."
+    }
+   ]
+  },
+  {
+   "title": "Station 8: Olivine and Prehnite [24]",
+   "questions": [
+    {
+     "id": "s8q2",
+     "num": "8.2",
+     "type": "mc",
+     "prompt": "Mineral A crystallizes at the highest or lowest temperature in mafic magma?",
+     "points": 1,
+     "topic": "c",
+     "answerSource": "key",
+     "context": "The specimens at this station (no photos in the files) are Mineral A olivine and Rock B prehnite.",
+     "explanation": "Olivine is the first mineral to crystallize in Bowen's reaction series.",
+     "choices": [
+      "Highest",
+      "Lowest"
+     ],
+     "answer": 0
+    },
+    {
+     "id": "s8q3",
+     "num": "8.3",
+     "type": "free",
+     "prompt": "Mineral A is succeeded by _____, then _____, then _____ as temperature drops.",
+     "points": 3,
+     "topic": "c",
+     "answerSource": "key",
+     "context": "The specimens at this station (no photos in the files) are Mineral A olivine and Rock B prehnite.",
+     "explanation": "Bowen's discontinuous series: olivine → pyroxene → amphibole → biotite.",
+     "rubric": [
+      {
+       "text": "Pyroxene",
+       "pts": 1
+      },
+      {
+       "text": "Amphibole",
+       "pts": 1
+      },
+      {
+       "text": "Biotite",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Pyroxene, then amphibole, then biotite."
+    },
+    {
+     "id": "s8q4",
+     "num": "8.4",
+     "type": "short",
+     "prompt": "Fill in the chemical recipe: Mineral A + H₂O → _____ + brucite + heat",
+     "points": 1,
+     "topic": "b",
+     "answerSource": "key",
+     "context": "The specimens at this station (no photos in the files) are Mineral A olivine and Rock B prehnite.",
+     "explanation": "Serpentinization: olivine + water → serpentine + brucite, an exothermic reaction.",
+     "accept": [
+      "serpentine",
+      "antigorite",
+      "lizardite",
+      "chrysotile"
+     ]
+    },
+    {
+     "id": "s8q5",
+     "num": "8.5",
+     "type": "free",
+     "prompt": "When Mineral A reacts with circulating water near Earth's surface, it commonly forms _____ and _____.",
+     "points": 2,
+     "topic": "b",
+     "answerSource": "key",
+     "context": "The specimens at this station (no photos in the files) are Mineral A olivine and Rock B prehnite.",
+     "explanation": "Hydration of olivine makes serpentine, and its iron is oxidized into magnetite.",
+     "rubric": [
+      {
+       "text": "Serpentine",
+       "pts": 1
+      },
+      {
+       "text": "Magnetite",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Serpentine and magnetite."
+    },
+    {
+     "id": "s8q6",
+     "num": "8.6",
+     "type": "free",
+     "prompt": "Explain why olivine is rarely preserved at Earth's surface and what geochemical evidence you would look for to demonstrate olivine was once present.",
+     "points": 4,
+     "topic": "a",
+     "answerSource": "claude",
+     "confidence": "medium",
+     "context": "The specimens at this station (no photos in the files) are Mineral A olivine and Rock B prehnite.",
+     "explanation": "Olivine forms at the highest temperatures, so it is least stable at the surface (Goldich series); its alteration products and Mg-Ni chemistry remain.",
+     "rubric": [
+      {
+       "text": "Not preserved: it crystallizes at very high temperature, so it is unstable at surface conditions and weathers/alters quickly (Fe²⁺ oxidizes, isolated tetrahedra easily attacked by water)",
+       "pts": 2
+      },
+      {
+       "text": "Evidence: alteration products such as serpentine, iddingsite, magnetite or brucite, pseudomorphs with olivine shape, or high Mg/Ni/Cr contents in the rock",
+       "pts": 2
+      }
+     ],
+     "modelAnswer": "Olivine forms at the highest temperatures in Bowen's series, so at the surface it is far from equilibrium: water and oxygen readily attack its isolated SiO₄ tetrahedra and oxidize its Fe²⁺. To show it was once there, look for its alteration products (serpentine, iddingsite, magnetite, brucite), pseudomorphs with olivine's crystal shape, and high Mg, Ni and Cr in the rock."
+    },
+    {
+     "id": "s8q7",
+     "num": "8.7",
+     "type": "short",
+     "prompt": "\"_____ Hair\" is a wiry rock made up of tiny crystals of Mineral A.",
+     "points": 1,
+     "topic": "c",
+     "answerSource": "key",
+     "context": "The specimens at this station (no photos in the files) are Mineral A olivine and Rock B prehnite.",
+     "explanation": "Pele's hair is thin strands of basaltic volcanic glass spun out by lava fountains in Hawaii; the key accepts it here.",
+     "accept": [
+      "Pele's",
+      "Pele",
+      "Pele's hair",
+      "Peles"
+     ]
+    },
+    {
+     "id": "s8q9",
+     "num": "8.9",
+     "type": "short",
+     "prompt": "Who is Rock B named after?",
+     "points": 2,
+     "topic": "a",
+     "answerSource": "key",
+     "context": "The specimens at this station (no photos in the files) are Mineral A olivine and Rock B prehnite.",
+     "explanation": "Prehnite was named for Colonel Hendrik von Prehn, who brought it from South Africa; it was the first mineral named after a person.",
+     "accept": [
+      "Hendrik von Prehn",
+      "Hendrick von Prehn",
+      "von Prehn",
+      "Prehn"
+     ]
+    },
+    {
+     "id": "s8q10",
+     "num": "8.10",
+     "type": "short",
+     "prompt": "What is the luster of Rock B? (_____ to _____)",
+     "points": 2,
+     "topic": "a",
+     "answerSource": "key",
+     "context": "The specimens at this station (no photos in the files) are Mineral A olivine and Rock B prehnite.",
+     "explanation": "Prehnite has a vitreous (glassy) to pearly luster.",
+     "accept": [
+      "vitreous to pearly",
+      "glassy to pearly",
+      "pearly to vitreous",
+      "vitreous, pearly"
+     ]
+    },
+    {
+     "id": "s8q11",
+     "num": "8.11",
+     "type": "free",
+     "prompt": "How does Rock B form? Give a short explanation (1-2 sentences).",
+     "points": 3,
+     "topic": "a",
+     "answerSource": "key",
+     "context": "The specimens at this station (no photos in the files) are Mineral A olivine and Rock B prehnite.",
+     "explanation": "Prehnite grows from low-temperature hydrothermal fluids in vesicles of basalt, typically as botryoidal crusts.",
+     "rubric": [
+      {
+       "text": "Botryoidal (grape-like) masses",
+       "pts": 1
+      },
+      {
+       "text": "Stalactitic masses",
+       "pts": 1
+      },
+      {
+       "text": "Found in cavities / in volcanic rocks (basalt)",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "It typically forms as botryoidal (grape-like) or stalactitic masses deposited by low-temperature hydrothermal fluids in cavities of volcanic rocks such as basalt."
+    }
+   ]
+  },
+  {
+   "title": "Station 9: Petrography [31]",
+   "context": "The station sheet shows images A and B (thin-section photomicrographs) and image C (a labeled microscope image: lab = labradorite, ab = albite, qz = quartz).",
+   "questions": [
+    {
+     "id": "s9q1",
+     "num": "9.1",
+     "type": "short",
+     "prompt": "_____ is the process of creating thin sections of rock to be observed like the images on the station sheet.",
+     "points": 2,
+     "topic": "c",
+     "answerSource": "key",
+     "explanation": "Rock slices are ground to about 30 μm thick and mounted on glass so light passes through: petrographic thin sectioning.",
+     "accept": [
+      "petrographic thin sectioning",
+      "thin sectioning",
+      "petrographic",
+      "petrography",
+      "thin section preparation"
+     ]
+    },
+    {
+     "id": "s9q2",
+     "num": "9.2",
+     "type": "short",
+     "prompt": "_____ is the name of image C (the type of image).",
+     "points": 1,
+     "topic": "a",
+     "answerSource": "key",
+     "explanation": "Images taken through a microscope are photomicrographs (micrographs).",
+     "figures": [
+      {
+       "src": 2,
+       "page": 10,
+       "imgs": [
+        "p10i1"
+       ]
+      }
+     ],
+     "accept": [
+      "photomicrograph",
+      "photomicrographs",
+      "micrograph",
+      "SEM micrograph"
+     ]
+    },
+    {
+     "id": "s9q3",
+     "num": "9.3",
+     "type": "mc",
+     "prompt": "Image C is using what type of microscope?",
+     "points": 2,
+     "topic": "a",
+     "answerSource": "key",
+     "explanation": "The grayscale image with a scale bar and labeled phases, showing surface relief and fractures, is a (backscattered) scanning electron microscope image.",
+     "figures": [
+      {
+       "src": 2,
+       "page": 10,
+       "imgs": [
+        "p10i1"
+       ]
+      }
+     ],
+     "choices": [
+      "X-ray",
+      "Scanning electron",
+      "Light",
+      "Polarized light",
+      "Electron"
+     ],
+     "answer": 1
+    },
+    {
+     "id": "s9q5a",
+     "num": "9.5a",
+     "type": "short",
+     "prompt": "Mineral A exhibits _____ (an optical effect).",
+     "points": 1,
+     "topic": "a",
+     "answerSource": "key",
+     "context": "Mineral A at this station is labradorite (no photo of the specimen in the files).",
+     "explanation": "Labradorite shows labradorescence, a play of blue-green iridescent color from light interfering in thin exsolution lamellae.",
+     "accept": [
+      "labradorescence",
+      "iridescence",
+      "schiller",
+      "play of color"
+     ]
+    },
+    {
+     "id": "s9q5b",
+     "num": "9.5b",
+     "type": "short",
+     "prompt": "Because of that, what kind of light would need to be used when viewing this mineral?",
+     "points": 1,
+     "topic": "a",
+     "answerSource": "key",
+     "context": "Mineral A at this station is labradorite (no photo of the specimen in the files).",
+     "explanation": "The key's answer is polarized light.",
+     "accept": [
+      "polarized",
+      "polarized light",
+      "cross-polarized",
+      "polarised"
+     ]
+    },
+    {
+     "id": "s9q6",
+     "num": "9.6",
+     "type": "short",
+     "prompt": "Albite shows a _____ twinning pattern.",
+     "points": 2,
+     "topic": "a",
+     "answerSource": "key",
+     "explanation": "Albite twinning is polysynthetic: many parallel lamellae that look like stripes (barcode) under crossed polars.",
+     "accept": [
+      "striped",
+      "polysynthetic",
+      "lamellar",
+      "albite",
+      "barcode",
+      "parallel striped",
+      "stripes"
+     ]
+    },
+    {
+     "id": "s9q7",
+     "num": "9.7",
+     "type": "mc",
+     "prompt": "In image C, and given your answer to question 3, is it possible to determine whether quartz is present in the microscopy image?",
+     "points": 2,
+     "topic": "a",
+     "answerSource": "key",
+     "explanation": "An electron image alone shows texture/brightness, not mineral identity; it must be combined with other techniques (e.g., EDS chemical analysis) to confirm quartz.",
+     "figures": [
+      {
+       "src": 2,
+       "page": 10,
+       "imgs": [
+        "p10i1"
+       ]
+      }
+     ],
+     "choices": [
+      "Yes, you only need to identify the mineral's surface texture to confirm it is quartz",
+      "No, you must combine it with other techniques to determine it is quartz.",
+      "Yes, mineral composition can be determined by analyzing the image and plane polarized light found within it.",
+      "No, given the answer to question three it is not possible because the microscopy used is relatively inexpensive, and has a high rate of error."
+     ],
+     "answer": 1
+    },
+    {
+     "id": "s9q8",
+     "num": "9.8",
+     "type": "mc",
+     "prompt": "True or False: Lots of cleavage makes it easier to see the minerals in these images.",
+     "points": 1,
+     "topic": "a",
+     "answerSource": "key",
+     "explanation": "The key's answer is false: abundant cleavage cracks and fractures clutter the image rather than make minerals easier to see.",
+     "choices": [
+      "True",
+      "False"
+     ],
+     "answer": 1
+    },
+    {
+     "id": "s9q9",
+     "num": "9.9",
+     "type": "mc",
+     "prompt": "What is the difference between plane polarized light and crossed polarized light?",
+     "points": 2,
+     "topic": "a",
+     "answerSource": "key",
+     "explanation": "PPL passes through one polarizer (vibrating in one plane); XPL adds a second polarizer (analyzer) at 90° to the first.",
+     "choices": [
+      "Plane-polarized light has no electric field in its single plane, while cross-polarized light is created when plane polarized light passes through a second polarizer 270 degrees to the first.",
+      "Cross polarized light is passed through two polarizers that are oriented at a 90-degree angle to each other. Plane-polarized light by definition is light waves where the electric field oscillations are restricted to a single plane perpendicular to the direction of propagation.",
+      "Cross polarized light or XPL has two polarizers while PPL vibrates in more than two directions.",
+      "Cross polarized light is passed through two polarizers that are oriented at a 270-degree angle to each other. Plane-polarized light by definition is light waves where the electric field oscillations are restricted to a single plane perpendicular to the direction of propagation."
+     ],
+     "answer": 1
+    },
+    {
+     "id": "s9q10",
+     "num": "9.10",
+     "type": "mc",
+     "prompt": "How do you adjust a polarizing microscope to view interference colors?",
+     "points": 2,
+     "topic": "a",
+     "answerSource": "key",
+     "explanation": "Interference colors appear only under crossed polars, so insert the analyzer first, then rotate the stage to find maximum brightness.",
+     "choices": [
+      "1) Insert polarizer 2) rotate stage to find maximum brightness of birefringent minerals 3) insert the analyzer to create crossed polars.",
+      "1) Insert polarizer 2) insert analyzer to create crossed polars 3) rotate stage to find maximum brightness of birefringent minerals."
+     ],
+     "answer": 1
+    },
+    {
+     "id": "s9q11",
+     "num": "9.11",
+     "type": "mc",
+     "prompt": "How can you determine birefringence using a polarized microscope?",
+     "points": 2,
+     "topic": "a",
+     "answerSource": "key",
+     "explanation": "Under XPL the interference color (with known thickness) is read off the Michel-Lévy chart to get birefringence.",
+     "choices": [
+      "Only use PPL (plane polarized light) then compare to a Michel-Lévy chart",
+      "Use cross polarized light (XPL) and note its interference colors",
+      "Use cross polarized light and note its interference colors using only a Raith-Sørensen chart",
+      "Use cross polarized light and note its interference colors using a Michel-Lévy chart"
+     ],
+     "answer": 3
+    },
+    {
+     "id": "s9q12",
+     "num": "9.12",
+     "type": "mc",
+     "prompt": "How can you tell if a mineral is isotropic or anisotropic? How does anisotropy relate to crystal structure?",
+     "points": 2,
+     "topic": "a",
+     "answerSource": "key",
+     "explanation": "Isotropic (cubic or amorphous) minerals stay extinct under crossed polars; anisotropic ones have direction-dependent refractive indices and show birefringence.",
+     "choices": [
+      "Anisotropic minerals exhibit birefringence; isotropic minerals stay black under crossed polars at all stage rotations. Anisotropy occurs when a mineral has different refractive indices in different crystallographic directions.",
+      "Anisotropic minerals stay black under crossed polars at all stage rotations, while isotropic minerals exhibit birefringence. Isotropy occurs when a mineral has different refractive indices in different crystallographic directions."
+     ],
+     "answer": 0
+    },
+    {
+     "id": "s9q13",
+     "num": "9.13",
+     "type": "mc",
+     "prompt": "Which image is of igneous and which is of metamorphic?",
+     "points": 3,
+     "topic": "e",
+     "answerSource": "key",
+     "explanation": "Image A shows randomly oriented, interlocking euhedral crystals in a groundmass (igneous); image B shows minerals aligned in a foliation (metamorphic).",
+     "figures": [
+      {
+       "src": 2,
+       "page": 9,
+       "imgs": [
+        "p9i1"
+       ]
+      },
+      {
+       "src": 2,
+       "page": 9,
+       "imgs": [
+        "p9i2"
+       ]
+      }
+     ],
+     "choices": [
+      "Igneous is image B and metamorphic is image A",
+      "Igneous is image A and metamorphic is image B"
+     ],
+     "answer": 1
+    },
+    {
+     "id": "s9q14",
+     "num": "9.14",
+     "type": "mc",
+     "prompt": "How can you use cleavage and relief together to identify a mineral?",
+     "points": 3,
+     "topic": "a",
+     "answerSource": "key",
+     "explanation": "Cleavage traces show the number and angle of breakage planes; relief is how strongly a grain stands out from its neighbors (refractive-index contrast).",
+     "choices": [
+      "Cleavage shows how many planes a mineral breaks along while relief shows the contrast between the mineral and its surroundings.",
+      "Relief shows how many planes a mineral breaks along while cleavage shows the contrast between the mineral and its surroundings."
+     ],
+     "answer": 0
+    },
+    {
+     "id": "s9q15",
+     "num": "9.15",
+     "type": "short",
+     "prompt": "A mineral with high relief and cleavage planes that intersect at 90 degrees is likely a cubic mineral, while a mineral with high relief and cleavage planes that intersect at 60 and 120 degrees is likely a _____ mineral, like calcite often is.",
+     "points": 2,
+     "topic": "a",
+     "answerSource": "key",
+     "explanation": "Calcite's three cleavages make rhombohedra, with traces meeting at about 60°/120° in section.",
+     "accept": [
+      "rhombohedral",
+      "trigonal",
+      "hexagonal"
+     ]
+    },
+    {
+     "id": "s9q16",
+     "num": "9.16",
+     "type": "mc",
+     "prompt": "True or False: Pleochroism is observed in plane polarized light, not cross polarized light.",
+     "points": 1,
+     "topic": "a",
+     "answerSource": "key",
+     "explanation": "Pleochroism (color change on rotating the stage) is a PPL property; in XPL interference colors mask it.",
+     "choices": [
+      "True",
+      "False"
+     ],
+     "answer": 0
+    }
+   ]
+  },
+  {
+   "title": "Station 10: Secondary Copper Minerals [26]",
+   "questions": [
+    {
+     "id": "s10q1",
+     "num": "10.1",
+     "type": "short",
+     "prompt": "All of the minerals presented at this table are _____ copper minerals.",
+     "points": 2,
+     "topic": "b",
+     "answerSource": "key",
+     "context": "The specimens at this station (no photos in the files) are Mineral A azurite, Mineral B malachite, Mineral C chrysocolla and Mineral D aragonite.",
+     "explanation": "Azurite, malachite and chrysocolla form in the oxidized zone by alteration of primary copper sulfides: secondary minerals.",
+     "accept": [
+      "secondary",
+      "secondary copper minerals",
+      "supergene",
+      "oxidized-zone"
+     ]
+    },
+    {
+     "id": "s10q6",
+     "num": "10.6",
+     "type": "free",
+     "prompt": "Under increasingly oxidizing and neutral pH conditions, chalcopyrite (CuFeS₂) is weathered. What sequence of secondary minerals might form, and why might azurite appear before malachite (include other minerals in natural sequence if relevant)?",
+     "points": 4,
+     "topic": "b",
+     "answerSource": "key",
+     "context": "The specimens at this station (no photos in the files) are Mineral A azurite, Mineral B malachite, Mineral C chrysocolla and Mineral D aragonite.",
+     "explanation": "Oxidation of chalcopyrite releases Cu²⁺ that reprecipitates as carbonates; azurite needs more CO₂ and slightly lower pH than malachite.",
+     "rubric": [
+      {
+       "text": "Lists a correct secondary mineral that forms (e.g., chalcocite/covellite, cuprite, azurite, malachite, chrysocolla, goethite/limonite)",
+       "pts": 2
+      },
+      {
+       "text": "Explains azurite before malachite: azurite is stable at slightly lower pH and higher CO₂; as conditions become less acidic (or CO₂ drops), malachite becomes stable",
+       "pts": 2
+      }
+     ],
+     "modelAnswer": "Chalcopyrite oxidizes (with iron going to limonite/goethite) and Cu²⁺ may form chalcocite/covellite, cuprite, then azurite, malachite and chrysocolla. Azurite is stable at slightly lower pH and higher CO₂ partial pressure; as the water becomes less acidic or loses CO₂, malachite becomes the stable phase, so azurite often forms first and later alters to malachite."
+    },
+    {
+     "id": "s10q7",
+     "num": "10.7",
+     "type": "mc",
+     "prompt": "Using an Eh-pH diagram for the Cu-C-O-H system, describe the stability fields of minerals A through C. What does the presence of Mineral C indicate about silica activity and groundwater chemistry?",
+     "points": 2,
+     "topic": "b",
+     "answerSource": "key",
+     "context": "The specimens at this station (no photos in the files) are Mineral A azurite, Mineral B malachite, Mineral C chrysocolla and Mineral D aragonite.",
+     "explanation": "Chrysocolla, a hydrous copper silicate, needs silica-rich water, typically in extensively leached oxide and enrichment zones at near-neutral pH.",
+     "choices": [
+      "Mineral C indicates low silica activity and often more neutral and slightly basic conditions, typical of less extensive leaching zones.",
+      "Mineral C indicates high silica activity and often more neutral to slightly basic pH conditions, typical of more extensive leaching and secondary enrichment zones.",
+      "Typical in more extensive leaching zones and primary enrichment zones only.",
+      "Mineral C indicates a moderate level of silica activity and often neutral to slightly basic pH conditions; this is typical of extensive leaching and secondary enrichment zones."
+     ],
+     "answer": 1
+    },
+    {
+     "id": "s10q8",
+     "num": "10.8",
+     "type": "mc",
+     "prompt": "How do minerals A and B act as natural buffers against acid mine drainage in oxidized copper deposits?",
+     "points": 2,
+     "topic": "b",
+     "answerSource": "key",
+     "context": "The specimens at this station (no photos in the files) are Mineral A azurite, Mineral B malachite, Mineral C chrysocolla and Mineral D aragonite.",
+     "explanation": "Carbonate minerals consume H⁺ (CO₃²⁻ + 2H⁺ → H₂O + CO₂), neutralizing acidic water.",
+     "choices": [
+      "Oxidizing consumes the H⁺ ions and neutralizes acidic conditions",
+      "Their precipitation consumes H⁺ ions and acidifies basic solutions",
+      "Their precipitation consumes H⁺ ions and neutralizes acidic solutions",
+      "Their precipitation consumes H⁺ ions and basifies acidic solutions"
+     ],
+     "answer": 2
+    },
+    {
+     "id": "s10q9",
+     "num": "10.9",
+     "type": "short",
+     "prompt": "All but one of the minerals contains CO₃. Which one does not?",
+     "points": 2,
+     "topic": "b",
+     "answerSource": "key",
+     "context": "The specimens at this station (no photos in the files) are Mineral A azurite, Mineral B malachite, Mineral C chrysocolla and Mineral D aragonite.",
+     "explanation": "Chrysocolla is a hydrous copper silicate; azurite and malachite are copper carbonates and aragonite is CaCO₃.",
+     "accept": [
+      "chrysocolla",
+      "Mineral C",
+      "C"
+     ]
+    },
+    {
+     "id": "s10q10",
+     "num": "10.10",
+     "type": "free",
+     "prompt": "What two copper carbonates are sensitive to pH and CO₂ when forming?",
+     "points": 2,
+     "topic": "b",
+     "answerSource": "key",
+     "context": "The specimens at this station (no photos in the files) are Mineral A azurite, Mineral B malachite, Mineral C chrysocolla and Mineral D aragonite.",
+     "explanation": "Azurite, Cu₃(CO₃)₂(OH)₂, and malachite, Cu₂CO₃(OH)₂, trade places as pH and CO₂ change.",
+     "rubric": [
+      {
+       "text": "Azurite (Mineral A)",
+       "pts": 1
+      },
+      {
+       "text": "Malachite (Mineral B)",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Azurite and malachite."
+    },
+    {
+     "id": "s10q11",
+     "num": "10.11",
+     "type": "mc",
+     "prompt": "Both Mineral B and Mineral D are carbonate minerals. Explain why one may precipitate under slightly more acidic conditions than the other.",
+     "points": 2,
+     "topic": "b",
+     "answerSource": "claude",
+     "confidence": "medium",
+     "context": "The specimens at this station (no photos in the files) are Mineral A azurite, Mineral B malachite, Mineral C chrysocolla and Mineral D aragonite.",
+     "explanation": "Copper carbonates are far less soluble than calcium carbonate, so malachite can precipitate at lower pH than aragonite, which needs higher pH and more carbonate. Choice A is the intended answer (its last clause should say higher pH); choice B wrongly says they precipitate together.",
+     "choices": [
+      "Cu²⁺ forms stable complexes at lower pH than Ca²⁺, so Mineral B can precipitate earlier in more acidic or oxidizing waters, while Mineral D requires lower pH and carbonate availability/solubility.",
+      "Mineral B precipitates earlier in less acidic water and Mineral D requires the same environment. They precipitate out at the same time."
+     ],
+     "answer": 0
+    }
+   ]
+  },
+  {
+   "title": "Station 11: Sulfur and Pyrite [18]",
+   "questions": [
+    {
+     "id": "s11q3",
+     "num": "11.3",
+     "type": "free",
+     "prompt": "List two common environments of these minerals.",
+     "points": 2,
+     "topic": "f",
+     "answerSource": "key",
+     "context": "The specimens at this station (no photos in the files) are Mineral A sulfur and Mineral/Rock B pyrite.",
+     "explanation": "Sulfur and pyrite both form where sulfur-rich hot fluids or magmas are present.",
+     "rubric": [
+      {
+       "text": "First environment: hydrothermal veins (or volcanic fumaroles/hot springs, black smokers)",
+       "pts": 1
+      },
+      {
+       "text": "Second: magmatic sulfide deposits (or sedimentary/evaporite settings such as salt domes, black shales)",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Hydrothermal veins and magmatic sulfide deposits (also volcanic fumaroles and sedimentary settings)."
+    },
+    {
+     "id": "s11q4",
+     "num": "11.4",
+     "type": "short",
+     "prompt": "Common name for Rock B:",
+     "points": 1,
+     "topic": "a",
+     "answerSource": "key",
+     "context": "The specimens at this station (no photos in the files) are Mineral A sulfur and Mineral/Rock B pyrite.",
+     "explanation": "Pyrite's brassy yellow metallic look fooled prospectors: fool's gold.",
+     "accept": [
+      "fool's gold",
+      "fools gold"
+     ]
+    },
+    {
+     "id": "s11q5",
+     "num": "11.5",
+     "type": "short",
+     "prompt": "What is the hardness of this mineral (Rock B)?",
+     "points": 2,
+     "topic": "a",
+     "answerSource": "key",
+     "context": "The specimens at this station (no photos in the files) are Mineral A sulfur and Mineral/Rock B pyrite.",
+     "explanation": "Pyrite has a Mohs hardness of 6-6.5, much harder than gold (2.5-3).",
+     "accept": [
+      "6-6.5",
+      "6 to 6.5",
+      "6–6.5",
+      "6",
+      "6.5"
+     ]
+    },
+    {
+     "id": "s11q6",
+     "num": "11.6",
+     "type": "short",
+     "prompt": "Crystal system (of Rock B)?",
+     "points": 2,
+     "topic": "a",
+     "answerSource": "key",
+     "context": "The specimens at this station (no photos in the files) are Mineral A sulfur and Mineral/Rock B pyrite.",
+     "explanation": "Pyrite is isometric (cubic), forming cubes, pyritohedra and octahedra.",
+     "accept": [
+      "isometric",
+      "cubic"
+     ]
+    },
+    {
+     "id": "s11q7",
+     "num": "11.7",
+     "type": "mc",
+     "prompt": "Where does the sulfur that forms Rock B at subduction zones come from?",
+     "points": 2,
+     "topic": "f",
+     "answerSource": "key",
+     "context": "The specimens at this station (no photos in the files) are Mineral A sulfur and Mineral/Rock B pyrite.",
+     "explanation": "Sulfur comes from subducted sediments, seawater sulfate in altered oceanic crust, and slab-derived volcanic gases.",
+     "choices": [
+      "Volcanic gases released from the subducting slab",
+      "Sulfur-bearing sediments, seawater sulfates, and volcanic gases released from the subducting slab",
+      "Seawater only",
+      "Other sediments found on land that end up in seawater, as well as volcanic gases from subduction zones"
+     ],
+     "answer": 1
+    },
+    {
+     "id": "s11q8",
+     "num": "11.8",
+     "type": "mc",
+     "prompt": "Why do black smokers emit \"black smoke\"?",
+     "points": 2,
+     "topic": "f",
+     "answerSource": "key",
+     "explanation": "Hot, metal- and sulfide-rich vent fluid mixes with cold seawater, instantly precipitating fine black iron sulfide particles.",
+     "choices": [
+      "Because superheated, mineral-rich water reacts with cold, oxygen-rich seawater, forming a black precipitate",
+      "Superheated water that is not mineral rich. Reaction causes iron and sulfur to precipitate out as a dark color."
+     ],
+     "answer": 0
+    },
+    {
+     "id": "s11q9",
+     "num": "11.9",
+     "type": "mc",
+     "prompt": "True or False: Mineral A is an accessory mineral and not a major rock-forming mineral.",
+     "points": 1,
+     "topic": "a",
+     "answerSource": "key",
+     "context": "The specimens at this station (no photos in the files) are Mineral A sulfur and Mineral/Rock B pyrite.",
+     "explanation": "The key marks this false: native sulfur isn't classed as an accessory mineral of rocks; it forms its own deposits (fumaroles, salt domes, evaporites).",
+     "choices": [
+      "True",
+      "False"
+     ],
+     "answer": 1
+    },
+    {
+     "id": "s11q10",
+     "num": "11.10",
+     "type": "mc",
+     "prompt": "Why is Rock B more common in mafic igneous rocks than felsic ones?",
+     "points": 2,
+     "topic": "c",
+     "answerSource": "key",
+     "context": "The specimens at this station (no photos in the files) are Mineral A sulfur and Mineral/Rock B pyrite.",
+     "explanation": "Mafic magmas are richer in iron and dissolved sulfide, while oxidizing felsic magmas hold sulfur as sulfate and have less iron.",
+     "choices": [
+      "Mafic magmas contain more magnesium and sulfate while felsic magmas are more oxidizing and sulfur-rich",
+      "Mafic magmas contain more iron and sulfur while felsic magmas are more oxidizing and sulfur-poor"
+     ],
+     "answer": 1
+    }
+   ]
+  },
+  {
+   "title": "Station 12: Quartz [20]",
+   "questions": [
+    {
+     "id": "s12q1",
+     "num": "12.1",
+     "type": "mc",
+     "prompt": "Why is amethyst purple?",
+     "points": 2,
+     "topic": "a",
+     "answerSource": "key",
+     "explanation": "Amethyst's color comes from iron impurities whose oxidation state (Fe⁴⁺ color centers) is changed by natural irradiation.",
+     "choices": [
+      "Natural radiation as well as manganese",
+      "Transition metals like manganese or chromium",
+      "Iron oxidation state impurity in the environment",
+      "Wavelength of transitional metal impurities found in the mineral"
+     ],
+     "answer": 2
+    },
+    {
+     "id": "s12q2",
+     "num": "12.2",
+     "type": "mc",
+     "prompt": "How does γ-irradiation affect quartz color centers?",
+     "points": 2,
+     "topic": "b",
+     "answerSource": "key",
+     "explanation": "Gamma rays knock electrons loose, creating hole centers at Al³⁺ and Fe³⁺ sites that absorb light (smoky and amethyst colors).",
+     "choices": [
+      "It decreases Fe³⁺ → Fe²⁺, removing all color centers",
+      "It creates or enhances electron-trap defects around Al and Fe, deepening color (chromophores)",
+      "It rearranges Si-O bonds into amorphous silica",
+      "It converts quartz into chalcedony"
+     ],
+     "answer": 1
+    },
+    {
+     "id": "s12q3",
+     "num": "12.3",
+     "type": "mc",
+     "prompt": "Compare the chromophores in amethyst, citrine, rose quartz and smoky quartz.",
+     "points": 2,
+     "topic": "b",
+     "answerSource": "key",
+     "explanation": "Amethyst: irradiated Fe; citrine: Fe³⁺; rose: microscopic dumortierite fibers/Ti; smoky: irradiated Al centers.",
+     "choices": [
+      "All four are colored by Ti⁴⁺ substituting for Si⁴⁺",
+      "Amethyst (Fe⁴⁺), citrine (Fe³⁺), rose quartz (Ti impurities), smoky quartz (Mn)",
+      "Amethyst (Fe⁴⁺ + irradiation), citrine (Fe³⁺), rose quartz (Ti + fibrous dumortierite inclusions), smoky quartz (Al centers + irradiation)",
+      "All four varieties have identical color mechanisms"
+     ],
+     "answer": 2
+    },
+    {
+     "id": "s12q4",
+     "num": "12.4",
+     "type": "mc",
+     "prompt": "Tiebreaker: A hydrothermal fluid at 400 °C and 1 kbar contains 1,000 ppm silica. If it cools to 200 °C, how will quartz saturation change?",
+     "points": 2,
+     "topic": "f",
+     "answerSource": "key",
+     "explanation": "Silica solubility drops sharply with falling temperature, so the cooling fluid becomes oversaturated and deposits quartz (how quartz veins form).",
+     "choices": [
+      "Fluid becomes undersaturated → quartz dissolves",
+      "Silica solubility increases → massive dissolution",
+      "Fluid becomes oversaturated → quartz precipitates",
+      "Silica concentration stays constant"
+     ],
+     "answer": 2
+    },
+    {
+     "id": "s12q5",
+     "num": "12.5",
+     "type": "mc",
+     "prompt": "How do pegmatitic gemstones (beryl, topaz, tourmaline) reflect fractional crystallization of granitic magmas?",
+     "points": 2,
+     "topic": "c",
+     "answerSource": "key",
+     "explanation": "Be, B, F and other incompatible elements concentrate in the last water-rich melt of a granite, which crystallizes as pegmatite.",
+     "choices": [
+      "They form during mantle melting at high pressure",
+      "Their formation requires basaltic magma",
+      "They crystallize from late-stage, water-rich, incompatible-element melts",
+      "They form only via high-grade metamorphism"
+     ],
+     "answer": 2
+    },
+    {
+     "id": "s12q6",
+     "num": "12.6",
+     "type": "mc",
+     "prompt": "Explain how quartz alteration zones can vector toward ore bodies in porphyry systems.",
+     "points": 2,
+     "topic": "f",
+     "answerSource": "key",
+     "explanation": "Quartz veining and quartz-sericite (phyllic) alteration intensify toward the mineralized core of a porphyry system.",
+     "choices": [
+      "Quartz zones occur farthest from ore and indicate distal alteration",
+      "Increasing quartz abundance and intensity of quartz-sericite alteration mark proximity to the porphyry core",
+      "Quartz indicates low-temperature meteoric alteration only",
+      "Quartz abundance is unrelated to metal deposition"
+     ],
+     "answer": 1
+    },
+    {
+     "id": "s12q7",
+     "num": "12.7",
+     "type": "mc",
+     "prompt": "How does the refractive index vary among quartz varieties with different trace element compositions?",
+     "points": 2,
+     "topic": "a",
+     "answerSource": "key",
+     "explanation": "Substituting heavier or different ions changes the structure's polarizability slightly, nudging the refractive index up a little.",
+     "choices": [
+      "Trace elements have no effect on refractive index",
+      "Higher trace-element substitution (Fe, Al, Ti) slightly increases refractive index",
+      "All colored quartz has lower refractive index than clear quartz",
+      "Refractive index is controlled only by grain size"
+     ],
+     "answer": 1
+    },
+    {
+     "id": "s12q8",
+     "num": "12.8",
+     "type": "mc",
+     "prompt": "How do metamorphic fluids produce rose quartz in shear zones?",
+     "points": 2,
+     "topic": "a",
+     "answerSource": "key",
+     "explanation": "Massive rose quartz owes its pink color to microscopic fibrous inclusions (dumortierite-like, with Ti) formed from fluids.",
+     "choices": [
+      "By heating quartz until it melts and recrystallizes",
+      "By introducing Ti-bearing fluids that form fibrous inclusions during deformation",
+      "By replacing quartz with feldspar",
+      "By forming graphite inclusions"
+     ],
+     "answer": 1
+    },
+    {
+     "id": "s12q9",
+     "num": "12.9",
+     "type": "mc",
+     "prompt": "How do quartz veins record plate boundary activity?",
+     "points": 2,
+     "topic": "f",
+     "answerSource": "key",
+     "explanation": "Silica-rich fluids moving along faults and fractures created by tectonic stress precipitate quartz veins.",
+     "choices": [
+      "They form only at mid-ocean ridges",
+      "They require no tectonic activity",
+      "They only occur in cratons",
+      "They precipitate in faults"
+     ],
+     "answer": 3
+    },
+    {
+     "id": "s12q10",
+     "num": "12.10",
+     "type": "mc",
+     "prompt": "In which tectonic environments do beryl and tourmaline crystallize?",
+     "points": 2,
+     "topic": "c",
+     "answerSource": "key",
+     "explanation": "Beryl and tourmaline are typical of granitic (often S-type) pegmatites in granite provinces.",
+     "choices": [
+      "Both form only in oceanic crust",
+      "Beryl forms in volcanic arcs; tourmaline forms only in basalts",
+      "Both crystallize in S-type pegmatites in various granite provinces",
+      "Both require ultramafic rocks"
+     ],
+     "answer": 2
+    }
+   ]
+  }
+ ]
+}

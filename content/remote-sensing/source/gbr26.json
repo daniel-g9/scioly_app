@@ -1,0 +1,667 @@
+{
+ "id": "gbr26",
+ "title": "Greenbrier Invitational 2026",
+ "tournament": "Greenbrier Invitational",
+ "year": 2026,
+ "division": "C",
+ "timeLimit": 50,
+ "officialKey": true,
+ "notes": "Answers are from the official key (Greenbrier Invitational, January 10, 2026). Corrected: 2 (albedo measures reflection, not absorption) and the wavelength in 9's drawing rubric (the key's 700 nm is red light, not a radio wave). The key's matching answer for 16 has a typo and leaves out elemental carbon, so 16j is Claude's answer. Question 20 can't be solved from the printed data alone: the key's -19 °C uses Landsat 8's standard band 10 radiance factors, which are added to the data here.",
+ "skipped": [],
+ "sections": [
+  {
+   "title": "Beams, Mirrors, and Machines in Orbit",
+   "questions": [
+    {
+     "id": "q1",
+     "num": "1",
+     "type": "mc",
+     "prompt": "Which of the following best describes polarization?",
+     "points": 1,
+     "topic": "a",
+     "answerSource": "key",
+     "explanation": "Polarization is the orientation of a light wave's oscillation; reflection off surfaces like water or glass preferentially leaves the waves vibrating in one direction (which polarized sunglasses block). (Tiebreaker 4)",
+     "choices": [
+      "When light hits an opaque object, it is absorbed",
+      "When light is reflected, light waves could align in a specific direction",
+      "When light is refracted, its waves will always align 90° with the normal",
+      "When light passes through glass, its waves scatter into different directions"
+     ],
+     "answer": 1
+    },
+    {
+     "id": "q2",
+     "num": "2",
+     "type": "mc",
+     "prompt": "What is albedo a measure of?",
+     "points": 1,
+     "topic": "e",
+     "answerSource": "corrected",
+     "explanation": "Corrected: the key marks Absorption, but albedo is the fraction of incoming radiation that a surface reflects (0 = absorbs everything, 1 = reflects everything).",
+     "choices": [
+      "Absorption",
+      "Reflection",
+      "Transparency",
+      "Fulfillment of one's quest to seek knowledge in an attempt to unravel the secrets of climatology, astronomy, and the very functions of the universe itself"
+     ],
+     "answer": 1
+    },
+    {
+     "id": "q3",
+     "num": "3",
+     "type": "free",
+     "prompt": "How does a prism create a spectrum when white light passes through it? Explain in words (a diagram is optional).",
+     "points": 1,
+     "topic": "a",
+     "answerSource": "key",
+     "explanation": "Dispersion: the refractive index depends on wavelength.",
+     "rubric": [
+      {
+       "text": "Each color (wavelength/frequency) is refracted (bent) by a different amount, spreading white light into a spectrum",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "White light is a mix of wavelengths. Glass has a slightly different refractive index for each wavelength (dispersion), so each color bends by a different amount as it enters and leaves the prism (violet most, red least), spreading the light into a spectrum."
+    },
+    {
+     "id": "q4",
+     "num": "4",
+     "type": "mc",
+     "prompt": "Which scientist conducted a famous experiment in which he shone white light through a prism?",
+     "points": 0.5,
+     "topic": "a",
+     "answerSource": "key",
+     "explanation": "Newton showed in the 1660s that a prism splits white light into colors and a second prism recombines them. (Tiebreaker 3)",
+     "choices": [
+      "Christian Huygens",
+      "Isaac Newton",
+      "Albert Einstein",
+      "Johannes Kepler"
+     ],
+     "answer": 1
+    },
+    {
+     "id": "q5",
+     "num": "5",
+     "type": "mc",
+     "prompt": "What is the full form of LIDAR?",
+     "points": 0.5,
+     "topic": "a",
+     "answerSource": "key",
+     "explanation": "LIDAR = Light Detection and Ranging.",
+     "choices": [
+      "Light Detection and Ranging",
+      "Light Indication, Detection, and Ranging",
+      "Large Indicative Arc Radar",
+      "Long Implicit Directional Arbitrary Reconnaissance"
+     ],
+     "answer": 0
+    },
+    {
+     "id": "q6",
+     "num": "6",
+     "type": "free",
+     "prompt": "Explain the difference between active and passive sensors. (Tiebreaker 1)",
+     "points": 2,
+     "topic": "a",
+     "answerSource": "key",
+     "explanation": "The difference is whether the sensor supplies its own illumination.",
+     "rubric": [
+      {
+       "text": "Active sensors provide their own source of energy/light and measure what returns",
+       "pts": 1
+      },
+      {
+       "text": "Passive sensors detect energy from another source (reflected sunlight or emitted radiation)",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Active sensors (radar, lidar) emit their own energy and measure the signal that comes back. Passive sensors (cameras, radiometers) only detect energy from another source, such as reflected sunlight or thermal radiation emitted by the surface."
+    },
+    {
+     "id": "q7",
+     "num": "7",
+     "type": "free",
+     "prompt": "How do radar guns work (hint: use your understanding of the properties of light)? Also include whether they are active or passive sensors. (Tiebreaker 2)",
+     "points": 2,
+     "topic": "a",
+     "answerSource": "key",
+     "explanation": "Doppler shift is proportional to the target's speed along the beam.",
+     "rubric": [
+      {
+       "text": "They emit radio waves and measure the Doppler (frequency) shift of the waves reflected off the moving object to find its speed",
+       "pts": 1
+      },
+      {
+       "text": "They are active sensors",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "A radar gun emits radio waves that bounce off the moving object. The reflected waves are Doppler shifted (higher frequency if approaching, lower if receding), and the size of the shift gives the object's speed. Because it supplies its own waves, it is an active sensor."
+    },
+    {
+     "id": "q8",
+     "num": "8",
+     "type": "free",
+     "prompt": "Name one use case where using a radar is superior to using an IR or UV sensor. Explain why.",
+     "points": 2,
+     "topic": "a",
+     "answerSource": "key",
+     "explanation": "Answers will vary; credit any use case explained by radar's longer wavelength.",
+     "rubric": [
+      {
+       "text": "A valid use case, e.g. imaging through clouds, smoke or rain, at night, long-range detection, bad weather",
+       "pts": 1
+      },
+      {
+       "text": "Reason: radar's longer (microwave) wavelengths pass through clouds/precipitation and it supplies its own illumination",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Mapping a hurricane or flood through cloud cover (or at night). Radar uses much longer microwave wavelengths that pass through clouds, smoke and rain that block IR and UV, and it provides its own signal so it works without sunlight."
+    },
+    {
+     "id": "q9",
+     "num": "9",
+     "type": "free",
+     "prompt": "Draw and label a graph with a sketch of a radio wave, with proper scaling and axes. Label nodes and antinodes, and annotate (on the graph) the distance that corresponds to the wavelength.",
+     "points": 5,
+     "topic": "a",
+     "answerSource": "corrected",
+     "explanation": "Corrected: the key says the peaks should be 700 nanometers apart, but 700 nm is red visible light. Radio waves have wavelengths from about 1 mm up to many kilometers, so the axis should be scaled in that range.",
+     "rubric": [
+      {
+       "text": "Sketch of a sine wave",
+       "pts": 1
+      },
+      {
+       "text": "Axes labeled and scaled to a radio wavelength (e.g. distance in meters, wavelength about 1 m; anything from about 1 mm to 100 km)",
+       "pts": 1
+      },
+      {
+       "text": "Nodes labeled (zero crossings between the highs and lows)",
+       "pts": 1
+      },
+      {
+       "text": "Antinodes labeled (the crests and troughs)",
+       "pts": 1
+      },
+      {
+       "text": "Wavelength annotated as the distance between two crests (or equivalent points)",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "A sine wave with the horizontal axis as distance (m) and the vertical axis as amplitude (field strength). With a 1 m wavelength, the crests are 1 m apart. Nodes are the points where the wave crosses zero; antinodes are the crests and troughs; the wavelength is marked as the distance from one crest to the next."
+    },
+    {
+     "id": "q10",
+     "num": "10",
+     "type": "free",
+     "prompt": "Besides their altitude, what are the three most significant differences between low, medium, and high orbit satellites?",
+     "points": 3,
+     "topic": "b",
+     "answerSource": "key",
+     "explanation": "All three follow from distance: higher orbits are slower, see more of Earth and take longer for signals to travel.",
+     "rubric": [
+      {
+       "text": "Orbital speed/period",
+       "pts": 1
+      },
+      {
+       "text": "Coverage area / number of satellites (constellation size) needed",
+       "pts": 1
+      },
+      {
+       "text": "Signal latency (delay)",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Orbital speed and period (LEO about 90 minutes, GEO 24 hours), the area each satellite covers and therefore how many are needed for global coverage, and signal latency (LEO has the shortest delay, GEO the longest)."
+    },
+    {
+     "id": "q11",
+     "num": "11",
+     "type": "free",
+     "prompt": "Speaking of constellation size required, how many Low-Earth Orbit, Medium-Earth Orbit, and Geosynchronous Orbit satellites would be required to cover Earth?",
+     "points": 3,
+     "topic": "b",
+     "answerSource": "key",
+     "explanation": "The higher the orbit, the bigger each satellite's footprint and the fewer satellites are needed.",
+     "rubric": [
+      {
+       "text": "LEO: a few hundred to several thousand",
+       "pts": 1
+      },
+      {
+       "text": "MEO: about 24",
+       "pts": 1
+      },
+      {
+       "text": "GEO: 3",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "LEO: from a few hundred to several thousand (e.g. Starlink). MEO: about 24 (e.g. GPS). GEO: 3 spaced 120° apart cover everything except the poles."
+    },
+    {
+     "id": "q12",
+     "num": "12",
+     "type": "mc",
+     "prompt": "Which of the following best describes a geosynchronous satellite?",
+     "points": 1,
+     "topic": "b",
+     "answerSource": "key",
+     "explanation": "A geosynchronous orbit matches Earth's rotation relative to the stars: one sidereal day (23 h 56 min).",
+     "choices": [
+      "A satellite with a period of one day",
+      "A satellite with a period of one sidereal day",
+      "A satellite with a frequency of one day",
+      "A satellite with a frequency of one sidereal day"
+     ],
+     "answer": 1
+    },
+    {
+     "id": "q13",
+     "num": "13",
+     "type": "free",
+     "prompt": "A Department of Defense satellite constellation provides an essential service for people worldwide. Pieces of software like Apple Maps and Google Maps use it to get you from place to place. How many satellites are in the constellation, and what is the essential service provided?",
+     "points": 2,
+     "topic": "b",
+     "answerSource": "key",
+     "explanation": "GPS satellites orbit at about 20,200 km in six orbital planes.",
+     "rubric": [
+      {
+       "text": "24 satellites (the baseline constellation; about 31 are active)",
+       "pts": 1
+      },
+      {
+       "text": "GPS: Global Positioning System (positioning, navigation and timing)",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "The Global Positioning System (GPS), with a baseline of 24 satellites in medium Earth orbit (about 31 operational today), provides positioning, navigation and timing."
+    },
+    {
+     "id": "q14",
+     "num": "14",
+     "type": "numeric",
+     "prompt": "A radio telescope receives an astronomical signal with an original signal power S and noise power N. An event increases the noise power by 300%. To compensate, the telescope applies a filter that reduces the noise by half but also reduces the signal power by 20%. The new signal-to-noise ratio can be written as k·(S/N). What is k?",
+     "points": 2,
+     "topic": "a",
+     "answerSource": "key",
+     "explanation": "A 300% increase makes the noise 4N; halving it gives 2N. The signal becomes 0.8S. New SNR = 0.8S/2N = 0.4·(S/N), so k = 0.4.",
+     "value": 0.4,
+     "tol": 0.01
+    }
+   ]
+  },
+  {
+   "title": "Everything Else the Rules Want Me to Write About",
+   "questions": [
+    {
+     "id": "q15",
+     "num": "15",
+     "type": "mc",
+     "prompt": "What happened to Landsat 6?",
+     "points": 1,
+     "topic": "a",
+     "answerSource": "key",
+     "explanation": "Landsat 6 launched in October 1993 but failed to reach orbit after its kick motor failed.",
+     "choices": [
+      "It reached orbit and collected data for 5 years",
+      "It never made it off the ground due to budget cuts",
+      "It made it off the ground, and stopped working in orbit",
+      "It made it off the ground, but never achieved orbit"
+     ],
+     "answer": 3
+    },
+    {
+     "id": "q16a",
+     "num": "16a",
+     "type": "mc",
+     "prompt": "Sulfate aerosols: which albedo range?",
+     "points": 1,
+     "topic": "a",
+     "answerSource": "key",
+     "explanation": "Sulfate scatters almost all light it interacts with: 0.97-1.00.",
+     "context": "Match each aerosol with its (single-scattering) albedo range. Some ranges may be used more than once, or not at all.",
+     "choices": [
+      "0.60–0.90",
+      "0.97–1.00",
+      "0.20–0.40",
+      "0.95–0.99",
+      "0.85–0.98",
+      "0.95–1.00",
+      "0.70–0.90",
+      "0.10–0.30",
+      "0.05–0.10",
+      "0.01–0.05"
+     ],
+     "answer": 1
+    },
+    {
+     "id": "q16b",
+     "num": "16b",
+     "type": "mc",
+     "prompt": "Sea salt: which albedo range?",
+     "points": 1,
+     "topic": "a",
+     "answerSource": "key",
+     "explanation": "Sea salt is almost purely scattering: 0.95-1.00.",
+     "context": "Match each aerosol with its (single-scattering) albedo range. Some ranges may be used more than once, or not at all.",
+     "choices": [
+      "0.60–0.90",
+      "0.97–1.00",
+      "0.20–0.40",
+      "0.95–0.99",
+      "0.85–0.98",
+      "0.95–1.00",
+      "0.70–0.90",
+      "0.10–0.30",
+      "0.05–0.10",
+      "0.01–0.05"
+     ],
+     "answer": 5
+    },
+    {
+     "id": "q16c",
+     "num": "16c",
+     "type": "mc",
+     "prompt": "Nitrate aerosols: which albedo range?",
+     "points": 1,
+     "topic": "a",
+     "answerSource": "key",
+     "explanation": "Nitrate aerosols are highly scattering: 0.95-0.99.",
+     "context": "Match each aerosol with its (single-scattering) albedo range. Some ranges may be used more than once, or not at all.",
+     "choices": [
+      "0.60–0.90",
+      "0.97–1.00",
+      "0.20–0.40",
+      "0.95–0.99",
+      "0.85–0.98",
+      "0.95–1.00",
+      "0.70–0.90",
+      "0.10–0.30",
+      "0.05–0.10",
+      "0.01–0.05"
+     ],
+     "answer": 3
+    },
+    {
+     "id": "q16d",
+     "num": "16d",
+     "type": "mc",
+     "prompt": "Secondary organic aerosols (SOA): which albedo range?",
+     "points": 1,
+     "topic": "a",
+     "answerSource": "key",
+     "explanation": "SOA are mostly scattering with slight absorption: 0.85-0.98.",
+     "context": "Match each aerosol with its (single-scattering) albedo range. Some ranges may be used more than once, or not at all.",
+     "choices": [
+      "0.60–0.90",
+      "0.97–1.00",
+      "0.20–0.40",
+      "0.95–0.99",
+      "0.85–0.98",
+      "0.95–1.00",
+      "0.70–0.90",
+      "0.10–0.30",
+      "0.05–0.10",
+      "0.01–0.05"
+     ],
+     "answer": 4
+    },
+    {
+     "id": "q16e",
+     "num": "16e",
+     "type": "mc",
+     "prompt": "Mineral dust (light-colored): which albedo range?",
+     "points": 1,
+     "topic": "a",
+     "answerSource": "key",
+     "explanation": "The key gives 0.70-0.90 for light-colored dust, which absorbs some blue and UV light.",
+     "context": "Match each aerosol with its (single-scattering) albedo range. Some ranges may be used more than once, or not at all.",
+     "choices": [
+      "0.60–0.90",
+      "0.97–1.00",
+      "0.20–0.40",
+      "0.95–0.99",
+      "0.85–0.98",
+      "0.95–1.00",
+      "0.70–0.90",
+      "0.10–0.30",
+      "0.05–0.10",
+      "0.01–0.05"
+     ],
+     "answer": 6
+    },
+    {
+     "id": "q16f",
+     "num": "16f",
+     "type": "mc",
+     "prompt": "Biomass burning aerosols: which albedo range?",
+     "points": 1,
+     "topic": "a",
+     "answerSource": "key",
+     "explanation": "Smoke mixes scattering organics with absorbing black carbon: 0.70-0.90.",
+     "context": "Match each aerosol with its (single-scattering) albedo range. Some ranges may be used more than once, or not at all.",
+     "choices": [
+      "0.60–0.90",
+      "0.97–1.00",
+      "0.20–0.40",
+      "0.95–0.99",
+      "0.85–0.98",
+      "0.95–1.00",
+      "0.70–0.90",
+      "0.10–0.30",
+      "0.05–0.10",
+      "0.01–0.05"
+     ],
+     "answer": 6
+    },
+    {
+     "id": "q16g",
+     "num": "16g",
+     "type": "mc",
+     "prompt": "Urban haze mixture: which albedo range?",
+     "points": 1,
+     "topic": "a",
+     "answerSource": "key",
+     "explanation": "Urban haze mixes scattering sulfate/nitrate with absorbing soot: 0.60-0.90.",
+     "context": "Match each aerosol with its (single-scattering) albedo range. Some ranges may be used more than once, or not at all.",
+     "choices": [
+      "0.60–0.90",
+      "0.97–1.00",
+      "0.20–0.40",
+      "0.95–0.99",
+      "0.85–0.98",
+      "0.95–1.00",
+      "0.70–0.90",
+      "0.10–0.30",
+      "0.05–0.10",
+      "0.01–0.05"
+     ],
+     "answer": 0
+    },
+    {
+     "id": "q16h",
+     "num": "16h",
+     "type": "mc",
+     "prompt": "Volcanic ash: which albedo range?",
+     "points": 1,
+     "topic": "a",
+     "answerSource": "key",
+     "explanation": "The key gives 0.20-0.40 for volcanic ash.",
+     "context": "Match each aerosol with its (single-scattering) albedo range. Some ranges may be used more than once, or not at all.",
+     "choices": [
+      "0.60–0.90",
+      "0.97–1.00",
+      "0.20–0.40",
+      "0.95–0.99",
+      "0.85–0.98",
+      "0.95–1.00",
+      "0.70–0.90",
+      "0.10–0.30",
+      "0.05–0.10",
+      "0.01–0.05"
+     ],
+     "answer": 2
+    },
+    {
+     "id": "q16i",
+     "num": "16i",
+     "type": "mc",
+     "prompt": "Black carbon (soot): which albedo range?",
+     "points": 1,
+     "topic": "a",
+     "answerSource": "key",
+     "explanation": "Black carbon is strongly absorbing: 0.10-0.30. (The key prints this as 'F:8', a typo for I:8.)",
+     "context": "Match each aerosol with its (single-scattering) albedo range. Some ranges may be used more than once, or not at all.",
+     "choices": [
+      "0.60–0.90",
+      "0.97–1.00",
+      "0.20–0.40",
+      "0.95–0.99",
+      "0.85–0.98",
+      "0.95–1.00",
+      "0.70–0.90",
+      "0.10–0.30",
+      "0.05–0.10",
+      "0.01–0.05"
+     ],
+     "answer": 7
+    },
+    {
+     "id": "q16j",
+     "num": "16j",
+     "type": "mc",
+     "prompt": "Elemental carbon: which albedo range?",
+     "points": 1,
+     "topic": "a",
+     "answerSource": "claude",
+     "confidence": "low",
+     "explanation": "The key leaves out elemental carbon. Elemental carbon is essentially the same material as black carbon (measured a different way), so it gets the same strongly absorbing range, 0.10-0.30; the test writer may have intended one of the unused lower ranges (0.05-0.10).",
+     "context": "Match each aerosol with its (single-scattering) albedo range. Some ranges may be used more than once, or not at all.",
+     "choices": [
+      "0.60–0.90",
+      "0.97–1.00",
+      "0.20–0.40",
+      "0.95–0.99",
+      "0.85–0.98",
+      "0.95–1.00",
+      "0.70–0.90",
+      "0.10–0.30",
+      "0.05–0.10",
+      "0.01–0.05"
+     ],
+     "answer": 7
+    },
+    {
+     "id": "q17",
+     "num": "17",
+     "type": "free",
+     "prompt": "Explain the difference between supervised and unsupervised classification maps.",
+     "points": 3,
+     "topic": "c",
+     "answerSource": "key",
+     "explanation": "The difference is whether human-labeled training data comes before or after the computer groups the pixels.",
+     "rubric": [
+      {
+       "text": "Supervised: the analyst provides labeled training samples of known classes, and the computer classifies the rest from them",
+       "pts": 1.5
+      },
+      {
+       "text": "Unsupervised: the computer groups pixels into spectral clusters on its own; a human labels the clusters afterward",
+       "pts": 1.5
+      }
+     ],
+     "modelAnswer": "In supervised classification the analyst selects training areas of known cover types and the software assigns every other pixel to the most similar class. In unsupervised classification the software clusters pixels by spectral similarity without training data (e.g. ISODATA, k-means), and the analyst names the clusters afterward."
+    },
+    {
+     "id": "q18",
+     "num": "18",
+     "type": "numeric",
+     "prompt": "Using Band 5 (Near Infrared) DN and its reflectance coefficients, calculate the Top-of-Atmosphere reflectance corrected for solar angle.",
+     "points": 4,
+     "topic": "c",
+     "answerSource": "key",
+     "explanation": "ρ' = Mρ·DN + Aρ = 0.0000290 × 9020 − 0.200 = 0.0616. Correct for sun angle: ρ = ρ'/sin(61.43°) = 0.0616/0.878 = 0.070.",
+     "context": "Landsat 8 pixel data:\nSolar Elevation Angle (degrees): 61.43\nBand 2 (Blue) DN: 5230\nBand 3 (Green) DN: 6120\nBand 4 (Red) DN: 4870\nBand 5 (Near Infrared) DN: 9020\nBand 6 (SWIR 1) DN: 3180\nBand 7 (SWIR 2) DN: 2670\nBand 10 (Thermal Infrared) DN: 12560\nBand 4 (Red) reflectance multiplicative factor Mρ: 0.0000275; additive factor Aρ: -0.200\nBand 5 (Near Infrared) reflectance multiplicative factor Mρ: 0.0000290; additive factor Aρ: -0.200\nBand 10 (Thermal Infrared) K1 constant: 774.8853; K2 constant: 1321.0789",
+     "value": 0.07,
+     "tol": 0.002
+    },
+    {
+     "id": "q19a",
+     "num": "19a",
+     "type": "numeric",
+     "prompt": "Compute the NDVI using Band 4 (Red) and Band 5 (Near Infrared) DN values. Round to 3 decimal places.",
+     "points": 2,
+     "topic": "c",
+     "answerSource": "key",
+     "explanation": "NDVI = (NIR − Red)/(NIR + Red) = (9020 − 4870)/(9020 + 4870) = 4150/13890 = 0.299. (The key uses the DNs directly.)",
+     "context": "Landsat 8 pixel data:\nSolar Elevation Angle (degrees): 61.43\nBand 2 (Blue) DN: 5230\nBand 3 (Green) DN: 6120\nBand 4 (Red) DN: 4870\nBand 5 (Near Infrared) DN: 9020\nBand 6 (SWIR 1) DN: 3180\nBand 7 (SWIR 2) DN: 2670\nBand 10 (Thermal Infrared) DN: 12560\nBand 4 (Red) reflectance multiplicative factor Mρ: 0.0000275; additive factor Aρ: -0.200\nBand 5 (Near Infrared) reflectance multiplicative factor Mρ: 0.0000290; additive factor Aρ: -0.200\nBand 10 (Thermal Infrared) K1 constant: 774.8853; K2 constant: 1321.0789",
+     "value": 0.299,
+     "tol": 0.002
+    },
+    {
+     "id": "q19b",
+     "num": "19b",
+     "type": "mc",
+     "prompt": "Based on your NDVI result (about 0.30), classify the type of surface.",
+     "points": 2,
+     "topic": "c",
+     "answerSource": "key",
+     "explanation": "NDVI near 0.3 indicates sparse-to-moderate vegetation; water is negative, bare soil about 0-0.1, and dense forest above about 0.6.",
+     "context": "Landsat 8 pixel data:\nSolar Elevation Angle (degrees): 61.43\nBand 2 (Blue) DN: 5230\nBand 3 (Green) DN: 6120\nBand 4 (Red) DN: 4870\nBand 5 (Near Infrared) DN: 9020\nBand 6 (SWIR 1) DN: 3180\nBand 7 (SWIR 2) DN: 2670\nBand 10 (Thermal Infrared) DN: 12560\nBand 4 (Red) reflectance multiplicative factor Mρ: 0.0000275; additive factor Aρ: -0.200\nBand 5 (Near Infrared) reflectance multiplicative factor Mρ: 0.0000290; additive factor Aρ: -0.200\nBand 10 (Thermal Infrared) K1 constant: 774.8853; K2 constant: 1321.0789",
+     "choices": [
+      "Water",
+      "Bare soil, rock or urban surface",
+      "Moderate vegetation",
+      "Dense, healthy vegetation"
+     ],
+     "answer": 2
+    },
+    {
+     "id": "q20",
+     "num": "20",
+     "type": "numeric",
+     "prompt": "Using Band 10 (Thermal Infrared) DN and the provided thermal calibration constants (K1 and K2), compute the brightness temperature of the pixel in Celsius. (The test doesn't give the band 10 radiance rescaling factors; use Landsat 8's standard values M_L = 3.342×10⁻⁴ and A_L = 0.1.)",
+     "points": 4,
+     "topic": "c",
+     "answerSource": "key",
+     "explanation": "Radiance L = 3.342×10⁻⁴ × 12560 + 0.1 = 4.30 W/(m²·sr·μm). T = K2/ln(K1/L + 1) = 1321.08/ln(774.89/4.30 + 1) = 1321.08/5.20 = 254 K = −19 °C. (Without the M_L and A_L factors, which the test leaves out, the question can't be solved.)",
+     "context": "Landsat 8 pixel data:\nSolar Elevation Angle (degrees): 61.43\nBand 2 (Blue) DN: 5230\nBand 3 (Green) DN: 6120\nBand 4 (Red) DN: 4870\nBand 5 (Near Infrared) DN: 9020\nBand 6 (SWIR 1) DN: 3180\nBand 7 (SWIR 2) DN: 2670\nBand 10 (Thermal Infrared) DN: 12560\nBand 4 (Red) reflectance multiplicative factor Mρ: 0.0000275; additive factor Aρ: -0.200\nBand 5 (Near Infrared) reflectance multiplicative factor Mρ: 0.0000290; additive factor Aρ: -0.200\nBand 10 (Thermal Infrared) K1 constant: 774.8853; K2 constant: 1321.0789",
+     "value": -19,
+     "tol": 1,
+     "unit": "°C"
+    },
+    {
+     "id": "q21",
+     "num": "21",
+     "type": "free",
+     "prompt": "Explain why, in vegetated surfaces, Band 2 (Blue) DN is typically lower than Band 3 (Green), using only the DN values provided.",
+     "points": 4,
+     "topic": "c",
+     "answerSource": "key",
+     "explanation": "The small green reflectance peak between the blue and red chlorophyll absorption bands is why plants look green.",
+     "context": "Landsat 8 pixel data:\nSolar Elevation Angle (degrees): 61.43\nBand 2 (Blue) DN: 5230\nBand 3 (Green) DN: 6120\nBand 4 (Red) DN: 4870\nBand 5 (Near Infrared) DN: 9020\nBand 6 (SWIR 1) DN: 3180\nBand 7 (SWIR 2) DN: 2670\nBand 10 (Thermal Infrared) DN: 12560\nBand 4 (Red) reflectance multiplicative factor Mρ: 0.0000275; additive factor Aρ: -0.200\nBand 5 (Near Infrared) reflectance multiplicative factor Mρ: 0.0000290; additive factor Aρ: -0.200\nBand 10 (Thermal Infrared) K1 constant: 774.8853; K2 constant: 1321.0789",
+     "rubric": [
+      {
+       "text": "Cites the data: blue DN 5230 is lower than green DN 6120",
+       "pts": 1
+      },
+      {
+       "text": "Chlorophyll absorbs blue (and red) light strongly for photosynthesis",
+       "pts": 1.5
+      },
+      {
+       "text": "Chlorophyll reflects more green light, so the green band is brighter, consistent with vegetation",
+       "pts": 1.5
+      }
+     ],
+     "modelAnswer": "Blue DN (5230) is lower than green DN (6120). Chlorophyll absorbs blue and red light strongly for photosynthesis but reflects relatively more green light, so a vegetated pixel has a green peak and is brighter in band 3 than band 2."
+    }
+   ]
+  }
+ ]
+}

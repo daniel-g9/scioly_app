@@ -1,0 +1,1115 @@
+{
+ "id": "purdue26",
+ "title": "Purdue Invitational 2026",
+ "tournament": "Purdue Invitational",
+ "year": 2026,
+ "division": "C",
+ "timeLimit": 50,
+ "officialKey": true,
+ "notes": "Answers and point values come from the official key; partial credit notes from the key are in the rubrics. Tiebreakers were Section 1 Q8 and Section 2 Q15. The cover mentions three sections, but the test has only two (170 points).",
+ "skipped": [],
+ "sections": [
+  {
+   "title": "Section 1: Background & Surveillance",
+   "questions": [
+    {
+     "id": "a1",
+     "num": "1-1",
+     "type": "mc",
+     "prompt": "Purdue University installs temperature-monitoring kiosks at the entrances of the Co-Rec and WALC to look for spikes in fever-like symptoms among students. This system is an example of:",
+     "points": 3,
+     "topic": "b",
+     "choices": [
+      "Passive surveillance",
+      "Active surveillance",
+      "Sentinel surveillance",
+      "Syndromic surveillance"
+     ],
+     "answer": 3,
+     "answerSource": "key",
+     "explanation": "Watching for spikes in symptoms (fever) before any diagnosis is syndromic surveillance."
+    },
+    {
+     "id": "a2",
+     "num": "1-2",
+     "type": "mc",
+     "prompt": "A low, predictable number of norovirus cases occur each semester after exam weeks at Purdue University dining courts. This pattern is best described as:",
+     "points": 3,
+     "topic": "a",
+     "choices": [
+      "Epidemic",
+      "Endemic",
+      "Sporadic",
+      "Pandemic"
+     ],
+     "answer": 1,
+     "answerSource": "key",
+     "explanation": "A constant, expected level of disease in a population is endemic."
+    },
+    {
+     "id": "a3",
+     "num": "1-3",
+     "type": "mc",
+     "prompt": "If PUSH (Purdue University Student Health) reports 32 new influenza cases during the second week of January, this number contributes to the:",
+     "points": 3,
+     "topic": "e",
+     "choices": [
+      "Prevalence",
+      "Incidence",
+      "Case-fatality ratio",
+      "Sensitivity"
+     ],
+     "answer": 1,
+     "answerSource": "key",
+     "explanation": "New cases during a time period are counted in incidence."
+    },
+    {
+     "id": "a4",
+     "num": "1-4",
+     "type": "mc",
+     "prompt": "A contaminated doorknob at the basement entrance of Lilly Hall infects multiple lab students. The doorknob serves as a:",
+     "points": 3,
+     "topic": "a",
+     "choices": [
+      "Vector",
+      "Fomite",
+      "Reservoir",
+      "Portal of exit"
+     ],
+     "answer": 1,
+     "answerSource": "key",
+     "explanation": "An inanimate object that carries infectious agents is a fomite."
+    },
+    {
+     "id": "a5",
+     "num": "1-5",
+     "type": "mc",
+     "prompt": "Which of the following is not part of the chain of infection in an outbreak traced to the PMU (Purdue Memorial Union)?",
+     "points": 3,
+     "topic": "a",
+     "choices": [
+      "Mode of transportation",
+      "Infectious agent",
+      "Portal of entry",
+      "Attack rate"
+     ],
+     "answer": 3,
+     "answerSource": "key",
+     "explanation": "The chain of infection is agent, reservoir, portal of exit, mode of transmission, portal of entry and susceptible host. An attack rate is a measure, not a link in the chain."
+    },
+    {
+     "id": "a6a",
+     "num": "1-6a",
+     "type": "free",
+     "prompt": "Define the following term with an example: Incidence",
+     "points": 3,
+     "topic": "e",
+     "rubric": [
+      {
+       "text": "Definition: number of new cases of a disease in a specific population during a defined time period",
+       "pts": 1
+      },
+      {
+       "text": "Example names the disease and number of cases",
+       "pts": 1
+      },
+      {
+       "text": "Example names the population and time period",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Incidence is the number of new cases of a disease that develop in a specific population during a defined time period. Example: PUSH reported 32 new influenza cases among Purdue students during the second week of January.",
+     "answerSource": "key",
+     "explanation": "Incidence counts only new cases and always needs a population and a time period."
+    },
+    {
+     "id": "a6b",
+     "num": "1-6b",
+     "type": "free",
+     "prompt": "Define the following term with an example: Prevalence",
+     "points": 2,
+     "topic": "e",
+     "rubric": [
+      {
+       "text": "Definition: total existing (new + pre-existing) cases in a population at a point in time or over a period",
+       "pts": 1
+      },
+      {
+       "text": "Example with disease, number of cases, population and time",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Prevalence is the total number of existing cases (new plus pre-existing) of a disease in a population at a given point (point prevalence) or over a period (period prevalence). Example: 95 existing mononucleosis cases among Purdue students during the first week of March.",
+     "answerSource": "key",
+     "explanation": "Prevalence depends on both incidence and how long the disease lasts."
+    },
+    {
+     "id": "a7",
+     "num": "1-7",
+     "type": "numeric",
+     "prompt": "During Grand Prix Week, PUSH reported 120 new cases of foodborne illness among a student population of 50,000. Calculate the Incidence Rate per 10,000 students.",
+     "points": 5,
+     "topic": "e",
+     "value": 24,
+     "tol": 0.1,
+     "unit": "per 10,000",
+     "answerSource": "key",
+     "explanation": "Incidence = new cases / population × 10,000 = 120 / 50,000 × 10,000 = 24 cases per 10,000 students during Grand Prix Week."
+    },
+    {
+     "id": "a8",
+     "num": "1-8",
+     "type": "free",
+     "prompt": "[TIEBREAKER] The Purdue Health Center wants to strengthen its surveillance program for respiratory illnesses. List and explain four purposes of public-health surveillance, using examples related to Purdue campus operations.",
+     "points": 8,
+     "topic": "b",
+     "rubric": [
+      {
+       "text": "Early detection of outbreaks",
+       "pts": 1
+      },
+      {
+       "text": "Example (e.g. a spike in flu-like illness in Hawkins and Windsor prompts testing and isolation)",
+       "pts": 1
+      },
+      {
+       "text": "Monitoring trends over time",
+       "pts": 1
+      },
+      {
+       "text": "Example (e.g. tracking weekly RSV/flu rates across semesters to find high-risk times)",
+       "pts": 1
+      },
+      {
+       "text": "Evaluating control measures",
+       "pts": 1
+      },
+      {
+       "text": "Example (e.g. comparing cases before and after a vaccination clinic or mask policy)",
+       "pts": 1
+      },
+      {
+       "text": "Guiding resource allocation and planning",
+       "pts": 1
+      },
+      {
+       "text": "Example (e.g. deciding when PUSH should extend hours or add staff)",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "1. Early detection of outbreaks: a spike in flu-like illness in Hawkins and Windsor lets Purdue start testing and isolation quickly. 2. Monitoring trends: tracking weekly influenza or RSV rates across semesters shows whether winter or finals weeks are consistently higher risk. 3. Evaluating control measures: comparing case counts before and after a campus vaccination clinic. 4. Guiding resources: using the data to decide when PUSH should extend hours or add staff.",
+     "answerSource": "key",
+     "explanation": "Surveillance is 'information for action': detecting, tracking, evaluating and planning."
+    },
+    {
+     "id": "a9",
+     "num": "1-9",
+     "type": "free",
+     "prompt": "The University uses syndromic surveillance in dorms like Hawkins and Windsor. Identify two non-diagnostic indicators that residential staff might monitor and explain why each helps detect illness early.",
+     "points": 6,
+     "topic": "b",
+     "rubric": [
+      {
+       "text": "Indicator 1 (e.g. self-reported fever/cough to RAs)",
+       "pts": 1
+      },
+      {
+       "text": "Explanation: detects clusters before lab confirmation, allowing early intervention",
+       "pts": 2
+      },
+      {
+       "text": "Indicator 2 (e.g. spike in class absences or sick-note requests, cold medicine use, mask requests)",
+       "pts": 1
+      },
+      {
+       "text": "Explanation: signals an emerging outbreak before students reach the clinic",
+       "pts": 2
+      }
+     ],
+     "modelAnswer": "1. Increases in self-reported fever and cough to RAs or on health forms: shows a respiratory cluster before lab confirmation, so masking, testing and isolation can start early. 2. A spike in students missing class or requesting sick notes from one dorm: can signal an outbreak before students have gone to PUSH.",
+     "answerSource": "key",
+     "explanation": "Syndromic surveillance uses pre-diagnostic data to spot outbreaks sooner."
+    },
+    {
+     "id": "a10",
+     "num": "1-10",
+     "type": "free",
+     "prompt": "Describe the difference between active and passive surveillance with Purdue-related (or college-related) examples. Define one advantage and one disadvantage for each.",
+     "points": 6,
+     "topic": "b",
+     "rubric": [
+      {
+       "text": "Difference: active proactively seeks out cases; passive waits for reports from providers/public",
+       "pts": 1
+      },
+      {
+       "text": "Valid college example",
+       "pts": 1
+      },
+      {
+       "text": "Advantages (e.g. active: more complete and timely data; passive: low cost, easy to maintain over large populations)",
+       "pts": 2
+      },
+      {
+       "text": "Disadvantages (e.g. active: costly and resource-intensive; passive: underreporting and delays)",
+       "pts": 2
+      }
+     ],
+     "modelAnswer": "Active surveillance means health staff proactively seek out cases (e.g. the campus health office calls dorm RAs and PUSH weekly to ask about flu cases); it is more complete and timely but resource-intensive. Passive surveillance relies on providers sending reports (e.g. PUSH and local clinics submit standard weekly reports of diagnosed flu and strep throat); it is cheap and easy to maintain but suffers from underreporting and delays.",
+     "answerSource": "key",
+     "explanation": "The two methods trade completeness and timeliness against cost."
+    },
+    {
+     "id": "a11",
+     "num": "1-11",
+     "type": "numeric",
+     "prompt": "PUSH identifies 95 existing cases of mononucleosis on campus during the first week of March, where campus enrollment is 51,000. Calculate the point prevalence proportion (as a percent).",
+     "points": 5,
+     "topic": "e",
+     "value": 0.186,
+     "tol": 0.002,
+     "unit": "%",
+     "answerSource": "key",
+     "explanation": "Point prevalence = existing cases / population = 95 / 51,000 = 0.00186 = 0.186% (1.86 per 1,000 students)."
+    },
+    {
+     "id": "a12",
+     "num": "1-12",
+     "type": "free",
+     "prompt": "Choose a Purdue-relevant infectious concern (for example, influenza in dorms, salmonella in dining courts, or norovirus on the bus). Identify for your chosen disease: (a) the reservoir & chosen infectious concern, (b) the portal of entry, (c) one control measure on campus that would interrupt that link.",
+     "points": 10,
+     "topic": "a",
+     "rubric": [
+      {
+       "text": "Infectious concern named",
+       "pts": 2
+      },
+      {
+       "text": "Correct reservoir for it (e.g. infected humans shedding norovirus in stool/vomit)",
+       "pts": 2
+      },
+      {
+       "text": "Portal of entry matching the disease (e.g. mouth/ingestion for norovirus)",
+       "pts": 3
+      },
+      {
+       "text": "Control measure matching the disease (e.g. exclude sick food workers for 48 h after symptoms end; strict handwashing)",
+       "pts": 3
+      }
+     ],
+     "modelAnswer": "Norovirus in the dining courts. Reservoir: infected humans (students or staff) shedding the virus in stool and vomit. Portal of entry: the mouth (ingesting contaminated food, water or hands). Control: exclude food workers with vomiting or diarrhea for at least 48 hours after symptoms stop and enforce handwashing with soap and water.",
+     "answerSource": "key",
+     "explanation": "Each answer must fit the chosen disease's chain of infection."
+    },
+    {
+     "id": "a13",
+     "num": "1-13",
+     "type": "free",
+     "prompt": "Explain the difference between a cluster, outbreak, and epidemic using hypothetical examples occurring in a Purdue-related (or college-related) setting.",
+     "points": 6,
+     "topic": "a",
+     "rubric": [
+      {
+       "text": "Cluster: cases grouped in place and time, whether or not more than expected",
+       "pts": 1
+      },
+      {
+       "text": "Cluster example",
+       "pts": 1
+      },
+      {
+       "text": "Outbreak: more cases than expected in a specific group/area over a short period",
+       "pts": 1
+      },
+      {
+       "text": "Outbreak example",
+       "pts": 1
+      },
+      {
+       "text": "Epidemic: increase above expected in a larger region or population",
+       "pts": 1
+      },
+      {
+       "text": "Epidemic example",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Cluster: cases grouped in place and time, whether or not more than expected (five students in one chemistry lab section report nausea after the same session). Outbreak: more cases than expected in a limited group or area (30 norovirus cases among students who ate at one dining court over a weekend). Epidemic: more cases than expected over a larger population (a flu surge affecting thousands of students across dorms and off-campus housing for weeks).",
+     "answerSource": "key",
+     "explanation": "Outbreak and epidemic both mean more than expected; outbreak usually refers to a more limited area."
+    },
+    {
+     "id": "a14",
+     "num": "1-14",
+     "type": "free",
+     "prompt": "During Finals Week, Purdue reports an unexpected drop in reported GI cases right after intense rain and student travel. List three possible explanations unrelated to any actual change in disease risk.",
+     "points": 9,
+     "topic": "b",
+     "rubric": [
+      {
+       "text": "Explanation 1 (e.g. underreporting: students busy with exams or away from campus don't seek care)",
+       "pts": 3
+      },
+      {
+       "text": "Explanation 2 (e.g. reduced access: shorter clinic hours, weather-related transport problems)",
+       "pts": 3
+      },
+      {
+       "text": "Explanation 3 (e.g. reporting/lab delays so cases aren't yet entered)",
+       "pts": 3
+      }
+     ],
+     "modelAnswer": "1. Underreporting: sick students are busy with finals or have left campus, so they don't visit PUSH. 2. Reduced access: weather-related transportation problems or reduced clinic hours mean fewer students are seen. 3. Reporting delays: lab results or electronic reports haven't been entered yet.",
+     "answerSource": "key",
+     "explanation": "Changes in surveillance counts can be artifacts of care-seeking, access or reporting rather than real changes in disease."
+    },
+    {
+     "id": "a15a",
+     "num": "1-15a",
+     "type": "numeric",
+     "prompt": "You receive the following data from PUSH: total existing cases of strep throat: 300; population: 51,000; new cases this week: 60. Calculate the prevalence proportion (as a percent).",
+     "points": 5,
+     "topic": "e",
+     "value": 0.588,
+     "tol": 0.003,
+     "unit": "%",
+     "answerSource": "key",
+     "explanation": "Prevalence = existing cases / population = 300 / 51,000 = 0.00588 = 0.588% (5.88 per 1,000)."
+    },
+    {
+     "id": "a15b",
+     "num": "1-15b",
+     "type": "numeric",
+     "prompt": "Using the same data, calculate the incidence proportion (risk) (as a percent).",
+     "points": 5,
+     "topic": "e",
+     "value": 0.118,
+     "tol": 0.002,
+     "unit": "%",
+     "answerSource": "key",
+     "explanation": "Incidence proportion = new cases / population at risk = 60 / 51,000 = 0.00118 = 0.118% (1.18 per 1,000). Using the 50,700 people not already ill gives the same 0.118%."
+    }
+   ]
+  },
+  {
+   "title": "Section 2: Outbreak Investigation",
+   "questions": [
+    {
+     "id": "b1_1",
+     "num": "2-1 (1)",
+     "type": "mc",
+     "prompt": "Place the five outbreak investigation steps in order, earliest to latest. Which step is number 1?",
+     "points": 1,
+     "topic": "c",
+     "choices": [
+      "Evaluate hypotheses",
+      "Maintain surveillance",
+      "Implement control measures",
+      "Construct case definition",
+      "Establish existence of outbreak"
+     ],
+     "answer": 4,
+     "answerSource": "key",
+     "explanation": "First confirm there really is an outbreak (more cases than expected)."
+    },
+    {
+     "id": "b1_2",
+     "num": "2-1 (2)",
+     "type": "mc",
+     "prompt": "Place the five outbreak investigation steps in order, earliest to latest. Which step is number 2?",
+     "points": 1,
+     "topic": "c",
+     "choices": [
+      "Evaluate hypotheses",
+      "Maintain surveillance",
+      "Implement control measures",
+      "Construct case definition",
+      "Establish existence of outbreak"
+     ],
+     "answer": 3,
+     "answerSource": "key",
+     "explanation": "After verifying the diagnosis and the outbreak, construct a case definition to find and count cases."
+    },
+    {
+     "id": "b1_3",
+     "num": "2-1 (3)",
+     "type": "mc",
+     "prompt": "Place the five outbreak investigation steps in order, earliest to latest. Which step is number 3?",
+     "points": 1,
+     "topic": "c",
+     "choices": [
+      "Evaluate hypotheses",
+      "Maintain surveillance",
+      "Implement control measures",
+      "Construct case definition",
+      "Establish existence of outbreak"
+     ],
+     "answer": 0,
+     "answerSource": "key",
+     "explanation": "Hypotheses developed from descriptive data are then evaluated (tested) with analytic studies."
+    },
+    {
+     "id": "b1_4",
+     "num": "2-1 (4)",
+     "type": "mc",
+     "prompt": "Place the five outbreak investigation steps in order, earliest to latest. Which step is number 4?",
+     "points": 1,
+     "topic": "c",
+     "choices": [
+      "Evaluate hypotheses",
+      "Maintain surveillance",
+      "Implement control measures",
+      "Construct case definition",
+      "Establish existence of outbreak"
+     ],
+     "answer": 2,
+     "answerSource": "key",
+     "explanation": "Control measures are implemented once the source is known (though they can start any time)."
+    },
+    {
+     "id": "b1_5",
+     "num": "2-1 (5)",
+     "type": "mc",
+     "prompt": "Place the five outbreak investigation steps in order, earliest to latest. Which step is number 5?",
+     "points": 1,
+     "topic": "c",
+     "choices": [
+      "Evaluate hypotheses",
+      "Maintain surveillance",
+      "Implement control measures",
+      "Construct case definition",
+      "Establish existence of outbreak"
+     ],
+     "answer": 1,
+     "answerSource": "key",
+     "explanation": "Surveillance is maintained afterwards to make sure the control measures worked."
+    },
+    {
+     "id": "b2a",
+     "num": "2-2a",
+     "type": "short",
+     "prompt": "Fill in the blank in the SNP diagram: Types of SNPs are non-coding sequence SNPs, coding sequence SNPs, and ______ SNPs.",
+     "points": 1,
+     "topic": "c",
+     "figures": [
+      {
+       "page": 10,
+       "imgs": [
+        "p10i1"
+       ]
+      }
+     ],
+     "accept": [
+      "intervening",
+      "intervening SNPs",
+      "intergenic",
+      "intergenic SNPs",
+      "intergenic region"
+     ],
+     "answerSource": "key",
+     "explanation": "The key's answer is 'intervening'. Sources usually call this third group intergenic SNPs (between genes), so that is accepted too."
+    },
+    {
+     "id": "b2b",
+     "num": "2-2b",
+     "type": "short",
+     "prompt": "Fill in the blank in the SNP diagram: Coding sequence SNPs are divided into ______ SNPs and non-synonymous SNPs.",
+     "points": 1,
+     "topic": "c",
+     "figures": [
+      {
+       "page": 10,
+       "imgs": [
+        "p10i1"
+       ]
+      }
+     ],
+     "accept": [
+      "synonymous",
+      "synonymous SNPs",
+      "silent",
+      "silent SNPs"
+     ],
+     "answerSource": "key",
+     "explanation": "Synonymous (silent) SNPs change a codon without changing the amino acid; non-synonymous SNPs change the protein."
+    },
+    {
+     "id": "b2c",
+     "num": "2-2c",
+     "type": "short",
+     "prompt": "Fill in the blank in the SNP diagram: Non-synonymous SNPs are divided into ______ and nonsense SNPs.",
+     "points": 1,
+     "topic": "c",
+     "figures": [
+      {
+       "page": 10,
+       "imgs": [
+        "p10i1"
+       ]
+      }
+     ],
+     "accept": [
+      "missense",
+      "missense SNPs"
+     ],
+     "answerSource": "key",
+     "explanation": "Missense SNPs swap one amino acid for another; nonsense SNPs create a premature stop codon."
+    },
+    {
+     "id": "b3_1",
+     "num": "2-3 BLANK 1",
+     "type": "short",
+     "prompt": "Line listing: what heading goes in BLANK 1 (the column group above Sex/Age)?",
+     "points": 1,
+     "topic": "c",
+     "context": "In the line listing below, fill in the blanks with the appropriate terms. After ordering a Blood Urea Nitrogen (BUN) test, the physician found a link only between foamy urine and CKD in these patients.\nCase # | Report Date | BLANK 2 | Physician Diagnosis | BLANK 3 | Lab Results | Sex/Age (column group: BLANK 1)\n1 | 1/2 | 12/28 | BLANK 4 | Severe vomiting, foamy urine | Positive | M/35\n2 | 1/2 | 12/31 | N/A | Bloody urine | BLANK 5 | F/53\n3 | 1/3 | 1/1 | N/A | Headache | Negative | M/30\n4 | 1/4 | 12/25 | N/A | Stomach cramps | Negative | F/42\n5 | 1/4 | 1/1 | Chronic Kidney Disease (CKD) | Foamy urine, headache | Positive | M/38\n6 | 1/5 | 12/29 | N/A | Fever, fatigue | Negative | M/63",
+     "accept": [
+      "demographics",
+      "demographic information",
+      "demographic"
+     ],
+     "answerSource": "key",
+     "explanation": "Sex and age are demographic information, one of the standard groups of columns in a line list (identifiers, clinical, demographic, risk factors)."
+    },
+    {
+     "id": "b3_2",
+     "num": "2-3 BLANK 2",
+     "type": "short",
+     "prompt": "Line listing: what column heading goes in BLANK 2 (dates such as 12/28, 12/31)?",
+     "points": 1,
+     "topic": "c",
+     "context": "In the line listing below, fill in the blanks with the appropriate terms. After ordering a Blood Urea Nitrogen (BUN) test, the physician found a link only between foamy urine and CKD in these patients.\nCase # | Report Date | BLANK 2 | Physician Diagnosis | BLANK 3 | Lab Results | Sex/Age (column group: BLANK 1)\n1 | 1/2 | 12/28 | BLANK 4 | Severe vomiting, foamy urine | Positive | M/35\n2 | 1/2 | 12/31 | N/A | Bloody urine | BLANK 5 | F/53\n3 | 1/3 | 1/1 | N/A | Headache | Negative | M/30\n4 | 1/4 | 12/25 | N/A | Stomach cramps | Negative | F/42\n5 | 1/4 | 1/1 | Chronic Kidney Disease (CKD) | Foamy urine, headache | Positive | M/38\n6 | 1/5 | 12/29 | N/A | Fever, fatigue | Negative | M/63",
+     "accept": [
+      "onset date",
+      "date of onset",
+      "symptom onset date",
+      "onset"
+     ],
+     "answerSource": "key",
+     "explanation": "The dates are before the report dates, so they are dates of symptom onset."
+    },
+    {
+     "id": "b3_3",
+     "num": "2-3 BLANK 3",
+     "type": "short",
+     "prompt": "Line listing: what column heading goes in BLANK 3 (entries such as 'severe vomiting, foamy urine')?",
+     "points": 1,
+     "topic": "c",
+     "context": "In the line listing below, fill in the blanks with the appropriate terms. After ordering a Blood Urea Nitrogen (BUN) test, the physician found a link only between foamy urine and CKD in these patients.\nCase # | Report Date | BLANK 2 | Physician Diagnosis | BLANK 3 | Lab Results | Sex/Age (column group: BLANK 1)\n1 | 1/2 | 12/28 | BLANK 4 | Severe vomiting, foamy urine | Positive | M/35\n2 | 1/2 | 12/31 | N/A | Bloody urine | BLANK 5 | F/53\n3 | 1/3 | 1/1 | N/A | Headache | Negative | M/30\n4 | 1/4 | 12/25 | N/A | Stomach cramps | Negative | F/42\n5 | 1/4 | 1/1 | Chronic Kidney Disease (CKD) | Foamy urine, headache | Positive | M/38\n6 | 1/5 | 12/29 | N/A | Fever, fatigue | Negative | M/63",
+     "accept": [
+      "signs or symptoms",
+      "symptoms",
+      "signs and symptoms",
+      "clinical symptoms"
+     ],
+     "answerSource": "key",
+     "explanation": "Entries like vomiting, headache and foamy urine are signs and symptoms."
+    },
+    {
+     "id": "b3_4",
+     "num": "2-3 BLANK 4",
+     "type": "short",
+     "prompt": "Line listing: what physician diagnosis goes in BLANK 4 (case 1: severe vomiting, foamy urine; lab positive)?",
+     "points": 1,
+     "topic": "c",
+     "context": "In the line listing below, fill in the blanks with the appropriate terms. After ordering a Blood Urea Nitrogen (BUN) test, the physician found a link only between foamy urine and CKD in these patients.\nCase # | Report Date | BLANK 2 | Physician Diagnosis | BLANK 3 | Lab Results | Sex/Age (column group: BLANK 1)\n1 | 1/2 | 12/28 | BLANK 4 | Severe vomiting, foamy urine | Positive | M/35\n2 | 1/2 | 12/31 | N/A | Bloody urine | BLANK 5 | F/53\n3 | 1/3 | 1/1 | N/A | Headache | Negative | M/30\n4 | 1/4 | 12/25 | N/A | Stomach cramps | Negative | F/42\n5 | 1/4 | 1/1 | Chronic Kidney Disease (CKD) | Foamy urine, headache | Positive | M/38\n6 | 1/5 | 12/29 | N/A | Fever, fatigue | Negative | M/63",
+     "accept": [
+      "chronic kidney disease",
+      "CKD"
+     ],
+     "answerSource": "key",
+     "explanation": "Only foamy urine was linked to CKD, and case 1 has foamy urine and a positive lab result like case 5, so the diagnosis is chronic kidney disease."
+    },
+    {
+     "id": "b3_5",
+     "num": "2-3 BLANK 5",
+     "type": "short",
+     "prompt": "Line listing: what lab result goes in BLANK 5 (case 2: bloody urine, no diagnosis)?",
+     "points": 1,
+     "topic": "c",
+     "context": "In the line listing below, fill in the blanks with the appropriate terms. After ordering a Blood Urea Nitrogen (BUN) test, the physician found a link only between foamy urine and CKD in these patients.\nCase # | Report Date | BLANK 2 | Physician Diagnosis | BLANK 3 | Lab Results | Sex/Age (column group: BLANK 1)\n1 | 1/2 | 12/28 | BLANK 4 | Severe vomiting, foamy urine | Positive | M/35\n2 | 1/2 | 12/31 | N/A | Bloody urine | BLANK 5 | F/53\n3 | 1/3 | 1/1 | N/A | Headache | Negative | M/30\n4 | 1/4 | 12/25 | N/A | Stomach cramps | Negative | F/42\n5 | 1/4 | 1/1 | Chronic Kidney Disease (CKD) | Foamy urine, headache | Positive | M/38\n6 | 1/5 | 12/29 | N/A | Fever, fatigue | Negative | M/63",
+     "accept": [
+      "negative"
+     ],
+     "answerSource": "key",
+     "explanation": "Case 2 has no foamy urine and no CKD diagnosis, so the lab result is negative."
+    },
+    {
+     "id": "b4a",
+     "num": "2-4a",
+     "type": "short",
+     "prompt": "Identify the type of epidemic curve shown.",
+     "points": 2,
+     "topic": "c",
+     "figures": [
+      {
+       "page": 12,
+       "imgs": [
+        "p12i1"
+       ]
+      }
+     ],
+     "accept": [
+      "propagated",
+      "propagated epidemic",
+      "propagated epidemic curve",
+      "progressive source"
+     ],
+     "answerSource": "key",
+     "explanation": "Successive, increasingly large peaks spaced about an incubation period apart show a propagated outbreak."
+    },
+    {
+     "id": "b4b",
+     "num": "2-4b",
+     "type": "short",
+     "prompt": "What does the curve pattern indicate about the outbreak transmission?",
+     "points": 2,
+     "topic": "c",
+     "figures": [
+      {
+       "page": 12,
+       "imgs": [
+        "p12i1"
+       ]
+      }
+     ],
+     "accept": [
+      "person-to-person transmission",
+      "person to person",
+      "direct contact",
+      "person-to-person spread",
+      "direct transmission"
+     ],
+     "answerSource": "key",
+     "explanation": "Propagated curves come from person-to-person (direct contact) transmission, with each wave infecting the next."
+    },
+    {
+     "id": "b4c",
+     "num": "2-4c",
+     "type": "short",
+     "prompt": "What could be an example of a common source linked to the outbreak?",
+     "points": 1,
+     "topic": "c",
+     "figures": [
+      {
+       "page": 12,
+       "imgs": [
+        "p12i1"
+       ]
+      }
+     ],
+     "accept": [
+      "no common source",
+      "none",
+      "there is no common source",
+      "no source"
+     ],
+     "answerSource": "key",
+     "explanation": "A propagated outbreak has no common source; it spreads from person to person. (The key gives half credit for 'other people'.)"
+    },
+    {
+     "id": "b5",
+     "num": "2-5",
+     "type": "short",
+     "prompt": "What is the currently accepted hypothesis of disease?",
+     "points": 2,
+     "topic": "a",
+     "accept": [
+      "germ theory",
+      "germ theory of disease"
+     ],
+     "answerSource": "key",
+     "explanation": "Germ theory, that specific microorganisms cause infectious diseases, replaced miasma theory in the late 1800s."
+    },
+    {
+     "id": "b6",
+     "num": "2-6",
+     "type": "free",
+     "prompt": "In the past, Purdue University once closed the university due to an influenza outbreak. Influenza is a highly contagious viral infection of the respiratory passages. Provide an example of a possible port of entry and an example of a possible port of exit for this outbreak.",
+     "points": 4,
+     "topic": "a",
+     "rubric": [
+      {
+       "text": "Portal of entry: respiratory tract (nose, mouth, throat, lungs); 1 point for a valid portal that doesn't fit influenza",
+       "pts": 2
+      },
+      {
+       "text": "Portal of exit: respiratory secretions (coughs, sneezes, droplets); 1 point for a valid portal that doesn't fit influenza",
+       "pts": 2
+      }
+     ],
+     "modelAnswer": "Portal of entry: the respiratory tract (nose, mouth, lungs). Portal of exit: respiratory secretions expelled by coughing and sneezing.",
+     "answerSource": "key",
+     "explanation": "Respiratory viruses leave and enter through the respiratory tract."
+    },
+    {
+     "id": "b7",
+     "num": "2-7",
+     "type": "free",
+     "prompt": "List at least one advantage and one disadvantage of a cross-sectional epidemiological study.",
+     "points": 6,
+     "topic": "d",
+     "rubric": [
+      {
+       "text": "Advantage (e.g. quick and inexpensive, measures prevalence, studies many characteristics at once, good for descriptive analysis/generating hypotheses)",
+       "pts": 3
+      },
+      {
+       "text": "Disadvantage (e.g. can't establish temporality/causation, can't measure incidence, bias such as response/recall bias, poor response rates)",
+       "pts": 3
+      }
+     ],
+     "modelAnswer": "Advantage: quick and inexpensive, and measures many exposures and outcomes (prevalence) at one point in time. Disadvantage: exposure and outcome are measured at the same time, so it can't show which came first (no causal inference) and can't measure incidence.",
+     "answerSource": "key",
+     "explanation": "A cross-sectional study is a snapshot of a population."
+    },
+    {
+     "id": "b8a",
+     "num": "2-8a",
+     "type": "short",
+     "prompt": "Donald believes a recent study of his has high evidence for causality because a fellow epidemiologist, Richard, completed an identical study in his own lab with identical results. Which of Bradford Hill's Criteria could Donald be referencing?",
+     "points": 1,
+     "topic": "d",
+     "accept": [
+      "consistency",
+      "replication",
+      "reproducibility"
+     ],
+     "answerSource": "key",
+     "explanation": "The same result found by different researchers is consistency (replication)."
+    },
+    {
+     "id": "b8b",
+     "num": "2-8b",
+     "type": "free",
+     "prompt": "List at least four other Bradford Hill Criteria.",
+     "points": 4,
+     "topic": "d",
+     "rubric": [
+      {
+       "text": "Criterion 1 (strength, specificity, temporality, biological gradient, plausibility, coherence, experiment, analogy; not consistency)",
+       "pts": 1
+      },
+      {
+       "text": "Criterion 2",
+       "pts": 1
+      },
+      {
+       "text": "Criterion 3",
+       "pts": 1
+      },
+      {
+       "text": "Criterion 4",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Strength of association, temporality, biological gradient (dose-response), plausibility. (Also specificity, coherence, experiment, analogy.)",
+     "answerSource": "key",
+     "explanation": "Bradford Hill's nine criteria include consistency plus these eight."
+    },
+    {
+     "id": "b9a",
+     "num": "2-9a",
+     "type": "short",
+     "prompt": "Toxoplasmosis is a parasitic disease where Toxoplasma gondii infects cats, who can then harbor the disease and spread the infection to other animals or humans through contact with cat feces. If an infected cat spreads the disease to a human, which of the three terms in the epidemiologic triad would the cat be?",
+     "points": 2,
+     "topic": "a",
+     "accept": [
+      "host"
+     ],
+     "answerSource": "key",
+     "explanation": "The triad is agent, host and environment. The key calls the infected cat a host (it is the parasite's definitive host); the agent is T. gondii. The key gives partial credit for 'agent'."
+    },
+    {
+     "id": "b9b",
+     "num": "2-9b",
+     "type": "free",
+     "prompt": "Based on how the disease spreads, what would be an example of \"environment\" in the epidemiologic triad for this case?",
+     "points": 2,
+     "topic": "a",
+     "rubric": [
+      {
+       "text": "A valid environmental factor, e.g. litter box, soil, contaminated food or water",
+       "pts": 2
+      }
+     ],
+     "modelAnswer": "The litter box or garden soil contaminated with cat feces (or contaminated food or water).",
+     "answerSource": "key",
+     "explanation": "Environment is the set of external factors that bring the agent and host together."
+    },
+    {
+     "id": "b10a",
+     "num": "2-10a",
+     "type": "short",
+     "prompt": "A new bacterial infection was discovered where infected patients were determined to be capable of infecting, on average, six other individuals in a fully susceptible population. Define (name) the term described.",
+     "points": 2,
+     "topic": "e",
+     "accept": [
+      "basic reproduction number",
+      "R0",
+      "R₀",
+      "basic reproductive number",
+      "basic reproductive rate",
+      "R naught"
+     ],
+     "answerSource": "key",
+     "explanation": "The average number of secondary cases from one case in a fully susceptible population is the basic reproduction number, R₀."
+    },
+    {
+     "id": "b10b",
+     "num": "2-10b",
+     "type": "free",
+     "prompt": "What does the numeric value for this term (6) indicate on the spread/survivability of the disease?",
+     "points": 2,
+     "topic": "e",
+     "rubric": [
+      {
+       "text": "6 is high (well above 1)",
+       "pts": 1
+      },
+      {
+       "text": "So the disease will spread quickly / can cause an outbreak and won't die out",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "R₀ = 6 is well above 1, so each case causes several more: the disease will spread rapidly, can cause an outbreak and will persist rather than die out.",
+     "answerSource": "key",
+     "explanation": "R₀ > 1 means growth; the higher it is, the faster the spread."
+    },
+    {
+     "id": "b10c",
+     "num": "2-10c",
+     "type": "numeric",
+     "prompt": "Calculate the herd immunity threshold, in % rounded to the nearest whole number, for this infection.",
+     "points": 3,
+     "topic": "f",
+     "value": 83,
+     "tol": 0.5,
+     "unit": "%",
+     "answerSource": "key",
+     "explanation": "HIT = 1 − 1/R₀ = 1 − 1/6 = 0.833 ≈ 83%."
+    },
+    {
+     "id": "b10d",
+     "num": "2-10d",
+     "type": "numeric",
+     "prompt": "Eventually, a vaccine is released, leaving only 43% of the population susceptible to the infection. Calculate the effective reproductive number rounded to the nearest whole number.",
+     "points": 3,
+     "topic": "e",
+     "value": 3,
+     "tol": 0,
+     "answerSource": "key",
+     "explanation": "R = R₀ × proportion susceptible = 6 × 0.43 = 2.58 ≈ 3."
+    },
+    {
+     "id": "b11",
+     "num": "2-11",
+     "type": "short",
+     "prompt": "What are the three essential characteristics of disease analyzed in descriptive epidemiology?",
+     "points": 3,
+     "topic": "c",
+     "accept": [
+      "person, place, and time",
+      "person place time",
+      "time, place, person",
+      "who, where, when"
+     ],
+     "answerSource": "key",
+     "explanation": "Descriptive epidemiology characterizes cases by person, place and time."
+    },
+    {
+     "id": "b11a",
+     "num": "2-11a",
+     "type": "free",
+     "prompt": "Utilize descriptive epidemiology for a young, female student currently attending Purdue University suffering from COVID-19 by providing at least one factor for each of the three characteristics.",
+     "points": 3,
+     "topic": "c",
+     "rubric": [
+      {
+       "text": "Person: e.g. young (18-22), female, student",
+       "pts": 1
+      },
+      {
+       "text": "Place: e.g. Purdue University, West Lafayette, Indiana",
+       "pts": 1
+      },
+      {
+       "text": "Time: e.g. current semester, winter, a specific date",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Person: female, about 18-22 years old, a university student. Place: Purdue University, West Lafayette, Indiana. Time: the current semester (e.g. January, winter).",
+     "answerSource": "key",
+     "explanation": "Each characteristic needs at least one specific detail."
+    },
+    {
+     "id": "b12",
+     "num": "2-12",
+     "type": "free",
+     "prompt": "Provide a description for how confounding can influence results. In the description, include the requirements and definition of confounding.",
+     "points": 8,
+     "topic": "d",
+     "rubric": [
+      {
+       "text": "Definition: a third variable that distorts (biases) the measure of association between exposure and outcome",
+       "pts": 2
+      },
+      {
+       "text": "Requirement: associated with the exposure",
+       "pts": 1
+      },
+      {
+       "text": "Requirement: independently causes/is associated with the outcome",
+       "pts": 1
+      },
+      {
+       "text": "Requirement: not on the causal pathway between exposure and outcome",
+       "pts": 1
+      },
+      {
+       "text": "Requirement: unequally distributed between the groups compared (extraneous variable)",
+       "pts": 1
+      },
+      {
+       "text": "Influence: produces over- or underestimates, making the exposure appear to cause (or not cause) the outcome",
+       "pts": 2
+      }
+     ],
+     "modelAnswer": "Confounding is distortion of the exposure-outcome association by a third variable. A confounder must be associated with the exposure, be a cause of (risk factor for) the outcome, and not lie on the causal pathway. It can make an association look stronger or weaker than it really is, or create one that doesn't exist, so the exposure appears to cause an outcome that the confounder actually causes.",
+     "answerSource": "key",
+     "explanation": "Confounding is a mixing of effects; it is addressed in design or analysis."
+    },
+    {
+     "id": "b12a",
+     "num": "2-12a",
+     "type": "free",
+     "prompt": "What is one control method to help prevent confounding?",
+     "points": 2,
+     "topic": "d",
+     "rubric": [
+      {
+       "text": "A valid method: restriction, randomization, matching, stratification, multivariable adjustment, instrumental variables",
+       "pts": 2
+      }
+     ],
+     "modelAnswer": "Randomization (in design) or stratified analysis (in analysis). Restriction and matching also work.",
+     "answerSource": "key",
+     "explanation": "Design methods: randomization, restriction, matching. Analysis methods: stratification, multivariable adjustment."
+    },
+    {
+     "id": "b13",
+     "num": "2-13",
+     "type": "free",
+     "prompt": "Define vaccine efficacy.",
+     "points": 2,
+     "topic": "f",
+     "rubric": [
+      {
+       "text": "How well a vaccine reduces disease incidence in vaccinated vs unvaccinated people, measured under ideal, controlled conditions (1 point without 'controlled conditions')",
+       "pts": 2
+      }
+     ],
+     "modelAnswer": "Vaccine efficacy is the percentage reduction in disease among vaccinated compared with unvaccinated people, measured under ideal, controlled conditions such as a clinical trial: VE = (ARU − ARV)/ARU.",
+     "answerSource": "key",
+     "explanation": "Efficacy is measured in trials; effectiveness is measured in real-world use."
+    },
+    {
+     "id": "b14a",
+     "num": "2-14a",
+     "type": "numeric",
+     "prompt": "In a group of non-smokers, 298 of the individuals develop lung cancer while 5336 do not. In a group of smokers, 3572 develop lung cancer while 4449 do not. Calculate the relative risk for smokers in comparison to non-smokers, rounding to the nearest tenth.",
+     "points": 5,
+     "topic": "e",
+     "value": 8.4,
+     "tol": 0.05,
+     "answerSource": "key",
+     "explanation": "Risk in smokers = 3572 / 8021 = 0.4453; risk in non-smokers = 298 / 5634 = 0.0529. RR = 0.4453 / 0.0529 = 8.4."
+    },
+    {
+     "id": "b14b",
+     "num": "2-14b",
+     "type": "numeric",
+     "prompt": "In the group of smokers, 617 of the individuals who developed lung cancer were in the age group 65-74. Calculate the age-adjusted rate for this age group per 100,000 population, rounded to the nearest whole number, for the rate of lung cancer in all smokers.",
+     "points": 5,
+     "topic": "e",
+     "value": 7692,
+     "tol": 1,
+     "unit": "per 100,000",
+     "answerSource": "key",
+     "explanation": "617 / 8021 smokers × 100,000 = 7,692 per 100,000. (The test calls this age-adjusted; it is really the rate of lung cancer among all smokers contributed by the 65-74 age group.)"
+    },
+    {
+     "id": "b15a",
+     "num": "2-15a",
+     "type": "free",
+     "prompt": "[TIEBREAKER] What additional information is needed to determine an outbreak?",
+     "points": 2,
+     "topic": "c",
+     "context": "There have been 41 recent reports of Salmonella from PUSH (Purdue University Student Health) after all affected students reported eating at Wiley Dining Hall the previous night.",
+     "rubric": [
+      {
+       "text": "At least one of: compare with baseline/expected number, test to verify diagnoses, case definition to confirm the connection, rule out artifacts",
+       "pts": 2
+      }
+     ],
+     "modelAnswer": "Compare the 41 cases with the usual (baseline) number of Salmonella reports for that period, and verify the diagnoses with lab testing.",
+     "answerSource": "key",
+     "explanation": "An outbreak means more cases than expected, so the expected number must be known."
+    },
+    {
+     "id": "b15b",
+     "num": "2-15b",
+     "type": "free",
+     "prompt": "List at least one artifact which could lead to an increase in reports of Salmonella at PUSH.",
+     "points": 2,
+     "topic": "b",
+     "context": "There have been 41 recent reports of Salmonella from PUSH (Purdue University Student Health) after all affected students reported eating at Wiley Dining Hall the previous night.",
+     "rubric": [
+      {
+       "text": "Artifact such as increased testing, changes in reporting procedures or case definition, diagnostic/reporting errors",
+       "pts": 2
+      }
+     ],
+     "modelAnswer": "Increased testing (more stool cultures ordered) or a change in reporting procedures could raise reports without a real increase in disease.",
+     "answerSource": "key",
+     "explanation": "Artifacts are changes in counting rather than in disease."
+    },
+    {
+     "id": "b15c",
+     "num": "2-15c",
+     "type": "free",
+     "prompt": "What is at least one method to identify the source?",
+     "points": 2,
+     "topic": "c",
+     "context": "There have been 41 recent reports of Salmonella from PUSH (Purdue University Student Health) after all affected students reported eating at Wiley Dining Hall the previous night.",
+     "rubric": [
+      {
+       "text": "A valid method, e.g. epidemic curve, food-specific attack rates, case definition, analytic study, lab testing of food",
+       "pts": 2
+      }
+     ],
+     "modelAnswer": "Calculate food-specific attack rates (and relative risks) for items served at Wiley the previous night.",
+     "answerSource": "key",
+     "explanation": "Comparing attack rates among those who did and didn't eat each food points to the vehicle."
+    },
+    {
+     "id": "b15d",
+     "num": "2-15d",
+     "type": "short",
+     "prompt": "PUSH confirmed all 41 cases arose from Wiley Dining Hall. What type of epidemiological study could prove effective for this case?",
+     "points": 2,
+     "topic": "d",
+     "context": "There have been 41 recent reports of Salmonella from PUSH (Purdue University Student Health) after all affected students reported eating at Wiley Dining Hall the previous night.",
+     "accept": [
+      "retrospective cohort study",
+      "retrospective cohort",
+      "cohort study",
+      "cohort"
+     ],
+     "answerSource": "key",
+     "explanation": "All diners at Wiley form a well-defined group, so a retrospective cohort study comparing attack rates by food eaten fits best. (The key gives half credit for other cohort types.)"
+    }
+   ]
+  }
+ ]
+}

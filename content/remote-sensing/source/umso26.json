@@ -1,0 +1,1798 @@
+{
+ "id": "umso26",
+ "title": "University of Michigan Invitational 2026",
+ "tournament": "University of Michigan Invitational",
+ "year": 2026,
+ "division": "C",
+ "timeLimit": 50,
+ "officialKey": true,
+ "notes": "Answers are from the official key. The test and image sheet headers say '2025 Invitational' (a leftover); the key and answer sheet say 2026. Two key answers were corrected: 29 (ice-albedo feedback is positive, so the statement is false) and 34 (GOES-16 NDVI uses ABI bands 2 and 3; the key's bands 4 & 5 are Landsat 8's red/NIR bands). Question 5's correct choice lists the reservoirs from greatest to lowest even though the question says lowest to greatest. Where the key's rubric total differs from the test's point value (34, 36, 42, 44, 64, 65), the test's value is used.",
+ "skipped": [],
+ "sections": [
+  {
+   "title": "Section A: Multiple Choice",
+   "context": "Each question is worth 2 points. Only one answer is correct for each question.",
+   "questions": [
+    {
+     "id": "q1",
+     "num": "1",
+     "type": "mc",
+     "prompt": "Which of the following is not a part of the nitrogen cycle?",
+     "points": 2,
+     "topic": "d",
+     "answerSource": "key",
+     "explanation": "Silicate weathering is part of the carbon cycle (it draws down CO₂); the others are nitrogen cycle processes.",
+     "choices": [
+      "Ammonification",
+      "Nitrogen fixation",
+      "Silicate weathering",
+      "Denitrification"
+     ],
+     "answer": 2
+    },
+    {
+     "id": "q2",
+     "num": "2",
+     "type": "mc",
+     "prompt": "At what height could a sun-synchronous orbit exist?",
+     "points": 2,
+     "topic": "b",
+     "answerSource": "key",
+     "explanation": "Sun-synchronous orbits are low, near-polar orbits (roughly 600-800 km); 705 km is the altitude of Landsat, Terra and Aqua.",
+     "choices": [
+      "705 km",
+      "2200 km",
+      "35780 km",
+      "384000 km"
+     ],
+     "answer": 0
+    },
+    {
+     "id": "q3",
+     "num": "3",
+     "type": "mc",
+     "prompt": "Which of the following is currently part of the A-Train?",
+     "points": 2,
+     "topic": "b",
+     "answerSource": "key",
+     "explanation": "OCO-2 still flies in the A-Train with Aqua. CloudSat and CALIPSO left it in 2018 and have since ended; Terra is a morning (descending) satellite, not in the A-Train.",
+     "choices": [
+      "CloudSat",
+      "CALIPSO",
+      "Terra",
+      "OCO-2"
+     ],
+     "answer": 3
+    },
+    {
+     "id": "q4",
+     "num": "4",
+     "type": "mc",
+     "prompt": "What does OCO-2 measure?",
+     "points": 2,
+     "topic": "a",
+     "answerSource": "key",
+     "explanation": "The Orbiting Carbon Observatory-2 measures column CO₂ from reflected sunlight absorption.",
+     "choices": [
+      "Tropospheric ozone",
+      "Carbon dioxide",
+      "Aerosols",
+      "Gravity"
+     ],
+     "answer": 1
+    },
+    {
+     "id": "q5",
+     "num": "5",
+     "type": "mc",
+     "prompt": "Rank the following from lowest to greatest in terms of carbon reservoir size.",
+     "points": 2,
+     "topic": "d",
+     "answerSource": "key",
+     "explanation": "The key's choice lists the reservoirs from greatest to lowest: rocks/sediments (geosphere) hold by far the most carbon, then the oceans, then the atmosphere and biosphere, with the cryosphere smallest. The question says 'lowest to greatest', but no choice fits that order, so the wording appears reversed.",
+     "choices": [
+      "Geosphere, Hydrosphere, Cryosphere, Atmosphere, Biosphere",
+      "Geosphere, Hydrosphere, Atmosphere, Biosphere, Cryosphere",
+      "Hydrosphere, Geosphere, Atmosphere, Cryosphere, Biosphere",
+      "Hydrosphere, Geosphere, Cryosphere, Biosphere, Atmosphere"
+     ],
+     "answer": 1
+    },
+    {
+     "id": "q6",
+     "num": "6",
+     "type": "mc",
+     "prompt": "When a radar signal reaches a mountain's peak before its base, it causes:",
+     "points": 2,
+     "topic": "b",
+     "answerSource": "key",
+     "explanation": "If the top's echo returns before the base's, the peak is displaced toward the radar and 'lays over' the base.",
+     "choices": [
+      "Foreshortening",
+      "Radar speckle",
+      "Layover",
+      "Tangential distortion"
+     ],
+     "answer": 2
+    },
+    {
+     "id": "q7",
+     "num": "7",
+     "type": "mc",
+     "prompt": "What set of particles are associated with nonselective scattering?",
+     "points": 2,
+     "topic": "a",
+     "answerSource": "key",
+     "explanation": "Nonselective scattering happens when particles are much larger than the wavelength (cloud droplets, large dust), scattering all visible wavelengths equally, which is why clouds look white.",
+     "choices": [
+      "Nitrogen and oxygen",
+      "Dust, pollen, and smoke",
+      "Water droplets and large dust particles",
+      "Ozone and HFCs"
+     ],
+     "answer": 2
+    },
+    {
+     "id": "q8",
+     "num": "8",
+     "type": "mc",
+     "prompt": "The point on Earth's surface that lies directly beneath a satellite sensor at any given moment is called the:",
+     "points": 2,
+     "topic": "b",
+     "answerSource": "key",
+     "explanation": "Nadir is the point directly below the sensor.",
+     "choices": [
+      "Azimuth",
+      "Nadir Point",
+      "Swath",
+      "Slant Angle"
+     ],
+     "answer": 1
+    },
+    {
+     "id": "q9",
+     "num": "9",
+     "type": "mc",
+     "prompt": "Which of the following has the highest albedo?",
+     "points": 2,
+     "topic": "e",
+     "answerSource": "key",
+     "explanation": "Fresh snow reflects about 80-90% of sunlight, more than ice (30-60%), sand (about 40%) or water (under 10%).",
+     "choices": [
+      "Desert sand",
+      "Water",
+      "Ice",
+      "Fresh snow"
+     ],
+     "answer": 3
+    },
+    {
+     "id": "q10",
+     "num": "10",
+     "type": "mc",
+     "prompt": "Radar backscatter occurs when",
+     "points": 2,
+     "topic": "a",
+     "answerSource": "key",
+     "explanation": "Backscatter is the part of the radar pulse scattered back toward the antenna.",
+     "choices": [
+      "The transmitted radar signal is absorbed completely by the target surface",
+      "The transmitted radar signal reflects off an object and returns to the radar receiver",
+      "The radar system emits signals in all directions but receives no echoes",
+      "The target object emits its own electromagnetic signal detected by the radar"
+     ],
+     "answer": 1
+    },
+    {
+     "id": "q11",
+     "num": "11",
+     "type": "mc",
+     "prompt": "Doppler radar determines wind or precipitation velocity by measuring:",
+     "points": 2,
+     "topic": "a",
+     "answerSource": "key",
+     "explanation": "Targets moving toward or away from the radar shift the returned frequency (Doppler effect). Time delay gives distance, not speed.",
+     "choices": [
+      "Signal attenuation",
+      "Polarization shift",
+      "Time delay of returned signals",
+      "Frequency shift of returned signals"
+     ],
+     "answer": 3
+    },
+    {
+     "id": "q12",
+     "num": "12",
+     "type": "mc",
+     "prompt": "Radar altimetry would be useful for measuring:",
+     "points": 2,
+     "topic": "a",
+     "answerSource": "key",
+     "explanation": "Altimeters time radar pulses straight down to measure sea surface height (e.g. Jason, Sentinel-6).",
+     "choices": [
+      "Ocean surface height",
+      "Cloud top temperature",
+      "Atmospheric CO₂ concentration",
+      "Vegetation chlorophyll content"
+     ],
+     "answer": 0
+    },
+    {
+     "id": "q13",
+     "num": "13",
+     "type": "mc",
+     "prompt": "The layer of the atmosphere in which weather occurs is the:",
+     "points": 2,
+     "topic": "d",
+     "answerSource": "key",
+     "explanation": "Nearly all water vapor and weather are in the troposphere, the lowest layer.",
+     "choices": [
+      "Exosphere",
+      "Troposphere",
+      "Stratosphere",
+      "Thermosphere"
+     ],
+     "answer": 1
+    },
+    {
+     "id": "q14",
+     "num": "14",
+     "type": "mc",
+     "prompt": "Stratospheric ozone differs from tropospheric ozone because it:",
+     "points": 2,
+     "topic": "d",
+     "answerSource": "key",
+     "explanation": "The stratospheric ozone layer shields the surface by absorbing UV; ground-level ozone is a pollutant.",
+     "choices": [
+      "Acts mainly as a pollutant",
+      "Absorbs ultraviolet radiation",
+      "Causes acid rain",
+      "Has no radiative effects"
+     ],
+     "answer": 1
+    },
+    {
+     "id": "q15",
+     "num": "15",
+     "type": "mc",
+     "prompt": "Which of the following would be a regional effect of La Niña?",
+     "points": 2,
+     "topic": "d",
+     "answerSource": "key",
+     "explanation": "La Niña strengthens trade winds and upwelling of cold, nutrient-rich water off Peru, boosting fisheries. Australia gets wetter, Texas drier.",
+     "choices": [
+      "Increased yield of Peruvian fisheries",
+      "Greater occurrence of Australian bushfire events",
+      "Increased chance of mudslides in Texas",
+      "Decreased snowfall in Michigan"
+     ],
+     "answer": 0
+    },
+    {
+     "id": "q16",
+     "num": "16",
+     "type": "mc",
+     "prompt": "Which law states that total emitted radiation is proportional to the fourth power of temperature?",
+     "points": 2,
+     "topic": "e",
+     "answerSource": "key",
+     "explanation": "Stefan-Boltzmann: j = σT⁴.",
+     "choices": [
+      "Rayleigh-Jeans Law",
+      "Planck's Law",
+      "Stefan-Boltzmann Law",
+      "Wien's Law"
+     ],
+     "answer": 2
+    },
+    {
+     "id": "q17",
+     "num": "17",
+     "type": "mc",
+     "prompt": "A geosynchronous orbit is designed so that the satellite:",
+     "points": 2,
+     "topic": "b",
+     "answerSource": "key",
+     "explanation": "Geosynchronous means a period of one sidereal day; zero inclination is the extra condition for geostationary, and constant local solar time describes sun-synchronous.",
+     "choices": [
+      "Has an orbital period that matches Earth's rotation period",
+      "Passes over the polar regions on each orbit",
+      "Maintains a constant local solar time",
+      "Has zero orbital inclination"
+     ],
+     "answer": 0
+    },
+    {
+     "id": "q18",
+     "num": "18",
+     "type": "mc",
+     "prompt": "Increasing the instantaneous field of view (IFOV) while keeping altitude constant will:",
+     "points": 2,
+     "topic": "b",
+     "answerSource": "key",
+     "explanation": "A larger IFOV means each detector sees a larger ground cell, so finer details are lost.",
+     "choices": [
+      "Improve spatial resolution",
+      "Reduce spatial resolution",
+      "Improve spectral resolution",
+      "Reduce spectral resolution"
+     ],
+     "answer": 1
+    },
+    {
+     "id": "q19",
+     "num": "19",
+     "type": "mc",
+     "prompt": "What kind of orbit does the Aqua satellite have?",
+     "points": 2,
+     "topic": "b",
+     "answerSource": "key",
+     "explanation": "Aqua flies a 705 km sun-synchronous low Earth orbit.",
+     "choices": [
+      "Low Earth Orbit",
+      "Medium Earth Orbit",
+      "Highly Eccentric Orbit",
+      "Geostationary Orbit"
+     ],
+     "answer": 0
+    },
+    {
+     "id": "q20",
+     "num": "20",
+     "type": "mc",
+     "prompt": "Groundwater measurements from GRACE relied primarily on:",
+     "points": 2,
+     "topic": "a",
+     "answerSource": "key",
+     "explanation": "GRACE measured changes in Earth's gravity field from the distance between its twin satellites; groundwater changes alter local mass.",
+     "choices": [
+      "Optical imaging",
+      "Infrared radiometry",
+      "Radar altimetry",
+      "Gravimetry"
+     ],
+     "answer": 3
+    },
+    {
+     "id": "q21",
+     "num": "21",
+     "type": "mc",
+     "prompt": "What is the current concentration of atmospheric CO₂?",
+     "points": 2,
+     "topic": "d",
+     "answerSource": "key",
+     "explanation": "Mauna Loa measured about 425-430 ppm in 2025.",
+     "choices": [
+      "320 ppm",
+      "380 ppm",
+      "430 ppm",
+      "500 ppm"
+     ],
+     "answer": 2
+    },
+    {
+     "id": "q22",
+     "num": "22",
+     "type": "mc",
+     "prompt": "Which of the following is not an advantage of along-track scanning as compared to across-track scanning?",
+     "points": 2,
+     "topic": "a",
+     "answerSource": "key",
+     "explanation": "Pushbroom (along-track) scanners use thousands of detectors that must each be cross-calibrated, so calibration is harder, not simpler. The others are real advantages (no moving mirror, longer dwell time).",
+     "choices": [
+      "Longer dwell time per resolution cell",
+      "Less geometric errors during the scanning process",
+      "Simpler calibration of detectors",
+      "Longer system life expectancy"
+     ],
+     "answer": 2
+    },
+    {
+     "id": "q23",
+     "num": "23",
+     "type": "mc",
+     "prompt": "Which feedback mechanism is considered the largest positive feedback in current climate model projections?",
+     "points": 2,
+     "topic": "d",
+     "answerSource": "key",
+     "explanation": "Warmer air holds more water vapor, a greenhouse gas; this roughly doubles the warming from CO₂ alone and is the largest positive feedback.",
+     "choices": [
+      "Cloud albedo feedback",
+      "IR-temperature feedback",
+      "Water vapor feedback",
+      "Ice-albedo feedback"
+     ],
+     "answer": 2
+    },
+    {
+     "id": "q24",
+     "num": "24",
+     "type": "mc",
+     "prompt": "Which of the following sensor types would be most suitable for applications in surface mineral identification?",
+     "points": 2,
+     "topic": "a",
+     "answerSource": "key",
+     "explanation": "Minerals have narrow absorption features that only hundreds of contiguous narrow bands (hyperspectral) can resolve.",
+     "choices": [
+      "Hyperspectral sensor",
+      "LIDAR",
+      "Multispectral sensor",
+      "Panchromatic sensor"
+     ],
+     "answer": 0
+    },
+    {
+     "id": "q25",
+     "num": "25",
+     "type": "mc",
+     "prompt": "Consider a satellite in an HEO orbit. At which point in its orbit does it travel at its maximum speed?",
+     "points": 2,
+     "topic": "b",
+     "answerSource": "key",
+     "explanation": "By Kepler's second law a satellite moves fastest when closest to Earth (perigee).",
+     "choices": [
+      "When it crosses the equator",
+      "Perigee",
+      "Apogee",
+      "The satellite maintains a constant speed throughout its orbit"
+     ],
+     "answer": 1
+    },
+    {
+     "id": "q26",
+     "num": "26",
+     "type": "mc",
+     "prompt": "What is the primary sink of atmospheric methane?",
+     "points": 2,
+     "topic": "d",
+     "answerSource": "key",
+     "explanation": "About 90% of methane is destroyed by reaction with OH radicals in the troposphere.",
+     "choices": [
+      "Uptake by methanotrophic bacteria in aerated soils",
+      "Sequestration within Arctic permafrost",
+      "Absorption and dissolution into the deep oceans",
+      "Reaction with hydroxyl radicals in the troposphere"
+     ],
+     "answer": 3
+    },
+    {
+     "id": "q27",
+     "num": "27",
+     "type": "mc",
+     "prompt": "Your eyes function as a passive sensor.",
+     "points": 2,
+     "topic": "a",
+     "answerSource": "key",
+     "explanation": "Eyes only receive light from other sources; they emit nothing.",
+     "choices": [
+      "True",
+      "False"
+     ],
+     "answer": 0
+    },
+    {
+     "id": "q28",
+     "num": "28",
+     "type": "mc",
+     "prompt": "RADAR is an example of an active sensor, whereas LIDAR is an example of a passive sensor.",
+     "points": 2,
+     "topic": "a",
+     "answerSource": "key",
+     "explanation": "Both radar and lidar emit their own pulses (microwave and laser), so both are active.",
+     "choices": [
+      "True",
+      "False"
+     ],
+     "answer": 1
+    },
+    {
+     "id": "q29",
+     "num": "29",
+     "type": "mc",
+     "prompt": "The ice-albedo feedback loop is a negative feedback loop.",
+     "points": 2,
+     "topic": "e",
+     "answerSource": "corrected",
+     "explanation": "Corrected: the key marks True, but ice-albedo feedback is positive: warming melts ice, exposing darker land or ocean that absorbs more sunlight, which causes more warming.",
+     "choices": [
+      "True",
+      "False"
+     ],
+     "answer": 1
+    },
+    {
+     "id": "q30",
+     "num": "30",
+     "type": "mc",
+     "prompt": "Global sulfur dioxide emissions have decreased by 40% since the mid-2000s. This change has helped cool the planet.",
+     "points": 2,
+     "topic": "d",
+     "answerSource": "key",
+     "explanation": "Fewer SO₂ emissions mean fewer reflective sulfate aerosols, which has added to warming (less 'masking'), not cooled the planet.",
+     "choices": [
+      "True",
+      "False"
+     ],
+     "answer": 1
+    }
+   ]
+  },
+  {
+   "title": "Section B: Free Response",
+   "context": "Points vary per question. Partial credit is possible for some questions.",
+   "questions": [
+    {
+     "id": "q31_1",
+     "num": "31-1",
+     "type": "short",
+     "prompt": "Identify the 3 most abundant gases in the Earth's atmosphere in order. Gas #1:",
+     "points": 1,
+     "topic": "d",
+     "answerSource": "key",
+     "explanation": "Nitrogen is about 78% of dry air.",
+     "accept": [
+      "nitrogen",
+      "N2",
+      "N₂"
+     ]
+    },
+    {
+     "id": "q31_2",
+     "num": "31-2",
+     "type": "short",
+     "prompt": "Identify the 3 most abundant gases in the Earth's atmosphere in order. Gas #2:",
+     "points": 1,
+     "topic": "d",
+     "answerSource": "key",
+     "explanation": "Oxygen is about 21%.",
+     "accept": [
+      "oxygen",
+      "O2",
+      "O₂"
+     ]
+    },
+    {
+     "id": "q31_3",
+     "num": "31-3",
+     "type": "short",
+     "prompt": "Identify the 3 most abundant gases in the Earth's atmosphere in order. Gas #3:",
+     "points": 1,
+     "topic": "d",
+     "answerSource": "key",
+     "explanation": "Argon is about 0.93%, more than CO₂ (about 0.04%).",
+     "accept": [
+      "argon",
+      "Ar"
+     ]
+    },
+    {
+     "id": "q32_1",
+     "num": "32-1",
+     "type": "mc",
+     "prompt": "Which gas ranks 1st (greatest)?",
+     "points": 1,
+     "topic": "d",
+     "answerSource": "key",
+     "explanation": "100-year GWPs: SF₆ about 23,500; N₂O about 265-273; CH₄ about 28-30; CO₂ = 1 by definition.",
+     "context": "Rank the following gases from greatest to lowest by their global warming potential: nitrous oxide (N₂O), carbon dioxide (CO₂), sulfur hexafluoride (SF₆) and methane (CH₄).",
+     "choices": [
+      "Nitrous oxide (N₂O)",
+      "Carbon dioxide (CO₂)",
+      "Sulfur hexafluoride (SF₆)",
+      "Methane (CH₄)"
+     ],
+     "answer": 2
+    },
+    {
+     "id": "q32_2",
+     "num": "32-2",
+     "type": "mc",
+     "prompt": "Which gas ranks 2nd?",
+     "points": 1,
+     "topic": "d",
+     "answerSource": "key",
+     "explanation": "100-year GWPs: SF₆ about 23,500; N₂O about 265-273; CH₄ about 28-30; CO₂ = 1 by definition.",
+     "context": "Rank the following gases from greatest to lowest by their global warming potential: nitrous oxide (N₂O), carbon dioxide (CO₂), sulfur hexafluoride (SF₆) and methane (CH₄).",
+     "choices": [
+      "Nitrous oxide (N₂O)",
+      "Carbon dioxide (CO₂)",
+      "Sulfur hexafluoride (SF₆)",
+      "Methane (CH₄)"
+     ],
+     "answer": 0
+    },
+    {
+     "id": "q32_3",
+     "num": "32-3",
+     "type": "mc",
+     "prompt": "Which gas ranks 3rd?",
+     "points": 1,
+     "topic": "d",
+     "answerSource": "key",
+     "explanation": "100-year GWPs: SF₆ about 23,500; N₂O about 265-273; CH₄ about 28-30; CO₂ = 1 by definition.",
+     "context": "Rank the following gases from greatest to lowest by their global warming potential: nitrous oxide (N₂O), carbon dioxide (CO₂), sulfur hexafluoride (SF₆) and methane (CH₄).",
+     "choices": [
+      "Nitrous oxide (N₂O)",
+      "Carbon dioxide (CO₂)",
+      "Sulfur hexafluoride (SF₆)",
+      "Methane (CH₄)"
+     ],
+     "answer": 3
+    },
+    {
+     "id": "q32_4",
+     "num": "32-4",
+     "type": "mc",
+     "prompt": "Which gas ranks 4th (lowest)?",
+     "points": 1,
+     "topic": "d",
+     "answerSource": "key",
+     "explanation": "100-year GWPs: SF₆ about 23,500; N₂O about 265-273; CH₄ about 28-30; CO₂ = 1 by definition.",
+     "context": "Rank the following gases from greatest to lowest by their global warming potential: nitrous oxide (N₂O), carbon dioxide (CO₂), sulfur hexafluoride (SF₆) and methane (CH₄).",
+     "choices": [
+      "Nitrous oxide (N₂O)",
+      "Carbon dioxide (CO₂)",
+      "Sulfur hexafluoride (SF₆)",
+      "Methane (CH₄)"
+     ],
+     "answer": 1
+    },
+    {
+     "id": "q33",
+     "num": "33",
+     "type": "short",
+     "prompt": "What does NDVI stand for?",
+     "points": 3,
+     "topic": "c",
+     "answerSource": "key",
+     "explanation": "NDVI = (NIR − Red)/(NIR + Red), the Normalized Difference Vegetation Index.",
+     "accept": [
+      "Normalized Difference Vegetation Index"
+     ]
+    },
+    {
+     "id": "q34",
+     "num": "34",
+     "type": "free",
+     "prompt": "What band(s) on GOES-16 could be used to measure NDVI?",
+     "points": 6,
+     "topic": "a",
+     "answerSource": "corrected",
+     "explanation": "Corrected: the key says bands 4 & 5, which are the red and NIR bands on Landsat 8, not GOES-16. On the GOES-16 ABI, band 4 is the 1.37 μm cirrus band and band 5 the 1.6 μm snow/ice band; red is band 2 and NIR is band 3.",
+     "rubric": [
+      {
+       "text": "Band 2 (red, 0.64 μm)",
+       "pts": 3
+      },
+      {
+       "text": "Band 3 (near-infrared 'veggie' band, 0.86 μm)",
+       "pts": 3
+      }
+     ],
+     "modelAnswer": "ABI bands 2 (red, 0.64 μm) and 3 (near-infrared 'veggie' band, 0.86 μm), since NDVI = (NIR − Red)/(NIR + Red)."
+    },
+    {
+     "id": "q35",
+     "num": "35",
+     "type": "short",
+     "prompt": "While analyzing data collected by GOES-16, you notice a large area corresponding to negative NDVI values. What geographic feature could this indicate?",
+     "points": 4,
+     "topic": "c",
+     "answerSource": "key",
+     "explanation": "Water reflects more red than near-infrared (NIR is absorbed strongly), so NDVI is negative over water.",
+     "accept": [
+      "body of water",
+      "water",
+      "lake",
+      "ocean",
+      "sea",
+      "river"
+     ]
+    },
+    {
+     "id": "q36",
+     "num": "36",
+     "type": "free",
+     "prompt": "What drives seasonal variations in atmospheric CO₂? Explain why this pattern remains even though the Northern and Southern Hemispheres experience opposite seasons.",
+     "points": 5,
+     "topic": "d",
+     "answerSource": "key",
+     "explanation": "The key splits this 2 + 2 out of 4; the test gives 5 points, so the photosynthesis part is weighted 3 here.",
+     "rubric": [
+      {
+       "text": "Annual cycle of plant growth/photosynthesis (uptake in growing season) and decay/respiration",
+       "pts": 3
+      },
+      {
+       "text": "The pattern persists because the Northern Hemisphere has much more land and vegetation, so its cycle dominates",
+       "pts": 2
+      }
+     ],
+     "modelAnswer": "CO₂ falls during the growing season as plants photosynthesize and rises in fall and winter as respiration and decay release it. The Southern Hemisphere's opposite cycle doesn't cancel it out because the Northern Hemisphere has far more land and vegetation, so its seasonal cycle dominates the global signal."
+    },
+    {
+     "id": "q37",
+     "num": "37",
+     "type": "free",
+     "prompt": "Explain the difference between Rayleigh and Mie scattering. Additionally, identify which corresponds to the upper atmosphere and lower atmosphere respectively.",
+     "points": 5,
+     "topic": "a",
+     "answerSource": "key",
+     "explanation": "Scattering type depends on particle size relative to wavelength.",
+     "rubric": [
+      {
+       "text": "Rayleigh: particles much smaller than the wavelength (gas molecules)",
+       "pts": 2
+      },
+      {
+       "text": "Mie: particles about the same size as the wavelength (dust, smoke, aerosols)",
+       "pts": 2
+      },
+      {
+       "text": "Rayleigh dominates the upper atmosphere, Mie the lower atmosphere (both needed)",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Rayleigh scattering is by particles much smaller than the wavelength, like N₂ and O₂ molecules, and strongly favors short wavelengths (∝ 1/λ⁴). Mie scattering is by particles about the same size as the wavelength, like dust, smoke and pollen. Rayleigh dominates in the upper atmosphere; Mie dominates in the lower atmosphere where aerosols are concentrated."
+    },
+    {
+     "id": "q38",
+     "num": "38",
+     "type": "free",
+     "prompt": "Briefly describe the motion and driving forces of the Walker Circulation. Explain in 3-5 sentences.",
+     "points": 5,
+     "topic": "d",
+     "answerSource": "key",
+     "explanation": "Rising air over the warm pool and sinking air over the cold tongue make a closed loop with the trade winds. (The key deducts 1 point for going outside 3-5 sentences.)",
+     "rubric": [
+      {
+       "text": "Driven by temperature/pressure differences between the warm western and cool eastern equatorial Pacific",
+       "pts": 1
+      },
+      {
+       "text": "Warm water in the west makes air rise (low pressure)",
+       "pts": 1
+      },
+      {
+       "text": "Air flows eastward aloft",
+       "pts": 1
+      },
+      {
+       "text": "Air cools and sinks over the eastern Pacific (high pressure)",
+       "pts": 1
+      },
+      {
+       "text": "Surface trade winds blow east to west, pushing warm water west and closing the loop",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "The Walker Circulation is an east-west cell over the equatorial Pacific driven by temperature and pressure differences between the warm western Pacific and the cooler eastern Pacific. Warm water in the west heats the air, which rises and forms low pressure. The air flows east at high altitude, cools and sinks over the eastern Pacific, creating high pressure. Surface trade winds then blow from east to west, pushing warm surface water back toward the western Pacific and completing the loop."
+    },
+    {
+     "id": "q39",
+     "num": "39",
+     "type": "free",
+     "prompt": "How does El Niño affect the Walker Circulation? Explain in 2-3 sentences.",
+     "points": 5,
+     "topic": "d",
+     "answerSource": "key",
+     "explanation": "With a smaller east-west temperature contrast, the pressure difference that drives the cell shrinks.",
+     "rubric": [
+      {
+       "text": "El Niño weakens (or reverses) the Walker Circulation",
+       "pts": 3
+      },
+      {
+       "text": "Detail: warm water/rising air and convection shift to the central/eastern Pacific, sinking air increases over the western Pacific, trade winds weaken or reverse",
+       "pts": 2
+      }
+     ],
+     "modelAnswer": "El Niño weakens or even reverses the Walker Circulation. Warm sea surface temperatures shift east, so rising air and storms move to the central and eastern Pacific while air sinks over the western Pacific, and the trade winds weaken or reverse."
+    },
+    {
+     "id": "q40",
+     "num": "40",
+     "type": "free",
+     "prompt": "How would melting ice caps affect deep ocean circulation? (Tiebreaker 6)",
+     "points": 6,
+     "topic": "d",
+     "answerSource": "key",
+     "explanation": "Deep-water formation in the North Atlantic depends on cold, salty, dense water sinking.",
+     "rubric": [
+      {
+       "text": "Adds fresh water, reducing surface salinity at the poles",
+       "pts": 2
+      },
+      {
+       "text": "Lower salinity reduces the density of surface water",
+       "pts": 2
+      },
+      {
+       "text": "Less sinking of cold, salty water weakens/slows thermohaline circulation (e.g. AMOC)",
+       "pts": 2
+      }
+     ],
+     "modelAnswer": "Meltwater adds fresh water to polar seas and lowers their salinity, which lowers the water's density. The surface water then can't sink as readily, and that sinking of cold, salty water is what drives thermohaline circulation, so deep ocean circulation such as the AMOC slows or weakens."
+    },
+    {
+     "id": "q41",
+     "num": "41",
+     "type": "free",
+     "prompt": "Explain the difference between revisit period and orbital period.",
+     "points": 4,
+     "topic": "b",
+     "answerSource": "key",
+     "explanation": "A satellite completes many orbits before its ground track repeats over the same place.",
+     "rubric": [
+      {
+       "text": "Orbital period: time to complete one full orbit around Earth",
+       "pts": 2
+      },
+      {
+       "text": "Revisit period: time between successive observations of the same location on Earth",
+       "pts": 2
+      }
+     ],
+     "modelAnswer": "The orbital period is how long a satellite takes to go once around Earth (about 99 minutes for a 705 km orbit). The revisit period is the time between observations of the same spot on Earth (e.g. 16 days for Landsat), which depends on orbit, swath width and pointing."
+    },
+    {
+     "id": "q42",
+     "num": "42",
+     "type": "short",
+     "prompt": "What terrain is likely to cause foreshortening in radar imagery?",
+     "points": 3,
+     "topic": "b",
+     "answerSource": "key",
+     "explanation": "Slopes facing the radar return echoes from their base and top close together in time, so steep, mountainous terrain appears compressed.",
+     "accept": [
+      "mountainous terrain",
+      "mountains",
+      "steep slopes",
+      "steep terrain",
+      "hills"
+     ]
+    },
+    {
+     "id": "q43",
+     "num": "43",
+     "type": "free",
+     "prompt": "Explain how and why high clouds and low clouds differ in their effects on climate.",
+     "points": 6,
+     "topic": "e",
+     "answerSource": "key",
+     "explanation": "The key gives at most 2 of the 4 explanation points if the reason is given only in terms of temperature or structure rather than how the clouds interact with radiation.",
+     "rubric": [
+      {
+       "text": "Low clouds generally cool the surface",
+       "pts": 1
+      },
+      {
+       "text": "Because low clouds mainly reflect incoming solar radiation",
+       "pts": 2
+      },
+      {
+       "text": "High clouds generally warm the surface",
+       "pts": 1
+      },
+      {
+       "text": "Because high clouds let most sunlight through but absorb (trap) outgoing longwave radiation",
+       "pts": 2
+      }
+     ],
+     "modelAnswer": "Low clouds generally cool because they are thick and reflect much incoming sunlight, while emitting at nearly surface temperature. High clouds generally warm because they are thin and let sunlight through, but they absorb outgoing infrared and emit little to space from their cold tops."
+    },
+    {
+     "id": "q44",
+     "num": "44",
+     "type": "free",
+     "prompt": "What is the difference between kinetic and radiant temperature? Which one is measured in thermal remote sensing?",
+     "points": 3,
+     "topic": "a",
+     "answerSource": "key",
+     "explanation": "T_rad = ε^¼ · T_kin, so radiant temperature is always a little below kinetic temperature for real objects.",
+     "rubric": [
+      {
+       "text": "Kinetic temperature: the object's actual internal temperature (thermal energy of its molecules)",
+       "pts": 1
+      },
+      {
+       "text": "Radiant temperature: the temperature implied by the energy the object radiates",
+       "pts": 1
+      },
+      {
+       "text": "Thermal remote sensing measures radiant temperature",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Kinetic temperature is the true internal temperature from molecular motion (what a thermometer in contact would read). Radiant temperature is based on the energy the object emits, which depends on its emissivity too. Thermal sensors measure radiant temperature."
+    },
+    {
+     "id": "q45",
+     "num": "45",
+     "type": "free",
+     "prompt": "When examining images from the three visible bands of a multispectral scanner, you find that one of the three bands appears hazier than the other two. There is nothing wrong with the scanner. What type of visible light likely corresponds to this band, and how do you know?",
+     "points": 6,
+     "topic": "a",
+     "answerSource": "key",
+     "explanation": "Atmospheric scattering is strongest at the shortest wavelengths.",
+     "rubric": [
+      {
+       "text": "Blue light",
+       "pts": 2
+      },
+      {
+       "text": "Shorter wavelengths are scattered most (Rayleigh scattering), adding path radiance/haze",
+       "pts": 4
+      }
+     ],
+     "modelAnswer": "The blue band. Short wavelengths are scattered much more strongly by the atmosphere (Rayleigh scattering ∝ 1/λ⁴), which adds path radiance and makes the blue band look hazier than the green and red bands."
+    },
+    {
+     "id": "q46",
+     "num": "46",
+     "type": "free",
+     "prompt": "What is the Kessler Effect/Syndrome?",
+     "points": 4,
+     "topic": "b",
+     "answerSource": "key",
+     "explanation": "Proposed by Donald Kessler in 1978.",
+     "rubric": [
+      {
+       "text": "Objects in (low Earth) orbit become dense enough that collisions create debris that causes more collisions, a runaway cascade of space debris",
+       "pts": 4
+      }
+     ],
+     "modelAnswer": "A scenario in which the density of objects in low Earth orbit is high enough that collisions produce debris that causes further collisions, a cascade that keeps increasing space junk and could make some orbits unusable."
+    },
+    {
+     "id": "q47",
+     "num": "47",
+     "type": "free",
+     "prompt": "Explain why silicate weathering causes a net change in atmospheric CO₂, but carbonate weathering does not, in 2-3 sentences. You can explain either qualitatively or using chemical equations. (Tiebreaker 5)",
+     "points": 6,
+     "topic": "d",
+     "answerSource": "key",
+     "explanation": "Silicate weathering is the long-term thermostat that removes CO₂; carbonate weathering just cycles it. (The key's 'chemical approach' equations are garbled, so balanced ones are given here.)",
+     "rubric": [
+      {
+       "text": "Silicate weathering: CO₂ is converted to bicarbonate and eventually buried as carbonate minerals, a net long-term removal of CO₂",
+       "pts": 3
+      },
+      {
+       "text": "Carbonate weathering: the CO₂ consumed is released again when carbonate precipitates in the ocean, so no net change",
+       "pts": 3
+      }
+     ],
+     "modelAnswer": "Silicate weathering: CaSiO₃ + 2CO₂ + H₂O → Ca²⁺ + 2HCO₃⁻ + SiO₂, then Ca²⁺ + 2HCO₃⁻ → CaCO₃ + CO₂ + H₂O; net CaSiO₃ + CO₂ → CaCO₃ + SiO₂, so one CO₂ is buried. Carbonate weathering: CaCO₃ + CO₂ + H₂O → Ca²⁺ + 2HCO₃⁻, and precipitation reverses it exactly, so the CO₂ taken up is released again with no net change."
+    },
+    {
+     "id": "q48",
+     "num": "48",
+     "type": "free",
+     "prompt": "Below is an image of what Earth could've looked like during the Neoproterozoic. Using the image and your knowledge of weathering, explain how Snowball Earth could've formed.",
+     "points": 6,
+     "topic": "d",
+     "answerSource": "key",
+     "explanation": "The weathering thermostat failed because the land was concentrated where it stays warm and wet.",
+     "figures": [
+      {
+       "page": 10,
+       "imgs": [
+        "p10i1"
+       ]
+      }
+     ],
+     "rubric": [
+      {
+       "text": "The continents were clustered in the tropics, where warm, wet conditions make weathering intense",
+       "pts": 1
+      },
+      {
+       "text": "More weathering removed (sequestered) more CO₂",
+       "pts": 2
+      },
+      {
+       "text": "Less CO₂ meant a weaker greenhouse effect and cooling",
+       "pts": 1
+      },
+      {
+       "text": "Normally cooling slows weathering, but with continents in the tropics this brake didn't work",
+       "pts": 1
+      },
+      {
+       "text": "A runaway ice-albedo feedback then covered the Earth in ice",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Most continents sat near the equator, where warm, rainy conditions drive fast silicate weathering. That weathering pulled large amounts of CO₂ out of the atmosphere, weakening the greenhouse effect and cooling the planet. Normally cooling slows weathering and stabilizes climate, but the tropical continents stayed warm and wet enough to keep weathering going. As ice spread from the poles, the ice-albedo feedback ran away until ice covered the whole Earth."
+    }
+   ]
+  },
+  {
+   "title": "Section C: Images",
+   "context": "Image sheet (separate): Images A-F.",
+   "questions": [
+    {
+     "id": "q49",
+     "num": "49",
+     "type": "short",
+     "prompt": "What is being measured?",
+     "points": 3,
+     "topic": "c",
+     "answerSource": "key",
+     "explanation": "The map shows total column ozone over Antarctica.",
+     "context": "Image A (image sheet) shows data collected by Aura in October 2011.",
+     "figures": [
+      {
+       "src": 2,
+       "page": 2,
+       "imgs": [
+        "p2i1"
+       ]
+      }
+     ],
+     "accept": [
+      "ozone",
+      "total column ozone",
+      "O3",
+      "O₃"
+     ]
+    },
+    {
+     "id": "q50",
+     "num": "50",
+     "type": "short",
+     "prompt": "What units was this data measured in? (Tiebreaker 7)",
+     "points": 4,
+     "topic": "c",
+     "answerSource": "key",
+     "explanation": "Total column ozone is reported in Dobson Units (1 DU = 0.01 mm of pure ozone at STP).",
+     "context": "Image A (image sheet) shows data collected by Aura in October 2011.",
+     "figures": [
+      {
+       "src": 2,
+       "page": 2,
+       "imgs": [
+        "p2i1"
+       ]
+      }
+     ],
+     "accept": [
+      "Dobson units",
+      "DU",
+      "Dobson unit"
+     ]
+    },
+    {
+     "id": "q51",
+     "num": "51",
+     "type": "short",
+     "prompt": "What sensor on Aura was used to make this measurement?",
+     "points": 5,
+     "topic": "a",
+     "answerSource": "key",
+     "explanation": "Aura's OMI maps total column ozone daily from backscattered UV.",
+     "context": "Image A (image sheet) shows data collected by Aura in October 2011.",
+     "figures": [
+      {
+       "src": 2,
+       "page": 2,
+       "imgs": [
+        "p2i1"
+       ]
+      }
+     ],
+     "accept": [
+      "Ozone Monitoring Instrument",
+      "OMI"
+     ]
+    },
+    {
+     "id": "q52",
+     "num": "52",
+     "type": "short",
+     "prompt": "What phenomenon is shown in the image?",
+     "points": 3,
+     "topic": "c",
+     "answerSource": "key",
+     "explanation": "The low-ozone region (under about 220 DU) over Antarctica is the ozone hole.",
+     "context": "Image A (image sheet) shows data collected by Aura in October 2011.",
+     "figures": [
+      {
+       "src": 2,
+       "page": 2,
+       "imgs": [
+        "p2i1"
+       ]
+      }
+     ],
+     "accept": [
+      "ozone hole",
+      "Antarctic ozone hole",
+      "ozone depletion"
+     ]
+    },
+    {
+     "id": "q53",
+     "num": "53",
+     "type": "free",
+     "prompt": "Explain why this phenomenon is most prominent in September/October.",
+     "points": 6,
+     "topic": "d",
+     "answerSource": "key",
+     "explanation": "Ozone loss needs both cold (PSCs) and sunlight, which only coincide in the Antarctic spring.",
+     "context": "Image A (image sheet) shows data collected by Aura in October 2011.",
+     "figures": [
+      {
+       "src": 2,
+       "page": 2,
+       "imgs": [
+        "p2i1"
+       ]
+      }
+     ],
+     "rubric": [
+      {
+       "text": "The extreme cold of the Antarctic winter forms polar stratospheric clouds (PSCs)",
+       "pts": 1
+      },
+      {
+       "text": "PSCs remove odd nitrogen and/or convert unreactive chlorine into reactive forms",
+       "pts": 1
+      },
+      {
+       "text": "Returning spring (September) sunlight releases/activates the chlorine",
+       "pts": 1
+      },
+      {
+       "text": "The reactive chlorine rapidly destroys ozone, forming the hole in Sept/Oct",
+       "pts": 1
+      },
+      {
+       "text": "The polar vortex isolates the Antarctic stratosphere so this can proceed",
+       "pts": 1
+      },
+      {
+       "text": "After October the vortex breaks down and ozone-rich air returns",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "In the dark Antarctic winter the stratosphere gets cold enough to form polar stratospheric clouds. On their surfaces, unreactive chlorine (HCl, ClONO₂) is converted to reactive forms and odd nitrogen is removed. When sunlight returns in September it splits the chlorine molecules, and the free chlorine destroys ozone in catalytic cycles. The polar vortex keeps this air isolated, so the hole deepens through September and October until the vortex breaks down and ozone-rich air mixes back in."
+    },
+    {
+     "id": "q54",
+     "num": "54",
+     "type": "free",
+     "prompt": "This phenomenon is shown in the image to occur over Antarctica. Explain why a similar phenomenon is uncommon over the Arctic. Give three reasons. (Tiebreaker 3)",
+     "points": 6,
+     "topic": "d",
+     "answerSource": "key",
+     "explanation": "All three reasons come back to the Arctic stratosphere being warmer and less isolated.",
+     "context": "Image A (image sheet) shows data collected by Aura in October 2011.",
+     "figures": [
+      {
+       "src": 2,
+       "page": 2,
+       "imgs": [
+        "p2i1"
+       ]
+      }
+     ],
+     "rubric": [
+      {
+       "text": "The Arctic polar vortex is weaker, letting warmer, ozone-rich air in",
+       "pts": 2
+      },
+      {
+       "text": "The Arctic stratosphere is warmer, so fewer PSCs form",
+       "pts": 2
+      },
+      {
+       "text": "Arctic geography (land/sea and mountains) creates planetary waves that disrupt circulation and bring in warm air",
+       "pts": 2
+      }
+     ],
+     "modelAnswer": "The Arctic polar vortex is weaker and less stable, so warmer, ozone-rich air mixes in. The Arctic stratosphere is warmer than the Antarctic, so fewer polar stratospheric clouds form to activate chlorine. The Northern Hemisphere's mix of continents, oceans and mountain ranges generates atmospheric waves that disturb the vortex and push warm air into the Arctic."
+    },
+    {
+     "id": "q55",
+     "num": "55",
+     "type": "short",
+     "prompt": "What satellite was used to collect this data?",
+     "points": 5,
+     "topic": "a",
+     "answerSource": "key",
+     "explanation": "A vertical radar reflectivity curtain through clouds comes from CloudSat's Cloud Profiling Radar.",
+     "context": "Image B (image sheet) shows data collected in the Northwest Pacific in September 2009: a vertical profile of radar reflectivity (dB) versus altitude (km), with a red star at about 10 km in a clear gap between towering clouds.",
+     "figures": [
+      {
+       "src": 2,
+       "page": 3,
+       "imgs": [
+        "p3i1"
+       ]
+      }
+     ],
+     "accept": [
+      "CloudSat"
+     ]
+    },
+    {
+     "id": "q56",
+     "num": "56",
+     "type": "short",
+     "prompt": "What weather event is depicted in the graph? Be specific!",
+     "points": 4,
+     "topic": "c",
+     "answerSource": "key",
+     "explanation": "A tropical cyclone in the Northwest Pacific is called a typhoon. (The key gives 2 points for 'tropical cyclone' and none for 'hurricane'.)",
+     "context": "Image B (image sheet) shows data collected in the Northwest Pacific in September 2009: a vertical profile of radar reflectivity (dB) versus altitude (km), with a red star at about 10 km in a clear gap between towering clouds.",
+     "figures": [
+      {
+       "src": 2,
+       "page": 3,
+       "imgs": [
+        "p3i1"
+       ]
+      }
+     ],
+     "accept": [
+      "typhoon",
+      "a typhoon",
+      "super typhoon"
+     ]
+    },
+    {
+     "id": "q57",
+     "num": "57",
+     "type": "short",
+     "prompt": "What feature does the red star represent?",
+     "points": 4,
+     "topic": "c",
+     "answerSource": "key",
+     "explanation": "The cloud-free gap surrounded by tall eyewall clouds is the eye.",
+     "context": "Image B (image sheet) shows data collected in the Northwest Pacific in September 2009: a vertical profile of radar reflectivity (dB) versus altitude (km), with a red star at about 10 km in a clear gap between towering clouds.",
+     "figures": [
+      {
+       "src": 2,
+       "page": 3,
+       "imgs": [
+        "p3i1"
+       ]
+      }
+     ],
+     "accept": [
+      "eye",
+      "the eye",
+      "eye of the storm",
+      "typhoon eye"
+     ]
+    },
+    {
+     "id": "q58_red",
+     "num": "58-red",
+     "type": "short",
+     "prompt": "Identify which aerosol corresponds to the red color on the map.",
+     "points": 4,
+     "topic": "c",
+     "answerSource": "key",
+     "explanation": "Red marks black carbon (soot/smoke) from fires and fossil fuel burning, e.g. over central Africa and western North America.",
+     "context": "Image C (image sheet) is a map of aerosols compiled from data from multiple satellites; aerosol types are shown in red, purple/violet and blue.",
+     "figures": [
+      {
+       "src": 2,
+       "page": 3,
+       "imgs": [
+        "p3i2"
+       ]
+      }
+     ],
+     "accept": [
+      "black carbon",
+      "soot",
+      "smoke",
+      "ash",
+      "carbon"
+     ]
+    },
+    {
+     "id": "q58_violet",
+     "num": "58-violet",
+     "type": "short",
+     "prompt": "Identify which aerosol corresponds to the purple/violet color on the map.",
+     "points": 4,
+     "topic": "c",
+     "answerSource": "key",
+     "explanation": "Purple marks dust blowing off the Sahara and Asian deserts.",
+     "context": "Image C (image sheet) is a map of aerosols compiled from data from multiple satellites; aerosol types are shown in red, purple/violet and blue.",
+     "figures": [
+      {
+       "src": 2,
+       "page": 3,
+       "imgs": [
+        "p3i2"
+       ]
+      }
+     ],
+     "accept": [
+      "dust",
+      "mineral dust",
+      "desert dust",
+      "sand"
+     ]
+    },
+    {
+     "id": "q58_blue",
+     "num": "58-blue",
+     "type": "short",
+     "prompt": "Identify which aerosol corresponds to the blue color on the map.",
+     "points": 4,
+     "topic": "c",
+     "answerSource": "key",
+     "explanation": "Blue marks sea salt lifted by winds and storms over the oceans (note the swirls of cyclones).",
+     "context": "Image C (image sheet) is a map of aerosols compiled from data from multiple satellites; aerosol types are shown in red, purple/violet and blue.",
+     "figures": [
+      {
+       "src": 2,
+       "page": 3,
+       "imgs": [
+        "p3i2"
+       ]
+      }
+     ],
+     "accept": [
+      "sea salt",
+      "sea spray",
+      "salt"
+     ]
+    },
+    {
+     "id": "q59",
+     "num": "59",
+     "type": "short",
+     "prompt": "Examine the large swath of red in Central Africa. What human-caused event does this likely correspond to?",
+     "points": 4,
+     "topic": "c",
+     "answerSource": "key",
+     "explanation": "Seasonal agricultural (slash-and-burn) fires across central Africa produce huge amounts of black carbon smoke.",
+     "context": "Image C (image sheet) is a map of aerosols compiled from data from multiple satellites; aerosol types are shown in red, purple/violet and blue.",
+     "figures": [
+      {
+       "src": 2,
+       "page": 3,
+       "imgs": [
+        "p3i2"
+       ]
+      }
+     ],
+     "accept": [
+      "agricultural burning",
+      "slash and burn agriculture",
+      "biomass burning",
+      "fires",
+      "wildfires"
+     ]
+    },
+    {
+     "id": "q60",
+     "num": "60",
+     "type": "short",
+     "prompt": "What instrument was used to collect this data?",
+     "points": 5,
+     "topic": "a",
+     "answerSource": "key",
+     "explanation": "CERES measures outgoing longwave (and reflected shortwave) radiation.",
+     "context": "Image D (image sheet) shows average global OLR over a 10 year period.",
+     "figures": [
+      {
+       "src": 2,
+       "page": 4,
+       "imgs": [
+        "p4i1"
+       ]
+      }
+     ],
+     "accept": [
+      "CERES",
+      "Clouds and the Earth's Radiant Energy System"
+     ]
+    },
+    {
+     "id": "q61",
+     "num": "61",
+     "type": "short",
+     "prompt": "What does OLR stand for?",
+     "points": 3,
+     "topic": "e",
+     "answerSource": "key",
+     "explanation": "OLR is Outgoing Longwave Radiation, the infrared energy Earth emits to space.",
+     "context": "Image D (image sheet) shows average global OLR over a 10 year period.",
+     "figures": [
+      {
+       "src": 2,
+       "page": 4,
+       "imgs": [
+        "p4i1"
+       ]
+      }
+     ],
+     "accept": [
+      "Outgoing Longwave Radiation"
+     ]
+    },
+    {
+     "id": "q62",
+     "num": "62",
+     "type": "short",
+     "prompt": "What units was this data measured in?",
+     "points": 4,
+     "topic": "e",
+     "answerSource": "key",
+     "explanation": "OLR is a flux, measured in watts per square meter.",
+     "context": "Image D (image sheet) shows average global OLR over a 10 year period.",
+     "figures": [
+      {
+       "src": 2,
+       "page": 4,
+       "imgs": [
+        "p4i1"
+       ]
+      }
+     ],
+     "accept": [
+      "W/m²",
+      "W/m2",
+      "watts per square meter",
+      "W m-2",
+      "Wm-2"
+     ]
+    },
+    {
+     "id": "q63",
+     "num": "63",
+     "type": "free",
+     "prompt": "Why is there lower OLR at the equator? (Tiebreaker 8)",
+     "points": 6,
+     "topic": "e",
+     "answerSource": "key",
+     "explanation": "OLR depends on the temperature of whatever is emitting to space; high cold cloud tops emit little.",
+     "context": "Image D (image sheet) shows average global OLR over a 10 year period.",
+     "figures": [
+      {
+       "src": 2,
+       "page": 4,
+       "imgs": [
+        "p4i1"
+       ]
+      }
+     ],
+     "rubric": [
+      {
+       "text": "Intense convection at the equator (ITCZ/Hadley cell rising branch) driven by strong solar heating",
+       "pts": 2
+      },
+      {
+       "text": "This forms widespread tall (deep, high) clouds",
+       "pts": 2
+      },
+      {
+       "text": "Those cold cloud tops emit less longwave radiation / block surface OLR from escaping",
+       "pts": 2
+      }
+     ],
+     "modelAnswer": "Strong solar heating at the equator drives rising air and intense convection in the ITCZ (the rising branch of the Hadley cells). This builds tall thunderstorm clouds whose tops are very high and cold, so they emit much less longwave radiation to space and block the warm surface's emission."
+    },
+    {
+     "id": "q64",
+     "num": "64",
+     "type": "short",
+     "prompt": "What is being measured?",
+     "points": 3,
+     "topic": "c",
+     "answerSource": "key",
+     "explanation": "The −5 to +5 °C scale centered on 0 shows departures from normal: sea surface temperature anomaly.",
+     "context": "Image E (image sheet), from the AMSR-E sensor on Aqua, is a map dated November 2007 with a color scale from −5 to +5 °C (title hidden).",
+     "figures": [
+      {
+       "src": 2,
+       "page": 5,
+       "imgs": [
+        "p5i1"
+       ]
+      }
+     ],
+     "accept": [
+      "sea surface temperature anomaly",
+      "SST anomaly",
+      "sea surface temperature anomalies",
+      "sea surface temperature"
+     ]
+    },
+    {
+     "id": "q65",
+     "num": "65",
+     "type": "free",
+     "prompt": "What phase of ENSO is shown here? Explain how you know this.",
+     "points": 6,
+     "topic": "d",
+     "answerSource": "key",
+     "explanation": "A cold equatorial Pacific anomaly is the signature of La Niña (2007-08 was a strong La Niña). The key splits this 3 + 4; the test gives 6 points.",
+     "context": "Image E (image sheet), from the AMSR-E sensor on Aqua, is a map dated November 2007 with a color scale from −5 to +5 °C (title hidden).",
+     "figures": [
+      {
+       "src": 2,
+       "page": 5,
+       "imgs": [
+        "p5i1"
+       ]
+      }
+     ],
+     "rubric": [
+      {
+       "text": "La Niña",
+       "pts": 3
+      },
+      {
+       "text": "Colder-than-normal sea surface temperatures along the equatorial/eastern Pacific (strengthened cold tongue)",
+       "pts": 3
+      }
+     ],
+     "modelAnswer": "La Niña: there is a strong band of colder-than-normal water stretching west along the equator from South America across the eastern and central Pacific."
+    },
+    {
+     "id": "q66",
+     "num": "66",
+     "type": "short",
+     "prompt": "What satellite was used to collect this data?",
+     "points": 5,
+     "topic": "a",
+     "answerSource": "key",
+     "explanation": "GOES-16's ABI has no green band, so its true-color imagery uses a synthetic green derived with help from Himawari-8 (whose AHI has a green band).",
+     "context": "Image F (image sheet) is a true color composite image of the Great Lakes region. Note that the green component of the image was derived using Himawari-8 data.",
+     "figures": [
+      {
+       "src": 2,
+       "page": 5,
+       "imgs": [
+        "p5i2"
+       ]
+      }
+     ],
+     "accept": [
+      "GOES-16",
+      "GOES",
+      "GOES-East",
+      "GOES-R"
+     ]
+    },
+    {
+     "id": "q67",
+     "num": "67",
+     "type": "free",
+     "prompt": "Which bands on this satellite were used to create this image?",
+     "points": 6,
+     "topic": "a",
+     "answerSource": "key",
+     "explanation": "The key caps the score at 4 if an extra wrong band is listed, and at 2 with two extra wrong bands.",
+     "context": "Image F (image sheet) is a true color composite image of the Great Lakes region. Note that the green component of the image was derived using Himawari-8 data.",
+     "figures": [
+      {
+       "src": 2,
+       "page": 5,
+       "imgs": [
+        "p5i2"
+       ]
+      }
+     ],
+     "rubric": [
+      {
+       "text": "Band 1 (blue)",
+       "pts": 2
+      },
+      {
+       "text": "Band 2 (red)",
+       "pts": 2
+      },
+      {
+       "text": "Band 3 (near-infrared 'veggie')",
+       "pts": 2
+      }
+     ],
+     "modelAnswer": "ABI bands 1 (blue, 0.47 μm), 2 (red, 0.64 μm) and 3 (veggie NIR, 0.86 μm); the green is synthesized from these three."
+    },
+    {
+     "id": "q68",
+     "num": "68",
+     "type": "free",
+     "prompt": "What meteorological effect typical of the Great Lakes region is seen here? Explain how you know this. (Tiebreaker 2)",
+     "points": 6,
+     "topic": "c",
+     "answerSource": "key",
+     "explanation": "Long parallel cloud streets that begin at the lake shores are the classic sign of lake effect snow.",
+     "context": "Image F (image sheet) is a true color composite image of the Great Lakes region. Note that the green component of the image was derived using Himawari-8 data.",
+     "figures": [
+      {
+       "src": 2,
+       "page": 5,
+       "imgs": [
+        "p5i2"
+       ]
+      }
+     ],
+     "rubric": [
+      {
+       "text": "Lake effect snow",
+       "pts": 3
+      },
+      {
+       "text": "Evidence: cloud bands/streaks start over the lakes and stretch downwind (eastward), with snow-covered ground downwind",
+       "pts": 3
+      }
+     ],
+     "modelAnswer": "Lake effect snow: cold air crossing the warmer lakes picks up moisture and forms bands of clouds that start at the lakes and streak downwind to the east and southeast."
+    }
+   ]
+  },
+  {
+   "title": "Section D: Calculations",
+   "context": "Show your work. Questions 69-72 are one sequence and 73-76 another; later questions build on earlier answers.",
+   "questions": [
+    {
+     "id": "q69",
+     "num": "69",
+     "type": "numeric",
+     "prompt": "At what wavelength in nanometers does this star emit its peak energy? Write your answer to 1 decimal place.",
+     "points": 6,
+     "topic": "a",
+     "answerSource": "key",
+     "explanation": "Wien's law: λmax = b/T = 2.898×10⁻³ m·K / 28000 K = 1.035×10⁻⁷ m = 103.5 nm.",
+     "context": "A star has a temperature of 28000 K.",
+     "value": 103.5,
+     "tol": 0.1,
+     "unit": "nm"
+    },
+    {
+     "id": "q70",
+     "num": "70",
+     "type": "numeric",
+     "prompt": "What frequency in hertz corresponds to the star's peak wavelength? (Give 3 significant figures, e.g. 2.90×10¹⁵.)",
+     "points": 4,
+     "topic": "a",
+     "answerSource": "key",
+     "explanation": "f = c/λ = (3.00×10⁸ m/s)/(1.035×10⁻⁷ m) = 2.90×10¹⁵ Hz.",
+     "context": "A star has a temperature of 28000 K.",
+     "value": 2900000000000000.0,
+     "tol": 10000000000000.0,
+     "unit": "Hz"
+    },
+    {
+     "id": "q71",
+     "num": "71",
+     "type": "short",
+     "prompt": "What region of the electromagnetic spectrum does this wavelength correspond to?",
+     "points": 4,
+     "topic": "a",
+     "answerSource": "key",
+     "explanation": "103.5 nm is shorter than visible light (400-700 nm) but longer than X-rays: ultraviolet (far/extreme UV).",
+     "context": "A star has a temperature of 28000 K.",
+     "accept": [
+      "ultraviolet",
+      "UV",
+      "extreme ultraviolet",
+      "EUV",
+      "far ultraviolet",
+      "UVC",
+      "vacuum ultraviolet"
+     ]
+    },
+    {
+     "id": "q72a",
+     "num": "72a",
+     "type": "numeric",
+     "prompt": "Use the Rayleigh-Jeans Law to approximate the star's spectral radiance per unit wavelength at its peak wavelength, in W·sr⁻¹·m⁻³. (Hint: the calculation should not require your previously derived frequency.) (Tiebreaker 1)",
+     "points": 6,
+     "topic": "a",
+     "answerSource": "key",
+     "explanation": "B_λ = 2ckT/λ⁴ = 2(3.00×10⁸)(1.381×10⁻²³)(28000)/(1.035×10⁻⁷)⁴ = 2.32×10⁻¹⁰ / 1.147×10⁻²⁸ ≈ 2.02×10¹⁸ W·sr⁻¹·m⁻³.",
+     "context": "A star has a temperature of 28000 K.",
+     "value": 2.02e+18,
+     "tol": 2e+16,
+     "unit": "W·sr⁻¹·m⁻³"
+    },
+    {
+     "id": "q72b",
+     "num": "72b",
+     "type": "free",
+     "prompt": "Explain why or why not the Rayleigh-Jeans Law was a good choice for this calculation.",
+     "points": 4,
+     "topic": "a",
+     "answerSource": "key",
+     "explanation": "Rayleigh-Jeans is the long-wavelength limit of Planck's law.",
+     "context": "A star has a temperature of 28000 K.",
+     "rubric": [
+      {
+       "text": "No, it was not a good choice",
+       "pts": 2
+      },
+      {
+       "text": "Rayleigh-Jeans only works at long wavelengths/low frequencies (hc/λ ≪ kT); at the peak, and especially in the UV, it greatly overestimates (ultraviolet catastrophe)",
+       "pts": 2
+      }
+     ],
+     "modelAnswer": "No. The Rayleigh-Jeans law is only accurate at long wavelengths where hc/λ ≪ kT. At the peak wavelength hc/λkT ≈ 5, so it badly overestimates the radiance (the ultraviolet catastrophe); Planck's law should be used."
+    },
+    {
+     "id": "q73",
+     "num": "73",
+     "type": "numeric",
+     "prompt": "Using an energy balance equation, calculate the effective radiating temperature of Venus in Kelvin. Give your answer as a whole number. (Tiebreaker 4)",
+     "points": 12,
+     "topic": "e",
+     "answerSource": "key",
+     "explanation": "S(1 − A)/4 = σT⁴, so T = [2629 × 0.24 / (4 × 5.67×10⁻⁸)]^¼ = (2.78×10⁹)^¼ ≈ 230 K.",
+     "context": "Assume Venus has an albedo of 0.76 and experiences a solar flux of 2629 W/m². Assume Venus is in a steady state.",
+     "value": 230,
+     "tol": 1,
+     "unit": "K"
+    },
+    {
+     "id": "q74",
+     "num": "74",
+     "type": "free",
+     "prompt": "Compare your answer to question 73 to Venus' actual surface temperature of 737 K. What may explain the difference between the two values?",
+     "points": 4,
+     "topic": "e",
+     "answerSource": "key",
+     "explanation": "The effective temperature is roughly the temperature of the cloud-top level that radiates to space, not the surface.",
+     "context": "Assume Venus has an albedo of 0.76 and experiences a solar flux of 2629 W/m². Assume Venus is in a steady state.",
+     "rubric": [
+      {
+       "text": "The calculated effective temperature is much lower than the actual temperature",
+       "pts": 1
+      },
+      {
+       "text": "The model ignores Venus's thick CO₂ atmosphere and its extreme (runaway) greenhouse effect",
+       "pts": 3
+      }
+     ],
+     "modelAnswer": "230 K is far below the actual 737 K. The simple model ignores Venus's very thick CO₂ atmosphere, whose extreme greenhouse effect traps outgoing infrared and heats the surface."
+    },
+    {
+     "id": "q75",
+     "num": "75",
+     "type": "numeric",
+     "prompt": "What albedo value would Venus need to reach its actual surface temperature (737 K) based solely on a simple energy balance model? Round to 2 decimal places.",
+     "points": 12,
+     "topic": "e",
+     "answerSource": "key",
+     "explanation": "A = 1 − 4σT⁴/S = 1 − 4(5.67×10⁻⁸)(737)⁴/2629 = 1 − 66,900/2629 = 1 − 25.45 = −24.45.",
+     "context": "Assume Venus has an albedo of 0.76 and experiences a solar flux of 2629 W/m². Assume Venus is in a steady state.",
+     "value": -24.45,
+     "tol": 0.03
+    },
+    {
+     "id": "q76",
+     "num": "76",
+     "type": "free",
+     "prompt": "Can Venus have this albedo? Why or why not?",
+     "points": 4,
+     "topic": "e",
+     "answerSource": "key",
+     "explanation": "The impossible result shows that sunlight alone can't explain Venus's surface temperature.",
+     "context": "Assume Venus has an albedo of 0.76 and experiences a solar flux of 2629 W/m². Assume Venus is in a steady state.",
+     "rubric": [
+      {
+       "text": "No",
+       "pts": 2
+      },
+      {
+       "text": "Albedo is the fraction of light reflected, so it must be between 0 and 1",
+       "pts": 2
+      }
+     ],
+     "modelAnswer": "No. Albedo is the fraction of incoming sunlight that is reflected, so it can only range from 0 to 1; a negative albedo is impossible, which shows the extra heating must come from the greenhouse effect."
+    }
+   ]
+  }
+ ]
+}

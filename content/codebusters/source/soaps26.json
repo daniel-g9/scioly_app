@@ -1,0 +1,313 @@
+{
+  "id": "soaps26",
+  "title": "SOAPS (Penn State) Invitational 2026",
+  "tournament": "SOAPS (Penn State) Invitational",
+  "year": 2026,
+  "division": "C",
+  "timeLimit": 50,
+  "officialKey": "partial",
+  "notes": "Science Olympiad at Penn State Invitational, January 17, 2026 (2025-26 season). Answers are from the official key, checked by decoding each cipher; the key file stops partway through question 21, so 21-24 were decoded here. The two Hill cipher questions were left out because Hill isn't in the 2027 rules, and the timed-question and special bonuses aren't scored.",
+  "skipped": [
+    {
+      "num": "7",
+      "reason": "Hill cipher isn't in the 2027 rules"
+    },
+    {
+      "num": "19",
+      "reason": "Hill cipher isn't in the 2027 rules"
+    },
+    {
+      "num": "Timed bonus",
+      "reason": "timing bonus and special-bonus points aren't scored here"
+    }
+  ],
+  "sections": [
+    {
+      "title": "Codebusters",
+      "questions": [
+        {
+          "id": "qtimed",
+          "num": "Timed",
+          "type": "cipher",
+          "prompt": "Solve this Aristocrat, a quote spoken by a prideful primate. (On the real test this was the timed question.)",
+          "points": 307,
+          "topic": "a",
+          "ciphertext": "QXVPJRVPQ R BXXT XEJ SHC IPSBRLP WEQJ OXA\nRHQRMHRZRYSHJ XHP BPVEI RQ RH JOP MISHC QYOPVP XZ\nJORHMQ. JOPH R IPVPVKPI R'V JOP TRHM.",
+          "answer": "SOMETIMES I LOOK OUT AND REALIZE JUST HOW INSIGNIFICANT ONE LEMUR IS IN THE GRAND SCHEME OF THINGS. THEN I REMEMBER I'M THE KING.",
+          "answerSource": "key",
+          "explanation": "Aristocrat. R alone is I, JOP is THE, and R'V is I'M; the long word RHQRMHRZRYSHJ fits INSIGNIFICANT."
+        },
+        {
+          "id": "q1",
+          "num": "1",
+          "type": "cipher",
+          "prompt": "Your 3D printer paused mid-print to extrude this mysterious Porta string using a keyword of MEDALS. What does it say?",
+          "points": 99,
+          "topic": "e",
+          "ciphertext": "O'O MBB YLPLL. RC LTOYNKF XE WCJA\nSWSXNLTMG XIIO KBCIM",
+          "answer": "I'M NOT CRAZY. MY REALITY IS JUST DIFFERENT FROM YOURS",
+          "answerSource": "key",
+          "explanation": "Porta: write MEDALS repeatedly over the letters (skipping punctuation) and look each letter up in the Porta table row for its key letter. O'O under M'E gives I'M."
+        },
+        {
+          "id": "q2",
+          "num": "2",
+          "type": "cipher",
+          "prompt": "Solve the aristocrat below that exemplifies the life of an extrovert.",
+          "points": 291,
+          "topic": "a",
+          "ciphertext": "O TWPQ IEOQBXC QAQEZYSQEQ O HF. O HFR NEFC OB\nXOIIQEQBR WEQW KFXQC. CFTQROTQC O NEQWP OBRF IJFYC.\nRSWR'C SFY OR HFQC.",
+          "answer": "I MAKE FRIENDS EVERYWHERE I GO. I GOT BROS IN DIFFERENT AREA CODES. SOMETIMES I BREAK INTO FLOWS. THAT'S HOW IT GOES.",
+          "answerSource": "key",
+          "explanation": "Aristocrat. O alone (four times) is I and Q is E; RSWR'C has the pattern of THAT'S, and the rhymes GO / CODES / FLOWS / GOES help."
+        },
+        {
+          "id": "q3",
+          "num": "3",
+          "type": "cipher",
+          "prompt": "Someone left this encrypted quote scribbled on the chalkboard before class began. It's a quote by Stephen Wright, written as a Fractionated Morse. You are told that the quote has EVER in it corresponding to the encoded text S T K Q G, meaning G = ●××; K = –×●; Q = ×●–; S = ×●×; T = ●●●. What does it say?",
+          "points": 520,
+          "topic": "d",
+          "ciphertext": "APUXNNAXHYBPPLG\nRNJVSTKQGTWORIKD\nPNJWNJHUG",
+          "answer": "I INTEND TO LIVE FOREVER, SO FAR SO GOOD.",
+          "answerSource": "key",
+          "explanation": "Fractionated Morse with keyword TRAVELING (alphabet TRAVELINGBCDF...). The given triples for S, T, K, Q, G plus the fact that the keyed alphabet runs in order after the keyword fill in the table; FOREVER then SO FAR SO GOOD falls out."
+        },
+        {
+          "id": "q4",
+          "num": "4",
+          "type": "cipher",
+          "prompt": "A weathered note is found inside an old science textbook. The writing appears to be a quote encoded as an Aristocrat using a K2 alphabet. What does it say?",
+          "points": 375,
+          "topic": "a",
+          "ciphertext": "KH K, NKSI MOPKGS – RJCR'Z QT SCQG – USPT JCYG RAU\nFCTZ PGHR RU PKYG, K AUOPF FU CPP RJG RJKSIZ K'YG\nGYGX FXGCQGF UH FUKSI.",
+          "answer": "IF I, KING JULIEN – THAT'S MY NAME – ONLY HAVE TWO DAYS LEFT TO LIVE, I WOULD DO ALL THE THINGS I'VE EVER DREAMED OF DOING.",
+          "answerSource": "key",
+          "explanation": "K2 Aristocrat (keyword ROYALTY). K alone is I, RJG is THE and RJCR'Z is THAT'S; KING JULIEN is the speaker."
+        },
+        {
+          "id": "q5",
+          "num": "5",
+          "type": "cipher",
+          "prompt": "The message below was encoded into the DNA sequence of a synthetic organism. It translates to a quote, encrypted using a Baconian Cipher. You are told that the cipher text A BOOK BACON ABBEY BE ITS decodes to be ISNT. What does it say?",
+          "points": 213,
+          "topic": "c",
+          "ciphertext": "BE ITS EARTH A BOOK BACON A BOOK BACON ABBEY BE ITS\nA SHOT A BABY BADLY A BOOK ABBEY AMPLE A BOOK BE ITS\nBACON A SHOT A CASE A BABY A BABY A BOOK ABBEY AMPLE\nBABES A BOOK BE ITS EARTH BACON BE ITS BADLY A BABY\nACRES",
+          "answer": "THIS ISN'T FLYING, IT'S FALLING WITH STYLE!",
+          "answerSource": "key",
+          "explanation": "Baconian word cipher: every 5 letters is one plaintext letter, and each cipher letter stands for A or B: letters in odd alphabet positions (A, C, E, G, I, ...) are A and letters in even positions (B, D, H, L, ...) are B. The crib gives BE ITS = T (BAABA), so the quote starts THIS."
+        },
+        {
+          "id": "q6",
+          "num": "6",
+          "type": "cipher",
+          "prompt": "You intercept a mysterious radio signal. Decoding it reveals a quote in Spanish encrypted as a Xenocrypt using a K2 alphabet. What does it say?",
+          "points": 487,
+          "topic": "b",
+          "ciphertext": "¡XIVHOUE IEUHX AS OHS! ¡SJHSI, FXAOZHE! ¡CKCVS\nMSUAXI VEC WXIVECEVOWEI! ¡S LXVXI BX WSC ZSCSI WX\nZEAFXSH VEISI VEC KCS FXHVMS!",
+          "answer": "¡ESCRIBO SOBRE LA IRA! ¡ATRAS, PELIGRO! ¡NUNCA HABLES CON DESCONOCIDOS! ¡A VECES ME DAN GANAS DE GOLPEAR COSAS CON UNA PERCHA!",
+          "answerSource": "key",
+          "explanation": "K2 Spanish Xenocrypt. S alone is A, X is E, and VEC (twice) is CON; WX is DE. (Translation: I write about anger! Back off, danger! Never talk to strangers! Sometimes I just want to hit things with a coat hanger!)"
+        },
+        {
+          "id": "q8",
+          "num": "8",
+          "type": "cipher",
+          "prompt": "A message encrypted using a K3 alphabet with the Aristocrat Cipher has been received. What was the K3 Keyword used to encode it? (Only the keyword is graded.)",
+          "points": 441,
+          "topic": "a",
+          "ciphertext": "TNHC, NLLS TE AH. B'A EHD OHTVW LNG. AO NBJH BW QTNJ\nLYHV. TDG B GLD'E HYHD SDLZ BJ B'A FNTPS ZBEQ ZQBEH\nWEVBIHW LV ZQBEH ZBEQ FNTPS WEVBIHW.",
+          "answer": "COMPLAINT",
+          "answerSource": "key",
+          "explanation": "The plaintext is: ALEX, LOOK AT ME. I'M TEN YEARS OLD. MY LIFE IS HALF OVER. AND I DON'T EVEN KNOW IF I'M BLACK WITH WHITE STRIPES OR WHITE WITH BLACK STRIPES. In a K3 both alphabets are the same keyed alphabet shifted; chaining plain-to-cipher letters rebuilds COMPLAINT.",
+          "freeErrors": 0
+        },
+        {
+          "id": "q9",
+          "num": "9",
+          "type": "cipher",
+          "prompt": "Decrypt the following cipher text that has been encoded using the Checkerboard Cipher with a polybius key of BATTERY. What does it say?",
+          "points": 140,
+          "topic": "g",
+          "ciphertext": "BO IM BM IR IF\nIO TF BM TS LS\nZF TF",
+          "answer": "ALEKHINE'S GUN",
+          "answerSource": "key",
+          "explanation": "Checkerboard: the row letters B, I, T, L, Z anagram to BLITZ and the column letters O, M, R, F, S to FORMS. Fill the 5x5 square from BATTERY (BATERY then the rest of the alphabet) and read each pair as row-column."
+        },
+        {
+          "id": "q10",
+          "num": "10",
+          "type": "cipher",
+          "prompt": "A glitchy hologram in the school planetarium displays this Baconian version of Henry Kissinger's words. You are told that the deciphered text ends with full. What does it say?",
+          "points": 314,
+          "topic": "c",
+          "ciphertext": "BE ITS EARTH ACRES BACK A ACRES A KING A CASE ABBEY\nABBEY A PLAN BE ITS A GOOD ACRES A CASE A KING BACK A\nA BOOK BACON A BOOK BACON ABBEY ACRES BARON BE ITS\nBABES ACRES ACRES A BEAT A HAND BADLY BACON A KING\nEARTH ACRES A CALL BE OLD A BABY ACRES A BOOK BACON\nA CASE A BABY BACK A ACRES A CASE A CALL BADLY A SHOT\nBE OLD A BABY A BABY",
+          "answer": "THERE CANNOT BE A CRISIS NEXT WEEK. MY SCHEDULE IS ALREADY FULL.",
+          "answerSource": "key",
+          "explanation": "Baconian word cipher like question 5 (the same letters are A and B). FULL at the end (AABAB BAABB ABABA ABABA) fixes the last words; BE ITS = T and EARTH = H start THERE."
+        },
+        {
+          "id": "q11",
+          "num": "11",
+          "type": "cipher",
+          "prompt": "A mysterious postcard arrives from an unknown sender. It contains a coded quote, written in an Aristocrat using a K2 alphabet. You are told that the cipher contains Strong. What was the K2 Keyword used to encode it? (Only the keyword is graded.)",
+          "points": 464,
+          "topic": "a",
+          "ciphertext": "NGP KULQR. ATUCL NGPKD HLGJTLN, JYLSLIYD NUZEYGCLK\nPGCEIGY LPSUIRPZLPC, AUKL ROLP LPJYRNEILN. U'Z\nCLYYUPQ DRE, CTUN JREYK HL CTL NGP KULQR FRR.",
+          "answer": "PROVINCES",
+          "answerSource": "key",
+          "explanation": "The plaintext is: SAN DIEGO. WHITE SANDY BEACHES, CLEVERLY SIMULATED NATURAL ENVIRONMENT, WIDE OPEN ENCLOSURES. I'M TELLING YOU, THIS COULD BE THE SAN DIEGO ZOO. Writing the cipher letters under the plain alphabet A-Z shows the K2 keyword PROVINCES.",
+          "freeErrors": 0
+        },
+        {
+          "id": "q12",
+          "num": "12",
+          "type": "cipher",
+          "prompt": "During a field trip, you notice these strange markings on a metal plaque. They represent a quote by Dorothea Brande, encoded using a Baconian Cipher. What does it say?",
+          "points": 205,
+          "topic": "c",
+          "ciphertext": "########&#&##&######&###&#&#####&#&#&###&##&#&#&####&\n##&######&###&####&#&&#&&&##&&#&&###&&###&#&#######&#\n&#&###&##&##&##&&#&##&#&######&####&#&#",
+          "answer": "ACT AS IF IT WERE IMPOSSIBLE TO FAIL.",
+          "answerSource": "key",
+          "explanation": "Baconian: # is A and & is B. Group the 145 symbols in fives (AAAAA = A, AAABA = C, BAABA = T, ...) using the 24-letter alphabet (I/J and U/V share codes)."
+        },
+        {
+          "id": "q13",
+          "num": "13",
+          "type": "cipher",
+          "prompt": "You see the K1 encoded aristocrat below and realize it's a desperate cry to a named lover – oh how sad. You are told that the cipher contains “ink” somewhere in the text. What does it say?",
+          "points": 432,
+          "topic": "a",
+          "ciphertext": "ZVLEM! J UJZZ EVH, NMNE! J UJZZ UE ZAJLTE NKMY! J\nUJZZ QJZSE TJZZKZ! ZVLEM, NMNE! J PVL'A CMLA AV NK\nTJLR MLEUVYK!",
+          "answer": "SONYA! I MISS YOU, BABY! I MISS MY STINKY BEAR! I MISS FISHY KISSES! SONYA, BABY! I DON'T WANT TO BE KING ANYMORE!",
+          "answerSource": "key",
+          "explanation": "K1 Aristocrat. J alone is I and UJZZ (three times) is MISS; INK sits inside STINKY (ZAJLTE). The repeated name ZVLEM is SONYA."
+        },
+        {
+          "id": "q14",
+          "num": "14",
+          "type": "cipher",
+          "prompt": "The following symbols encode a phrase by A.A. Milne using a Baconian alphabet. What does it say?",
+          "points": 310,
+          "topic": "c",
+          "ciphertext": "UVVVUUUVUUUVVUVUVVVUUVUVUUUVUUVUUUVUUUUUVUVVUUVVUUUVV\nUVVUUVUUUVVVUVUUUUVVUUUUVVUUVUUUVUUUVUVUUUUVUVVUVVVUU\nVVUVVUUUVVUUUVUVUUUUUUUVUVUVUUUVUUUUUUVVUUVVVUUVUUVUU\nUUUUVVUVVUVUVVUUUVVUVVUUVUUUVVVUVUUUUVVUUUUVVUUUVUUVU\nUVVUUVUUVUUUUVUVVUUUUVVUUUUUVUVVU",
+          "answer": "PEOPLE SAY NOTHING IS IMPOSSIBLE, BUT I DO NOTHING EVERY DAY.",
+          "answerSource": "key",
+          "explanation": "Baconian: U is A and V is B. Group the 245 letters in fives with the 24-letter alphabet (ABBBA = P, AABAA = E, ...); EVERY decodes as EUERY because U and V share a code."
+        },
+        {
+          "id": "q15",
+          "num": "15",
+          "type": "cipher",
+          "prompt": "Solve this Fractionated Morse by Charles M. Schulz. You are told that the quote has ONLY in it corresponding to the encoded text W N S F V L, meaning F = –●●; L = ––×; N = –×–; S = ●×●; V = ×–●; W = ×––.",
+          "points": 451,
+          "topic": "d",
+          "ciphertext": "EPETCMYOHSL\nQHCSSFWMEKQHCAIYB\nLWNSFVLWALEHJZWO\nFQSQVBKVUVSNIYNYO\nMAM",
+          "answer": "I HAVE A NEW PHILOSOPHY. I'M ONLY GOING TO DREAD ONE DAY AT A TIME.",
+          "answerSource": "key",
+          "explanation": "Fractionated Morse with keyword CREDITS (alphabet CREDITSABF...). The six given triples, and the rest of the alphabet running in order after the keyword, fill the table."
+        },
+        {
+          "id": "q16",
+          "num": "16",
+          "type": "cipher",
+          "prompt": "A quote has been encoded using the Patristocrat Cipher using a K1 alphabet for you to decode. You are told that the cipher contains Friend. What does it say?",
+          "points": 576,
+          "topic": "a",
+          "ciphertext": "JHDZR FOCCB HUCJT CVQZQ RDRJM TRQHV GJLTG CDKKR\nZRFCW CTUCC HDZBC DEFGD UTFDD GDELT CCHTR FDKDC\nXZRTO JGVZR LJRFT UCDRV",
+          "answer": "CAN YOU KEEP A SECRET, MY MONOCHROMATIC FRIEND? DO YOU EVER SEE ANY PENGUINS RUNNING FREE AROUND NEW YORK CITY? OF COURSE NOT.",
+          "answerSource": "key",
+          "explanation": "K1 Patristocrat. FRIEND is LTGCDK (in JLTGCDKKR, ...FRIEND DO); C is E (14 times) and the doubled CC and DD help."
+        },
+        {
+          "id": "q17",
+          "num": "17",
+          "type": "cipher",
+          "prompt": "Hidden in the source code of a retro video game, this Nihilist Substitution puzzle reveals a quote with a keyword of AGES and polybius key of EQUATIONS. What does it say?",
+          "points": 193,
+          "topic": "f",
+          "ciphertext": "38 56 54 35   58 45 33 68 56 45\n25 69 25   86 33 69 29 69\n54 35 56 49 32 47 48   67 33 69 …   35 47 35 39\n57 48 65 49 25   57 33 39   59 55 45 59 29   49 46 45 38\n58 22 55 36 57 43 .",
+          "answer": "SOME PEOPLE ARE WORTH MELTING FOR... JUST MAYBE NOT RIGHT THIS SECOND.",
+          "answerSource": "key",
+          "explanation": "Nihilist: build the Polybius square from EQUATIONS, turn the repeating keyword AGES into square numbers, and subtract them from the ciphertext numbers to get each plaintext letter's row and column."
+        },
+        {
+          "id": "q18",
+          "num": "18",
+          "type": "cipher",
+          "prompt": "Solve this quote in Spanish that has been encoded using the Xenocrypt Cipher using a K1 alphabet. What does it say?",
+          "points": 479,
+          "topic": "b",
+          "ciphertext": "GZ, RDHEKIFUD. ¿UK GTVTUD KTK CKDP KPDEOK Z OGCWGJD?\n¿TF? KT VP WFKND Z OGCWGJD, ¿WKEJGJ?",
+          "answer": "AY, POBRECITO. ¿TE ASUSTO ESE LEON ENORME Y MALVADO? ¿SI? ES UN VIEJO Y MALVADO, ¿VERDAD?",
+          "answerSource": "key",
+          "explanation": "K1 Spanish Xenocrypt. Z alone is Y and K is E; OGCWGJD appears twice (MALVADO). (Translation: Oh, you poor little thing. Did that big mean lion scare you? Yes? He's an old, bad one, isn't he?)"
+        },
+        {
+          "id": "q20",
+          "num": "20",
+          "type": "cipher",
+          "prompt": "Solve the aristocrat below. Will you volunteer?",
+          "points": 219,
+          "topic": "a",
+          "ciphertext": "WKJ, BOO T WGGM TL LKQGKWG JZK'M OTPG IK HK TW IZG\nYKOUBWK BWM HGI GBIGW RA HKML. BWA ZBWML? RBWBWB.",
+          "answer": "NOW, ALL I NEED IS SOMEONE WHO'D LIKE TO GO IN THE VOLCANO AND GET EATEN BY GODS. ANY HANDS? BANANA.",
+          "answerSource": "key",
+          "explanation": "Aristocrat. T alone is I, IZG is THE and BWM is AND; RBWBWB has the pattern of BANANA."
+        },
+        {
+          "id": "q21",
+          "num": "21",
+          "type": "cipher",
+          "prompt": "Solve this quote that has been encoded using the Checkerboard Cipher with a polybius key of CHESSBOARD. What does it say?",
+          "points": 326,
+          "topic": "g",
+          "ciphertext": "OS RS BA OL OS\nBA BL RS RL BT\nOT DS BA RL OS\nRT AL OT DL DT\nBA AL AL AT RL\nBL BA RS OS RE\nAS BT RL OS RT\nAL OT DL BE BA\nRL RL BA OA RL\nBT OT RS DL OS\nRE OA OS RT RT\nOS RS BA RS RL",
+          "answer": "ONE DOESN'T HAVE TO PLAY WELL, IT'S ENOUGH TO PLAY BETTER THAN YOUR OPPONENT.",
+          "answerSource": "claude",
+          "confidence": "high",
+          "explanation": "Checkerboard: row letters O, R, B, D, A make BOARD and column letters S, A, L, T, E make STALE (the only choices that give English). Fill the square from CHESSBOARD (CHESBOARD then the rest of the alphabet). The answer key's pages for this question were missing, so this was decoded here."
+        },
+        {
+          "id": "q22",
+          "num": "22",
+          "type": "cipher",
+          "prompt": "A mysterious paper airplane arrives from an unknown sender. It contains a coded quote, written in a Patristocrat using a K2 alphabet. What does it say?",
+          "points": 592,
+          "topic": "a",
+          "ciphertext": "LGTLK TEMCU XJOVT EBONX POLGZ FFWBT EWOEZ UFRKP\nGFKTR KTHXE ZMOEV TELYB RLGTE ARFM",
+          "answer": "THAT'S A NUMBER I CAN LIVE WITH. GOOD LANDING, BOYS. WHO SAYS A PENGUIN CAN'T FLY? THANK YOU.",
+          "answerSource": "claude",
+          "confidence": "high",
+          "explanation": "K2 Patristocrat. LGTL is THAT and LGT comes back in THANK; the doubled FF is OO in GOOD. The answer key's pages for this question were missing, so this was decoded here; it fits a single K2 alphabet."
+        },
+        {
+          "id": "q23",
+          "num": "23",
+          "type": "cipher",
+          "prompt": "A message by George Eliot encrypted using a keyword of “BREAD” with the Porta Cipher has been received. What does it say?",
+          "points": 89,
+          "topic": "e",
+          "ciphertext": "VL XF MRATE FBG NNFR LM OS JPPG KBM\nOVUUL WNHR WTRM",
+          "answer": "IT IS NEVER TOO LATE TO BE WHAT YOU MIGHT HAVE BEEN.",
+          "answerSource": "claude",
+          "confidence": "high",
+          "explanation": "Porta with keyword BREAD repeated over the letters; each key letter picks a row of the Porta table. The answer key's pages for this question were missing, so this was decoded here."
+        },
+        {
+          "id": "q24",
+          "num": "24",
+          "type": "cipher",
+          "prompt": "Upon searching a room, the following were found on scraps of paper. You realize it's encoded as a Checkerboard with a polybius key of REJECTION. What does it say?",
+          "points": 244,
+          "topic": "g",
+          "ciphertext": "XA XV XU XV XE\nTU EV EA XL IE\nEL TE EA SU EE\nIL XL EE SU XV\nSV EA SA EA XV\nSA IE EA EA TL\nSA EA XA XE EE\nEV EA SV EA XA\nXE XV SE SU EA\nXA EA EV IA TU\nSV EA EV EA IE\nTU EE XV XU EA\nXA XV EV SV XL\nIE",
+          "answer": "NOBODY REALIZES THAT SOME PEOPLE EXPEND TREMENDOUS ENERGY MERELY TO BE NORMAL.",
+          "answerSource": "claude",
+          "confidence": "high",
+          "explanation": "Checkerboard: row letters X, T, E, S, I make EXIST and column letters A, V, U, E, L make VALUE. Fill the square from REJECTION (REJCTION, I/J together, then the rest of the alphabet). The answer key's pages for this question were missing, so this was decoded here."
+        }
+      ]
+    }
+  ]
+}

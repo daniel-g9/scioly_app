@@ -1,0 +1,2142 @@
+{
+ "id": "umso26",
+ "title": "University of Michigan Invitational 2026",
+ "tournament": "University of Michigan Invitational",
+ "year": 2026,
+ "division": "C",
+ "timeLimit": 50,
+ "officialKey": true,
+ "notes": "Answers come from the official key. The scored test is 126 points (62 multiple choice, 23 matching/fill-in, 41 free response); the 10 tiebreakers (2 points each) are included here too, so the total shown is 146. Four key errors were corrected: MC 7, 25, 30 (the right answer, 50, was missing from the choices and was added) and 62. Questions on the lac/trp operons and blue-white screening (MC 50, 57, 60, 62; fill-in 20; free response 2) are not in the 2027 rules.",
+ "skipped": [],
+ "sections": [
+  {
+   "title": "Multiple Choice",
+   "context": "All multiple-choice questions are worth 1 point. No partial credit on select-all-that-apply.",
+   "questions": [
+    {
+     "id": "q1",
+     "num": "1",
+     "type": "mc",
+     "points": 1,
+     "topic": "a",
+     "answerSource": "key",
+     "prompt": "Which of Mendel's laws explains why alleles for seed color segregate independently from those for seed shape?",
+     "explanation": "Alleles of different genes sorting into gametes independently of each other is the law of independent assortment.",
+     "choices": [
+      "Law of Segregation",
+      "Law of Independent Assortment",
+      "Law of Dominance",
+      "Law of Epistasis"
+     ],
+     "answer": 1
+    },
+    {
+     "id": "q2",
+     "num": "2",
+     "type": "mc",
+     "points": 1,
+     "topic": "a",
+     "answerSource": "key",
+     "prompt": "A species of frog, Maizura, can have three different phenotypes when it comes to the color of their skin: Red (R), White (W), and Pink (RW). What would be the phenotypic ratio if two pink (RW) frogs were crossed?",
+     "explanation": "RW × RW gives 1 RR : 2 RW : 1 WW, and with an intermediate heterozygote each genotype is its own phenotype.",
+     "choices": [
+      "1R:1W",
+      "1R:2RW:1W",
+      "3RW:1R",
+      "9RW:3R:4W"
+     ],
+     "answer": 1
+    },
+    {
+     "id": "q3",
+     "num": "3",
+     "type": "mc",
+     "points": 1,
+     "topic": "a",
+     "answerSource": "key",
+     "prompt": "A couple are both heterozygous carriers of a recessive disease. What is the probability that their first affected child is the second child?",
+     "explanation": "The first child must be unaffected (3/4) and the second affected (1/4): 3/4 × 1/4 = 3/16.",
+     "choices": [
+      "1/4",
+      "1/8",
+      "1/3",
+      "3/16"
+     ],
+     "answer": 3
+    },
+    {
+     "id": "q4",
+     "num": "4",
+     "type": "mc",
+     "points": 1,
+     "topic": "a",
+     "answerSource": "key",
+     "prompt": "Which scenario violates Mendel's law of independent assortment?",
+     "explanation": "Genes 5 cM apart are tightly linked and are inherited together most of the time, so they do not assort independently.",
+     "choices": [
+      "A dihybrid cross where genes A and B are on different chromosomes",
+      "A cross involving incomplete dominance at one locus",
+      "A dihybrid cross where two genes on the same chromosome are 5cM apart",
+      "A test cross involving codominant alleles"
+     ],
+     "answer": 2
+    },
+    {
+     "id": "q5",
+     "num": "5",
+     "type": "mc",
+     "points": 1,
+     "topic": "a",
+     "answerSource": "key",
+     "prompt": "In a cross between two heterozygous individuals for two independently assorting genes, what proportion of offspring are expected to be homozygous recessive for both traits?",
+     "explanation": "1/4 aa × 1/4 bb = 1/16.",
+     "choices": [
+      "1/4",
+      "1/8",
+      "1/16",
+      "3/16"
+     ],
+     "answer": 2
+    },
+    {
+     "id": "q6",
+     "num": "6",
+     "type": "mc",
+     "points": 1,
+     "topic": "a",
+     "answerSource": "key",
+     "prompt": "In a species of beetle, body color is controlled by gene B (black = B, brown = b) and wing shape is controlled by gene W (normal = W, crumpled = w). A beetle with black body color and normal wings is crossed to a beetle with brown body color and crumpled wings. The offspring display the following phenotypes in approximately equal numbers: black, normal wings; black, crumpled wings; brown, normal wings; brown, crumpled wings. What does this indicate about the two genes?",
+     "explanation": "This is a testcross of a BbWw beetle; a 1:1:1:1 ratio means no excess of parental types, so the genes assort independently (most likely on different chromosomes).",
+     "choices": [
+      "They are linked",
+      "They are on different chromosomes",
+      "They are allelic variants of the same gene",
+      "One is epistatic to the other"
+     ],
+     "answer": 1
+    },
+    {
+     "id": "q7",
+     "num": "7",
+     "type": "mc",
+     "points": 1,
+     "topic": "a",
+     "answerSource": "corrected",
+     "prompt": "Individuals heterozygous for the FGFR3 mutation that causes achondroplasia often display shorter stature but lack many of the severe skeletal deformities seen in homozygous dominant individuals, who typically do not survive to birth. This inheritance pattern is best explained by:",
+     "explanation": "Corrected from B (codominance). Heterozygotes have a phenotype intermediate between unaffected and the severe homozygote, which is incomplete (semi-) dominance; codominance means both alleles are fully expressed side by side, as in AB blood type.",
+     "choices": [
+      "Incomplete dominance",
+      "Codominance",
+      "Variable expressivity",
+      "Recessive lethality"
+     ],
+     "answer": 0
+    },
+    {
+     "id": "q8",
+     "num": "8",
+     "type": "mc",
+     "points": 1,
+     "topic": "a",
+     "answerSource": "key",
+     "prompt": "In Drosophila melanogaster, the genes for eye color (v) and wing shape (vg) show a recombination frequency of 56% when heterozygous females are testcrossed to homozygous recessive males. A second gene, body color (b), shows a recombination frequency of 12% with vg. Which of the following conclusions can be made based on these data?",
+     "explanation": "A recombination frequency of 50% or more means the genes behave as unlinked (independent assortment); vg and b (12%) are linked.",
+     "choices": [
+      "v and vg are tightly linked on the same chromosome",
+      "v and vg assort independently and may be on different chromosomes",
+      "vg and b are on different chromosomes because their recombination frequency is less than 50%",
+      "All three genes are on separate chromosomes",
+      "v is epistatic to vg"
+     ],
+     "answer": 1
+    },
+    {
+     "id": "q9",
+     "num": "9",
+     "type": "mc",
+     "points": 1,
+     "topic": "b",
+     "answerSource": "key",
+     "prompt": "If crossing over occurs between two loci during meiosis I, which chromatids are involved?",
+     "explanation": "Crossing over exchanges segments between non-sister chromatids of a homologous pair.",
+     "choices": [
+      "Non-sister chromatids of homologous chromosomes",
+      "Sister chromatids of the same chromosome",
+      "Non-homologous chromosomes",
+      "All four chromatids simultaneously"
+     ],
+     "answer": 0
+    },
+    {
+     "id": "q10",
+     "num": "10",
+     "type": "mc",
+     "points": 1,
+     "topic": "a",
+     "answerSource": "key",
+     "prompt": "A heterozygous fly (AB/ab) is testcrossed with (ab/ab). The number of offspring with each genotype are as follows: 455 AB, 440 ab, 55 Ab, 50 aB. What is the recombination frequency?",
+     "explanation": "Recombinants are Ab + aB = 105 of 1000, about 10%.",
+     "choices": [
+      "20%",
+      "5%",
+      "50%",
+      "10%"
+     ],
+     "answer": 3
+    },
+    {
+     "id": "q11",
+     "num": "11",
+     "type": "mc",
+     "points": 1,
+     "topic": "a",
+     "answerSource": "key",
+     "prompt": "Two individuals heterozygous at three independent loci (AaBbCc × AaBbCc) have two children. What is the probability that one of the children is homozygous dominant at all three loci and the other is heterozygous at exactly two loci?",
+     "explanation": "P(AABBCC) = (1/4)³ = 1/64; P(exactly two heterozygous) = 3 × (1/2)²(1/2) = 3/8. Either child can be the AABBCC one: 2 × 1/64 × 3/8 = 3/256.",
+     "choices": [
+      "3/512",
+      "3/256",
+      "25/64",
+      "25/32"
+     ],
+     "answer": 1
+    },
+    {
+     "id": "q12",
+     "num": "12",
+     "type": "mc",
+     "points": 1,
+     "topic": "a",
+     "answerSource": "key",
+     "prompt": "Leber's Hereditary Optic Neuropathy (LHON) is a mitochondrial disorder that can cause vision loss. In a family, three siblings inherit the same pathogenic mitochondrial mutation from their mother, but only one experiences severe vision loss while the others have only mild symptoms. Which of the following best explains this variation in severity among siblings?",
+     "explanation": "Cells carry a mix of mutant and normal mitochondria (heteroplasmy), and the fraction of mutant mtDNA each child receives varies, changing severity.",
+     "choices": [
+      "Incomplete dominance",
+      "Heteroplasmy",
+      "Variable expressivity",
+      "Genomic imprinting"
+     ],
+     "answer": 1
+    },
+    {
+     "id": "q13",
+     "num": "13",
+     "type": "mc",
+     "points": 1,
+     "topic": "b",
+     "answerSource": "key",
+     "prompt": "Which meiotic substage immediately follows pachytene and is characterized by the partial desynapsis of homologous chromosomes while chiasmata remain visible?",
+     "explanation": "Prophase I goes leptotene, zygotene, pachytene, diplotene, diakinesis; in diplotene the synaptonemal complex breaks down and chiasmata show.",
+     "choices": [
+      "Leptotene",
+      "Diplotene",
+      "Diakinesis",
+      "Interkinesis"
+     ],
+     "answer": 1
+    },
+    {
+     "id": "q14",
+     "num": "14",
+     "type": "mc",
+     "points": 1,
+     "topic": "b",
+     "answerSource": "key",
+     "prompt": "A mutation in a kinetochore protein prevents the recruitment of dynein. What is the most immediate cellular effect?",
+     "explanation": "Kinetochore dynein is a minus-end-directed motor that helps pull chromosomes toward the poles.",
+     "choices": [
+      "Microtubules fail to depolymerize at the poles",
+      "Chromosomes cannot move toward spindle poles during anaphase",
+      "Cohesin cleavage is inhibited",
+      "Centrosomes fail to duplicate"
+     ],
+     "answer": 1
+    },
+    {
+     "id": "q15",
+     "num": "15",
+     "type": "mc",
+     "points": 1,
+     "topic": "b",
+     "answerSource": "key",
+     "prompt": "During meiosis, the synaptonemal complex forms between homologous chromosomes. What is its primary molecular function?",
+     "explanation": "The synaptonemal complex zips homologs together along their length so crossing over between non-sister chromatids can occur.",
+     "choices": [
+      "To hold sister chromatids together until cytokinesis",
+      "To facilitate homologous recombination by aligning non-sister chromatids",
+      "To initiate spindle formation at the kinetochores",
+      "To degrade cohesin proteins and allow for chromosome separation"
+     ],
+     "answer": 1
+    },
+    {
+     "id": "q16",
+     "num": "16",
+     "type": "mc",
+     "points": 1,
+     "topic": "b",
+     "answerSource": "key",
+     "prompt": "During meiotic prophase I, the formation of chiasmata is dependent on which enzyme complex that introduces double-strand breaks?",
+     "explanation": "Spo11 makes the programmed double-strand breaks that start meiotic recombination; Rad51 then does strand invasion.",
+     "choices": [
+      "Telomerase",
+      "Rad51",
+      "Spo11",
+      "Cohesin"
+     ],
+     "answer": 2
+    },
+    {
+     "id": "q17",
+     "num": "17",
+     "type": "mc",
+     "points": 1,
+     "topic": "b",
+     "answerSource": "key",
+     "prompt": "The enzyme separase is active during:",
+     "explanation": "Separase cleaves cohesin at the metaphase-anaphase transition, letting sister chromatids separate.",
+     "choices": [
+      "Metaphase to cleave spindle fibers",
+      "Anaphase to degrade cohesin proteins between sister chromatids",
+      "Telophase to promote cytokinesis",
+      "G₁ checkpoint to trigger cell division"
+     ],
+     "answer": 1
+    },
+    {
+     "id": "q18",
+     "num": "18",
+     "type": "mc",
+     "points": 1,
+     "topic": "b",
+     "answerSource": "key",
+     "prompt": "Synapsis occurs during:",
+     "explanation": "Homologs pair (synapse) in prophase I, during zygotene.",
+     "choices": [
+      "Prophase I",
+      "Metaphase II",
+      "Telophase II",
+      "Cytokinesis"
+     ],
+     "answer": 0
+    },
+    {
+     "id": "q19",
+     "num": "19",
+     "type": "mc",
+     "points": 1,
+     "topic": "b",
+     "answerSource": "key",
+     "prompt": "A mutation prevents the degradation of cohesin at centromeres. Which process is directly blocked?",
+     "explanation": "Centromeric cohesin holds sister chromatids together; it must be cleaved for them to separate.",
+     "choices": [
+      "Separation of sister chromatids in mitosis",
+      "Crossing over in prophase I",
+      "Pairing of homologs",
+      "Formation of asters"
+     ],
+     "answer": 0
+    },
+    {
+     "id": "q20",
+     "num": "20",
+     "type": "mc",
+     "points": 1,
+     "topic": "c",
+     "answerSource": "key",
+     "prompt": "Which scenario represents gene flow?",
+     "explanation": "Gene flow is the movement of alleles between populations by migrants that breed (A is a bottleneck, C is the founder effect, D is selection).",
+     "choices": [
+      "A hurricane randomly kills most of the lizards on an island",
+      "Several wolves from a mainland cross a frozen strait to a nearby island and successfully mate with the resident wolves",
+      "A pregnant bird is blown to an uninhabited island and its descendants form a new population genetically distinct from the source",
+      "A population of finches gradually evolves longer beaks over many generations"
+     ],
+     "answer": 1
+    },
+    {
+     "id": "q21",
+     "num": "21",
+     "type": "mc",
+     "points": 1,
+     "topic": "c",
+     "answerSource": "key",
+     "prompt": "A beneficial allele has relative fitness w = 1.2 compared to w = 1.0 for alternatives. This implies:",
+     "explanation": "A fitness advantage means selection is expected to increase the allele's frequency, though fixation isn't guaranteed (drift can still lose it).",
+     "choices": [
+      "Fixation will always occur",
+      "Genetic variation will decrease",
+      "The allele will be neutralized by genetic drift",
+      "The allele will increase in frequency in next generations"
+     ],
+     "answer": 3
+    },
+    {
+     "id": "q22",
+     "num": "22",
+     "type": "mc",
+     "points": 1,
+     "topic": "c",
+     "answerSource": "key",
+     "prompt": "Which type of selection maintains two or more alleles at intermediate frequencies?",
+     "explanation": "Balancing selection (heterozygote advantage, frequency-dependent selection) keeps multiple alleles in the population.",
+     "choices": [
+      "Balancing Selection",
+      "Stabilizing Selection",
+      "Directional Selection",
+      "Disruptive Selection"
+     ],
+     "answer": 0
+    },
+    {
+     "id": "q23",
+     "num": "23",
+     "type": "mc",
+     "points": 1,
+     "topic": "c",
+     "answerSource": "key",
+     "prompt": "Two populations of pandas are in Hardy-Weinberg equilibrium for a gene with two alleles, A and a. The frequency of allele A in population 1 is 0.2 and 0.4 in population 2. Thirty-five pandas migrate to Population 1 from a third population where the frequency of allele A is 0.35. If there were 100 pandas in each population before migration, what is the difference in the number of heterozygous pandas between populations 1 and 2 after Hardy-Weinberg Equilibrium is established?",
+     "explanation": "Population 1: p = (100·0.2 + 35·0.35)/135 ≈ 0.239, so heterozygotes = 2(0.239)(0.761)(135) ≈ 49. Population 2: 2(0.4)(0.6)(100) = 48. The difference is about 1.",
+     "choices": [
+      "45",
+      "1",
+      "65",
+      "4"
+     ],
+     "answer": 1
+    },
+    {
+     "id": "q24",
+     "num": "24",
+     "type": "mc",
+     "points": 1,
+     "topic": "c",
+     "answerSource": "key",
+     "prompt": "If a population violates the \"large population size\" Hardy-Weinberg assumption, which force becomes most important?",
+     "explanation": "Random sampling error (genetic drift) has its biggest effect in small populations.",
+     "choices": [
+      "Mutation",
+      "Selection",
+      "Genetic Drift",
+      "Migration"
+     ],
+     "answer": 2
+    },
+    {
+     "id": "q25",
+     "num": "25",
+     "type": "multi",
+     "points": 1,
+     "topic": "c",
+     "answerSource": "corrected",
+     "prompt": "In a lineage of flowering plants, a gene encoding a transcription factor is duplicated. One copy accumulates mutations that eliminate its DNA-binding domain, another retains the original regulatory function, and a third duplicate evolves expression exclusively in pollen, activating a novel set of genes involved in fertilization. Which of the following best describes the evolutionary fates of these duplicated genes? Select all that apply.",
+     "explanation": "Corrected from B, C. The copy that lost its DNA-binding domain is a pseudogene (pseudogenization), and the copy that activates a novel set of genes has a new function (neofunctionalization). No ancestral functions are split between copies, so this isn't subfunctionalization.",
+     "choices": [
+      "Pseudogenization",
+      "Neofunctionalization",
+      "Subfunctionalization",
+      "All duplicates retain identical function"
+     ],
+     "answers": [
+      0,
+      1
+     ]
+    },
+    {
+     "id": "q26",
+     "num": "26",
+     "type": "multi",
+     "points": 1,
+     "topic": "c",
+     "answerSource": "key",
+     "prompt": "A duplicated enzyme gene accumulates a premature stop codon in exon 2 and is no longer transcribed. Which of the following best describes this duplicated gene? Select all that apply.",
+     "explanation": "A duplicate that becomes nonfunctional has undergone pseudogenization.",
+     "choices": [
+      "Pseudogenization",
+      "Neofunctionalization",
+      "Subfunctionalization",
+      "All duplicates retain identical function"
+     ],
+     "answers": [
+      0
+     ]
+    },
+    {
+     "id": "q27",
+     "num": "27",
+     "type": "multi",
+     "points": 1,
+     "topic": "c",
+     "answerSource": "key",
+     "prompt": "After duplication of a developmental transcription factor, one copy is expressed only in embryonic neural tissue, while the other is expressed only in adult muscle. Which of the following best describes this duplicated gene? Select all that apply.",
+     "explanation": "The ancestral expression pattern has been divided between the two copies, which is subfunctionalization.",
+     "choices": [
+      "Pseudogenization",
+      "Neofunctionalization",
+      "Subfunctionalization",
+      "All duplicates retain identical function"
+     ],
+     "answers": [
+      2
+     ]
+    },
+    {
+     "id": "q28",
+     "num": "28",
+     "type": "multi",
+     "points": 1,
+     "topic": "c",
+     "answerSource": "key",
+     "prompt": "One copy of a duplicated metabolic enzyme is silenced by promoter methylation and accumulates frameshift mutations, while the other evolves a new substrate specificity. Which of the following best describes this duplicated gene? Select all that apply.",
+     "explanation": "The silenced, frameshifted copy is a pseudogene; the copy with a new substrate specificity is neofunctionalized.",
+     "choices": [
+      "Pseudogenization",
+      "Neofunctionalization",
+      "Subfunctionalization",
+      "All duplicates retain identical function"
+     ],
+     "answers": [
+      0,
+      1
+     ]
+    },
+    {
+     "id": "q29",
+     "num": "29",
+     "type": "mc",
+     "points": 1,
+     "topic": "c",
+     "answerSource": "key",
+     "prompt": "Which of the following is true?",
+     "explanation": "Drift fixes (and loses) alleles faster in small populations. Inbreeding changes genotype frequencies, not allele frequencies; sympatric speciation exists; drift can also remove alleles.",
+     "choices": [
+      "Inbreeding is nonrandom mating that alters allele frequencies in a population",
+      "Small populations are more susceptible to the fixation of alleles by genetic drift than large populations",
+      "It is not possible to maintain two different species when there is no geological barrier",
+      "Genetic drift could only randomly fix allele but not randomly remove alleles"
+     ],
+     "answer": 1
+    },
+    {
+     "id": "q30",
+     "num": "30",
+     "type": "mc",
+     "points": 1,
+     "topic": "c",
+     "answerSource": "corrected",
+     "prompt": "A population of wolves has broad-sense heritability of 0.40. If the genetic variance is 20, what is the phenotypic variance?",
+     "explanation": "Corrected: H² = V_G / V_P, so V_P = 20 / 0.40 = 50. The key's answer (20) is the genetic variance itself, and 50 was not among the original choices, so it was added.",
+     "choices": [
+      "46",
+      "22",
+      "40",
+      "20",
+      "50 [added; not on the original test]"
+     ],
+     "answer": 4
+    },
+    {
+     "id": "q31",
+     "num": "31",
+     "type": "mc",
+     "points": 1,
+     "topic": "c",
+     "answerSource": "key",
+     "prompt": "Which scenario would violate the Hardy-Weinberg assumption of no migration in a population of wolves?",
+     "explanation": "New wolves joining the population bring in alleles (gene flow/migration).",
+     "choices": [
+      "Random mating within the population of wolves",
+      "A small neighboring population of wolves join the target population",
+      "All genotypes of the wolf population are equally likely to survive",
+      "Population of wolves being considered a large population"
+     ],
+     "answer": 1
+    },
+    {
+     "id": "q32",
+     "num": "32",
+     "type": "mc",
+     "points": 1,
+     "topic": "d",
+     "answerSource": "key",
+     "prompt": "If a mutation inactivates only the 5' to 3' synthesis capability of DNA Polymerase I, which of the following essential steps in bacterial DNA replication is specifically interrupted?",
+     "explanation": "Pol I removes RNA primers and fills the gaps with DNA; without its polymerase activity the gaps left by primers cannot be filled.",
+     "choices": [
+      "The initiation of a new Okazaki fragment by primase.",
+      "Proofreading errors made by DNA Polymerase III.",
+      "Preventing the template strand from folding back on itself.",
+      "The conversion of the RNA-DNA hybrid primer region into a continuous DNA strand."
+     ],
+     "answer": 3
+    },
+    {
+     "id": "q33",
+     "num": "33",
+     "type": "multi",
+     "points": 1,
+     "topic": "e",
+     "answerSource": "key",
+     "prompt": "A researcher finds a nucleotide substitution (AAUAA → ACUAA) in the 3' UTR of a gene. What is the effect of this mutation on the mRNA transcript? Select all that apply.",
+     "explanation": "The mutation destroys the AAUAAA polyadenylation signal, so the transcript is not cleaved and polyadenylated: it lacks a poly(A) tail (choice H, which means the poly(A) tail, which is really at the 3' end), so it is shorter and less stable. (Read-through past the site could also make it longer, so this question is debatable.)",
+     "choices": [
+      "Shorter transcript",
+      "Longer transcript",
+      "Same length",
+      "Increase stability",
+      "Decreased stability",
+      "No change in stability",
+      "Missing 5' cap",
+      "Missing 5' tail"
+     ],
+     "answers": [
+      0,
+      4,
+      7
+     ]
+    },
+    {
+     "id": "q34",
+     "num": "34",
+     "type": "mc",
+     "points": 1,
+     "topic": "d",
+     "answerSource": "key",
+     "prompt": "Which of the following enzymatic activities is characteristic of DNA polymerase I but not DNA polymerase III, and is crucial for removing RNA primers during lagging-strand synthesis?",
+     "explanation": "Pol I's 5'→3' exonuclease removes the RNA primer ahead of it; both polymerases have 5'→3' polymerase and 3'→5' proofreading activity.",
+     "choices": [
+      "5'-3' DNA polymerase activity",
+      "5'-3' Exonuclease activity",
+      "3'-5' Exonuclease activity",
+      "3'-5' DNA polymerase activity"
+     ],
+     "answer": 1
+    },
+    {
+     "id": "q35",
+     "num": "35",
+     "type": "multi",
+     "points": 1,
+     "topic": "e",
+     "answerSource": "key",
+     "prompt": "In eukaryotic transcription termination, which of the following are true (select all that apply):",
+     "explanation": "In the torpedo model, after cleavage at the poly(A) site, the 5'→3' exonuclease Xrn2 degrades the downstream RNA still attached to Pol II, catches up to it and knocks it off. Xrn2 works 5'→3', not 3'→5'.",
+     "choices": [
+      "Xrn2 degrades 5' end of RNA Polymerase II+",
+      "Exonucleases degrade RNA fragment in 3' to 5' direction",
+      "Transcription is terminated by exonucleases destabilizing RNA Polymerase II",
+      "The site in which transcription is cut is called the Xrn2 Operon Site"
+     ],
+     "answers": [
+      0,
+      2
+     ]
+    },
+    {
+     "id": "q36",
+     "num": "36",
+     "type": "mc",
+     "points": 1,
+     "topic": "e",
+     "answerSource": "key",
+     "prompt": "Which part of tRNA pairs with the codon on mRNA?",
+     "explanation": "The anticodon (in the anticodon loop) base-pairs with the mRNA codon; the CCA tail carries the amino acid.",
+     "choices": [
+      "3′ CCA tail",
+      "D-loop",
+      "Anticodon loop",
+      "Variable arm"
+     ],
+     "answer": 2
+    },
+    {
+     "id": "q37",
+     "num": "37",
+     "type": "mc",
+     "points": 1,
+     "topic": "d",
+     "answerSource": "key",
+     "prompt": "A skin cell in the G1 phase of the cell cycle is exposed to two different sources of DNA damage: EMS mutagen (causes the addition of a methyl group to a guanine base and is a non-helix-distorting chemical alteration) and UV light (causes the formation of a thymine dimer which severely distorts the DNA helix). Which pair of DNA repair pathways is primarily responsible for fixing both of these?",
+     "explanation": "Small, non-distorting base damage (alkylated G) is fixed by base excision repair; bulky helix-distorting thymine dimers by nucleotide excision repair.",
+     "choices": [
+      "Base Excision Repair and Nucleotide Excision Repair",
+      "Nucleotide Excision Repair and Homologous Recombination",
+      "Base Excision Repair and Homologous Recombination",
+      "None of the above"
+     ],
+     "answer": 0
+    },
+    {
+     "id": "q38",
+     "num": "38",
+     "type": "mc",
+     "points": 1,
+     "topic": "e",
+     "answerSource": "key",
+     "prompt": "Which of the following transcription factors binds to TATA boxes in eukaryotic promoters?",
+     "explanation": "TATA-binding protein (TBP, part of TFIID) binds the TATA box and bends the DNA.",
+     "choices": [
+      "RNA polymerase II",
+      "TFIIH",
+      "TBP",
+      "TFIIB"
+     ],
+     "answer": 2
+    },
+    {
+     "id": "q39",
+     "num": "39",
+     "type": "mc",
+     "points": 1,
+     "topic": "d",
+     "answerSource": "key",
+     "prompt": "The Shelterin complex is a group of proteins essential for protecting eukaryotic chromosome ends. It binds to telomeric DNA to do which of the following?",
+     "explanation": "Shelterin caps telomeres so the cell doesn't treat chromosome ends as double-strand breaks.",
+     "choices": [
+      "Initiate final loop formation",
+      "Cleaving of telomeric G-quadruplex structures",
+      "Prevents the end of the chromosome from being recognized for DNA repair",
+      "All of the above"
+     ],
+     "answer": 2
+    },
+    {
+     "id": "q40",
+     "num": "40",
+     "type": "mc",
+     "points": 1,
+     "topic": "f",
+     "answerSource": "key",
+     "prompt": "How does CRISPR-Cas9 differ fundamentally from restriction enzymes used in recombinant DNA technology?",
+     "explanation": "Cas9 is directed by a changeable guide RNA (next to a PAM); each restriction enzyme recognizes one fixed sequence.",
+     "choices": [
+      "CRISPR-Cas9 can be programmed to cut any sequence specified by an RNA guide, while restriction enzymes cut only at their natural recognition sites.",
+      "Both systems require viral infection to recognize target DNA",
+      "Restriction enzymes require RNA guide while CRISPR-Cas9 requires a protein cofactor.",
+      "CRISPR-Cas9 cuts DNA at random sites, while restriction enzymes cut at chosen target sequences."
+     ],
+     "answer": 0
+    },
+    {
+     "id": "q41",
+     "num": "41",
+     "type": "mc",
+     "points": 1,
+     "topic": "f",
+     "answerSource": "key",
+     "prompt": "In Sanger sequencing, what is the key difference from PCR?",
+     "explanation": "Sanger adds chain-terminating ddNTPs; both can use thermostable polymerase and cycling.",
+     "choices": [
+      "Use of thermostable polymerase",
+      "Incorporation of fluorescently labeled dideoxynucleotides (ddNTPs)",
+      "Use of two primers instead of one",
+      "Repeated thermal cycling",
+      "Restriction digestion of products before analysis"
+     ],
+     "answer": 1
+    },
+    {
+     "id": "q42",
+     "num": "42",
+     "type": "mc",
+     "points": 1,
+     "topic": "f",
+     "answerSource": "key",
+     "prompt": "Which of the following is a major advantage of Nanopore sequencing over Illumina?",
+     "explanation": "Nanopore reads single molecules in real time and produces very long reads, though with a higher per-base error rate than Illumina.",
+     "choices": [
+      "Lower per-base error rate",
+      "Real-time sequencing of very long reads",
+      "Requirement for fewer enzymes",
+      "Ability to sequence RNA directly only after reverse transcription",
+      "Reliance on PCR amplification to enhance signal"
+     ],
+     "answer": 1
+    },
+    {
+     "id": "q43",
+     "num": "43",
+     "type": "mc",
+     "points": 1,
+     "topic": "f",
+     "answerSource": "key",
+     "prompt": "In molecular cloning, which enzyme is typically used to cut both the plasmid and insert DNA to create compatible ends?",
+     "explanation": "Cutting both with the same restriction enzyme gives matching sticky ends; ligase then joins them.",
+     "choices": [
+      "DNA ligase",
+      "DNA polymerase",
+      "Restriction endonuclease",
+      "Reverse transcriptase",
+      "Taq polymerase"
+     ],
+     "answer": 2
+    },
+    {
+     "id": "q44",
+     "num": "44",
+     "type": "mc",
+     "points": 1,
+     "topic": "f",
+     "answerSource": "key",
+     "prompt": "In CRISPR-Cas9 gene editing, what determines where Cas9 cuts?",
+     "explanation": "The guide RNA's ~20-nt spacer base-pairs with the target (a PAM must be next to it, but the PAM alone isn't enough).",
+     "choices": [
+      "The guide RNA sequence",
+      "The PAM sequence alone",
+      "Random binding of Cas9",
+      "DNA methylation patterns"
+     ],
+     "answer": 0
+    },
+    {
+     "id": "q45",
+     "num": "45",
+     "type": "mc",
+     "points": 1,
+     "topic": "f",
+     "answerSource": "key",
+     "prompt": "The annealing temperature in PCR is determined primarily by:",
+     "explanation": "Annealing temperature is set a few degrees below the primers' Tm, which depends mostly on primer GC content and length.",
+     "choices": [
+      "The GC content of the primers",
+      "The length of the template DNA",
+      "The amount of Taq polymerase",
+      "The magnesium ion concentration",
+      "The number of cycles performed"
+     ],
+     "answer": 0
+    },
+    {
+     "id": "q46",
+     "num": "46",
+     "type": "mc",
+     "points": 1,
+     "topic": "f",
+     "answerSource": "key",
+     "prompt": "A knockout experiment differs from a knockdown experiment primarily because:",
+     "explanation": "A knockout disrupts the gene itself; a knockdown (e.g. RNAi) lowers expression without changing the DNA.",
+     "choices": [
+      "Knockouts reduce gene expression; knockdowns eliminate it",
+      "Knockouts completely inactivate a gene; knockdowns partially reduce its expression",
+      "Knockdowns alter the gene sequence; knockouts leave it intact",
+      "Knockdowns affect transcription only; knockouts affect translation only",
+      "Both completely silence gene expression but via different vectors"
+     ],
+     "answer": 1
+    },
+    {
+     "id": "q47",
+     "num": "47",
+     "type": "mc",
+     "points": 1,
+     "topic": "f",
+     "answerSource": "key",
+     "prompt": "You perform a Gibson Assembly at the lab you are working at. The products of the reaction were incomplete and missing fragments. Which of the following flaws in your experiment design likely contributed to this?",
+     "explanation": "Repeats in overlaps let fragments anneal at the wrong places or fold back, so assemblies come out wrong or incomplete; 50 °C and equimolar fragments are standard.",
+     "choices": [
+      "The overlaps are too long",
+      "Reaction temperature is 50 °C",
+      "Fragments were used in the same molar concentration",
+      "The overlaps have repeat sequences"
+     ],
+     "answer": 3
+    },
+    {
+     "id": "q48",
+     "num": "48",
+     "type": "mc",
+     "points": 1,
+     "topic": "f",
+     "answerSource": "key",
+     "prompt": "What occurs during the extension step of PCR?",
+     "explanation": "In extension (~72 °C) the polymerase extends the primers.",
+     "choices": [
+      "DNA strands separate",
+      "Primers bind to single strands",
+      "DNA polymerase synthesizes new strands from primers",
+      "dNTPs are degraded"
+     ],
+     "answer": 2
+    },
+    {
+     "id": "q49",
+     "num": "49",
+     "type": "mc",
+     "points": 1,
+     "topic": "f",
+     "answerSource": "key",
+     "prompt": "Which of the following would be a valid application of Sanger sequencing?",
+     "explanation": "Sanger is ideal for reading one cloned gene or PCR product.",
+     "choices": [
+      "Measuring gene expression levels",
+      "Sequencing a single cloned gene",
+      "Quantifying mRNA abundance",
+      "Identifying chromatin structure"
+     ],
+     "answer": 1
+    },
+    {
+     "id": "q50",
+     "num": "50",
+     "type": "mc",
+     "points": 1,
+     "topic": "f",
+     "answerSource": "key",
+     "prompt": "Blue-white screening depends on which enzyme's activity?",
+     "explanation": "Not in the 2027 rules. β-galactosidase (from lacZ) cleaves X-gal to a blue product; an insert disrupts lacZ, giving white colonies.",
+     "choices": [
+      "β-galactosidase",
+      "DNA polymerase",
+      "Ligase",
+      "Cas9"
+     ],
+     "answer": 0
+    },
+    {
+     "id": "q51",
+     "num": "51",
+     "type": "mc",
+     "points": 1,
+     "topic": "e",
+     "answerSource": "key",
+     "prompt": "RNA interference (RNAi) works by:",
+     "explanation": "RISC loaded with siRNA or miRNA either cleaves the target mRNA or blocks its translation. Dicer makes siRNAs but does not itself destroy mRNA.",
+     "choices": [
+      "Allowing dicer enzymes produce siRNAs that destroy mRNA",
+      "Degrading target mRNA or blocking translation",
+      "Blocking transcription factors",
+      "Inducing homologous recombination",
+      "Allowing RISC to bind to double stranded RNA and cleave it"
+     ],
+     "answer": 1
+    },
+    {
+     "id": "q52",
+     "num": "52",
+     "type": "mc",
+     "points": 1,
+     "topic": "f",
+     "answerSource": "key",
+     "prompt": "A geneticist wants to study the function of a specific developmental gene in mice. She aims to completely eliminate the gene's function in the organism rather than temporarily reducing its expression. She tests several methods. Which method is most likely to achieve a permanent loss of gene function?",
+     "explanation": "Only changing the DNA (a frameshift knockout) is permanent and heritable; the others are temporary knockdowns.",
+     "choices": [
+      "Introducing small interfering RNAs to degrade the mRNA.",
+      "Delivering antisense oligonucleotides to block translation.",
+      "Creating a targeted frameshift mutation in the gene's coding sequence.",
+      "Using a small molecule to alter RNA folding via a riboswitch."
+     ],
+     "answer": 2
+    },
+    {
+     "id": "q53",
+     "num": "53",
+     "type": "mc",
+     "points": 1,
+     "topic": "f",
+     "answerSource": "key",
+     "prompt": "In Illumina sequencing, fluorescently labeled reversible terminators are used so that:",
+     "explanation": "The blocked 3' end stops synthesis after one base, which is imaged, then unblocked for the next cycle.",
+     "choices": [
+      "Only one nucleotide is incorporated per cycle and can be detected before continuation",
+      "DNA strands can be synthesized continuously without pausing",
+      "Double-stranded DNA is melted before imaging",
+      "Polymerase proofreading can occur after every base addition"
+     ],
+     "answer": 0
+    },
+    {
+     "id": "q54",
+     "num": "54",
+     "type": "mc",
+     "points": 1,
+     "topic": "e",
+     "answerSource": "key",
+     "prompt": "In the event that a tRNA has been charged with the wrong amino acid, which enzyme is responsible for the mistake?",
+     "explanation": "Aminoacyl-tRNA synthetases attach amino acids to tRNAs.",
+     "choices": [
+      "Aminoacyl Peptidase",
+      "Peptidyl Transferase",
+      "Aminoacyl Synthetase",
+      "tRNA Peptidyl Synthetase"
+     ],
+     "answer": 2
+    },
+    {
+     "id": "q55",
+     "num": "55",
+     "type": "mc",
+     "points": 1,
+     "topic": "e",
+     "answerSource": "key",
+     "prompt": "In E. coli, transcription initiation depends on the RNA polymerase holoenzyme, which includes the sigma factor. What is the primary function of the sigma factor?",
+     "explanation": "Sigma recognizes the −35 and −10 promoter elements and positions the core enzyme.",
+     "choices": [
+      "Recognize and bind the conserved -10 and -35 promoter sequences to direct the holoenzyme to the start site.",
+      "Act as a helicase to unwind the promoter DNA and form the open complex.",
+      "Phosphorylate holoenzyme subunits to activate the catalytic site.",
+      "None of the above"
+     ],
+     "answer": 0
+    },
+    {
+     "id": "q56",
+     "num": "56",
+     "type": "mc",
+     "points": 1,
+     "topic": "e",
+     "answerSource": "key",
+     "prompt": "Which of the following DNA elements are important for transcriptional initiation in prokaryotes?",
+     "explanation": "The −10 and −35 promoter boxes direct initiation; the others relate to termination (rut sites, hairpins, U-tracts).",
+     "choices": [
+      "A 40-60nt C-rich, G-poor region sequence",
+      "-10 and -35 upstream regions",
+      "Sequences that form RNA hairpins",
+      "A region of 3' U-rich residues"
+     ],
+     "answer": 1
+    },
+    {
+     "id": "q57",
+     "num": "57",
+     "type": "mc",
+     "points": 1,
+     "topic": "e",
+     "answerSource": "key",
+     "prompt": "What happens to the trp operon when tryptophan levels are high?",
+     "explanation": "Not in the 2027 rules. With plenty of Trp the ribosome passes the leader's Trp codons quickly, region 3 pairs with region 4 to form the terminator, and transcription attenuates.",
+     "choices": [
+      "Formation of 2-3 hairpin loop → transcription stops early",
+      "Repressor remains inactive → operon expressed",
+      "Formation of 3-4 hairpin → transcription stops early",
+      "CAP-cAMP complex activates transcription"
+     ],
+     "answer": 2
+    },
+    {
+     "id": "q58",
+     "num": "58",
+     "type": "mc",
+     "points": 1,
+     "topic": "e",
+     "answerSource": "key",
+     "prompt": "Which molecule base-pairs with the Shine-Dalgarno sequence to align the start codon?",
+     "explanation": "The 3' end of 16S rRNA (in the 30S subunit) pairs with the Shine-Dalgarno sequence.",
+     "choices": [
+      "16S rRNA",
+      "-10S rRNA",
+      "30S rRNA",
+      "80S rRNA"
+     ],
+     "answer": 0
+    },
+    {
+     "id": "q59",
+     "num": "59",
+     "type": "mc",
+     "points": 1,
+     "topic": "e",
+     "answerSource": "key",
+     "prompt": "A bacterial strain has a mutation that abolishes the ability of Rho to bind RNA but leaves all other functions intact. Which transcript would be most affected?",
+     "explanation": "Genes without GC-rich hairpin (intrinsic) terminators depend on Rho for termination.",
+     "choices": [
+      "Genes with strong intrinsic terminators",
+      "rRNA operons",
+      "Genes whose 3' UTRs lack stable GC hairpins",
+      "Leader peptides of amino-acid biosynthesis operons"
+     ],
+     "answer": 2
+    },
+    {
+     "id": "q60",
+     "num": "60",
+     "type": "mc",
+     "points": 1,
+     "topic": "e",
+     "answerSource": "key",
+     "prompt": "A mutation in the lacO operator abolishes LacI binding. The cell is grown in high glucose and low lactose. What happens?",
+     "explanation": "Not in the 2027 rules. The operon is no longer repressed, but high glucose means low cAMP, so CAP doesn't help and the weak lac promoter gives only low (constitutive) expression.",
+     "choices": [
+      "No transcription: LacI still represses via DNA looping",
+      "Low expression: promoter cannot recruit RNA polymerase well without CAP",
+      "High expression: RNA polymerase binds without repression",
+      "No expression: inducer exclusion blocks permease"
+     ],
+     "answer": 1
+    },
+    {
+     "id": "q61",
+     "num": "61",
+     "type": "mc",
+     "points": 1,
+     "topic": "e",
+     "answerSource": "key",
+     "prompt": "A mutation in the −10 promoter region of E. coli results in reduced transcription. Which is the most likely cause?",
+     "explanation": "The −10 box (Pribnow box) is bound by sigma in the holoenzyme and is where the DNA starts to melt.",
+     "choices": [
+      "Rho protein cannot bind",
+      "RNA polymerase holoenzyme cannot properly bind",
+      "mRNA cannot be translated",
+      "Ribosome binding is inhibited"
+     ],
+     "answer": 1
+    },
+    {
+     "id": "q62",
+     "num": "62",
+     "type": "mc",
+     "points": 1,
+     "topic": "e",
+     "answerSource": "corrected",
+     "prompt": "Which of the following would most strongly increase trp operon expression?",
+     "explanation": "Not in the 2027 rules. Corrected from C. A TrpR that can't bind Trp never represses, the largest (~70-fold) effect. Removing the leader Trp codons does the opposite: the ribosome never stalls when Trp is low, so the 3-4 terminator always forms and expression falls. Weakening the antiterminator also lowers expression.",
+     "choices": [
+      "Mutation preventing TrpR from binding tryptophan",
+      "Mutation weakening the anti-terminator hairpin",
+      "Mutation removing the two tryptophan codons in the leader peptide",
+      "Ribosome stalling due to leucine starvation"
+     ],
+     "answer": 0
+    }
+   ]
+  },
+  {
+   "title": "Matching",
+   "context": "Match each term to the best description (1 point each, no partial credit).",
+   "questions": [
+    {
+     "id": "m1",
+     "num": "M1",
+     "type": "mc",
+     "points": 1,
+     "topic": "d",
+     "answerSource": "key",
+     "prompt": "Base Excision Repair",
+     "explanation": "BER fixes single damaged bases (deaminated, oxidized, alkylated) using a glycosylase.",
+     "choices": [
+      "Bulky distortions like thymine dimers or chemical adducts",
+      "Nuclear envelope reforms and cytokinesis results in haploid cells that still contain duplicated DNA",
+      "Sister chromatids separate in a haploid cell and move toward opposite poles",
+      "Chromosomes align single file at the equatorial plate in a haploid cell",
+      "Error-prone repair of double strand breaks without a template",
+      "Single damaged bases such as deamination or oxidation",
+      "Mispaired nucleotides that escaped polymerase proofreading",
+      "Chromatins condense into visible chromosomes, and the nuclear membrane breaks down before mitosis",
+      "Accurate repair of double-strand breaks using sister chromatids",
+      "Non sister chromatids exchange DNA segments through crossing over at chiasmata"
+     ],
+     "answer": 5
+    },
+    {
+     "id": "m2",
+     "num": "M2",
+     "type": "mc",
+     "points": 1,
+     "topic": "d",
+     "answerSource": "key",
+     "prompt": "Nucleotide Excision Repair",
+     "explanation": "NER cuts out a stretch of strand around bulky, helix-distorting lesions like thymine dimers.",
+     "choices": [
+      "Bulky distortions like thymine dimers or chemical adducts",
+      "Nuclear envelope reforms and cytokinesis results in haploid cells that still contain duplicated DNA",
+      "Sister chromatids separate in a haploid cell and move toward opposite poles",
+      "Chromosomes align single file at the equatorial plate in a haploid cell",
+      "Error-prone repair of double strand breaks without a template",
+      "Single damaged bases such as deamination or oxidation",
+      "Mispaired nucleotides that escaped polymerase proofreading",
+      "Chromatins condense into visible chromosomes, and the nuclear membrane breaks down before mitosis",
+      "Accurate repair of double-strand breaks using sister chromatids",
+      "Non sister chromatids exchange DNA segments through crossing over at chiasmata"
+     ],
+     "answer": 0
+    },
+    {
+     "id": "m3",
+     "num": "M3",
+     "type": "mc",
+     "points": 1,
+     "topic": "d",
+     "answerSource": "key",
+     "prompt": "Mismatch Repair",
+     "explanation": "MMR fixes mispaired bases that slip past polymerase proofreading.",
+     "choices": [
+      "Bulky distortions like thymine dimers or chemical adducts",
+      "Nuclear envelope reforms and cytokinesis results in haploid cells that still contain duplicated DNA",
+      "Sister chromatids separate in a haploid cell and move toward opposite poles",
+      "Chromosomes align single file at the equatorial plate in a haploid cell",
+      "Error-prone repair of double strand breaks without a template",
+      "Single damaged bases such as deamination or oxidation",
+      "Mispaired nucleotides that escaped polymerase proofreading",
+      "Chromatins condense into visible chromosomes, and the nuclear membrane breaks down before mitosis",
+      "Accurate repair of double-strand breaks using sister chromatids",
+      "Non sister chromatids exchange DNA segments through crossing over at chiasmata"
+     ],
+     "answer": 6
+    },
+    {
+     "id": "m4",
+     "num": "M4",
+     "type": "mc",
+     "points": 1,
+     "topic": "d",
+     "answerSource": "key",
+     "prompt": "Non-Homologous End Joining",
+     "explanation": "NHEJ ligates double-strand break ends directly, without a template, and often adds or loses bases.",
+     "choices": [
+      "Bulky distortions like thymine dimers or chemical adducts",
+      "Nuclear envelope reforms and cytokinesis results in haploid cells that still contain duplicated DNA",
+      "Sister chromatids separate in a haploid cell and move toward opposite poles",
+      "Chromosomes align single file at the equatorial plate in a haploid cell",
+      "Error-prone repair of double strand breaks without a template",
+      "Single damaged bases such as deamination or oxidation",
+      "Mispaired nucleotides that escaped polymerase proofreading",
+      "Chromatins condense into visible chromosomes, and the nuclear membrane breaks down before mitosis",
+      "Accurate repair of double-strand breaks using sister chromatids",
+      "Non sister chromatids exchange DNA segments through crossing over at chiasmata"
+     ],
+     "answer": 4
+    },
+    {
+     "id": "m5",
+     "num": "M5",
+     "type": "mc",
+     "points": 1,
+     "topic": "d",
+     "answerSource": "key",
+     "prompt": "Homologous Recombination",
+     "explanation": "HR uses the sister chromatid as a template for accurate double-strand break repair.",
+     "choices": [
+      "Bulky distortions like thymine dimers or chemical adducts",
+      "Nuclear envelope reforms and cytokinesis results in haploid cells that still contain duplicated DNA",
+      "Sister chromatids separate in a haploid cell and move toward opposite poles",
+      "Chromosomes align single file at the equatorial plate in a haploid cell",
+      "Error-prone repair of double strand breaks without a template",
+      "Single damaged bases such as deamination or oxidation",
+      "Mispaired nucleotides that escaped polymerase proofreading",
+      "Chromatins condense into visible chromosomes, and the nuclear membrane breaks down before mitosis",
+      "Accurate repair of double-strand breaks using sister chromatids",
+      "Non sister chromatids exchange DNA segments through crossing over at chiasmata"
+     ],
+     "answer": 8
+    },
+    {
+     "id": "m6",
+     "num": "M6",
+     "type": "mc",
+     "points": 1,
+     "topic": "b",
+     "answerSource": "key",
+     "prompt": "Prophase",
+     "explanation": "In (mitotic) prophase chromatin condenses and the nuclear envelope breaks down.",
+     "choices": [
+      "Bulky distortions like thymine dimers or chemical adducts",
+      "Nuclear envelope reforms and cytokinesis results in haploid cells that still contain duplicated DNA",
+      "Sister chromatids separate in a haploid cell and move toward opposite poles",
+      "Chromosomes align single file at the equatorial plate in a haploid cell",
+      "Error-prone repair of double strand breaks without a template",
+      "Single damaged bases such as deamination or oxidation",
+      "Mispaired nucleotides that escaped polymerase proofreading",
+      "Chromatins condense into visible chromosomes, and the nuclear membrane breaks down before mitosis",
+      "Accurate repair of double-strand breaks using sister chromatids",
+      "Non sister chromatids exchange DNA segments through crossing over at chiasmata"
+     ],
+     "answer": 7
+    },
+    {
+     "id": "m7",
+     "num": "M7",
+     "type": "mc",
+     "points": 1,
+     "topic": "b",
+     "answerSource": "key",
+     "prompt": "Prophase I",
+     "explanation": "Crossing over between non-sister chromatids at chiasmata happens in prophase I.",
+     "choices": [
+      "Bulky distortions like thymine dimers or chemical adducts",
+      "Nuclear envelope reforms and cytokinesis results in haploid cells that still contain duplicated DNA",
+      "Sister chromatids separate in a haploid cell and move toward opposite poles",
+      "Chromosomes align single file at the equatorial plate in a haploid cell",
+      "Error-prone repair of double strand breaks without a template",
+      "Single damaged bases such as deamination or oxidation",
+      "Mispaired nucleotides that escaped polymerase proofreading",
+      "Chromatins condense into visible chromosomes, and the nuclear membrane breaks down before mitosis",
+      "Accurate repair of double-strand breaks using sister chromatids",
+      "Non sister chromatids exchange DNA segments through crossing over at chiasmata"
+     ],
+     "answer": 9
+    },
+    {
+     "id": "m8",
+     "num": "M8",
+     "type": "mc",
+     "points": 1,
+     "topic": "b",
+     "answerSource": "key",
+     "prompt": "Metaphase II",
+     "explanation": "In metaphase II, the chromosomes of a haploid cell line up single file.",
+     "choices": [
+      "Bulky distortions like thymine dimers or chemical adducts",
+      "Nuclear envelope reforms and cytokinesis results in haploid cells that still contain duplicated DNA",
+      "Sister chromatids separate in a haploid cell and move toward opposite poles",
+      "Chromosomes align single file at the equatorial plate in a haploid cell",
+      "Error-prone repair of double strand breaks without a template",
+      "Single damaged bases such as deamination or oxidation",
+      "Mispaired nucleotides that escaped polymerase proofreading",
+      "Chromatins condense into visible chromosomes, and the nuclear membrane breaks down before mitosis",
+      "Accurate repair of double-strand breaks using sister chromatids",
+      "Non sister chromatids exchange DNA segments through crossing over at chiasmata"
+     ],
+     "answer": 3
+    },
+    {
+     "id": "m9",
+     "num": "M9",
+     "type": "mc",
+     "points": 1,
+     "topic": "b",
+     "answerSource": "key",
+     "prompt": "Telophase I/Cytokinesis",
+     "explanation": "After meiosis I the cells are haploid, but each chromosome still has two chromatids.",
+     "choices": [
+      "Bulky distortions like thymine dimers or chemical adducts",
+      "Nuclear envelope reforms and cytokinesis results in haploid cells that still contain duplicated DNA",
+      "Sister chromatids separate in a haploid cell and move toward opposite poles",
+      "Chromosomes align single file at the equatorial plate in a haploid cell",
+      "Error-prone repair of double strand breaks without a template",
+      "Single damaged bases such as deamination or oxidation",
+      "Mispaired nucleotides that escaped polymerase proofreading",
+      "Chromatins condense into visible chromosomes, and the nuclear membrane breaks down before mitosis",
+      "Accurate repair of double-strand breaks using sister chromatids",
+      "Non sister chromatids exchange DNA segments through crossing over at chiasmata"
+     ],
+     "answer": 1
+    },
+    {
+     "id": "m10",
+     "num": "M10",
+     "type": "mc",
+     "points": 1,
+     "topic": "b",
+     "answerSource": "key",
+     "prompt": "Anaphase II",
+     "explanation": "Sister chromatids separate in anaphase II.",
+     "choices": [
+      "Bulky distortions like thymine dimers or chemical adducts",
+      "Nuclear envelope reforms and cytokinesis results in haploid cells that still contain duplicated DNA",
+      "Sister chromatids separate in a haploid cell and move toward opposite poles",
+      "Chromosomes align single file at the equatorial plate in a haploid cell",
+      "Error-prone repair of double strand breaks without a template",
+      "Single damaged bases such as deamination or oxidation",
+      "Mispaired nucleotides that escaped polymerase proofreading",
+      "Chromatins condense into visible chromosomes, and the nuclear membrane breaks down before mitosis",
+      "Accurate repair of double-strand breaks using sister chromatids",
+      "Non sister chromatids exchange DNA segments through crossing over at chiasmata"
+     ],
+     "answer": 2
+    }
+   ]
+  },
+  {
+   "title": "Fill in the Blank",
+   "context": "1 point each, no partial credit.",
+   "questions": [
+    {
+     "id": "f11",
+     "num": "11",
+     "type": "short",
+     "points": 1,
+     "topic": "d",
+     "answerSource": "key",
+     "prompt": "Base excision repair begins when a damaged base is removed by a _____ enzyme.",
+     "explanation": "A DNA glycosylase cuts the damaged base off the sugar, leaving an AP site.",
+     "accept": [
+      "DNA glycosylase",
+      "glycosylase",
+      "uracil-DNA glycosylase",
+      "oxoguanine glycosylase"
+     ]
+    },
+    {
+     "id": "f12",
+     "num": "12",
+     "type": "short",
+     "points": 1,
+     "topic": "b",
+     "answerSource": "key",
+     "prompt": "A chromosomal mutation where a segment of DNA is reversed end-to-end is called an _____.",
+     "explanation": "A reversed segment is an inversion.",
+     "accept": [
+      "inversion",
+      "chromosomal inversion"
+     ]
+    },
+    {
+     "id": "f13",
+     "num": "13",
+     "type": "short",
+     "points": 1,
+     "topic": "c",
+     "answerSource": "key",
+     "prompt": "A persistent reduction in genetic variation following a bottleneck is known as a loss of _____.",
+     "explanation": "Bottlenecks reduce genetic (allelic) diversity and heterozygosity.",
+     "accept": [
+      "genetic diversity",
+      "allelic diversity",
+      "allelic variation",
+      "heterozygosity",
+      "genetic variation"
+     ]
+    },
+    {
+     "id": "f14",
+     "num": "14",
+     "type": "short",
+     "points": 1,
+     "topic": "c",
+     "answerSource": "key",
+     "prompt": "When migrants introduce new alleles but also reduce differences between populations, the dual effect is due to _____.",
+     "explanation": "Gene flow adds variation within a population while making populations more alike.",
+     "accept": [
+      "gene flow",
+      "allele flow",
+      "migration",
+      "genetic migration"
+     ]
+    },
+    {
+     "id": "f15",
+     "num": "15",
+     "type": "short",
+     "points": 1,
+     "topic": "c",
+     "answerSource": "key",
+     "prompt": "The probability of fixation for a neutral allele is equal to its _____.",
+     "explanation": "Under drift alone, a neutral allele's chance of fixation equals its current frequency.",
+     "accept": [
+      "initial allele frequency",
+      "starting allele frequency",
+      "allele frequency",
+      "allele frequency at introduction",
+      "p"
+     ]
+    },
+    {
+     "id": "f16",
+     "num": "16",
+     "type": "short",
+     "points": 1,
+     "topic": "c",
+     "answerSource": "key",
+     "prompt": "Directional selection that favors heterozygotes specifically is known as _____.",
+     "explanation": "Favoring heterozygotes is overdominance (heterozygote advantage), a kind of balancing selection rather than directional.",
+     "accept": [
+      "overdominance",
+      "heterozygote advantage",
+      "heterozygous advantage",
+      "balancing selection",
+      "heterosis"
+     ]
+    },
+    {
+     "id": "f17",
+     "num": "17",
+     "type": "short",
+     "points": 1,
+     "topic": "c",
+     "answerSource": "key",
+     "prompt": "The change in allele frequencies from generation to generation is formally defined as _____ in population genetics.",
+     "explanation": "Evolution is defined as a change in allele frequencies over generations.",
+     "accept": [
+      "evolution",
+      "microevolution",
+      "genetic change"
+     ]
+    },
+    {
+     "id": "f18",
+     "num": "18",
+     "type": "short",
+     "points": 1,
+     "topic": "c",
+     "answerSource": "key",
+     "prompt": "A monophyletic group that includes an ancestor and all its descendants is referred to as a _____.",
+     "explanation": "A clade is an ancestor and all of its descendants.",
+     "accept": [
+      "clade",
+      "monophyletic group",
+      "monophyly"
+     ]
+    },
+    {
+     "id": "f19",
+     "num": "19",
+     "type": "short",
+     "points": 1,
+     "topic": "e",
+     "answerSource": "key",
+     "prompt": "The protein that recognizes stop codons and ends translation is called a _____.",
+     "explanation": "Release factors bind stop codons in the A site and trigger release of the polypeptide.",
+     "accept": [
+      "release factor",
+      "termination factor",
+      "RF",
+      "eRF"
+     ]
+    },
+    {
+     "id": "f20",
+     "num": "20",
+     "type": "short",
+     "points": 1,
+     "topic": "e",
+     "answerSource": "key",
+     "prompt": "In the lac operon, glucose levels affect transcription through changes in _____, which binds CAP.",
+     "explanation": "Not in the 2027 rules. Low glucose raises cAMP, which binds CAP and activates the lac promoter.",
+     "accept": [
+      "cAMP",
+      "cyclic AMP",
+      "cyclic adenosine monophosphate"
+     ]
+    },
+    {
+     "id": "f21",
+     "num": "21",
+     "type": "short",
+     "points": 1,
+     "topic": "e",
+     "answerSource": "key",
+     "prompt": "The enzyme responsible for synthesizing RNA in bacteria is _____.",
+     "explanation": "Bacteria use a single RNA polymerase for all RNA.",
+     "accept": [
+      "RNA polymerase",
+      "DNA-dependent RNA polymerase",
+      "bacterial RNA polymerase",
+      "RNAP"
+     ]
+    },
+    {
+     "id": "f22",
+     "num": "22",
+     "type": "short",
+     "points": 1,
+     "topic": "e",
+     "answerSource": "key",
+     "prompt": "The sigma factor recognizes specific DNA sequences called _____.",
+     "explanation": "Sigma recognizes promoter elements (−10 and −35).",
+     "accept": [
+      "promoters",
+      "promoter",
+      "promoter sequences",
+      "-10 and -35 elements",
+      "consensus sequences"
+     ]
+    },
+    {
+     "id": "f23",
+     "num": "23",
+     "type": "short",
+     "points": 1,
+     "topic": "c",
+     "answerSource": "key",
+     "prompt": "In a rooted phylogenetic tree, the group used to infer evolutionary direction is the _____.",
+     "explanation": "An outgroup, related more distantly than any ingroup member, roots the tree.",
+     "accept": [
+      "outgroup",
+      "reference group",
+      "external group"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Free Response",
+   "context": "Points vary; partial credit possible.",
+   "questions": [
+    {
+     "id": "fr1",
+     "num": "FR1",
+     "type": "free",
+     "points": 2,
+     "topic": "f",
+     "answerSource": "key",
+     "prompt": "When doing a knockout of a gene, how do you select for cells that underwent homologous recombination successfully?",
+     "explanation": "The key's answer is positive selectable markers that let cells with the gene knocked out survive.",
+     "rubric": [
+      {
+       "text": "Use a positive selectable marker (e.g. neomycin/antibiotic resistance) in the targeting construct",
+       "pts": 1
+      },
+      {
+       "text": "Only cells that integrated the construct (successful knockout) survive selection (negative marker such as HSV-tk outside the homology arms can remove random insertions)",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Put a positive selectable marker (such as neoR) inside the targeting construct so only cells that took up the construct survive drug selection; a negative marker (HSV-tk) outside the homology arms kills cells with random insertions, leaving homologous recombinants."
+    },
+    {
+     "id": "fr2",
+     "num": "FR2",
+     "type": "free",
+     "points": 5,
+     "topic": "e",
+     "answerSource": "key",
+     "prompt": "Label the following lac operon diagram (labels A-E).",
+     "figures": [
+      {
+       "page": 16,
+       "box": [
+        0.09,
+        0.22,
+        0.59,
+        0.385
+       ]
+      }
+     ],
+     "explanation": "Not in the 2027 rules. RNA polymerase sits on the promoter next to the CAP site, the operator lies between the promoter and lacZ, and the inducer allolactose binds the repressor.",
+     "rubric": [
+      {
+       "text": "A: allolactose (inducer)",
+       "pts": 1
+      },
+      {
+       "text": "B: repressor (LacI)",
+       "pts": 1
+      },
+      {
+       "text": "C: RNA polymerase",
+       "pts": 1
+      },
+      {
+       "text": "D: promoter",
+       "pts": 1
+      },
+      {
+       "text": "E: operator",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "A: allolactose; B: lac repressor; C: RNA polymerase; D: promoter; E: operator."
+    },
+    {
+     "id": "fr3",
+     "num": "FR3",
+     "type": "free",
+     "points": 4,
+     "topic": "a",
+     "answerSource": "key",
+     "prompt": "You are working in a lab where you have isolated multiple mutant strains of GoBluera. These strains are unable to produce a key protein called BOOMSUstatin. Describe the experiment you would perform to determine how many different genes are responsible for the phenotype described.",
+     "explanation": "Recessive mutations in different genes complement each other because each parent supplies a working copy of the gene the other lacks.",
+     "rubric": [
+      {
+       "text": "Cross each mutant strain with every other mutant strain (complementation test)",
+       "pts": 1
+      },
+      {
+       "text": "Check the F1/hybrid offspring of each pair for BOOMSUstatin production",
+       "pts": 1
+      },
+      {
+       "text": "If the offspring produce it, the mutations are in different genes",
+       "pts": 1
+      },
+      {
+       "text": "If not, the mutations are in the same gene; the number of complementation groups = number of genes",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Do a complementation test: cross every mutant with every other mutant and see whether the offspring make BOOMSUstatin. If they do, the two mutations are in different genes (they complement); if they don't, the mutations are in the same gene. Count the complementation groups to get the number of genes."
+    },
+    {
+     "id": "fr4",
+     "num": "FR4",
+     "type": "numeric",
+     "points": 1,
+     "topic": "a",
+     "answerSource": "key",
+     "prompt": "A heterozygous individual was testcrossed with a homozygous recessive individual. The following offspring were produced. How far apart are genes A and B?\nAB - 438\nab - 452\nAb - 54\naB - 56",
+     "explanation": "Recombinants (Ab + aB) = 110 of 1000 = 11% = 11 cM.",
+     "value": 11,
+     "tol": 0.2,
+     "unit": "cM"
+    },
+    {
+     "id": "fr5",
+     "num": "FR5",
+     "type": "free",
+     "points": 2,
+     "topic": "e",
+     "answerSource": "key",
+     "prompt": "In bacteria, translation can begin before transcription is completed. What is this process called? How is it possible?",
+     "explanation": "The key calls it cotranslation; the key idea is that there's no nuclear envelope separating the two processes.",
+     "rubric": [
+      {
+       "text": "Coupled transcription-translation (cotranscriptional translation)",
+       "pts": 1
+      },
+      {
+       "text": "No nucleus: transcription and translation happen in the same compartment (cytoplasm)",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Coupled transcription and translation (cotranscriptional translation). It is possible because bacteria have no nucleus, so ribosomes can load onto the 5' end of an mRNA while it is still being made."
+    },
+    {
+     "id": "fr6",
+     "num": "FR6",
+     "type": "free",
+     "points": 3,
+     "topic": "e",
+     "answerSource": "key",
+     "prompt": "A researcher treats a eukaryotic cell culture with a drug that donates acetyl groups to lysine residues on histone tails. After treatment, she observes increased binding of transcription factors and elevated mRNA levels for several genes previously silent. What is the best explanation for this?",
+     "explanation": "Histone acetylation is an epigenetic mark of active chromatin.",
+     "rubric": [
+      {
+       "text": "Acetylation neutralizes the positive charge on histone lysines",
+       "pts": 1
+      },
+      {
+       "text": "Weakening histone-DNA binding, so chromatin decondenses (euchromatin)",
+       "pts": 1
+      },
+      {
+       "text": "Making promoters accessible to transcription factors and RNA polymerase, increasing transcription",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Acetylation neutralizes the positive charge of lysines, so the histone tails bind the negatively charged DNA less tightly. Chromatin opens up (euchromatin), exposing promoters to transcription factors and RNA polymerase, so the silent genes are transcribed."
+    },
+    {
+     "id": "fr7a",
+     "num": "FR7A",
+     "type": "short",
+     "points": 1,
+     "topic": "e",
+     "answerSource": "key",
+     "context": "A scientist is studying a gene sequence of a eukaryotic cell that produces a small protein.",
+     "prompt": "A ribosome reads the sequence 5'–AUG-GCG-UAA–3'. What is the resulting polypeptide?",
+     "explanation": "AUG = Met, GCG = Ala, UAA = stop.",
+     "accept": [
+      "Met-Ala",
+      "Met–Ala",
+      "methionine-alanine",
+      "MA",
+      "fMet-Ala"
+     ]
+    },
+    {
+     "id": "fr7b",
+     "num": "FR7B",
+     "type": "free",
+     "points": 2,
+     "topic": "d",
+     "answerSource": "key",
+     "context": "A scientist is studying a gene sequence of a eukaryotic cell that produces a small protein.",
+     "prompt": "If the second G in the -GCG- codon was changed to C, what kind of mutation would this be? What would be the effect of this mutation on the polypeptide?",
+     "explanation": "The genetic code is degenerate at the third codon position.",
+     "rubric": [
+      {
+       "text": "Substitution / point mutation (silent)",
+       "pts": 1
+      },
+      {
+       "text": "No effect: GCC still codes for alanine",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "A point (substitution) mutation that is silent: GCC still codes for alanine, so the polypeptide is unchanged (Met-Ala)."
+    },
+    {
+     "id": "fr7c",
+     "num": "FR7C",
+     "type": "free",
+     "points": 1,
+     "topic": "e",
+     "answerSource": "key",
+     "context": "A scientist is studying a gene sequence of a eukaryotic cell that produces a small protein.",
+     "prompt": "The scientist notices that the mutated cell that produced the sequence in Part B is producing much longer mRNA sequences after the mutation occurred. Why could this happen?",
+     "explanation": "Silent mutations can still affect RNA processing.",
+     "rubric": [
+      {
+       "text": "The mutation disrupted a splicing signal (e.g. an exonic splicing enhancer), so splicing goes wrong and intron sequence is retained",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Even a silent change can disrupt a splicing signal such as an exonic splicing enhancer, so exons and introns are joined incorrectly and intron sequence is kept in the mRNA, making it longer."
+    },
+    {
+     "id": "fr8a",
+     "num": "FR8A",
+     "type": "free",
+     "points": 12,
+     "topic": "a",
+     "answerSource": "key",
+     "context": "A family carries a rare genetic disease. The first generation consists of an affected female and an unaffected male. They have three kids: two sons and one daughter. Of these three kids, the daughter and one of the sons are affected. The affected daughter from the second generation goes on to marry an unaffected individual and have one unaffected son. The affected son from the second generation marries an unaffected spouse and they have three kids: two daughters and one son. Both of the daughters are affected and the son is unaffected.",
+     "prompt": "Construct a pedigree for this family. Label all individuals with their likely genotypes. Use correct male/female, affected/unaffected, carrier/not carrier notation with a key. Denote the dominant allele as A and recessive as a.",
+     "explanation": "The key gives 1 point per correctly drawn and labeled individual (0.5 symbol, 0.5 genotype) for 12 points, but the family has 11 people, so the 12th point here is for correct structure and a key. Affected father to all daughters, never sons, is what makes this X-linked dominant.",
+     "rubric": [
+      {
+       "text": "I: unaffected father, square, XᵃY",
+       "pts": 1
+      },
+      {
+       "text": "I: affected mother, shaded circle, XᴬXᵃ",
+       "pts": 1
+      },
+      {
+       "text": "II: affected son, shaded square, XᴬY",
+       "pts": 1
+      },
+      {
+       "text": "II: his unaffected wife, circle, XᵃXᵃ",
+       "pts": 1
+      },
+      {
+       "text": "II: unaffected son, square, XᵃY",
+       "pts": 1
+      },
+      {
+       "text": "II: affected daughter, shaded circle, XᴬXᵃ",
+       "pts": 1
+      },
+      {
+       "text": "II: her unaffected husband, square, XᵃY",
+       "pts": 1
+      },
+      {
+       "text": "III (affected son's family): unaffected son, XᵃY",
+       "pts": 1
+      },
+      {
+       "text": "III: affected daughter 1, shaded circle, XᴬXᵃ",
+       "pts": 1
+      },
+      {
+       "text": "III: affected daughter 2, shaded circle, XᴬXᵃ",
+       "pts": 1
+      },
+      {
+       "text": "III (affected daughter's family): unaffected son, XᵃY",
+       "pts": 1
+      },
+      {
+       "text": "Correct marriages/sibship lines and a key (0.5 per individual for symbol, 0.5 for genotype)",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Generation I: XᵃY male × XᴬXᵃ affected female. Generation II: affected son XᴬY (married to XᵃXᵃ), unaffected son XᵃY, affected daughter XᴬXᵃ (married to XᵃY). Generation III: from the affected son, two affected daughters XᴬXᵃ and an unaffected son XᵃY; from the affected daughter, one unaffected son XᵃY."
+    },
+    {
+     "id": "fr8b",
+     "num": "FR8B",
+     "type": "short",
+     "points": 1,
+     "topic": "a",
+     "answerSource": "key",
+     "context": "A family carries a rare genetic disease. The first generation consists of an affected female and an unaffected male. They have three kids: two sons and one daughter. Of these three kids, the daughter and one of the sons are affected. The affected daughter from the second generation goes on to marry an unaffected individual and have one unaffected son. The affected son from the second generation marries an unaffected spouse and they have three kids: two daughters and one son. Both of the daughters are affected and the son is unaffected.",
+     "prompt": "What pattern of inheritance is shown in the pedigree?",
+     "explanation": "The affected father passes the trait to all daughters and no sons, the hallmark of X-linked dominant inheritance.",
+     "accept": [
+      "X-linked dominant",
+      "X linked dominant",
+      "sex-linked dominant",
+      "XLD"
+     ]
+    },
+    {
+     "id": "fr8c",
+     "num": "FR8C",
+     "type": "free",
+     "points": 1,
+     "topic": "a",
+     "answerSource": "key",
+     "context": "A family carries a rare genetic disease. The first generation consists of an affected female and an unaffected male. They have three kids: two sons and one daughter. Of these three kids, the daughter and one of the sons are affected. The affected daughter from the second generation goes on to marry an unaffected individual and have one unaffected son. The affected son from the second generation marries an unaffected spouse and they have three kids: two daughters and one son. Both of the daughters are affected and the son is unaffected.",
+     "prompt": "Explain the key feature of the pedigree that leads to the determination of the inheritance pattern.",
+     "explanation": "This father-to-all-daughters pattern points to X-linked dominant.",
+     "rubric": [
+      {
+       "text": "All daughters of the affected father are affected (and his son is not)",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "All daughters of the affected father inherited the disease, while his son did not: a father gives his X to every daughter and to no son."
+    },
+    {
+     "id": "fr8d",
+     "num": "FR8D",
+     "type": "short",
+     "points": 1,
+     "topic": "a",
+     "answerSource": "key",
+     "context": "A family carries a rare genetic disease. The first generation consists of an affected female and an unaffected male. They have three kids: two sons and one daughter. Of these three kids, the daughter and one of the sons are affected. The affected daughter from the second generation goes on to marry an unaffected individual and have one unaffected son. The affected son from the second generation marries an unaffected spouse and they have three kids: two daughters and one son. Both of the daughters are affected and the son is unaffected.",
+     "prompt": "If one of the affected daughters in the third generation married an affected man, what is the probability of having an unaffected son?",
+     "explanation": "She is XᴬXᵃ and he is XᴬY. A son gets Y from his father and Xᵃ from his mother half the time: 1/2 (son) × 1/2 (Xᵃ) = 1/4.",
+     "accept": [
+      "1/4",
+      "0.25",
+      "25%"
+     ]
+    },
+    {
+     "id": "fr9",
+     "num": "FR9",
+     "type": "free",
+     "points": 4,
+     "topic": "b",
+     "answerSource": "key",
+     "prompt": "In the karyotype pictured, identify the chromosomal abnormality (circle it). Additionally, write the name of this type of chromosomal abnormality, explain how this abnormality occurs, and draw a diagram of the cycle of meiosis that would produce a haploid cell with this abnormality (simple drawing, use 1 pair of chromosomes in the starting cell).",
+     "figures": [
+      {
+       "page": 17,
+       "imgs": [
+        "p17i1"
+       ]
+      }
+     ],
+     "explanation": "An extra copy of the small chromosome 21 is visible in the karyotype.",
+     "rubric": [
+      {
+       "text": "Identifies chromosome 21 (three copies)",
+       "pts": 1
+      },
+      {
+       "text": "Trisomy 21 / aneuploidy (nondisjunction)",
+       "pts": 1
+      },
+      {
+       "text": "Explains nondisjunction: homologs or sister chromatids fail to separate during meiosis, giving gametes with the wrong number",
+       "pts": 1
+      },
+      {
+       "text": "Diagram: one cell with a duplicated pair divides into two, then four cells, ending with 2, 1, 1, 0 copies (meiosis II nondisjunction) or similar",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "There are three copies of chromosome 21: trisomy 21 (Down syndrome), a type of aneuploidy. It happens through nondisjunction, when homologous chromosomes (meiosis I) or sister chromatids (meiosis II) fail to separate, so a gamete gets two copies of 21 and fertilization adds a third. Diagram: a duplicated pair separates normally in meiosis I; in one cell the sister chromatids fail to separate in meiosis II, giving gametes with 2, 0, 1 and 1 copies."
+    },
+    {
+     "id": "fr10",
+     "num": "FR10",
+     "type": "numeric",
+     "points": 1,
+     "topic": "a",
+     "answerSource": "key",
+     "prompt": "Umichigana is a type of flower. A testcross (AaBb x AaBb) is done to look at gene linkage. Umichigana plants can be yellow (AA/Aa) or blue (aa) and tall (BB/Bb) or short (bb). The testcross results in 500 offspring. Of the offspring, 200 are Yellow/Tall, 40 Blue/Tall, 140 Yellow/Short, 120 Blue/Short. Calculate the distance between the height and flower color genes in cM.",
+     "explanation": "The key treats this as a testcross with Yellow/Tall and Blue/Short as parental classes: recombinants = 140 + 40 = 180, 180/500 = 36% = 36 cM. (The cross is written as AaBb × AaBb, which isn't really a testcross; follow the testcross reading.)",
+     "value": 36,
+     "tol": 0.5,
+     "unit": "cM"
+    }
+   ]
+  },
+  {
+   "title": "Tiebreakers",
+   "context": "Tiebreakers were not included in the 126-point score; each is worth 2 points here.",
+   "questions": [
+    {
+     "id": "tb1",
+     "num": "TB1",
+     "type": "free",
+     "points": 2,
+     "topic": "e",
+     "answerSource": "key",
+     "prompt": "Describe the role of 28S rRNA in the ribosome and explain why it is considered a ribozyme.",
+     "explanation": "The peptidyl transferase site is made of rRNA.",
+     "rubric": [
+      {
+       "text": "Part of the large subunit; catalyzes peptide bond formation (peptidyl transferase)",
+       "pts": 1
+      },
+      {
+       "text": "Ribozyme because the RNA itself, not a protein, does the catalysis",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "28S rRNA is in the large (60S) subunit and forms the peptidyl transferase center that catalyzes peptide bond formation. It is a ribozyme because the RNA itself, not a ribosomal protein, carries out the catalysis."
+    },
+    {
+     "id": "tb2",
+     "num": "TB2",
+     "type": "free",
+     "points": 2,
+     "topic": "e",
+     "answerSource": "key",
+     "prompt": "At which nucleotide positions does the prokaryotic RNAP's (sigma) subunit bind in order to begin transcription?",
+     "explanation": "Sigma recognizes the −10 (TATAAT) and −35 (TTGACA) boxes.",
+     "rubric": [
+      {
+       "text": "−10",
+       "pts": 1
+      },
+      {
+       "text": "−35 (relative to the transcription start site)",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "The −10 and −35 positions upstream of the transcription start site."
+    },
+    {
+     "id": "tb3",
+     "num": "TB3",
+     "type": "free",
+     "points": 2,
+     "topic": "f",
+     "answerSource": "key",
+     "prompt": "Explain why Sanger sequencing can identify single-base mutations more accurately than next-generation Illumina sequencing, despite NGS being higher-throughput.",
+     "explanation": "Sanger is the gold standard for confirming point mutations.",
+     "rubric": [
+      {
+       "text": "Sanger gives long, highly accurate reads with clear base calls",
+       "pts": 1
+      },
+      {
+       "text": "NGS has higher error rates in individual short reads",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Sanger produces long reads with very accurate, clear base calls for each position, whereas each short Illumina read has a higher error rate, so a single-base change in one read is less certain."
+    },
+    {
+     "id": "tb4",
+     "num": "TB4",
+     "type": "free",
+     "points": 2,
+     "topic": "f",
+     "answerSource": "key",
+     "prompt": "Describe how Gibson Assembly can join multiple DNA fragments in a defined order without using restriction enzymes.",
+     "explanation": "The order comes from which overlaps match. (The key gives this one 3 points; it is scored as 2 here like the test says.)",
+     "rubric": [
+      {
+       "text": "Fragments have overlapping ends; a 5' exonuclease chews back to create complementary single-stranded overhangs that anneal in the designed order",
+       "pts": 1
+      },
+      {
+       "text": "DNA polymerase fills gaps and DNA ligase seals the nicks, giving seamless assembly",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Each fragment is designed with ends overlapping its neighbor. A 5' exonuclease exposes complementary single-stranded overhangs that anneal only to the correct neighbor, DNA polymerase fills the gaps, and ligase seals the nicks, joining the fragments seamlessly in order."
+    },
+    {
+     "id": "tb5",
+     "num": "TB5",
+     "type": "free",
+     "points": 2,
+     "topic": "e",
+     "answerSource": "key",
+     "prompt": "In eukaryotic pre-mRNA splicing, explain the role of the branch point adenosine.",
+     "explanation": "The lariat is later released when the exons are joined.",
+     "rubric": [
+      {
+       "text": "Its 2'-OH attacks the 5' splice site (first transesterification)",
+       "pts": 1
+      },
+      {
+       "text": "Forming the lariat intermediate (2'-5' phosphodiester bond to the intron's 5' end)",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "The 2'-OH of the branch point A attacks the 5' splice site in the first transesterification, joining the intron's 5' end to the A through a 2'-5' bond and forming the lariat intermediate."
+    },
+    {
+     "id": "tb6",
+     "num": "TB6",
+     "type": "free",
+     "points": 2,
+     "topic": "e",
+     "answerSource": "key",
+     "prompt": "Describe how cis-regulatory mutations in a bacterial promoter can alter the strength of transcription.",
+     "explanation": "Cis elements act only on the DNA they are part of. (The key lists this one as 1 point.)",
+     "rubric": [
+      {
+       "text": "Changing the promoter DNA sequence changes how well RNA polymerase (sigma) and regulatory proteins bind",
+       "pts": 1
+      },
+      {
+       "text": "Moving toward the consensus increases transcription; away decreases it",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Changes in the promoter's own DNA sequence alter how tightly RNA polymerase (sigma) and regulators bind: mutations toward the −10/−35 consensus (up mutations) increase transcription, while mutations away from it decrease it."
+    },
+    {
+     "id": "tb7",
+     "num": "TB7",
+     "type": "free",
+     "points": 2,
+     "topic": "a",
+     "answerSource": "key",
+     "prompt": "A sex-linked dominant trait has variable expression in females. Explain why X-inactivation could contribute to this variability.",
+     "explanation": "Skewed X-inactivation can make the trait milder or more severe.",
+     "rubric": [
+      {
+       "text": "One X is randomly inactivated in each female somatic cell early in development",
+       "pts": 1
+      },
+      {
+       "text": "So females are mosaics, and the proportion of cells expressing the mutant X varies between individuals",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "In females one X is randomly inactivated in each cell early in development, making them mosaics. Different females end up with different fractions of cells expressing the mutant X, so the severity varies."
+    },
+    {
+     "id": "tb8",
+     "num": "TB8",
+     "type": "free",
+     "points": 2,
+     "topic": "c",
+     "answerSource": "key",
+     "prompt": "Given a gene duplication event, explain how one paralog might accumulate mutations without affecting organism fitness.",
+     "explanation": "Redundancy relaxes selection on one copy.",
+     "rubric": [
+      {
+       "text": "The other copy keeps doing the original function (redundancy)",
+       "pts": 1
+      },
+      {
+       "text": "So mutations in the spare copy are not selected against (may become a pseudogene or gain a new function)",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "After duplication the two copies are redundant. Since one copy keeps the original essential function, mutations in the other aren't harmful and aren't removed by selection; it may decay into a pseudogene or occasionally gain a new function."
+    },
+    {
+     "id": "tb9",
+     "num": "TB9",
+     "type": "free",
+     "points": 2,
+     "topic": "c",
+     "answerSource": "key",
+     "prompt": "Explain how a phylogenetic tree constructed from horizontally transferred plasmids might conflict with one built from chromosomal genes.",
+     "explanation": "Horizontal gene transfer makes gene trees disagree with species trees.",
+     "rubric": [
+      {
+       "text": "Chromosomal genes track vertical descent (the species tree)",
+       "pts": 1
+      },
+      {
+       "text": "Plasmids move between unrelated bacteria by HGT (conjugation, transformation, transduction), so their tree reflects transfer history, not species relationships",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Chromosomal genes are passed vertically and mostly follow the species' true history, but plasmids can jump between unrelated bacteria by conjugation, transformation or transduction, so a plasmid tree groups bacteria by shared transfers rather than by ancestry."
+    },
+    {
+     "id": "tb10",
+     "num": "TB10",
+     "type": "free",
+     "points": 2,
+     "topic": "d",
+     "answerSource": "key",
+     "prompt": "How long (in ft or yards) is the DNA from one cell if you measured it as a continuous strand?",
+     "explanation": "A diploid human cell has about 6.4 billion bp × 0.34 nm per bp ≈ 2 m of DNA.",
+     "rubric": [
+      {
+       "text": "About 6 ft (2 yd, ~2 m)",
+       "pts": 2
+      }
+     ],
+     "modelAnswer": "About 6 feet (2 yards, roughly 2 meters)."
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,1477 @@
+{
+ "id": "purdue26",
+ "title": "Purdue Invitational 2026",
+ "tournament": "Purdue Invitational",
+ "year": 2026,
+ "officialKey": true,
+ "notes": "Answers are from the official key; images are on the separate image sheet. Section 1 #11 asked students to define each orbit type (no list of definitions was printed), and Section 4 #4's answer choices are printed garbled (\"With due to aerosols\"); the intended answer is that the aerosols are removed within a couple of years.",
+ "division": "C",
+ "timeLimit": 50,
+ "skipped": [],
+ "sections": [
+  {
+   "title": "Section 1: Remote Sensing Instrumentation and Physics",
+   "questions": [
+    {
+     "id": "s1q1a",
+     "num": "1a",
+     "type": "mc",
+     "prompt": "A sensor that produces its own electromagnetic waves and then analyzes the echo is referred to as a(n) ______ sensor.",
+     "points": 1,
+     "topic": "a",
+     "answerSource": "key",
+     "explanation": "Producing its own energy and measuring the echo (like radar or lidar) is the definition of an active sensor.",
+     "context": "Active or passive sensors?",
+     "choices": [
+      "Active",
+      "Passive"
+     ],
+     "answer": 0
+    },
+    {
+     "id": "s1q1b",
+     "num": "1b",
+     "type": "mc",
+     "prompt": "If a sensor detects naturally reflected or emitted radiation, it is known as a(n) ______ sensor.",
+     "points": 1,
+     "topic": "a",
+     "answerSource": "key",
+     "explanation": "Passive sensors record radiation from natural sources: reflected sunlight or thermal emission.",
+     "context": "Active or passive sensors?",
+     "choices": [
+      "Active",
+      "Passive"
+     ],
+     "answer": 1
+    },
+    {
+     "id": "s1q1c",
+     "num": "1c",
+     "type": "mc",
+     "prompt": "Such sensors do not require sunlight to function.",
+     "points": 1,
+     "topic": "a",
+     "answerSource": "key",
+     "explanation": "Active sensors provide their own illumination, so they work day or night (and radar works through clouds).",
+     "context": "Active or passive sensors?",
+     "choices": [
+      "Active",
+      "Passive"
+     ],
+     "answer": 0
+    },
+    {
+     "id": "s1q1d",
+     "num": "1d",
+     "type": "mc",
+     "prompt": "Such sensors depend mainly on solar illumination.",
+     "points": 1,
+     "topic": "a",
+     "answerSource": "key",
+     "explanation": "Passive optical sensors measure reflected sunlight, so they depend on the Sun (thermal passive sensors are the exception).",
+     "context": "Active or passive sensors?",
+     "choices": [
+      "Active",
+      "Passive"
+     ],
+     "answer": 1
+    },
+    {
+     "id": "s1q2a",
+     "num": "2a",
+     "type": "mc",
+     "prompt": "Gravitational field variations caused by mass redistribution on Earth",
+     "points": 1,
+     "topic": "a",
+     "answerSource": "key",
+     "explanation": "Space-based gravimetry (GRACE, GRACE-FO) maps changes in Earth's gravity field from mass movements.",
+     "context": "Instrument identification: pair each use with its instrument (Optical Imager, Infrared Radiometer, LIDAR, Space-based Gravimeter).",
+     "choices": [
+      "Optical Imager",
+      "Infrared Radiometer",
+      "LIDAR",
+      "Space-based Gravimeter"
+     ],
+     "answer": 3
+    },
+    {
+     "id": "s1q2b",
+     "num": "2b",
+     "type": "mc",
+     "prompt": "Measures surface height using laser pulse times",
+     "points": 1,
+     "topic": "a",
+     "answerSource": "key",
+     "explanation": "Lidar times laser pulses to measure range and hence surface height (e.g. ICESat-2).",
+     "context": "Instrument identification: pair each use with its instrument (Optical Imager, Infrared Radiometer, LIDAR, Space-based Gravimeter).",
+     "choices": [
+      "Optical Imager",
+      "Infrared Radiometer",
+      "LIDAR",
+      "Space-based Gravimeter"
+     ],
+     "answer": 2
+    },
+    {
+     "id": "s1q2c",
+     "num": "2c",
+     "type": "mc",
+     "prompt": "Emitted thermal radiation from Earth's surface and atmosphere",
+     "points": 1,
+     "topic": "a",
+     "answerSource": "key",
+     "explanation": "An infrared radiometer measures emitted thermal radiation.",
+     "context": "Instrument identification: pair each use with its instrument (Optical Imager, Infrared Radiometer, LIDAR, Space-based Gravimeter).",
+     "choices": [
+      "Optical Imager",
+      "Infrared Radiometer",
+      "LIDAR",
+      "Space-based Gravimeter"
+     ],
+     "answer": 1
+    },
+    {
+     "id": "s1q2d",
+     "num": "2d",
+     "type": "mc",
+     "prompt": "Creates images based on reflected visible and near-infrared radiation",
+     "points": 1,
+     "topic": "a",
+     "answerSource": "key",
+     "explanation": "An optical imager records reflected visible and NIR light.",
+     "context": "Instrument identification: pair each use with its instrument (Optical Imager, Infrared Radiometer, LIDAR, Space-based Gravimeter).",
+     "choices": [
+      "Optical Imager",
+      "Infrared Radiometer",
+      "LIDAR",
+      "Space-based Gravimeter"
+     ],
+     "answer": 0
+    },
+    {
+     "id": "s1q3a",
+     "num": "3a",
+     "type": "short",
+     "prompt": "Radar systems: ______ This type of radar is employed to measure sea surface height.",
+     "points": 1,
+     "topic": "a",
+     "answerSource": "key",
+     "explanation": "A radar altimeter (e.g. on Jason-3) times nadir radar pulses to measure sea surface height.",
+     "accept": [
+      "radar altimeter",
+      "altimeter",
+      "altimetry",
+      "radar altimetry"
+     ]
+    },
+    {
+     "id": "s1q3b",
+     "num": "3b",
+     "type": "short",
+     "prompt": "Radar systems: ______ radar is utilized in measuring the intensity of rainfall as well as the structure of clouds.",
+     "points": 1,
+     "topic": "a",
+     "answerSource": "key",
+     "explanation": "Precipitation radar (e.g. GPM's DPR) measures rain intensity and storm structure; cloud radars (CloudSat) profile clouds.",
+     "accept": [
+      "precipitation radar",
+      "precipitation",
+      "weather radar",
+      "cloud radar",
+      "dual-frequency precipitation radar"
+     ]
+    },
+    {
+     "id": "s1q3c",
+     "num": "3c",
+     "type": "short",
+     "prompt": "Radar systems: ______ radar uses frequency shifts to measure the motion of things such as wind.",
+     "points": 1,
+     "topic": "a",
+     "answerSource": "key",
+     "explanation": "Doppler radar measures the frequency shift of echoes from moving targets to get their velocity.",
+     "accept": [
+      "Doppler",
+      "Doppler radar"
+     ]
+    },
+    {
+     "id": "s1q4",
+     "num": "4",
+     "type": "free",
+     "prompt": "Discuss how a Doppler radar system can determine wind speed or storm motion.",
+     "points": 2,
+     "topic": "a",
+     "answerSource": "key",
+     "explanation": "Frequency shift ∝ radial velocity is the core of Doppler radar.",
+     "rubric": [
+      {
+       "text": "Physical principle: the Doppler shift, a change in frequency of the returned wave caused by the target's motion (e.g. raindrops)",
+       "pts": 1
+      },
+      {
+       "text": "Clear explanation: the size of the frequency shift is proportional to the target's velocity toward/away from the radar, giving wind speed or storm motion",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "The radar sends out pulses at a known frequency. Echoes from targets moving toward the radar (raindrops, debris carried by the wind) come back at a higher frequency, and from targets moving away at a lower frequency. The size of this Doppler shift is proportional to the radial velocity, so the radar can map wind speed and storm motion (e.g. rotation in a thunderstorm)."
+    },
+    {
+     "id": "s1q5a",
+     "num": "5a",
+     "type": "short",
+     "prompt": "The bending of light passing through a boundary from air to water is referred to as ______.",
+     "points": 1,
+     "topic": "a",
+     "answerSource": "key",
+     "explanation": "Refraction is the bending of light as it changes speed crossing a boundary between media.",
+     "accept": [
+      "refraction"
+     ]
+    },
+    {
+     "id": "s1q5b",
+     "num": "5b",
+     "type": "short",
+     "prompt": "The reduction of signal strength by absorption or scattering is known as ______.",
+     "points": 1,
+     "topic": "a",
+     "answerSource": "key",
+     "explanation": "Attenuation (extinction) is the combined loss of signal from absorption and scattering.",
+     "accept": [
+      "attenuation",
+      "extinction"
+     ]
+    },
+    {
+     "id": "s1q5c",
+     "num": "5c",
+     "type": "short",
+     "prompt": "The bending of light by molecules or particles is known as ______.",
+     "points": 1,
+     "topic": "a",
+     "answerSource": "key",
+     "explanation": "Scattering redirects radiation off molecules and particles (Rayleigh, Mie, non-selective). (The test said 'bending'; the key's answer is scattering.)",
+     "accept": [
+      "scattering"
+     ]
+    },
+    {
+     "id": "s1q6",
+     "num": "6",
+     "type": "free",
+     "prompt": "Why is the effect of Rayleigh scattering greater at shorter wavelengths than at longer wavelengths, and what is the visible result in Earth's atmosphere?",
+     "points": 2,
+     "topic": "a",
+     "answerSource": "key",
+     "explanation": "The strong λ⁻⁴ dependence of Rayleigh scattering explains the blue sky.",
+     "rubric": [
+      {
+       "text": "Rayleigh scattering intensity is proportional to 1/λ⁴, so shorter wavelengths are scattered much more strongly",
+       "pts": 1
+      },
+      {
+       "text": "Visible result: the sky looks blue (and sunsets look red/orange)",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Rayleigh scattering by molecules much smaller than the wavelength goes as 1/λ⁴, so blue light (~450 nm) is scattered several times more than red (~700 nm). The scattered blue light fills the sky, making it blue; at sunset the long path removes the blue, leaving red and orange."
+    },
+    {
+     "id": "s1q7",
+     "num": "7",
+     "type": "free",
+     "prompt": "Describe the reason why the albedo of fresh snow is much higher than that of open oceans.",
+     "points": 2,
+     "topic": "e",
+     "answerSource": "key",
+     "explanation": "Albedo depends on how much light a surface reflects vs. absorbs; snow is the brightest natural surface and the ocean one of the darkest.",
+     "rubric": [
+      {
+       "text": "Snow reflects most incoming sunlight while the ocean absorbs most of it",
+       "pts": 1
+      },
+      {
+       "text": "Reason: snow's bright surface of many ice-grain facets scatters light back out; dark, deep water absorbs light that enters it",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Fresh snow is made of countless small ice grains whose surfaces scatter light in all directions, so most sunlight (80-90%) is reflected. Open ocean is dark: light that enters the water is absorbed, so only about 6% is reflected."
+    },
+    {
+     "id": "s1q8a",
+     "num": "8a",
+     "type": "short",
+     "prompt": "A ______ spectrum is produced by hot, dense objects that send out light of all wavelengths.",
+     "points": 1,
+     "topic": "a",
+     "answerSource": "key",
+     "explanation": "Hot, dense objects emit a continuous (blackbody-like) spectrum across all wavelengths.",
+     "accept": [
+      "continuous",
+      "continuum",
+      "blackbody"
+     ]
+    },
+    {
+     "id": "s1q8b",
+     "num": "8b",
+     "type": "short",
+     "prompt": "An ______ spectrum occurs when atoms give out light at certain wavelengths after becoming excited.",
+     "points": 1,
+     "topic": "a",
+     "answerSource": "key",
+     "explanation": "Excited atoms emit at specific wavelengths, producing bright emission lines.",
+     "accept": [
+      "emission",
+      "emission line",
+      "bright line"
+     ]
+    },
+    {
+     "id": "s1q8c",
+     "num": "8c",
+     "type": "short",
+     "prompt": "A ______ spectrum is created when gases absorb particular wavelengths from a continuous source of radiation.",
+     "points": 1,
+     "topic": "a",
+     "answerSource": "key",
+     "explanation": "A cooler gas in front of a continuous source absorbs specific wavelengths, leaving dark absorption lines.",
+     "accept": [
+      "absorption",
+      "absorption line",
+      "dark line"
+     ]
+    },
+    {
+     "id": "s1q9",
+     "num": "9",
+     "type": "free",
+     "prompt": "Discuss the application of absorption spectroscopy in determining the presence of gases in the Earth's atmosphere using satellite observations.",
+     "points": 2,
+     "topic": "a",
+     "answerSource": "key",
+     "explanation": "Absorption at characteristic wavelengths lets satellites identify and quantify trace gases.",
+     "rubric": [
+      {
+       "text": "Gases absorb radiation at specific wavelengths as sunlight (or emitted IR) passes through the atmosphere",
+       "pts": 1
+      },
+      {
+       "text": "Each gas has a unique absorption pattern (spectral fingerprint), so the dips identify the gas and their depth gives its concentration",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Satellite spectrometers measure sunlight that has passed through the atmosphere (or thermal IR emitted upward). Each gas absorbs at its own set of wavelengths, a spectral fingerprint, so the positions of the dips identify which gases are present and their depths give the amount (e.g. OCO-2 for CO₂, TROPOMI for CH₄ and NO₂, OMI for ozone)."
+    },
+    {
+     "id": "s1q10a",
+     "num": "10a",
+     "type": "short",
+     "prompt": "The higher the temperature, the shorter the wavelengths at which the spectrum is emitted, because of ______ Law.",
+     "points": 1,
+     "topic": "a",
+     "answerSource": "key",
+     "explanation": "Wien's displacement law: λmax = b/T, so hotter objects peak at shorter wavelengths.",
+     "accept": [
+      "Wien's",
+      "Wien",
+      "Wien's displacement",
+      "Wiens"
+     ]
+    },
+    {
+     "id": "s1q10b",
+     "num": "10b",
+     "type": "short",
+     "prompt": "The ______ Law states that the total energy radiated from an object is proportional to the fourth power of its temperature.",
+     "points": 1,
+     "topic": "a",
+     "answerSource": "key",
+     "explanation": "Stefan-Boltzmann law: M = σT⁴.",
+     "accept": [
+      "Stefan-Boltzmann",
+      "Stefan Boltzmann",
+      "Stefan–Boltzmann",
+      "Stefan's"
+     ]
+    },
+    {
+     "id": "s1q11a",
+     "num": "11a",
+     "type": "free",
+     "prompt": "Low Earth Orbit (LEO):",
+     "points": 1,
+     "topic": "b",
+     "answerSource": "key",
+     "explanation": "LEO is the lowest orbit class, used by most Earth-observing satellites.",
+     "context": "Orbital properties: give the definition of each type of orbit.",
+     "rubric": [
+      {
+       "text": "Low-altitude orbit (~200-2,000 km) with short orbital periods (~90-120 min) and high spatial resolution",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "A low-altitude orbit (about 200-2,000 km) with short orbital periods (roughly 90-120 minutes), giving high spatial resolution but a small footprint."
+    },
+    {
+     "id": "s1q11b",
+     "num": "11b",
+     "type": "free",
+     "prompt": "Geostationary orbit:",
+     "points": 1,
+     "topic": "b",
+     "answerSource": "key",
+     "explanation": "Geostationary satellites (e.g. GOES) continuously watch the same hemisphere.",
+     "context": "Orbital properties: give the definition of each type of orbit.",
+     "rubric": [
+      {
+       "text": "Orbit ~35,786 km above the equator with a 24-hour period, so the satellite stays fixed over one point on the equator",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "A circular orbit about 35,786 km above the equator with a period equal to Earth's rotation, so the satellite stays fixed above one point on the equator."
+    },
+    {
+     "id": "s1q11c",
+     "num": "11c",
+     "type": "free",
+     "prompt": "Sun-synchronous orbit:",
+     "points": 1,
+     "topic": "b",
+     "answerSource": "key",
+     "explanation": "Sun-synchronous orbits (Landsat, Terra, Aqua) keep lighting conditions consistent between images.",
+     "context": "Orbital properties: give the definition of each type of orbit.",
+     "rubric": [
+      {
+       "text": "Near-polar orbit that crosses the equator (passes over each place) at the same local solar time on every pass",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "A near-polar orbit whose plane precesses about 1° per day so that it crosses the equator at the same local solar time on every pass, giving consistent illumination."
+    },
+    {
+     "id": "s1q12",
+     "num": "12",
+     "type": "free",
+     "prompt": "Describe the influence of satellite altitude on ground sample distance, given that the IFOV of the sensor is constant.",
+     "points": 2,
+     "topic": "b",
+     "answerSource": "key",
+     "explanation": "Ground footprint scales linearly with altitude for a fixed angular field of view.",
+     "rubric": [
+      {
+       "text": "Higher altitude → larger ground sample distance (coarser spatial resolution)",
+       "pts": 1
+      },
+      {
+       "text": "Because with a fixed IFOV (angle), each detector element covers a larger ground area as distance increases (GSD ≈ altitude × IFOV)",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "GSD ≈ H × IFOV (in radians). With a fixed IFOV, the higher the satellite, the larger the patch of ground each detector element sees, so GSD increases and spatial resolution gets coarser."
+    }
+   ]
+  },
+  {
+   "title": "Section 2: Interpretation of Images and Datasets",
+   "context": "Refer to the image sheet for this section.",
+   "questions": [
+    {
+     "id": "s2q1a",
+     "num": "1a",
+     "type": "short",
+     "prompt": "What feature is highlighted by the magenta and cyan boxes?",
+     "points": 1,
+     "topic": "c",
+     "answerSource": "key",
+     "explanation": "The bright, strongly backscattering layers are clouds.",
+     "context": "Image A: a CALIPSO profile: 532 nm total attenuated backscatter (km⁻¹ sr⁻¹), June 18, 2020 (nighttime), altitude 0-30 km vs. latitude/longitude (53.9°N to 5.2°N). A cyan box marks a layer at about 2-6 km; a magenta box marks a layer at about 10-17 km.",
+     "figures": [
+      {
+       "src": 2,
+       "page": 1,
+       "imgs": [
+        "p1i1"
+       ]
+      }
+     ],
+     "accept": [
+      "clouds",
+      "cloud",
+      "cloud layers"
+     ]
+    },
+    {
+     "id": "s2q1b",
+     "num": "1b",
+     "type": "short",
+     "prompt": "What type of this feature is in the cyan box?",
+     "points": 1,
+     "topic": "c",
+     "answerSource": "key",
+     "explanation": "The cyan box layer sits at about 2-6 km: mid-level clouds.",
+     "context": "Image A: a CALIPSO profile: 532 nm total attenuated backscatter (km⁻¹ sr⁻¹), June 18, 2020 (nighttime), altitude 0-30 km vs. latitude/longitude (53.9°N to 5.2°N). A cyan box marks a layer at about 2-6 km; a magenta box marks a layer at about 10-17 km.",
+     "figures": [
+      {
+       "src": 2,
+       "page": 1,
+       "imgs": [
+        "p1i1"
+       ]
+      }
+     ],
+     "accept": [
+      "mid-level clouds",
+      "middle clouds",
+      "mid-level",
+      "altostratus",
+      "altocumulus",
+      "middle-level clouds"
+     ]
+    },
+    {
+     "id": "s2q1c",
+     "num": "1c",
+     "type": "short",
+     "prompt": "What type of this feature is in the magenta box?",
+     "points": 1,
+     "topic": "c",
+     "answerSource": "key",
+     "explanation": "The magenta box layer is at about 10-17 km: high-level (cirrus-type) clouds.",
+     "context": "Image A: a CALIPSO profile: 532 nm total attenuated backscatter (km⁻¹ sr⁻¹), June 18, 2020 (nighttime), altitude 0-30 km vs. latitude/longitude (53.9°N to 5.2°N). A cyan box marks a layer at about 2-6 km; a magenta box marks a layer at about 10-17 km.",
+     "figures": [
+      {
+       "src": 2,
+       "page": 1,
+       "imgs": [
+        "p1i1"
+       ]
+      }
+     ],
+     "accept": [
+      "high-level clouds",
+      "high clouds",
+      "high-level",
+      "cirrus",
+      "cirrus clouds",
+      "cirrostratus"
+     ]
+    },
+    {
+     "id": "s2q1d",
+     "num": "1d",
+     "type": "free",
+     "prompt": "In these features, what does the red typically represent?",
+     "points": 2,
+     "topic": "c",
+     "answerSource": "key",
+     "explanation": "Backscatter increases with the number and size of scattering particles.",
+     "context": "Image A: a CALIPSO profile: 532 nm total attenuated backscatter (km⁻¹ sr⁻¹), June 18, 2020 (nighttime), altitude 0-30 km vs. latitude/longitude (53.9°N to 5.2°N). A cyan box marks a layer at about 2-6 km; a magenta box marks a layer at about 10-17 km.",
+     "figures": [
+      {
+       "src": 2,
+       "page": 1,
+       "imgs": [
+        "p1i1"
+       ]
+      }
+     ],
+     "rubric": [
+      {
+       "text": "Stronger backscatter",
+       "pts": 1
+      },
+      {
+       "text": "= areas with higher concentrations of water droplets or ice particles",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Red marks stronger backscatter, i.e. areas with higher concentrations of cloud water or ice particles."
+    },
+    {
+     "id": "s2q1e",
+     "num": "1e",
+     "type": "free",
+     "prompt": "What do the dark blue regions underneath parts of these features mean in terms of data coverage?",
+     "points": 2,
+     "topic": "c",
+     "answerSource": "key",
+     "explanation": "Lidar can't penetrate optically thick clouds, leaving 'shadows' beneath them.",
+     "context": "Image A: a CALIPSO profile: 532 nm total attenuated backscatter (km⁻¹ sr⁻¹), June 18, 2020 (nighttime), altitude 0-30 km vs. latitude/longitude (53.9°N to 5.2°N). A cyan box marks a layer at about 2-6 km; a magenta box marks a layer at about 10-17 km.",
+     "figures": [
+      {
+       "src": 2,
+       "page": 1,
+       "imgs": [
+        "p1i1"
+       ]
+      }
+     ],
+     "rubric": [
+      {
+       "text": "The lidar signal was fully attenuated by the cloud above",
+       "pts": 1
+      },
+      {
+       "text": "so no data is collected there (no information below the cloud)",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "They are areas with no data: the laser was completely attenuated by the thick cloud above, so no signal returns from below it."
+    },
+    {
+     "id": "s2q2",
+     "num": "2",
+     "type": "free",
+     "prompt": "Image B is a sea level anomaly map produced from JASON-3 data (anomalies in cm). Based on this map, which phase of the El Niño-Southern Oscillation cycle were we in during February 2016: neutral, El Niño, or La Niña? How can you tell?",
+     "points": 3,
+     "topic": "c",
+     "answerSource": "key",
+     "explanation": "During El Niño warm water shifts east, raising sea level in the eastern Pacific and lowering it in the west.",
+     "figures": [
+      {
+       "src": 2,
+       "page": 1,
+       "imgs": [
+        "p1i2"
+       ]
+      }
+     ],
+     "rubric": [
+      {
+       "text": "El Niño",
+       "pts": 1
+      },
+      {
+       "text": "Sea levels are higher than normal across the Pacific",
+       "pts": 1
+      },
+      {
+       "text": "with the highest anomalies concentrated in the central and eastern equatorial Pacific",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "El Niño. Sea levels are above normal across the tropical Pacific, with the largest positive anomalies (red/white) in the central and eastern equatorial Pacific, where warm water has piled up and expanded as the trade winds weakened."
+    },
+    {
+     "id": "s2q3a",
+     "num": "3a",
+     "type": "free",
+     "prompt": "What does an aerosol optical depth of 0.1 mean for visibility in that area at the time of data collection?",
+     "points": 1,
+     "topic": "c",
+     "answerSource": "key",
+     "explanation": "AOD below ~0.1 indicates clean air; values near 1 mean very hazy, smoky or dusty skies.",
+     "context": "Image C: aerosol optical depth from Aqua MODIS averaged over September 2010 (scale 0.0 to 1.0). A cyan box marks central South America (Amazon), a magenta box marks the Sahara/northern Africa and Arabian Peninsula, and a green box marks northern India/South Asia.",
+     "figures": [
+      {
+       "src": 2,
+       "page": 2,
+       "imgs": [
+        "p2i1"
+       ]
+      }
+     ],
+     "rubric": [
+      {
+       "text": "Very clear conditions with little or no haze (low aerosol loading)",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "An AOD of 0.1 means very little light is extinguished by aerosols: the air is very clear and no haze should be visible."
+    },
+    {
+     "id": "s2q3b",
+     "num": "3b",
+     "type": "free",
+     "prompt": "What is the likely cause of the high aerosol optical depth in the region indicated by the cyan box?",
+     "points": 2,
+     "topic": "c",
+     "answerSource": "key",
+     "explanation": "The southern Amazon fire season peaks in August-September.",
+     "context": "Image C: aerosol optical depth from Aqua MODIS averaged over September 2010 (scale 0.0 to 1.0). A cyan box marks central South America (Amazon), a magenta box marks the Sahara/northern Africa and Arabian Peninsula, and a green box marks northern India/South Asia.",
+     "figures": [
+      {
+       "src": 2,
+       "page": 2,
+       "imgs": [
+        "p2i1"
+       ]
+      }
+     ],
+     "rubric": [
+      {
+       "text": "Smoke from land clearing (deforestation) and agricultural fires in the Amazon (wildfires = partial credit)",
+       "pts": 2
+      }
+     ],
+     "modelAnswer": "Biomass burning: September is the peak of the dry-season burning in the Amazon, when forest is cleared and agricultural land burned, producing thick smoke. (The key gives partial credit for 'wildfires'.)"
+    },
+    {
+     "id": "s2q3c",
+     "num": "3c",
+     "type": "free",
+     "prompt": "What is the likely cause of the high aerosol optical depth in the region indicated by the magenta box?",
+     "points": 2,
+     "topic": "c",
+     "answerSource": "key",
+     "explanation": "The Sahara is the world's largest source of mineral dust aerosol.",
+     "context": "Image C: aerosol optical depth from Aqua MODIS averaged over September 2010 (scale 0.0 to 1.0). A cyan box marks central South America (Amazon), a magenta box marks the Sahara/northern Africa and Arabian Peninsula, and a green box marks northern India/South Asia.",
+     "figures": [
+      {
+       "src": 2,
+       "page": 2,
+       "imgs": [
+        "p2i1"
+       ]
+      }
+     ],
+     "rubric": [
+      {
+       "text": "Desert dust blown from the Sahara and Arabian Peninsula",
+       "pts": 2
+      }
+     ],
+     "modelAnswer": "Mineral dust lifted by winds from the Sahara and the Arabian Peninsula."
+    },
+    {
+     "id": "s2q3d",
+     "num": "3d",
+     "type": "free",
+     "prompt": "What is the likely cause of the high aerosol optical depth in the region indicated by the green box?",
+     "points": 2,
+     "topic": "c",
+     "answerSource": "key",
+     "explanation": "Industrial and urban pollution makes South and East Asia aerosol hotspots.",
+     "context": "Image C: aerosol optical depth from Aqua MODIS averaged over September 2010 (scale 0.0 to 1.0). A cyan box marks central South America (Amazon), a magenta box marks the Sahara/northern Africa and Arabian Peninsula, and a green box marks northern India/South Asia.",
+     "figures": [
+      {
+       "src": 2,
+       "page": 2,
+       "imgs": [
+        "p2i1"
+       ]
+      }
+     ],
+     "rubric": [
+      {
+       "text": "Air pollution from industry/manufacturing (and dense population) in South Asia",
+       "pts": 2
+      }
+     ],
+     "modelAnswer": "Air pollution from manufacturing, industry and dense population (fossil fuel combustion), concentrated over northern India/South Asia."
+    },
+    {
+     "id": "s2q4a",
+     "num": "4a",
+     "type": "free",
+     "prompt": "What do white areas on the map, like the one in the green oval, represent?",
+     "points": 2,
+     "topic": "c",
+     "answerSource": "key",
+     "explanation": "IR SST retrievals are masked wherever clouds block the view of the surface.",
+     "context": "Image D: GOES SST 1-day composite in the Gulf of California region ending November 20, 2025 (scale −2 to 31 °C). A green oval marks a white area in the northwest.",
+     "figures": [
+      {
+       "src": 2,
+       "page": 2,
+       "imgs": [
+        "p2i2"
+       ]
+      }
+     ],
+     "rubric": [
+      {
+       "text": "Cloud cover",
+       "pts": 1
+      },
+      {
+       "text": "Infrared SST can't be measured through clouds, so there is no data there",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Clouds: GOES measures SST with thermal infrared, which can't see through clouds, so cloudy pixels have no SST data and show as white."
+    },
+    {
+     "id": "s2q4b",
+     "num": "4b",
+     "type": "free",
+     "prompt": "Why do sea surface temperatures get warmer towards the south?",
+     "points": 2,
+     "topic": "e",
+     "answerSource": "key",
+     "explanation": "Insolation per unit area is greatest at low latitudes.",
+     "context": "Image D: GOES SST 1-day composite in the Gulf of California region ending November 20, 2025 (scale −2 to 31 °C). A green oval marks a white area in the northwest.",
+     "figures": [
+      {
+       "src": 2,
+       "page": 2,
+       "imgs": [
+        "p2i2"
+       ]
+      }
+     ],
+     "rubric": [
+      {
+       "text": "Moving south is moving closer to the equator",
+       "pts": 1
+      },
+      {
+       "text": "which receives more direct (higher-angle) sunlight, so more energy per area",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Going south means approaching the equator, where sunlight strikes more directly and delivers more energy per unit area, so the water is warmer."
+    },
+    {
+     "id": "s2q5a",
+     "num": "5a",
+     "type": "mc",
+     "prompt": "Based on the range of the power per area measurements, is this figure looking at incoming short-wave solar radiation or long-wave radiation emitted from Earth?",
+     "points": 1,
+     "topic": "e",
+     "answerSource": "key",
+     "explanation": "Values up to ~1000 W/m² are only possible for sunlight (the solar constant is 1361 W/m²); Earth's emitted longwave is only ~100-350 W/m².",
+     "context": "Image E: produced from CERES data aboard Suomi NPP for January 2012; the color scale runs from 16 to 1063 W/m².",
+     "figures": [
+      {
+       "src": 2,
+       "page": 2,
+       "imgs": [
+        "p2i4"
+       ]
+      }
+     ],
+     "choices": [
+      "Incoming short-wave solar radiation",
+      "Long-wave radiation emitted from Earth"
+     ],
+     "answer": 0
+    },
+    {
+     "id": "s2q5b",
+     "num": "5b",
+     "type": "free",
+     "prompt": "Why are most of the areas of high radiation flux in the southern hemisphere?",
+     "points": 2,
+     "topic": "e",
+     "answerSource": "key",
+     "explanation": "Earth's 23.5° axial tilt causes the seasons.",
+     "context": "Image E: produced from CERES data aboard Suomi NPP for January 2012; the color scale runs from 16 to 1063 W/m².",
+     "figures": [
+      {
+       "src": 2,
+       "page": 2,
+       "imgs": [
+        "p2i4"
+       ]
+      }
+     ],
+     "rubric": [
+      {
+       "text": "In January it is summer in the Southern Hemisphere",
+       "pts": 1
+      },
+      {
+       "text": "because Earth's tilt points the Southern Hemisphere toward the Sun (longer days, more direct sunlight)",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "In January the Southern Hemisphere is tilted toward the Sun: it is summer there, with more direct sunlight and longer days, while the Northern Hemisphere is in winter."
+    },
+    {
+     "id": "s2q5c",
+     "num": "5c",
+     "type": "free",
+     "prompt": "Besides latitude, what are two other factors that could contribute to the different fluxes seen at Earth's surface?",
+     "points": 2,
+     "topic": "e",
+     "answerSource": "key",
+     "explanation": "Clouds are the biggest modulator of surface solar radiation after sun angle.",
+     "context": "Image E: produced from CERES data aboard Suomi NPP for January 2012; the color scale runs from 16 to 1063 W/m².",
+     "figures": [
+      {
+       "src": 2,
+       "page": 2,
+       "imgs": [
+        "p2i4"
+       ]
+      }
+     ],
+     "rubric": [
+      {
+       "text": "Cloud cover",
+       "pts": 1
+      },
+      {
+       "text": "Aerosols (or another valid factor such as surface albedo, water vapor or elevation)",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Cloud cover and aerosols, which reflect and absorb sunlight before it reaches the surface (also water vapor, surface albedo and elevation)."
+    }
+   ]
+  },
+  {
+   "title": "Section 3: Climate Processes",
+   "questions": [
+    {
+     "id": "s3q1",
+     "num": "1",
+     "type": "mc",
+     "prompt": "Ozone concentrations in the stratosphere are generally highest in what altitude range?",
+     "points": 1,
+     "topic": "d",
+     "answerSource": "key",
+     "explanation": "About 90% of ozone is in the stratosphere, with the ozone layer concentrated between roughly 15 and 35 km.",
+     "choices": [
+      "40 to 50 km",
+      "15 to 35 km",
+      "7 to 25 km",
+      "30 to 45 km"
+     ],
+     "answer": 1
+    },
+    {
+     "id": "s3q2",
+     "num": "2",
+     "type": "free",
+     "prompt": "Why does the ozone hole over Antarctica form mostly during the Antarctic winter months?",
+     "points": 2,
+     "topic": "d",
+     "answerSource": "key",
+     "explanation": "PSCs plus returning sunlight are the key ingredients of the Antarctic ozone hole, which peaks in September-October.",
+     "rubric": [
+      {
+       "text": "Extremely cold winter temperatures (polar vortex) allow polar stratospheric clouds (PSCs) to form",
+       "pts": 1
+      },
+      {
+       "text": "Reactions on PSC surfaces convert chlorine reservoirs into active chlorine (Cl₂/ClO) that destroys ozone when sunlight returns",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "The cold, isolated polar vortex in winter lets polar stratospheric clouds form. Reactions on PSC surfaces convert inactive chlorine (HCl, ClONO₂) into reactive forms; when sunlight returns in late winter and spring, it releases Cl atoms and ClO that rapidly destroy ozone."
+    },
+    {
+     "id": "s3q3",
+     "num": "3",
+     "type": "mc",
+     "prompt": "The largest natural source of atmospheric methane is",
+     "points": 1,
+     "topic": "d",
+     "answerSource": "key",
+     "explanation": "Wetlands, where microbes decompose organic matter without oxygen, are the largest natural methane source.",
+     "choices": [
+      "Wetlands",
+      "Volcanoes",
+      "Methane hydrates from the continental shelf",
+      "Animals"
+     ],
+     "answer": 0
+    },
+    {
+     "id": "s3q4",
+     "num": "4",
+     "type": "mc",
+     "prompt": "Which environment is most likely to emit the largest amounts of nitrous oxide?",
+     "points": 1,
+     "topic": "d",
+     "answerSource": "key",
+     "explanation": "Fertilized agricultural soils are the largest N₂O source, as microbes convert excess nitrogen to N₂O.",
+     "choices": [
+      "Arctic tundra",
+      "Farm land",
+      "Tropical seas",
+      "Wetlands"
+     ],
+     "answer": 1
+    },
+    {
+     "id": "s3q5",
+     "num": "5",
+     "type": "mc",
+     "prompt": "In the Midwest, what does an El Niño-influenced winter look like compared to normal conditions?",
+     "points": 1,
+     "topic": "d",
+     "answerSource": "key",
+     "explanation": "El Niño pushes the Pacific jet and storm track south, so the northern and central US (including the Midwest/Ohio Valley) tend to be milder and drier in winter.",
+     "choices": [
+      "More storms",
+      "Colder",
+      "Wetter",
+      "Drier"
+     ],
+     "answer": 3
+    },
+    {
+     "id": "s3q6",
+     "num": "6",
+     "type": "free",
+     "prompt": "Describe the feedback loop that leads to an El Niño event.",
+     "points": 2,
+     "topic": "d",
+     "answerSource": "key",
+     "explanation": "Ocean warming and wind weakening reinforce each other during El Niño.",
+     "rubric": [
+      {
+       "text": "Weakening trade winds let warm water spread east, warming SSTs in the central/eastern Pacific",
+       "pts": 1
+      },
+      {
+       "text": "The convection center moves east with the warm water, which weakens the trade winds further (positive Bjerknes feedback)",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "The trade winds weaken, so warm water spreads east and sea surface temperatures rise in the central and eastern Pacific. The rising air (convection) follows the warm water east, which reduces the pressure difference driving the trades, weakening them further: a positive feedback (the Bjerknes feedback)."
+    },
+    {
+     "id": "s3q7",
+     "num": "7",
+     "type": "mc",
+     "prompt": "Which type of aerosol generally has a cooling effect on Earth's climate?",
+     "points": 1,
+     "topic": "d",
+     "answerSource": "key",
+     "explanation": "Sulfate aerosols scatter sunlight back to space and brighten clouds, cooling the climate; black carbon absorbs sunlight and warms.",
+     "choices": [
+      "Black carbon",
+      "Sulfate aerosols",
+      "Tropospheric ozone",
+      "Methane"
+     ],
+     "answer": 1
+    },
+    {
+     "id": "s3q8",
+     "num": "8",
+     "type": "free",
+     "prompt": "Explain how aerosols can influence climate both directly and indirectly.",
+     "points": 2,
+     "topic": "d",
+     "answerSource": "key",
+     "explanation": "Aerosol-radiation and aerosol-cloud interactions are the two main aerosol effects.",
+     "rubric": [
+      {
+       "text": "Direct: aerosols scatter/reflect (or absorb) sunlight",
+       "pts": 1
+      },
+      {
+       "text": "Indirect: aerosols act as cloud condensation nuclei, changing cloud formation, brightness and lifetime",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Directly, aerosols scatter and reflect sunlight back to space (or absorb it, like soot). Indirectly, they act as cloud condensation nuclei: more, smaller droplets make clouds brighter and longer-lived, which reflects more sunlight."
+    },
+    {
+     "id": "s3q9",
+     "num": "9",
+     "type": "mc",
+     "prompt": "Which surface change would most likely increase Earth's albedo?",
+     "points": 1,
+     "topic": "e",
+     "answerSource": "key",
+     "explanation": "Grassland is brighter (albedo ~0.2-0.25) than dark forest (~0.1-0.15), so replacing forest with grassland raises albedo. Melting sea ice lowers it a lot. (Desertification can also raise albedo; the key chose forest to grassland.)",
+     "choices": [
+      "Forest to grassland",
+      "Ice-covered ocean to open water",
+      "Grassland to urban area",
+      "Desertification of vegetated land"
+     ],
+     "answer": 0
+    },
+    {
+     "id": "s3q10",
+     "num": "10",
+     "type": "free",
+     "prompt": "Describe the ice-albedo feedback and explain why it is considered a positive feedback.",
+     "points": 2,
+     "topic": "e",
+     "answerSource": "key",
+     "explanation": "Positive feedbacks reinforce the initial perturbation.",
+     "rubric": [
+      {
+       "text": "Melting ice exposes darker ocean/land, lowering albedo so more sunlight is absorbed",
+       "pts": 1
+      },
+      {
+       "text": "The extra absorption causes more warming, which melts more ice: the initial change is amplified, so it is positive",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Warming melts snow and ice, exposing darker ocean or land. The lower albedo means more sunlight is absorbed, causing more warming and more melting. Because the response amplifies the original change, it is a positive feedback."
+    },
+    {
+     "id": "s3q11",
+     "num": "11",
+     "type": "mc",
+     "prompt": "The thermohaline circulation is primarily driven by differences in:",
+     "points": 1,
+     "topic": "d",
+     "answerSource": "key",
+     "explanation": "Thermo (temperature) + haline (salinity): differences in seawater density drive the deep global conveyor.",
+     "choices": [
+      "Wind speed",
+      "Salinity and temperature",
+      "Tidal forces",
+      "Solar radiation"
+     ],
+     "answer": 1
+    },
+    {
+     "id": "s3q12",
+     "num": "12",
+     "type": "free",
+     "prompt": "How do changes in sea surface temperature influence atmospheric circulation patterns?",
+     "points": 2,
+     "topic": "d",
+     "answerSource": "key",
+     "explanation": "The ocean drives the atmosphere through heat and moisture fluxes.",
+     "rubric": [
+      {
+       "text": "SST changes alter heating of the air above, changing pressure gradients and where air rises (convection)",
+       "pts": 1
+      },
+      {
+       "text": "This shifts winds, storm tracks/jet streams and precipitation patterns (e.g. ENSO)",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Warmer water heats and moistens the air above it, so air rises and pressure falls there; cooler water does the opposite. The resulting pressure gradients change winds, shift where convection occurs, and move storm tracks, jet streams and rainfall, as in El Niño."
+    },
+    {
+     "id": "s3q13",
+     "num": "13",
+     "type": "mc",
+     "prompt": "Low, thick clouds generally have what net effect on Earth's climate?",
+     "points": 1,
+     "topic": "e",
+     "answerSource": "key",
+     "explanation": "Low thick clouds reflect lots of sunlight but, being warm, emit almost as much IR as the surface, so their net effect is cooling.",
+     "choices": [
+      "Strong warming",
+      "Strong cooling",
+      "No net effect",
+      "Only nighttime warming"
+     ],
+     "answer": 1
+    },
+    {
+     "id": "s3q14",
+     "num": "14",
+     "type": "mc",
+     "prompt": "Which timescale best distinguishes climate from weather?",
+     "points": 1,
+     "topic": "d",
+     "answerSource": "key",
+     "explanation": "Weather is conditions over hours to days; climate is the average over long periods, usually 30 years.",
+     "choices": [
+      "Hours to days",
+      "Weeks to months",
+      "Years to decades",
+      "Minutes to hours"
+     ],
+     "answer": 2
+    },
+    {
+     "id": "s3q15",
+     "num": "15",
+     "type": "free",
+     "prompt": "Identify one positive climate feedback and one negative climate feedback, and briefly describe each.",
+     "points": 2,
+     "topic": "e",
+     "answerSource": "key",
+     "explanation": "Positive feedbacks amplify a change; negative feedbacks damp it.",
+     "rubric": [
+      {
+       "text": "Positive feedback with description, e.g. ice-albedo (melting ice → lower albedo → more warming) or water vapor feedback",
+       "pts": 1
+      },
+      {
+       "text": "Negative feedback with description, e.g. Planck/blackbody feedback (a warmer Earth emits more IR, limiting warming) or increased plant CO₂ uptake",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Positive: the ice-albedo feedback; melting ice lowers albedo, increasing absorption and warming. Negative: the Planck (blackbody) feedback; a warmer Earth radiates more infrared (σT⁴), which limits further warming."
+    }
+   ]
+  },
+  {
+   "title": "Section 4: Energy Balance Modeling and Climate Change",
+   "questions": [
+    {
+     "id": "s4q1a",
+     "num": "1a",
+     "type": "short",
+     "prompt": "~6.1%:",
+     "points": 1,
+     "topic": "d",
+     "answerSource": "key",
+     "explanation": "Nitrous oxide is about 6% of (US) greenhouse gas emissions in CO₂-equivalent terms.",
+     "context": "Fill in the blanks (given: HFCs, PFCs, SF₆ and NF₃ contribute 3.1%). Which greenhouse gases are these, by share of emissions?",
+     "accept": [
+      "N2O",
+      "N₂O",
+      "nitrous oxide"
+     ]
+    },
+    {
+     "id": "s4q1b",
+     "num": "1b",
+     "type": "short",
+     "prompt": "~11.1%:",
+     "points": 1,
+     "topic": "d",
+     "answerSource": "key",
+     "explanation": "Methane is about 11% of (US) greenhouse gas emissions in CO₂-equivalent terms.",
+     "context": "Fill in the blanks (given: HFCs, PFCs, SF₆ and NF₃ contribute 3.1%). Which greenhouse gases are these, by share of emissions?",
+     "accept": [
+      "CH4",
+      "CH₄",
+      "methane"
+     ]
+    },
+    {
+     "id": "s4q1c",
+     "num": "1c",
+     "type": "short",
+     "prompt": "~79.7%:",
+     "points": 1,
+     "topic": "d",
+     "answerSource": "key",
+     "explanation": "Carbon dioxide makes up about 80% of (US) greenhouse gas emissions.",
+     "context": "Fill in the blanks (given: HFCs, PFCs, SF₆ and NF₃ contribute 3.1%). Which greenhouse gases are these, by share of emissions?",
+     "accept": [
+      "CO2",
+      "CO₂",
+      "carbon dioxide"
+     ]
+    },
+    {
+     "id": "s4q2",
+     "num": "2",
+     "type": "mc",
+     "prompt": "What is the immediate effect on radiative forcing after the eruption?",
+     "points": 2,
+     "topic": "e",
+     "answerSource": "key",
+     "explanation": "Stratospheric sulfate aerosols reflect incoming sunlight, producing a negative radiative forcing.",
+     "context": "In June 2031, the stratovolcano Mount Kalora erupts explosively, injecting 15 million tons of sulfate aerosols into the stratosphere, reaching up to 22 km in altitude. The eruption also releases large amounts of CO₂, although measurements show this volcanic CO₂ contribution is small compared to annual human emissions.\nFollowing the eruption, satellite data shows that the aerosol cloud spreads globally within three months, causing increased reflection of incoming shortwave sunlight back to space. Weather stations report slightly dimmer sunlight at the surface. Climatologists observe that sea surface temperatures begin to drop, although deep ocean temperatures remain unchanged.\nTwo years later, the aerosols gradually fall out of the atmosphere and are removed by rainfall. Meanwhile, the volcanic CO₂ remains in the atmosphere for decades, but its climate impact is extremely small relative to the sulfate aerosols' short-term effects.",
+     "choices": [
+      "Radiative forcing becomes more positive because the aerosols trap outgoing infrared radiation",
+      "Radiative forcing becomes more negative because the aerosols reflect sunlight back into space",
+      "Radiative forcing does not change because volcanic CO₂ emissions offset the aerosols' impact",
+      "Radiative forcing fluctuates unpredictably because aerosols block both shortwave and longwave radiation equally"
+     ],
+     "answer": 1
+    },
+    {
+     "id": "s4q3",
+     "num": "3",
+     "type": "mc",
+     "prompt": "What happens to global temperature in the first 1 to 3 years, and why?",
+     "points": 2,
+     "topic": "e",
+     "answerSource": "key",
+     "explanation": "Less sunlight reaches the surface, so global temperature drops for a few years (as after Pinatubo in 1991, about 0.5 °C).",
+     "context": "In June 2031, the stratovolcano Mount Kalora erupts explosively, injecting 15 million tons of sulfate aerosols into the stratosphere, reaching up to 22 km in altitude. The eruption also releases large amounts of CO₂, although measurements show this volcanic CO₂ contribution is small compared to annual human emissions.\nFollowing the eruption, satellite data shows that the aerosol cloud spreads globally within three months, causing increased reflection of incoming shortwave sunlight back to space. Weather stations report slightly dimmer sunlight at the surface. Climatologists observe that sea surface temperatures begin to drop, although deep ocean temperatures remain unchanged.\nTwo years later, the aerosols gradually fall out of the atmosphere and are removed by rainfall. Meanwhile, the volcanic CO₂ remains in the atmosphere for decades, but its climate impact is extremely small relative to the sulfate aerosols' short-term effects.",
+     "choices": [
+      "Global temperature decreases because the solar energy reaching Earth's surface is reduced",
+      "Global temperature increases because carbon dioxide levels rise rapidly after the eruption",
+      "Global temperature increases because the solar energy reaching Earth's surface is increased",
+      "Global temperature decreases because carbon dioxide levels drop rapidly after the eruption"
+     ],
+     "answer": 0
+    },
+    {
+     "id": "s4q4",
+     "num": "4",
+     "type": "mc",
+     "prompt": "Why is the cooling effect temporary? (choices as printed)",
+     "points": 2,
+     "topic": "e",
+     "answerSource": "key",
+     "explanation": "The cooling comes from the sulfate aerosols, which are removed (they settle out and are rained out) within a couple of years, so the cooling ends; the CO₂ stays but its effect is tiny.",
+     "context": "In June 2031, the stratovolcano Mount Kalora erupts explosively, injecting 15 million tons of sulfate aerosols into the stratosphere, reaching up to 22 km in altitude. The eruption also releases large amounts of CO₂, although measurements show this volcanic CO₂ contribution is small compared to annual human emissions.\nFollowing the eruption, satellite data shows that the aerosol cloud spreads globally within three months, causing increased reflection of incoming shortwave sunlight back to space. Weather stations report slightly dimmer sunlight at the surface. Climatologists observe that sea surface temperatures begin to drop, although deep ocean temperatures remain unchanged.\nTwo years later, the aerosols gradually fall out of the atmosphere and are removed by rainfall. Meanwhile, the volcanic CO₂ remains in the atmosphere for decades, but its climate impact is extremely small relative to the sulfate aerosols' short-term effects.",
+     "choices": [
+      "With due to aerosols",
+      "With due to carbon dioxide",
+      "With due to ocean heat absorption",
+      "With due to magearna"
+     ],
+     "answer": 0
+    },
+    {
+     "id": "s4q5",
+     "num": "5",
+     "type": "mc",
+     "prompt": "Which statement best captures the combined effect of these feedbacks on the climate system?",
+     "points": 1,
+     "topic": "e",
+     "answerSource": "key",
+     "explanation": "Albedo loss and permafrost methane are strong positive feedbacks that amplify warming; the AMOC slowdown only cools regionally, and the cloud effect is mixed.",
+     "context": "By 2100, under a high emissions pathway, Arctic sea ice has declined by roughly 80% compared to 2000. Widespread permafrost thaw across Siberia and Alaska is releasing large amounts of methane, and global average temperatures have climbed about 3 °C above pre-industrial levels. A new climate model simulates these interconnected feedbacks:\n- The loss of Arctic sea ice lowers Earth's overall albedo, allowing more solar energy to be absorbed\n- Thawing permafrost releases methane, about 25 times more potent than carbon dioxide over a century\n- Warmer oceans slow the thermohaline circulation, producing localized cooling in the North Atlantic while amplifying warming in the Arctic\n- Newly ice-free waters increase cloud cover, which reflects some incoming sunlight BUT also traps outgoing heat",
+     "choices": [
+      "The albedo loss and methane emissions create a strong positive feedback that further accelerates global warming, while the weakened thermohaline circulation introduces only a modest regional cooling effect",
+      "Increased cloud cover almost fully counteracts the loss of sea-ice albedo, keeping overall warming minimal, and methane emissions produce only localized impacts",
+      "The slowdown of the thermohaline circulation acts as a dominant negative feedback that counterbalances all the warming influences, effectively stabilizing the climate despite high greenhouse gas levels",
+      "The methane released from permafrost eventually promotes global cooling by increasing cloud condensation nuclei, enhancing cloud reflectivity and generating a delayed negative feedback"
+     ],
+     "answer": 0
+    },
+    {
+     "id": "s4q6",
+     "num": "6",
+     "type": "free",
+     "prompt": "Describe sunlight.",
+     "points": 2,
+     "topic": "e",
+     "answerSource": "key",
+     "explanation": "The key wants more than 'light that makes things visible': EM radiation, its UV/visible/IR parts, and how it interacts with Earth.",
+     "rubric": [
+      {
+       "text": "Sunlight is electromagnetic radiation emitted by the Sun (~5800 K, peak in visible), including UV, visible and infrared",
+       "pts": 1
+      },
+      {
+       "text": "Further detail, e.g. it is absorbed, reflected or re-emitted by Earth's surface and atmosphere; it is produced because the Sun is hot (thermal emission from moving charges)",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Sunlight is electromagnetic radiation emitted by the Sun, which behaves roughly like a 5,800 K blackbody: about half is visible light, with most of the rest infrared and a little ultraviolet. When it reaches Earth it is reflected, absorbed (warming the surface) and re-emitted as infrared."
+    },
+    {
+     "id": "s4q7",
+     "num": "7",
+     "type": "free",
+     "prompt": "Why do stars appear to be different colors, and what do those colors mean? (Refer to Image F: the open cluster NGC 290 seen by Hubble.)",
+     "points": 2,
+     "topic": "a",
+     "answerSource": "key",
+     "explanation": "Color is a thermometer for blackbody emitters.",
+     "figures": [
+      {
+       "src": 2,
+       "page": 2,
+       "imgs": [
+        "p2i3"
+       ]
+      }
+     ],
+     "rubric": [
+      {
+       "text": "Star color depends on surface temperature (blackbody peak wavelength, Wien's law)",
+       "pts": 1
+      },
+      {
+       "text": "Blue stars are hottest, white/yellow moderate, red coolest",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "A star's color is set by its surface temperature: by Wien's law hotter stars peak at shorter wavelengths. Blue stars are the hottest (>10,000 K), white and yellow stars are moderate (like the Sun, ~5,800 K), and red stars are the coolest (~3,000 K)."
+    },
+    {
+     "id": "s4q8",
+     "num": "8",
+     "type": "mc",
+     "prompt": "Assuming blackbody radiation, you can see a 3000 Kelvin object with your eyes.",
+     "points": 1,
+     "topic": "a",
+     "answerSource": "key",
+     "explanation": "A 3000 K blackbody peaks near 970 nm (NIR) but still emits plenty of visible red/orange light, like an incandescent filament, so it is visible.",
+     "choices": [
+      "True",
+      "False"
+     ],
+     "answer": 0
+    },
+    {
+     "id": "s4q9",
+     "num": "9",
+     "type": "free",
+     "prompt": "What does the equation M° = σT⁴ relate to? Also state what each variable/constant represents.",
+     "points": 2,
+     "topic": "a",
+     "answerSource": "key",
+     "explanation": "Total emitted power per area grows as the fourth power of temperature.",
+     "rubric": [
+      {
+       "text": "The Stefan-Boltzmann law",
+       "pts": 1
+      },
+      {
+       "text": "M = radiant exitance (total power emitted per unit area); σ = Stefan-Boltzmann constant (5.67×10⁻⁸ W/m²K⁴); T = absolute temperature (K)",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "It is the Stefan-Boltzmann law. M° is the radiant exitance of a blackbody (total energy emitted per unit surface area per unit time, W/m²), σ is the Stefan-Boltzmann constant (5.67×10⁻⁸ W/m²·K⁴), and T is the absolute temperature in kelvin."
+    },
+    {
+     "id": "s4q10",
+     "num": "10",
+     "type": "numeric",
+     "prompt": "If 100 W/m² of sunlight hits a patch of sea ice (albedo = 0.6) and later hits the same patch after the ice melts into dark ocean water (albedo = 0.07), how much additional energy is absorbed by the surface in the second scenario?",
+     "points": 1,
+     "topic": "e",
+     "answerSource": "key",
+     "explanation": "Ice absorbs 100 × (1 − 0.6) = 40 W/m²; water absorbs 100 × (1 − 0.07) = 93 W/m². The difference is 53 W/m².",
+     "value": 53,
+     "tol": 0.5,
+     "unit": "W/m²"
+    },
+    {
+     "id": "s4q11",
+     "num": "11",
+     "type": "mc",
+     "prompt": "The Sun emits radiation with a peak wavelength around 500 nm, and the Earth emits radiation with a peak wavelength around 10,000 nm. Pluto is 1,473 miles in diameter. Which statement is correct?",
+     "points": 1,
+     "topic": "a",
+     "answerSource": "key",
+     "explanation": "500 nm is in the visible (green); 10,000 nm = 10 µm is thermal infrared. (The Pluto fact is a distractor.)",
+     "choices": [
+      "Both the Sun and Earth emit mostly visible light",
+      "The Sun emits visible light, and the Earth emits infrared radiation",
+      "The Sun emits infrared, and the Earth emits visible light",
+      "Both the Sun and Earth emit mostly UV light"
+     ],
+     "answer": 1
+    },
+    {
+     "id": "s4q12",
+     "num": "12",
+     "type": "mc",
+     "prompt": "An exoplanet orbits a star similar to the Sun. The planet receives a solar constant of S = 1000 W/m² and has a global albedo of 0.25. Assuming the planet is in radiative equilibrium, calculate its effective temperature (σ = 5.67×10⁻⁸ W/m²K⁴). Pick the closest answer.",
+     "points": 1,
+     "topic": "e",
+     "answerSource": "key",
+     "explanation": "T = [S(1 − A)/(4σ)]^(1/4) = [1000 × 0.75 / (4 × 5.67×10⁻⁸)]^(1/4) = (3.31×10⁹)^(1/4) ≈ 240 K.",
+     "choices": [
+      "20 K",
+      "100 K",
+      "340 K",
+      "240 K"
+     ],
+     "answer": 3
+    },
+    {
+     "id": "s4q13",
+     "num": "13",
+     "type": "mc",
+     "prompt": "After a large volcanic eruption on Earth, the global temperature anomaly spikes by 3 °C and then slowly decays over time according to T(t) = T₀e^(−kt). If T₀ = 3 °C and k = 0.3 year⁻¹, what is the approximate temperature anomaly after 4 years?",
+     "points": 1,
+     "topic": "e",
+     "answerSource": "key",
+     "explanation": "T(4) = 3 × e^(−1.2) = 3 × 0.301 ≈ 0.90 °C, closest to 1.0 °C.",
+     "choices": [
+      "1.0 °C",
+      "1.5 °C",
+      "2.0 °C",
+      "2.5 °C"
+     ],
+     "answer": 0
+    }
+   ]
+  }
+ ]
+}

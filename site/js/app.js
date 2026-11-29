@@ -537,7 +537,7 @@ function viewQuiz() {
         ${sec.context ? `<details class="ctx" ${q.context ? "" : "open"}><summary>Section info</summary><div style="margin-top:6px">${fmt(sec.context)}</div></details>` : ""}
         ${q.context ? `<div class="ctx">${fmt(q.context)}</div>` : ""}
         <div class="prompt">${fmt(q.prompt)}</div>
-        ${q.ciphertext ? `<pre class="ctext">${esc(q.ciphertext)}</pre>` : ""}
+        ${q.ciphertext ? `<pre class="ctext${q.noWrap || /^ +\S/m.test(q.ciphertext) ? " nowrap" : ""}">${esc(q.ciphertext)}</pre>` : ""}
         ${q.img && q.img.length ? `<div class="figs">${q.img.map(src => `<img src="${esc(src)}" alt="Figure for question ${esc(q.num)}" data-act="zoom" loading="lazy">`).join("")}</div>` : ""}
         <div class="answerzone">${answerUI(q, r, exam)}</div>
         ${done && !exam ? feedback(q, r, sc) : ""}

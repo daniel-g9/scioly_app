@@ -75,7 +75,8 @@ By type:
   2 free errors for plaintext, then `penalty` (default 100) test points off per error; for keyword/key-phrase
   and cryptarithm answers set `"freeErrors": 0`. Use the test's point values (e.g. 250, 400). Put hints, cribs and
   keys in `prompt`. Questions that ask for something other than a decoding (e.g. "what is the shift?") use the
-  normal types.
+  normal types. Ciphertext normally wraps on narrow screens; lines that start with spaces (cryptarithm layouts) never
+  wrap. If rows must stay lined up for another reason (e.g. a line of marks under a line of letters), add `"noWrap": true`.
 - `free` (explain / describe / show work): `rubric` (list of `{"text", "pts"}` that adds up to `points`),
   `modelAnswer` (a complete answer a student could compare against). Students grade themselves against the rubric,
   so each rubric line should be one checkable idea.

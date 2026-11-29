@@ -1,0 +1,299 @@
+{
+ "id": "hylas26",
+ "title": "HylasSO Satellite 2026",
+ "tournament": "HylasSO Satellite",
+ "year": 2026,
+ "division": "C",
+ "timeLimit": 50,
+ "officialKey": true,
+ "notes": "From the 2026 HylasSO Satellite B/C tournament (December 7, 2025), a Scilympiad export. Answers are from the Scilympiad key, checked by decoding each cipher. Hill questions were left out because Hill isn't in the 2027 rules, the timed and special bonuses aren't scored, and several questions are missing because the export didn't include their ciphertext.",
+ "skipped": [
+  {
+   "num": "6",
+   "reason": "the Scilympiad export doesn't include this question's ciphertext"
+  },
+  {
+   "num": "11",
+   "reason": "the Scilympiad export doesn't include this question's ciphertext"
+  },
+  {
+   "num": "14",
+   "reason": "the Scilympiad export doesn't include this question's ciphertext"
+  },
+  {
+   "num": "16",
+   "reason": "the Scilympiad export doesn't include this question's ciphertext"
+  },
+  {
+   "num": "18",
+   "reason": "the Scilympiad export doesn't include this question's ciphertext"
+  },
+  {
+   "num": "19",
+   "reason": "Hill cipher isn't in the 2027 rules"
+  },
+  {
+   "num": "20",
+   "reason": "Hill cipher isn't in the 2027 rules"
+  },
+  {
+   "num": "25",
+   "reason": "the Scilympiad export doesn't include this question's ciphertext"
+  },
+  {
+   "num": "26",
+   "reason": "the Scilympiad export doesn't include this question's ciphertext"
+  },
+  {
+   "num": "27",
+   "reason": "the Scilympiad export doesn't include this question's ciphertext"
+  },
+  {
+   "num": "28",
+   "reason": "only part of the ciphertext is in the Scilympiad export"
+  },
+  {
+   "num": "Timed bonus",
+   "reason": "timing bonus and special-bonus points aren't scored here"
+  }
+ ],
+ "sections": [
+  {
+   "title": "Codebusters",
+   "questions": [
+    {
+     "id": "q1",
+     "num": "1",
+     "type": "cipher",
+     "prompt": "A quote by an unknown author has been encoded using the Aristocrat cipher for you to decode. (On the real test this was the timed question.)",
+     "points": 250,
+     "topic": "a",
+     "ciphertext": "PR GQW IFB'A TSJCFPB PA YPVJCG GQW UQB'A WBUTNYAFBU PA\nETCC TBQWKD.",
+     "answer": "IF YOU CAN'T EXPLAIN IT SIMPLY YOU DON'T UNDERSTAND IT WELL ENOUGH.",
+     "answerSource": "key",
+     "explanation": "Aristocrat. GQW (twice) is YOU and PA (twice) is IT; the contractions IFB'A and UQB'A are CAN'T and DON'T."
+    },
+    {
+     "id": "q2",
+     "num": "2",
+     "type": "cipher",
+     "prompt": "Decode this quote which has been encoded using the Aristocrat cipher.",
+     "points": 291,
+     "topic": "a",
+     "ciphertext": "LA HPDUBLUV SDZVY HVPAVUB, L SCYB NV HPDUBLULEO\nLSHVPAVUBLRE ILBW BPVSVEGRCY GVGLUDBLRE.",
+     "answer": "IF PRACTICE MAKES PERFECT, I MUST BE PRACTICING IMPERFECTION WITH TREMENDOUS DEDICATION.",
+     "answerSource": "key",
+     "explanation": "Aristocrat. L alone is I; HPDUBLUV and HPDUBLULEO are PRACTICE and PRACTICING, and HVPAVUB / LSHVPAVUBLRE are PERFECT / IMPERFECTION."
+    },
+    {
+     "id": "q3",
+     "num": "3",
+     "type": "cipher",
+     "prompt": "A quote by Emma Lord has been encoded using the K2 Aristocrat cipher for you to decode.",
+     "points": 241,
+     "topic": "a",
+     "ciphertext": "WB'U DWCLT, GHD QHF GOPC RH WTCO GHD YOL QHF'PC JHKC\nFRBWI UFTTCRIQ QHF JOR'B YWRT BGC DOQ NOJZ.",
+     "answer": "IT'S WIERD, HOW YOU HAVE NO IDEA HOW FAR YOU'VE COME UNTIL SUDDENLY YOU CAN'T FIND THE WAY BACK.",
+     "answerSource": "key",
+     "explanation": "K2 Aristocrat. QHF (three times) is YOU and GHD (twice) is HOW; WB'U, QHF'PC and JOR'B are IT'S, YOU'VE and CAN'T. The test spells the second word WIERD, so that is what it decodes to."
+    },
+    {
+     "id": "q4",
+     "num": "4",
+     "type": "cipher",
+     "prompt": "A quote by Chris Heimerdinger has been encoded using the Aristocrat cipher for you to decode.",
+     "points": 249,
+     "topic": "a",
+     "ciphertext": "VBMYM UYM XTCA VPX IXYRML UV PXYN HT VBHL PXYCF: KCURN\nUTF PBHVM. XTCA QMXQCM UYM JYMA.",
+     "answer": "THERE ARE ONLY TWO FORCES AT WORK IN THIS WORLD: BLACK AND WHITE. ONLY PEOPLE ARE GREY.",
+     "answerSource": "key",
+     "explanation": "Aristocrat. UYM (twice) is ARE and XTCA (twice) is ONLY; VBMYM (pattern ABCDC) is THERE, and BLACK AND WHITE follows the colon."
+    },
+    {
+     "id": "q5",
+     "num": "5",
+     "type": "cipher",
+     "prompt": "Decode this quote about a famous saying which has been encoded using the Aristocrat cipher.",
+     "points": 274,
+     "topic": "a",
+     "ciphertext": "YHJYAH LWP GJ GNZMX JKGLZFH GNH IJU, IKG RZQLG LJBHJMH\nLNJKAF HUYAWZM DNP Z'B ZM W IJU.",
+     "answer": "PEOPLE SAY TO THINK OUTSIDE THE BOX, BUT FIRST SOMEONE SHOULD EXPLAIN WHY I'M IN A BOX.",
+     "answerSource": "key",
+     "explanation": "Aristocrat. W alone is A and Z'B is I'M; IJU appears twice (BOX), from the saying THINK OUTSIDE THE BOX. YHJYAH (pattern ABCADB) is PEOPLE."
+    },
+    {
+     "id": "q7",
+     "num": "7",
+     "type": "cipher",
+     "prompt": "A quote by someone has been encoded using the Aristocrat cipher for you to decode.",
+     "points": 259,
+     "topic": "a",
+     "ciphertext": "ZUSD OYD ZRFS USYQO YQQ PMCIGO, HCZ GSYGQRISO OSSF\nRFFCIS ZM OCNU FREYNQSO.",
+     "answer": "THEY SAY TIME HEALS ALL WOUNDS, BUT DEADLINES SEEM IMMUNE TO SUCH MIRACLES.",
+     "answerSource": "key",
+     "explanation": "Aristocrat. YQQ is ALL and OSSF is SEEM; TIME HEALS ALL WOUNDS is a well-known saying, and GSYGQRISO (DEADLINES) and RFFCIS (IMMUNE) confirm it."
+    },
+    {
+     "id": "q8",
+     "num": "8",
+     "type": "cipher",
+     "prompt": "Decode this quote which has been encoded using the Aristocrat cipher.",
+     "points": 309,
+     "topic": "a",
+     "ciphertext": "NBA TKDJH JV DH AGNKDRKCJHDKF XDIBJHA NBDN RIIDVJRHDWWF\nURKYANV OBF JN AHNAKAC NBA MJNIBAH.",
+     "answer": "THE BRAIN IS AN EXTRAORDINARY MACHINE THAT OCCASIONALLY FORGETS WHY IT ENTERED THE KITCHEN.",
+     "answerSource": "key",
+     "explanation": "Aristocrat. NBA (twice) is THE and NBDN is THAT; RIIDVJRHDWWF (OCCASIONALLY) has two double letters."
+    },
+    {
+     "id": "q9",
+     "num": "9",
+     "type": "cipher",
+     "prompt": "Decode this quote by Ruskin Bond encoded with the Aristocrat cipher.",
+     "points": 276,
+     "topic": "a",
+     "ciphertext": "KZJJHLMFF HF Z IQFPMWHRNF PKHLA, PR CM YRNLS FRIMUKMWM\nCMPUMML PRR BHPPBM ZLS PRR INEK.",
+     "answer": "HAPPINESS IS A MYSTERIOUS THING, TO BE FOUND SOMEWHERE BETWEEN TOO LITTLE AND TOO MUCH.",
+     "answerSource": "key",
+     "explanation": "Aristocrat. Z alone is A and PRR (twice) is TOO; KZJJHLMFF (HAPPINESS) has two double letters, and ZLS is AND."
+    },
+    {
+     "id": "q10",
+     "num": "10",
+     "type": "cipher",
+     "prompt": "Decode this quote by an unknown author which has been encoded using the Aristocrat cipher.",
+     "points": 246,
+     "topic": "a",
+     "ciphertext": "KZG FKROF HCCX IBFKRTK EGK KZGE OGWBTI YF GSGT KBTE\nFUGLXF LRT FZBTG CNTCQBCYFHE NOBPZK.",
+     "answer": "THE STARS LOOK DISTANT YET THEY REMIND US EVEN TINY SPECKS CAN SHINE OBNOXIOUSLY BRIGHT.",
+     "answerSource": "key",
+     "explanation": "Aristocrat. KZG is THE and KZGE is THEY; HCCX (LOOK) has the double letter, and GSGT is EVEN."
+    },
+    {
+     "id": "q12",
+     "num": "12",
+     "type": "cipher",
+     "prompt": "Decode this quote which has been encoded using a K1 Spanish Xenocrypt cipher. The keyword is in English.",
+     "points": 451,
+     "topic": "b",
+     "ciphertext": "WÑIJF CKELGÑ TFGUDÑ EH JKWF MFEÑ WFNF EH TÑVMKNF.",
+     "answer": "TENGO HAMBRE PORQUE MI GATO COME TODO MI PESCADO.",
+     "answerSource": "key",
+     "explanation": "K1 Spanish Xenocrypt. EH (twice) is MI, Ñ is E and F is O; TFGUDÑ is PORQUE. (I'm hungry because my cat eats all my fish.)"
+    },
+    {
+     "id": "q13",
+     "num": "13",
+     "type": "cipher",
+     "prompt": "Decode this quote which has been encoded using a K2 Spanish Xenocrypt cipher. The keyword is in English.",
+     "points": 452,
+     "topic": "b",
+     "ciphertext": "PC FNHJ GSPRZ AJF OSO ZDNRJO PF PC AZDKJ X ÑPANTP SFZ\nAZGZ ZYSC.",
+     "answer": "EL NIÑO JUEGA CON SUS AMIGOS EN EL CAMPO Y RECIBE UNA CAJA AZUL.",
+     "answerSource": "key",
+     "explanation": "K2 Spanish Xenocrypt. PC (twice) is EL, X alone is Y and OSO (pattern ABA) is SUS; FNHJ is NIÑO. (The boy plays with his friends in the field and gets a blue box.)"
+    },
+    {
+     "id": "q15",
+     "num": "15",
+     "type": "cipher",
+     "prompt": "Solve this Baconian about my professor's job.",
+     "points": 173,
+     "topic": "c",
+     "ciphertext": "乒乓乒乓乓乓乒乓乓乒乒乓乓乓乒乓乒乒乒乒乒乓乓乒乓乒乒乓乒乓乒乒乓乒乒乓乒乒乒乓乓乒乒乒乓乒乓乓乒乓乓乒乒乒\n乒乒乓乒乒乒乓乒乒乓乓乒乓乒乓乓乒乓乓乓乒乒乒乓乒乒乒乒乒乓乓乒乓乓乒乓乓乒乒乓乓乓乒乒乓乒乒乓乓乒乓乒乒乓\n乒乓乒乒乒乒乒乒乓乓乓乒乒乓乒乓乒乒乒乒乒乒乒乓乓乒乒乒乒乓乒乒乒乒乓乒乓乒乓乓乒乓乓乒乒乒乒乒乒乓乓乓乒乓\n乒乒乒乓乒乒乒乓乒乓乒乒乒乒乓乓乒乒乓乒乒乓乒乒乒乓乒乒乓乒乒乒乒乒乓乓乒乒乓乒乒乒乓乒乒乓乓乓乒乓乒乒乒乒\n乓乓乓乒",
+     "answer": "MY PROFESSOR JUMPED OUT OF A PLANE FOR HIS INTERNSHIP.",
+     "answerSource": "key",
+     "explanation": "Baconian (24-letter alphabet, I and J share a code): 乒 is A and 乓 is B. The first five symbols 乒乓乒乓乓 give ABABB = M, the next five 乓乒乓乓乒 give BABBA = Y."
+    },
+    {
+     "id": "q17",
+     "num": "17",
+     "type": "cipher",
+     "prompt": "Solve the following Baconian.",
+     "points": 174,
+     "topic": "c",
+     "ciphertext": "6 6 6 6 6 6 7 7 7 6 6 6 7 7 7 6 7 7 6 7 6 6 7 6 6 6 7 7 6 6 6 7 6 6 6 7 6 7 6 7 6 6 6 6 7 7 6 6 7 7 7 6 6 6 6 6 7 7 6 6 7 6 6 6 7\n6 6 6 6 7 7 6 6 6 6 6 7 6 6 6 6 6 7 7 6 6 6 7 7 7 7 6 6 7 6 6 6 7 6 6 7 6 6 6 7 7 6 6 7 6 7 6 6 6 6 6 7 6 6 6 6 6 7 7 6 6 6 7 7 7\n7 6 6 7 6 6 6 6 6 7 6 6 7 6 6 6 6 7 6 7 6 7 7 6 7 7 6 6 6 6 6 6 7 6 6 6 7 6 6 6 7 6 6 7 6 6 7 6 6 6 7 6 6 6 7 7 6 6 6 6 6 6 7 6 6\n6 6 6 6 7 6 7 7 6 7 7 6 6 6 6 6 7 7 6 6",
+     "answer": "A PHOENIX BURNS BRIGHTEST RIGHT BEFORE IT IS REBORN.",
+     "answerSource": "key",
+     "explanation": "Baconian (24-letter alphabet): 6 is A and 7 is B. The first five digits 66666 give AAAAA = A, then 67776 = ABBBA = P and 66777 = AABBB = H."
+    },
+    {
+     "id": "q21",
+     "num": "21",
+     "type": "cipher",
+     "prompt": "Solve the following Nihilist cipher given the following keys: SENSATIONAL and MELODY.",
+     "points": 233,
+     "topic": "f",
+     "ciphertext": "69 24 47 57 67 77 45 67 57 43 24 65 64 49 77 46 57 64 26 80 66 64 79 27 47 87 43 59 84 57 79 56 46 79",
+     "answer": "FEEL THE WAY MY VOICE GETS UNDER YOUR SKIN.",
+     "answerSource": "key",
+     "explanation": "MELODY is the Polybius key (rows MELOD / YABCF / GHIKN / PQRST / UVWXZ) and SENSATIONAL is the keyword (44 12 35 44 22 45 33 14 35 22 13). Subtract in turn: 69 - 44 = 25 = F, 24 - 12 = 12 = E, 47 - 35 = 12 = E."
+    },
+    {
+     "id": "q22",
+     "num": "22",
+     "type": "cipher",
+     "prompt": "Your chemistry lab's fume hood started beeping in Morse... but the real puzzle is this Porta quote using a keyword of COLLEGE. What does it say?",
+     "points": 233,
+     "topic": "e",
+     "ciphertext": "QURKFC NWZW UPK QS VJBW BTIUMVXKV KYB SNCM\nABWMHXTZTNIV",
+     "answer": "CAMPUS LIFE CAN BE BOTH REWARDING YET ALSO OVERWHELMING",
+     "answerSource": "key",
+     "explanation": "Porta with keyword COLLEGE written over the letters again and again. Q under C gives C, U under O gives A, R under L gives M."
+    },
+    {
+     "id": "q23",
+     "num": "23",
+     "type": "cipher",
+     "prompt": "You stumble across this encoded text on an old floppy disk labeled \"Project Discovery.\" It's a quote in a Porta using a keyword of DESPAIR. What does it say?",
+     "points": 201,
+     "topic": "e",
+     "ciphertext": "W YLLG AZONRFRU XANUYTV VBAUPPRLWME LRRKAL RL\nNLHDMWWUZFU",
+     "answer": "I JUST REALIZED COLLEGE APPLICATION SEASON IS APPROACHING",
+     "answerSource": "key",
+     "explanation": "Porta with keyword DESPAIR written over the letters again and again. W under D gives I, Y under E gives J, L under S gives U."
+    },
+    {
+     "id": "q24",
+     "num": "24",
+     "type": "cipher",
+     "prompt": "Decode this quote about angels, given the keys GUARDIAN and VANGUARD.",
+     "points": 262,
+     "topic": "f",
+     "ciphertext": "64 65 47 36 54 34 36 26 64 35 33 36 46 65 27 60 75 45 47 55 25 57 68 56 63 58 34 25 34 67 55 27 65 36 35 35 45",
+     "answer": "A WEEPING ANGEL WATCHES AS YOU TURN YOUR BACK.",
+     "answerSource": "key",
+     "explanation": "GUARDIAN is the Polybius key (rows GUARD / INBCE / FHKLM / OPQST / VWXYZ) and VANGUARD is the keyword (51 13 22 11 12 13 14 15). Subtract in turn: 64 - 51 = 13 = A, 65 - 13 = 52 = W, 47 - 22 = 25 = E."
+    },
+    {
+     "id": "q29",
+     "num": "29",
+     "type": "short",
+     "prompt": "Your drone photographed some weird markings in a parking lot. Turns out it's a quote in a cryptarithm. Solve HOLY + ATLAS = SPIRIT, then write HARLOT as digits.",
+     "points": 254,
+     "topic": "i",
+     "accept": [
+      "598347",
+      "5 9 8 3 4 7"
+     ],
+     "answerSource": "key",
+     "explanation": "HOLY + ATLAS = SPIRIT solves as P=0, S=1, I=2, L=3, O=4, H=5, Y=6, T=7, R=8, A=9 (5436 + 97391 = 102827). So HARLOT = 5 9 8 3 4 7."
+    },
+    {
+     "id": "q30",
+     "num": "30",
+     "type": "short",
+     "prompt": "A time-capsule USB drive from 1983 just auto-opened with this cryptarithm-encrypted message. Solve SWIM + WAVES = BREEZE, then write I SWEAR I AM WISE as digits.",
+     "points": 222,
+     "topic": "i",
+     "accept": [
+      "2593702789253",
+      "2 5937 0 2 78 9253"
+     ],
+     "answerSource": "key",
+     "explanation": "SWIM + WAVES = BREEZE solves as R=0, B=1, I=2, E=3, V=4, S=5, Z=6, A=7, M=8, W=9 (5928 + 97435 = 103363). So I SWEAR I AM WISE = 2 59370 2 78 9253."
+    }
+   ]
+  }
+ ]
+}
