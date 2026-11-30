@@ -1,0 +1,1381 @@
+{
+ "id": "mit19",
+ "title": "MIT Invitational 2019",
+ "tournament": "MIT Invitational",
+ "year": 2019,
+ "division": "C",
+ "timeLimit": 50,
+ "officialKey": true,
+ "notes": "Answers are from the official key and grading scheme; free-response rubrics follow its point breakdown. Two answers were corrected (5b: helium has no triple point, so it can't have this phase diagram; MC 24: Maxwell and Boltzmann did formulate kinetic theory). In 4b-vi the key uses the 8 bar pressure from the earlier parts although the problem says 4 bar. The real test scored multiple choice +3 right, +1 blank, 0 wrong.",
+ "skipped": [],
+ "sections": [
+  {
+   "title": "Problem 1: Pool (30 pt)",
+   "questions": [
+    {
+     "id": "q1a_i",
+     "num": "1a-i",
+     "type": "mc",
+     "prompt": "Heating the pool water and indoor air from their cold winter temperatures: true or false? The enthalpy change of water is positive.",
+     "points": 1,
+     "topic": "e",
+     "answerSource": "key",
+     "explanation": "Heat flows into the water, so its enthalpy rises (ΔH = q at constant pressure > 0).",
+     "figures": [
+      {
+       "page": 2,
+       "imgs": [
+        "p2i1"
+       ]
+      }
+     ],
+     "choices": [
+      "True",
+      "False"
+     ],
+     "answer": 0
+    },
+    {
+     "id": "q1a_ii",
+     "num": "1a-ii",
+     "type": "mc",
+     "prompt": "Heating the pool water and indoor air from their cold winter temperatures: true or false? The entropy change of water is positive.",
+     "points": 1,
+     "topic": "e",
+     "answerSource": "key",
+     "explanation": "Heating raises entropy: ΔS = nCp ln(T₂/T₁) > 0 when T₂ > T₁.",
+     "choices": [
+      "True",
+      "False"
+     ],
+     "answer": 0
+    },
+    {
+     "id": "q1a_iii",
+     "num": "1a-iii",
+     "type": "mc",
+     "prompt": "Heating the pool water and indoor air from their cold winter temperatures: true or false? The enthalpy change of indoor air is negative.",
+     "points": 1,
+     "topic": "e",
+     "answerSource": "key",
+     "explanation": "The indoor air is also heated, so its enthalpy increases.",
+     "choices": [
+      "True",
+      "False"
+     ],
+     "answer": 1
+    },
+    {
+     "id": "q1a_iv",
+     "num": "1a-iv",
+     "type": "mc",
+     "prompt": "Heating the pool water and indoor air from their cold winter temperatures: true or false? The entropy change of indoor air is negative.",
+     "points": 1,
+     "topic": "e",
+     "answerSource": "key",
+     "explanation": "The air gets warmer, so its entropy increases.",
+     "choices": [
+      "True",
+      "False"
+     ],
+     "answer": 1
+    },
+    {
+     "id": "q1a_v",
+     "num": "1a-v",
+     "type": "mc",
+     "prompt": "Heating the pool water and indoor air from their cold winter temperatures: true or false? The magnitude of the average velocity change of indoor air molecules is negative.",
+     "points": 1,
+     "topic": "e",
+     "answerSource": "key",
+     "explanation": "Warmer air means faster molecules; average speed goes up with √T.",
+     "choices": [
+      "True",
+      "False"
+     ],
+     "answer": 1
+    },
+    {
+     "id": "q1a_vi",
+     "num": "1a-vi",
+     "type": "mc",
+     "prompt": "Heating the pool water and indoor air from their cold winter temperatures: true or false? The entropy change of the system is negative.",
+     "points": 1,
+     "topic": "e",
+     "answerSource": "key",
+     "explanation": "Both water and air gain entropy, so the system's entropy increases.",
+     "choices": [
+      "True",
+      "False"
+     ],
+     "answer": 1
+    },
+    {
+     "id": "q1a_vii",
+     "num": "1a-vii",
+     "type": "mc",
+     "prompt": "Heating the pool water and indoor air from their cold winter temperatures: true or false? The heating process is reversible.",
+     "points": 1,
+     "topic": "e",
+     "answerSource": "key",
+     "explanation": "Heating across a finite temperature difference is irreversible; total entropy of system plus surroundings increases.",
+     "choices": [
+      "True",
+      "False"
+     ],
+     "answer": 1
+    },
+    {
+     "id": "q1b",
+     "num": "1b",
+     "type": "numeric",
+     "prompt": "The tap water is at 5.0 °C, and the indoor air is at 8.0 °C. Calculate the total energy (in MJ) required to heat the pool water to 23.0 °C and the indoor air to 28.0 °C. (Neglect the thickness of the walls and roof. Cp(O₂, g) = 29.4 J mol⁻¹ K⁻¹, Cp(N₂, g) = 29.1 J mol⁻¹ K⁻¹, Cp(H₂O, l) = 75.3 J mol⁻¹ K⁻¹)",
+     "points": 10,
+     "topic": "b",
+     "answerSource": "key",
+     "explanation": "Water: 300. m³ = 3.00 × 10⁵ kg = 1.67 × 10⁷ mol; q = nCpΔT = 1.67×10⁷ × 75.3 × 18.0 = 2260 MJ. Air: V = 15×25×2.70 + ½×15×1.80×25 = 1350 m³, n = pV/RT = 5.85 × 10⁴ mol, Cp = 0.21×29.4 + 0.79×29.1 = 29.16, q = 5.85×10⁴ × 29.16 × 20.0 = 34.1 MJ. Total ≈ 2290 MJ.",
+     "figures": [
+      {
+       "page": 2,
+       "imgs": [
+        "p2i1"
+       ]
+      }
+     ],
+     "value": 2290,
+     "tol": 25,
+     "unit": "MJ"
+    },
+    {
+     "id": "q1c",
+     "num": "1c",
+     "type": "numeric",
+     "prompt": "The outdoor temperature in Boston in winter is −10.00 °C. The walls and roof are relatively thin (0.500 m), so energy is lost to the surroundings (neglect heat transfer to the water and to/through the ground). The thermal conductivity of the walls and roof is 1.00 W K⁻¹ m⁻¹. Calculate the energy (in MJ) needed to maintain the indoor temperature (28.0 °C) for 1 day (24.0 h).",
+     "points": 7,
+     "topic": "d",
+     "answerSource": "key",
+     "explanation": "Area = walls 2(15.00+25.00)(2.70) = 216 m² + two gable triangles 27 m² + roof 2 × 25.00 × √(7.50² + 1.80²) = 386 m², total ≈ 629 m². Fourier's law: E = kAΔTt/d = 1.00 × 629 × 38.0 × 86400 / 0.500 = 4.13 × 10⁹ J = 4130 MJ.",
+     "figures": [
+      {
+       "page": 2,
+       "imgs": [
+        "p2i1"
+       ]
+      }
+     ],
+     "value": 4130,
+     "tol": 50,
+     "unit": "MJ"
+    },
+    {
+     "id": "q1d",
+     "num": "1d",
+     "type": "numeric",
+     "prompt": "The energy to heat the pool comes from steam running through a pipe in the house. The steam enters at 120 °C and leaves as water at 40 °C. Calculate the amount of steam (in metric tons, t) needed to initially heat the water and indoor air (part b) and maintain the temperature for 1 day (part c). (Cp(H₂O, l) = 75.3 J mol⁻¹ K⁻¹, Cp(H₂O, g) = 33.6 J mol⁻¹ K⁻¹, ΔHvap(H₂O) = 40.68 kJ mol⁻¹)",
+     "points": 6,
+     "topic": "c",
+     "answerSource": "key",
+     "explanation": "Each mole releases 20.0 K × 33.6 (steam 120→100 °C) + 40.68 kJ (condensing) + 60.0 K × 75.3 (water 100→40 °C) = 45.9 kJ. n = (4130 + 2290) MJ / 45.9 kJ/mol = 1.40 × 10⁵ mol; × 18.0 g/mol = 2.52 × 10⁶ g = 2.52 t.",
+     "value": 2.52,
+     "tol": 0.03,
+     "unit": "t"
+    }
+   ],
+   "context": "MIT students are building an indoor swimming pool in winter. The house (see figure) is 15.00 m wide and 25.00 m long, with 2.70 m walls and a gable roof 1.80 m high. The pool inside is 10.00 m wide, 20.00 m long and 1.50 m deep (below the floor). Water density ρ = 1.00 kg/dm³; air behaves ideally (21.0% O₂, 79.0% N₂); air pressure is 1.013 × 10⁵ Pa."
+  },
+  {
+   "title": "Problem 2: Carnot Cycle (25 pt)",
+   "questions": [
+    {
+     "id": "q2a",
+     "num": "2a",
+     "type": "free",
+     "prompt": "Name the types of reversible expansion or compression processes involved in the Carnot cycle.",
+     "points": 4,
+     "topic": "g",
+     "answerSource": "key",
+     "explanation": "A Carnot cycle is two reversible isotherms (vertical lines on a p–T plot) joined by two reversible adiabats (the curves).",
+     "figures": [
+      {
+       "page": 3,
+       "imgs": [
+        "p3i1"
+       ]
+      }
+     ],
+     "rubric": [
+      {
+       "text": "Isothermal (isotherms)",
+       "pts": 2
+      },
+      {
+       "text": "Adiabatic (adiabats / isentropic)",
+       "pts": 2
+      }
+     ],
+     "modelAnswer": "Isothermal expansion and compression, and adiabatic expansion and compression."
+    },
+    {
+     "id": "q2b_i",
+     "num": "2b-i",
+     "type": "free",
+     "prompt": "Using the information on the graph, calculate the useful work of the cycle, or show that it is impossible. (Tiebreaker #4)",
+     "points": 5,
+     "topic": "g",
+     "answerSource": "key",
+     "explanation": "Work = nRΔT·ln(p ratio on the isotherm), which needs n; a p–T graph doesn't give the amount of gas.",
+     "figures": [
+      {
+       "page": 3,
+       "imgs": [
+        "p3i1"
+       ]
+      }
+     ],
+     "rubric": [
+      {
+       "text": "States that it is impossible",
+       "pts": 2
+      },
+      {
+       "text": "Explains why: the amount of gas (moles) / volumes are unknown, so the heat and work can't be found",
+       "pts": 3
+      }
+     ],
+     "modelAnswer": "It can't be calculated: the graph gives only p and T, so without the number of moles (or the volumes) the heat absorbed and work done can't be found."
+    },
+    {
+     "id": "q2b_ii",
+     "num": "2b-ii",
+     "type": "numeric",
+     "prompt": "Using the information on the graph, calculate the efficiency η of the cycle, or show that it is impossible.",
+     "points": 5,
+     "topic": "g",
+     "answerSource": "key",
+     "explanation": "η = 1 − Tc/Th = (390 − 298)/390 = 0.24. Carnot efficiency depends only on the two reservoir temperatures.",
+     "figures": [
+      {
+       "page": 3,
+       "imgs": [
+        "p3i1"
+       ]
+      }
+     ],
+     "value": 0.24,
+     "tol": 0.01
+    },
+    {
+     "id": "q2b_iii",
+     "num": "2b-iii",
+     "type": "numeric",
+     "prompt": "Using the information on the graph, calculate the isochoric molar heat capacity Cv of this gas, as a multiple n of R (n an integer). Give n.",
+     "points": 8,
+     "topic": "f",
+     "answerSource": "key",
+     "explanation": "Along an adiabat p^(R/Cv)·T^(−(1+R/Cv)) is constant, so ln(T₂/T₁)/ln(p₂/p₁) = R/(Cv + R). With p going 1 → 3 bar while T goes 298 → 390 K: Cv = R[ln 3/ln(390/298) − 1] = R(4.08 − 1) ≈ 3R.",
+     "figures": [
+      {
+       "page": 3,
+       "imgs": [
+        "p3i1"
+       ]
+      }
+     ],
+     "value": 3,
+     "tol": 0,
+     "unit": "R"
+    },
+    {
+     "id": "q2b_iv",
+     "num": "2b-iv",
+     "type": "free",
+     "prompt": "How many atoms are in a molecule of this gas? Explain.",
+     "points": 3,
+     "topic": "f",
+     "answerSource": "key",
+     "explanation": "Equipartition: each degree of freedom adds ½R to Cv. 3R needs three rotational axes, i.e. a non-linear molecule with 3 or more atoms.",
+     "figures": [
+      {
+       "page": 3,
+       "imgs": [
+        "p3i1"
+       ]
+      }
+     ],
+     "rubric": [
+      {
+       "text": "Any number of atoms ≥ 3",
+       "pts": 1
+      },
+      {
+       "text": "Explains that Cv = 3R means 6 degrees of freedom (3 translational + 3 rotational), so the molecule is non-linear",
+       "pts": 2
+      }
+     ],
+     "modelAnswer": "At least 3 atoms. Cv = 3R corresponds to 6 quadratic degrees of freedom (3 translational + 3 rotational), which only a non-linear molecule has; a monatomic gas would have 3/2 R and a linear molecule 5/2 R."
+    }
+   ],
+   "context": "A reversible Carnot cycle of an ideal gas is plotted in pressure–temperature coordinates (see figure). Left side: 298 K; right side: 390. K. The lower adiabat runs from 1 bar to 3 bar, the upper from about 1.7 bar to 5 bar."
+  },
+  {
+   "title": "Problem 3: Metabolic Pathways (30 pt)",
+   "questions": [
+    {
+     "id": "q3a_i",
+     "num": "3a-i",
+     "type": "free",
+     "prompt": "State the definition of 1 calorie.",
+     "points": 2,
+     "topic": "b",
+     "answerSource": "key",
+     "explanation": "The calorie was defined from water's specific heat; 1 cal = 4.184 J.",
+     "figures": [
+      {
+       "page": 4,
+       "imgs": [
+        "p4i1"
+       ]
+      }
+     ],
+     "rubric": [
+      {
+       "text": "Heat needed to raise the temperature of 1 g of water by 1 °C (at 1 atm)",
+       "pts": 2
+      }
+     ],
+     "modelAnswer": "The amount of heat energy needed to raise the temperature of one gram of water by one degree Celsius at a pressure of one atmosphere (about 4.184 J)."
+    },
+    {
+     "id": "q3a_ii_fat",
+     "num": "3a-ii-fat",
+     "type": "numeric",
+     "prompt": "Convert the energy density of fat (9.5 kcal/g) into kJ/g.",
+     "points": 2,
+     "topic": "b",
+     "answerSource": "key",
+     "explanation": "9.5 kcal/g × 4.184 kJ/kcal = 39.7 kJ/g, which rounds to 40 kJ/g with 2 significant figures.",
+     "value": 40,
+     "tol": 0.5,
+     "unit": "kJ/g"
+    },
+    {
+     "id": "q3a_ii_carb",
+     "num": "3a-ii-carb",
+     "type": "numeric",
+     "prompt": "Convert the energy density of carbohydrates (4.2 kcal/g) into kJ/g.",
+     "points": 2,
+     "topic": "b",
+     "answerSource": "key",
+     "explanation": "4.2 kcal/g × 4.184 kJ/kcal = 17.6 kJ/g, which rounds to 18 kJ/g with 2 significant figures.",
+     "value": 18,
+     "tol": 0.5,
+     "unit": "kJ/g"
+    },
+    {
+     "id": "q3a_ii_protein",
+     "num": "3a-ii-protein",
+     "type": "numeric",
+     "prompt": "Convert the energy density of protein (4.1 kcal/g) into kJ/g.",
+     "points": 2,
+     "topic": "b",
+     "answerSource": "key",
+     "explanation": "4.1 kcal/g × 4.184 kJ/kcal = 17.2 kJ/g, which rounds to 17 kJ/g with 2 significant figures.",
+     "value": 17,
+     "tol": 0.5,
+     "unit": "kJ/g"
+    },
+    {
+     "id": "q3b",
+     "num": "3b",
+     "type": "free",
+     "prompt": "Acetyl-CoA is a key metabolic intermediate. To synthesize acetyl-CoA from acetic acid (hydrolysis of acetyl-CoA: ΔG = −31.5 kJ mol⁻¹), ATP is used. ATP can end up either as ADP + Pi (ΔG of hydrolysis = −30.5 kJ mol⁻¹) or as AMP + PPi (ΔG = −45.9 kJ mol⁻¹). Which mechanism is actually used in organisms? Explain with calculations.",
+     "points": 6,
+     "topic": "e",
+     "answerSource": "key",
+     "explanation": "Coupled reactions add their ΔG values; only the AMP + PPi coupling makes the overall ΔG negative.",
+     "rubric": [
+      {
+       "text": "AMP + PPi",
+       "pts": 1
+      },
+      {
+       "text": "ADP + Pi route: ΔG = +31.5 − 30.5 = +1.0 kJ/mol",
+       "pts": 2
+      },
+      {
+       "text": "AMP + PPi route: ΔG = +31.5 − 45.9 = −14.4 kJ/mol",
+       "pts": 2
+      },
+      {
+       "text": "Only ΔG < 0 is spontaneous, so the AMP + PPi route is used",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "The AMP + PPi route. Synthesis is the reverse of hydrolysis, +31.5 kJ/mol. Coupled with ATP → ADP + Pi: 31.5 − 30.5 = +1.0 kJ/mol (not spontaneous). Coupled with ATP → AMP + PPi: 31.5 − 45.9 = −14.4 kJ/mol (spontaneous, ΔG < 0)."
+    },
+    {
+     "id": "q3c_i",
+     "num": "3c-i",
+     "type": "numeric",
+     "prompt": "Enzymes work best around 37.0 °C. Convert 37.0 °C into °F.",
+     "points": 2,
+     "topic": "a",
+     "answerSource": "key",
+     "explanation": "°F = °C × 9/5 + 32 = 37.0 × 1.8 + 32 = 98.6 °F.",
+     "value": 98.6,
+     "tol": 0.1,
+     "unit": "°F"
+    },
+    {
+     "id": "q3c_ii",
+     "num": "3c-ii",
+     "type": "short",
+     "prompt": "What will happen to enzymes if they are not at their optimal temperature?",
+     "points": 1,
+     "topic": "h",
+     "answerSource": "key",
+     "explanation": "Away from the optimum (especially above it) the enzyme's shape changes and it denatures, losing activity. (The key gave half credit for just saying it loses function.)",
+     "accept": [
+      "they denature",
+      "denature",
+      "denaturation",
+      "denatured",
+      "lose function",
+      "become less effective"
+     ]
+    },
+    {
+     "id": "q3d_i",
+     "num": "3d-i",
+     "type": "short",
+     "prompt": "Which main type of heat transfer is involved in measuring body temperature with this thermometer (put under the armpit for a reading)?",
+     "points": 2,
+     "topic": "d",
+     "answerSource": "key",
+     "explanation": "The probe touches the skin, so heat flows into it by direct contact: conduction.",
+     "figures": [
+      {
+       "page": 5,
+       "imgs": [
+        "p5i1"
+       ]
+      }
+     ],
+     "accept": [
+      "conduction",
+      "conductive heat transfer"
+     ]
+    },
+    {
+     "id": "q3d_ii",
+     "num": "3d-ii",
+     "type": "short",
+     "prompt": "Which main type of heat transfer is involved in measuring body temperature with this thermometer (held in front of the forehead for scanning)?",
+     "points": 2,
+     "topic": "d",
+     "answerSource": "key",
+     "explanation": "An infrared thermometer senses the infrared radiation emitted by the skin without touching it.",
+     "figures": [
+      {
+       "page": 5,
+       "imgs": [
+        "p5i2"
+       ]
+      }
+     ],
+     "accept": [
+      "radiation",
+      "thermal radiation",
+      "infrared radiation",
+      "radiative heat transfer"
+     ]
+    },
+    {
+     "id": "q3e",
+     "num": "3e",
+     "type": "numeric",
+     "prompt": "One way humans maintain body temperature is sweating: the water evaporates and removes heat. Calculate the mass of sweat (in kg) that must evaporate at 37 °C to remove 5000. kJ. (Tiebreaker #3) (Cp(H₂O, l) = 75.3 J mol⁻¹ K⁻¹, Cp(H₂O, g) = 33.6 J mol⁻¹ K⁻¹, ΔHvap(H₂O, 373.15 K) = 40.68 kJ mol⁻¹)",
+     "points": 9,
+     "topic": "c",
+     "answerSource": "key",
+     "explanation": "ΔHvap changes with temperature (Kirchhoff's law): ΔHvap(310.15 K) = 40.68 kJ + 63.00 K × (75.3 − 33.6) J/mol·K = 43.3 kJ/mol. n = 5000./43.3 = 115 mol; × 18.0 g/mol = 2.08 kg.",
+     "value": 2.08,
+     "tol": 0.03,
+     "unit": "kg"
+    }
+   ],
+   "context": "Food is the energy source for metabolism. Carbohydrates, fats and proteins are broken down through different pathways, and the body obtains energy in the form of ATP. Energy densities: fat 9.5 kcal/g, carbohydrates 4.2 kcal/g, proteins about 4.1 kcal/g."
+  },
+  {
+   "title": "Problem 4: Compression, Expansion & Work (40 pt)",
+   "questions": [
+    {
+     "id": "q4a",
+     "num": "4a",
+     "type": "numeric",
+     "prompt": "Calculate the work (in J) done if the compression is isothermal and reversible.",
+     "points": 3,
+     "topic": "f",
+     "answerSource": "key",
+     "explanation": "W = nRT ln(p₂/p₁) = 8.314 × 298 × ln 8.00 = 5150 J done on the gas.",
+     "context": "1 mol of He gas is compressed from 1.00 bar at 298 K to 8.00 bar at 298 K. Different paths need different amounts of work done on the gas. (Cv of He = 3/2 R)",
+     "value": 5150,
+     "tol": 30,
+     "unit": "J"
+    },
+    {
+     "id": "q4b_i",
+     "num": "4b-i",
+     "type": "free",
+     "prompt": "The pressure–volume graph shows various possible paths between the two states. Label the path needing the maximum work as A and the minimum work as B, the adiabatic segments with 1 and the isobaric segments with 2 (e.g. A1). Note: not all the curves are distinct.",
+     "points": 4,
+     "topic": "f",
+     "answerSource": "key",
+     "explanation": "Compression work is the area under the path; compressing at high temperature (adiabat first) costs the most, cooling first at low pressure costs the least.",
+     "context": "1 mol of He gas is compressed from 1.00 bar at 298 K to 8.00 bar at 298 K. Different paths need different amounts of work done on the gas. (Cv of He = 3/2 R) Only reversible adiabatic expansion/compression and reversible isobaric cooling/heating are allowed.",
+     "figures": [
+      {
+       "page": 5,
+       "imgs": [
+        "p5i3"
+       ]
+      }
+     ],
+     "rubric": [
+      {
+       "text": "Max-work path A: the dashed adiabat rising from (25 L, 1 bar) is A1 and the dashed horizontal line at 8 bar is A2",
+       "pts": 2
+      },
+      {
+       "text": "Min-work path B: the dotted horizontal line at 1 bar is B2 and the curve rising from it to 8 bar is B1",
+       "pts": 2
+      }
+     ],
+     "modelAnswer": "Maximum work (largest area under the curve): first adiabatic compression from 1 bar along the dashed curve (A1), then isobaric cooling at 8 bar along the dashed top line (A2). Minimum work: first isobaric cooling at 1 bar along the dotted bottom line (B2), then adiabatic compression up the dotted/solid curve to 8 bar (B1). The solid staircase in between is a multi-step path."
+    },
+    {
+     "id": "q4b_ii",
+     "num": "4b-ii",
+     "type": "numeric",
+     "prompt": "Calculate the maximum work (in J) needed. (Tiebreaker #1)",
+     "points": 10,
+     "topic": "f",
+     "answerSource": "key",
+     "explanation": "Adiabatic compression first: T rises to 298 × 8^(2/5), W₁ = Cv(T₂ − T₁). Then isobaric cooling at 8 bar: W₂ = R(T₂ − T₁). Total = (5/2)RT₁(8^0.4 − 1) = 2.5 × 8.314 × 298 × 1.297 = 8040 J.",
+     "context": "1 mol of He gas is compressed from 1.00 bar at 298 K to 8.00 bar at 298 K. Different paths need different amounts of work done on the gas. (Cv of He = 3/2 R) Only reversible adiabatic expansion/compression and reversible isobaric cooling/heating are allowed.",
+     "figures": [
+      {
+       "page": 5,
+       "imgs": [
+        "p5i3"
+       ]
+      }
+     ],
+     "value": 8040,
+     "tol": 50,
+     "unit": "J"
+    },
+    {
+     "id": "q4b_iii",
+     "num": "4b-iii",
+     "type": "numeric",
+     "prompt": "Calculate the minimum work (in J) needed.",
+     "points": 10,
+     "topic": "f",
+     "answerSource": "key",
+     "explanation": "Isobaric cooling at 1 bar first to T₂ = 298 × 8^(−2/5), W₁ = R(T₁ − T₂); then adiabatic compression back to 298 K, W₂ = Cv(T₁ − T₂). Total = (5/2)RT₁(1 − 8^−0.4) = 6194 × 0.565 = 3500 J.",
+     "context": "1 mol of He gas is compressed from 1.00 bar at 298 K to 8.00 bar at 298 K. Different paths need different amounts of work done on the gas. (Cv of He = 3/2 R) Only reversible adiabatic expansion/compression and reversible isobaric cooling/heating are allowed.",
+     "figures": [
+      {
+       "page": 5,
+       "imgs": [
+        "p5i3"
+       ]
+      }
+     ],
+     "value": 3500,
+     "tol": 30,
+     "unit": "J"
+    },
+    {
+     "id": "q4b_iv",
+     "num": "4b-iv",
+     "type": "numeric",
+     "prompt": "Calculate the work (in J) needed if the compression happens in three steps. At each step, helium is first cooled (isobarically) and then compressed (adiabatically); after each step the pressure has doubled and the temperature has returned to 298 K. (Tiebreaker #2)",
+     "points": 4,
+     "topic": "f",
+     "answerSource": "key",
+     "explanation": "Each step is a small 'minimum-work' path with pressure ratio 2: W = 3 × (5/2)RT(1 − 2^−0.4) = 3 × 6194 × 0.242 = 4500 J (between the 3500 J one-step minimum and the 5150 J isothermal limit).",
+     "context": "1 mol of He gas is compressed from 1.00 bar at 298 K to 8.00 bar at 298 K. Different paths need different amounts of work done on the gas. (Cv of He = 3/2 R) Only reversible adiabatic expansion/compression and reversible isobaric cooling/heating are allowed.",
+     "figures": [
+      {
+       "page": 5,
+       "imgs": [
+        "p5i3"
+       ]
+      }
+     ],
+     "value": 4500,
+     "tol": 30,
+     "unit": "J"
+    },
+    {
+     "id": "q4b_v",
+     "num": "4b-v",
+     "type": "numeric",
+     "prompt": "Once the gas is compressed, it is released back to its original state. Calculate the maximum efficiency.",
+     "points": 4,
+     "topic": "g",
+     "answerSource": "key",
+     "explanation": "Treating the maximum-work path as |qh| and the minimum-work path as |qc|: η = (8040 − 3500)/8040 = 0.565.",
+     "context": "1 mol of He gas is compressed from 1.00 bar at 298 K to 8.00 bar at 298 K. Different paths need different amounts of work done on the gas. (Cv of He = 3/2 R) Only reversible adiabatic expansion/compression and reversible isobaric cooling/heating are allowed.",
+     "value": 0.565,
+     "tol": 0.005
+    },
+    {
+     "id": "q4b_vi",
+     "num": "4b-vi",
+     "type": "numeric",
+     "prompt": "The gas is compressed from 1 bar and 298 K to 4 bar and 298 K in several steps (as in part iv). At the end of each step the pressure is increased by x times and the temperature returns to 298 K. Then helium is returned to its initial state in two stages, heating and expansion. Calculate the number of steps taken in compression when the ideal efficiency is 0.385. (Note: the official key works this with the 8 bar final pressure and 8040 J from parts ii–v.)",
+     "points": 5,
+     "topic": "g",
+     "answerSource": "key",
+     "explanation": "Key's method: 0.385 = (8040 − y)/8040 gives y = 4940 J of compression work. Solving N × (5/2)RT(1 − 8^(−0.4/N)) = 4940 J gives N = 10 steps. (With the printed 4 bar no whole number of steps gives exactly 0.385, so the 8 bar of the other parts was evidently intended.)",
+     "context": "1 mol of He gas is compressed from 1.00 bar at 298 K to 8.00 bar at 298 K. Different paths need different amounts of work done on the gas. (Cv of He = 3/2 R) Only reversible adiabatic expansion/compression and reversible isobaric cooling/heating are allowed.",
+     "value": 10,
+     "tol": 0,
+     "unit": "steps"
+    }
+   ]
+  },
+  {
+   "title": "Problem 5: Phase Diagram (20 pt)",
+   "questions": [
+    {
+     "id": "q5a_i",
+     "num": "5a-i",
+     "type": "short",
+     "prompt": "Write the term for region A on the phase diagram.",
+     "points": 1,
+     "topic": "c",
+     "answerSource": "key",
+     "explanation": "The high-pressure, low-temperature region left of the steep line is the solid.",
+     "figures": [
+      {
+       "page": 6,
+       "imgs": [
+        "p6i1"
+       ]
+      }
+     ],
+     "accept": [
+      "solid"
+     ]
+    },
+    {
+     "id": "q5a_ii",
+     "num": "5a-ii",
+     "type": "short",
+     "prompt": "Write the term for region B on the phase diagram.",
+     "points": 1,
+     "topic": "c",
+     "answerSource": "key",
+     "explanation": "Between the melting line and the vaporization curve, ending at the critical point, is the liquid.",
+     "figures": [
+      {
+       "page": 6,
+       "imgs": [
+        "p6i1"
+       ]
+      }
+     ],
+     "accept": [
+      "liquid"
+     ]
+    },
+    {
+     "id": "q5a_iii",
+     "num": "5a-iii",
+     "type": "short",
+     "prompt": "Write the term for region C on the phase diagram.",
+     "points": 1,
+     "topic": "c",
+     "answerSource": "key",
+     "explanation": "Low pressure / high temperature is the gas (vapor) region.",
+     "figures": [
+      {
+       "page": 6,
+       "imgs": [
+        "p6i1"
+       ]
+      }
+     ],
+     "accept": [
+      "gas",
+      "vapor",
+      "vapour",
+      "gas (vapor)"
+     ]
+    },
+    {
+     "id": "q5a_iv",
+     "num": "5a-iv",
+     "type": "short",
+     "prompt": "Write the term for the change A → B on the phase diagram.",
+     "points": 1,
+     "topic": "c",
+     "answerSource": "key",
+     "explanation": "Solid → liquid is melting (fusion).",
+     "figures": [
+      {
+       "page": 6,
+       "imgs": [
+        "p6i1"
+       ]
+      }
+     ],
+     "accept": [
+      "melting",
+      "fusion"
+     ]
+    },
+    {
+     "id": "q5a_v",
+     "num": "5a-v",
+     "type": "short",
+     "prompt": "Write the term for the change B → A on the phase diagram.",
+     "points": 1,
+     "topic": "c",
+     "answerSource": "key",
+     "explanation": "Liquid → solid is freezing.",
+     "figures": [
+      {
+       "page": 6,
+       "imgs": [
+        "p6i1"
+       ]
+      }
+     ],
+     "accept": [
+      "freezing",
+      "solidification"
+     ]
+    },
+    {
+     "id": "q5a_vi",
+     "num": "5a-vi",
+     "type": "short",
+     "prompt": "Write the term for the change A → C on the phase diagram.",
+     "points": 1,
+     "topic": "c",
+     "answerSource": "key",
+     "explanation": "Solid → gas directly is sublimation.",
+     "figures": [
+      {
+       "page": 6,
+       "imgs": [
+        "p6i1"
+       ]
+      }
+     ],
+     "accept": [
+      "sublimation"
+     ]
+    },
+    {
+     "id": "q5a_vii",
+     "num": "5a-vii",
+     "type": "short",
+     "prompt": "Write the term for the change C → A on the phase diagram.",
+     "points": 1,
+     "topic": "c",
+     "answerSource": "key",
+     "explanation": "Gas → solid directly is deposition.",
+     "figures": [
+      {
+       "page": 6,
+       "imgs": [
+        "p6i1"
+       ]
+      }
+     ],
+     "accept": [
+      "deposition",
+      "desublimation"
+     ]
+    },
+    {
+     "id": "q5a_viii",
+     "num": "5a-viii",
+     "type": "short",
+     "prompt": "Write the term for the change B → C on the phase diagram.",
+     "points": 1,
+     "topic": "c",
+     "answerSource": "key",
+     "explanation": "Liquid → gas is vaporization.",
+     "figures": [
+      {
+       "page": 6,
+       "imgs": [
+        "p6i1"
+       ]
+      }
+     ],
+     "accept": [
+      "vaporization",
+      "evaporation",
+      "boiling",
+      "vaporisation"
+     ]
+    },
+    {
+     "id": "q5a_ix",
+     "num": "5a-ix",
+     "type": "short",
+     "prompt": "Write the term for the change C → B on the phase diagram.",
+     "points": 1,
+     "topic": "c",
+     "answerSource": "key",
+     "explanation": "Gas → liquid is condensation.",
+     "figures": [
+      {
+       "page": 6,
+       "imgs": [
+        "p6i1"
+       ]
+      }
+     ],
+     "accept": [
+      "condensation"
+     ]
+    },
+    {
+     "id": "q5a_x",
+     "num": "5a-x",
+     "type": "short",
+     "prompt": "Write the term for point X on the phase diagram.",
+     "points": 1,
+     "topic": "c",
+     "answerSource": "key",
+     "explanation": "X, where all three phase boundaries meet, is the triple point.",
+     "figures": [
+      {
+       "page": 6,
+       "imgs": [
+        "p6i1"
+       ]
+      }
+     ],
+     "accept": [
+      "triple point"
+     ]
+    },
+    {
+     "id": "q5a_xi",
+     "num": "5a-xi",
+     "type": "short",
+     "prompt": "Write the term for point Y on the phase diagram.",
+     "points": 1,
+     "topic": "c",
+     "answerSource": "key",
+     "explanation": "Y, where the liquid–vapor curve ends, is the critical point.",
+     "figures": [
+      {
+       "page": 6,
+       "imgs": [
+        "p6i1"
+       ]
+      }
+     ],
+     "accept": [
+      "critical point"
+     ]
+    },
+    {
+     "id": "q5b",
+     "num": "5b",
+     "type": "multi",
+     "prompt": "Which of these substances can have a phase diagram like the one shown (solid–liquid line sloping to the right)? Select all that apply.",
+     "points": 3,
+     "topic": "c",
+     "answerSource": "corrected",
+     "explanation": "The melting line slopes positively, so the solid is denser than the liquid: true for CO₂ and HCl but not water (whose melting line slopes left). Corrected: the key also circled He, but helium has no solid–liquid–gas triple point at all (it solidifies only under about 25 atm), so it can't have this diagram.",
+     "figures": [
+      {
+       "page": 6,
+       "imgs": [
+        "p6i1"
+       ]
+      }
+     ],
+     "choices": [
+      "H₂O",
+      "CO₂",
+      "HCl",
+      "He"
+     ],
+     "answers": [
+      1,
+      2
+     ]
+    },
+    {
+     "id": "q5c_i",
+     "num": "5c-i",
+     "type": "numeric",
+     "prompt": "Liquid and vapor H₂O are in equilibrium at 373.15 K. What is the number of degrees of freedom of this system?",
+     "points": 2,
+     "topic": "c",
+     "answerSource": "key",
+     "explanation": "Gibbs phase rule: F = C − P + 2 = 1 − 2 + 2 = 1 (fixing T fixes p along the boiling curve).",
+     "value": 1,
+     "tol": 0
+    },
+    {
+     "id": "q5c_ii",
+     "num": "5c-ii",
+     "type": "numeric",
+     "prompt": "What is the entropy change, in J mol⁻¹ K⁻¹, going from liquid H₂O to vapor at 373.15 K? (ΔHvap(H₂O, 373.15 K) = 40.68 kJ mol⁻¹)",
+     "points": 4,
+     "topic": "c",
+     "answerSource": "key",
+     "explanation": "At equilibrium ΔS = ΔH/T = 40680 J/mol ÷ 373.15 K = 109.0 J mol⁻¹ K⁻¹.",
+     "value": 109.0,
+     "tol": 1,
+     "unit": "J/(mol·K)"
+    }
+   ],
+   "context": "Use the phase diagram (pressure vs. temperature) with regions A, B, C and points X and Y."
+  },
+  {
+   "title": "Multiple Choice (3 pt each)",
+   "questions": [
+    {
+     "id": "mc1",
+     "num": "MC1",
+     "type": "mc",
+     "prompt": "20.00 mL of hot ethanol (0.789 g/mL) at 60 °C is added to 6.00 g of ice at −5 °C. What is the equilibrium temperature (°C)? The enthalpy of fusion of water is 333.55 J/g. Specific heats (J/g·K): water 4.18, ice 2.05, ethanol 2.46.",
+     "points": 3,
+     "topic": "b",
+     "answerSource": "key",
+     "explanation": "Ethanol (15.78 g) cooling to 0 °C gives 2329 J; warming and melting the ice takes 61.5 + 2001 = 2063 J. The extra 266 J warms everything: 266/(15.78×2.46 + 6.00×4.18) ≈ 4.1 °C.",
+     "choices": [
+      "3.10",
+      "4.12",
+      "32.17",
+      "35.44"
+     ],
+     "answer": 1
+    },
+    {
+     "id": "mc2",
+     "num": "MC2",
+     "type": "mc",
+     "prompt": "Which of the following is not an equivalent of the Second Law of Thermodynamics?",
+     "points": 3,
+     "topic": "e",
+     "answerSource": "key",
+     "explanation": "All three are classic statements of the second law: the entropy (Planck) form, Clausius's statement and Kelvin's statement.",
+     "choices": [
+      "Every process occurring in nature proceeds in the sense in which the sum of the entropies of all bodies taking part in the process is increased.",
+      "Heat can never pass from a colder to a warmer body without some other change, connected therewith, occurring at the same time.",
+      "It is impossible, by means of inanimate material agency, to derive mechanical effect from any portion of matter by cooling it below the temperature of the coldest of the surrounding objects.",
+      "None of the above"
+     ],
+     "answer": 3
+    },
+    {
+     "id": "mc3",
+     "num": "MC3",
+     "type": "mc",
+     "prompt": "Which of the following units is correctly described with the type? (The key's answer shows this was meant as: which is NOT correctly described?)",
+     "points": 3,
+     "topic": "a",
+     "answerSource": "key",
+     "explanation": "The erg (1 dyne·cm = 10⁻⁷ J) is a unit of energy, not thermal conductivity, so C is the mismatched pair. Réaumur is a temperature scale and dyne·cm is energy; the key treats CHU/(lb·°C) as entropy (per unit mass).",
+     "choices": [
+      "Réaumur – temperature",
+      "dyne-centimeter – energy",
+      "erg – thermal conductivity",
+      "CHU pound⁻¹ °C⁻¹ – entropy"
+     ],
+     "answer": 2
+    },
+    {
+     "id": "mc4",
+     "num": "MC4",
+     "type": "mc",
+     "prompt": "What is the temperature, in Rankine, at which H₂O boils under atmospheric pressure?",
+     "points": 3,
+     "topic": "a",
+     "answerSource": "key",
+     "explanation": "°R = °F + 459.67 = 212 + 459.67 = 671.67 ≈ 672 °R.",
+     "choices": [
+      "492 °R",
+      "672 °R",
+      "−218 °R",
+      "−298 °R"
+     ],
+     "answer": 1
+    },
+    {
+     "id": "mc5",
+     "num": "MC5",
+     "type": "mc",
+     "prompt": "Which of the following is not a state function?",
+     "points": 3,
+     "topic": "e",
+     "answerSource": "key",
+     "explanation": "Heat depends on the path taken; enthalpy, internal energy and entropy depend only on the state.",
+     "choices": [
+      "Enthalpy",
+      "Heat",
+      "Internal energy",
+      "Entropy"
+     ],
+     "answer": 1
+    },
+    {
+     "id": "mc6",
+     "num": "MC6",
+     "type": "mc",
+     "prompt": "When 1 mol of gas expands into a vacuum at 298 K, what is the work done by this expansion?",
+     "points": 3,
+     "topic": "f",
+     "answerSource": "key",
+     "explanation": "Free expansion: there is no external pressure to push against, so w = −p_ext ΔV = 0.",
+     "choices": [
+      "0 J",
+      "1200 J",
+      "2478 J",
+      "Not enough information to calculate"
+     ],
+     "answer": 0
+    },
+    {
+     "id": "mc7",
+     "num": "MC7",
+     "type": "mc",
+     "prompt": "What is the Joule-Thomson effect?",
+     "points": 3,
+     "topic": "f",
+     "answerSource": "key",
+     "explanation": "Joule-Thomson (throttling) expansion through a valve or porous plug happens at constant enthalpy.",
+     "choices": [
+      "The change in temperature of a gas when it undergoes adiabatic expansion",
+      "The change in temperature of a gas when it undergoes isobaric expansion",
+      "The change in temperature of a gas when it undergoes isothermal expansion",
+      "The change in temperature of a gas when it undergoes isenthalpic expansion"
+     ],
+     "answer": 3
+    },
+    {
+     "id": "mc8",
+     "num": "MC8",
+     "type": "mc",
+     "prompt": "When heating a substance (no phase transition), what would make the entropy change per mole larger?",
+     "points": 3,
+     "topic": "e",
+     "answerSource": "key",
+     "explanation": "ΔS = Cp ln(T₂/T₁): a larger Cp increases ΔS, while raising T₁ (or both temperatures) shrinks the ratio T₂/T₁.",
+     "choices": [
+      "Find a substance with smaller molar heat capacity",
+      "Find a substance with larger molar heat capacity",
+      "Increase both the final and initial temperatures by 10 K",
+      "Increase the initial temperature by 10 K"
+     ],
+     "answer": 1
+    },
+    {
+     "id": "mc9",
+     "num": "MC9",
+     "type": "mc",
+     "prompt": "Which of the following has an entropy of 0?",
+     "points": 3,
+     "topic": "e",
+     "answerSource": "key",
+     "explanation": "By convention the standard entropy of aqueous H⁺ is set to zero at every temperature (ion entropies are relative to it). Only a perfect crystal (not any substance) has S = 0 at 0 K.",
+     "choices": [
+      "Any substance at 0 K",
+      "Any crystalline structure at 0 °C",
+      "H⁺ at any temperature",
+      "None of the above"
+     ],
+     "answer": 2
+    },
+    {
+     "id": "mc10",
+     "num": "MC10",
+     "type": "mc",
+     "prompt": "Which of the following quantities describes the maximum possible work done in a given situation?",
+     "points": 3,
+     "topic": "e",
+     "answerSource": "key",
+     "explanation": "The Helmholtz energy change ΔA gives the maximum total work (at constant T).",
+     "choices": [
+      "ΔU",
+      "ΔH",
+      "ΔG",
+      "ΔA"
+     ],
+     "answer": 3
+    },
+    {
+     "id": "mc11",
+     "num": "MC11",
+     "type": "mc",
+     "prompt": "Which of the following quantities describes the maximum possible non-expansion work done in a given situation?",
+     "points": 3,
+     "topic": "e",
+     "answerSource": "key",
+     "explanation": "At constant T and p, −ΔG is the maximum non-expansion (e.g. electrical) work.",
+     "choices": [
+      "ΔU",
+      "ΔH",
+      "ΔG",
+      "ΔA"
+     ],
+     "answer": 2
+    },
+    {
+     "id": "mc12",
+     "num": "MC12",
+     "type": "mc",
+     "prompt": "Which of the following combinations has the largest number of degrees of freedom?",
+     "points": 3,
+     "topic": "c",
+     "answerSource": "key",
+     "explanation": "F = C − P + 2: toluene + benzene gas has C = 2, P = 1 so F = 3; pure liquid water has 2; the two-phase pure systems have 1.",
+     "choices": [
+      "Pure water in the liquid and gas phases",
+      "Pure liquid water",
+      "Pure carbon dioxide in solid and gas phases",
+      "Toluene and benzene in the gas phase"
+     ],
+     "answer": 3
+    },
+    {
+     "id": "mc13",
+     "num": "MC13",
+     "type": "mc",
+     "prompt": "Which of the following molecules has the largest Cv? Assume ideal gas.",
+     "points": 3,
+     "topic": "f",
+     "answerSource": "key",
+     "explanation": "By equipartition (translation + rotation), He = 3/2 R, linear H₂ and CO₂ = 5/2 R, non-linear CH₄ = 3R. (Real CO₂ also has low-lying vibrations, but the ideal-gas model gives CH₄.)",
+     "choices": [
+      "He",
+      "H₂",
+      "CH₄",
+      "CO₂"
+     ],
+     "answer": 2
+    },
+    {
+     "id": "mc14",
+     "num": "MC14",
+     "type": "mc",
+     "prompt": "An equal mass of each metal at 80 °C is added to 50 g of water at 20 °C. Which gives the greatest final temperature? (molar mass, molar heat capacity)",
+     "points": 3,
+     "topic": "b",
+     "answerSource": "key",
+     "explanation": "Equal masses: the metal with the largest specific heat per gram carries the most heat. Fe: 25.10/55.85 = 0.449 J/g·K, larger than Cu (0.385), Ag (0.235) and Au (0.129).",
+     "choices": [
+      "Au (196.97 g mol⁻¹, 25.420 J mol⁻¹ K⁻¹)",
+      "Fe (55.845 g mol⁻¹, 25.100 J mol⁻¹ K⁻¹)",
+      "Cu (63.546 g mol⁻¹, 24.440 J mol⁻¹ K⁻¹)",
+      "Ag (107.87 g mol⁻¹, 25.350 J mol⁻¹ K⁻¹)"
+     ],
+     "answer": 1
+    },
+    {
+     "id": "mc15",
+     "num": "MC15",
+     "type": "mc",
+     "prompt": "Under which conditions would 1 mol of gas have the largest pressure?",
+     "points": 3,
+     "topic": "f",
+     "answerSource": "key",
+     "explanation": "p ∝ T/V: 373/1.0 = 373, 273/0.75 = 364, 473/1.5 = 315, 423/1.2 = 353, so 100 °C in 1 L.",
+     "choices": [
+      "100 °C, 1 L",
+      "0 °C, 750 mL",
+      "200 °C, 1.5 L",
+      "150 °C, 1.2 L"
+     ],
+     "answer": 0
+    },
+    {
+     "id": "mc16",
+     "num": "MC16",
+     "type": "mc",
+     "prompt": "Which of the following has the greatest rate of heat transfer (by radiation)?",
+     "points": 3,
+     "topic": "d",
+     "answerSource": "key",
+     "explanation": "Net radiation P = εσA(T⁴ − Tₛ⁴). εA(T⁴ − Tₛ⁴) in units of 10⁹ K⁴·m²: A 1.64, B 2.96, C 3.21, D 3.00, so C is largest.",
+     "choices": [
+      "A body at 37 °C with surface area 1.5 m² in a dark room at 23 °C, emissivity 0.70",
+      "A body at 50 °C with surface area 1.4 m² in a dark room at 20 °C, emissivity 0.60",
+      "A body at 40 °C with surface area 1.8 m² in a dark room at 20 °C, emissivity 0.80",
+      "A body at 45 °C with surface area 1.6 m² in a dark room at 25 °C, emissivity 0.80"
+     ],
+     "answer": 2
+    },
+    {
+     "id": "mc17",
+     "num": "MC17",
+     "type": "mc",
+     "prompt": "What is the work done by a gas expanding against a constant pressure of 1 kPa from 3 L to 5 L?",
+     "points": 3,
+     "topic": "f",
+     "answerSource": "key",
+     "explanation": "W = pΔV = 1000 Pa × 0.002 m³ = 2 J.",
+     "choices": [
+      "2000 J",
+      "200 J",
+      "20 J",
+      "2 J"
+     ],
+     "answer": 3
+    },
+    {
+     "id": "mc18",
+     "num": "MC18",
+     "type": "mc",
+     "prompt": "Under what conditions does a Dewar calorimeter operate?",
+     "points": 3,
+     "topic": "b",
+     "answerSource": "key",
+     "explanation": "A Dewar (vacuum flask) calorimeter is insulated so no heat is exchanged with the surroundings: adiabatic.",
+     "choices": [
+      "Adiabatic",
+      "Isobaric",
+      "Isochoric",
+      "Isothermal"
+     ],
+     "answer": 0
+    },
+    {
+     "id": "mc19",
+     "num": "MC19",
+     "type": "mc",
+     "prompt": "What is the change of entropy when 1 mole of gas expands (isothermally) from 1 L to 3 L at 298.15 K?",
+     "points": 3,
+     "topic": "e",
+     "answerSource": "key",
+     "explanation": "ΔS = nR ln(V₂/V₁) = 8.314 × ln 3 = 9.13 J mol⁻¹ K⁻¹.",
+     "choices": [
+      "1.09 J mol⁻¹ K⁻¹",
+      "3.22 J mol⁻¹ K⁻¹",
+      "6.80 J mol⁻¹ K⁻¹",
+      "9.13 J mol⁻¹ K⁻¹"
+     ],
+     "answer": 3
+    },
+    {
+     "id": "mc20",
+     "num": "MC20",
+     "type": "mc",
+     "prompt": "Which of the following quantities of a reaction would not change with a change in temperature?",
+     "points": 3,
+     "topic": "e",
+     "answerSource": "key",
+     "explanation": "All of them depend on temperature in general (ΔH and ΔS through ΔCp, ΔG strongly through −TΔS).",
+     "choices": [
+      "Enthalpy",
+      "Entropy",
+      "Gibbs free energy",
+      "None of the above"
+     ],
+     "answer": 3
+    },
+    {
+     "id": "mc21",
+     "num": "MC21",
+     "type": "mc",
+     "prompt": "Which of the following thermodynamic laws was formulated last?",
+     "points": 3,
+     "topic": "h",
+     "answerSource": "key",
+     "explanation": "The zeroth law was named and stated in the 1930s (R. H. Fowler), after the first, second and third (Nernst, 1906-1912) laws, which is why it got the number 'zero'.",
+     "choices": [
+      "Zeroth Law",
+      "First Law",
+      "Second Law",
+      "Third Law"
+     ],
+     "answer": 0
+    },
+    {
+     "id": "mc22",
+     "num": "MC22",
+     "type": "mc",
+     "prompt": "Which of the following gas laws was discovered first?",
+     "points": 3,
+     "topic": "h",
+     "answerSource": "key",
+     "explanation": "Boyle's law dates from 1662; Charles's work was about 1787 and Gay-Lussac's published laws 1802-1808.",
+     "choices": [
+      "Boyle's Law",
+      "Charles's Law",
+      "Gay-Lussac's Law",
+      "At the same time"
+     ],
+     "answer": 0
+    },
+    {
+     "id": "mc23",
+     "num": "MC23",
+     "type": "mc",
+     "prompt": "Which of the following thermodynamic quantities was defined first?",
+     "points": 3,
+     "topic": "h",
+     "answerSource": "key",
+     "explanation": "Heat capacity came from Joseph Black's work in the 1760s; entropy was defined by Clausius in 1865 and enthalpy was named in the early 1900s.",
+     "choices": [
+      "Heat capacity",
+      "Enthalpy",
+      "Entropy",
+      "At the same time"
+     ],
+     "answer": 0
+    },
+    {
+     "id": "mc24",
+     "num": "MC24",
+     "type": "mc",
+     "prompt": "Which of the following scientists was not involved in formulating the kinetic theory of gases?",
+     "points": 3,
+     "topic": "h",
+     "answerSource": "corrected",
+     "explanation": "Corrected: the key says 'All of the above', but Maxwell and Boltzmann were central to kinetic theory (Maxwell-Boltzmann distribution). Bacon only speculated that heat is motion and didn't formulate the theory, so C.",
+     "choices": [
+      "Maxwell",
+      "Boltzmann",
+      "Bacon",
+      "All of the above"
+     ],
+     "answer": 2
+    },
+    {
+     "id": "mc25",
+     "num": "MC25",
+     "type": "mc",
+     "prompt": "The van der Waals equation, p = RT/(Vm − b) − a/Vm², can be used to predict the behavior of real gases. Which of the following explanations is incorrect?",
+     "points": 3,
+     "topic": "f",
+     "answerSource": "key",
+     "explanation": "The key's answer: b is the excluded volume per mole (it accounts for short-range repulsion), not the size of a molecule itself; a measures attractions.",
+     "choices": [
+      "a represents the strength of attractive interactions",
+      "b represents the strength of repulsive interactions",
+      "b represents the size of the gas molecule",
+      "None of the above"
+     ],
+     "answer": 2
+    }
+   ]
+  }
+ ]
+}

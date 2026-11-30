@@ -1,0 +1,895 @@
+{
+ "id": "cornell18",
+ "title": "Cornell Invitational 2018",
+ "tournament": "Cornell Invitational",
+ "year": 2018,
+ "division": "C",
+ "timeLimit": 50,
+ "officialKey": true,
+ "notes": "Answers are from the official handwritten key; no corrections were needed. The opening laws page and the formula sheet aren't questions; the formulas the questions need are given in the prompts. Section I originally also required the correct scale symbol, and the 15-point Gibbs question (V-1) is split here into the temperature (12) and endothermic/exothermic (3).",
+ "skipped": [],
+ "sections": [
+  {
+   "title": "Section I: Temperature Scale Conversions",
+   "questions": [
+    {
+     "id": "qi_1",
+     "num": "I-1",
+     "type": "numeric",
+     "prompt": "Convert 323 K to Rankine.",
+     "points": 3,
+     "topic": "a",
+     "answerSource": "key",
+     "explanation": "°R = K × 9/5 = 323 × 1.8 = 581.4 °R, which is 580 °R to 2 significant figures.",
+     "value": 580,
+     "tol": 2,
+     "unit": "°R"
+    },
+    {
+     "id": "qi_2",
+     "num": "I-2",
+     "type": "numeric",
+     "prompt": "Convert 323 K to Fahrenheit.",
+     "points": 3,
+     "topic": "a",
+     "answerSource": "key",
+     "explanation": "°F = K × 9/5 − 459.67 = 581.4 − 459.67 = 121.7 °F, which is 120 °F to 2 significant figures.",
+     "value": 120,
+     "tol": 2,
+     "unit": "°F"
+    },
+    {
+     "id": "qi_3",
+     "num": "I-3",
+     "type": "numeric",
+     "prompt": "Convert 323 K to Celsius.",
+     "points": 3,
+     "topic": "a",
+     "answerSource": "key",
+     "explanation": "°C = K − 273.15 = 49.85 °C, which is 50 °C to 2 significant figures.",
+     "value": 50,
+     "tol": 0.5,
+     "unit": "°C"
+    },
+    {
+     "id": "qi_4",
+     "num": "I-4",
+     "type": "numeric",
+     "prompt": "Convert 323 K to Rømer.",
+     "points": 3,
+     "topic": "a",
+     "answerSource": "key",
+     "explanation": "°Rø = °C × 21/40 + 7.5 = 49.85 × 0.525 + 7.5 = 33.7 °Rø; the key accepts 33-34.",
+     "value": 33.5,
+     "tol": 0.6,
+     "unit": "°Rø"
+    },
+    {
+     "id": "qi_5",
+     "num": "I-5",
+     "type": "numeric",
+     "prompt": "Convert 323 K to Newton.",
+     "points": 3,
+     "topic": "a",
+     "answerSource": "key",
+     "explanation": "°N = °C × 33/100 = 49.85 × 0.33 = 16.5 °N; the key accepts 16-17.",
+     "value": 16.5,
+     "tol": 0.6,
+     "unit": "°N"
+    },
+    {
+     "id": "qi_6",
+     "num": "I-6",
+     "type": "numeric",
+     "prompt": "Convert 323 K to Delisle.",
+     "points": 3,
+     "topic": "a",
+     "answerSource": "key",
+     "explanation": "°De = (100 − °C) × 3/2 = (100 − 49.85) × 1.5 = 75.2, which is 75 °De.",
+     "value": 75,
+     "tol": 0.5,
+     "unit": "°De"
+    },
+    {
+     "id": "qi_7",
+     "num": "I-7",
+     "type": "numeric",
+     "prompt": "Convert 323 K to Réaumur.",
+     "points": 3,
+     "topic": "a",
+     "answerSource": "key",
+     "explanation": "°Ré = °C × 4/5 = 49.85 × 0.8 = 39.9, which is 40 °Ré.",
+     "value": 40,
+     "tol": 0.5,
+     "unit": "°Ré"
+    }
+   ],
+   "context": "Convert 323 K to each scale. Use 2 significant figures; on the original test the correct scale symbol (e.g. °C, °Rø, °N, °De, °Ré) was also required."
+  },
+  {
+   "title": "Section II: Units of Heat",
+   "questions": [
+    {
+     "id": "qii_1",
+     "num": "II-1",
+     "type": "mc",
+     "prompt": "The standard heat or work unit in SI",
+     "points": 2,
+     "topic": "b",
+     "answerSource": "key",
+     "explanation": "The joule (N·m) is the SI unit of energy, heat and work.",
+     "choices": [
+      "Milliwatt-hour",
+      "BTU",
+      "calorie",
+      "Joule",
+      "Erg",
+      "Foot-pound",
+      "Electron-volt (eV)"
+     ],
+     "answer": 3
+    },
+    {
+     "id": "qii_2",
+     "num": "II-2",
+     "type": "mc",
+     "prompt": "The energy needed to increase the temperature of a gram of water by 1 °C",
+     "points": 2,
+     "topic": "b",
+     "answerSource": "key",
+     "explanation": "That is the definition of the (small) calorie, about 4.184 J.",
+     "choices": [
+      "Milliwatt-hour",
+      "BTU",
+      "calorie",
+      "Joule",
+      "Erg",
+      "Foot-pound",
+      "Electron-volt (eV)"
+     ],
+     "answer": 2
+    },
+    {
+     "id": "qii_3",
+     "num": "II-3",
+     "type": "mc",
+     "prompt": "Equivalent to approximately 1055 J",
+     "points": 2,
+     "topic": "b",
+     "answerSource": "key",
+     "explanation": "1 British thermal unit ≈ 1055 J.",
+     "choices": [
+      "Milliwatt-hour",
+      "BTU",
+      "calorie",
+      "Joule",
+      "Erg",
+      "Foot-pound",
+      "Electron-volt (eV)"
+     ],
+     "answer": 1
+    },
+    {
+     "id": "qii_4",
+     "num": "II-4",
+     "type": "mc",
+     "prompt": "Equivalent to approximately 0.00129 BTU",
+     "points": 2,
+     "topic": "b",
+     "answerSource": "key",
+     "explanation": "1 foot-pound = 1.356 J = 1.356/1055 BTU ≈ 0.00129 BTU.",
+     "choices": [
+      "Milliwatt-hour",
+      "BTU",
+      "calorie",
+      "Joule",
+      "Erg",
+      "Foot-pound",
+      "Electron-volt (eV)"
+     ],
+     "answer": 5
+    },
+    {
+     "id": "qii_5",
+     "num": "II-5",
+     "type": "mc",
+     "prompt": "Equivalent to exactly 100 nJ",
+     "points": 2,
+     "topic": "b",
+     "answerSource": "key",
+     "explanation": "1 erg = 10⁻⁷ J = 100 nJ exactly (the CGS energy unit, dyne·cm).",
+     "choices": [
+      "Milliwatt-hour",
+      "BTU",
+      "calorie",
+      "Joule",
+      "Erg",
+      "Foot-pound",
+      "Electron-volt (eV)"
+     ],
+     "answer": 4
+    },
+    {
+     "id": "qii_6",
+     "num": "II-6",
+     "type": "mc",
+     "prompt": "The energy needed to increase the temperature of a pound of water by 1 °F",
+     "points": 2,
+     "topic": "b",
+     "answerSource": "key",
+     "explanation": "That is the definition of the BTU.",
+     "choices": [
+      "Milliwatt-hour",
+      "BTU",
+      "calorie",
+      "Joule",
+      "Erg",
+      "Foot-pound",
+      "Electron-volt (eV)"
+     ],
+     "answer": 1
+    },
+    {
+     "id": "qii_7",
+     "num": "II-7",
+     "type": "mc",
+     "prompt": "Equivalent to a watt-second",
+     "points": 2,
+     "topic": "b",
+     "answerSource": "key",
+     "explanation": "1 W = 1 J/s, so 1 W·s = 1 J.",
+     "choices": [
+      "Milliwatt-hour",
+      "BTU",
+      "calorie",
+      "Joule",
+      "Erg",
+      "Foot-pound",
+      "Electron-volt (eV)"
+     ],
+     "answer": 3
+    },
+    {
+     "id": "qii_8",
+     "num": "II-8",
+     "type": "mc",
+     "prompt": "A food Calorie is equivalent to 1000 of these",
+     "points": 2,
+     "topic": "b",
+     "answerSource": "key",
+     "explanation": "A food Calorie (Cal) is a kilocalorie = 1000 calories.",
+     "choices": [
+      "Milliwatt-hour",
+      "BTU",
+      "calorie",
+      "Joule",
+      "Erg",
+      "Foot-pound",
+      "Electron-volt (eV)"
+     ],
+     "answer": 2
+    }
+   ],
+   "context": "Match the unit of heat to the most appropriate description. Answers may be used any number of times."
+  },
+  {
+   "title": "Section III: Heat Exchangers",
+   "questions": [
+    {
+     "id": "qiii_1",
+     "num": "III-1",
+     "type": "numeric",
+     "prompt": "If stream 1 flows concurrent with stream 4, and the outflow temperature of stream 4 is 77 °C, what is the effluent (outflow) temperature of stream 1?",
+     "points": 10,
+     "topic": "b",
+     "answerSource": "key",
+     "explanation": "Heat gained by stream 1 = heat lost by stream 4, and both are liquid water so c cancels: 10(T − 20) = 30(90 − 77) = 390, so T = 59 °C.",
+     "figures": [
+      {
+       "page": 4,
+       "imgs": [
+        "p4i1"
+       ]
+      }
+     ],
+     "value": 59,
+     "tol": 0.5,
+     "unit": "°C"
+    },
+    {
+     "id": "qiii_2a",
+     "num": "III-2a",
+     "type": "numeric",
+     "prompt": "What is the effluent (outflow) temperature of stream 1?",
+     "points": 5,
+     "topic": "c",
+     "answerSource": "key",
+     "explanation": "Stream 2 releases 5(1.996)(20) + 5(2257) + 5(4.184)(50) = 199.6 + 11,285 + 1046 = 12,530.6 kW. Heating stream 1 to 100 °C takes only 10(4.184)(80) = 3347 kW, so the rest boils part of stream 1, which stays at 100 °C.",
+     "context": "Stream 1 flows countercurrent to stream 2, and the outflow temperature of stream 2 is 50 °C.",
+     "figures": [
+      {
+       "page": 4,
+       "imgs": [
+        "p4i1"
+       ]
+      }
+     ],
+     "value": 100,
+     "tol": 0.5,
+     "unit": "°C"
+    },
+    {
+     "id": "qiii_2b",
+     "num": "III-2b",
+     "type": "numeric",
+     "prompt": "What is the percent composition of liquid water in stream 1's outflow?",
+     "points": 5,
+     "topic": "c",
+     "answerSource": "key",
+     "explanation": "Heat left over for boiling: 12,530.6 − 3347.2 = 9183.4 kW, which vaporizes 9183.4/2257 = 4.07 kg/s of the 10 kg/s. Liquid = 5.93/10 = 59% (key: 59-60%).",
+     "context": "Stream 1 flows countercurrent to stream 2, and the outflow temperature of stream 2 is 50 °C.",
+     "value": 59.3,
+     "tol": 0.8,
+     "unit": "%"
+    },
+    {
+     "id": "qiii_2c",
+     "num": "III-2c",
+     "type": "numeric",
+     "prompt": "What is the percent composition of water vapor in stream 1's outflow?",
+     "points": 5,
+     "topic": "c",
+     "answerSource": "key",
+     "explanation": "4.07 kg/s of the 10 kg/s is vaporized: 4.07/10 = 41% vapor (key: 40-41%).",
+     "context": "Stream 1 flows countercurrent to stream 2, and the outflow temperature of stream 2 is 50 °C.",
+     "value": 40.7,
+     "tol": 0.8,
+     "unit": "%"
+    },
+    {
+     "id": "qiii_3a",
+     "num": "III-3a",
+     "type": "numeric",
+     "prompt": "What is the effluent temperature of stream 1?",
+     "points": 2.5,
+     "topic": "b",
+     "answerSource": "key",
+     "explanation": "Streams 1 and 3 both enter at 20 °C, so they are already in thermal equilibrium and no heat is transferred: stream 1 leaves at 20 °C.",
+     "context": "Stream 1 flows countercurrent to stream 3.",
+     "value": 20,
+     "tol": 0.5,
+     "unit": "°C"
+    },
+    {
+     "id": "qiii_3b",
+     "num": "III-3b",
+     "type": "numeric",
+     "prompt": "What is the effluent temperature of stream 3?",
+     "points": 2.5,
+     "topic": "b",
+     "answerSource": "key",
+     "explanation": "With no temperature difference there is no heat flow, so stream 3 also leaves at 20 °C.",
+     "context": "Stream 1 flows countercurrent to stream 3.",
+     "value": 20,
+     "tol": 0.5,
+     "unit": "°C"
+    }
+   ],
+   "context": "A heat exchanger transfers heat from a hotter fluid stream to a cooler one without mixing them. In a concurrent exchanger the streams flow in the same direction, so they leave closer to equilibrium with each other. In a countercurrent exchanger they flow in opposite directions, so the outflow of stream 1 moves toward equilibrium with the inflow of stream 2, and vice versa. The heat lost by the hot stream is completely absorbed by the cool stream (no external heat loss). Use 2 significant figures; answers in °C.\n\nStream | Mass flow rate | Composition | Temperature\n1 | 10 kg/s | 100% liquid water | 20 °C\n2 | 5 kg/s | 100% water vapor | 120 °C\n3 | 100 kg/s | 100% liquid ethanol | 20 °C\n4 | 30 kg/s | 100% liquid water | 90 °C\n\nWater ΔH_vap = 2257 kJ/kg; water ΔH_fus = 334 kJ/kg; c(liquid water) = 4.184 kJ/(kg·°C); c(water vapor) = 1.996 kJ/(kg·°C); c(liquid ethanol) = 2.437 kJ/(kg·°C); boiling point of water 100 °C; boiling point of ethanol 78.4 °C."
+  },
+  {
+   "title": "Section IV: Stirling Cycle",
+   "questions": [
+    {
+     "id": "qiv_1",
+     "num": "IV-1",
+     "type": "multi",
+     "prompt": "Choose the stage(s) that involve work.",
+     "points": 2,
+     "topic": "g",
+     "answerSource": "key",
+     "explanation": "Work requires a volume change: only the isothermal stages A→B (expansion) and C→D (compression) change volume; the isochoric stages do no work.",
+     "figures": [
+      {
+       "page": 6,
+       "imgs": [
+        "p6i1"
+       ]
+      }
+     ],
+     "choices": [
+      "A→B",
+      "B→C",
+      "C→D",
+      "D→A"
+     ],
+     "answers": [
+      0,
+      2
+     ]
+    },
+    {
+     "id": "qiv_2a",
+     "num": "IV-2a",
+     "type": "mc",
+     "prompt": "For stage A→B, does the stage involve a net transfer of energy into the system, out of the system, or no net energy transfer?",
+     "points": 1,
+     "topic": "g",
+     "answerSource": "key",
+     "explanation": "Isothermal: ΔU = 0, so the heat absorbed equals the work done by the gas; no net energy transfer.",
+     "figures": [
+      {
+       "page": 6,
+       "imgs": [
+        "p6i1"
+       ]
+      }
+     ],
+     "choices": [
+      "Into the system",
+      "Out of the system",
+      "No net transfer"
+     ],
+     "answer": 2
+    },
+    {
+     "id": "qiv_2b",
+     "num": "IV-2b",
+     "type": "mc",
+     "prompt": "For stage B→C, does the stage involve a net transfer of energy into the system, out of the system, or no net energy transfer?",
+     "points": 1,
+     "topic": "g",
+     "answerSource": "key",
+     "explanation": "Isochoric cooling from 373 K to 273 K: heat leaves and the internal energy drops.",
+     "figures": [
+      {
+       "page": 6,
+       "imgs": [
+        "p6i1"
+       ]
+      }
+     ],
+     "choices": [
+      "Into the system",
+      "Out of the system",
+      "No net transfer"
+     ],
+     "answer": 1
+    },
+    {
+     "id": "qiv_2c",
+     "num": "IV-2c",
+     "type": "mc",
+     "prompt": "For stage C→D, does the stage involve a net transfer of energy into the system, out of the system, or no net energy transfer?",
+     "points": 1,
+     "topic": "g",
+     "answerSource": "key",
+     "explanation": "Isothermal: ΔU = 0; the work done on the gas leaves as heat, so there is no net transfer.",
+     "figures": [
+      {
+       "page": 6,
+       "imgs": [
+        "p6i1"
+       ]
+      }
+     ],
+     "choices": [
+      "Into the system",
+      "Out of the system",
+      "No net transfer"
+     ],
+     "answer": 2
+    },
+    {
+     "id": "qiv_2d",
+     "num": "IV-2d",
+     "type": "mc",
+     "prompt": "For stage D→A, does the stage involve a net transfer of energy into the system, out of the system, or no net energy transfer?",
+     "points": 1,
+     "topic": "g",
+     "answerSource": "key",
+     "explanation": "Isochoric heating from 273 K to 373 K: heat flows in and the internal energy rises.",
+     "figures": [
+      {
+       "page": 6,
+       "imgs": [
+        "p6i1"
+       ]
+      }
+     ],
+     "choices": [
+      "Into the system",
+      "Out of the system",
+      "No net transfer"
+     ],
+     "answer": 0
+    },
+    {
+     "id": "qiv_3a",
+     "num": "IV-3a",
+     "type": "mc",
+     "prompt": "Which process corresponds to row a of the formula sheet's Heat Engine table?",
+     "points": 1,
+     "topic": "f",
+     "answerSource": "key",
+     "explanation": "w = 0 means no volume change: isochoric.",
+     "context": "Formula sheet, Heat Engine section (q = heat into system, w = work by system, ΔU = q − w):\nRow | q | w | ΔU\na | n·Cv·ΔT | 0 | n·Cv·ΔT\nb | n·Cp·ΔT | P·ΔV = n·R·ΔT | n·Cv·ΔT\nc | n·R·T·ln(Vf/Vi) | n·R·T·ln(Vf/Vi) | 0\nd | 0 | −n·Cv·ΔT | n·Cv·ΔT",
+     "choices": [
+      "Isobaric",
+      "Isochoric",
+      "Adiabatic",
+      "Isothermal"
+     ],
+     "answer": 1
+    },
+    {
+     "id": "qiv_3b",
+     "num": "IV-3b",
+     "type": "mc",
+     "prompt": "Which process corresponds to row b of the formula sheet's Heat Engine table?",
+     "points": 1,
+     "topic": "f",
+     "answerSource": "key",
+     "explanation": "w = PΔV and q = nCpΔT: constant pressure, isobaric.",
+     "context": "Formula sheet, Heat Engine section (q = heat into system, w = work by system, ΔU = q − w):\nRow | q | w | ΔU\na | n·Cv·ΔT | 0 | n·Cv·ΔT\nb | n·Cp·ΔT | P·ΔV = n·R·ΔT | n·Cv·ΔT\nc | n·R·T·ln(Vf/Vi) | n·R·T·ln(Vf/Vi) | 0\nd | 0 | −n·Cv·ΔT | n·Cv·ΔT",
+     "choices": [
+      "Isobaric",
+      "Isochoric",
+      "Adiabatic",
+      "Isothermal"
+     ],
+     "answer": 0
+    },
+    {
+     "id": "qiv_3c",
+     "num": "IV-3c",
+     "type": "mc",
+     "prompt": "Which process corresponds to row c of the formula sheet's Heat Engine table?",
+     "points": 1,
+     "topic": "f",
+     "answerSource": "key",
+     "explanation": "ΔU = 0 (T constant) and q = w = nRT ln(Vf/Vi): isothermal.",
+     "context": "Formula sheet, Heat Engine section (q = heat into system, w = work by system, ΔU = q − w):\nRow | q | w | ΔU\na | n·Cv·ΔT | 0 | n·Cv·ΔT\nb | n·Cp·ΔT | P·ΔV = n·R·ΔT | n·Cv·ΔT\nc | n·R·T·ln(Vf/Vi) | n·R·T·ln(Vf/Vi) | 0\nd | 0 | −n·Cv·ΔT | n·Cv·ΔT",
+     "choices": [
+      "Isobaric",
+      "Isochoric",
+      "Adiabatic",
+      "Isothermal"
+     ],
+     "answer": 3
+    },
+    {
+     "id": "qiv_3d",
+     "num": "IV-3d",
+     "type": "mc",
+     "prompt": "Which process corresponds to row d of the formula sheet's Heat Engine table?",
+     "points": 1,
+     "topic": "f",
+     "answerSource": "key",
+     "explanation": "q = 0: adiabatic, so all work comes from internal energy.",
+     "context": "Formula sheet, Heat Engine section (q = heat into system, w = work by system, ΔU = q − w):\nRow | q | w | ΔU\na | n·Cv·ΔT | 0 | n·Cv·ΔT\nb | n·Cp·ΔT | P·ΔV = n·R·ΔT | n·Cv·ΔT\nc | n·R·T·ln(Vf/Vi) | n·R·T·ln(Vf/Vi) | 0\nd | 0 | −n·Cv·ΔT | n·Cv·ΔT",
+     "choices": [
+      "Isobaric",
+      "Isochoric",
+      "Adiabatic",
+      "Isothermal"
+     ],
+     "answer": 2
+    },
+    {
+     "id": "qiv_4a",
+     "num": "IV-4a",
+     "type": "numeric",
+     "prompt": "Calculate the heat q for stage A→B (3 significant figures, in J).",
+     "points": 2,
+     "topic": "g",
+     "answerSource": "key",
+     "explanation": "Isothermal at 373 K: q = w = nRT ln(V_B/V_A) = (1)(8.314)(373) ln(10/2) = 4991 J ≈ 4990 J.",
+     "context": "Use the Heat Engine formulas: isothermal q = w = nRT ln(Vf/Vi); isochoric q = nCvΔT, w = 0.",
+     "value": 4990,
+     "tol": 10,
+     "unit": "J"
+    },
+    {
+     "id": "qiv_4b",
+     "num": "IV-4b",
+     "type": "numeric",
+     "prompt": "Calculate the work w (by the system) for stage A→B (in J).",
+     "points": 2,
+     "topic": "g",
+     "answerSource": "key",
+     "explanation": "Isothermal, so ΔU = 0 and w = q = 4990 J.",
+     "context": "Use the Heat Engine formulas: isothermal q = w = nRT ln(Vf/Vi); isochoric q = nCvΔT, w = 0.",
+     "value": 4990,
+     "tol": 10,
+     "unit": "J"
+    },
+    {
+     "id": "qiv_4c",
+     "num": "IV-4c",
+     "type": "numeric",
+     "prompt": "Calculate the heat q for stage B→C (in J). (Include the sign.)",
+     "points": 2,
+     "topic": "g",
+     "answerSource": "key",
+     "explanation": "Isochoric: q = nCvΔT = (1)(20.785)(273 − 373) = −2079 J ≈ −2080 J.",
+     "context": "Use the Heat Engine formulas: isothermal q = w = nRT ln(Vf/Vi); isochoric q = nCvΔT, w = 0.",
+     "value": -2080,
+     "tol": 10,
+     "unit": "J"
+    },
+    {
+     "id": "qiv_4d",
+     "num": "IV-4d",
+     "type": "numeric",
+     "prompt": "Calculate the work w for stage B→C (in J).",
+     "points": 2,
+     "topic": "g",
+     "answerSource": "key",
+     "explanation": "No volume change, so w = 0.",
+     "context": "Use the Heat Engine formulas: isothermal q = w = nRT ln(Vf/Vi); isochoric q = nCvΔT, w = 0.",
+     "value": 0,
+     "tol": 0,
+     "unit": "J"
+    },
+    {
+     "id": "qiv_4e",
+     "num": "IV-4e",
+     "type": "numeric",
+     "prompt": "Calculate the heat q for stage C→D (in J). (Include the sign.)",
+     "points": 2,
+     "topic": "g",
+     "answerSource": "key",
+     "explanation": "Isothermal at 273 K: q = nRT ln(V_D/V_C) = (1)(8.314)(273) ln(2/10) = −3653 J ≈ −3650 J.",
+     "context": "Use the Heat Engine formulas: isothermal q = w = nRT ln(Vf/Vi); isochoric q = nCvΔT, w = 0.",
+     "value": -3650,
+     "tol": 10,
+     "unit": "J"
+    },
+    {
+     "id": "qiv_4f",
+     "num": "IV-4f",
+     "type": "numeric",
+     "prompt": "Calculate the work w (by the system) for stage C→D (in J). (Include the sign.)",
+     "points": 2,
+     "topic": "g",
+     "answerSource": "key",
+     "explanation": "Isothermal, so w = q = −3650 J (work is done on the gas).",
+     "context": "Use the Heat Engine formulas: isothermal q = w = nRT ln(Vf/Vi); isochoric q = nCvΔT, w = 0.",
+     "value": -3650,
+     "tol": 10,
+     "unit": "J"
+    },
+    {
+     "id": "qiv_4g",
+     "num": "IV-4g",
+     "type": "numeric",
+     "prompt": "Calculate the heat q for stage D→A (in J).",
+     "points": 2,
+     "topic": "g",
+     "answerSource": "key",
+     "explanation": "Isochoric: q = nCvΔT = (1)(20.785)(373 − 273) = +2079 J ≈ 2080 J.",
+     "context": "Use the Heat Engine formulas: isothermal q = w = nRT ln(Vf/Vi); isochoric q = nCvΔT, w = 0.",
+     "value": 2080,
+     "tol": 10,
+     "unit": "J"
+    },
+    {
+     "id": "qiv_4h",
+     "num": "IV-4h",
+     "type": "numeric",
+     "prompt": "Calculate the work w for stage D→A (in J).",
+     "points": 2,
+     "topic": "g",
+     "answerSource": "key",
+     "explanation": "No volume change, so w = 0.",
+     "context": "Use the Heat Engine formulas: isothermal q = w = nRT ln(Vf/Vi); isochoric q = nCvΔT, w = 0.",
+     "value": 0,
+     "tol": 0,
+     "unit": "J"
+    },
+    {
+     "id": "qiv_5",
+     "num": "IV-5",
+     "type": "numeric",
+     "prompt": "What is the efficiency of this cycle, as a decimal? Use e = W_cycle/Q_in and 2 significant figures.",
+     "points": 3,
+     "topic": "g",
+     "answerSource": "key",
+     "explanation": "W_cycle = 4990 − 3650 = 1340 J; Q_in = 4990 + 2080 = 7070 J (the stages with positive q); e = 1340/7070 = 0.19 (19%).",
+     "value": 0.19,
+     "tol": 0.005
+    },
+    {
+     "id": "qiv_6",
+     "num": "IV-6",
+     "type": "numeric",
+     "prompt": "If the same hot and cold reservoirs were used in a Carnot cycle, what is the highest possible efficiency, as a decimal (2 significant figures)?",
+     "points": 2,
+     "topic": "g",
+     "answerSource": "key",
+     "explanation": "e_Carnot = 1 − T_C/T_H = 1 − 273/373 = 0.27 (27%).",
+     "value": 0.27,
+     "tol": 0.005
+    },
+    {
+     "id": "qiv_7",
+     "num": "IV-7",
+     "type": "numeric",
+     "prompt": "After one full cycle C→D→A→B→C, what is the change in the internal energy of the gas (ΔU)?",
+     "points": 2,
+     "topic": "e",
+     "answerSource": "key",
+     "explanation": "Internal energy is a state function; the gas returns to its starting state, so ΔU = 0.",
+     "value": 0,
+     "tol": 0.001,
+     "unit": "J"
+    }
+   ],
+   "context": "An ideal Stirling cycle for 1 mol of ideal H₂ gas. A→B and C→D are isothermal; B→C and D→A are isochoric. Hot reservoir (A→B) T_H = 373 K; cold reservoir (C→D) T_C = 273 K. R = 8.314 J/(mol·K); Cv = 5R/2 = 20.785 J/(mol·K); Cp = 7R/2 = 29.099 J/(mol·K).\n\nPoint | Pressure | Volume\nA | 10 Pa | 2 m³\nB | 5 Pa | 10 m³\nC | 2 Pa | 10 m³\nD | 5 Pa | 2 m³"
+  },
+  {
+   "title": "Section V: Short Questions",
+   "questions": [
+    {
+     "id": "qv_1a",
+     "num": "V-1a",
+     "type": "numeric",
+     "prompt": "Use the data to determine the minimum temperature at which the reaction occurs spontaneously (3 significant figures, in K).",
+     "points": 12,
+     "topic": "e",
+     "answerSource": "key",
+     "explanation": "ΔH = (−110.5) − (−241.8) = 131.3 kJ/mol; ΔS = (0.1307 + 0.1977) − (0.1888 + 0.0057) = 0.1339 kJ/(mol·K). ΔG = 0 when T = ΔH/ΔS = 131.3/0.1339 = 980.6 K (key: 980-981 K); above this ΔG < 0.",
+     "context": "H₂O(g) + C(s, graphite) → H₂(g) + CO(g)\n\nSubstance | ΔH_form (kJ/mol) | S (kJ/(mol·K))\nH₂O(g) | −241.8 | 0.1888\nC(s, graphite) | 0 | 0.0057\nH₂(g) | 0 | 0.1307\nCO(g) | −110.5 | 0.1977",
+     "value": 981,
+     "tol": 1,
+     "unit": "K"
+    },
+    {
+     "id": "qv_1b",
+     "num": "V-1b",
+     "type": "mc",
+     "prompt": "Is the reaction endothermic or exothermic?",
+     "points": 3,
+     "topic": "e",
+     "answerSource": "key",
+     "explanation": "ΔH = +131.3 kJ/mol is positive, so the reaction absorbs heat: endothermic.",
+     "context": "H₂O(g) + C(s, graphite) → H₂(g) + CO(g)\n\nSubstance | ΔH_form (kJ/mol) | S (kJ/(mol·K))\nH₂O(g) | −241.8 | 0.1888\nC(s, graphite) | 0 | 0.0057\nH₂(g) | 0 | 0.1307\nCO(g) | −110.5 | 0.1977",
+     "choices": [
+      "Endothermic",
+      "Exothermic"
+     ],
+     "answer": 0
+    },
+    {
+     "id": "qv_2a",
+     "num": "V-2a",
+     "type": "mc",
+     "prompt": "For a forward reaction to be spontaneous at all temperatures",
+     "points": 2,
+     "topic": "e",
+     "answerSource": "key",
+     "explanation": "With ΔH < 0 and ΔS > 0, both terms make ΔG negative at every T.",
+     "context": "According to the Gibbs free energy equation ΔG = ΔH − TΔS, choose the signs of ΔH and ΔS that make the statement true.",
+     "choices": [
+      "ΔH = −, ΔS = +",
+      "ΔH = +, ΔS = −",
+      "ΔH = +, ΔS = +",
+      "ΔH = −, ΔS = −"
+     ],
+     "answer": 0
+    },
+    {
+     "id": "qv_2b",
+     "num": "V-2b",
+     "type": "mc",
+     "prompt": "For the reverse reaction to be spontaneous at all temperatures",
+     "points": 2,
+     "topic": "e",
+     "answerSource": "key",
+     "explanation": "With ΔH > 0 and ΔS < 0, ΔG is positive at every T for the forward reaction, so the reverse is always spontaneous.",
+     "context": "According to the Gibbs free energy equation ΔG = ΔH − TΔS, choose the signs of ΔH and ΔS that make the statement true.",
+     "choices": [
+      "ΔH = −, ΔS = +",
+      "ΔH = +, ΔS = −",
+      "ΔH = +, ΔS = +",
+      "ΔH = −, ΔS = −"
+     ],
+     "answer": 1
+    },
+    {
+     "id": "qv_2c",
+     "num": "V-2c",
+     "type": "mc",
+     "prompt": "For a forward reaction to be spontaneous above a certain temperature",
+     "points": 2,
+     "topic": "e",
+     "answerSource": "key",
+     "explanation": "ΔH > 0 and ΔS > 0: the −TΔS term wins only at high T (T > ΔH/ΔS).",
+     "context": "According to the Gibbs free energy equation ΔG = ΔH − TΔS, choose the signs of ΔH and ΔS that make the statement true.",
+     "choices": [
+      "ΔH = −, ΔS = +",
+      "ΔH = +, ΔS = −",
+      "ΔH = +, ΔS = +",
+      "ΔH = −, ΔS = −"
+     ],
+     "answer": 2
+    },
+    {
+     "id": "qv_2d",
+     "num": "V-2d",
+     "type": "mc",
+     "prompt": "For a forward reaction to be spontaneous below a certain temperature",
+     "points": 2,
+     "topic": "e",
+     "answerSource": "key",
+     "explanation": "ΔH < 0 and ΔS < 0: the favorable ΔH wins only at low T (T < ΔH/ΔS).",
+     "context": "According to the Gibbs free energy equation ΔG = ΔH − TΔS, choose the signs of ΔH and ΔS that make the statement true.",
+     "choices": [
+      "ΔH = −, ΔS = +",
+      "ΔH = +, ΔS = −",
+      "ΔH = +, ΔS = +",
+      "ΔH = −, ΔS = −"
+     ],
+     "answer": 3
+    },
+    {
+     "id": "qv_3",
+     "num": "V-3",
+     "type": "numeric",
+     "prompt": "In the design for one of Cornell's Chemical Engineering cars, a metal reaction vessel transfers heat from the liquid inside to thermoelectric (TEG) plates on the outside surface. The cube-shaped vessel has sides each with an area of 0.1 m² and a thickness of 0.001 m. The temperature within the vessel is 100 °C and the temperature of the plates outside is 20 °C. The thermal conductivity k is 1 W/(m·°C). What is the magnitude of the rate of heat transfer (in J/s) through one side of the vessel? Use 1 significant figure.",
+     "points": 8,
+     "topic": "d",
+     "answerSource": "key",
+     "explanation": "Fourier's law: q = kAΔT/d = (1 J/(s·m·°C))(0.1 m²)(80 °C)/(0.001 m) = 8000 J/s.",
+     "value": 8000,
+     "tol": 50,
+     "unit": "J/s"
+    },
+    {
+     "id": "qv_4",
+     "num": "V-4",
+     "type": "numeric",
+     "prompt": "Use the Clausius-Clapeyron equation, ln(P₂/P₁) = −(ΔH°vap/R)(1/T₂ − 1/T₁), to determine ΔH°vap (in joules per mole) of a liquid whose vapor pressures are P₁ = 92 Torr at T₁ = 296 K and P₂ = 760 Torr at T₂ = 318 K. Use 3 significant figures.",
+     "points": 5,
+     "topic": "c",
+     "answerSource": "key",
+     "explanation": "ln(760/92) = 2.1115; 1/296 − 1/318 = 2.337×10⁻⁴ K⁻¹. ΔH = (8.314)(2.1115)/(2.337×10⁻⁴) = 75,100 J/mol (75.1 kJ/mol).",
+     "value": 75100,
+     "tol": 300,
+     "unit": "J/mol"
+    },
+    {
+     "id": "qv_5a",
+     "num": "V-5a",
+     "type": "mc",
+     "prompt": "True or false: the enthalpy of formation of an element is always equal to zero.",
+     "points": 2,
+     "topic": "e",
+     "answerSource": "key",
+     "explanation": "Only an element in its standard state (e.g., O₂ gas, graphite) has ΔH_f = 0; other forms like ozone or diamond do not, so 'always' makes it false.",
+     "choices": [
+      "True",
+      "False"
+     ],
+     "answer": 1
+    },
+    {
+     "id": "qv_5b",
+     "num": "V-5b",
+     "type": "mc",
+     "prompt": "True or false: Nicolas Léonard Sadi Carnot is known as the Father of Thermodynamics.",
+     "points": 2,
+     "topic": "h",
+     "answerSource": "key",
+     "explanation": "Sadi Carnot's 1824 analysis of heat engines founded the field, and he is often called the father of thermodynamics.",
+     "choices": [
+      "True",
+      "False"
+     ],
+     "answer": 0
+    }
+   ]
+  }
+ ]
+}

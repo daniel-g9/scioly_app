@@ -1,0 +1,759 @@
+{
+ "id": "umso19",
+ "title": "University of Michigan Invitational 2019",
+ "tournament": "University of Michigan Invitational",
+ "year": 2019,
+ "division": "C",
+ "timeLimit": 50,
+ "officialKey": true,
+ "notes": "Answers are from the official key (2nd annual UMSO); the answer document has no extra questions. Four key answers were corrected: 9 (0.186 is the mole fraction; the partial pressure is 0.372 atm), 25 (v₄ = 287, not 2867 m³/kg), 26 (ΔH = cpΔT = 2.01 × 10⁵ J/kg) and 27 (ΔE = cvΔT = 1.08 × 10⁶ J/kg).",
+ "skipped": [],
+ "sections": [
+  {
+   "title": "History of Thermodynamics",
+   "questions": [
+    {
+     "id": "q1",
+     "num": "1",
+     "type": "mc",
+     "prompt": "Who is the French engineer known as the \"father of thermodynamics\" for writing Reflections on the Motive Power of Fire?",
+     "points": 1,
+     "topic": "h",
+     "answerSource": "key",
+     "explanation": "Sadi Carnot's 1824 Réflexions sur la puissance motrice du feu introduced the ideal heat engine and the Carnot cycle.",
+     "choices": [
+      "Nicolas Léonard Sadi Carnot",
+      "James Clerk Maxwell",
+      "Ludwig Eduard Boltzmann",
+      "Joseph Louis Gay-Lussac"
+     ],
+     "answer": 0
+    },
+    {
+     "id": "q2",
+     "num": "2",
+     "type": "mc",
+     "prompt": "Who invented the first steam engine?",
+     "points": 1,
+     "topic": "h",
+     "answerSource": "key",
+     "explanation": "Thomas Savery patented the first practical steam-powered pump in 1698, before Newcomen's (1712) and Watt's engines.",
+     "choices": [
+      "Nicolas Léonard Sadi Carnot",
+      "George Brayton",
+      "James Atkinson",
+      "Thomas Savery"
+     ],
+     "answer": 3
+    },
+    {
+     "id": "q3",
+     "num": "3",
+     "type": "mc",
+     "prompt": "Who played a major role in the development of statistical mechanics?",
+     "points": 1,
+     "topic": "h",
+     "answerSource": "key",
+     "explanation": "The key gives Maxwell (Maxwell-Boltzmann distribution, kinetic theory). Gibbs, who coined the term 'statistical mechanics', is also a defensible choice, but the key accepts only Maxwell.",
+     "choices": [
+      "Robert Hooke",
+      "James Clerk Maxwell",
+      "Thomas Newcomen",
+      "Willard Gibbs"
+     ],
+     "answer": 1
+    }
+   ]
+  },
+  {
+   "title": "Temperature, Temperature Scales and Conversions",
+   "questions": [
+    {
+     "id": "q4",
+     "num": "4",
+     "type": "numeric",
+     "prompt": "Convert 365.4 Rankine to Celsius.",
+     "points": 1,
+     "topic": "a",
+     "answerSource": "key",
+     "explanation": "K = °R × 5/9 = 203.0 K; °C = K − 273.15 = −70.15 °C.",
+     "value": -70.15,
+     "tol": 0.1,
+     "unit": "°C"
+    },
+    {
+     "id": "q5",
+     "num": "5",
+     "type": "short",
+     "prompt": "The ___ Law of Thermodynamics is the assumption used in thermometers.",
+     "points": 1,
+     "topic": "e",
+     "answerSource": "key",
+     "explanation": "The zeroth law: two bodies each in thermal equilibrium with a third (the thermometer) are in equilibrium with each other, which makes temperature measurable.",
+     "accept": [
+      "zeroth",
+      "0th",
+      "zeroth law",
+      "zero"
+     ]
+    },
+    {
+     "id": "q6",
+     "num": "6",
+     "type": "mc",
+     "prompt": "A friend claims to have invented a device that can separate a mixture of fluids without any energy input. You know this is not true because it violates:",
+     "points": 2,
+     "topic": "e",
+     "answerSource": "key",
+     "explanation": "Unmixing lowers entropy; without work input (and heat rejected) the total entropy would decrease, violating the second law. Energy is not the issue, so the first law isn't broken.",
+     "choices": [
+      "The first law of thermodynamics",
+      "The second law of thermodynamics",
+      "The third law of thermodynamics",
+      "The zeroth law of thermodynamics"
+     ],
+     "answer": 1
+    },
+    {
+     "id": "q7a",
+     "num": "7a",
+     "type": "numeric",
+     "prompt": "A temperature difference of 1 C° is equivalent to how many degrees H? (This asks about a change in temperature, not a specific temperature.)",
+     "points": 1,
+     "topic": "a",
+     "answerSource": "key",
+     "explanation": "100 C° spans 500 − 30 = 470 H°, so 1 C° = 4.70 H°.",
+     "context": "Your friend creates a temperature scale in which the freezing point of water (0 °C) is 30 °H and the boiling point of water (100 °C) is 500 °H.",
+     "value": 4.7,
+     "tol": 0.01,
+     "unit": "H°"
+    },
+    {
+     "id": "q7b",
+     "num": "7b",
+     "type": "free",
+     "prompt": "Write a formula that converts a temperature from °C to °H (for example, F = C × 9/5 + 32).",
+     "points": 2,
+     "topic": "a",
+     "answerSource": "key",
+     "explanation": "Linear scale: slope = 470 H° per 100 C°, and 0 °C maps to 30 °H.",
+     "context": "Your friend creates a temperature scale in which the freezing point of water (0 °C) is 30 °H and the boiling point of water (100 °C) is 500 °H.",
+     "rubric": [
+      {
+       "text": "Slope 4.7 (470/100) multiplying °C",
+       "pts": 1
+      },
+      {
+       "text": "Offset +30: °H = 4.7 × °C + 30",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "°H = (470/100) × °C + 30 = 4.7 × °C + 30."
+    },
+    {
+     "id": "q7c",
+     "num": "7c",
+     "type": "numeric",
+     "prompt": "What would a temperature of 300 °C be in °H?",
+     "points": 1,
+     "topic": "a",
+     "answerSource": "key",
+     "explanation": "°H = 4.7 × 300 + 30 = 1440 °H.",
+     "context": "Your friend creates a temperature scale in which the freezing point of water (0 °C) is 30 °H and the boiling point of water (100 °C) is 500 °H.",
+     "value": 1440,
+     "tol": 2,
+     "unit": "°H"
+    }
+   ],
+   "context": "Numerical answers should have 3 significant figures (the original test gave half credit for 2 or fewer)."
+  },
+  {
+   "title": "Phases of Matter",
+   "questions": [
+    {
+     "id": "q8",
+     "num": "8",
+     "type": "numeric",
+     "prompt": "A gas in a rigid container at 1 atm has its temperature increased from 50 °C to 100 °C. What is the new pressure inside the container?",
+     "points": 1,
+     "topic": "f",
+     "answerSource": "key",
+     "explanation": "Constant volume (Gay-Lussac): P₂ = P₁ × T₂/T₁ = 1 × 373.15/323.15 = 1.15 atm. Use kelvin, not °C.",
+     "value": 1.15,
+     "tol": 0.01,
+     "unit": "atm"
+    },
+    {
+     "id": "q9",
+     "num": "9",
+     "type": "numeric",
+     "prompt": "What is the partial pressure of species A in the system?",
+     "points": 3,
+     "topic": "f",
+     "answerSource": "corrected",
+     "explanation": "Moles: A = 60/18 = 3.33, B = 10/32 = 0.313, C = 200/14 = 14.29; total 17.93 mol. x_A = 0.186, so P_A = x_A × 2 atm = 0.372 atm. (Corrected: the key's 0.186 atm is the mole fraction, not yet multiplied by the 2 atm total pressure.)",
+     "context": "A mixture of three ideal gases A, B and C is in a rigid container. System pressure = 2 atm.\nSpecies | Molar mass | Mass (g)\nA | 18 g/mol | 60\nB | 32 g/mol | 10\nC | 14 g/mol | 200",
+     "value": 0.372,
+     "tol": 0.004,
+     "unit": "atm"
+    },
+    {
+     "id": "q10",
+     "num": "10",
+     "type": "numeric",
+     "prompt": "If the system is at 25 °C, what is the volume of the system in liters?",
+     "points": 2,
+     "topic": "f",
+     "answerSource": "key",
+     "explanation": "V = nRT/P = 17.93 mol × 0.08206 L·atm/mol·K × 298.15 K / 2 atm = 219 L.",
+     "context": "A mixture of three ideal gases A, B and C is in a rigid container. System pressure = 2 atm.\nSpecies | Molar mass | Mass (g)\nA | 18 g/mol | 60\nB | 32 g/mol | 10\nC | 14 g/mol | 200",
+     "value": 219,
+     "tol": 2,
+     "unit": "L"
+    },
+    {
+     "id": "q11",
+     "num": "11",
+     "type": "free",
+     "prompt": "Write in the phases of the substance in each region of the phase diagram.",
+     "points": 1,
+     "topic": "c",
+     "answerSource": "key",
+     "explanation": "Solids are favored at low T, gases at low P and high T, liquids in between.",
+     "context": "Use the phase diagram of water (pressure in atm vs. temperature in K; triple point at 273.2 K and 0.006 atm, critical point at 647 K and 218 atm) with marked points a, b and c.",
+     "figures": [
+      {
+       "page": 5,
+       "imgs": [
+        "p5i1"
+       ]
+      }
+     ],
+     "rubric": [
+      {
+       "text": "Left (high pressure, low temperature): solid; upper middle: liquid; lower right (low pressure / high temperature): gas",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Left of the steep melting line: solid (ice). Between the melting line and the vaporization curve (upper middle): liquid. Below/right of the vaporization and sublimation curves: gas (vapor)."
+    },
+    {
+     "id": "q12",
+     "num": "12",
+     "type": "free",
+     "prompt": "What is the triple point of this substance? What does \"triple point\" mean?",
+     "points": 2,
+     "topic": "c",
+     "answerSource": "key",
+     "explanation": "Read it from the diagram where the three phase boundaries meet.",
+     "context": "Use the phase diagram of water (pressure in atm vs. temperature in K; triple point at 273.2 K and 0.006 atm, critical point at 647 K and 218 atm) with marked points a, b and c.",
+     "figures": [
+      {
+       "page": 5,
+       "imgs": [
+        "p5i1"
+       ]
+      }
+     ],
+     "rubric": [
+      {
+       "text": "273.2 K (273.16 K) and 0.006 atm",
+       "pts": 1
+      },
+      {
+       "text": "The only temperature and pressure at which solid, liquid and gas all coexist in equilibrium",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Water's triple point is at 273.2 K (0.01 °C) and 0.006 atm. It's the unique temperature and pressure at which the solid, liquid and gas phases can all exist together in equilibrium."
+    },
+    {
+     "id": "q13",
+     "num": "13",
+     "type": "short",
+     "prompt": "If a substance at point a underwent isobaric heating until it experienced a phase change, what would its new phase be?",
+     "points": 1,
+     "topic": "c",
+     "answerSource": "key",
+     "explanation": "Point a is in the solid region at a pressure above 1 atm; heating at constant pressure moves right and crosses the melting line into the liquid.",
+     "context": "Use the phase diagram of water (pressure in atm vs. temperature in K; triple point at 273.2 K and 0.006 atm, critical point at 647 K and 218 atm) with marked points a, b and c.",
+     "figures": [
+      {
+       "page": 5,
+       "imgs": [
+        "p5i1"
+       ]
+      }
+     ],
+     "accept": [
+      "liquid",
+      "water"
+     ]
+    },
+    {
+     "id": "q14",
+     "num": "14",
+     "type": "short",
+     "prompt": "If a substance at point b underwent isobaric cooling until it experienced a phase change, what would its new phase be?",
+     "points": 1,
+     "topic": "c",
+     "answerSource": "key",
+     "explanation": "Point b is in the liquid region just above the triple-point pressure; cooling at constant pressure moves left across the melting line into the solid.",
+     "context": "Use the phase diagram of water (pressure in atm vs. temperature in K; triple point at 273.2 K and 0.006 atm, critical point at 647 K and 218 atm) with marked points a, b and c.",
+     "figures": [
+      {
+       "page": 5,
+       "imgs": [
+        "p5i1"
+       ]
+      }
+     ],
+     "accept": [
+      "solid",
+      "ice"
+     ]
+    },
+    {
+     "id": "q15",
+     "num": "15",
+     "type": "short",
+     "prompt": "If a substance at point c underwent isothermal compression until it experienced a phase change, what would its new phase be?",
+     "points": 1,
+     "topic": "c",
+     "answerSource": "key",
+     "explanation": "Point c sits just left of the melting line near 273 K; compressing at constant temperature moves straight up, and because water's melting line slopes backwards, it crosses into the liquid.",
+     "context": "Use the phase diagram of water (pressure in atm vs. temperature in K; triple point at 273.2 K and 0.006 atm, critical point at 647 K and 218 atm) with marked points a, b and c.",
+     "figures": [
+      {
+       "page": 5,
+       "imgs": [
+        "p5i1"
+       ]
+      }
+     ],
+     "accept": [
+      "liquid",
+      "water"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Types of Heat Transfer",
+   "questions": [
+    {
+     "id": "q16",
+     "num": "16",
+     "type": "mc",
+     "prompt": "Heat transfer through bulk motion of a fluid",
+     "points": 1,
+     "topic": "d",
+     "answerSource": "key",
+     "explanation": "Convection carries heat by moving the fluid itself (currents).",
+     "choices": [
+      "Conduction",
+      "Convection",
+      "Radiation"
+     ],
+     "answer": 1
+    },
+    {
+     "id": "q17",
+     "num": "17",
+     "type": "mc",
+     "prompt": "Heat transfer through direct contact",
+     "points": 1,
+     "topic": "d",
+     "answerSource": "key",
+     "explanation": "Conduction passes energy between neighboring particles in contact.",
+     "choices": [
+      "Conduction",
+      "Convection",
+      "Radiation"
+     ],
+     "answer": 0
+    },
+    {
+     "id": "q18",
+     "num": "18",
+     "type": "mc",
+     "prompt": "Heat transfer without a medium",
+     "points": 1,
+     "topic": "d",
+     "answerSource": "key",
+     "explanation": "Radiation (electromagnetic waves) can cross a vacuum.",
+     "choices": [
+      "Conduction",
+      "Convection",
+      "Radiation"
+     ],
+     "answer": 2
+    }
+   ],
+   "context": "Match each type of heat transfer (conduction, convection, radiation) with its description."
+  },
+  {
+   "title": "Thermodynamic Laws and Processes: Brayton Cycle",
+   "questions": [
+    {
+     "id": "q19",
+     "num": "19",
+     "type": "free",
+     "prompt": "Derive the specific (per unit mass) form of the ideal gas law. Define R_sp = R divided by the molar mass of the working fluid, and write pressure in terms of ρ, R_sp and T (density is the inverse of specific volume).",
+     "points": 2,
+     "topic": "f",
+     "answerSource": "key",
+     "explanation": "n/m = 1/M, so R/M = R_sp, the gas constant for that specific gas (287 J/kg·K for air).",
+     "figures": [
+      {
+       "page": 7,
+       "imgs": [
+        "p7i1"
+       ]
+      }
+     ],
+     "rubric": [
+      {
+       "text": "Starts from PV = nRT and divides by mass (n/m = 1/M): Pv = R_sp·T",
+       "pts": 1
+      },
+      {
+       "text": "P = ρ·R_sp·T",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "PV = nRT. Divide by mass m: P(V/m) = (n/m)RT = (R/M)T, so Pv = R_sp·T with specific volume v. Since ρ = 1/v, P = ρR_spT."
+    },
+    {
+     "id": "q20",
+     "num": "20",
+     "type": "numeric",
+     "prompt": "Calculate the pressure ratio (maximum to minimum pressure) of the cycle.",
+     "points": 3,
+     "topic": "g",
+     "answerSource": "key",
+     "explanation": "Isentropic 1→2: Pv^γ = constant, so P₂/P₁ = (v₁/v₂)^γ = (71.75/19.9526)^1.4 = 3.596^1.4 = 6.00.",
+     "figures": [
+      {
+       "page": 7,
+       "imgs": [
+        "p7i1"
+       ]
+      }
+     ],
+     "value": 6.0,
+     "tol": 0.03
+    },
+    {
+     "id": "q21",
+     "num": "21",
+     "type": "numeric",
+     "prompt": "Find T₁.",
+     "points": 2,
+     "topic": "g",
+     "answerSource": "key",
+     "explanation": "T₁ = P₁v₁/R_sp = 1200 × 71.75/287 = 300 K.",
+     "figures": [
+      {
+       "page": 7,
+       "imgs": [
+        "p7i1"
+       ]
+      }
+     ],
+     "value": 300,
+     "tol": 1,
+     "unit": "K"
+    },
+    {
+     "id": "q22",
+     "num": "22",
+     "type": "numeric",
+     "prompt": "Find T₂.",
+     "points": 2,
+     "topic": "g",
+     "answerSource": "key",
+     "explanation": "T₂ = T₁ × (P₂/P₁)^((γ−1)/γ) = 300 × 6^(0.2857) = 300 × 1.6685 = 501 K (500.55 K).",
+     "figures": [
+      {
+       "page": 7,
+       "imgs": [
+        "p7i1"
+       ]
+      }
+     ],
+     "value": 500.55,
+     "tol": 1.5,
+     "unit": "K"
+    },
+    {
+     "id": "q23",
+     "num": "23",
+     "type": "numeric",
+     "prompt": "Find the thermal efficiency η_th.",
+     "points": 1,
+     "topic": "g",
+     "answerSource": "key",
+     "explanation": "η = 1 − T₁/T₂ = 1 − 300/500.55 = 0.401 (key: 0.40066).",
+     "figures": [
+      {
+       "page": 7,
+       "imgs": [
+        "p7i1"
+       ]
+      }
+     ],
+     "value": 0.4007,
+     "tol": 0.003
+    },
+    {
+     "id": "q24",
+     "num": "24",
+     "type": "free",
+     "prompt": "Prove that 1 − (T₁/T₂) = 1 − (T₄/T₃).",
+     "points": 2,
+     "topic": "g",
+     "answerSource": "key",
+     "explanation": "Both isentropic legs span the same pressure ratio, so they have the same temperature ratio.",
+     "figures": [
+      {
+       "page": 7,
+       "imgs": [
+        "p7i1"
+       ]
+      }
+     ],
+     "rubric": [
+      {
+       "text": "Notes P₁ = P₄ and P₂ = P₃ (the two isobars)",
+       "pts": 1
+      },
+      {
+       "text": "Applies the isentropic relation to 1→2 and 3→4: T₂/T₁ = (P₂/P₁)^((γ−1)/γ) = (P₃/P₄)^((γ−1)/γ) = T₃/T₄, so T₁/T₂ = T₄/T₃",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "P₁ = P₄ and P₂ = P₃. For the isentropic steps, T₂/T₁ = (P₂/P₁)^((γ−1)/γ) and T₃/T₄ = (P₃/P₄)^((γ−1)/γ). The pressure ratios are equal, so T₂/T₁ = T₃/T₄, i.e. T₁/T₂ = T₄/T₃, and therefore 1 − T₁/T₂ = 1 − T₄/T₃."
+    },
+    {
+     "id": "q25",
+     "num": "25",
+     "type": "numeric",
+     "prompt": "Find v₄.",
+     "points": 1,
+     "topic": "g",
+     "answerSource": "corrected",
+     "explanation": "Isentropic 3→4: v₄ = v₃(P₃/P₄)^(1/γ) = 79.7222 × 6^(0.714) = 79.72 × 3.596 = 287 m³/kg (matching the graph, where point 4 is near 290). Corrected: the key's 2867 m³/kg has the decimal point in the wrong place.",
+     "figures": [
+      {
+       "page": 7,
+       "imgs": [
+        "p7i1"
+       ]
+      }
+     ],
+     "value": 286.7,
+     "tol": 2,
+     "unit": "m³/kg"
+    },
+    {
+     "id": "q26",
+     "num": "26",
+     "type": "numeric",
+     "prompt": "Find ΔH from 1 to 2 (units of energy/mass).",
+     "points": 1,
+     "topic": "g",
+     "answerSource": "corrected",
+     "explanation": "cp = γR_sp/(γ − 1) = 1.4 × 287/0.4 = 1004.5 J/kg·K. ΔH = cp(T₂ − T₁) = 1004.5 × 200.55 = 2.01 × 10⁵ J/kg. Corrected: the key's 115,000 J/kg doesn't follow from the given data.",
+     "figures": [
+      {
+       "page": 7,
+       "imgs": [
+        "p7i1"
+       ]
+      }
+     ],
+     "value": 201000.0,
+     "tol": 3000,
+     "unit": "J/kg"
+    },
+    {
+     "id": "q27",
+     "num": "27",
+     "type": "numeric",
+     "prompt": "Find ΔE from 2 to 3 (units of energy/mass).",
+     "points": 1,
+     "topic": "g",
+     "answerSource": "corrected",
+     "explanation": "T₃ = P₃v₃/R_sp = 7200 × 79.7222/287 = 2000 K. cv = R_sp/(γ − 1) = 717.5 J/kg·K, so ΔE = cv(T₃ − T₂) = 717.5 × 1499.4 = 1.08 × 10⁶ J/kg. Corrected: the key's 430,000 J/kg equals R_sp·ΔT (the flow work PΔv), not cvΔT.",
+     "figures": [
+      {
+       "page": 7,
+       "imgs": [
+        "p7i1"
+       ]
+      }
+     ],
+     "value": 1076000.0,
+     "tol": 15000,
+     "unit": "J/kg"
+    }
+   ],
+   "context": "Brayton cycle (see the p–v diagram), an open cycle, clockwise from bottom left: 1→2 isentropic compression (nozzle and compressor); 2→3 isobaric heat addition (combustion); 3→4 isentropic expansion (turbine and nozzle). State 1: v = 71.75 m³/kg, P = 1200 Pa. State 2: v = 19.9526 m³/kg. State 3: v = 79.7222 m³/kg. State 4: P = 1200 Pa. Useful formulas: ΔE = cvΔT; ΔH = cpΔT; T_B/T_A = (P_B/P_A)^((γ−1)/γ) for isentropic processes; cp − cv = R_sp; γ = cp/cv; η_th = 1 − T₁/T₂. Use R_sp = 287 J/(kg·K) and γ = 1.4."
+  },
+  {
+   "title": "Carnot Cycle",
+   "questions": [
+    {
+     "id": "q28",
+     "num": "28",
+     "type": "short",
+     "prompt": "Label step 1→2 of the Carnot cycle (two words).",
+     "points": 1,
+     "topic": "g",
+     "answerSource": "key",
+     "explanation": "1→2 is the steep curve going up to smaller volume: an adiabat (isentropic), compressing the gas.",
+     "figures": [
+      {
+       "page": 9,
+       "imgs": [
+        "p9i1"
+       ]
+      }
+     ],
+     "accept": [
+      "isentropic compression",
+      "adiabatic compression",
+      "reversible adiabatic compression"
+     ]
+    },
+    {
+     "id": "q29",
+     "num": "29",
+     "type": "short",
+     "prompt": "Label step 2→3 of the Carnot cycle (two words).",
+     "points": 1,
+     "topic": "g",
+     "answerSource": "key",
+     "explanation": "2→3 is the shallower upper curve to larger volume: isothermal expansion at the hot temperature (heat absorbed).",
+     "figures": [
+      {
+       "page": 9,
+       "imgs": [
+        "p9i1"
+       ]
+      }
+     ],
+     "accept": [
+      "isothermal expansion"
+     ]
+    },
+    {
+     "id": "q30",
+     "num": "30",
+     "type": "short",
+     "prompt": "Label step 3→4 of the Carnot cycle (two words).",
+     "points": 1,
+     "topic": "g",
+     "answerSource": "key",
+     "explanation": "3→4 is the steeper curve to larger volume: adiabatic (isentropic) expansion, cooling the gas.",
+     "figures": [
+      {
+       "page": 9,
+       "imgs": [
+        "p9i1"
+       ]
+      }
+     ],
+     "accept": [
+      "isentropic expansion",
+      "adiabatic expansion",
+      "reversible adiabatic expansion"
+     ]
+    },
+    {
+     "id": "q31",
+     "num": "31",
+     "type": "short",
+     "prompt": "Label step 4→1 of the Carnot cycle (two words).",
+     "points": 1,
+     "topic": "g",
+     "answerSource": "key",
+     "explanation": "4→1 is the lower shallow curve back to smaller volume: isothermal compression at the cold temperature (heat rejected).",
+     "figures": [
+      {
+       "page": 9,
+       "imgs": [
+        "p9i1"
+       ]
+      }
+     ],
+     "accept": [
+      "isothermal compression"
+     ]
+    },
+    {
+     "id": "q32",
+     "num": "32",
+     "type": "mc",
+     "prompt": "Why is the Carnot cycle not commonly used in engineering applications? (Car engines use the Otto or Diesel cycle, and jet engines the Brayton cycle.)",
+     "points": 1,
+     "topic": "g",
+     "answerSource": "key",
+     "explanation": "There is no practical way to add or remove heat at constant temperature quickly; isothermal steps would have to be infinitely slow. The Carnot cycle is actually the most efficient possible.",
+     "choices": [
+      "The Carnot cycle has isentropic steps",
+      "The Carnot cycle is not very efficient",
+      "The Carnot cycle is a closed cycle",
+      "The Carnot cycle has isothermal steps"
+     ],
+     "answer": 3
+    }
+   ],
+   "context": "Label each step of the Carnot cycle in the p–V diagram (cycle runs clockwise: 1 → 2 → 3 → 4 → 1) with two words, e.g. isentropic/isothermal/isobaric/adiabatic + heating/cooling/compression/expansion."
+  },
+  {
+   "title": "Radiance, Exitance, Entropy, Enthalpy",
+   "questions": [
+    {
+     "id": "q33",
+     "num": "33",
+     "type": "numeric",
+     "prompt": "What is the standard molar entropy change of the reaction 3A + 4B → 6C + 2D?\nSpecies | S (J/(K·mol))\nA | 270\nB | 168\nC | 232\nD | 215",
+     "points": 2,
+     "topic": "e",
+     "answerSource": "key",
+     "explanation": "ΔS = ΣS(products) − ΣS(reactants) = (6×232 + 2×215) − (3×270 + 4×168) = 1822 − 1482 = 340 J/(K·mol).",
+     "value": 340,
+     "tol": 1,
+     "unit": "J/(K·mol)"
+    },
+    {
+     "id": "q34",
+     "num": "34",
+     "type": "numeric",
+     "prompt": "If you wish to triple the power radiated from a black body, by what factor must you increase its (absolute) temperature?",
+     "points": 1,
+     "topic": "d",
+     "answerSource": "key",
+     "explanation": "P ∝ T⁴ (Stefan-Boltzmann), so T must increase by 3^(1/4) = 1.32.",
+     "value": 1.32,
+     "tol": 0.01
+    },
+    {
+     "id": "q35",
+     "num": "35",
+     "type": "numeric",
+     "prompt": "A furnace at 1000 °C has a circular viewing window with a transmissivity of 0.11 and a diameter of 5 cm. How much radiant energy is lost through the glass window over 8 hours?",
+     "points": 1,
+     "topic": "d",
+     "answerSource": "key",
+     "explanation": "Black-body flux at 1273 K: σT⁴ = 5.67 × 10⁻⁸ × 1273.15⁴ = 1.49 × 10⁵ W/m². Area = π(0.025)² = 1.96 × 10⁻³ m², so 292 W, × 0.11 = 32.2 W. Over 28,800 s: 9.26 × 10⁵ J = 926 kJ.",
+     "value": 926,
+     "tol": 5,
+     "unit": "kJ"
+    }
+   ]
+  }
+ ]
+}

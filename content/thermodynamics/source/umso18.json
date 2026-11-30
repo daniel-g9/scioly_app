@@ -1,0 +1,745 @@
+{
+ "id": "umso18",
+ "title": "University of Michigan Invitational 2018",
+ "tournament": "University of Michigan Invitational",
+ "year": 2018,
+ "division": "C",
+ "timeLimit": 25,
+ "officialKey": true,
+ "notes": "Answers are from the official key (70 points; the test was 20-25 minutes). Number 11 uses the standard definition of heat capacity (the key called it per mole), 17a is rounded to 31.6%, and the phase-diagram labels (7) are split into one question per box.",
+ "skipped": [],
+ "sections": [
+  {
+   "title": "Thermodynamics Written Test",
+   "questions": [
+    {
+     "id": "q1",
+     "num": "1",
+     "type": "short",
+     "prompt": "The Carnot cycle is a theoretical thermodynamic cycle consisting of four steps. What was the full name of the man who defined the Carnot cycle?",
+     "points": 1,
+     "topic": "h",
+     "answerSource": "key",
+     "explanation": "French engineer Sadi Carnot described the ideal reversible heat-engine cycle in 1824 in 'Reflections on the Motive Power of Fire'.",
+     "accept": [
+      "Sadi Carnot",
+      "Nicolas Léonard Sadi Carnot",
+      "Nicolas Leonard Sadi Carnot"
+     ]
+    },
+    {
+     "id": "q2a",
+     "num": "2a",
+     "type": "mc",
+     "prompt": "Step 1-2 (expansion):",
+     "points": 1,
+     "topic": "g",
+     "answerSource": "key",
+     "explanation": "1→2 runs along the hot isotherm T₁ while heat Q₁ is absorbed: reversible isothermal expansion.",
+     "context": "Label each step of the Carnot cycle (PV diagram: 1→2 along the hot isotherm T₁, 2→3 down to T₂, 3→4 along the cold isotherm T₂, 4→1 back up to T₁) with its reversibility and type of process.",
+     "figures": [
+      {
+       "page": 2,
+       "imgs": [
+        "p2i1"
+       ]
+      }
+     ],
+     "choices": [
+      "Reversible isothermal",
+      "Reversible adiabatic (isentropic)",
+      "Reversible isobaric",
+      "Reversible isochoric",
+      "Irreversible isothermal",
+      "Irreversible adiabatic"
+     ],
+     "answer": 0
+    },
+    {
+     "id": "q2b",
+     "num": "2b",
+     "type": "mc",
+     "prompt": "Step 2-3 (expansion):",
+     "points": 1,
+     "topic": "g",
+     "answerSource": "key",
+     "explanation": "2→3 drops from T₁ to T₂ with no heat exchange: reversible adiabatic (isentropic) expansion.",
+     "context": "Label each step of the Carnot cycle (PV diagram: 1→2 along the hot isotherm T₁, 2→3 down to T₂, 3→4 along the cold isotherm T₂, 4→1 back up to T₁) with its reversibility and type of process.",
+     "figures": [
+      {
+       "page": 2,
+       "imgs": [
+        "p2i1"
+       ]
+      }
+     ],
+     "choices": [
+      "Reversible isothermal",
+      "Reversible adiabatic (isentropic)",
+      "Reversible isobaric",
+      "Reversible isochoric",
+      "Irreversible isothermal",
+      "Irreversible adiabatic"
+     ],
+     "answer": 1
+    },
+    {
+     "id": "q2c",
+     "num": "2c",
+     "type": "mc",
+     "prompt": "Step 3-4 (compression):",
+     "points": 1,
+     "topic": "g",
+     "answerSource": "key",
+     "explanation": "3→4 runs along the cold isotherm T₂ while heat Q₂ is rejected: reversible isothermal compression.",
+     "context": "Label each step of the Carnot cycle (PV diagram: 1→2 along the hot isotherm T₁, 2→3 down to T₂, 3→4 along the cold isotherm T₂, 4→1 back up to T₁) with its reversibility and type of process.",
+     "figures": [
+      {
+       "page": 2,
+       "imgs": [
+        "p2i1"
+       ]
+      }
+     ],
+     "choices": [
+      "Reversible isothermal",
+      "Reversible adiabatic (isentropic)",
+      "Reversible isobaric",
+      "Reversible isochoric",
+      "Irreversible isothermal",
+      "Irreversible adiabatic"
+     ],
+     "answer": 0
+    },
+    {
+     "id": "q2d",
+     "num": "2d",
+     "type": "mc",
+     "prompt": "Step 4-1 (compression):",
+     "points": 1,
+     "topic": "g",
+     "answerSource": "key",
+     "explanation": "4→1 raises the gas from T₂ back to T₁ with no heat exchange: reversible adiabatic (isentropic) compression.",
+     "context": "Label each step of the Carnot cycle (PV diagram: 1→2 along the hot isotherm T₁, 2→3 down to T₂, 3→4 along the cold isotherm T₂, 4→1 back up to T₁) with its reversibility and type of process.",
+     "figures": [
+      {
+       "page": 2,
+       "imgs": [
+        "p2i1"
+       ]
+      }
+     ],
+     "choices": [
+      "Reversible isothermal",
+      "Reversible adiabatic (isentropic)",
+      "Reversible isobaric",
+      "Reversible isochoric",
+      "Irreversible isothermal",
+      "Irreversible adiabatic"
+     ],
+     "answer": 1
+    },
+    {
+     "id": "q3a",
+     "num": "3a",
+     "type": "numeric",
+     "prompt": "What is the boiling point in °F?",
+     "points": 1,
+     "topic": "a",
+     "answerSource": "key",
+     "explanation": "°F = °R − 459.67 = 162.37 − 459.67 = −297.3 °F.",
+     "context": "Oxygen has a boiling point of 162.37 °R (Rankine).",
+     "value": -297.3,
+     "tol": 0.2,
+     "unit": "°F"
+    },
+    {
+     "id": "q3b",
+     "num": "3b",
+     "type": "numeric",
+     "prompt": "What is the boiling point in °C?",
+     "points": 1,
+     "topic": "a",
+     "answerSource": "key",
+     "explanation": "°C = (°F − 32)/1.8 = (−297.3 − 32)/1.8 = −182.9 °C.",
+     "context": "Oxygen has a boiling point of 162.37 °R (Rankine).",
+     "value": -182.9,
+     "tol": 0.2,
+     "unit": "°C"
+    },
+    {
+     "id": "q3c",
+     "num": "3c",
+     "type": "numeric",
+     "prompt": "What is the boiling point in K?",
+     "points": 1,
+     "topic": "a",
+     "answerSource": "key",
+     "explanation": "K = °R × 5/9 = 162.37/1.8 = 90.2 K.",
+     "context": "Oxygen has a boiling point of 162.37 °R (Rankine).",
+     "value": 90.2,
+     "tol": 0.2,
+     "unit": "K"
+    },
+    {
+     "id": "q4a",
+     "num": "4a",
+     "type": "numeric",
+     "prompt": "How many calories (small calories) is one serving of Nutella?",
+     "points": 1,
+     "topic": "b",
+     "answerSource": "key",
+     "explanation": "One food Calorie (Cal) is one kilocalorie, so 200 Cal = 200,000 cal.",
+     "context": "A Nutella label says one serving (2 tbsp) provides 200 Cal (food Calories).",
+     "value": 200000,
+     "tol": 1,
+     "unit": "cal"
+    },
+    {
+     "id": "q4b",
+     "num": "4b",
+     "type": "numeric",
+     "prompt": "How many joules of energy is this?",
+     "points": 1,
+     "topic": "b",
+     "answerSource": "key",
+     "explanation": "1 cal = 4.184 J, so 200,000 cal × 4.184 J/cal = 836,800 J.",
+     "context": "A Nutella label says one serving (2 tbsp) provides 200 Cal (food Calories).",
+     "value": 836800,
+     "tol": 1000,
+     "unit": "J"
+    },
+    {
+     "id": "q5a",
+     "num": "5a",
+     "type": "short",
+     "prompt": "A process in which there is no generation of entropy is a(n) ____________ process.",
+     "points": 1,
+     "topic": "e",
+     "answerSource": "key",
+     "explanation": "The key says isentropic. Strictly, zero entropy generation defines a reversible process (an isentropic process is reversible and adiabatic), so 'reversible' is accepted too.",
+     "accept": [
+      "isentropic",
+      "reversible"
+     ]
+    },
+    {
+     "id": "q5b",
+     "num": "5b",
+     "type": "short",
+     "prompt": "The term entropy was first introduced by ____________ in the early 1850s.",
+     "points": 1,
+     "topic": "h",
+     "answerSource": "key",
+     "explanation": "Rudolf Clausius developed the concept in the 1850s and coined the word 'entropy' in 1865.",
+     "accept": [
+      "Rudolf Clausius",
+      "Clausius"
+     ]
+    },
+    {
+     "id": "q6a",
+     "num": "6a",
+     "type": "numeric",
+     "prompt": "Absolute zero is defined as _______ K.",
+     "points": 1,
+     "topic": "a",
+     "answerSource": "key",
+     "explanation": "Absolute zero is 0 K by definition of the Kelvin scale (−273.15 °C).",
+     "value": 0,
+     "tol": 0,
+     "unit": "K"
+    },
+    {
+     "id": "q6b",
+     "num": "6b",
+     "type": "short",
+     "prompt": "Though the concept of absolute zero was defined before his time, who determined the value of absolute zero?",
+     "points": 1,
+     "topic": "h",
+     "answerSource": "key",
+     "explanation": "William Thomson (Lord Kelvin) established the absolute temperature scale in 1848 and placed absolute zero at about −273 °C.",
+     "accept": [
+      "William Thomson (Lord Kelvin)",
+      "Lord Kelvin",
+      "William Thomson",
+      "Kelvin",
+      "William Thompson"
+     ]
+    },
+    {
+     "id": "q7a",
+     "num": "7a",
+     "type": "mc",
+     "prompt": "Box at upper left (left of the green solid-liquid line):",
+     "points": 0.5,
+     "topic": "c",
+     "answerSource": "key",
+     "explanation": "At high pressure and low temperature, left of the melting curve, the substance is solid.",
+     "context": "Label the boxes on the phase diagram (pressure vs. temperature).",
+     "figures": [
+      {
+       "page": 3,
+       "imgs": [
+        "p3i1"
+       ]
+      }
+     ],
+     "choices": [
+      "Solid phase",
+      "Liquid phase",
+      "Gaseous phase",
+      "Supercritical fluid",
+      "Triple point",
+      "Critical point"
+     ],
+     "answer": 0
+    },
+    {
+     "id": "q7b",
+     "num": "7b",
+     "type": "mc",
+     "prompt": "Box in the upper middle (between the green line and the blue curve):",
+     "points": 0.5,
+     "topic": "c",
+     "answerSource": "key",
+     "explanation": "Between the melting curve and the vaporization curve, below the critical point, the substance is liquid.",
+     "context": "Label the boxes on the phase diagram (pressure vs. temperature).",
+     "figures": [
+      {
+       "page": 3,
+       "imgs": [
+        "p3i1"
+       ]
+      }
+     ],
+     "choices": [
+      "Solid phase",
+      "Liquid phase",
+      "Gaseous phase",
+      "Supercritical fluid",
+      "Triple point",
+      "Critical point"
+     ],
+     "answer": 1
+    },
+    {
+     "id": "q7c",
+     "num": "7c",
+     "type": "mc",
+     "prompt": "Box at the lower right (below the blue curve):",
+     "points": 0.5,
+     "topic": "c",
+     "answerSource": "key",
+     "explanation": "At low pressure and high temperature (below the vaporization and sublimation curves) the substance is a gas.",
+     "context": "Label the boxes on the phase diagram (pressure vs. temperature).",
+     "figures": [
+      {
+       "page": 3,
+       "imgs": [
+        "p3i1"
+       ]
+      }
+     ],
+     "choices": [
+      "Solid phase",
+      "Liquid phase",
+      "Gaseous phase",
+      "Supercritical fluid",
+      "Triple point",
+      "Critical point"
+     ],
+     "answer": 2
+    },
+    {
+     "id": "q7d",
+     "num": "7d",
+     "type": "mc",
+     "prompt": "Box at upper right (above and right of the dashed lines):",
+     "points": 0.5,
+     "topic": "c",
+     "answerSource": "key",
+     "explanation": "Above both the critical temperature and the critical pressure, there is no liquid-gas distinction: a supercritical fluid.",
+     "context": "Label the boxes on the phase diagram (pressure vs. temperature).",
+     "figures": [
+      {
+       "page": 3,
+       "imgs": [
+        "p3i1"
+       ]
+      }
+     ],
+     "choices": [
+      "Solid phase",
+      "Liquid phase",
+      "Gaseous phase",
+      "Supercritical fluid",
+      "Triple point",
+      "Critical point"
+     ],
+     "answer": 3
+    },
+    {
+     "id": "q7e",
+     "num": "7e",
+     "type": "mc",
+     "prompt": "Box pointing to the dot where the three curves meet (this is also the point where three phases can coexist):",
+     "points": 1.5,
+     "topic": "c",
+     "answerSource": "key",
+     "explanation": "The triple point is where the sublimation, melting and vaporization curves meet; solid, liquid and gas coexist there.",
+     "context": "Label the boxes on the phase diagram (pressure vs. temperature).",
+     "figures": [
+      {
+       "page": 3,
+       "imgs": [
+        "p3i1"
+       ]
+      }
+     ],
+     "choices": [
+      "Solid phase",
+      "Liquid phase",
+      "Gaseous phase",
+      "Supercritical fluid",
+      "Triple point",
+      "Critical point"
+     ],
+     "answer": 4
+    },
+    {
+     "id": "q7f",
+     "num": "7f",
+     "type": "mc",
+     "prompt": "Box pointing to the dot at the end of the blue curve:",
+     "points": 0.5,
+     "topic": "c",
+     "answerSource": "key",
+     "explanation": "The liquid-vapor curve ends at the critical point; beyond it the liquid and gas become indistinguishable.",
+     "context": "Label the boxes on the phase diagram (pressure vs. temperature).",
+     "figures": [
+      {
+       "page": 3,
+       "imgs": [
+        "p3i1"
+       ]
+      }
+     ],
+     "choices": [
+      "Solid phase",
+      "Liquid phase",
+      "Gaseous phase",
+      "Supercritical fluid",
+      "Triple point",
+      "Critical point"
+     ],
+     "answer": 5
+    },
+    {
+     "id": "q8a1",
+     "num": "8a1",
+     "type": "mc",
+     "prompt": "The ideal gas law is most applicable at high or low temperatures?",
+     "points": 1,
+     "topic": "f",
+     "answerSource": "key",
+     "explanation": "At high temperature molecules have so much kinetic energy that intermolecular attractions matter little.",
+     "choices": [
+      "High temperatures",
+      "Low temperatures"
+     ],
+     "answer": 0
+    },
+    {
+     "id": "q8a2",
+     "num": "8a2",
+     "type": "mc",
+     "prompt": "The ideal gas law is most applicable at high or low pressures?",
+     "points": 1,
+     "topic": "f",
+     "answerSource": "key",
+     "explanation": "At low pressure the molecules are far apart, so their own volume and attractions are negligible.",
+     "choices": [
+      "High pressures",
+      "Low pressures"
+     ],
+     "answer": 1
+    },
+    {
+     "id": "q8b",
+     "num": "8b",
+     "type": "free",
+     "prompt": "Explain why the ideal gas law works best at high temperature and low pressure.",
+     "points": 2,
+     "topic": "f",
+     "answerSource": "key",
+     "explanation": "These are exactly the two assumptions of the ideal gas model (no intermolecular forces, negligible molecular volume).",
+     "rubric": [
+      {
+       "text": "At high temperature, intermolecular forces are small compared with the molecules' kinetic energy",
+       "pts": 1
+      },
+      {
+       "text": "At low pressure, the size of the molecules is negligible compared with the space between them",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "The ideal gas model assumes point particles with no attractions. At high temperature the kinetic energy of the molecules is much larger than the intermolecular forces, so the forces hardly matter; at low pressure the molecules are far apart, so their own volume is negligible compared with the volume of the container."
+    },
+    {
+     "id": "q9",
+     "num": "9",
+     "type": "free",
+     "prompt": "What is a state variable? List two examples of state variables.",
+     "points": 4,
+     "topic": "e",
+     "answerSource": "key",
+     "explanation": "Heat and work are not state variables because they depend on the path; P, V, T, U, H, S are.",
+     "rubric": [
+      {
+       "text": "A state variable depends only on the current state of the system, not on the path taken to reach it",
+       "pts": 2
+      },
+      {
+       "text": "First valid example (internal energy, enthalpy, entropy, pressure, temperature, volume, density, mass, Gibbs energy...)",
+       "pts": 1
+      },
+      {
+       "text": "Second valid example",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "A state variable (state function) describes the present equilibrium state of a system and is independent of how the system got there. Examples: pressure, temperature, volume, internal energy, enthalpy, entropy."
+    },
+    {
+     "id": "q10",
+     "num": "10",
+     "type": "free",
+     "prompt": "What is the third law of thermodynamics? What is the full name of the person who developed this law?",
+     "points": 2,
+     "topic": "e",
+     "answerSource": "key",
+     "explanation": "Nernst's heat theorem is the origin of the third law; Planck later stated it as S = 0 for a perfect crystal at 0 K.",
+     "rubric": [
+      {
+       "text": "The entropy of a perfect crystal approaches zero as the temperature approaches absolute zero (or equivalent statement)",
+       "pts": 1
+      },
+      {
+       "text": "Walther Nernst",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "The third law: the entropy of a perfect crystal at absolute zero is exactly zero (equivalently, absolute zero cannot be reached in a finite number of steps). It was developed by Walther Nernst (Nernst heat theorem, 1906-1912)."
+    },
+    {
+     "id": "q11",
+     "num": "11",
+     "type": "free",
+     "prompt": "What is the difference between heat capacity and specific heat?",
+     "points": 3,
+     "topic": "b",
+     "answerSource": "corrected",
+     "explanation": "The key said heat capacity is per mole; that is the molar heat capacity. Plain heat capacity is for the whole object, so the rubric uses the standard definition while still crediting the per-mass idea for specific heat.",
+     "rubric": [
+      {
+       "text": "Both are the heat needed to raise the temperature by one degree",
+       "pts": 1
+      },
+      {
+       "text": "Heat capacity is for a whole object or given amount of substance (J/K; extensive)",
+       "pts": 1
+      },
+      {
+       "text": "Specific heat is per unit mass (J/(g·K)); an intensive material property",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Both measure how much heat is needed to raise temperature by one degree. Heat capacity C (J/K) is for a particular object or amount of material, so it depends on how much there is. Specific heat c (J/(g·K) or J/(kg·K)) is heat capacity per unit mass, a property of the material itself."
+    },
+    {
+     "id": "q12",
+     "num": "12",
+     "type": "numeric",
+     "prompt": "After doing all these thermodynamics problems, you want a refreshing lemonade. You have 3 ice cubes in your lemonade, each 30 mL. How much energy (in kJ) would it take to melt the 3 ice cubes at 0 °C? L(ice) = 334 J/g, ρ = 0.917 g/mL",
+     "points": 3,
+     "topic": "c",
+     "answerSource": "key",
+     "explanation": "m = 3 × 30 mL × 0.917 g/mL = 82.53 g; Q = mL = 82.53 g × 334 J/g = 27,560 J = 27.56 kJ.",
+     "value": 27.56,
+     "tol": 0.1,
+     "unit": "kJ"
+    },
+    {
+     "id": "q13a",
+     "num": "13a",
+     "type": "mc",
+     "prompt": "Considering the lemonade above: after the ice is added, the entropy of the lemonade decreases or increases?",
+     "points": 1,
+     "topic": "e",
+     "answerSource": "key",
+     "explanation": "The lemonade loses heat to the ice (Q < 0), so its entropy goes down (ΔS = Q/T < 0).",
+     "choices": [
+      "Decreases",
+      "Increases"
+     ],
+     "answer": 0
+    },
+    {
+     "id": "q13b",
+     "num": "13b",
+     "type": "mc",
+     "prompt": "After the ice is added, the entropy of the total universe decreases or increases?",
+     "points": 1,
+     "topic": "e",
+     "answerSource": "key",
+     "explanation": "Heat flows irreversibly from warm lemonade to cold ice; the ice gains more entropy (Q/T at lower T) than the lemonade loses, so total entropy increases.",
+     "choices": [
+      "Decreases",
+      "Increases"
+     ],
+     "answer": 1
+    },
+    {
+     "id": "q13c",
+     "num": "13c",
+     "type": "short",
+     "prompt": "What thermodynamic law explains this behavior?",
+     "points": 1,
+     "topic": "e",
+     "answerSource": "key",
+     "explanation": "The second law: the total entropy of an isolated system (the universe) never decreases in a spontaneous process.",
+     "accept": [
+      "Second law of thermodynamics",
+      "second law",
+      "2nd law",
+      "2nd law of thermodynamics"
+     ]
+    },
+    {
+     "id": "q14",
+     "num": "14",
+     "type": "numeric",
+     "prompt": "Helium at 300 K and 1 atm has an internal energy of 3800 J/mol and a molar volume of 24.63 L/mol. Calculate the specific enthalpy of helium (in J/g) at these conditions. MW(He) = 4.002 g/mol",
+     "points": 6,
+     "topic": "f",
+     "answerSource": "key",
+     "explanation": "Ĥ = Û + PV̂ = 3800 J/mol + (1 atm)(24.63 L/mol)(101.325 J/(L·atm)) = 6295 J/mol; divided by 4.002 g/mol gives about 1573 J/g.",
+     "value": 1573,
+     "tol": 5,
+     "unit": "J/g"
+    },
+    {
+     "id": "q15a",
+     "num": "15a",
+     "type": "numeric",
+     "prompt": "What is the work done by the gas in joules? (Give the magnitude.)",
+     "points": 6,
+     "topic": "f",
+     "answerSource": "key",
+     "explanation": "At constant P, ΔV = nRΔT/P = (5)(0.08206)(15)/1 = 6.155 L = 0.006155 m³; |W| = PΔV = 101,325 Pa × 0.006155 m³ = 623.6 J. The key writes −623.6 J using the W = −∫P dV (work on the system) sign convention.",
+     "context": "A piston-cylinder device with a frictionless, perfect seal contains 5 moles of gas. The gas is heated by 15 °C at a constant pressure of 1 atm, causing the piston to move.",
+     "value": 623.6,
+     "tol": 3,
+     "unit": "J"
+    },
+    {
+     "id": "q15b",
+     "num": "15b",
+     "type": "free",
+     "prompt": "Is this work positive or negative, and what does this mean?",
+     "points": 2,
+     "topic": "f",
+     "answerSource": "key",
+     "explanation": "The gas expands, so energy leaves the gas as work; the sign just reflects which convention is used.",
+     "context": "A piston-cylinder device with a frictionless, perfect seal contains 5 moles of gas. The gas is heated by 15 °C at a constant pressure of 1 atm, causing the piston to move.",
+     "rubric": [
+      {
+       "text": "States the sign consistent with a named convention (negative with W = −∫P dV, positive with W = +∫P dV)",
+       "pts": 1
+      },
+      {
+       "text": "The gas (system) does work on the surroundings as it expands",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "It depends on the sign convention. With W = −∫P dV (work done on the system) the work is negative; with W = +∫P dV (work done by the system) it is positive. Either way, the expanding gas is doing work on the surroundings (pushing the piston)."
+    },
+    {
+     "id": "q16a",
+     "num": "16a",
+     "type": "numeric",
+     "prompt": "What is the Carnot efficiency of this engine (in %)?",
+     "points": 3,
+     "topic": "g",
+     "answerSource": "key",
+     "explanation": "η = 1 − T_C/T_H = 1 − 378 K/623 K = 0.393 = 39.3%.",
+     "context": "Within the steam engine of a locomotive, the steam leaves the boiler at 350 °C and condenses in a reservoir at 105 °C.",
+     "value": 39.3,
+     "tol": 0.3,
+     "unit": "%"
+    },
+    {
+     "id": "q16b",
+     "num": "16b",
+     "type": "free",
+     "prompt": "Why is the Carnot efficiency the maximum efficiency an engine between two temperature reservoirs can achieve?",
+     "points": 1,
+     "topic": "g",
+     "answerSource": "key",
+     "explanation": "By the second law, a reversible engine has the highest possible efficiency between two given reservoirs.",
+     "context": "Within the steam engine of a locomotive, the steam leaves the boiler at 350 °C and condenses in a reservoir at 105 °C.",
+     "rubric": [
+      {
+       "text": "All steps of the Carnot cycle are reversible, so no entropy is generated (no friction or other losses)",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Every step of the Carnot cycle is reversible: heat is exchanged only across infinitesimal temperature differences and there is no friction, so no entropy is generated. Any real (irreversible) engine generates entropy and must reject more heat to the cold reservoir, so its efficiency is lower."
+    },
+    {
+     "id": "q17a",
+     "num": "17a",
+     "type": "numeric",
+     "prompt": "What is the efficiency of this plant (in %)?",
+     "points": 3,
+     "topic": "g",
+     "answerSource": "key",
+     "explanation": "η = W/Q_in = 600/1900 = 0.3158 ≈ 31.6% (the key wrote 31.5%).",
+     "context": "A power plant produces 600 MW of work from an input of 1900 MW of fuel, with the rest going into waste heat. 25% of the waste heat goes into the air and 75% is removed by cooling water.",
+     "value": 31.6,
+     "tol": 0.2,
+     "unit": "%"
+    },
+    {
+     "id": "q17b",
+     "num": "17b",
+     "type": "numeric",
+     "prompt": "If the cooling water is only allowed to rise in temperature by 10 °C, what flow rate would be required (m³/hr)?",
+     "points": 5,
+     "topic": "b",
+     "answerSource": "key",
+     "explanation": "Waste heat = 1900 − 600 = 1300 MW; 75% = 975 MW to water. ṁ = 975×10⁶ W / (4184 J/(kg·°C) × 10 °C) = 23,300 kg/s = 23.3 m³/s ≈ 83,900 m³/hr (key: 83,880).",
+     "context": "A power plant produces 600 MW of work from an input of 1900 MW of fuel, with the rest going into waste heat. 25% of the waste heat goes into the air and 75% is removed by cooling water.",
+     "value": 83900,
+     "tol": 500,
+     "unit": "m³/hr"
+    },
+    {
+     "id": "q18",
+     "num": "18",
+     "type": "numeric",
+     "prompt": "The wall of a pizza oven has two layers: 20 cm of concrete (k = 0.13 W/(m·K)) on the inside and then 20 cm of firebrick (k = 1.10 W/(m·K)). The inner wall is at 900 °F (480 °C). Safety standards require insulation if the outside temperature is above 60 °C. With a heat transfer rate of q = 200 W through an area of 1 m², what is the outside wall temperature (in °C), and does this configuration require additional insulation?",
+     "points": 7,
+     "topic": "d",
+     "answerSource": "key",
+     "explanation": "Concrete: 200 = (0.13)(1)/0.20 × (753 − T₁) gives T₁ = 445.3 K. Firebrick: 200 = (1.10)(1)/0.20 × (445.3 − T₂) gives T₂ = 408.9 K = 135.9 °C. That is above 60 °C, so yes, more insulation is needed.",
+     "value": 135.9,
+     "tol": 1,
+     "unit": "°C"
+    }
+   ],
+   "context": "Show work for all problems. For historical names, give first and last name. All gases can be assumed to be ideal."
+  }
+ ]
+}

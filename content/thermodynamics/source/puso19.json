@@ -1,0 +1,1156 @@
+{
+ "id": "puso19",
+ "title": "Princeton (PUSO) Invitational 2019",
+ "tournament": "Princeton (PUSO) Invitational",
+ "year": 2019,
+ "division": "C",
+ "timeLimit": 35,
+ "officialKey": true,
+ "notes": "Answers are from the official solutions, which weren't strict about significant figures. Problem 1.4 is left out because its intended answer (Helmholtz) wasn't among the choices (every team got the 0.5 pt), so this version totals 87.5 of the test's 88 points. Three key slips were corrected: 16a/16b (COP is 12.5, not 12.4) and 18b (Q = 17,460 J, not 17,640 J).",
+ "skipped": [
+  {
+   "num": "1.4",
+   "reason": "intended answer (Hermann von Helmholtz) wasn't among the choices; all teams got the 0.5 pt"
+  }
+ ],
+ "sections": [
+  {
+   "title": "Section 1: Basics (27 pt)",
+   "questions": [
+    {
+     "id": "q1_1",
+     "num": "1.1",
+     "type": "mc",
+     "prompt": "Choose the historical figure best associated with this statement: Published Charles' Law.",
+     "points": 0.5,
+     "topic": "h",
+     "answerSource": "key",
+     "explanation": "Charles found the law around 1787 but never published it; Gay-Lussac published it in 1802 (and credited Charles).",
+     "choices": [
+      "Sadi Carnot",
+      "James Prescott Joule",
+      "William Thomson (Lord Kelvin)",
+      "Ludwig Boltzmann",
+      "Joseph Louis Gay-Lussac",
+      "Rudolf Clausius",
+      "James Clerk Maxwell",
+      "Jacques Charles"
+     ],
+     "answer": 4
+    },
+    {
+     "id": "q1_2",
+     "num": "1.2",
+     "type": "mc",
+     "prompt": "Choose the historical figure best associated with this statement: Often described as the \"father of thermodynamics\".",
+     "points": 0.5,
+     "topic": "h",
+     "answerSource": "key",
+     "explanation": "Sadi Carnot's 1824 analysis of heat engines founded the subject.",
+     "choices": [
+      "Sadi Carnot",
+      "James Prescott Joule",
+      "William Thomson (Lord Kelvin)",
+      "Ludwig Boltzmann",
+      "Joseph Louis Gay-Lussac",
+      "Rudolf Clausius",
+      "James Clerk Maxwell",
+      "Jacques Charles"
+     ],
+     "answer": 0
+    },
+    {
+     "id": "q1_3",
+     "num": "1.3",
+     "type": "mc",
+     "prompt": "Choose the historical figure best associated with this statement: Determined the mechanical equivalent of heat.",
+     "points": 0.5,
+     "topic": "h",
+     "answerSource": "key",
+     "explanation": "Joule's paddle-wheel experiments (1840s) measured how much work equals a unit of heat.",
+     "choices": [
+      "Sadi Carnot",
+      "James Prescott Joule",
+      "William Thomson (Lord Kelvin)",
+      "Ludwig Boltzmann",
+      "Joseph Louis Gay-Lussac",
+      "Rudolf Clausius",
+      "James Clerk Maxwell",
+      "Jacques Charles"
+     ],
+     "answer": 1
+    },
+    {
+     "id": "q1_5",
+     "num": "1.5",
+     "type": "mc",
+     "prompt": "Choose the historical figure best associated with this statement: Proposed the concept of entropy.",
+     "points": 0.5,
+     "topic": "h",
+     "answerSource": "key",
+     "explanation": "Clausius introduced and named entropy in 1865.",
+     "choices": [
+      "Sadi Carnot",
+      "James Prescott Joule",
+      "William Thomson (Lord Kelvin)",
+      "Ludwig Boltzmann",
+      "Joseph Louis Gay-Lussac",
+      "Rudolf Clausius",
+      "James Clerk Maxwell",
+      "Jacques Charles"
+     ],
+     "answer": 5
+    },
+    {
+     "id": "q2",
+     "num": "2",
+     "type": "multi",
+     "prompt": "Which of the following statements are equivalent to the Second Law of Thermodynamics? Select all that apply. (Scored +0.5 for each correct choice made or wrong choice left out, −0.5 otherwise.)",
+     "points": 3,
+     "topic": "e",
+     "answerSource": "key",
+     "explanation": "A is Clausius's statement, D is the entropy statement and F is Carathéodory's statement. B and C are the first law. E is too broad: heat engines do convert heat into work, as long as they also reject heat to a colder reservoir (Kelvin-Planck forbids doing it with a single reservoir).",
+     "choices": [
+      "It is impossible to construct a refrigerator that transfers heat from a cold reservoir to a hot reservoir without aid from an external source.",
+      "The change in energy of a system is equal to the difference between the heat added to the system and the work done by the system.",
+      "The quantity ΔU between two states is not path dependent.",
+      "The entropy change of any system and its surroundings, considered together, is non-negative and approaches zero for any process which approaches reversibility.",
+      "Machines that spontaneously convert thermal energy into mechanical work are impossible.",
+      "For every state S of an adiabatically enclosed system, any neighborhood of S contains states inaccessible from S."
+     ],
+     "answers": [
+      0,
+      3,
+      5
+     ]
+    },
+    {
+     "id": "q3",
+     "num": "3",
+     "type": "free",
+     "prompt": "List three thermodynamic potentials other than internal energy, and write an equation for each using the state variables U, S, P, T and V.",
+     "points": 3,
+     "topic": "e",
+     "answerSource": "key",
+     "explanation": "Each potential is internal energy with PV and/or TS added or subtracted (Legendre transforms), suited to different fixed variables.",
+     "rubric": [
+      {
+       "text": "Enthalpy",
+       "pts": 0.5
+      },
+      {
+       "text": "H = U + PV",
+       "pts": 0.5
+      },
+      {
+       "text": "Helmholtz free energy",
+       "pts": 0.5
+      },
+      {
+       "text": "F (or A) = U − TS",
+       "pts": 0.5
+      },
+      {
+       "text": "Gibbs free energy",
+       "pts": 0.5
+      },
+      {
+       "text": "G = U + PV − TS",
+       "pts": 0.5
+      }
+     ],
+     "modelAnswer": "Enthalpy H = U + PV; Helmholtz free energy F = U − TS; Gibbs free energy G = U + PV − TS (= H − TS)."
+    },
+    {
+     "id": "q4",
+     "num": "4",
+     "type": "free",
+     "prompt": "Define state variable.",
+     "points": 2,
+     "topic": "e",
+     "answerSource": "key",
+     "explanation": "That's why changes in state variables (ΔU, ΔS) depend only on the end points, unlike heat and work.",
+     "rubric": [
+      {
+       "text": "A (measurable) property describing the state of a system",
+       "pts": 1
+      },
+      {
+       "text": "Its value is independent of the path taken to reach that state",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "A state variable is a measurable property of a system's state (like P, V, T, U or S) whose value depends only on the current state, not on the path the system took to get there."
+    },
+    {
+     "id": "q5a",
+     "num": "5a",
+     "type": "numeric",
+     "prompt": "Convert 410 °R to K.",
+     "points": 0.5,
+     "topic": "a",
+     "answerSource": "key",
+     "explanation": "K = °R × 5/9 = 410 × 5/9 = 227.8 ≈ 228 K.",
+     "value": 228,
+     "tol": 1,
+     "unit": "K"
+    },
+    {
+     "id": "q5b",
+     "num": "5b",
+     "type": "numeric",
+     "prompt": "Convert 160 kcal to kJ.",
+     "points": 0.5,
+     "topic": "a",
+     "answerSource": "key",
+     "explanation": "160 kcal × 4.184 kJ/kcal = 669 kJ.",
+     "value": 669,
+     "tol": 2,
+     "unit": "kJ"
+    },
+    {
+     "id": "q5c",
+     "num": "5c",
+     "type": "numeric",
+     "prompt": "Convert 2000 Btu to erg.",
+     "points": 0.5,
+     "topic": "a",
+     "answerSource": "key",
+     "explanation": "2000 Btu × 1055 J/Btu = 2.110 × 10⁶ J, and 1 J = 10⁷ erg, so 2.110 × 10¹³ erg.",
+     "value": 21100000000000.0,
+     "tol": 200000000000.0,
+     "unit": "erg"
+    },
+    {
+     "id": "q5d",
+     "num": "5d",
+     "type": "numeric",
+     "prompt": "Convert −280 °F to °C.",
+     "points": 0.5,
+     "topic": "a",
+     "answerSource": "key",
+     "explanation": "°C = (°F − 32) × 5/9 = (−312) × 5/9 = −173 °C.",
+     "value": -173,
+     "tol": 1,
+     "unit": "°C"
+    },
+    {
+     "id": "q5e",
+     "num": "5e",
+     "type": "numeric",
+     "prompt": "Convert 520 °C to °De (Delisle).",
+     "points": 0.5,
+     "topic": "a",
+     "answerSource": "key",
+     "explanation": "°De = (100 − °C) × 3/2 = (100 − 520) × 1.5 = −630 °De. The Delisle scale runs backwards (0 °De is water's boiling point).",
+     "value": -630,
+     "tol": 2,
+     "unit": "°De"
+    },
+    {
+     "id": "q6a",
+     "num": "6A",
+     "type": "numeric",
+     "prompt": "Give the pressure at A (the pressure of point H).",
+     "points": 0.25,
+     "topic": "c",
+     "answerSource": "key",
+     "explanation": "H is the critical point, at about 218 atm (22.1 MPa).",
+     "context": "Figure 1 is a sketch of water's phase diagram (log pressure vs. temperature, not to scale). Blanks A-D are numbers; E-H are names.",
+     "figures": [
+      {
+       "page": 4,
+       "box": [
+        0.22,
+        0.16,
+        0.8,
+        0.66
+       ]
+      }
+     ],
+     "value": 218,
+     "tol": 3,
+     "unit": "atm"
+    },
+    {
+     "id": "q6b",
+     "num": "6B",
+     "type": "numeric",
+     "prompt": "Give the pressure at B (the pressure of point F).",
+     "points": 0.25,
+     "topic": "c",
+     "answerSource": "key",
+     "explanation": "F is the triple point, at 611.657 Pa = 6.04 × 10⁻³ atm.",
+     "context": "Figure 1 is a sketch of water's phase diagram (log pressure vs. temperature, not to scale). Blanks A-D are numbers; E-H are names.",
+     "figures": [
+      {
+       "page": 4,
+       "box": [
+        0.22,
+        0.16,
+        0.8,
+        0.66
+       ]
+      }
+     ],
+     "value": 0.0060366,
+     "tol": 0.0001,
+     "unit": "atm"
+    },
+    {
+     "id": "q6c",
+     "num": "6C",
+     "type": "numeric",
+     "prompt": "Give the temperature at C (the temperature of point F).",
+     "points": 0.25,
+     "topic": "c",
+     "answerSource": "key",
+     "explanation": "The triple point of water is at 273.16 K (0.01 °C).",
+     "context": "Figure 1 is a sketch of water's phase diagram (log pressure vs. temperature, not to scale). Blanks A-D are numbers; E-H are names.",
+     "figures": [
+      {
+       "page": 4,
+       "box": [
+        0.22,
+        0.16,
+        0.8,
+        0.66
+       ]
+      }
+     ],
+     "value": 273.16,
+     "tol": 0.02,
+     "unit": "K"
+    },
+    {
+     "id": "q6d",
+     "num": "6D",
+     "type": "numeric",
+     "prompt": "Give the temperature at D (the temperature of point H).",
+     "points": 0.25,
+     "topic": "c",
+     "answerSource": "key",
+     "explanation": "Water's critical temperature is about 647 K (374 °C).",
+     "context": "Figure 1 is a sketch of water's phase diagram (log pressure vs. temperature, not to scale). Blanks A-D are numbers; E-H are names.",
+     "figures": [
+      {
+       "page": 4,
+       "box": [
+        0.22,
+        0.16,
+        0.8,
+        0.66
+       ]
+      }
+     ],
+     "value": 647,
+     "tol": 1,
+     "unit": "K"
+    },
+    {
+     "id": "q6e",
+     "num": "6E",
+     "type": "short",
+     "prompt": "Name point E (on the solid-liquid line at 1 atm).",
+     "points": 0.25,
+     "topic": "c",
+     "answerSource": "key",
+     "explanation": "E is on the solid-liquid boundary at 1 atm: the normal melting point (273.15 K).",
+     "context": "Figure 1 is a sketch of water's phase diagram (log pressure vs. temperature, not to scale). Blanks A-D are numbers; E-H are names.",
+     "figures": [
+      {
+       "page": 4,
+       "box": [
+        0.22,
+        0.16,
+        0.8,
+        0.66
+       ]
+      }
+     ],
+     "accept": [
+      "melting point",
+      "normal melting point",
+      "freezing point",
+      "normal freezing point"
+     ]
+    },
+    {
+     "id": "q6f",
+     "num": "6F",
+     "type": "short",
+     "prompt": "Name point F.",
+     "points": 0.25,
+     "topic": "c",
+     "answerSource": "key",
+     "explanation": "F, where the solid, liquid and vapor regions meet, is the triple point.",
+     "context": "Figure 1 is a sketch of water's phase diagram (log pressure vs. temperature, not to scale). Blanks A-D are numbers; E-H are names.",
+     "figures": [
+      {
+       "page": 4,
+       "box": [
+        0.22,
+        0.16,
+        0.8,
+        0.66
+       ]
+      }
+     ],
+     "accept": [
+      "triple point"
+     ]
+    },
+    {
+     "id": "q6g",
+     "num": "6G",
+     "type": "short",
+     "prompt": "Name point G (on the liquid-vapor curve at 1 atm).",
+     "points": 0.25,
+     "topic": "c",
+     "answerSource": "key",
+     "explanation": "G is on the liquid-vapor curve at 1 atm: the normal boiling point (373.15 K).",
+     "context": "Figure 1 is a sketch of water's phase diagram (log pressure vs. temperature, not to scale). Blanks A-D are numbers; E-H are names.",
+     "figures": [
+      {
+       "page": 4,
+       "box": [
+        0.22,
+        0.16,
+        0.8,
+        0.66
+       ]
+      }
+     ],
+     "accept": [
+      "boiling point",
+      "normal boiling point"
+     ]
+    },
+    {
+     "id": "q6h",
+     "num": "6H",
+     "type": "short",
+     "prompt": "Name point H.",
+     "points": 0.25,
+     "topic": "c",
+     "answerSource": "key",
+     "explanation": "H, where the liquid-vapor curve ends, is the critical point.",
+     "context": "Figure 1 is a sketch of water's phase diagram (log pressure vs. temperature, not to scale). Blanks A-D are numbers; E-H are names.",
+     "figures": [
+      {
+       "page": 4,
+       "box": [
+        0.22,
+        0.16,
+        0.8,
+        0.66
+       ]
+      }
+     ],
+     "accept": [
+      "critical point"
+     ]
+    },
+    {
+     "id": "q7",
+     "num": "7",
+     "type": "free",
+     "prompt": "What makes water's phase diagram different from those of most substances?",
+     "points": 1,
+     "topic": "c",
+     "answerSource": "key",
+     "explanation": "By the Clapeyron equation, dP/dT = ΔH/(TΔV); melting ice shrinks (ΔV < 0), so the slope is negative.",
+     "rubric": [
+      {
+       "text": "The solid-liquid line has a negative slope: the melting point decreases at higher pressure (ice is less dense than liquid water)",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Its solid-liquid (melting) line slopes backwards (negative slope), so the melting point decreases as pressure rises. This is because ice is less dense than liquid water."
+    },
+    {
+     "id": "q8",
+     "num": "8",
+     "type": "short",
+     "prompt": "What device is used to measure the heat capacity of various substances?",
+     "points": 1,
+     "topic": "b",
+     "answerSource": "key",
+     "explanation": "A calorimeter measures heat flow, from which heat capacity is found (q = mcΔT).",
+     "accept": [
+      "calorimeter",
+      "calorimetry",
+      "bomb calorimeter",
+      "differential scanning calorimeter"
+     ]
+    },
+    {
+     "id": "q9",
+     "num": "9",
+     "type": "free",
+     "prompt": "Consider a Carnot cycle acting as a heat engine between hot and cold temperatures TH and TC. What is the total entropy change of a full cycle? Explain.",
+     "points": 2,
+     "topic": "e",
+     "answerSource": "key",
+     "explanation": "Reversible processes generate no entropy, and over a full cycle the working substance's entropy returns to its starting value.",
+     "rubric": [
+      {
+       "text": "Zero",
+       "pts": 1
+      },
+      {
+       "text": "Because the Carnot cycle is reversible (entropy is a state function / Qh/Th = Qc/Tc)",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Zero. The Carnot cycle is reversible: the entropy the gas takes in from the hot reservoir (Qh/Th) equals what it gives to the cold reservoir (Qc/Tc), and the working substance returns to its starting state."
+    },
+    {
+     "id": "q10",
+     "num": "10",
+     "type": "free",
+     "prompt": "What is an ideal gas? Do gases behave more like ideal gases at lower or higher temperatures? Lower or higher pressures?",
+     "points": 2,
+     "topic": "f",
+     "answerSource": "key",
+     "explanation": "At high T, attractions matter less compared with kinetic energy; at low P, molecules are far apart, so their own volume and attractions are negligible.",
+     "rubric": [
+      {
+       "text": "Collisions are perfectly elastic (point particles)",
+       "pts": 0.5
+      },
+      {
+       "text": "Negligible intermolecular forces",
+       "pts": 0.5
+      },
+      {
+       "text": "Higher temperatures",
+       "pts": 0.5
+      },
+      {
+       "text": "Lower pressures",
+       "pts": 0.5
+      }
+     ],
+     "modelAnswer": "An ideal gas is a theoretical gas of point particles with perfectly elastic collisions and no intermolecular forces (obeys PV = nRT). Real gases act most ideally at high temperatures and low pressures."
+    },
+    {
+     "id": "q11",
+     "num": "11",
+     "type": "free",
+     "prompt": "Define latent heat.",
+     "points": 1,
+     "topic": "c",
+     "answerSource": "key",
+     "explanation": "During a phase change, added heat breaks or forms intermolecular bonds instead of raising the temperature.",
+     "rubric": [
+      {
+       "text": "Heat absorbed or released at constant temperature (during a phase change)",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Latent heat is the thermal energy absorbed or released by a substance during a constant-temperature process, usually a phase change such as melting or vaporization."
+    },
+    {
+     "id": "q12",
+     "num": "12",
+     "type": "free",
+     "prompt": "List one irreversible thermodynamic process.",
+     "points": 1,
+     "topic": "e",
+     "answerSource": "key",
+     "explanation": "Irreversible processes generate entropy and can't be undone without leaving a change in the surroundings.",
+     "rubric": [
+      {
+       "text": "Any valid irreversible process, e.g. heat flow across a finite temperature difference, friction, free expansion, spontaneous mixing",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Examples: heat transfer between two bodies at different temperatures; spontaneous mixing of gases or liquids; friction; free expansion of a gas into a vacuum."
+    },
+    {
+     "id": "q13",
+     "num": "13",
+     "type": "free",
+     "prompt": "What do we mean when we say a thermodynamic process is isochoric? Isobaric? Isothermal? Adiabatic?",
+     "points": 2,
+     "topic": "f",
+     "answerSource": "key",
+     "explanation": "The prefixes come from Greek: iso- (equal) + choros (space), baros (weight), therme (heat); adiabatic means 'not passable' to heat.",
+     "rubric": [
+      {
+       "text": "Isochoric: constant volume",
+       "pts": 0.5
+      },
+      {
+       "text": "Isobaric: constant pressure",
+       "pts": 0.5
+      },
+      {
+       "text": "Isothermal: constant temperature",
+       "pts": 0.5
+      },
+      {
+       "text": "Adiabatic: no heat transfer",
+       "pts": 0.5
+      }
+     ],
+     "modelAnswer": "Isochoric: at constant volume. Isobaric: at constant pressure. Isothermal: at constant temperature. Adiabatic: with no heat exchanged with the surroundings."
+    },
+    {
+     "id": "q14",
+     "num": "14",
+     "type": "free",
+     "prompt": "The Maxwell-Boltzmann distribution describes particle speeds in an ideal gas. Sketch the shape of this distribution and label the root-mean-square speed. Label the axes (no numerical values needed).",
+     "points": 2,
+     "topic": "f",
+     "answerSource": "key",
+     "explanation": "Because of the high-speed tail, v_rms = √(3kT/m) is larger than the most probable speed √(2kT/m).",
+     "rubric": [
+      {
+       "text": "Vertical axis: number (fraction) of molecules",
+       "pts": 0.5
+      },
+      {
+       "text": "Horizontal axis: speed",
+       "pts": 0.5
+      },
+      {
+       "text": "Correct shape: starts at 0, rises to a peak, long tail to the right",
+       "pts": 0.5
+      },
+      {
+       "text": "v_rms marked to the right of the peak (most probable speed)",
+       "pts": 0.5
+      }
+     ],
+     "modelAnswer": "Plot fraction of molecules (probability density) against speed. The curve starts at zero at v = 0, rises to a single peak (the most probable speed) and falls off with a long tail toward high speeds (skewed right). The rms speed is to the right of the peak, slightly beyond the mean speed (v_p < v_avg < v_rms)."
+    }
+   ]
+  },
+  {
+   "title": "Section 2: Problems (27 pt)",
+   "questions": [
+    {
+     "id": "q15",
+     "num": "15",
+     "type": "numeric",
+     "prompt": "A beaker contains 400 mL of water at 70 °C. A 100 g ice cube at 0 °C is placed in the beaker. What is the final temperature of the water in °C? Assume no external heat transfer.",
+     "points": 4,
+     "topic": "c",
+     "answerSource": "key",
+     "explanation": "Melting the ice takes 100 g × 334 J/g = 33,400 J, which cools the 400 g of water by 20 °C to 50 °C. Mixing 400 g at 50 °C with 100 g at 0 °C gives T = (400 × 50)/500 = 40 °C.",
+     "value": 40,
+     "tol": 0.5,
+     "unit": "°C"
+    },
+    {
+     "id": "q16a",
+     "num": "16a",
+     "type": "numeric",
+     "prompt": "What is the maximum coefficient of performance (COP) of this refrigerator?",
+     "points": 2,
+     "topic": "g",
+     "answerSource": "corrected",
+     "explanation": "COP_max = Tc/(Th − Tc) = 275.15 K / 22.0 K = 12.5. (Corrected: the key printed 12.4 from an arithmetic slip; 275.15/22.0 = 12.51.)",
+     "context": "A refrigerator in a 24.0 °C room keeps an internal temperature of 2.0 °C.",
+     "value": 12.5,
+     "tol": 0.1
+    },
+    {
+     "id": "q16b",
+     "num": "16b",
+     "type": "numeric",
+     "prompt": "A 1.6 kg container of soup (specific heat 14.5 kJ/kg·°C) at 50 °C is placed in the refrigerator. Operating at maximum efficiency, how much work (in kJ) must the refrigerator do to cool the soup down to the refrigerator's temperature?",
+     "points": 3,
+     "topic": "g",
+     "answerSource": "corrected",
+     "explanation": "Q = mcΔT = 1.6 × 14.5 × 48 = 1114 kJ removed. W = Q/COP = 1114/12.5 = 89 kJ. (Corrected from the key's 89.8 kJ, which used its rounded COP of 12.4; both are within the tolerance.)",
+     "context": "A refrigerator in a 24.0 °C room keeps an internal temperature of 2.0 °C.",
+     "value": 89.0,
+     "tol": 1,
+     "unit": "kJ"
+    },
+    {
+     "id": "q17a",
+     "num": "17a",
+     "type": "numeric",
+     "prompt": "The window is a single glass pane 50 mm thick. What is the rate of heat transfer across it, in watts?",
+     "points": 2,
+     "topic": "d",
+     "answerSource": "key",
+     "explanation": "Fourier's law: q = kAΔT/d = 0.820 × 3.0 × 20 / 0.050 = 984 W.",
+     "context": "A 1.5 m × 2 m window. Thermal conductivity of air: 0.025 W/m·K; of glass: 0.820 W/m·K. One side of the window is at 5 °C and the other at 25 °C (constant).",
+     "value": 984,
+     "tol": 10,
+     "unit": "W"
+    },
+    {
+     "id": "q17b",
+     "num": "17b",
+     "type": "numeric",
+     "prompt": "The window is replaced with a double-pane window: two 15 mm panes of glass separated by 20 mm of air. What is the new rate of heat transfer, in watts?",
+     "points": 5,
+     "topic": "d",
+     "answerSource": "key",
+     "explanation": "Thermal resistances add in series: R = 2 × (0.015/0.820) + 0.020/0.025 = 0.0366 + 0.800 = 0.837 m²K/W. q = AΔT/R = 3.0 × 20/0.837 = 72 W (key: 71 W). The thin air gap does almost all the insulating.",
+     "context": "A 1.5 m × 2 m window. Thermal conductivity of air: 0.025 W/m·K; of glass: 0.820 W/m·K. One side of the window is at 5 °C and the other at 25 °C (constant).",
+     "value": 71.7,
+     "tol": 1.5,
+     "unit": "W"
+    },
+    {
+     "id": "q17c",
+     "num": "17c",
+     "type": "numeric",
+     "prompt": "How much less energy, in joules, is transferred in a single day with the double-pane window (temperature difference constant)?",
+     "points": 1,
+     "topic": "d",
+     "answerSource": "key",
+     "explanation": "(984 − 72) J/s × 86,400 s = 7.9 × 10⁷ J per day.",
+     "context": "A 1.5 m × 2 m window. Thermal conductivity of air: 0.025 W/m·K; of glass: 0.820 W/m·K. One side of the window is at 5 °C and the other at 25 °C (constant).",
+     "value": 79000000.0,
+     "tol": 1000000.0,
+     "unit": "J"
+    },
+    {
+     "id": "q18a",
+     "num": "18a",
+     "type": "numeric",
+     "prompt": "How much work is done by the gas, in joules?",
+     "points": 3,
+     "topic": "f",
+     "answerSource": "key",
+     "explanation": "P = nRT/V = 2.0 × 8.314 × 300/0.0500 = 99.8 kPa. W = PΔV = 99.8 kPa × 0.0500 m³ = 4990 J (equivalently nRΔT, since T doubles to 600 K). The key printed 4900 here but used 4990 afterwards.",
+     "context": "2.0 moles of N₂ at 300 K occupy 50.0 L. The gas undergoes a reversible isobaric expansion to 100.0 L.",
+     "value": 4990,
+     "tol": 100,
+     "unit": "J"
+    },
+    {
+     "id": "q18b",
+     "num": "18b",
+     "type": "numeric",
+     "prompt": "How much heat must be added for this process to occur, in joules?",
+     "points": 3,
+     "topic": "f",
+     "answerSource": "corrected",
+     "explanation": "Diatomic N₂: Cp = 7/2 R = 29.1 J/mol·K. T doubles from 300 to 600 K, so Q = nCpΔT = 2.0 × 29.1 × 300 = 17,460 J. (Corrected: the key printed 17,640 J, a digit swap; its own ΔU = 17,460 − 4,990 = 12,470 J uses the right value.)",
+     "context": "2.0 moles of N₂ at 300 K occupy 50.0 L. The gas undergoes a reversible isobaric expansion to 100.0 L.",
+     "value": 17460,
+     "tol": 150,
+     "unit": "J"
+    },
+    {
+     "id": "q18c",
+     "num": "18c",
+     "type": "numeric",
+     "prompt": "What is the change in internal energy of the gas, in joules?",
+     "points": 2,
+     "topic": "e",
+     "answerSource": "key",
+     "explanation": "ΔU = Q − W = 17,460 − 4,990 = 12,470 J (= n·(5/2)R·ΔT).",
+     "context": "2.0 moles of N₂ at 300 K occupy 50.0 L. The gas undergoes a reversible isobaric expansion to 100.0 L.",
+     "value": 12470,
+     "tol": 120,
+     "unit": "J"
+    },
+    {
+     "id": "q18d",
+     "num": "18d",
+     "type": "mc",
+     "prompt": "Is the change in enthalpy positive, negative, zero, or unknown?",
+     "points": 2,
+     "topic": "e",
+     "answerSource": "key",
+     "explanation": "ΔH = ΔU + PΔV, and both ΔU and ΔV are positive, so ΔH > 0 (it equals Q = 17,460 J at constant pressure).",
+     "context": "2.0 moles of N₂ at 300 K occupy 50.0 L. The gas undergoes a reversible isobaric expansion to 100.0 L.",
+     "choices": [
+      "Positive",
+      "Negative",
+      "Zero",
+      "Unknown"
+     ],
+     "answer": 0
+    }
+   ]
+  },
+  {
+   "title": "Section 3: More Problems (34 pt)",
+   "questions": [
+    {
+     "id": "q19a",
+     "num": "19a",
+     "type": "short",
+     "prompt": "What is the entropy change of the heat reservoir?",
+     "points": 1,
+     "topic": "e",
+     "answerSource": "key",
+     "explanation": "The reservoir loses heat Q at constant temperature TH, so ΔS = −Q/TH.",
+     "context": "A single heat reservoir at temperature TH is used to do work: a device absorbs heat Q, operates in a cycle, rejects no heat, and produces work W (see figure).",
+     "figures": [
+      {
+       "page": 11,
+       "imgs": [
+        "p11i1"
+       ]
+      }
+     ],
+     "accept": [
+      "−Q/TH",
+      "-Q/TH",
+      "-Q/T_H",
+      "−Q/T_H",
+      "-Q/T"
+     ]
+    },
+    {
+     "id": "q19b",
+     "num": "19b",
+     "type": "short",
+     "prompt": "What is the entropy change of the device?",
+     "points": 1,
+     "topic": "e",
+     "answerSource": "key",
+     "explanation": "The device operates in a cycle and returns to its initial state, and entropy is a state function, so ΔS = 0.",
+     "context": "A single heat reservoir at temperature TH is used to do work: a device absorbs heat Q, operates in a cycle, rejects no heat, and produces work W (see figure).",
+     "figures": [
+      {
+       "page": 11,
+       "imgs": [
+        "p11i1"
+       ]
+      }
+     ],
+     "accept": [
+      "0",
+      "zero"
+     ]
+    },
+    {
+     "id": "q19c",
+     "num": "19c",
+     "type": "short",
+     "prompt": "What is the entropy change of the surroundings?",
+     "points": 1,
+     "topic": "e",
+     "answerSource": "key",
+     "explanation": "Only work (no heat) goes to the surroundings, and work carries no entropy, so ΔS = 0.",
+     "context": "A single heat reservoir at temperature TH is used to do work: a device absorbs heat Q, operates in a cycle, rejects no heat, and produces work W (see figure).",
+     "figures": [
+      {
+       "page": 11,
+       "imgs": [
+        "p11i1"
+       ]
+      }
+     ],
+     "accept": [
+      "0",
+      "zero"
+     ]
+    },
+    {
+     "id": "q19d",
+     "num": "19d",
+     "type": "short",
+     "prompt": "What is the total entropy change in this system?",
+     "points": 1,
+     "topic": "e",
+     "answerSource": "key",
+     "explanation": "Adding up: −Q/TH + 0 + 0 = −Q/TH.",
+     "context": "A single heat reservoir at temperature TH is used to do work: a device absorbs heat Q, operates in a cycle, rejects no heat, and produces work W (see figure).",
+     "figures": [
+      {
+       "page": 11,
+       "imgs": [
+        "p11i1"
+       ]
+      }
+     ],
+     "accept": [
+      "−Q/TH",
+      "-Q/TH",
+      "-Q/T_H",
+      "−Q/T_H",
+      "-Q/T"
+     ]
+    },
+    {
+     "id": "q19e",
+     "num": "19e",
+     "type": "free",
+     "prompt": "Is this possible? Explain.",
+     "points": 2,
+     "topic": "e",
+     "answerSource": "key",
+     "explanation": "The key gave no credit for 'no' without a justification.",
+     "context": "A single heat reservoir at temperature TH is used to do work: a device absorbs heat Q, operates in a cycle, rejects no heat, and produces work W (see figure).",
+     "figures": [
+      {
+       "page": 11,
+       "imgs": [
+        "p11i1"
+       ]
+      }
+     ],
+     "rubric": [
+      {
+       "text": "No",
+       "pts": 1
+      },
+      {
+       "text": "The total entropy change is negative, which violates the second law (Kelvin-Planck statement / Clausius inequality)",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "No. The total entropy change would be −Q/TH < 0, which violates the second law: no cyclic device can turn heat from a single reservoir entirely into work (Kelvin-Planck statement)."
+    },
+    {
+     "id": "q20a",
+     "num": "20a",
+     "type": "short",
+     "prompt": "One important law of radiation is ε = α: a good absorber of radiation is a good emitter. Who is this law named after?",
+     "points": 1,
+     "topic": "d",
+     "answerSource": "key",
+     "explanation": "Kirchhoff's law of thermal radiation (1859): at equilibrium, emissivity equals absorptivity.",
+     "context": "When radiation hits a body it is absorbed, reflected or transmitted: α + ρ + τ = 1. A black body (α = 1) radiates Eb = σT⁴ per unit area (σ = 5.67 × 10⁻⁸ W/m²K⁴). Real bodies radiate less: emittance ε = E/Eb.",
+     "figures": [
+      {
+       "page": 12,
+       "imgs": [
+        "p12i1"
+       ]
+      }
+     ],
+     "accept": [
+      "Kirchhoff",
+      "Gustav Kirchhoff",
+      "Kirchhoff's law",
+      "Kirchoff"
+     ]
+    },
+    {
+     "id": "q20b_i",
+     "num": "20b-i",
+     "type": "free",
+     "prompt": "Radiation E1 is emitted from Surface 1. How much total radiation will be absorbed by Surface 1 (after bouncing back and forth)? Answer in terms of ε1, ε2 and E1. Hint: a + ar + ar² + … = a/(1 − r).",
+     "points": 4,
+     "topic": "d",
+     "answerSource": "key",
+     "explanation": "1 − (1 − ε1)(1 − ε2) = ε1 + ε2 − ε1ε2, which is the denominator.",
+     "context": "When radiation hits a body it is absorbed, reflected or transmitted: α + ρ + τ = 1. A black body (α = 1) radiates Eb = σT⁴ per unit area (σ = 5.67 × 10⁻⁸ W/m²K⁴). Real bodies radiate less: emittance ε = E/Eb. Two infinite parallel gray surfaces face each other, thick enough that τ = 0 (so α + ρ = 1, and by Kirchhoff's law α = ε, ρ = 1 − ε). Surface 1 has temperature T1 and emissivity ε1; Surface 2 has temperature T2 and emissivity ε2.",
+     "rubric": [
+      {
+       "text": "Sets up the reflections: the first return absorbed by Surface 1 is E1(1 − ε2)ε1, and each round trip multiplies by (1 − ε1)(1 − ε2)",
+       "pts": 2
+      },
+      {
+       "text": "Sums the series: E1(1 − ε2)ε1 / (ε1 + ε2 − ε1ε2)",
+       "pts": 2
+      }
+     ],
+     "modelAnswer": "Surface 2 reflects E1(1 − ε2), of which Surface 1 absorbs E1(1 − ε2)ε1 and reflects the rest; each further round trip multiplies by B = (1 − ε1)(1 − ε2). Total = E1(1 − ε2)ε1/(1 − B) = E1ε1(1 − ε2)/(ε1 + ε2 − ε1ε2)."
+    },
+    {
+     "id": "q20b_ii",
+     "num": "20b-ii",
+     "type": "free",
+     "prompt": "Suppose instead radiation E2 is released from Surface 2 (Surface 1 no longer emits). How much total radiation will be absorbed by Surface 1? Answer in terms of ε1, ε2 and E2.",
+     "points": 4,
+     "topic": "d",
+     "answerSource": "key",
+     "explanation": "With no transmission, every bit of radiation is eventually absorbed by one of the two surfaces. (Summing directly: E2ε1(1 + B + B² + …) gives the same result.)",
+     "context": "When radiation hits a body it is absorbed, reflected or transmitted: α + ρ + τ = 1. A black body (α = 1) radiates Eb = σT⁴ per unit area (σ = 5.67 × 10⁻⁸ W/m²K⁴). Real bodies radiate less: emittance ε = E/Eb. Two infinite parallel gray surfaces face each other, thick enough that τ = 0 (so α + ρ = 1, and by Kirchhoff's law α = ε, ρ = 1 − ε). Surface 1 has temperature T1 and emissivity ε1; Surface 2 has temperature T2 and emissivity ε2.",
+     "rubric": [
+      {
+       "text": "Recognizes that all of E2 ends up absorbed by one surface or the other, so Surface 1 absorbs E2 minus what Surface 2 reabsorbs (part i with the labels swapped)",
+       "pts": 2
+      },
+      {
+       "text": "E2·ε1/(ε1 + ε2 − ε1ε2)",
+       "pts": 2
+      }
+     ],
+     "modelAnswer": "By part i with 1 and 2 swapped, Surface 2 reabsorbs E2ε2(1 − ε1)/(ε1 + ε2 − ε1ε2). Everything else is absorbed by Surface 1: E2 − that = E2ε1/(ε1 + ε2 − ε1ε2)."
+    },
+    {
+     "id": "q20b_iii",
+     "num": "20b-iii",
+     "type": "free",
+     "prompt": "What is the net heat flux between Surface 1 and Surface 2? Express it in terms of ε1, ε2, T1, T2 and σ.",
+     "points": 5,
+     "topic": "d",
+     "answerSource": "key",
+     "explanation": "This is the standard result for radiation between parallel gray plates; with ε1 = ε2 = 1 it reduces to σ(T1⁴ − T2⁴).",
+     "context": "When radiation hits a body it is absorbed, reflected or transmitted: α + ρ + τ = 1. A black body (α = 1) radiates Eb = σT⁴ per unit area (σ = 5.67 × 10⁻⁸ W/m²K⁴). Real bodies radiate less: emittance ε = E/Eb. Two infinite parallel gray surfaces face each other, thick enough that τ = 0 (so α + ρ = 1, and by Kirchhoff's law α = ε, ρ = 1 − ε). Surface 1 has temperature T1 and emissivity ε1; Surface 2 has temperature T2 and emissivity ε2.",
+     "rubric": [
+      {
+       "text": "Net flux = E1 − (E1 reabsorbed by 1) − (E2 absorbed by 1) = (E1ε2 − E2ε1)/(ε1 + ε2 − ε1ε2)",
+       "pts": 2
+      },
+      {
+       "text": "Substitutes E1 = ε1σT1⁴ and E2 = ε2σT2⁴",
+       "pts": 1
+      },
+      {
+       "text": "q = σ(T1⁴ − T2⁴)/(1/ε1 + 1/ε2 − 1) or the equivalent ε1ε2σ(T1⁴ − T2⁴)/(ε1 + ε2 − ε1ε2)",
+       "pts": 2
+      }
+     ],
+     "modelAnswer": "q = E1 − E1ε1(1 − ε2)/D − E2ε1/D with D = ε1 + ε2 − ε1ε2, which simplifies to (E1ε2 − E2ε1)/D. With E1 = ε1σT1⁴ and E2 = ε2σT2⁴: q = ε1ε2σ(T1⁴ − T2⁴)/(ε1 + ε2 − ε1ε2) = σ(T1⁴ − T2⁴)/(1/ε1 + 1/ε2 − 1)."
+    },
+    {
+     "id": "q21a",
+     "num": "21a",
+     "type": "free",
+     "prompt": "When the gas has expanded to volume V, how much work has been done on the puck by the air it moves against?",
+     "points": 2,
+     "topic": "f",
+     "answerSource": "key",
+     "explanation": "Work by a constant pressure is P times the volume swept out, V − V0, and the force opposes the motion.",
+     "context": "A gun shoots a puck (see figure). Initially an ideal gas at pressure P0 and volume V0 is between the stationary puck and the closed end. The gun fires by adiabatic expansion of this gas (no gas escapes around the puck). The puck moves against atmospheric pressure Patm. The gun has length L and cross-sectional area A; the puck's thickness is negligible; P0 > Patm. CV and CP are the gas's heat capacities at constant volume and pressure. Give symbolic answers.",
+     "figures": [
+      {
+       "page": 14,
+       "imgs": [
+        "p14i1"
+       ]
+      }
+     ],
+     "rubric": [
+      {
+       "text": "Magnitude Patm(V − V0)",
+       "pts": 1
+      },
+      {
+       "text": "Negative sign: W = −Patm(V − V0)",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "W = −Patm(V − V0). The outside air pushes against the puck's motion, so it does negative work."
+    },
+    {
+     "id": "q21b",
+     "num": "21b",
+     "type": "free",
+     "prompt": "When the gas has reached pressure P and volume V, what is its internal energy? Give it as a function of P, V and constants from the problem.",
+     "points": 3,
+     "topic": "f",
+     "answerSource": "key",
+     "explanation": "An ideal gas's internal energy depends only on temperature, and PV = nRT turns T into P and V.",
+     "context": "A gun shoots a puck (see figure). Initially an ideal gas at pressure P0 and volume V0 is between the stationary puck and the closed end. The gun fires by adiabatic expansion of this gas (no gas escapes around the puck). The puck moves against atmospheric pressure Patm. The gun has length L and cross-sectional area A; the puck's thickness is negligible; P0 > Patm. CV and CP are the gas's heat capacities at constant volume and pressure. Give symbolic answers.",
+     "rubric": [
+      {
+       "text": "Internal energy of an ideal gas ∝ T: U = CV·nRT with CV in units of R per mole (or U = CV·T with CV the total heat capacity)",
+       "pts": 2
+      },
+      {
+       "text": "Uses PV = nRT to get U = CV·PV (CV as a dimensionless multiple of nR; = CV·PV/(nR) if CV is in J/K)",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "U = CV·PV. (The key treats CV as the dimensionless heat capacity per nR, e.g. 3/2 for a monatomic gas, so U = CV·nRT = CV·PV. If CV is the gas's heat capacity in J/K, U = CV·T = CV·PV/(nR).)"
+    },
+    {
+     "id": "q21c",
+     "num": "21c",
+     "type": "free",
+     "prompt": "Express the adiabatic constant γ in terms of the constants in the problem. If the gas were diatomic (e.g. oxygen), what would γ be?",
+     "points": 2,
+     "topic": "f",
+     "answerSource": "key",
+     "explanation": "A diatomic molecule has 5 degrees of freedom near room temperature (3 translational, 2 rotational): γ = (f + 2)/f = 7/5.",
+     "context": "A gun shoots a puck (see figure). Initially an ideal gas at pressure P0 and volume V0 is between the stationary puck and the closed end. The gun fires by adiabatic expansion of this gas (no gas escapes around the puck). The puck moves against atmospheric pressure Patm. The gun has length L and cross-sectional area A; the puck's thickness is negligible; P0 > Patm. CV and CP are the gas's heat capacities at constant volume and pressure. Give symbolic answers.",
+     "rubric": [
+      {
+       "text": "γ = CP/CV",
+       "pts": 1
+      },
+      {
+       "text": "Diatomic: γ = 7/5 = 1.4",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "γ = CP/CV. For a diatomic ideal gas CV = 5/2 R and CP = 7/2 R, so γ = 7/5 = 1.4."
+    },
+    {
+     "id": "q21d",
+     "num": "21d",
+     "type": "free",
+     "prompt": "When the gas has expanded to volume V, what is its pressure P? Express this in terms of γ.",
+     "points": 2,
+     "topic": "f",
+     "answerSource": "key",
+     "explanation": "The adiabatic relation follows from dU = −P dV for an ideal gas.",
+     "context": "A gun shoots a puck (see figure). Initially an ideal gas at pressure P0 and volume V0 is between the stationary puck and the closed end. The gun fires by adiabatic expansion of this gas (no gas escapes around the puck). The puck moves against atmospheric pressure Patm. The gun has length L and cross-sectional area A; the puck's thickness is negligible; P0 > Patm. CV and CP are the gas's heat capacities at constant volume and pressure. Give symbolic answers.",
+     "rubric": [
+      {
+       "text": "PV^γ is constant for an adiabatic process",
+       "pts": 1
+      },
+      {
+       "text": "P = P0(V0/V)^γ",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "For a reversible adiabatic process PV^γ = constant, so P = P0(V0/V)^γ."
+    },
+    {
+     "id": "q21e",
+     "num": "21e",
+     "type": "free",
+     "prompt": "The puck starts with zero energy. How much energy does the puck have when the gas has expanded to volume V? Answer in terms of P0, V0, V and constants from the problem. (You may write part b's answer as a function F(P, V).)",
+     "points": 2,
+     "topic": "f",
+     "answerSource": "key",
+     "explanation": "Energy conservation: the gas's lost internal energy (adiabatic, so it all goes into work) goes to the puck, minus the work done pushing the outside air back.",
+     "context": "A gun shoots a puck (see figure). Initially an ideal gas at pressure P0 and volume V0 is between the stationary puck and the closed end. The gun fires by adiabatic expansion of this gas (no gas escapes around the puck). The puck moves against atmospheric pressure Patm. The gun has length L and cross-sectional area A; the puck's thickness is negligible; P0 > Patm. CV and CP are the gas's heat capacities at constant volume and pressure. Give symbolic answers.",
+     "rubric": [
+      {
+       "text": "Energy = drop in the gas's internal energy minus the work against the atmosphere: F(P0, V0) − F(P, V) − Patm(V − V0)",
+       "pts": 1
+      },
+      {
+       "text": "Substitutes P = P0(V0/V)^γ: CV·P0V0 − CV·P0(V0/V)^γ·V − Patm(V − V0) (or equivalent)",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "E = F(P0, V0) − F(P0(V0/V)^γ, V) − Patm(V − V0) = CV·P0V0 − CV·P0V0^γ·V^(1−γ) − Patm(V − V0)."
+    },
+    {
+     "id": "q21f",
+     "num": "21f",
+     "type": "free",
+     "prompt": "Now the open end of the gun is sealed, so there are two sealed chambers separated by the puck, both containing ideal gases. The right-hand chamber starts at pressure Patm. Firing is modeled as adiabatic expansion of the left chamber and adiabatic compression of the right chamber. Does there exist a length L for which the pressure in the right-hand chamber goes to infinity after firing? Justify fully. (Assume LA > V0, so the right-hand chamber exists and is not empty.)",
+     "points": 3,
+     "topic": "f",
+     "answerSource": "key",
+     "explanation": "Key's grading: 1 pt for referring to energy, 2 pt total if γ > 1 isn't stated, 2.5 pt if stated without justification. (The printed question says 'compression of the left chamber'; it means the right chamber.)",
+     "context": "A gun shoots a puck (see figure). Initially an ideal gas at pressure P0 and volume V0 is between the stationary puck and the closed end. The gun fires by adiabatic expansion of this gas (no gas escapes around the puck). The puck moves against atmospheric pressure Patm. The gun has length L and cross-sectional area A; the puck's thickness is negligible; P0 > Patm. CV and CP are the gas's heat capacities at constant volume and pressure. Give symbolic answers.",
+     "rubric": [
+      {
+       "text": "No such length",
+       "pts": 0.5
+      },
+      {
+       "text": "Energy argument: the right chamber's internal energy (∝ PV) can't exceed the finite energy available, so PV is bounded",
+       "pts": 1
+      },
+      {
+       "text": "With PV^γ constant this means P^(γ−1) is bounded, so P is bounded",
+       "pts": 0.5
+      },
+      {
+       "text": "States and justifies γ > 1 (CP > CV, or γ = (f + 2)/f)",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "No. In the right chamber PV^γ is constant during the adiabatic compression, and by energy conservation its internal energy CV·PV can't exceed the finite total energy, so PV is bounded. Then P^(γ−1) = (PV)^γ / (PV^γ) is bounded too, so P is bounded because γ > 1 (CP > CV since heating at constant pressure also does work; equivalently γ = (f + 2)/f)."
+    }
+   ],
+   "context": "Explain if asked. Leave answers in terms of fundamental constants or variables stated in the problem."
+  }
+ ]
+}

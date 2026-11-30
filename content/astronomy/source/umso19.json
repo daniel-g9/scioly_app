@@ -1,0 +1,1212 @@
+{
+ "id": "umso19",
+ "title": "University of Michigan Invitational 2019",
+ "tournament": "University of Michigan Invitational",
+ "year": 2019,
+ "division": "C",
+ "timeLimit": 50,
+ "officialKey": true,
+ "notes": "Answers are from the official key (the 2nd annual UMSO tournament). Pictures come from the separate image sheet; questions that ask \"which image\" show the whole sheet. Question 12 follows the key's method, which plugs the recessional velocity into the Tully-Fisher formula. In 11, the key calls the star a Type II Cepheid but its absolute magnitude matches the classical Cepheid relation.",
+ "skipped": [],
+ "sections": [
+  {
+   "title": "Section 1: Deep Sky Objects",
+   "context": "Refer to Image Sheet A for Questions 1-10. Each question part is worth the specified number of points, 45 points in total.",
+   "questions": [
+    {
+     "id": "q1a",
+     "num": "1a",
+     "type": "short",
+     "prompt": "Image 6 depicts the radio structure of a supermassive black hole. Which galaxy is this black hole contained within?",
+     "points": 1,
+     "topic": "f",
+     "answerSource": "key",
+     "explanation": "Image 6 is a radio view of the Galactic Center around Sagittarius A*, the supermassive black hole of the Milky Way.",
+     "figures": [
+      {
+       "src": 4,
+       "media": "image6.jpeg"
+      }
+     ],
+     "accept": [
+      "Milky Way",
+      "the Milky Way galaxy",
+      "our galaxy"
+     ]
+    },
+    {
+     "id": "q1b",
+     "num": "1b",
+     "type": "short",
+     "prompt": "What structures of the black hole environment (Sgr A*, image 6) are pictured in various colors?",
+     "points": 1,
+     "topic": "d",
+     "answerSource": "key",
+     "explanation": "The colors show molecular cloudlets (clumps of cold molecular gas) orbiting near Sgr A*, mapped by ALMA in radio.",
+     "figures": [
+      {
+       "src": 4,
+       "media": "image6.jpeg"
+      }
+     ],
+     "accept": [
+      "molecular cloudlets",
+      "molecular clouds",
+      "cloudlets",
+      "molecular gas clouds",
+      "gas clouds"
+     ]
+    },
+    {
+     "id": "q1c",
+     "num": "1c",
+     "type": "free",
+     "prompt": "Would you expect to see more or less stellar formation within these structures (the cloudlets near Sgr A*) compared with other such galaxies? Give two reasons why.",
+     "points": 2,
+     "topic": "c",
+     "answerSource": "key",
+     "explanation": "Near a supermassive black hole, tidal shear stops small clouds from collapsing into stars.",
+     "figures": [
+      {
+       "src": 4,
+       "media": "image6.jpeg"
+      }
+     ],
+     "rubric": [
+      {
+       "text": "Less star formation",
+       "pts": 1
+      },
+      {
+       "text": "Reasons: the cloudlets are too low in mass, and they are disrupted by the black hole's strong gravitational (tidal) forces",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Less. The cloudlets are too low in mass to collapse, and they are torn apart by the strong gravitational (tidal) forces near the black hole."
+    },
+    {
+     "id": "q2a",
+     "num": "2a",
+     "type": "short",
+     "prompt": "3C 75 is a giant radio source in the constellation Cetus. Which image depicts this object?",
+     "points": 1,
+     "topic": "f",
+     "answerSource": "key",
+     "explanation": "Image 9 shows the twisted radio jets of 3C 75 (pink) over the X-ray glow of the cluster Abell 400 (blue).",
+     "figures": [
+      {
+       "src": 2,
+       "page": 1,
+       "box": [
+        0.04,
+        0.04,
+        0.96,
+        0.96
+       ]
+      }
+     ],
+     "accept": [
+      "9",
+      "image 9"
+     ]
+    },
+    {
+     "id": "q2b",
+     "num": "2b",
+     "type": "short",
+     "prompt": "What galactic process has produced this radio source (3C 75)?",
+     "points": 1,
+     "topic": "c",
+     "answerSource": "key",
+     "explanation": "Two galaxies collided, bringing their supermassive black holes close together; each black hole launches a pair of jets.",
+     "accept": [
+      "galactic collision",
+      "galaxy collision",
+      "galaxy merger",
+      "merger",
+      "collision of galaxies"
+     ]
+    },
+    {
+     "id": "q2c",
+     "num": "2c",
+     "type": "free",
+     "prompt": "What type of object is at the heart of this process (3C 75), and what will be produced when this process reaches its completion?",
+     "points": 2,
+     "topic": "d",
+     "answerSource": "key",
+     "explanation": "The binary black holes in NGC 1128 are about 25,000 light years apart and spiraling together.",
+     "rubric": [
+      {
+       "text": "A pair of supermassive black holes",
+       "pts": 1
+      },
+      {
+       "text": "Gravitational waves (when they merge)",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Two supermassive black holes; when they finally merge they will produce gravitational waves."
+    },
+    {
+     "id": "q2d",
+     "num": "2d",
+     "type": "short",
+     "prompt": "Phenomena such as these (gravitational waves) are predicted by what major theory?",
+     "points": 1,
+     "topic": "d",
+     "answerSource": "key",
+     "explanation": "Einstein's general theory of relativity predicted gravitational waves in 1916.",
+     "accept": [
+      "general relativity",
+      "Einstein's general relativity",
+      "general theory of relativity",
+      "theory of general relativity",
+      "GR"
+     ]
+    },
+    {
+     "id": "q3a",
+     "num": "3a",
+     "type": "short",
+     "prompt": "Image 1 depicts the x-ray observation of a globular cluster in the Milky Way. What is the name of this object?",
+     "points": 1,
+     "topic": "f",
+     "answerSource": "key",
+     "explanation": "Image 1 is the Chandra X-ray image of the core of 47 Tucanae (NGC 104), full of X-ray binaries and millisecond pulsars.",
+     "figures": [
+      {
+       "src": 4,
+       "media": "image1.jpeg"
+      }
+     ],
+     "accept": [
+      "47 Tucanae",
+      "47 Tuc",
+      "NGC 104",
+      "Tuc 47"
+     ]
+    },
+    {
+     "id": "q3b",
+     "num": "3b",
+     "type": "free",
+     "prompt": "This object (47 Tucanae) contains the binary system X7, which is comprised of what two types of objects?",
+     "points": 1.0,
+     "topic": "d",
+     "answerSource": "key",
+     "explanation": "X7 is a quiescent low-mass X-ray binary whose X-ray spectrum was used to measure the neutron star's radius.",
+     "rubric": [
+      {
+       "text": "Neutron star",
+       "pts": 0.5
+      },
+      {
+       "text": "Red dwarf (low-mass companion star)",
+       "pts": 0.5
+      }
+     ],
+     "modelAnswer": "A neutron star and a red dwarf (low-mass) companion."
+    },
+    {
+     "id": "q3c",
+     "num": "3c",
+     "type": "free",
+     "prompt": "Systems such as X7 are often highly x-ray-active. Briefly describe the process that results in x-ray production in this system.",
+     "points": 2,
+     "topic": "d",
+     "answerSource": "key",
+     "explanation": "Accretion onto a compact object converts gravitational energy into heat very efficiently.",
+     "rubric": [
+      {
+       "text": "Matter is pulled from the companion star onto the neutron star (accretion)",
+       "pts": 1
+      },
+      {
+       "text": "The infalling matter heats up (on the surface/accretion disk) and emits X-rays",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "The neutron star's gravity pulls matter off the companion star; it falls onto the neutron star's surface (through an accretion disk), heating to millions of degrees and producing X-rays."
+    },
+    {
+     "id": "q4a",
+     "num": "4a",
+     "type": "short",
+     "prompt": "Image 7 depicts the galaxy NGC 5128 in radio. What structure is being depicted in this image?",
+     "points": 1,
+     "topic": "b",
+     "answerSource": "key",
+     "explanation": "Image 7 is a radio map of Centaurus A (NGC 5128) showing the relativistic jets and lobes from its central black hole.",
+     "figures": [
+      {
+       "src": 4,
+       "media": "image7.jpeg"
+      }
+     ],
+     "accept": [
+      "relativistic jets",
+      "jets",
+      "radio jets",
+      "jets and radio lobes",
+      "radio lobes"
+     ]
+    },
+    {
+     "id": "q4b",
+     "num": "4b",
+     "type": "mc",
+     "prompt": "This structure (Cen A's jets) is also visible in x-ray. Under which domain of light is this structure more extensive?",
+     "points": 1,
+     "topic": "b",
+     "answerSource": "key",
+     "explanation": "The radio jets and lobes of Centaurus A stretch far beyond the X-ray jet, out to hundreds of thousands of light years.",
+     "choices": [
+      "Radio",
+      "X-ray"
+     ],
+     "answer": 0
+    },
+    {
+     "id": "q4c",
+     "num": "4c",
+     "type": "short",
+     "prompt": "What other image depicts this same object (NGC 5128) in visible light?",
+     "points": 1,
+     "topic": "f",
+     "answerSource": "key",
+     "explanation": "Image 4 is the optical image of Centaurus A with its dust lane (and the lobes overlaid).",
+     "figures": [
+      {
+       "src": 2,
+       "page": 1,
+       "box": [
+        0.04,
+        0.04,
+        0.96,
+        0.96
+       ]
+      }
+     ],
+     "accept": [
+      "4",
+      "image 4"
+     ]
+    },
+    {
+     "id": "q4d",
+     "num": "4d",
+     "type": "free",
+     "prompt": "This galaxy (NGC 5128) is a site of extreme star formation. Where is most of this formation concentrated, and what is theorized to be the cause?",
+     "points": 2,
+     "topic": "c",
+     "answerSource": "key",
+     "explanation": "The merger supplied the gas and dust that now forms stars in the warped disk.",
+     "rubric": [
+      {
+       "text": "Concentrated in the dust lane/disk that crosses the galaxy",
+       "pts": 1
+      },
+      {
+       "text": "Caused by a collision/merger with another (spiral) galaxy",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Mostly in the dusty disk (dust lane) that crosses the galaxy, thought to be the result of a collision with a smaller, gas-rich galaxy."
+    },
+    {
+     "id": "q5a",
+     "num": "5a",
+     "type": "short",
+     "prompt": "M81 is a nearby galaxy located in Ursa Major. Which image depicts this galaxy?",
+     "points": 1,
+     "topic": "f",
+     "answerSource": "key",
+     "explanation": "Image 13 is the Spitzer infrared image of M81, with dusty spiral arms in red.",
+     "figures": [
+      {
+       "src": 2,
+       "page": 1,
+       "box": [
+        0.04,
+        0.04,
+        0.96,
+        0.96
+       ]
+      }
+     ],
+     "accept": [
+      "13",
+      "image 13"
+     ]
+    },
+    {
+     "id": "q5b",
+     "num": "5b",
+     "type": "short",
+     "prompt": "What wavelength was this image (image 13, M81) taken in?",
+     "points": 1,
+     "topic": "b",
+     "answerSource": "key",
+     "explanation": "It is the Spitzer Space Telescope infrared image: blue shows starlight at 3.6 μm and red the dust emission at 8 μm and longer.",
+     "figures": [
+      {
+       "src": 4,
+       "media": "image13.jpeg"
+      }
+     ],
+     "accept": [
+      "infrared",
+      "IR",
+      "infrared light"
+     ]
+    },
+    {
+     "id": "q5c",
+     "num": "5c",
+     "type": "free",
+     "prompt": "What major object(s) and processes is observation at this wavelength (infrared) especially well-suited to?",
+     "points": 2,
+     "topic": "b",
+     "answerSource": "key",
+     "explanation": "Infrared passes through dust and traces both old stellar populations and dust warmed by young stars.",
+     "rubric": [
+      {
+       "text": "Old stars (near-IR starlight) and/or heated interstellar dust",
+       "pts": 1
+      },
+      {
+       "text": "Sites of star formation (dust warmed by young stars)",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Infrared is well suited to old cool stars, heated interstellar dust, and sites of star formation hidden by dust."
+    },
+    {
+     "id": "q6a",
+     "num": "6a",
+     "type": "short",
+     "prompt": "Image 15 depicts several major x-ray-producing events. What is the Messier catalogue number of the object depicted here?",
+     "points": 1,
+     "topic": "f",
+     "answerSource": "key",
+     "explanation": "Image 15 is the Chandra X-ray image of the starburst galaxy M82 (the Cigar Galaxy).",
+     "figures": [
+      {
+       "src": 4,
+       "media": "image15.jpeg"
+      }
+     ],
+     "accept": [
+      "82",
+      "M82",
+      "Messier 82"
+     ]
+    },
+    {
+     "id": "q6b",
+     "num": "6b",
+     "type": "free",
+     "prompt": "One such x-ray-producing event kicks off a star's life. What is the cause of this event in this object (M82), and what other deep sky object is thought to be involved?",
+     "points": 2,
+     "topic": "c",
+     "answerSource": "key",
+     "explanation": "M82's encounter with M81 a few hundred million years ago compressed its gas and set off intense star formation.",
+     "rubric": [
+      {
+       "text": "Cause: a galactic collision/tidal interaction triggering the starburst",
+       "pts": 1
+      },
+      {
+       "text": "The other object: M81",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "A galactic collision (close tidal encounter) with M81 triggered M82's starburst."
+    },
+    {
+     "id": "q6c",
+     "num": "6c",
+     "type": "free",
+     "prompt": "Another such event concludes a star's life. What stellar mass conditions are required for such an event, and what is the name of the one which occurred here (in M82)?",
+     "points": 2,
+     "topic": "d",
+     "answerSource": "key",
+     "explanation": "Type Ia supernovae happen when a white dwarf reaches the Chandrasekhar mass.",
+     "rubric": [
+      {
+       "text": "A white dwarf must exceed about 1.44 solar masses (the Chandrasekhar limit)",
+       "pts": 1
+      },
+      {
+       "text": "SN 2014J",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "A white dwarf must exceed the Chandrasekhar limit of about 1.44 M☉; the one in M82 was SN 2014J, a Type Ia supernova."
+    },
+    {
+     "id": "q6d",
+     "num": "6d",
+     "type": "short",
+     "prompt": "What other image depicts this object (M82) in visible light?",
+     "points": 1,
+     "topic": "f",
+     "answerSource": "key",
+     "explanation": "Image 3 is the Hubble optical image of M82 with red hydrogen filaments blowing out of its center.",
+     "figures": [
+      {
+       "src": 2,
+       "page": 1,
+       "box": [
+        0.04,
+        0.04,
+        0.96,
+        0.96
+       ]
+      }
+     ],
+     "accept": [
+      "3",
+      "image 3"
+     ]
+    },
+    {
+     "id": "q7a",
+     "num": "7a",
+     "type": "short",
+     "prompt": "Galaxy clusters often contain massive galaxies with extremely powerful x-ray sources. Which image depicts the strongest known x-ray-producing galactic cluster?",
+     "points": 1,
+     "topic": "f",
+     "answerSource": "key",
+     "explanation": "Image 5 is the Chandra X-ray (blue) and optical composite of the Phoenix Cluster.",
+     "figures": [
+      {
+       "src": 2,
+       "page": 1,
+       "box": [
+        0.04,
+        0.04,
+        0.96,
+        0.96
+       ]
+      }
+     ],
+     "accept": [
+      "5",
+      "image 5"
+     ]
+    },
+    {
+     "id": "q7b",
+     "num": "7b",
+     "type": "short",
+     "prompt": "What is the common name of this cluster (the strongest known X-ray-producing cluster)?",
+     "points": 1,
+     "topic": "f",
+     "answerSource": "key",
+     "explanation": "The Phoenix Cluster (SPT-CL J2344-4243) is the most X-ray luminous galaxy cluster known.",
+     "figures": [
+      {
+       "src": 4,
+       "media": "image5.jpeg"
+      }
+     ],
+     "accept": [
+      "Phoenix Cluster",
+      "SPT-CL J2344-4243",
+      "SPT-CLJ2344-4243"
+     ]
+    },
+    {
+     "id": "q7c",
+     "num": "7c",
+     "type": "free",
+     "prompt": "The center of this cluster (the Phoenix Cluster) is also noteworthy for the highest rate of what process? What structures are thought to be causing this, and how did these structures most likely form?",
+     "points": 3,
+     "topic": "c",
+     "answerSource": "key",
+     "explanation": "Gas lifted around the jet-blown cavities cools into filaments that fuel star formation.",
+     "rubric": [
+      {
+       "text": "Highest rate of hot gas cooling or star formation",
+       "pts": 1
+      },
+      {
+       "text": "Caused by large cavities (of reduced X-ray emission) in the hot gas",
+       "pts": 1
+      },
+      {
+       "text": "Formed by bursts of energetic particles (jets) from the central supermassive black hole",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "The highest rate of hot gas cooling (and star formation). Large cavities of reduced X-ray emission are thought to cause it; they were blown by bursts of energetic particles (jets) from the central galaxy's supermassive black hole, and gas cools around their edges."
+    },
+    {
+     "id": "q8a",
+     "num": "8a",
+     "type": "short",
+     "prompt": "NGC 4993 is a lenticular galaxy which recently became very notable in cosmology. Which image depicts this galaxy?",
+     "points": 1,
+     "topic": "f",
+     "answerSource": "key",
+     "explanation": "Image 12 is the optical image of NGC 4993.",
+     "figures": [
+      {
+       "src": 2,
+       "page": 1,
+       "box": [
+        0.04,
+        0.04,
+        0.96,
+        0.96
+       ]
+      }
+     ],
+     "accept": [
+      "12",
+      "image 12"
+     ]
+    },
+    {
+     "id": "q8b",
+     "num": "8b",
+     "type": "free",
+     "prompt": "What major event occurred within this galaxy (NGC 4993), and what important discovery did it provide an electromagnetic counterpart to?",
+     "points": 2,
+     "topic": "d",
+     "answerSource": "key",
+     "explanation": "GW170817 was detected by LIGO/Virgo and then across the electromagnetic spectrum.",
+     "rubric": [
+      {
+       "text": "A neutron star merger seen as a (short) gamma-ray burst / kilonova",
+       "pts": 1
+      },
+      {
+       "text": "Electromagnetic counterpart to gravitational waves",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "A neutron star merger, seen as a short gamma-ray burst and kilonova; it was the first electromagnetic counterpart to a gravitational wave detection."
+    },
+    {
+     "id": "q8c",
+     "num": "8c",
+     "type": "short",
+     "prompt": "What is the name of this event (in NGC 4993)?",
+     "points": 1,
+     "topic": "d",
+     "answerSource": "key",
+     "explanation": "The gravitational wave event is GW170817; its gamma-ray burst was GRB 170817A and the kilonova AT 2017gfo.",
+     "accept": [
+      "GW170817",
+      "GW 170817",
+      "GRB 170817A",
+      "AT 2017gfo"
+     ]
+    },
+    {
+     "id": "q9a",
+     "num": "9a",
+     "type": "short",
+     "prompt": "Image 14 is a composite of the optical and x-ray environments of a galaxy in Norma. What is the name of this galaxy?",
+     "points": 1,
+     "topic": "f",
+     "answerSource": "key",
+     "explanation": "Image 14 shows ESO 137-001 in the Norma cluster with its long blue X-ray tail.",
+     "figures": [
+      {
+       "src": 4,
+       "media": "image14.jpeg"
+      }
+     ],
+     "accept": [
+      "ESO 137-001",
+      "ESO 137-01",
+      "ESO137-001"
+     ]
+    },
+    {
+     "id": "q9b",
+     "num": "9b",
+     "type": "free",
+     "prompt": "What portion of this image (image 14) is optical and what portion is in x-ray?",
+     "points": 2,
+     "topic": "f",
+     "answerSource": "key",
+     "explanation": "Chandra traced the stripped hot gas; Hubble shows the galaxy and foreground stars.",
+     "figures": [
+      {
+       "src": 4,
+       "media": "image14.jpeg"
+      }
+     ],
+     "rubric": [
+      {
+       "text": "X-ray: the purple/blue trail extending toward the bottom right",
+       "pts": 1
+      },
+      {
+       "text": "Optical: everything else (the galaxy and the stars)",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "The purple/blue tail toward the bottom right is X-ray (Chandra); the galaxy and the field of stars are optical (Hubble)."
+    },
+    {
+     "id": "q9c",
+     "num": "9c",
+     "type": "short",
+     "prompt": "What process has created the x-ray portion of this image (ESO 137-001's tail)?",
+     "points": 1,
+     "topic": "c",
+     "answerSource": "key",
+     "explanation": "Ram pressure from the cluster's hot gas strips gas out of the galaxy as it falls through, forming the tail.",
+     "accept": [
+      "ram pressure stripping",
+      "ram pressure",
+      "ram-pressure stripping"
+     ]
+    },
+    {
+     "id": "q10a",
+     "num": "10a",
+     "type": "short",
+     "prompt": "The Chandra Deep Field South is the deepest x-ray image ever taken. Which image depicts the CDFS?",
+     "points": 1,
+     "topic": "f",
+     "answerSource": "key",
+     "explanation": "Image 8 is the Chandra Deep Field South: a field of faint X-ray sources.",
+     "figures": [
+      {
+       "src": 2,
+       "page": 1,
+       "box": [
+        0.04,
+        0.04,
+        0.96,
+        0.96
+       ]
+      }
+     ],
+     "accept": [
+      "8",
+      "image 8"
+     ]
+    },
+    {
+     "id": "q10b",
+     "num": "10b",
+     "type": "short",
+     "prompt": "This image (CDFS) contains the highest concentration of what object ever detected?",
+     "points": 1,
+     "topic": "d",
+     "answerSource": "key",
+     "explanation": "Most of the CDF-S X-ray sources are growing (accreting) supermassive black holes; it holds the highest concentration of black holes ever seen.",
+     "accept": [
+      "black holes",
+      "supermassive black holes",
+      "growing black holes"
+     ]
+    },
+    {
+     "id": "q10c",
+     "num": "10c",
+     "type": "numeric",
+     "prompt": "About how old are the objects depicted in the center of this image (CDFS)? Give an answer in billions of years.",
+     "points": 1,
+     "topic": "d",
+     "answerSource": "key",
+     "explanation": "Key: 12-13 billion years old. The faintest CDF-S sources are seen as they were less than a billion years after the Big Bang.",
+     "value": 12.5,
+     "tol": 1.0,
+     "unit": "billion years"
+    },
+    {
+     "id": "q10d",
+     "num": "10d",
+     "type": "free",
+     "prompt": "Why is this image (CDFS) important? A wide variety of answers are acceptable, so long as you give support for your answer.",
+     "points": 1,
+     "topic": "d",
+     "answerSource": "key",
+     "explanation": "The key accepts various supported answers.",
+     "rubric": [
+      {
+       "text": "A reasonable reason with support (e.g. shows black holes in the early universe, how supermassive black holes grew with their galaxies, the X-ray background)",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "It shows growing supermassive black holes in the early universe, letting astronomers study how black holes formed and grew alongside their host galaxies."
+    }
+   ]
+  },
+  {
+   "title": "Section 2: Physics",
+   "context": "Round all answers to two significant figures, using the units specified. 30 points in total.",
+   "questions": [
+    {
+     "id": "q11a",
+     "num": "11a",
+     "type": "short",
+     "prompt": "What type of star is depicted here? Be as specific as possible.",
+     "points": 2,
+     "topic": "e",
+     "answerSource": "key",
+     "explanation": "Key: a Type II Cepheid (W Virginis type), given the ~4.8-day period. Note: the key's absolute magnitude in part c actually matches the classical (Type I) Cepheid relation.",
+     "figures": [
+      {
+       "page": 3,
+       "imgs": [
+        "p3i1"
+       ]
+      }
+     ],
+     "accept": [
+      "Type II Cepheid",
+      "Type II Cepheid variable",
+      "W Virginis variable",
+      "Population II Cepheid",
+      "W Virginis star"
+     ],
+     "context": "The light curve pictured describes the pattern of variability of a star in the Local Group. Round all answers to two significant figures, using the units specified."
+    },
+    {
+     "id": "q11b1",
+     "num": "11b (period)",
+     "type": "numeric",
+     "prompt": "What is the star's period in days?",
+     "points": 1,
+     "topic": "e",
+     "answerSource": "key",
+     "explanation": "The maxima are at about 2.15 and 6.95 days, so P ≈ 4.8 days (key: 4.8 ± 0.2).",
+     "figures": [
+      {
+       "page": 3,
+       "imgs": [
+        "p3i1"
+       ]
+      }
+     ],
+     "value": 4.8,
+     "tol": 0.2,
+     "unit": "days",
+     "context": "The light curve pictured describes the pattern of variability of a star in the Local Group. Round all answers to two significant figures, using the units specified."
+    },
+    {
+     "id": "q11b2",
+     "num": "11b (mean magnitude)",
+     "type": "numeric",
+     "prompt": "What is the star's mean apparent magnitude?",
+     "points": 1,
+     "topic": "e",
+     "answerSource": "key",
+     "explanation": "The magnitude ranges from about 15.2 to 15.95, so the mean is about 15.6 (key: +15.6 ± 0.05).",
+     "figures": [
+      {
+       "page": 3,
+       "imgs": [
+        "p3i1"
+       ]
+      }
+     ],
+     "value": 15.6,
+     "tol": 0.05,
+     "context": "The light curve pictured describes the pattern of variability of a star in the Local Group. Round all answers to two significant figures, using the units specified."
+    },
+    {
+     "id": "q11c",
+     "num": "11c",
+     "type": "numeric",
+     "prompt": "What is the star's absolute magnitude?",
+     "points": 2,
+     "topic": "e",
+     "answerSource": "key",
+     "explanation": "Key: −3.28 ± 0.05. This matches the classical Cepheid P-L relation M = −2.43(log P − 1) − 4.05 = −2.43(0.681 − 1) − 4.05 ≈ −3.27.",
+     "figures": [
+      {
+       "page": 3,
+       "imgs": [
+        "p3i1"
+       ]
+      }
+     ],
+     "value": -3.28,
+     "tol": 0.1,
+     "context": "The light curve pictured describes the pattern of variability of a star in the Local Group. Round all answers to two significant figures, using the units specified."
+    },
+    {
+     "id": "q11d",
+     "num": "11d",
+     "type": "numeric",
+     "prompt": "What is the star's distance in kpc?",
+     "points": 2,
+     "topic": "e",
+     "answerSource": "key",
+     "explanation": "m − M = 15.6 − (−3.28) = 18.88, so d = 10^((18.88 + 5)/5) pc ≈ 59,700 pc ≈ 60 kpc (key: ±25%).",
+     "figures": [
+      {
+       "page": 3,
+       "imgs": [
+        "p3i1"
+       ]
+      }
+     ],
+     "value": 59.7,
+     "tol": 15,
+     "unit": "kpc",
+     "context": "The light curve pictured describes the pattern of variability of a star in the Local Group. Round all answers to two significant figures, using the units specified."
+    },
+    {
+     "id": "q11e",
+     "num": "11e",
+     "type": "short",
+     "prompt": "Which galaxy group is this star most likely in?",
+     "points": 2,
+     "topic": "b",
+     "answerSource": "key",
+     "explanation": "The star is in the Local Group (as the question says); at ~60 kpc it would be in or near the Magellanic Clouds.",
+     "accept": [
+      "Local Group"
+     ],
+     "context": "The light curve pictured describes the pattern of variability of a star in the Local Group. Round all answers to two significant figures, using the units specified."
+    },
+    {
+     "id": "q12a",
+     "num": "12a",
+     "type": "numeric",
+     "prompt": "Report the distance you calculate using stellar parallax.",
+     "points": 2,
+     "topic": "g",
+     "answerSource": "key",
+     "explanation": "d = 1/p = 1/(0.001 × 10⁻³ arcsec) = 10⁶ pc = 1.0 Mpc.",
+     "value": 1.0,
+     "tol": 0.1,
+     "unit": "Mpc",
+     "context": "You are camping in Zion National Park, where the night sky is notoriously clear. You can see thousands more stars than you are used to, including one which you can just barely see, but is not present in your star guide. By comparing it to the nearby star Sirius, whose apparent magnitude you already know, you estimate this star's apparent magnitude to be about +5.5. Additionally, from looking at photographs of the sky in Zion from last August that you brought along, you can compare its current position relative to Sirius with its new one tonight. You estimate a parallax of 0.001 milliarcseconds, but the shift is so small that you can't say for sure if this is accurate.\n\nAfter your trip, you ask a park ranger about this star, and they tell you they have had some trouble estimating its properties; by comparisons to other stars, they estimate it to have an absolute magnitude of around −21.5, but this is far too luminous to be realistic, implying the possibility of either an incorrect measurement or an exceptionally strong supernova event. The only parameter they have tracked with high precision is its apparent wavelength, which was calculated to peak at 500 nm in the blue filter but has been observed at 502.56 nm.\n\nYou will now use a variety of methods to estimate the distance to this object. Round all answers to two significant figures."
+    },
+    {
+     "id": "q12b",
+     "num": "12b",
+     "type": "numeric",
+     "prompt": "Report the distance you calculate using the distance modulus (with the ranger's absolute magnitude of −21.5).",
+     "points": 2,
+     "topic": "g",
+     "answerSource": "key",
+     "explanation": "m − M = 5.5 + 21.5 = 27, so d = 10^((27 + 5)/5) = 10^6.4 pc ≈ 2.5 Mpc.",
+     "value": 2.5,
+     "tol": 0.25,
+     "unit": "Mpc",
+     "context": "You are camping in Zion National Park, where the night sky is notoriously clear. You can see thousands more stars than you are used to, including one which you can just barely see, but is not present in your star guide. By comparing it to the nearby star Sirius, whose apparent magnitude you already know, you estimate this star's apparent magnitude to be about +5.5. Additionally, from looking at photographs of the sky in Zion from last August that you brought along, you can compare its current position relative to Sirius with its new one tonight. You estimate a parallax of 0.001 milliarcseconds, but the shift is so small that you can't say for sure if this is accurate.\n\nAfter your trip, you ask a park ranger about this star, and they tell you they have had some trouble estimating its properties; by comparisons to other stars, they estimate it to have an absolute magnitude of around −21.5, but this is far too luminous to be realistic, implying the possibility of either an incorrect measurement or an exceptionally strong supernova event. The only parameter they have tracked with high precision is its apparent wavelength, which was calculated to peak at 500 nm in the blue filter but has been observed at 502.56 nm.\n\nYou will now use a variety of methods to estimate the distance to this object. Round all answers to two significant figures."
+    },
+    {
+     "id": "q12c1",
+     "num": "12c (M)",
+     "type": "numeric",
+     "prompt": "SNIa standard candle approximation: give the new absolute magnitude.",
+     "points": 1,
+     "topic": "e",
+     "answerSource": "key",
+     "explanation": "Type Ia supernovae peak at M ≈ −19.3 to −19.5 (key: −19.4 ± 1.0).",
+     "value": -19.4,
+     "tol": 1.0,
+     "context": "You are camping in Zion National Park, where the night sky is notoriously clear. You can see thousands more stars than you are used to, including one which you can just barely see, but is not present in your star guide. By comparing it to the nearby star Sirius, whose apparent magnitude you already know, you estimate this star's apparent magnitude to be about +5.5. Additionally, from looking at photographs of the sky in Zion from last August that you brought along, you can compare its current position relative to Sirius with its new one tonight. You estimate a parallax of 0.001 milliarcseconds, but the shift is so small that you can't say for sure if this is accurate.\n\nAfter your trip, you ask a park ranger about this star, and they tell you they have had some trouble estimating its properties; by comparisons to other stars, they estimate it to have an absolute magnitude of around −21.5, but this is far too luminous to be realistic, implying the possibility of either an incorrect measurement or an exceptionally strong supernova event. The only parameter they have tracked with high precision is its apparent wavelength, which was calculated to peak at 500 nm in the blue filter but has been observed at 502.56 nm.\n\nYou will now use a variety of methods to estimate the distance to this object. Round all answers to two significant figures."
+    },
+    {
+     "id": "q12c2",
+     "num": "12c (distance)",
+     "type": "numeric",
+     "prompt": "SNIa standard candle approximation: report the distance.",
+     "points": 2,
+     "topic": "e",
+     "answerSource": "key",
+     "explanation": "m − M = 5.5 + 19.4 = 24.9, so d = 10^((24.9 + 5)/5) = 10^5.98 pc ≈ 0.95 Mpc.",
+     "value": 0.95,
+     "tol": 0.5,
+     "unit": "Mpc",
+     "context": "You are camping in Zion National Park, where the night sky is notoriously clear. You can see thousands more stars than you are used to, including one which you can just barely see, but is not present in your star guide. By comparing it to the nearby star Sirius, whose apparent magnitude you already know, you estimate this star's apparent magnitude to be about +5.5. Additionally, from looking at photographs of the sky in Zion from last August that you brought along, you can compare its current position relative to Sirius with its new one tonight. You estimate a parallax of 0.001 milliarcseconds, but the shift is so small that you can't say for sure if this is accurate.\n\nAfter your trip, you ask a park ranger about this star, and they tell you they have had some trouble estimating its properties; by comparisons to other stars, they estimate it to have an absolute magnitude of around −21.5, but this is far too luminous to be realistic, implying the possibility of either an incorrect measurement or an exceptionally strong supernova event. The only parameter they have tracked with high precision is its apparent wavelength, which was calculated to peak at 500 nm in the blue filter but has been observed at 502.56 nm.\n\nYou will now use a variety of methods to estimate the distance to this object. Round all answers to two significant figures."
+    },
+    {
+     "id": "q12d1",
+     "num": "12d (z)",
+     "type": "numeric",
+     "prompt": "Tully-Fisher Relation, using experimentally-determined blue filter scaling such that M_B = −9.22 log₁₀(V_R) + 3.15. Give the redshift.",
+     "points": 1,
+     "topic": "e",
+     "answerSource": "key",
+     "explanation": "z = Δλ/λ = (502.56 − 500)/500 = 0.00512.",
+     "value": 0.00512,
+     "tol": 0.0005,
+     "context": "You are camping in Zion National Park, where the night sky is notoriously clear. You can see thousands more stars than you are used to, including one which you can just barely see, but is not present in your star guide. By comparing it to the nearby star Sirius, whose apparent magnitude you already know, you estimate this star's apparent magnitude to be about +5.5. Additionally, from looking at photographs of the sky in Zion from last August that you brought along, you can compare its current position relative to Sirius with its new one tonight. You estimate a parallax of 0.001 milliarcseconds, but the shift is so small that you can't say for sure if this is accurate.\n\nAfter your trip, you ask a park ranger about this star, and they tell you they have had some trouble estimating its properties; by comparisons to other stars, they estimate it to have an absolute magnitude of around −21.5, but this is far too luminous to be realistic, implying the possibility of either an incorrect measurement or an exceptionally strong supernova event. The only parameter they have tracked with high precision is its apparent wavelength, which was calculated to peak at 500 nm in the blue filter but has been observed at 502.56 nm.\n\nYou will now use a variety of methods to estimate the distance to this object. Round all answers to two significant figures."
+    },
+    {
+     "id": "q12d2",
+     "num": "12d (velocity)",
+     "type": "numeric",
+     "prompt": "Tully-Fisher Relation, using experimentally-determined blue filter scaling such that M_B = −9.22 log₁₀(V_R) + 3.15. Give the recessional velocity in km/s.",
+     "points": 1,
+     "topic": "e",
+     "answerSource": "key",
+     "explanation": "v = cz = 299,792 × 0.00512 ≈ 1,535 km/s.",
+     "value": 1535,
+     "tol": 150,
+     "unit": "km/s",
+     "context": "You are camping in Zion National Park, where the night sky is notoriously clear. You can see thousands more stars than you are used to, including one which you can just barely see, but is not present in your star guide. By comparing it to the nearby star Sirius, whose apparent magnitude you already know, you estimate this star's apparent magnitude to be about +5.5. Additionally, from looking at photographs of the sky in Zion from last August that you brought along, you can compare its current position relative to Sirius with its new one tonight. You estimate a parallax of 0.001 milliarcseconds, but the shift is so small that you can't say for sure if this is accurate.\n\nAfter your trip, you ask a park ranger about this star, and they tell you they have had some trouble estimating its properties; by comparisons to other stars, they estimate it to have an absolute magnitude of around −21.5, but this is far too luminous to be realistic, implying the possibility of either an incorrect measurement or an exceptionally strong supernova event. The only parameter they have tracked with high precision is its apparent wavelength, which was calculated to peak at 500 nm in the blue filter but has been observed at 502.56 nm.\n\nYou will now use a variety of methods to estimate the distance to this object. Round all answers to two significant figures."
+    },
+    {
+     "id": "q12d3",
+     "num": "12d (M)",
+     "type": "numeric",
+     "prompt": "Tully-Fisher Relation, using experimentally-determined blue filter scaling such that M_B = −9.22 log₁₀(V_R) + 3.15. Give the new absolute magnitude (use the recessional velocity as V_R, as the key does).",
+     "points": 1,
+     "topic": "e",
+     "answerSource": "key",
+     "explanation": "M_B = −9.22 log(1535) + 3.15 = −9.22(3.186) + 3.15 ≈ −26.2. (The key plugs the recessional velocity into the formula; a real Tully-Fisher relation uses the rotation velocity.)",
+     "value": -26.23,
+     "tol": 2.5,
+     "context": "You are camping in Zion National Park, where the night sky is notoriously clear. You can see thousands more stars than you are used to, including one which you can just barely see, but is not present in your star guide. By comparing it to the nearby star Sirius, whose apparent magnitude you already know, you estimate this star's apparent magnitude to be about +5.5. Additionally, from looking at photographs of the sky in Zion from last August that you brought along, you can compare its current position relative to Sirius with its new one tonight. You estimate a parallax of 0.001 milliarcseconds, but the shift is so small that you can't say for sure if this is accurate.\n\nAfter your trip, you ask a park ranger about this star, and they tell you they have had some trouble estimating its properties; by comparisons to other stars, they estimate it to have an absolute magnitude of around −21.5, but this is far too luminous to be realistic, implying the possibility of either an incorrect measurement or an exceptionally strong supernova event. The only parameter they have tracked with high precision is its apparent wavelength, which was calculated to peak at 500 nm in the blue filter but has been observed at 502.56 nm.\n\nYou will now use a variety of methods to estimate the distance to this object. Round all answers to two significant figures."
+    },
+    {
+     "id": "q12d4",
+     "num": "12d (distance)",
+     "type": "numeric",
+     "prompt": "Tully-Fisher Relation, using experimentally-determined blue filter scaling such that M_B = −9.22 log₁₀(V_R) + 3.15. Report the distance.",
+     "points": 2,
+     "topic": "e",
+     "answerSource": "key",
+     "explanation": "m − M = 5.5 + 26.23 = 31.73, so d = 10^((31.73 + 5)/5) = 10^7.35 pc ≈ 22 Mpc.",
+     "value": 22.14,
+     "tol": 2,
+     "unit": "Mpc",
+     "context": "You are camping in Zion National Park, where the night sky is notoriously clear. You can see thousands more stars than you are used to, including one which you can just barely see, but is not present in your star guide. By comparing it to the nearby star Sirius, whose apparent magnitude you already know, you estimate this star's apparent magnitude to be about +5.5. Additionally, from looking at photographs of the sky in Zion from last August that you brought along, you can compare its current position relative to Sirius with its new one tonight. You estimate a parallax of 0.001 milliarcseconds, but the shift is so small that you can't say for sure if this is accurate.\n\nAfter your trip, you ask a park ranger about this star, and they tell you they have had some trouble estimating its properties; by comparisons to other stars, they estimate it to have an absolute magnitude of around −21.5, but this is far too luminous to be realistic, implying the possibility of either an incorrect measurement or an exceptionally strong supernova event. The only parameter they have tracked with high precision is its apparent wavelength, which was calculated to peak at 500 nm in the blue filter but has been observed at 502.56 nm.\n\nYou will now use a variety of methods to estimate the distance to this object. Round all answers to two significant figures."
+    },
+    {
+     "id": "q12e",
+     "num": "12e",
+     "type": "free",
+     "prompt": "Which of the distances you found is most likely correct? Why?",
+     "points": 3,
+     "topic": "e",
+     "answerSource": "key",
+     "explanation": "Tully-Fisher is a galaxy distance indicator, and 22 Mpc is consistent with its 1,535 km/s recession.",
+     "rubric": [
+      {
+       "text": "The Tully-Fisher distance (part d), about 22 Mpc",
+       "pts": 1.5
+      },
+      {
+       "text": "Because the object is a receding galaxy at a large distance (parallax is unmeasurable, and the star/supernova magnitudes don't apply to a whole galaxy)",
+       "pts": 1.5
+      }
+     ],
+     "modelAnswer": "The Tully-Fisher distance (~22 Mpc): the object is a rapidly receding galaxy far away, so a galaxy distance method fits; a parallax of 0.001 mas is far too small to measure, and stellar or supernova absolute magnitudes don't apply to a whole galaxy.",
+     "context": "You are camping in Zion National Park, where the night sky is notoriously clear. You can see thousands more stars than you are used to, including one which you can just barely see, but is not present in your star guide. By comparing it to the nearby star Sirius, whose apparent magnitude you already know, you estimate this star's apparent magnitude to be about +5.5. Additionally, from looking at photographs of the sky in Zion from last August that you brought along, you can compare its current position relative to Sirius with its new one tonight. You estimate a parallax of 0.001 milliarcseconds, but the shift is so small that you can't say for sure if this is accurate.\n\nAfter your trip, you ask a park ranger about this star, and they tell you they have had some trouble estimating its properties; by comparisons to other stars, they estimate it to have an absolute magnitude of around −21.5, but this is far too luminous to be realistic, implying the possibility of either an incorrect measurement or an exceptionally strong supernova event. The only parameter they have tracked with high precision is its apparent wavelength, which was calculated to peak at 500 nm in the blue filter but has been observed at 502.56 nm.\n\nYou will now use a variety of methods to estimate the distance to this object. Round all answers to two significant figures.\n\nYou should notice that your distance estimates vary wildly based on the method used. You later talk to a professor of astronomy at the University of Michigan about the star, which she tells you is not in fact a star, but actually a rapidly-receding galaxy which she has been researching for several years! Noting your interest, she offers you a position in her lab if you can answer two questions."
+    },
+    {
+     "id": "q12f1",
+     "num": "12f (H₀)",
+     "type": "numeric",
+     "prompt": "Using the information you have found, calculate and report a value for Hubble's Constant in km/s/Mpc.",
+     "points": 2,
+     "topic": "e",
+     "answerSource": "key",
+     "explanation": "H₀ = v/d = 1534.98/22.14 ≈ 69.3 km/s/Mpc.",
+     "value": 69.33,
+     "tol": 2,
+     "unit": "km/s/Mpc",
+     "context": "You are camping in Zion National Park, where the night sky is notoriously clear. You can see thousands more stars than you are used to, including one which you can just barely see, but is not present in your star guide. By comparing it to the nearby star Sirius, whose apparent magnitude you already know, you estimate this star's apparent magnitude to be about +5.5. Additionally, from looking at photographs of the sky in Zion from last August that you brought along, you can compare its current position relative to Sirius with its new one tonight. You estimate a parallax of 0.001 milliarcseconds, but the shift is so small that you can't say for sure if this is accurate.\n\nAfter your trip, you ask a park ranger about this star, and they tell you they have had some trouble estimating its properties; by comparisons to other stars, they estimate it to have an absolute magnitude of around −21.5, but this is far too luminous to be realistic, implying the possibility of either an incorrect measurement or an exceptionally strong supernova event. The only parameter they have tracked with high precision is its apparent wavelength, which was calculated to peak at 500 nm in the blue filter but has been observed at 502.56 nm.\n\nYou will now use a variety of methods to estimate the distance to this object. Round all answers to two significant figures.\n\nYou should notice that your distance estimates vary wildly based on the method used. You later talk to a professor of astronomy at the University of Michigan about the star, which she tells you is not in fact a star, but actually a rapidly-receding galaxy which she has been researching for several years! Noting your interest, she offers you a position in her lab if you can answer two questions."
+    },
+    {
+     "id": "q12f2",
+     "num": "12f (age)",
+     "type": "numeric",
+     "prompt": "Estimate the age of the universe in Gyr (the Hubble time from your H₀).",
+     "points": 2,
+     "topic": "e",
+     "answerSource": "key",
+     "explanation": "t = 1/H₀ = (3.086 × 10¹⁹ km/Mpc)/(69.33 km/s/Mpc) ≈ 4.45 × 10¹⁷ s ≈ 14.1 Gyr.",
+     "value": 14.11,
+     "tol": 0.3,
+     "unit": "Gyr",
+     "context": "You are camping in Zion National Park, where the night sky is notoriously clear. You can see thousands more stars than you are used to, including one which you can just barely see, but is not present in your star guide. By comparing it to the nearby star Sirius, whose apparent magnitude you already know, you estimate this star's apparent magnitude to be about +5.5. Additionally, from looking at photographs of the sky in Zion from last August that you brought along, you can compare its current position relative to Sirius with its new one tonight. You estimate a parallax of 0.001 milliarcseconds, but the shift is so small that you can't say for sure if this is accurate.\n\nAfter your trip, you ask a park ranger about this star, and they tell you they have had some trouble estimating its properties; by comparisons to other stars, they estimate it to have an absolute magnitude of around −21.5, but this is far too luminous to be realistic, implying the possibility of either an incorrect measurement or an exceptionally strong supernova event. The only parameter they have tracked with high precision is its apparent wavelength, which was calculated to peak at 500 nm in the blue filter but has been observed at 502.56 nm.\n\nYou will now use a variety of methods to estimate the distance to this object. Round all answers to two significant figures.\n\nYou should notice that your distance estimates vary wildly based on the method used. You later talk to a professor of astronomy at the University of Michigan about the star, which she tells you is not in fact a star, but actually a rapidly-receding galaxy which she has been researching for several years! Noting your interest, she offers you a position in her lab if you can answer two questions."
+    },
+    {
+     "id": "q12f3",
+     "num": "12f (reasonable?)",
+     "type": "free",
+     "prompt": "Is this a reasonable age estimate (about 14.1 Gyr)? If so, why? If not, what is likely causing this error?",
+     "points": 1,
+     "topic": "e",
+     "answerSource": "key",
+     "explanation": "The Hubble time 1/H₀ is only an approximation of the age, since the expansion rate has changed over time.",
+     "rubric": [
+      {
+       "text": "A supported judgment. Key: unreasonable (too old), likely an error in the experimental Tully-Fisher parameters. Also accept: reasonable, since it is close to the accepted ~13.8 Gyr (1/H₀ ignores deceleration/acceleration)",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Key: unreasonable (too old), likely due to errors in the experimental Tully-Fisher parameters. (In fact 14.1 Gyr is quite close to the accepted 13.8 Gyr, so arguing it's reasonable should also earn credit.)",
+     "context": "You are camping in Zion National Park, where the night sky is notoriously clear. You can see thousands more stars than you are used to, including one which you can just barely see, but is not present in your star guide. By comparing it to the nearby star Sirius, whose apparent magnitude you already know, you estimate this star's apparent magnitude to be about +5.5. Additionally, from looking at photographs of the sky in Zion from last August that you brought along, you can compare its current position relative to Sirius with its new one tonight. You estimate a parallax of 0.001 milliarcseconds, but the shift is so small that you can't say for sure if this is accurate.\n\nAfter your trip, you ask a park ranger about this star, and they tell you they have had some trouble estimating its properties; by comparisons to other stars, they estimate it to have an absolute magnitude of around −21.5, but this is far too luminous to be realistic, implying the possibility of either an incorrect measurement or an exceptionally strong supernova event. The only parameter they have tracked with high precision is its apparent wavelength, which was calculated to peak at 500 nm in the blue filter but has been observed at 502.56 nm.\n\nYou will now use a variety of methods to estimate the distance to this object. Round all answers to two significant figures.\n\nYou should notice that your distance estimates vary wildly based on the method used. You later talk to a professor of astronomy at the University of Michigan about the star, which she tells you is not in fact a star, but actually a rapidly-receding galaxy which she has been researching for several years! Noting your interest, she offers you a position in her lab if you can answer two questions."
+    }
+   ]
+  },
+  {
+   "title": "Section 3: Reverse Definition",
+   "context": "For each definition given below, give the term that best matches it. Each question is worth 1 point.",
+   "questions": [
+    {
+     "id": "q13",
+     "num": "13",
+     "type": "short",
+     "prompt": "Reverse definition: Active galaxy of extremely high nucleic brightness and discernible outer body.",
+     "points": 1,
+     "topic": "b",
+     "answerSource": "key",
+     "explanation": "Seyfert galaxies are spirals with very bright active nuclei whose host galaxy is still visible (unlike quasars, which outshine their hosts).",
+     "accept": [
+      "Seyfert galaxy",
+      "Seyfert"
+     ]
+    },
+    {
+     "id": "q14",
+     "num": "14",
+     "type": "short",
+     "prompt": "Reverse definition: The maximum luminosity a body can achieve under hydrostatic equilibrium.",
+     "points": 1,
+     "topic": "d",
+     "answerSource": "key",
+     "explanation": "Above the Eddington luminosity, radiation pressure outward exceeds gravity and blows the outer layers (or infalling gas) away.",
+     "accept": [
+      "Eddington limit",
+      "Eddington luminosity"
+     ]
+    },
+    {
+     "id": "q15",
+     "num": "15",
+     "type": "short",
+     "prompt": "Reverse definition: Radiation emitted by plasma following the magnetic field lines of black holes.",
+     "points": 1,
+     "topic": "d",
+     "answerSource": "key",
+     "explanation": "Key: cyclotron radiation. Charged particles spiraling along magnetic field lines radiate; for the relativistic particles in black hole jets this is called synchrotron radiation, which is also accepted.",
+     "accept": [
+      "cyclotron radiation",
+      "synchrotron radiation",
+      "synchrotron",
+      "cyclotron"
+     ]
+    },
+    {
+     "id": "q16",
+     "num": "16",
+     "type": "short",
+     "prompt": "Reverse definition: Luminous, high-mass star, often within globular clusters, which remains on the main sequence behind the turn-off point of the cluster.",
+     "points": 1,
+     "topic": "a",
+     "answerSource": "key",
+     "explanation": "Blue stragglers sit on the main sequence above the turnoff, probably made by mass transfer or mergers between stars.",
+     "accept": [
+      "blue straggler",
+      "blue stragglers",
+      "blue straggler star"
+     ]
+    },
+    {
+     "id": "q17",
+     "num": "17",
+     "type": "short",
+     "prompt": "Reverse definition: Radio galaxy classification system which categorizes galaxies by direction of increasing radio brightness.",
+     "points": 1,
+     "topic": "b",
+     "answerSource": "key",
+     "explanation": "FR I sources are brightest near the core and fade outward; FR II sources are brightest at the edges (hotspots in the lobes).",
+     "accept": [
+      "Fanaroff-Riley classification",
+      "Fanaroff-Riley",
+      "FR classification",
+      "Fanaroff-Riley class"
+     ]
+    },
+    {
+     "id": "q18",
+     "num": "18",
+     "type": "short",
+     "prompt": "Reverse definition: Hypothetical type of red giant which contains a neutron star as its \"core\".",
+     "points": 1,
+     "topic": "d",
+     "answerSource": "key",
+     "explanation": "A Thorne-Żytkow object is a red (super)giant with a neutron star at its center, formed when a neutron star merges into its companion.",
+     "accept": [
+      "Thorne-Żytkow object",
+      "Thorne-Zytkow object",
+      "TZO",
+      "Thorne Zytkow object"
+     ]
+    },
+    {
+     "id": "q19",
+     "num": "19",
+     "type": "short",
+     "prompt": "Reverse definition: Mass loss which results in apparent redshift of a galaxy, often from ram pressure through a dense medium.",
+     "points": 1,
+     "topic": "b",
+     "answerSource": "key",
+     "explanation": "Strangulation: a galaxy loses its gas supply (e.g. through ram pressure in a cluster), so star formation stops and the galaxy reddens. (The test says \"redshift\"; it means reddening.)",
+     "accept": [
+      "strangulation",
+      "starvation",
+      "galaxy strangulation"
+     ]
+    },
+    {
+     "id": "q20",
+     "num": "20",
+     "type": "short",
+     "prompt": "Reverse definition: Galaxy featuring a prominent central bulge and disc, but lacking spiral arms.",
+     "points": 1,
+     "topic": "b",
+     "answerSource": "key",
+     "explanation": "Lenticular (S0) galaxies have a bulge and disk but no spiral arms.",
+     "accept": [
+      "lenticular galaxy",
+      "lenticular",
+      "S0 galaxy",
+      "S0"
+     ]
+    },
+    {
+     "id": "q21",
+     "num": "21",
+     "type": "short",
+     "prompt": "Reverse definition: Long-term variation in the period and brightness of RR Lyrae stars.",
+     "points": 1,
+     "topic": "e",
+     "answerSource": "key",
+     "explanation": "The Blazhko effect is a modulation of RR Lyrae light curves over tens to hundreds of days.",
+     "accept": [
+      "Blazhko effect",
+      "Blazhko modulation"
+     ]
+    },
+    {
+     "id": "q22",
+     "num": "22",
+     "type": "short",
+     "prompt": "Reverse definition: Correlated set of pulsars with precisely known periods whose relationships are well-enough known that deviations can support evidence of gravitational wave interaction.",
+     "points": 1,
+     "topic": "d",
+     "answerSource": "key",
+     "explanation": "Pulsar timing arrays look for correlated timing shifts across many millisecond pulsars caused by low-frequency gravitational waves (evidence reported in 2023).",
+     "accept": [
+      "pulsar timing array",
+      "PTA",
+      "pulsar timing arrays"
+     ]
+    }
+   ]
+  }
+ ]
+}

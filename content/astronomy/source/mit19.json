@@ -1,0 +1,2250 @@
+{
+ "id": "mit19",
+ "title": "MIT Invitational 2019",
+ "tournament": "MIT Invitational",
+ "year": 2019,
+ "division": "C",
+ "timeLimit": 50,
+ "officialKey": true,
+ "notes": "Answers are from the official key. Pictures come from the separate image sheet (sets A, B and C); questions that ask \"which image\" show the whole sheet. One key answer was corrected: 21a (a 25-day Type I Cepheid at m = 19.1 is about 1.0 Mpc away by image 4, not 780,000 pc). Two-part one-point answers are self-graded with half-point rubrics.",
+ "skipped": [],
+ "sections": [
+  {
+   "title": "Section A",
+   "context": "Each subpart is worth 1 point. Use image sheet A.",
+   "questions": [
+    {
+     "id": "q1a",
+     "num": "1a",
+     "type": "short",
+     "prompt": "What is the name of the X-ray object in image 14?",
+     "points": 1,
+     "topic": "f",
+     "answerSource": "key",
+     "explanation": "Image 14 is the Chandra X-ray view of the long gas tail of ESO 137-001, a spiral galaxy falling into the Norma cluster (Abell 3627).",
+     "figures": [
+      {
+       "src": 2,
+       "page": 1,
+       "box": [
+        0.242,
+        0.56,
+        0.444,
+        0.731
+       ]
+      }
+     ],
+     "accept": [
+      "ESO 137-001",
+      "ESO 137-01",
+      "ESO137-001"
+     ]
+    },
+    {
+     "id": "q1b",
+     "num": "1b",
+     "type": "short",
+     "prompt": "What image also includes the optical data for this object (ESO 137-001)?",
+     "points": 1,
+     "topic": "f",
+     "answerSource": "key",
+     "explanation": "Image 3 is the Hubble optical image with the Chandra X-ray tail (blue) overlaid.",
+     "figures": [
+      {
+       "src": 2,
+       "page": 1,
+       "imgs": [
+        "p1i1"
+       ]
+      }
+     ],
+     "accept": [
+      "3",
+      "image 3"
+     ]
+    },
+    {
+     "id": "q1c",
+     "num": "1c",
+     "type": "short",
+     "prompt": "What type of force is the material in this object (ESO 137-001) being subjected to?",
+     "points": 1,
+     "topic": "c",
+     "answerSource": "key",
+     "explanation": "The galaxy moves at high speed through the cluster's hot gas, and the resulting ram pressure strips its gas into a tail.",
+     "accept": [
+      "ram pressure stripping",
+      "ram pressure",
+      "ram-pressure stripping"
+     ]
+    },
+    {
+     "id": "q1d",
+     "num": "1d",
+     "type": "mc",
+     "prompt": "What letter on the H-R diagram shows the location of the objects trailing in the wake of this object (ESO 137-001)? (Use the H-R diagram, image 21.)",
+     "points": 1,
+     "topic": "a",
+     "answerSource": "key",
+     "explanation": "Young, hot, massive blue stars have formed in the stripped gas of ESO 137-001's tail; such stars sit at the upper left of the H-R diagram (position P).",
+     "figures": [
+      {
+       "src": 2,
+       "page": 2,
+       "box": [
+        0.04,
+        0.032,
+        0.84,
+        0.437
+       ]
+      }
+     ],
+     "choices": [
+      "P",
+      "H",
+      "K",
+      "T",
+      "W",
+      "S",
+      "X",
+      "R"
+     ],
+     "answer": 0
+    },
+    {
+     "id": "q2a",
+     "num": "2a",
+     "type": "short",
+     "prompt": "What type of object is plotted in image 29?",
+     "points": 1,
+     "topic": "a",
+     "answerSource": "key",
+     "explanation": "Image 29 is a color-magnitude (H-R) diagram of an old star cluster with a turnoff and horizontal branch: a globular cluster.",
+     "figures": [
+      {
+       "src": 2,
+       "page": 2,
+       "box": [
+        0.037,
+        0.703,
+        0.235,
+        0.892
+       ]
+      }
+     ],
+     "accept": [
+      "globular cluster",
+      "globular star cluster"
+     ]
+    },
+    {
+     "id": "q2b",
+     "num": "2b",
+     "type": "short",
+     "prompt": "What term is given to the stars located at position A (image 29)?",
+     "points": 1,
+     "topic": "a",
+     "answerSource": "key",
+     "explanation": "Position A marks where stars are just leaving the main sequence: the turnoff point.",
+     "figures": [
+      {
+       "src": 2,
+       "page": 2,
+       "box": [
+        0.037,
+        0.703,
+        0.235,
+        0.892
+       ]
+      }
+     ],
+     "accept": [
+      "turnoff point",
+      "turn-off point",
+      "main sequence turnoff",
+      "turnoff stars",
+      "turnoff"
+     ]
+    },
+    {
+     "id": "q2c",
+     "num": "2c",
+     "type": "short",
+     "prompt": "What information does the location of position A (image 29) provide?",
+     "points": 1,
+     "topic": "a",
+     "answerSource": "key",
+     "explanation": "The mass (and so lifetime) of stars at the turnoff tells how long the cluster has existed: its age.",
+     "figures": [
+      {
+       "src": 2,
+       "page": 2,
+       "box": [
+        0.037,
+        0.703,
+        0.235,
+        0.892
+       ]
+      }
+     ],
+     "accept": [
+      "age of the cluster",
+      "the cluster's age",
+      "age",
+      "cluster age"
+     ]
+    },
+    {
+     "id": "q3a",
+     "num": "3a",
+     "type": "short",
+     "prompt": "Image 26 shows the behavior of what specific type of star?",
+     "points": 1,
+     "topic": "e",
+     "answerSource": "key",
+     "explanation": "Image 26 is a light curve with a period well under a day and a sharp rise, typical of an RR Lyrae variable.",
+     "figures": [
+      {
+       "src": 2,
+       "page": 2,
+       "box": [
+        0.283,
+        0.556,
+        0.502,
+        0.706
+       ]
+      }
+     ],
+     "accept": [
+      "RR Lyrae",
+      "RR Lyrae variable",
+      "RR Lyrae star",
+      "RR Lyr"
+     ]
+    },
+    {
+     "id": "q3b",
+     "num": "3b",
+     "type": "mc",
+     "prompt": "What letter on the H-R diagram shows the general location of this type of object (RR Lyrae)? (Use the H-R diagram, image 21.)",
+     "points": 1,
+     "topic": "a",
+     "answerSource": "key",
+     "explanation": "RR Lyrae stars lie on the horizontal branch inside the instability strip (spectral type A-F, absolute magnitude about +0.5): position K.",
+     "figures": [
+      {
+       "src": 2,
+       "page": 2,
+       "box": [
+        0.04,
+        0.032,
+        0.84,
+        0.437
+       ]
+      }
+     ],
+     "choices": [
+      "P",
+      "H",
+      "K",
+      "T",
+      "W",
+      "S",
+      "X",
+      "R"
+     ],
+     "answer": 2
+    },
+    {
+     "id": "q3c",
+     "num": "3c",
+     "type": "short",
+     "prompt": "Where is the galactic location of this type of star (RR Lyrae)?",
+     "points": 1,
+     "topic": "e",
+     "answerSource": "key",
+     "explanation": "RR Lyrae are old Population II stars, found in globular clusters and the halo.",
+     "accept": [
+      "globular clusters",
+      "in globular clusters",
+      "galactic halo",
+      "halo"
+     ]
+    },
+    {
+     "id": "q3d",
+     "num": "3d",
+     "type": "short",
+     "prompt": "What images contain several of these objects (RR Lyrae stars)?",
+     "points": 1,
+     "topic": "f",
+     "answerSource": "key",
+     "explanation": "Images 5 and 15 are the globular cluster 47 Tucanae (optical and X-ray), which contains RR Lyrae stars.",
+     "figures": [
+      {
+       "src": 2,
+       "page": 1,
+       "imgs": [
+        "p1i1"
+       ]
+      }
+     ],
+     "accept": [
+      "5, 15",
+      "5 and 15",
+      "15, 5",
+      "5,15",
+      "images 5 and 15"
+     ]
+    },
+    {
+     "id": "q3e",
+     "num": "3e",
+     "type": "short",
+     "prompt": "What is the name of this object (the globular cluster in images 5 and 15)?",
+     "points": 1,
+     "topic": "f",
+     "answerSource": "key",
+     "explanation": "Image 5 is an optical image and image 15 a Chandra X-ray image of 47 Tucanae (NGC 104), a bright southern globular cluster.",
+     "figures": [
+      {
+       "src": 2,
+       "page": 1,
+       "box": [
+        0.018,
+        0.212,
+        0.202,
+        0.376
+       ]
+      },
+      {
+       "src": 2,
+       "page": 1,
+       "box": [
+        0.447,
+        0.56,
+        0.643,
+        0.731
+       ]
+      }
+     ],
+     "accept": [
+      "47 Tucanae",
+      "47 Tuc",
+      "Tuc 47",
+      "Tucanae 47",
+      "NGC 104"
+     ]
+    },
+    {
+     "id": "q4a",
+     "num": "4a",
+     "type": "free",
+     "prompt": "What is the number of another image that shows one of the galaxies located in image 17? What is the galaxy's name?",
+     "points": 1.0,
+     "topic": "f",
+     "answerSource": "key",
+     "explanation": "Image 17 shows M81 and M82 together; image 10 is a Hubble view of M82.",
+     "figures": [
+      {
+       "src": 2,
+       "page": 1,
+       "imgs": [
+        "p1i1"
+       ]
+      }
+     ],
+     "rubric": [
+      {
+       "text": "Image 10",
+       "pts": 0.5
+      },
+      {
+       "text": "M82 (Cigar Galaxy, NGC 3034)",
+       "pts": 0.5
+      }
+     ],
+     "modelAnswer": "Image 10 shows M82 (the Cigar Galaxy), the edge-on starburst galaxy at the upper right of image 17 (with M81)."
+    },
+    {
+     "id": "q4b",
+     "num": "4b",
+     "type": "free",
+     "prompt": "Image 12 contains an object that resulted from a catastrophic event in this galaxy (M82). What is the name and type of this object?",
+     "points": 1.0,
+     "topic": "d",
+     "answerSource": "key",
+     "explanation": "SN 2014J in M82 was the nearest Type Ia supernova in decades; image 12 is an X-ray view of M82.",
+     "figures": [
+      {
+       "src": 2,
+       "page": 1,
+       "box": [
+        0.682,
+        0.389,
+        0.865,
+        0.557
+       ]
+      }
+     ],
+     "rubric": [
+      {
+       "text": "SN 2014J",
+       "pts": 0.5
+      },
+      {
+       "text": "Type Ia supernova (remnant)",
+       "pts": 0.5
+      }
+     ],
+     "modelAnswer": "SN 2014J, a Type Ia supernova."
+    },
+    {
+     "id": "q4c",
+     "num": "4c",
+     "type": "short",
+     "prompt": "What image shows the behavior of this object (SN 2014J)?",
+     "points": 1,
+     "topic": "d",
+     "answerSource": "key",
+     "explanation": "Image 25 is the light curve of SN 2014J: a rise to peak and slow decline over weeks.",
+     "figures": [
+      {
+       "src": 2,
+       "page": 2,
+       "imgs": [
+        "p2i1"
+       ]
+      }
+     ],
+     "accept": [
+      "25",
+      "image 25"
+     ]
+    },
+    {
+     "id": "q5a",
+     "num": "5a",
+     "type": "short",
+     "prompt": "What type of stellar behavior is shown in image 22?",
+     "points": 1,
+     "topic": "e",
+     "answerSource": "key",
+     "explanation": "Image 22 is a periodic light curve of a pulsating Cepheid variable (from the M100 Cepheid study).",
+     "figures": [
+      {
+       "src": 2,
+       "page": 2,
+       "box": [
+        0.035,
+        0.441,
+        0.32,
+        0.552
+       ]
+      }
+     ],
+     "accept": [
+      "Cepheid variable",
+      "Cepheid",
+      "Cepheid variability",
+      "classical Cepheid",
+      "pulsating variable"
+     ]
+    },
+    {
+     "id": "q5b",
+     "num": "5b",
+     "type": "mc",
+     "prompt": "What letter on the H-R diagram shows the location of this type of behavior (Cepheids)? (Use the H-R diagram, image 21.)",
+     "points": 1,
+     "topic": "a",
+     "answerSource": "key",
+     "explanation": "Classical Cepheids are luminous yellow supergiants in the instability strip (around spectral type F-G, M ≈ −2 to −6): position H.",
+     "figures": [
+      {
+       "src": 2,
+       "page": 2,
+       "box": [
+        0.04,
+        0.032,
+        0.84,
+        0.437
+       ]
+      }
+     ],
+     "choices": [
+      "P",
+      "H",
+      "K",
+      "T",
+      "W",
+      "S",
+      "X",
+      "R"
+     ],
+     "answer": 1
+    },
+    {
+     "id": "q5c",
+     "num": "5c",
+     "type": "short",
+     "prompt": "What 2 images show observational/data sequences for these stars (Cepheids)?",
+     "points": 1,
+     "topic": "e",
+     "answerSource": "key",
+     "explanation": "Image 18 is the Hubble sequence of images of a Cepheid in M100 at different epochs, and image 24 shows Cepheid light curves.",
+     "figures": [
+      {
+       "src": 2,
+       "page": 1,
+       "imgs": [
+        "p1i1"
+       ]
+      },
+      {
+       "src": 2,
+       "page": 2,
+       "imgs": [
+        "p2i1"
+       ]
+      }
+     ],
+     "accept": [
+      "18, 24",
+      "18 and 24",
+      "24, 18",
+      "18,24",
+      "images 18 and 24"
+     ]
+    },
+    {
+     "id": "q5d",
+     "num": "5d",
+     "type": "free",
+     "prompt": "What is the image number and name of the galaxy from which these observations were collected?",
+     "points": 1.0,
+     "topic": "e",
+     "answerSource": "key",
+     "explanation": "Hubble's Key Project measured Cepheids in M100 in the Virgo Cluster to calibrate the distance scale.",
+     "figures": [
+      {
+       "src": 2,
+       "page": 1,
+       "imgs": [
+        "p1i1"
+       ]
+      }
+     ],
+     "rubric": [
+      {
+       "text": "Image 13",
+       "pts": 0.5
+      },
+      {
+       "text": "M100 (NGC 4321)",
+       "pts": 0.5
+      }
+     ],
+     "modelAnswer": "Image 13, M100 (NGC 4321)."
+    },
+    {
+     "id": "q5e",
+     "num": "5e",
+     "type": "mc",
+     "prompt": "Which of the following categories apply to these objects (the Cepheids in M100)?",
+     "points": 1,
+     "topic": "e",
+     "answerSource": "key",
+     "explanation": "Cepheids in a spiral galaxy's disk are young, metal-rich Population I classical Cepheids; W Virginis stars are Population II.",
+     "choices": [
+      "Population I Classical",
+      "Population II Classical",
+      "Population II W Virginis",
+      "Population I W Virginis"
+     ],
+     "answer": 0
+    },
+    {
+     "id": "q6a",
+     "num": "6a",
+     "type": "short",
+     "prompt": "What is the name of the objects in image 1?",
+     "points": 1,
+     "topic": "f",
+     "answerSource": "key",
+     "explanation": "Image 1 is a multiwavelength (X-ray, optical, infrared) composite of the merging Antennae Galaxies, NGC 4038/4039.",
+     "figures": [
+      {
+       "src": 2,
+       "page": 1,
+       "box": [
+        0.018,
+        0.032,
+        0.206,
+        0.2
+       ]
+      }
+     ],
+     "accept": [
+      "Antennae Galaxies",
+      "Antennae",
+      "NGC 4038/4039",
+      "NGC 4038 and NGC 4039",
+      "NGC 4038",
+      "Arp 244"
+     ]
+    },
+    {
+     "id": "q6b",
+     "num": "6b",
+     "type": "short",
+     "prompt": "What stage of stellar evolution is determined from the IR data (image 1, Antennae)?",
+     "points": 1,
+     "topic": "c",
+     "answerSource": "key",
+     "explanation": "Infrared traces dust warmed by newborn stars, so it shows the star-forming regions.",
+     "accept": [
+      "star formation",
+      "star forming regions",
+      "star-forming regions",
+      "protostars",
+      "star birth",
+      "stellar nurseries"
+     ]
+    },
+    {
+     "id": "q6c",
+     "num": "6c",
+     "type": "free",
+     "prompt": "What is producing the ultra-bright sources (in the X-ray data of the Antennae, image 1)?",
+     "points": 1,
+     "topic": "d",
+     "answerSource": "key",
+     "explanation": "The bright X-ray point sources are accreting compact objects, remnants of the massive stars formed in the starburst.",
+     "rubric": [
+      {
+       "text": "Material falling onto (accreting onto) black holes or neutron stars (X-ray binaries)",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Matter falling onto black holes and neutron stars in X-ray binaries."
+    },
+    {
+     "id": "q7a",
+     "num": "7a",
+     "type": "short",
+     "prompt": "What is the name of the galaxy in image 2?",
+     "points": 1,
+     "topic": "f",
+     "answerSource": "key",
+     "explanation": "Image 2 is Centaurus A (NGC 5128), the elliptical galaxy crossed by a dark dust lane.",
+     "figures": [
+      {
+       "src": 2,
+       "page": 1,
+       "box": [
+        0.206,
+        0.032,
+        0.396,
+        0.2
+       ]
+      }
+     ],
+     "accept": [
+      "Centaurus A",
+      "Cen A",
+      "NGC 5128"
+     ]
+    },
+    {
+     "id": "q7b",
+     "num": "7b",
+     "type": "multi",
+     "prompt": "Which of the following terms apply to this galaxy (Centaurus A)? Select all that apply.",
+     "points": 1,
+     "topic": "b",
+     "answerSource": "key",
+     "explanation": "Cen A is a giant elliptical with a peculiar dust lane from a merger, a powerful radio galaxy with an active nucleus (AGN) and starburst activity in the dust lane: all five apply.",
+     "choices": [
+      "radio galaxy",
+      "AGN",
+      "starburst",
+      "elliptical",
+      "peculiar"
+     ],
+     "answers": [
+      0,
+      1,
+      2,
+      3,
+      4
+     ]
+    },
+    {
+     "id": "q7c",
+     "num": "7c",
+     "type": "mc",
+     "prompt": "Is image 31 or 32 a general spectrum for this type of galaxy?",
+     "points": 1,
+     "topic": "c",
+     "answerSource": "key",
+     "explanation": "Key: image 32, the spectrum dominated by strong emission lines from new star formation.",
+     "figures": [
+      {
+       "src": 2,
+       "page": 2,
+       "box": [
+        0.43,
+        0.726,
+        0.633,
+        0.876
+       ]
+      },
+      {
+       "src": 2,
+       "page": 2,
+       "box": [
+        0.631,
+        0.726,
+        0.863,
+        0.878
+       ]
+      }
+     ],
+     "choices": [
+      "Image 31",
+      "Image 32"
+     ],
+     "answer": 1
+    },
+    {
+     "id": "q7d",
+     "num": "7d",
+     "type": "free",
+     "prompt": "Why (is that spectrum the right one for this type of galaxy)?",
+     "points": 1,
+     "topic": "c",
+     "answerSource": "key",
+     "explanation": "Starburst spectra are dominated by nebular emission lines (Hα, [O III], etc.).",
+     "figures": [
+      {
+       "src": 2,
+       "page": 2,
+       "box": [
+        0.43,
+        0.726,
+        0.633,
+        0.876
+       ]
+      },
+      {
+       "src": 2,
+       "page": 2,
+       "box": [
+        0.631,
+        0.726,
+        0.863,
+        0.878
+       ]
+      }
+     ],
+     "rubric": [
+      {
+       "text": "It shows strong emission lines from new star formation and almost no stellar absorption lines",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Image 32 shows only strong emission lines (from gas ionized by new, hot stars) and no absorption lines from an ordinary stellar population."
+    },
+    {
+     "id": "q7e",
+     "num": "7e",
+     "type": "short",
+     "prompt": "What process produced the current status of this galaxy (Centaurus A)?",
+     "points": 1,
+     "topic": "c",
+     "answerSource": "key",
+     "explanation": "Centaurus A is thought to be the result of a merger between an elliptical and a smaller spiral galaxy, which supplied the dust lane and fuels its activity.",
+     "accept": [
+      "merger",
+      "galaxy merger",
+      "merger of two galaxies",
+      "galactic collision",
+      "collision"
+     ]
+    },
+    {
+     "id": "q8a",
+     "num": "8a",
+     "type": "short",
+     "prompt": "List the following methods of calculating cosmological distances from nearest to furthest using the designated letter: (A) Type Ia SNRs, (B) Period-Luminosity relationship, (C) Hubble's Law, (D) spectroscopic parallax.",
+     "points": 1,
+     "topic": "e",
+     "answerSource": "key",
+     "explanation": "Spectroscopic parallax works for individual stars in our galaxy, Cepheid P-L to tens of Mpc, Type Ia supernovae to ~1 Gpc, and Hubble's law for the most distant galaxies.",
+     "accept": [
+      "D, B, A, C",
+      "DBAC",
+      "D B A C",
+      "D,B,A,C"
+     ]
+    },
+    {
+     "id": "q9a",
+     "num": "9a",
+     "type": "free",
+     "prompt": "What is the name and location of the radio object(s) in image 7?",
+     "points": 1.0,
+     "topic": "f",
+     "answerSource": "key",
+     "explanation": "Image 7 shows the twisted radio jets of 3C 75.",
+     "figures": [
+      {
+       "src": 2,
+       "page": 1,
+       "box": [
+        0.474,
+        0.212,
+        0.656,
+        0.376
+       ]
+      }
+     ],
+     "rubric": [
+      {
+       "text": "3C 75",
+       "pts": 0.5
+      },
+      {
+       "text": "In NGC 1128 in the galaxy cluster Abell 400",
+       "pts": 0.5
+      }
+     ],
+     "modelAnswer": "3C 75, in the galaxy NGC 1128 at the center of the cluster Abell 400."
+    },
+    {
+     "id": "q9b",
+     "num": "9b",
+     "type": "short",
+     "prompt": "What type of object(s) is it (3C 75)?",
+     "points": 1,
+     "topic": "d",
+     "answerSource": "key",
+     "explanation": "The two intertwined jets come from two supermassive black holes about 25,000 light years apart, bound to each other.",
+     "accept": [
+      "pair of supermassive black holes",
+      "binary supermassive black holes",
+      "supermassive black hole pair",
+      "binary black holes",
+      "supermassive black holes"
+     ]
+    },
+    {
+     "id": "q9c",
+     "num": "9c",
+     "type": "short",
+     "prompt": "What will eventually happen to this object(s)?",
+     "points": 1,
+     "topic": "d",
+     "answerSource": "key",
+     "explanation": "The two black holes are spiraling together and will eventually merge into one.",
+     "accept": [
+      "merge into one black hole",
+      "they will merge",
+      "merge",
+      "merger"
+     ]
+    },
+    {
+     "id": "q9d",
+     "num": "9d",
+     "type": "short",
+     "prompt": "When this event happens what type of phenomena will result?",
+     "points": 1,
+     "topic": "d",
+     "answerSource": "key",
+     "explanation": "Merging black holes emit strong gravitational waves.",
+     "accept": [
+      "gravitational waves",
+      "gravitational wave",
+      "gravitational radiation"
+     ]
+    },
+    {
+     "id": "q9e",
+     "num": "9e",
+     "type": "short",
+     "prompt": "The galaxy in image 4 contains an object that produced this same type of phenomena. What is the name of this galaxy?",
+     "points": 1,
+     "topic": "f",
+     "answerSource": "key",
+     "explanation": "Image 4 is the lenticular galaxy NGC 4993, home of the neutron star merger GW170817.",
+     "figures": [
+      {
+       "src": 2,
+       "page": 1,
+       "box": [
+        0.631,
+        0.032,
+        0.865,
+        0.2
+       ]
+      }
+     ],
+     "accept": [
+      "NGC 4993"
+     ]
+    },
+    {
+     "id": "q10a",
+     "num": "10a",
+     "type": "short",
+     "prompt": "What is the name of the X-ray object in image 19?",
+     "points": 1,
+     "topic": "f",
+     "answerSource": "key",
+     "explanation": "Image 19 is a Chandra X-ray plus optical composite of the Whirlpool Galaxy (M51) and its companion.",
+     "figures": [
+      {
+       "src": 2,
+       "page": 1,
+       "box": [
+        0.416,
+        0.745,
+        0.624,
+        0.899
+       ]
+      }
+     ],
+     "accept": [
+      "M51",
+      "Whirlpool Galaxy",
+      "Messier 51",
+      "NGC 5194"
+     ]
+    },
+    {
+     "id": "q10b",
+     "num": "10b",
+     "type": "short",
+     "prompt": "What are the brightest sources called (in M51's X-ray image)?",
+     "points": 1,
+     "topic": "d",
+     "answerSource": "key",
+     "explanation": "Point sources brighter than ~10³⁹ erg/s, beyond the Eddington limit for a stellar-mass object, are ultraluminous X-ray sources.",
+     "accept": [
+      "ultraluminous X-ray sources",
+      "ULXs",
+      "ULX",
+      "ultraluminous X-ray source"
+     ]
+    },
+    {
+     "id": "q10c",
+     "num": "10c",
+     "type": "short",
+     "prompt": "What have these sources (M51's ULXs) been determined to be?",
+     "points": 1,
+     "topic": "d",
+     "answerSource": "key",
+     "explanation": "Key: neutron stars. Studies (e.g. M51 ULX-8) showed some ULXs are accreting neutron stars rather than intermediate-mass black holes.",
+     "accept": [
+      "neutron stars",
+      "neutron star",
+      "pulsars"
+     ]
+    },
+    {
+     "id": "q10d",
+     "num": "10d",
+     "type": "short",
+     "prompt": "How many of these objects (ULXs) have been found in the Milky Way Galaxy?",
+     "points": 1,
+     "topic": "d",
+     "answerSource": "key",
+     "explanation": "Key: none (as of 2019 by the usual definition). Note: the transient Swift J0243.6+6124 briefly reached ULX luminosity in 2017.",
+     "accept": [
+      "none",
+      "0",
+      "zero"
+     ]
+    },
+    {
+     "id": "q11a",
+     "num": "11a",
+     "type": "short",
+     "prompt": "What image is an optical image of the X-ray object in Question 10 above (M51)?",
+     "points": 1,
+     "topic": "f",
+     "answerSource": "key",
+     "explanation": "Image 16 is the Hubble optical image of the Whirlpool Galaxy.",
+     "figures": [
+      {
+       "src": 2,
+       "page": 1,
+       "imgs": [
+        "p1i1"
+       ]
+      }
+     ],
+     "accept": [
+      "16",
+      "image 16"
+     ]
+    },
+    {
+     "id": "q11b",
+     "num": "11b",
+     "type": "short",
+     "prompt": "What type of activity is taking place in the red/pink areas (of M51 in image 16)?",
+     "points": 1,
+     "topic": "c",
+     "answerSource": "key",
+     "explanation": "Pink/red patches along the arms are H II regions glowing in Hα, ionized by young massive stars.",
+     "figures": [
+      {
+       "src": 2,
+       "page": 1,
+       "box": [
+        0.649,
+        0.56,
+        0.865,
+        0.731
+       ]
+      }
+     ],
+     "accept": [
+      "star formation",
+      "star-forming regions",
+      "star formation regions",
+      "star birth"
+     ]
+    },
+    {
+     "id": "q11c",
+     "num": "11c",
+     "type": "free",
+     "prompt": "Which of the two spectra shown in image 23 (A or B) shows the rate of star formation in this type of galaxy and why?",
+     "points": 1.0,
+     "topic": "c",
+     "answerSource": "key",
+     "explanation": "Key: \"A, more E taking place at 8 microns\" (E presumably = emission).",
+     "figures": [
+      {
+       "src": 2,
+       "page": 2,
+       "box": [
+        0.318,
+        0.441,
+        0.605,
+        0.552
+       ]
+      }
+     ],
+     "rubric": [
+      {
+       "text": "A",
+       "pts": 0.5
+      },
+      {
+       "text": "It has more emission at about 8 microns (PAH/warm dust emission tracing star formation)",
+       "pts": 0.5
+      }
+     ],
+     "modelAnswer": "A: it shows more emission around 8 μm, where PAH and warm dust emission trace star formation."
+    },
+    {
+     "id": "q12a",
+     "num": "12a",
+     "type": "short",
+     "prompt": "What image shows Sag A*?",
+     "points": 1,
+     "topic": "f",
+     "answerSource": "key",
+     "explanation": "Image 6 is the Chandra X-ray (blue) and VLA radio (pink) composite of the Galactic Center around Sgr A*.",
+     "figures": [
+      {
+       "src": 2,
+       "page": 1,
+       "imgs": [
+        "p1i1"
+       ]
+      }
+     ],
+     "accept": [
+      "6",
+      "image 6"
+     ]
+    },
+    {
+     "id": "q12b",
+     "num": "12b",
+     "type": "short",
+     "prompt": "This image (of Sag A*) is a composite from what two wavelengths?",
+     "points": 1,
+     "topic": "f",
+     "answerSource": "key",
+     "explanation": "Image 6 combines Chandra X-ray and VLA radio data.",
+     "figures": [
+      {
+       "src": 2,
+       "page": 1,
+       "box": [
+        0.208,
+        0.212,
+        0.471,
+        0.376
+       ]
+      }
+     ],
+     "accept": [
+      "radio and X-ray",
+      "X-ray and radio",
+      "radio, X-ray"
+     ]
+    },
+    {
+     "id": "q12c",
+     "num": "12c",
+     "type": "short",
+     "prompt": "These observations give the best evidence yet for the presence of what suspected feature?",
+     "points": 1,
+     "topic": "d",
+     "answerSource": "key",
+     "explanation": "The Chandra/VLA data showed the strongest evidence yet for a jet from Sgr A*.",
+     "accept": [
+      "jets",
+      "jet",
+      "a jet",
+      "relativistic jet"
+     ]
+    },
+    {
+     "id": "q12d",
+     "num": "12d",
+     "type": "short",
+     "prompt": "What more prominent feature may indicate a secondary outflow of materials surrounding the feature named in part (c) above?",
+     "points": 1,
+     "topic": "d",
+     "answerSource": "key",
+     "explanation": "A shock front in the radio data, where the jet hits surrounding gas, may indicate the outflow.",
+     "accept": [
+      "shock wave",
+      "shock front",
+      "shock"
+     ]
+    },
+    {
+     "id": "q13a",
+     "num": "13a",
+     "type": "short",
+     "prompt": "What is the name of the object(s) illustrated in image 20?",
+     "points": 1,
+     "topic": "f",
+     "answerSource": "key",
+     "explanation": "Image 20 is an artist's illustration of the Phoenix Cluster's central galaxy, with jets from its black hole carving cavities and cooling gas filaments.",
+     "figures": [
+      {
+       "src": 2,
+       "page": 1,
+       "box": [
+        0.629,
+        0.745,
+        0.865,
+        0.899
+       ]
+      }
+     ],
+     "accept": [
+      "Phoenix Cluster",
+      "SPT-CL J2344-4243",
+      "SPT-CLJ2344-4243"
+     ]
+    },
+    {
+     "id": "q13b",
+     "num": "13b",
+     "type": "short",
+     "prompt": "What is carving out the cavities in the plasma surrounding the central galaxy (of the Phoenix Cluster)?",
+     "points": 1,
+     "topic": "d",
+     "answerSource": "key",
+     "explanation": "Jets from the central supermassive black hole inflate cavities (bubbles) in the hot X-ray gas.",
+     "accept": [
+      "radio jets from the supermassive black hole",
+      "jets from the supermassive black hole",
+      "radio jets",
+      "jets from the central black hole",
+      "AGN jets"
+     ]
+    },
+    {
+     "id": "q13c",
+     "num": "13c",
+     "type": "short",
+     "prompt": "What is happening to the material around the cavities?",
+     "points": 1,
+     "topic": "c",
+     "answerSource": "key",
+     "explanation": "Gas lifted around the cavities cools and condenses into cold filaments that can form stars.",
+     "accept": [
+      "cooling and condensing",
+      "it cools and condenses",
+      "cooling",
+      "condensing"
+     ]
+    },
+    {
+     "id": "q13d",
+     "num": "13d",
+     "type": "short",
+     "prompt": "How is this activity affecting the rate of star formation?",
+     "points": 1,
+     "topic": "c",
+     "answerSource": "key",
+     "explanation": "Instead of shutting star formation off, the cooling gas fuels a huge starburst (hundreds of solar masses per year) in the Phoenix central galaxy.",
+     "accept": [
+      "increases star formation",
+      "increasing it",
+      "increases",
+      "increase",
+      "raising it"
+     ]
+    },
+    {
+     "id": "q14a",
+     "num": "14a",
+     "type": "short",
+     "prompt": "What is the name of the object that resulted from a merger of two neutron stars within the object in image 4?",
+     "points": 1,
+     "topic": "d",
+     "answerSource": "key",
+     "explanation": "The neutron star merger in NGC 4993 was detected as gravitational wave event GW170817 (17 August 2017).",
+     "figures": [
+      {
+       "src": 2,
+       "page": 1,
+       "box": [
+        0.631,
+        0.032,
+        0.865,
+        0.2
+       ]
+      }
+     ],
+     "accept": [
+      "GW170817",
+      "GW 170817"
+     ]
+    },
+    {
+     "id": "q14b",
+     "num": "14b",
+     "type": "short",
+     "prompt": "What type of phenomena is it (GW170817)?",
+     "points": 1,
+     "topic": "d",
+     "answerSource": "key",
+     "explanation": "GW170817 was a gravitational wave signal from a neutron star merger, the first also seen in light (a kilonova).",
+     "accept": [
+      "gravitational waves",
+      "gravitational wave event",
+      "gravitational wave",
+      "neutron star merger",
+      "kilonova"
+     ]
+    },
+    {
+     "id": "q14c",
+     "num": "14c",
+     "type": "short",
+     "prompt": "The observations provided the first evidence that this type of event produced what type of radiation?",
+     "points": 1,
+     "topic": "d",
+     "answerSource": "key",
+     "explanation": "Chandra detected X-ray emission from GW170817 about 9 days after the merger, the first X-ray counterpart to a gravitational wave source.",
+     "accept": [
+      "X-rays",
+      "X-ray",
+      "X-ray radiation"
+     ]
+    },
+    {
+     "id": "q14d",
+     "num": "14d",
+     "type": "short",
+     "prompt": "The emission of this type of radiation provides the missing link between this type of phenomena and what type of radiation?",
+     "points": 1,
+     "topic": "d",
+     "answerSource": "key",
+     "explanation": "The X-ray afterglow (an off-axis jet) linked neutron star mergers to short gamma-ray bursts.",
+     "accept": [
+      "short gamma-ray bursts",
+      "short gamma ray burst",
+      "gamma-ray bursts",
+      "gamma rays",
+      "gamma-ray burst radiation"
+     ]
+    },
+    {
+     "id": "q15a",
+     "num": "15a",
+     "type": "free",
+     "prompt": "The Tully-Fisher relationship correlates what two characteristics?",
+     "points": 1.0,
+     "topic": "e",
+     "answerSource": "key",
+     "explanation": "Faster-rotating spirals are more massive and therefore more luminous (L ∝ v⁴ roughly).",
+     "rubric": [
+      {
+       "text": "Rotational velocity (of spiral galaxies)",
+       "pts": 0.5
+      },
+      {
+       "text": "Luminosity",
+       "pts": 0.5
+      }
+     ],
+     "modelAnswer": "The rotational velocity and the luminosity of spiral galaxies."
+    },
+    {
+     "id": "q15b",
+     "num": "15b",
+     "type": "short",
+     "prompt": "What is the number of the image that shows a plot of this relationship (Tully-Fisher)?",
+     "points": 1,
+     "topic": "e",
+     "answerSource": "key",
+     "explanation": "Image 30 plots apparent magnitude against log rotational velocity for two groups of galaxies.",
+     "figures": [
+      {
+       "src": 2,
+       "page": 2,
+       "imgs": [
+        "p2i1"
+       ]
+      }
+     ],
+     "accept": [
+      "30",
+      "image 30"
+     ]
+    },
+    {
+     "id": "q15c",
+     "num": "15c",
+     "type": "free",
+     "prompt": "What does the separation on this image (image 30) show?",
+     "points": 1,
+     "topic": "e",
+     "answerSource": "key",
+     "explanation": "At the same rotation speed galaxies have the same luminosity, so a magnitude offset is a distance-modulus offset.",
+     "figures": [
+      {
+       "src": 2,
+       "page": 2,
+       "box": [
+        0.231,
+        0.703,
+        0.431,
+        0.886
+       ]
+      }
+     ],
+     "rubric": [
+      {
+       "text": "The relative distance between the two sets (clusters) of galaxies",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "The vertical offset (Δm) between the two parallel relations shows the difference in distance modulus, i.e. the relative distance between the two groups of galaxies."
+    },
+    {
+     "id": "q15d",
+     "num": "15d",
+     "type": "short",
+     "prompt": "What objects were used to calibrate this relationship (Tully-Fisher)?",
+     "points": 1,
+     "topic": "e",
+     "answerSource": "key",
+     "explanation": "Cepheid distances to nearby spirals set the zero point of the Tully-Fisher relation.",
+     "accept": [
+      "Cepheids",
+      "Cepheid variables",
+      "Cepheid variable stars"
+     ]
+    },
+    {
+     "id": "q16a",
+     "num": "16a",
+     "type": "short",
+     "prompt": "What is the name of the object in image 9?",
+     "points": 1,
+     "topic": "f",
+     "answerSource": "key",
+     "explanation": "Image 9 is IC 10, a starburst dwarf irregular galaxy in the Local Group.",
+     "figures": [
+      {
+       "src": 2,
+       "page": 1,
+       "box": [
+        0.019,
+        0.389,
+        0.255,
+        0.557
+       ]
+      }
+     ],
+     "accept": [
+      "IC 10",
+      "IC10"
+     ]
+    },
+    {
+     "id": "q16b",
+     "num": "16b",
+     "type": "short",
+     "prompt": "What types of systems are located in this object (IC 10)?",
+     "points": 1,
+     "topic": "d",
+     "answerSource": "key",
+     "explanation": "Chandra found over 100 X-ray binaries in IC 10, many with neutron stars or black holes.",
+     "accept": [
+      "X-ray binaries",
+      "X-ray binary systems",
+      "X-ray binary"
+     ]
+    },
+    {
+     "id": "q16c",
+     "num": "16c",
+     "type": "short",
+     "prompt": "What type of phenomena will these systems eventually provide?",
+     "points": 1,
+     "topic": "d",
+     "answerSource": "key",
+     "explanation": "Binaries of compact objects will eventually merge and emit gravitational waves.",
+     "accept": [
+      "gravitational waves",
+      "gravitational wave",
+      "gravitational radiation"
+     ]
+    },
+    {
+     "id": "q17a",
+     "num": "17a",
+     "type": "short",
+     "prompt": "What is the name of the galaxy in image 11?",
+     "points": 1,
+     "topic": "f",
+     "answerSource": "key",
+     "explanation": "Image 11 shows SPT 0346-52, a very distant (z ≈ 5.7) galaxy with one of the highest star formation rates known.",
+     "figures": [
+      {
+       "src": 2,
+       "page": 1,
+       "box": [
+        0.491,
+        0.389,
+        0.684,
+        0.557
+       ]
+      }
+     ],
+     "accept": [
+      "SPT 0346-52",
+      "SPT0346-52",
+      "SPT 0346-52 galaxy"
+     ]
+    },
+    {
+     "id": "q17b",
+     "num": "17b",
+     "type": "free",
+     "prompt": "What type of evidence showed that the energy produced by this galaxy (SPT 0346-52) is from an explosion of star formation instead of a supermassive black hole?",
+     "points": 1,
+     "topic": "c",
+     "answerSource": "key",
+     "explanation": "AGN show up in X-rays and radio; a pure starburst doesn't.",
+     "rubric": [
+      {
+       "text": "No (or very weak) X-ray and radio emission, which an accreting supermassive black hole would produce",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Chandra and ATCA found no significant X-ray or radio emission, which a growing supermassive black hole would produce, so the infrared power must come from a starburst."
+    },
+    {
+     "id": "q18a",
+     "num": "18a",
+     "type": "short",
+     "prompt": "What is the name of the observation shown in image 8?",
+     "points": 1,
+     "topic": "f",
+     "answerSource": "key",
+     "explanation": "Image 8 is the Chandra Deep Field South, the deepest X-ray image ever taken.",
+     "figures": [
+      {
+       "src": 2,
+       "page": 1,
+       "box": [
+        0.661,
+        0.212,
+        0.866,
+        0.376
+       ]
+      }
+     ],
+     "accept": [
+      "Chandra Deep Field South",
+      "CDF-S",
+      "CDFS",
+      "Chandra Deep Field-South"
+     ]
+    },
+    {
+     "id": "q18b",
+     "num": "18b",
+     "type": "free",
+     "prompt": "What evidence originally calculated from this observation (Chandra Deep Field South) proved to be flawed and therefore unproven?",
+     "points": 1,
+     "topic": "d",
+     "answerSource": "key",
+     "explanation": "Key answer; later analysis of the deep field data did not support the black holes outpacing their galaxies' star formation.",
+     "rubric": [
+      {
+       "text": "That the biggest black holes were growing faster than the rate of star formation in their host galaxies",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "The claim that the biggest black holes grow faster than the rate of star formation in the galaxies they inhabit."
+    }
+   ]
+  },
+  {
+   "title": "Section B",
+   "context": "Each subpart is worth 2 points. Use image sheet B. For calculations, just write the final answer in the units requested.",
+   "questions": [
+    {
+     "id": "q19a",
+     "num": "19a",
+     "type": "short",
+     "prompt": "What is pictured (image 1)?",
+     "points": 2,
+     "topic": "f",
+     "answerSource": "key",
+     "explanation": "The two merging galaxy bodies with curving tails and star-forming knots are the Antennae Galaxies.",
+     "figures": [
+      {
+       "src": 2,
+       "page": 3,
+       "imgs": [
+        "p3i6"
+       ]
+      }
+     ],
+     "accept": [
+      "Antennae Galaxies",
+      "Antennae",
+      "NGC 4038/4039",
+      "NGC 4038 and NGC 4039",
+      "Arp 244"
+     ],
+     "context": "Image 1 shows a JS9 visualization of data collected by the Hubble Space Telescope."
+    },
+    {
+     "id": "q19b",
+     "num": "19b",
+     "type": "free",
+     "prompt": "Image 2 shows the x-projection (taken via arithmetic mean) of the data in the green box. The x-axis of the graph represents the pixel number, starting from the left edge of the box. What does the y-axis measure?",
+     "points": 2,
+     "topic": "g",
+     "answerSource": "key",
+     "explanation": "An x-projection collapses the box along y, here by averaging, so each point is the average pixel value (counts) in that column.",
+     "figures": [
+      {
+       "src": 2,
+       "page": 3,
+       "imgs": [
+        "p3i6"
+       ]
+      },
+      {
+       "src": 2,
+       "page": 3,
+       "imgs": [
+        "p3i1"
+       ]
+      }
+     ],
+     "rubric": [
+      {
+       "text": "Photon counts (brightness/flux)",
+       "pts": 1
+      },
+      {
+       "text": "Averaged (mean) over all pixels in the box's column at that x value",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "The mean number of photon counts: the average of the counts over all pixels in the box at each x value.",
+     "context": "Image 1 shows a JS9 visualization of data collected by the Hubble Space Telescope."
+    },
+    {
+     "id": "q19c",
+     "num": "19c",
+     "type": "free",
+     "prompt": "Observe the color scale at the bottom of image 1. What kind of scaling function is being used (i.e. linear, quadratic, cubic, logarithmic, sinh, or something else)? Why might this kind of scale make sense for astronomical data?",
+     "points": 2,
+     "topic": "g",
+     "answerSource": "key",
+     "explanation": "Equal steps on the color bar correspond to equal factors in counts.",
+     "figures": [
+      {
+       "src": 2,
+       "page": 3,
+       "imgs": [
+        "p3i6"
+       ]
+      }
+     ],
+     "rubric": [
+      {
+       "text": "Logarithmic",
+       "pts": 1
+      },
+      {
+       "text": "Astronomical brightnesses span many orders of magnitude, so a log scale shows faint and bright features together",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Logarithmic (the labels double: 16, 32, 64, ... 4049). Astronomical brightnesses span many orders of magnitude, so a log scale lets faint and bright features show at once.",
+     "context": "Image 1 shows a JS9 visualization of data collected by the Hubble Space Telescope."
+    },
+    {
+     "id": "q19d",
+     "num": "19d",
+     "type": "short",
+     "prompt": "What band of light was most likely captured in this image? Hint: consider the telescope.",
+     "points": 2,
+     "topic": "g",
+     "answerSource": "key",
+     "explanation": "Hubble works mainly in visible light (plus near-UV and near-IR).",
+     "accept": [
+      "visible",
+      "visible light",
+      "optical"
+     ],
+     "context": "Image 1 shows a JS9 visualization of data collected by the Hubble Space Telescope."
+    },
+    {
+     "id": "q19e",
+     "num": "19e",
+     "type": "free",
+     "prompt": "After messing with the color scale some more, you end up with image 3. Your friend notices the dark region encircled in image 3 and says, \"If you had taken this image in infrared, that would be one of the brightest parts in the image!\" Is she right? Why or why not?",
+     "points": 2,
+     "topic": "c",
+     "answerSource": "key",
+     "explanation": "Spitzer images of the Antennae show the overlap region as the brightest infrared source.",
+     "figures": [
+      {
+       "src": 2,
+       "page": 3,
+       "imgs": [
+        "p3i2"
+       ]
+      }
+     ],
+     "rubric": [
+      {
+       "text": "Yes",
+       "pts": 1
+      },
+      {
+       "text": "The dark region is dust/cold gas hiding intense star formation; it absorbs the young stars' light and re-emits it as infrared",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Yes. The dark region is a thick lane of dust and cold gas hiding an intense starburst (the overlap region of the Antennae). The dust absorbs the new stars' UV and visible light and re-emits it in the infrared, so it is dark in visible light but bright in infrared.",
+     "context": "Image 1 shows a JS9 visualization of data collected by the Hubble Space Telescope."
+    },
+    {
+     "id": "q20a",
+     "num": "20a",
+     "type": "numeric",
+     "prompt": "What is the total mass of the system, in solar masses?",
+     "points": 2,
+     "topic": "g",
+     "answerSource": "key",
+     "explanation": "Kepler's third law in solar units: M = a³/P² = 3³/0.8² = 27/0.64 ≈ 42.2 M☉.",
+     "value": 42.2,
+     "tol": 0.5,
+     "unit": "solar masses",
+     "context": "Consider a binary system involving an evolved star and a black hole. The average separation between the two is determined to be 3 AU, and the orbital period is 0.8 years."
+    },
+    {
+     "id": "q20b",
+     "num": "20b",
+     "type": "numeric",
+     "prompt": "How hot (in Kelvin) does the accretion disk have to be if the thermal radiation peaks in the X-ray band? (A range of answers will be accepted.)",
+     "points": 2,
+     "topic": "g",
+     "answerSource": "key",
+     "explanation": "Wien's law T = 2.898×10⁻³ m·K / λ. X-rays span about 0.01-10 nm, giving 2.9×10⁵ K to 2.9×10⁸ K; any answer in that range counts (a typical answer is ~10⁷ K).",
+     "value": 144640000.0,
+     "tol": 144360000.0,
+     "unit": "K",
+     "context": "Consider a binary system involving an evolved star and a black hole. The average separation between the two is determined to be 3 AU, and the orbital period is 0.8 years."
+    },
+    {
+     "id": "q20c",
+     "num": "20c",
+     "type": "free",
+     "prompt": "The temperature of the disk depends on distance from the black hole: T ∝ r^(−1/2). Your friend predicts that the majority of the disk luminosity will come from the outer regions of the disk, since there's more gas to emit radiation. Is she right? Explain why or why not.",
+     "points": 2,
+     "topic": "d",
+     "answerSource": "key",
+     "explanation": "Luminosity from a ring ∝ T⁴ × 2πr dr ∝ r⁻¹ dr, which is weighted toward small r.",
+     "rubric": [
+      {
+       "text": "No",
+       "pts": 1
+      },
+      {
+       "text": "Inner disk is hotter and luminosity per area ∝ T⁴ (∝ r⁻²), which outweighs the larger area/gas farther out, so the inner disk dominates",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "No. The inner disk is hotter, and emitted power per area goes as T⁴ ∝ r⁻². The extra area farther out grows only like r, so the hot inner region outshines the outer disk.",
+     "context": "Consider a binary system involving an evolved star and a black hole. The average separation between the two is determined to be 3 AU, and the orbital period is 0.8 years."
+    },
+    {
+     "id": "q21a",
+     "num": "21a",
+     "type": "numeric",
+     "prompt": "Consider a Type I Cepheid with a period of 25 days, and an average apparent magnitude of 19.1. Using image 4, estimate its distance, in parsecs.",
+     "points": 2,
+     "topic": "e",
+     "answerSource": "corrected",
+     "explanation": "Corrected: the key says 780,000 ± 100,000 pc, but image 4 gives L ≈ 20,000 L☉ for a 25-day Type I Cepheid, so M ≈ 4.83 − 2.5 log(20,000) ≈ −5.9, m − M ≈ 25.0 and d ≈ 10^(30.0/5) ≈ 1.0 × 10⁶ pc. The key's value corresponds to L ≈ 12,000 L☉ (a ~16-day period).",
+     "figures": [
+      {
+       "src": 2,
+       "page": 3,
+       "imgs": [
+        "p3i3"
+       ]
+      }
+     ],
+     "value": 1030000.0,
+     "tol": 150000.0,
+     "unit": "pc",
+     "context": "Determining the distances to galaxies is important in astronomy, and there are a lot of different techniques to do it."
+    },
+    {
+     "id": "q21b",
+     "num": "21b",
+     "type": "numeric",
+     "prompt": "Suppose the measurement of the peak apparent brightness of a type Ia supernova had an uncertainty of ±0.5 magnitudes. What is the corresponding uncertainty in distance? Express your answer as a ratio between the upper and lower error bounds.",
+     "points": 2,
+     "topic": "e",
+     "answerSource": "key",
+     "explanation": "d ∝ 10^(m/5), so +0.5 mag multiplies d by 10^0.1 and −0.5 divides it by 10^0.1. Upper/lower = 10^0.2 ≈ 1.58 (the reciprocal 0.63 got half credit).",
+     "value": 1.58,
+     "tol": 0.03,
+     "context": "Determining the distances to galaxies is important in astronomy, and there are a lot of different techniques to do it."
+    },
+    {
+     "id": "q21c",
+     "num": "21c",
+     "type": "free",
+     "prompt": "Imagine that you tracked a type Ia supernova and determined its distance. But then, your friend (who works at a gravitational wave lab) says that he measured a gravitational wave \"chirp\" originating from the supernova. (Let's say that this is in the future, where gravitational wave detectors are much more sensitive than they are today.) Is this information relevant (i.e. should you modify your distance calculation)? Why or why not?",
+     "points": 2,
+     "topic": "e",
+     "answerSource": "key",
+     "explanation": "Type Ia standard-candle distances assume a near-uniform Chandrasekhar-mass explosion.",
+     "rubric": [
+      {
+       "text": "Yes, it is relevant",
+       "pts": 1
+      },
+      {
+       "text": "The chirp means two white dwarfs merged (double-degenerate), so it wasn't a standard Chandrasekhar-mass explosion; its peak luminosity differs (key: likely brighter, so the original distance was probably an underestimate)",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Yes. A chirp means the supernova came from two merging white dwarfs (double-degenerate), not a single white dwarf reaching the Chandrasekhar mass, so its peak luminosity need not match the standard candle value. The original estimate was probably an underestimate.",
+     "context": "Determining the distances to galaxies is important in astronomy, and there are a lot of different techniques to do it."
+    },
+    {
+     "id": "q21d",
+     "num": "21d",
+     "type": "numeric",
+     "prompt": "The 21-cm line of a distant spiral galaxy is shown in image 5. (Warning: read the x-axis carefully.) Estimate the distance to the galaxy, in megaparsecs. Hints: The 21-cm line has a wavelength λ = 21.106 cm. Use H₀ = 72 km s⁻¹ Mpc⁻¹. Be sure not to round too soon!",
+     "points": 2,
+     "topic": "e",
+     "answerSource": "key",
+     "explanation": "Rest frequency = c/λ = 1420.4 MHz. The line is centered near 1416.1 MHz (the top axis is frequency, decreasing to the right), so z = 1420.4/1416.1 − 1 ≈ 0.0030, v = cz ≈ 900 km/s and d = v/H₀ ≈ 12.4 Mpc (key: ±1 Mpc).",
+     "figures": [
+      {
+       "src": 2,
+       "page": 3,
+       "box": [
+        0.05,
+        0.665,
+        0.615,
+        0.945
+       ]
+      }
+     ],
+     "value": 12.4,
+     "tol": 1.0,
+     "unit": "Mpc",
+     "context": "Determining the distances to galaxies is important in astronomy, and there are a lot of different techniques to do it."
+    },
+    {
+     "id": "q21e",
+     "num": "21e",
+     "type": "numeric",
+     "prompt": "Using both image 5 and the Tully-Fisher relation shown in image 6, estimate the mass of the galaxy, in solar masses.",
+     "points": 2,
+     "topic": "b",
+     "answerSource": "key",
+     "explanation": "The line's width (~0.7-1 MHz, about 150-210 km/s) gives a rotation speed V_f of roughly 70-100 km/s; image 6 then gives a baryonic mass of a few × 10⁹ M☉. The key says approximately 10⁹; anything from 5×10⁸ to 5.5×10⁹ is accepted.",
+     "figures": [
+      {
+       "src": 2,
+       "page": 3,
+       "box": [
+        0.05,
+        0.665,
+        0.615,
+        0.945
+       ]
+      },
+      {
+       "src": 2,
+       "page": 3,
+       "box": [
+        0.655,
+        0.688,
+        0.93,
+        0.962
+       ]
+      }
+     ],
+     "value": 3000000000.0,
+     "tol": 2500000000.0,
+     "unit": "solar masses",
+     "context": "Determining the distances to galaxies is important in astronomy, and there are a lot of different techniques to do it."
+    }
+   ]
+  },
+  {
+   "title": "Section C",
+   "context": "Each subpart is worth 3 points, unless otherwise specified. Use image sheet C.",
+   "questions": [
+    {
+     "id": "q22a",
+     "num": "22a",
+     "type": "free",
+     "prompt": "As white dwarfs age, what happens to their temperature and luminosity?",
+     "points": 3,
+     "topic": "d",
+     "answerSource": "key",
+     "explanation": "White dwarfs radiate stored heat; as T drops, L = 4πR²σT⁴ drops (R is fixed).",
+     "figures": [
+      {
+       "src": 2,
+       "page": 4,
+       "imgs": [
+        "p4i1"
+       ]
+      }
+     ],
+     "rubric": [
+      {
+       "text": "Temperature decreases",
+       "pts": 1.5
+      },
+      {
+       "text": "Luminosity decreases",
+       "pts": 1.5
+      }
+     ],
+     "modelAnswer": "Both decrease: a white dwarf has no fusion, so it just cools and fades.",
+     "context": "A luminosity function is a \"distribution\" representing how many objects exist at a certain luminosity, with the amount on the y-axis and the luminosity on the x-axis. Image 1 shows a simulation of luminosity functions of white dwarfs for a galaxy at different ages between 8 Gyr and 16 Gyr, each depicted as a different curve. Notice how the curves show practically no dependence on age towards the beginning but diverge considerably at lower luminosities."
+    },
+    {
+     "id": "q22b",
+     "num": "22b",
+     "type": "mc",
+     "prompt": "Which curve (A or B) represents the galaxy when it is younger?",
+     "points": 3,
+     "topic": "d",
+     "answerSource": "key",
+     "explanation": "Curve A cuts off at higher luminosity: in a younger galaxy the oldest white dwarfs haven't had time to cool to very low luminosities.",
+     "figures": [
+      {
+       "src": 2,
+       "page": 4,
+       "imgs": [
+        "p4i1"
+       ]
+      }
+     ],
+     "choices": [
+      "Curve A",
+      "Curve B"
+     ],
+     "answer": 0,
+     "context": "A luminosity function is a \"distribution\" representing how many objects exist at a certain luminosity, with the amount on the y-axis and the luminosity on the x-axis. Image 1 shows a simulation of luminosity functions of white dwarfs for a galaxy at different ages between 8 Gyr and 16 Gyr, each depicted as a different curve. Notice how the curves show practically no dependence on age towards the beginning but diverge considerably at lower luminosities."
+    },
+    {
+     "id": "q22c",
+     "num": "22c",
+     "type": "free",
+     "prompt": "Curve A has a distinct lack of extremely dim white dwarfs, while the Curve B has significantly more. From a stellar evolution perspective, briefly explain why.",
+     "points": 3,
+     "topic": "d",
+     "answerSource": "key",
+     "explanation": "The faint-end cutoff of the white dwarf luminosity function is used to date the disk and globular clusters.",
+     "figures": [
+      {
+       "src": 2,
+       "page": 4,
+       "imgs": [
+        "p4i1"
+       ]
+      }
+     ],
+     "rubric": [
+      {
+       "text": "White dwarfs take a long time to cool and become very dim",
+       "pts": 1.5
+      },
+      {
+       "text": "At Curve A's (younger) age they haven't had time to cool that far; at Curve B's (older) age they have (L ∝ T⁴, so cooler = dimmer)",
+       "pts": 1.5
+      }
+     ],
+     "modelAnswer": "It takes time for white dwarfs to cool and fade. At the younger age (A) even the oldest white dwarfs haven't cooled to very low luminosity; at the older age (B) they have had time, so there are many very dim ones. Since L ∝ T⁴, lower temperature means a much dimmer white dwarf.",
+     "context": "A luminosity function is a \"distribution\" representing how many objects exist at a certain luminosity, with the amount on the y-axis and the luminosity on the x-axis. Image 1 shows a simulation of luminosity functions of white dwarfs for a galaxy at different ages between 8 Gyr and 16 Gyr, each depicted as a different curve. Notice how the curves show practically no dependence on age towards the beginning but diverge considerably at lower luminosities."
+    },
+    {
+     "id": "q22d",
+     "num": "22d",
+     "type": "free",
+     "prompt": "In the interval 0 > log(L/L☉) > −4, the luminosity function appears to be strictly increasing. Why is this so?",
+     "points": 3,
+     "topic": "d",
+     "answerSource": "key",
+     "explanation": "Number at a luminosity ∝ time spent there, which grows as cooling slows.",
+     "figures": [
+      {
+       "src": 2,
+       "page": 4,
+       "imgs": [
+        "p4i1"
+       ]
+      }
+     ],
+     "rubric": [
+      {
+       "text": "White dwarf cooling slows down as they get cooler/dimmer",
+       "pts": 1.5
+      },
+      {
+       "text": "So they spend more time at lower luminosities and pile up there (until crystallization/the age cutoff)",
+       "pts": 1.5
+      }
+     ],
+     "modelAnswer": "The cooling rate slows as a white dwarf cools (temperature vs. time is decreasing and concave up), so white dwarfs spend longer and longer at each lower luminosity and build up there, until crystallization and the galaxy's age cut it off.",
+     "context": "A luminosity function is a \"distribution\" representing how many objects exist at a certain luminosity, with the amount on the y-axis and the luminosity on the x-axis. Image 1 shows a simulation of luminosity functions of white dwarfs for a galaxy at different ages between 8 Gyr and 16 Gyr, each depicted as a different curve. Notice how the curves show practically no dependence on age towards the beginning but diverge considerably at lower luminosities."
+    },
+    {
+     "id": "q23a",
+     "num": "23a",
+     "type": "mc",
+     "prompt": "Based on the data, would you expect n to be greater than 1 or less than 1?",
+     "points": 3,
+     "topic": "c",
+     "answerSource": "key",
+     "explanation": "From NGC 224 (Σgas 4.8, ΣSFR 0.00074) to NGC 6240 (Σgas 12,900, ΣSFR 74), Σgas rises by 10^3.4 while ΣSFR rises by 10^5.0, so n ≈ 5.0/3.4 ≈ 1.5 > 1.",
+     "figures": [
+      {
+       "src": 2,
+       "page": 4,
+       "imgs": [
+        "p4i2"
+       ]
+      }
+     ],
+     "choices": [
+      "Greater than 1",
+      "Less than 1"
+     ],
+     "answer": 0,
+     "context": "The Schmidt law is an empirical relation between gas surface density and star formation rate (SFR) in galaxies, first examined in 1959 by Maarten Schmidt. In his paper, he suggested that gas density and SFR are related as such: Σ_SFR ∝ (Σ_gas)^n. Data from 15 galaxies (some normal spirals and some starbursts) have been given in image 2."
+    },
+    {
+     "id": "q23b",
+     "num": "23b",
+     "type": "free",
+     "prompt": "Give a brief qualitative explanation for the physical basis of Schmidt law. Based on this, would you expect starburst galaxies to have higher or lower gas surface densities than their normal spiral counterparts?",
+     "points": 3,
+     "topic": "c",
+     "answerSource": "key",
+     "explanation": "Gravitational collapse is easier in denser gas (lower Jeans mass, shorter free-fall time).",
+     "figures": [
+      {
+       "src": 2,
+       "page": 4,
+       "imgs": [
+        "p4i2"
+       ]
+      }
+     ],
+     "rubric": [
+      {
+       "text": "Higher gas density makes it more likely that clumps exceed the Jeans mass and collapse into stars",
+       "pts": 2
+      },
+      {
+       "text": "Starbursts should have higher gas surface densities",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Denser gas makes it more likely that clumps exceed the Jeans mass, leading to runaway collapse and star formation, so the star formation rate rises faster than the amount of gas. Starburst galaxies should therefore have higher gas surface densities.",
+     "context": "The Schmidt law is an empirical relation between gas surface density and star formation rate (SFR) in galaxies, first examined in 1959 by Maarten Schmidt. In his paper, he suggested that gas density and SFR are related as such: Σ_SFR ∝ (Σ_gas)^n. Data from 15 galaxies (some normal spirals and some starbursts) have been given in image 2."
+    },
+    {
+     "id": "q23c",
+     "num": "23c",
+     "type": "free",
+     "prompt": "The SFR for the starburst galaxies in this sample were derived from measurements of their FIR luminosities (L_FIR). Explain why astronomers can use FIR luminosities to derive SFRs for starburst galaxies with reasonable accuracy, but not with normal spiral galaxies.",
+     "points": 3,
+     "topic": "c",
+     "answerSource": "key",
+     "explanation": "This is why FIR luminosity is a standard SFR tracer only for dusty starbursts.",
+     "rubric": [
+      {
+       "text": "In starbursts young stars dominate the dust heating",
+       "pts": 1
+      },
+      {
+       "text": "and the dust is so optically thick that almost all their light is re-radiated in the FIR, so L_FIR tracks the SFR",
+       "pts": 1
+      },
+      {
+       "text": "In normal spirals older stars also heat the dust and only part of the young stars' light is absorbed, so the link is complicated",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "In starbursts, young stars dominate the radiation that heats the dust, and the dust is so thick that almost all of their light is absorbed and re-emitted in the far infrared, so L_FIR directly measures the SFR. In normal disks, stars of many ages heat the dust and only a fraction of the young stars' light is absorbed, so the relation is complex.",
+     "context": "The Schmidt law is an empirical relation between gas surface density and star formation rate (SFR) in galaxies, first examined in 1959 by Maarten Schmidt. In his paper, he suggested that gas density and SFR are related as such: Σ_SFR ∝ (Σ_gas)^n. Data from 15 galaxies (some normal spirals and some starbursts) have been given in image 2."
+    },
+    {
+     "id": "q23d1",
+     "num": "23d-i",
+     "type": "free",
+     "prompt": "(3 points) Image 3 shows a comparison of FIR and Brγ-derived SFRs for starburst galaxies. The solid line shows the correlation expected if the two sets of SFRs were equivalent. An astronomer notices that the FIR-derived SFRs appear to be higher than their Brγ-derived counterparts. What is a physical limitation of Brγ which could account for the discrepancies?",
+     "points": 3,
+     "topic": "c",
+     "answerSource": "key",
+     "explanation": "Brγ (2.17 μm) is less affected by dust than optical lines, but not immune in the dustiest starbursts.",
+     "figures": [
+      {
+       "src": 2,
+       "page": 4,
+       "imgs": [
+        "p4i3"
+       ]
+      }
+     ],
+     "rubric": [
+      {
+       "text": "Extinction is very large in star-forming regions",
+       "pts": 1
+      },
+      {
+       "text": "Dust absorbs part of the ionizing radiation and/or the Brγ line itself",
+       "pts": 1
+      },
+      {
+       "text": "so Brγ looks dimmer and underestimates the SFR",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Extinction: in dusty star-forming regions grains absorb part of the ionizing radiation before it ionizes hydrogen, and Brγ itself can be significantly extincted, so Brγ appears dimmer and gives a lower SFR than the true one.",
+     "context": "The Schmidt law is an empirical relation between gas surface density and star formation rate (SFR) in galaxies, first examined in 1959 by Maarten Schmidt. In his paper, he suggested that gas density and SFR are related as such: Σ_SFR ∝ (Σ_gas)^n. Data from 15 galaxies (some normal spirals and some starbursts) have been given in image 2."
+    },
+    {
+     "id": "q23d2",
+     "num": "23d-ii",
+     "type": "free",
+     "prompt": "(3 points) Same plot (image 3): what is an observational limitation which could account for the discrepancies between FIR-derived SFRs and Brγ SFRs?",
+     "points": 3,
+     "topic": "c",
+     "answerSource": "key",
+     "explanation": "Brγ traces star formation over ~10 Myr, FIR over ~100 Myr.",
+     "figures": [
+      {
+       "src": 2,
+       "page": 4,
+       "imgs": [
+        "p4i3"
+       ]
+      }
+     ],
+     "rubric": [
+      {
+       "text": "Timing: the starbursts may be observed after the peak of the burst",
+       "pts": 1
+      },
+      {
+       "text": "Brγ only traces the shortest-lived massive (ionizing) stars, so it fades quickly",
+       "pts": 1
+      },
+      {
+       "text": "while longer-lived stars keep heating the dust, so FIR stays high",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "If the starbursts are observed after their peak, the most massive ionizing stars have died and Brγ has faded, while longer-lived stars still heat the dust, so the FIR-derived SFR is higher than the Brγ one.",
+     "context": "The Schmidt law is an empirical relation between gas surface density and star formation rate (SFR) in galaxies, first examined in 1959 by Maarten Schmidt. In his paper, he suggested that gas density and SFR are related as such: Σ_SFR ∝ (Σ_gas)^n. Data from 15 galaxies (some normal spirals and some starbursts) have been given in image 2."
+    },
+    {
+     "id": "q24a",
+     "num": "24a",
+     "type": "free",
+     "prompt": "Both galaxies are receding at very high velocities due to the expansion of the universe, which causes their spectra to get redshifted. If their radial velocities relative to us were zero, at what wavelength would we notice the \"break\" in the spectra? What causes this \"break\" in the spectra?",
+     "points": 3,
+     "topic": "b",
+     "answerSource": "key",
+     "explanation": "This is the basis of the Lyman-break (drop-out) technique.",
+     "figures": [
+      {
+       "src": 2,
+       "page": 4,
+       "imgs": [
+        "p4i4"
+       ]
+      }
+     ],
+     "rubric": [
+      {
+       "text": "91.2 nm (912 Å), the Lyman limit",
+       "pts": 1.5
+      },
+      {
+       "text": "Photons shorter than the Lyman limit are absorbed (they ionize hydrogen) in the galaxy and along the line of sight",
+       "pts": 1.5
+      }
+     ],
+     "modelAnswer": "At 91.2 nm (912 Å), the Lyman limit. Photons with shorter wavelengths can ionize hydrogen, so they are absorbed by neutral hydrogen in the galaxy and along the line of sight, leaving a sharp drop (the Lyman break).",
+     "context": "One way of helping answer the age-old question of \"where did we come from?\" is to observe the progenitors of our own galaxy, the Milky Way. In order to look far back in time, we have to look for galaxies far away, which can get difficult. One creative way of finding these distant galaxies is by looking for objects that seem to \"drop out\" when we image them in different filters (wavelengths). Image 4 shows the spectra of two distant galaxies, labelled A and B."
+    },
+    {
+     "id": "q24b",
+     "num": "24b",
+     "type": "free",
+     "prompt": "Based on image 4, what are the redshifts of each galaxy? Which one is further away?",
+     "points": 3,
+     "topic": "e",
+     "answerSource": "key",
+     "explanation": "Redshift from the observed break: 1 + z = λ_obs/91.2 nm.",
+     "figures": [
+      {
+       "src": 2,
+       "page": 4,
+       "imgs": [
+        "p4i4"
+       ]
+      }
+     ],
+     "rubric": [
+      {
+       "text": "Galaxy A: z ≈ 3.1-3.5",
+       "pts": 1
+      },
+      {
+       "text": "Galaxy B: z ≈ 4.1-4.5",
+       "pts": 1
+      },
+      {
+       "text": "Galaxy B is further away",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Galaxy A's break is near 3,800-4,100 Å, so z = λ/912 − 1 ≈ 3.1-3.5. Galaxy B's break is near 4,700-5,000 Å, so z ≈ 4.1-4.5. Galaxy B is further away.",
+     "context": "One way of helping answer the age-old question of \"where did we come from?\" is to observe the progenitors of our own galaxy, the Milky Way. In order to look far back in time, we have to look for galaxies far away, which can get difficult. One creative way of finding these distant galaxies is by looking for objects that seem to \"drop out\" when we image them in different filters (wavelengths). Image 4 shows the spectra of two distant galaxies, labelled A and B."
+    },
+    {
+     "id": "q24c",
+     "num": "24c",
+     "type": "free",
+     "prompt": "An astronomy student attempts to use this method to investigate nearby galaxies with a ground-based telescope. They search for a \"break\" in the spectrum, like the one shown in image 4, but are unable to find any useful information. Why is this so?",
+     "points": 3,
+     "topic": "b",
+     "answerSource": "key",
+     "explanation": "The atmosphere blocks everything shorter than ~300 nm.",
+     "rubric": [
+      {
+       "text": "For nearby galaxies the break stays at ~91.2 nm in the far UV",
+       "pts": 1.5
+      },
+      {
+       "text": "Earth's atmosphere is opaque there, so a ground-based telescope can't see it (distant galaxies' breaks are redshifted into the visible)",
+       "pts": 1.5
+      }
+     ],
+     "modelAnswer": "For nearby galaxies the break stays near 91.2 nm in the far ultraviolet, where Earth's atmosphere is opaque, so a ground-based telescope sees nothing. Only for very distant galaxies is the break redshifted into wavelengths that reach the ground.",
+     "context": "One way of helping answer the age-old question of \"where did we come from?\" is to observe the progenitors of our own galaxy, the Milky Way. In order to look far back in time, we have to look for galaxies far away, which can get difficult. One creative way of finding these distant galaxies is by looking for objects that seem to \"drop out\" when we image them in different filters (wavelengths). Image 4 shows the spectra of two distant galaxies, labelled A and B."
+    },
+    {
+     "id": "q24d",
+     "num": "24d",
+     "type": "free",
+     "prompt": "Let's put it all together. Suppose you examine a patch of the sky and collect the pictures shown in image 5, each taken through different photometric filters, denoted by the letters U, B, V, and I. Estimate the upper and lower bounds for the distance to this galaxy (shown by the yellow arrow), in megaparsecs.",
+     "points": 3,
+     "topic": "e",
+     "answerSource": "key",
+     "explanation": "Key: 3650-4100 Mpc. With v = c[(1+z)² − 1]/[(1+z)² + 1]: z = 3 gives v ≈ 0.88c, z = 4 gives ≈ 0.92c, and d = v/H₀ ≈ 3,700-4,000 Mpc for H₀ ≈ 70.",
+     "figures": [
+      {
+       "src": 2,
+       "page": 4,
+       "imgs": [
+        "p4i5"
+       ]
+      },
+      {
+       "src": 2,
+       "page": 4,
+       "imgs": [
+        "p4i4"
+       ]
+      }
+     ],
+     "rubric": [
+      {
+       "text": "The galaxy drops out in U but appears in B, so the Lyman break lies between the U and B bands (z ≈ 3-4)",
+       "pts": 1
+      },
+      {
+       "text": "Lower bound about 3,650 Mpc",
+       "pts": 1
+      },
+      {
+       "text": "Upper bound about 4,100 Mpc",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "The galaxy is missing in U but visible in B, V and I, so the Lyman break is redshifted to between the U and B filters, z ≈ 3-4. Converting with the relativistic Doppler formula and Hubble's law gives roughly 3,650 to 4,100 Mpc.",
+     "context": "One way of helping answer the age-old question of \"where did we come from?\" is to observe the progenitors of our own galaxy, the Milky Way. In order to look far back in time, we have to look for galaxies far away, which can get difficult. One creative way of finding these distant galaxies is by looking for objects that seem to \"drop out\" when we image them in different filters (wavelengths). Image 4 shows the spectra of two distant galaxies, labelled A and B."
+    }
+   ]
+  }
+ ]
+}

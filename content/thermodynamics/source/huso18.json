@@ -1,0 +1,429 @@
+{
+ "id": "huso18",
+ "title": "Harvard Invitational 2018",
+ "tournament": "Harvard Invitational",
+ "year": 2018,
+ "division": "C",
+ "timeLimit": 50,
+ "officialKey": true,
+ "notes": "Written by Mike Bao; answers are from the official key. The efficiency in 11 was corrected to 0.269 (the key used ln 2 instead of ln 3 for the isothermal step). The printed point values add to 93, although the cover says 88. Drawing questions are self-graded with the rubric.",
+ "skipped": [],
+ "sections": [
+  {
+   "title": "Temperature",
+   "questions": [
+    {
+     "id": "q1",
+     "num": "1",
+     "type": "free",
+     "prompt": "Which two thermodynamic laws define an absolute temperature scale? Explain how each law helps to define such a scale.",
+     "points": 6,
+     "topic": "a",
+     "answerSource": "key",
+     "explanation": "The key accepts the zeroth law plus either the second or third law (the latter giving absolute zero as the starting point).",
+     "rubric": [
+      {
+       "text": "Zeroth law",
+       "pts": 1
+      },
+      {
+       "text": "Zeroth law explanation: thermal equilibrium is transitive (an equivalence relation), so temperature is a well-defined property that bodies in equilibrium share and a thermometer can measure",
+       "pts": 2
+      },
+      {
+       "text": "Second law (or third law)",
+       "pts": 1
+      },
+      {
+       "text": "Explanation: the second law (Carnot efficiency depends only on the reservoir temperatures) gives a substance-independent thermodynamic scale with a true zero; the third law fixes absolute zero as the bottom of the scale",
+       "pts": 2
+      }
+     ],
+     "modelAnswer": "(a) The zeroth law: if A and B are each in thermal equilibrium with C, they are in equilibrium with each other. This makes 'having the same temperature' an equivalence relation, so temperature is well defined and can be measured with a thermometer. (b) The second law (or third law): the efficiency of a reversible engine depends only on the reservoir temperatures (Q_C/Q_H = T_C/T_H), which defines a thermodynamic scale independent of any substance with a natural zero, absolute zero, which the third law describes as the unreachable lowest temperature."
+    },
+    {
+     "id": "q2",
+     "num": "2",
+     "type": "numeric",
+     "prompt": "You want to build a Celsius thermometer from mercury and glass tubing. The radius of the tubing is 0.24 mm, the volume of the thermometer bulb is 1.0 mL, and 1.0 mm of the column corresponds to 1.0 °C. What is the volumetric expansion coefficient of mercury?",
+     "points": 5,
+     "topic": "a",
+     "answerSource": "key",
+     "explanation": "A 1 °C rise pushes mercury 1.0 mm up the tube: ΔV = π(0.00024 m)²(0.001 m) = 1.81×10⁻¹⁰ m³. β = ΔV/(V·ΔT) = 1.81×10⁻¹⁰/(1.0×10⁻⁶ m³ × 1 °C) = 1.8×10⁻⁴ °C⁻¹.",
+     "value": 0.00018,
+     "tol": 5e-06,
+     "unit": "°C⁻¹"
+    },
+    {
+     "id": "q3",
+     "num": "3",
+     "type": "short",
+     "prompt": "Name a temperature scale for which the boiling point of water is lower than the freezing point of water.",
+     "points": 2,
+     "topic": "a",
+     "answerSource": "key",
+     "explanation": "The Delisle scale runs backwards: water boils at 0 °De and freezes at 150 °De.",
+     "accept": [
+      "Delisle",
+      "Delisle scale",
+      "De l'Isle"
+     ]
+    },
+    {
+     "id": "q4",
+     "num": "4",
+     "type": "free",
+     "prompt": "Name two absolute temperature scales.",
+     "points": 2,
+     "topic": "a",
+     "answerSource": "key",
+     "explanation": "An absolute scale has its zero at absolute zero.",
+     "rubric": [
+      {
+       "text": "Kelvin",
+       "pts": 1
+      },
+      {
+       "text": "Rankine",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Kelvin and Rankine: both start at absolute zero (Rankine uses Fahrenheit-sized degrees)."
+    }
+   ]
+  },
+  {
+   "title": "History Matching",
+   "questions": [
+    {
+     "id": "qm1",
+     "num": "M1",
+     "type": "mc",
+     "prompt": "James Joule measures the mechanical equivalent of heat for gas compression",
+     "points": 2,
+     "topic": "h",
+     "answerSource": "key",
+     "explanation": "The key gives 1847, the year Joule presented his heat-equivalent experiments (his gas-compression measurements date from the mid-1840s).",
+     "choices": [
+      "1658",
+      "1686",
+      "1759",
+      "1798",
+      "1842",
+      "1843",
+      "1847",
+      "1875"
+     ],
+     "answer": 6
+    },
+    {
+     "id": "qm2",
+     "num": "M2",
+     "type": "mc",
+     "prompt": "The equation S = k ln W is first defined",
+     "points": 2,
+     "topic": "h",
+     "answerSource": "key",
+     "explanation": "The key gives 1875, the closest choice to Boltzmann's statistical definition of entropy (1877).",
+     "choices": [
+      "1658",
+      "1686",
+      "1759",
+      "1798",
+      "1842",
+      "1843",
+      "1847",
+      "1875"
+     ],
+     "answer": 7
+    },
+    {
+     "id": "qm3",
+     "num": "M3",
+     "type": "mc",
+     "prompt": "Edmund Halley proposes that warm air rises over the equator",
+     "points": 2,
+     "topic": "h",
+     "answerSource": "key",
+     "explanation": "Halley published his account of the trade winds, driven by heated air rising near the equator, in 1686.",
+     "choices": [
+      "1658",
+      "1686",
+      "1759",
+      "1798",
+      "1842",
+      "1843",
+      "1847",
+      "1875"
+     ],
+     "answer": 1
+    },
+    {
+     "id": "qm4",
+     "num": "M4",
+     "type": "mc",
+     "prompt": "Joule publishes his formulation of the law of conservation of energy",
+     "points": 2,
+     "topic": "h",
+     "answerSource": "key",
+     "explanation": "Joule's 1843 paper on the mechanical value of heat was his statement of energy conservation.",
+     "choices": [
+      "1658",
+      "1686",
+      "1759",
+      "1798",
+      "1842",
+      "1843",
+      "1847",
+      "1875"
+     ],
+     "answer": 5
+    },
+    {
+     "id": "qm5",
+     "num": "M5",
+     "type": "mc",
+     "prompt": "Mayer publishes his formulation of the law of conservation of energy",
+     "points": 2,
+     "topic": "h",
+     "answerSource": "key",
+     "explanation": "Julius Robert von Mayer published in 1842, the first statement of the conservation of energy.",
+     "choices": [
+      "1658",
+      "1686",
+      "1759",
+      "1798",
+      "1842",
+      "1843",
+      "1847",
+      "1875"
+     ],
+     "answer": 4
+    },
+    {
+     "id": "qm6",
+     "num": "M6",
+     "type": "mc",
+     "prompt": "Helmholtz publishes his formulation of the law of conservation of energy",
+     "points": 2,
+     "topic": "h",
+     "answerSource": "key",
+     "explanation": "Hermann von Helmholtz published 'On the Conservation of Force' in 1847.",
+     "choices": [
+      "1658",
+      "1686",
+      "1759",
+      "1798",
+      "1842",
+      "1843",
+      "1847",
+      "1875"
+     ],
+     "answer": 6
+    }
+   ],
+   "context": "Match each event in the history of thermodynamics with the year in which it happened. Each answer may be used multiple times or not at all."
+  },
+  {
+   "title": "Heat Conduction",
+   "questions": [
+    {
+     "id": "q5",
+     "num": "5",
+     "type": "numeric",
+     "prompt": "After a long time, what temperature will the rooms come to at equilibrium? (Assume the aluminum wall's own heat capacity is negligible.)",
+     "points": 4,
+     "topic": "b",
+     "answerSource": "key",
+     "explanation": "Identical rooms have equal heat capacities, so the heat lost by one equals the heat gained by the other and they meet at the average, (15 + 25)/2 = 20 °C.",
+     "value": 20,
+     "tol": 0.1,
+     "unit": "°C"
+    },
+    {
+     "id": "q6",
+     "num": "6",
+     "type": "numeric",
+     "prompt": "How long will it take for the rooms to come within 5 °C of each other? Assume the heat capacity of each room is 100 kJ/K.",
+     "points": 20,
+     "topic": "d",
+     "answerSource": "key",
+     "explanation": "Conductance κA/d = 237 × 10/0.5 = 4740 W/K. The difference ΔT obeys dΔT/dt = −(2κA/(dC))ΔT, so ΔT = 10 e^(−t/τ) with τ = C/(2κA/d) = 100,000/9480 = 10.55 s. ΔT = 5 °C when t = τ ln 2 = 7.31 s.",
+     "value": 7.312,
+     "tol": 0.05,
+     "unit": "s"
+    }
+   ],
+   "context": "Two identical rooms are at 15 °C and 25 °C. They are separated by an aluminum wall of thickness 0.5 m and area 10 m². The rooms are isolated from the rest of the world. The thermal conductivity of aluminum is 237 W/(m·K)."
+  },
+  {
+   "title": "Carnot Cycle",
+   "questions": [
+    {
+     "id": "q7",
+     "num": "7",
+     "type": "free",
+     "prompt": "Describe the four steps in a Carnot cycle.",
+     "points": 4,
+     "topic": "g",
+     "answerSource": "key",
+     "explanation": "The Carnot cycle alternates isothermal and adiabatic steps, all reversible.",
+     "rubric": [
+      {
+       "text": "Isothermal expansion (at the hot temperature, absorbing heat)",
+       "pts": 1
+      },
+      {
+       "text": "Adiabatic expansion (temperature falls from hot to cold)",
+       "pts": 1
+      },
+      {
+       "text": "Isothermal compression (at the cold temperature, releasing heat)",
+       "pts": 1
+      },
+      {
+       "text": "Adiabatic compression (temperature rises back to hot)",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "1. Reversible isothermal expansion at T_H, absorbing heat Q_H. 2. Reversible adiabatic expansion, cooling the gas from T_H to T_C. 3. Reversible isothermal compression at T_C, rejecting heat Q_C. 4. Reversible adiabatic compression, warming the gas back to T_H."
+    },
+    {
+     "id": "q8",
+     "num": "8",
+     "type": "free",
+     "prompt": "On the PV diagram, two isotherms are drawn. Label the axes and draw a Carnot cycle.",
+     "points": 5,
+     "topic": "g",
+     "answerSource": "key",
+     "explanation": "Adiabats are steeper than isotherms (PV^γ vs PV constant), so the two adiabats connect the isotherms as steep sides of the loop.",
+     "figures": [
+      {
+       "page": 4,
+       "imgs": [
+        "p4i1"
+       ]
+      }
+     ],
+     "rubric": [
+      {
+       "text": "Axes labeled P (vertical) and V (horizontal)",
+       "pts": 1
+      },
+      {
+       "text": "Isothermal expansion drawn along the upper (hot) isotherm",
+       "pts": 1
+      },
+      {
+       "text": "Adiabatic expansion drawn as a steeper curve from the upper isotherm down to the lower isotherm",
+       "pts": 1
+      },
+      {
+       "text": "Isothermal compression drawn along the lower (cold) isotherm",
+       "pts": 1
+      },
+      {
+       "text": "Adiabatic compression drawn as a steeper curve back up to the starting point, closing the loop (clockwise)",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Label the vertical axis P and the horizontal axis V. Start on the upper (hot) isotherm, move right along it (isothermal expansion), drop along a curve steeper than the isotherms to the lower isotherm (adiabatic expansion), move left along the lower isotherm (isothermal compression), then rise along another steep curve back to the start (adiabatic compression). The loop runs clockwise."
+    },
+    {
+     "id": "q9",
+     "num": "9",
+     "type": "free",
+     "prompt": "Draw the Carnot cycle on an S-T diagram (entropy vs. temperature).",
+     "points": 5,
+     "topic": "g",
+     "answerSource": "key",
+     "explanation": "Isothermal steps are horizontal on a T-S diagram and reversible adiabatic (isentropic) steps are vertical; the enclosed area is the net work.",
+     "rubric": [
+      {
+       "text": "Axes labeled T and S",
+       "pts": 1
+      },
+      {
+       "text": "Two horizontal lines at T_H and T_C (isothermal steps)",
+       "pts": 2
+      },
+      {
+       "text": "Two vertical lines at constant S (adiabatic steps), forming a rectangle",
+       "pts": 2
+      }
+     ],
+     "modelAnswer": "A rectangle with T on the vertical axis and S on the horizontal axis: 1→2 horizontal at T_H going right (isothermal expansion, entropy increases as heat flows in), 2→3 vertical down to T_C (adiabatic expansion, constant S), 3→4 horizontal at T_C going left (isothermal compression), 4→1 vertical up (adiabatic compression)."
+    }
+   ]
+  },
+  {
+   "title": "Piston Cycle",
+   "questions": [
+    {
+     "id": "q10",
+     "num": "10",
+     "type": "free",
+     "prompt": "Draw a PV diagram depicting the four stages of this heat cycle. Label your axes and each step of the cycle.",
+     "points": 8,
+     "topic": "f",
+     "answerSource": "key",
+     "explanation": "The block (2P₀) plus the atmosphere (P₀) set the pressure needed to lift the piston; once the block is removed only P₀ remains.",
+     "context": "A cylinder has an airtight, massless piston of area A with a block of mass M on top, where Mg/A = 2P₀ (outside air pressure P₀). A pin keeps the piston from dropping below a certain level. Initially the gas inside has volume V₀ and pressure P₀. First, the system is heated until the block begins to rise. Second, heating continues until the block has risen, giving the gas a volume 2V₀. Third, the block is removed and the system comes to a new equilibrium. Fourth, the system is cooled until it reaches volume V₀ again, and the block is placed back on the piston.",
+     "figures": [
+      {
+       "page": 5,
+       "imgs": [
+        "p5i1"
+       ]
+      }
+     ],
+     "rubric": [
+      {
+       "text": "Axes labeled P and V",
+       "pts": 1
+      },
+      {
+       "text": "Step 1: vertical line at V₀ from P₀ up to 3P₀ (isochoric heating)",
+       "pts": 2
+      },
+      {
+       "text": "Step 2: horizontal line at 3P₀ from V₀ to 2V₀ (isobaric expansion)",
+       "pts": 2
+      },
+      {
+       "text": "Step 3: curve from (2V₀, 3P₀) down to P₀ (isothermal expansion, ending at 6V₀)",
+       "pts": 2
+      },
+      {
+       "text": "Step 4: horizontal line at P₀ back to V₀ (isobaric cooling), steps labeled",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "P on the vertical axis, V on the horizontal. 1: from (V₀, P₀) straight up to (V₀, 3P₀): the pin holds the piston until the gas pressure equals P₀ + Mg/A = 3P₀. 2: right along P = 3P₀ to (2V₀, 3P₀). 3: removing the block, the gas expands along an isotherm down to (6V₀, P₀). 4: left along P = P₀ back to (V₀, P₀)."
+    },
+    {
+     "id": "q11",
+     "num": "11",
+     "type": "numeric",
+     "prompt": "Find the efficiency of this cycle (as a decimal). Treat the gas as monatomic and step 3 as isothermal, as the key does.",
+     "points": 20,
+     "topic": "g",
+     "answerSource": "corrected",
+     "explanation": "Heat in: step 1 (3/2)V₀(2P₀) = 3P₀V₀; step 2 (5/2)(3P₀)(V₀) = 7.5P₀V₀; step 3 isothermal from 2V₀ to 6V₀: (3P₀)(2V₀)ln 3 = 6 ln 3 P₀V₀. Net work = 3P₀V₀ + 6 ln 3 P₀V₀ − P₀(5V₀) = (6 ln 3 − 2)P₀V₀. η = (6 ln 3 − 2)/(10.5 + 6 ln 3) = 0.269. The key got 0.147 by using ln 2 for step 3, though its own step 4 starts from 6V₀ (an isotherm from 2V₀ at 3P₀ to P₀ ends at 6V₀, a ratio of 3).",
+     "context": "A cylinder has an airtight, massless piston of area A with a block of mass M on top, where Mg/A = 2P₀ (outside air pressure P₀). A pin keeps the piston from dropping below a certain level. Initially the gas inside has volume V₀ and pressure P₀. First, the system is heated until the block begins to rise. Second, heating continues until the block has risen, giving the gas a volume 2V₀. Third, the block is removed and the system comes to a new equilibrium. Fourth, the system is cooled until it reaches volume V₀ again, and the block is placed back on the piston.",
+     "figures": [
+      {
+       "page": 5,
+       "imgs": [
+        "p5i1"
+       ]
+      }
+     ],
+     "value": 0.269,
+     "tol": 0.005
+    }
+   ],
+   "context": "A cylinder has an airtight, massless piston of area A with a block of mass M on top, where Mg/A = 2P₀ (outside air pressure P₀). A pin keeps the piston from dropping below a certain level. Initially the gas inside has volume V₀ and pressure P₀. First, the system is heated until the block begins to rise. Second, heating continues until the block has risen, giving the gas a volume 2V₀. Third, the block is removed and the system comes to a new equilibrium. Fourth, the system is cooled until it reaches volume V₀ again, and the block is placed back on the piston."
+  }
+ ]
+}

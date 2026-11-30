@@ -1,0 +1,681 @@
+{
+ "id": "nfr19",
+ "title": "North Florida Regional 2019",
+ "tournament": "North Florida Regional",
+ "year": 2019,
+ "division": "C",
+ "timeLimit": 50,
+ "officialKey": true,
+ "notes": "Division C written test from the University of Florida (January 19, 2019); answers are from the official key. Two key answers were wrong: 2 (the key said 1856; changed to 1654) and 19 (the key's 41.3% used Celsius; the real Carnot efficiency, 7.7%, isn't among the choices, so it is asked as a number). Free-response answers are graded on the final number only; negative signs mean heat released.",
+ "skipped": [],
+ "sections": [
+  {
+   "title": "Section 1: Multiple Choice",
+   "questions": [
+    {
+     "id": "q1",
+     "num": "1",
+     "type": "mc",
+     "prompt": "Who is considered to be the father of thermodynamics?",
+     "points": 2,
+     "topic": "h",
+     "answerSource": "key",
+     "explanation": "Sadi Carnot's 1824 'Reflections on the Motive Power of Fire' founded the science of heat engines, so he is called the father of thermodynamics.",
+     "choices": [
+      "Sadi Carnot",
+      "James Watt",
+      "J. Willard Gibbs",
+      "Isaac Newton",
+      "James Joule"
+     ],
+     "answer": 0
+    },
+    {
+     "id": "q2",
+     "num": "2",
+     "type": "mc",
+     "prompt": "When was the first thermometer created?",
+     "points": 2,
+     "topic": "h",
+     "answerSource": "corrected",
+     "explanation": "The key's 1856 is far too late. The first sealed liquid-in-glass thermometer was made in 1654 by Ferdinand II de' Medici; Galileo's earlier open thermoscope (1590s, so 1597 is arguable) had no scale, and 1724 is when Fahrenheit published his scale.",
+     "choices": [
+      "1597",
+      "1654",
+      "1724",
+      "1856"
+     ],
+     "answer": 1
+    },
+    {
+     "id": "q3",
+     "num": "3",
+     "type": "mc",
+     "prompt": "Which one of these is no longer supported and has been replaced?",
+     "points": 2,
+     "topic": "h",
+     "answerSource": "key",
+     "explanation": "Caloric theory treated heat as an invisible fluid; Joule's and Rumford's work replaced it with the idea of heat as energy (kinetic theory).",
+     "choices": [
+      "Kinetic Theory",
+      "Principle of Conservation of Mass",
+      "Caloric Theory",
+      "Principle of Conservation of Energy"
+     ],
+     "answer": 2
+    },
+    {
+     "id": "q4",
+     "num": "4",
+     "type": "mc",
+     "prompt": "Use the phase diagram. Which of the following letters corresponds to the triple point of the substance?",
+     "points": 2,
+     "topic": "c",
+     "answerSource": "key",
+     "explanation": "The triple point is where the three phase boundaries meet: point d (0.5 atm, 45°C). Point e is the critical point.",
+     "figures": [
+      {
+       "page": 3,
+       "imgs": [
+        "p3i1"
+       ]
+      }
+     ],
+     "choices": [
+      "C",
+      "D",
+      "B",
+      "E"
+     ],
+     "answer": 1
+    },
+    {
+     "id": "q5",
+     "num": "5",
+     "type": "mc",
+     "prompt": "Use the phase diagram. Which of the following letters corresponds to the gas phase of the substance?",
+     "points": 2,
+     "topic": "c",
+     "answerSource": "key",
+     "explanation": "The gas region is at low pressure and high temperature, below the vaporization and sublimation curves: region B.",
+     "figures": [
+      {
+       "page": 3,
+       "imgs": [
+        "p3i1"
+       ]
+      }
+     ],
+     "choices": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "answer": 1
+    },
+    {
+     "id": "q6",
+     "num": "6",
+     "type": "mc",
+     "prompt": "Use the phase diagram. What is the normal boiling point of the substance?",
+     "points": 2,
+     "topic": "c",
+     "answerSource": "key",
+     "explanation": "The normal boiling point is where the liquid-gas curve crosses 1 atm, at 100°C on the diagram.",
+     "figures": [
+      {
+       "page": 3,
+       "imgs": [
+        "p3i1"
+       ]
+      }
+     ],
+     "choices": [
+      "1 atmosphere",
+      "100°C",
+      "60°C",
+      "0.5 atmosphere"
+     ],
+     "answer": 1
+    },
+    {
+     "id": "q7",
+     "num": "7",
+     "type": "mc",
+     "prompt": "Use the phase diagram. What is the normal melting point of the substance?",
+     "points": 2,
+     "topic": "c",
+     "answerSource": "key",
+     "explanation": "The normal melting point is where the solid-liquid line crosses 1 atm, at 60°C.",
+     "figures": [
+      {
+       "page": 3,
+       "imgs": [
+        "p3i1"
+       ]
+      }
+     ],
+     "choices": [
+      "0.5 atmosphere",
+      "1 atmosphere",
+      "60°C",
+      "100°C"
+     ],
+     "answer": 2
+    },
+    {
+     "id": "q8",
+     "num": "8",
+     "type": "mc",
+     "prompt": "Use the phase diagram. What process occurs when the substance moves from region A to region B?",
+     "points": 2,
+     "topic": "c",
+     "answerSource": "key",
+     "explanation": "Region A is solid and B is gas; going directly from solid to gas is sublimation.",
+     "figures": [
+      {
+       "page": 3,
+       "imgs": [
+        "p3i1"
+       ]
+      }
+     ],
+     "choices": [
+      "Melting/Fusion",
+      "Vaporization",
+      "Deposition",
+      "Sublimation"
+     ],
+     "answer": 3
+    },
+    {
+     "id": "q9",
+     "num": "9",
+     "type": "mc",
+     "prompt": "Use the phase diagram. What process occurs when the substance moves from region B to C?",
+     "points": 2,
+     "topic": "c",
+     "answerSource": "key",
+     "explanation": "B is gas and C is liquid; gas to liquid is condensation.",
+     "figures": [
+      {
+       "page": 3,
+       "imgs": [
+        "p3i1"
+       ]
+      }
+     ],
+     "choices": [
+      "Melting/fusion",
+      "Vaporization",
+      "Condensation",
+      "Freezing"
+     ],
+     "answer": 2
+    },
+    {
+     "id": "q10",
+     "num": "10",
+     "type": "mc",
+     "prompt": "Use the heating curve. Which of the following segments corresponds to the liquid phase?",
+     "points": 2,
+     "topic": "c",
+     "answerSource": "key",
+     "explanation": "AB heats the solid, BC is melting, CD heats the liquid, DE is boiling and EF heats the gas.",
+     "figures": [
+      {
+       "page": 4,
+       "imgs": [
+        "p4i1"
+       ]
+      }
+     ],
+     "choices": [
+      "DE",
+      "BC",
+      "AB",
+      "CD"
+     ],
+     "answer": 3
+    },
+    {
+     "id": "q11",
+     "num": "11",
+     "type": "mc",
+     "prompt": "Use the heating curve. Which of the following segments corresponds to the process of freezing?",
+     "points": 2,
+     "topic": "c",
+     "answerSource": "key",
+     "explanation": "BC is the melting plateau; freezing is the same plateau run in reverse, C to B.",
+     "figures": [
+      {
+       "page": 4,
+       "imgs": [
+        "p4i1"
+       ]
+      }
+     ],
+     "choices": [
+      "B to C",
+      "C to B",
+      "E to D",
+      "D to E"
+     ],
+     "answer": 1
+    },
+    {
+     "id": "q12",
+     "num": "12",
+     "type": "mc",
+     "prompt": "Use the heating curve. Which of the following segments require a latent heat?",
+     "points": 2,
+     "topic": "c",
+     "answerSource": "key",
+     "explanation": "Latent heat is absorbed on the flat plateaus where the phase changes at constant temperature; BC (melting) is the only plateau listed.",
+     "figures": [
+      {
+       "page": 4,
+       "imgs": [
+        "p4i1"
+       ]
+      }
+     ],
+     "choices": [
+      "EF",
+      "AB",
+      "CD",
+      "BC"
+     ],
+     "answer": 3
+    },
+    {
+     "id": "q13",
+     "num": "13",
+     "type": "mc",
+     "prompt": "Which of the following phases are easily compressible?",
+     "points": 2,
+     "topic": "f",
+     "answerSource": "key",
+     "explanation": "Gas particles are far apart with lots of empty space, so gases compress easily; liquids and solids barely compress.",
+     "choices": [
+      "Gases",
+      "Liquids",
+      "Solids",
+      "A and B"
+     ],
+     "answer": 0
+    },
+    {
+     "id": "q14",
+     "num": "14",
+     "type": "mc",
+     "prompt": "How much heat is required to heat a 17 g block of ice from −38°C to 17 g of steam at 113°C? Use ΔH(vap) = 40.8 kJ/mol, ΔH(fus) = 6.0 kJ/mol, C(ice) = 2.108 J/(g·°C) and C(steam) = 1.996 J/(g·°C).",
+     "points": 2,
+     "topic": "c",
+     "answerSource": "key",
+     "explanation": "17 g = 0.944 mol. Ice: 17(2.108)(38) = 1.36 kJ; melt: 0.944(6.0) = 5.66 kJ; water: 17(4.184)(100) = 7.11 kJ; boil: 0.944(40.8) = 38.5 kJ; steam: 17(1.996)(13) = 0.44 kJ. Total ≈ 53.1 kJ.",
+     "choices": [
+      "804.52 kJ",
+      "8.96 kJ",
+      "9.71 kJ",
+      "53.11 kJ"
+     ],
+     "answer": 3
+    },
+    {
+     "id": "q15",
+     "num": "15",
+     "type": "mc",
+     "prompt": "Which of the following kinds of heat transfer occurs when there is direct contact involved?",
+     "points": 2,
+     "topic": "d",
+     "answerSource": "key",
+     "explanation": "Conduction passes energy through direct contact between particles.",
+     "choices": [
+      "Conduction",
+      "Convection",
+      "Radiation",
+      "More than one of the above"
+     ],
+     "answer": 0
+    },
+    {
+     "id": "q16",
+     "num": "16",
+     "type": "mc",
+     "prompt": "Which of the following kinds of heat transfer relies on heat rising?",
+     "points": 2,
+     "topic": "d",
+     "answerSource": "key",
+     "explanation": "Convection depends on warm, less dense fluid rising and cooler fluid sinking.",
+     "choices": [
+      "Radiation",
+      "Conduction",
+      "Convection",
+      "More than one of the above"
+     ],
+     "answer": 2
+    },
+    {
+     "id": "q17",
+     "num": "17",
+     "type": "mc",
+     "prompt": "What is the heat flux for a 6 m × 12 m sheet of glass that is 2 cm thick and is 20°C on one side and 60°C on the other side? Use 0.96 W/(m·K) for the thermal conductivity constant for glass.",
+     "points": 2,
+     "topic": "d",
+     "answerSource": "key",
+     "explanation": "Heat flux (per unit area) from Fourier's law: q = kΔT/L = 0.96 × 40 / 0.02 = 1920 W/m². (The total rate would be 1920 × 72 m² = 138 kW.)",
+     "choices": [
+      "1920 W/m²",
+      "55.296 W",
+      "0.533 W/m³",
+      "0.768 W/m²"
+     ],
+     "answer": 0
+    },
+    {
+     "id": "q18",
+     "num": "18",
+     "type": "mc",
+     "prompt": "Which one of these is not one of the steps of the Carnot Cycle?",
+     "points": 2,
+     "topic": "g",
+     "answerSource": "key",
+     "explanation": "The Carnot cycle has two isothermal and two adiabatic steps; there is no constant-volume step (and a constant-volume 'expansion' is a contradiction).",
+     "choices": [
+      "Adiabatic compression",
+      "Isothermal expansion",
+      "Isovolumetric expansion",
+      "None of the above"
+     ],
+     "answer": 2
+    },
+    {
+     "id": "q19",
+     "num": "19",
+     "type": "numeric",
+     "prompt": "What is the efficiency of a Carnot cycle that has temperatures of 37°C and 63°C? (Answer in %.)\nChoices on the test: A. 70.3%  B. 26.0%  C. 58.7%  D. 41.3% (none of these is correct)",
+     "points": 2,
+     "topic": "g",
+     "answerSource": "corrected",
+     "explanation": "Carnot efficiency needs kelvin: 1 − 310.15/336.15 = 0.0773 = 7.7%. The key's 41.3% comes from wrongly using Celsius (1 − 37/63), so none of the printed choices is right.",
+     "value": 7.73,
+     "tol": 0.2,
+     "unit": "%"
+    },
+    {
+     "id": "q20",
+     "num": "20",
+     "type": "mc",
+     "prompt": "Which one of the following is described by a constant volume?",
+     "points": 2,
+     "topic": "f",
+     "answerSource": "key",
+     "explanation": "Isovolumetric and isochoric both mean constant volume (isobaric is constant pressure).",
+     "choices": [
+      "Isovolumetric",
+      "Isobaric",
+      "Isochoric",
+      "More than one of the above"
+     ],
+     "answer": 3
+    },
+    {
+     "id": "q21",
+     "num": "21",
+     "type": "mc",
+     "prompt": "Which of the following statements is not part of the laws of thermodynamics?",
+     "points": 2,
+     "topic": "e",
+     "answerSource": "key",
+     "explanation": "A is the zeroth law, B the third, D the second. Conservation of mass is a chemistry principle, not a law of thermodynamics.",
+     "choices": [
+      "Two systems in thermal equilibrium with a third are in equilibrium with each other.",
+      "The entropy of a system approaches a constant as temperature approaches absolute zero.",
+      "Mass can neither be created nor destroyed.",
+      "The entropy of an isolated system always increases."
+     ],
+     "answer": 2
+    },
+    {
+     "id": "q22",
+     "num": "22",
+     "type": "mc",
+     "prompt": "Which of the following reactions would be predicted to be spontaneous at relatively high temperatures but nonspontaneous at relatively low temperatures?",
+     "points": 2,
+     "topic": "e",
+     "answerSource": "key",
+     "explanation": "ΔG = ΔH − TΔS. With ΔH > 0 and ΔS > 0, ΔG is positive at low T and becomes negative once TΔS > ΔH.",
+     "choices": [
+      "An endothermic reaction with ΔS°reaction < 0",
+      "An exothermic reaction with ΔS°reaction > 0",
+      "An endothermic reaction with ΔS°reaction > 0",
+      "An exothermic reaction with ΔS°reaction < 0"
+     ],
+     "answer": 2
+    },
+    {
+     "id": "q23",
+     "num": "23",
+     "type": "mc",
+     "prompt": "If someone left the valve to a hydrogen gas tank open in a lab so that the partial pressures of H₂ and N₂ (in the air) in the lab both reached 0.50 atm, would the following reaction forming highly toxic liquid hydrazine (N₂H₄) become a concern (is the following reaction spontaneous at 25°C given these partial pressures)?\n2H₂(g) + N₂(g) → N₂H₄(l), ΔG°reaction = 149 kJ/mol",
+     "points": 2,
+     "topic": "e",
+     "answerSource": "key",
+     "explanation": "Qp = 1/(0.50² × 0.50) = 8. Kp = e^(−149000/(8.314 × 298)) ≈ 10⁻²⁶, so Qp > Kp and ΔG = ΔG° + RT ln Q ≈ +154 kJ/mol > 0: not spontaneous.",
+     "choices": [
+      "Yes concern because Qp > Kp and ΔG < 0",
+      "No concern because Qp > Kp and ΔG > 0",
+      "Yes concern because Qp < Kp and ΔG < 0",
+      "No concern because Qp < Kp and ΔG > 0"
+     ],
+     "answer": 1
+    },
+    {
+     "id": "q24",
+     "num": "24",
+     "type": "mc",
+     "prompt": "Which of the following statements is false?",
+     "points": 2,
+     "topic": "e",
+     "answerSource": "key",
+     "explanation": "ΔG° = −RT ln K, so ΔG° > 0 means K < 1 and the reaction is reactant-favored. Statement A is false.",
+     "choices": [
+      "If ΔG° > 0 for a reaction at some temperature, that reaction is product-favored and Keq > 1 at that temperature",
+      "If ΔG > 0, ΔG represents the minimum work that must be done to the system for it to produce product(s)",
+      "If ΔG° = 0, then ΔG can be either = 0, > 0, or < 0",
+      "ΔG is based upon the difference between Keq and Q of a reaction system at some temperature T"
+     ],
+     "answer": 0
+    },
+    {
+     "id": "q25",
+     "num": "25",
+     "type": "mc",
+     "prompt": "Consider the following system, which has been shown to be spontaneous at 298 K, and select the true statement below: N₂ + 3H₂ → 2NH₃",
+     "points": 2,
+     "topic": "e",
+     "answerSource": "key",
+     "explanation": "4 mol of gas become 2, so ΔSsys < 0. Since the reaction is spontaneous, ΔSuniv > 0, so the heat released must raise ΔSsurr by more than the system loses.",
+     "choices": [
+      "ΔSsys < 0, so ΔSsurr > 0 to a greater extent and ΔSuniv > 0.",
+      "ΔSsys > 0, so ΔSsurr > 0 and ΔSuniv > 0.",
+      "ΔSsys > 0, so ΔSsurr < 0 to a lesser extent and ΔSuniv > 0.",
+      "ΔSsys < 0, so ΔSsurr > 0 to a lesser extent and ΔSuniv < 0."
+     ],
+     "answer": 0
+    },
+    {
+     "id": "q26",
+     "num": "26",
+     "type": "mc",
+     "prompt": "A spontaneous process must lead to:",
+     "points": 2,
+     "topic": "e",
+     "answerSource": "key",
+     "explanation": "Second law: every spontaneous process increases the total entropy of the universe; the system or surroundings alone may go either way.",
+     "choices": [
+      "A net decrease in the entropy of the universe",
+      "A net increase in the entropy of the universe",
+      "A decrease in the entropy of the surroundings",
+      "An increase in the entropy of the system"
+     ],
+     "answer": 1
+    },
+    {
+     "id": "q27",
+     "num": "27",
+     "type": "mc",
+     "prompt": "If a reaction is non-spontaneous and ΔS°sys > 0 at 25°C, select the true statement about the reaction.",
+     "points": 2,
+     "topic": "e",
+     "answerSource": "key",
+     "explanation": "Non-spontaneous means ΔSuniv < 0. With ΔSsys > 0, ΔSsurr must be negative (and larger in size).",
+     "choices": [
+      "ΔSsurr < 0",
+      "ΔSuniv > 0",
+      "(ΔSsys + ΔSsurr) > 0",
+      "None of the above"
+     ],
+     "answer": 0
+    },
+    {
+     "id": "q28",
+     "num": "28",
+     "type": "mc",
+     "prompt": "Which of the following is equal to 1 kilocalorie?",
+     "points": 2,
+     "topic": "b",
+     "answerSource": "key",
+     "explanation": "1 cal = 4.184 J, so 1 kcal = 4184 J (= 1 food Calorie).",
+     "choices": [
+      "4,184 kJ",
+      "4.184 J",
+      "4,184 J",
+      "1000 Calories"
+     ],
+     "answer": 2
+    },
+    {
+     "id": "q29",
+     "num": "29",
+     "type": "mc",
+     "prompt": "300°C is equal to which of the following?",
+     "points": 2,
+     "topic": "a",
+     "answerSource": "key",
+     "explanation": "300°C = 573.15 K, and °R = K × 9/5 = 1031.67°R. (It is 165°Rø and 572°F.)",
+     "choices": [
+      "557.14 Rømer",
+      "26.85 Kelvin",
+      "148.89 Fahrenheit",
+      "1031.67 Rankine"
+     ],
+     "answer": 3
+    },
+    {
+     "id": "q30",
+     "num": "30",
+     "type": "mc",
+     "prompt": "What is the radiant exitance of a real surface with a temperature of 1367 K and an emissivity of 0.88?",
+     "points": 2,
+     "topic": "d",
+     "answerSource": "key",
+     "explanation": "Stefan-Boltzmann: M = εσT⁴ = 0.88 × 5.67 × 10⁻⁸ × 1367⁴ = 1.74 × 10⁵ W/m². (1.98 × 10⁵ is a perfect blackbody.)",
+     "choices": [
+      "1.74 × 10⁵ W/m²",
+      "1.98 × 10⁵ W/m²",
+      "6.82 × 10⁻⁵ W/m²",
+      "7.75 × 10⁻⁵ W/m²"
+     ],
+     "answer": 0
+    }
+   ]
+  },
+  {
+   "title": "Section 2: Free Response",
+   "context": "Show all equations and calculations (7 points each).",
+   "questions": [
+    {
+     "id": "q31",
+     "num": "31",
+     "type": "numeric",
+     "prompt": "102.5 g of water at 65.6°C is mixed with 102.5 g of water, already in the coffee cup calorimeter, at 18.5°C. The final temperature of the water is 35.0°C. Calculate the heat capacity of the calorimeter in J/K.",
+     "points": 7,
+     "topic": "b",
+     "answerSource": "key",
+     "explanation": "Hot water loses 102.5(4.184)(30.6) = 13,123 J; cold water gains 102.5(4.184)(16.5) = 7076 J. The calorimeter gets the rest: 6047 J ÷ 16.5 K = 366.5 J/K.",
+     "value": 366.5,
+     "tol": 4,
+     "unit": "J/K"
+    },
+    {
+     "id": "q32",
+     "num": "32",
+     "type": "numeric",
+     "prompt": "139 g of an unknown sample was heated to 96.4°C and placed into a calorimeter containing 70.9 g of water at 20.0°C. The heat capacity of the calorimeter was 12.6 J/K. The final temperature in the calorimeter was 23.7°C. What is the specific heat (in J/(g·°C)) of the sample?",
+     "points": 7,
+     "topic": "b",
+     "answerSource": "key",
+     "explanation": "Heat gained = water 70.9(4.184)(3.7) = 1097.6 J + calorimeter 12.6(3.7) = 46.6 J = 1144.2 J. Sample: 139 × c × 72.7 = 1144.2, so c = 0.1132 J/(g·°C).",
+     "value": 0.1132,
+     "tol": 0.002,
+     "unit": "J/(g·°C)"
+    },
+    {
+     "id": "q33",
+     "num": "33",
+     "type": "numeric",
+     "prompt": "When 34.2 mL of 0.500 M HCl at 25.0°C is added to 62.4 mL of 0.500 M NaOH at 25.0°C in a coffee-cup calorimeter, the temperature of the mixture rises to 28.2°C. What is the heat of reaction per mole of NaCl (in kJ/mol)? Assume the mixture has a specific heat capacity of 4.18 J/(g·K) and that the densities of the reactant solutions are both 1.07 g/mL. (Include the sign.)",
+     "points": 7,
+     "topic": "b",
+     "answerSource": "key",
+     "explanation": "Mass = 96.6 mL × 1.07 = 103.4 g; q(soln) = 103.4 × 4.18 × 3.2 ≈ 1383 J. HCl is limiting: 0.0342 L × 0.500 M = 0.0171 mol NaCl. ΔH = −1383 J / 0.0171 mol ≈ −80.9 kJ/mol (negative: exothermic).",
+     "value": -80.93,
+     "tol": 0.6,
+     "unit": "kJ/mol"
+    },
+    {
+     "id": "q34",
+     "num": "34",
+     "type": "numeric",
+     "prompt": "When 15.1 g KOH is dissolved in 100.4 g of water in a coffee-cup calorimeter, the temperature rises from 19°C to 31.64°C. What is the enthalpy change per gram (in J/g) of KOH dissolved in the water? (Include the sign.)",
+     "points": 7,
+     "topic": "b",
+     "answerSource": "key",
+     "explanation": "q(soln) = (100.4 + 15.1) × 4.184 × 12.64 = 6108 J absorbed by the solution, so ΔH = −6108 J / 15.1 g = −404.5 J/g (exothermic).",
+     "value": -404.5,
+     "tol": 4,
+     "unit": "J/g"
+    },
+    {
+     "id": "q35",
+     "num": "35",
+     "type": "numeric",
+     "prompt": "In a bomb calorimeter compartment surrounded by 1.357 kg of water, the combustion of 1.351 g of benzene C₆H₆(l) raised the temperature of the water from 23.640°C to 32.692°C. The heat capacity of the calorimeter is 0.885 kJ/°C. What is ΔE for the reaction in kJ/mol of C₆H₆(l)? (Include the sign.)",
+     "points": 7,
+     "topic": "b",
+     "answerSource": "key",
+     "explanation": "Water: 1357 × 4.184 × 9.052 = 51.39 kJ; calorimeter: 0.885 × 9.052 = 8.01 kJ; total 59.41 kJ. 1.351 g ÷ 78.11 g/mol = 0.01730 mol, so ΔE = −59.41/0.01730 ≈ −3434 kJ/mol (key: −3433.8).",
+     "value": -3434,
+     "tol": 15,
+     "unit": "kJ/mol"
+    },
+    {
+     "id": "q36",
+     "num": "36",
+     "type": "numeric",
+     "prompt": "The standard molar entropy of vaporization (ΔS°vap) for benzene is 88 J/(mol·K) at 25°C. Consider this information, along with the following standard molar enthalpies of formation (ΔH°f) for benzene at 25°C, and estimate the normal boiling point of benzene in kelvin. (ΔH°f [C₆H₆(l)] = 49 kJ/mol; ΔH°f [C₆H₆(g)] = 80 kJ/mol.)",
+     "points": 7,
+     "topic": "c",
+     "answerSource": "key",
+     "explanation": "ΔH°vap = 80 − 49 = 31 kJ/mol. At the boiling point ΔG = 0, so T = ΔH/ΔS = 31,000/88 = 352.3 K (79.3°C).",
+     "value": 352.3,
+     "tol": 1.5,
+     "unit": "K"
+    }
+   ]
+  }
+ ]
+}

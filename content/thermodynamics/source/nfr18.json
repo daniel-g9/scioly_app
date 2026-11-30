@@ -1,0 +1,507 @@
+{
+ "id": "nfr18",
+ "title": "North Florida Regional 2018",
+ "tournament": "North Florida Regional",
+ "year": 2018,
+ "division": "C",
+ "timeLimit": 50,
+ "officialKey": true,
+ "notes": "Combined Division B/C test from the University of Florida (January 2018); answers are from the Division C answer key (the second 'key' file is an unmarked copy of the test). No point values are given, so each question is worth 1 point. One key answer was corrected: 23 (220 Calories is 9.2 × 10⁵ J, so 'None of the above'). In 14-16 the test swaps the internal energies of points 1 and 3; the key's answers use the corrected values.",
+ "skipped": [],
+ "sections": [
+  {
+   "title": "Written Test",
+   "questions": [
+    {
+     "id": "q1",
+     "num": "1",
+     "type": "mc",
+     "prompt": "True/False: Boyle's Law relates the volume to the temperature of an ideal gas under isobaric conditions.",
+     "points": 1,
+     "topic": "f",
+     "answerSource": "key",
+     "explanation": "False. Boyle's law relates pressure and volume at constant temperature (isothermal). Volume vs. temperature at constant pressure is Charles's law.",
+     "choices": [
+      "True",
+      "False"
+     ],
+     "answer": 1
+    },
+    {
+     "id": "q2",
+     "num": "2",
+     "type": "mc",
+     "prompt": "True/False: Newton's law of cooling applies to cooling by conduction, convection, and radiation.",
+     "points": 1,
+     "topic": "d",
+     "answerSource": "key",
+     "explanation": "False (per the key). Newton's law of cooling (rate ∝ temperature difference) describes convective cooling; radiation goes as T⁴ (Stefan-Boltzmann) and only fits Newton's law approximately for small differences.",
+     "choices": [
+      "True",
+      "False"
+     ],
+     "answer": 1
+    },
+    {
+     "id": "q3",
+     "num": "3",
+     "type": "mc",
+     "prompt": "True/False: The first law of thermodynamics states that the sum of the entropy of interacting thermodynamic systems always increases.",
+     "points": 1,
+     "topic": "e",
+     "answerSource": "key",
+     "explanation": "False. That is the second law. The first law is conservation of energy (ΔU = Q + W).",
+     "choices": [
+      "True",
+      "False"
+     ],
+     "answer": 1
+    },
+    {
+     "id": "q4",
+     "num": "4",
+     "type": "mc",
+     "prompt": "True/False: James Joule first stated the first and second laws of thermodynamics.",
+     "points": 1,
+     "topic": "h",
+     "answerSource": "key",
+     "explanation": "False. Rudolf Clausius (with Kelvin) first stated the laws; Joule's experiments on the mechanical equivalent of heat supported the first law.",
+     "choices": [
+      "True",
+      "False"
+     ],
+     "answer": 1
+    },
+    {
+     "id": "q5",
+     "num": "5",
+     "type": "mc",
+     "prompt": "True/False: The ideal gas law requires temperature to be in the SI unit of degrees Celsius.",
+     "points": 1,
+     "topic": "f",
+     "answerSource": "key",
+     "explanation": "False. PV = nRT needs absolute temperature, and the SI unit is the kelvin.",
+     "choices": [
+      "True",
+      "False"
+     ],
+     "answer": 1
+    },
+    {
+     "id": "q6",
+     "num": "6",
+     "type": "mc",
+     "prompt": "True/False: The Gay-Lussac Law relates the pressure to the temperature of an ideal gas under isovolumetric conditions.",
+     "points": 1,
+     "topic": "f",
+     "answerSource": "key",
+     "explanation": "True. Gay-Lussac's law: at constant volume, P/T is constant.",
+     "choices": [
+      "True",
+      "False"
+     ],
+     "answer": 0
+    },
+    {
+     "id": "q7",
+     "num": "7",
+     "type": "numeric",
+     "prompt": "At what temperature are Fahrenheit and Celsius the same?",
+     "points": 1,
+     "topic": "a",
+     "answerSource": "key",
+     "explanation": "Set F = C in F = 9/5 C + 32: C − 9/5 C = 32, so C = −40. −40°C = −40°F.",
+     "value": -40,
+     "tol": 0.5,
+     "unit": "°"
+    },
+    {
+     "id": "q8",
+     "num": "8",
+     "type": "numeric",
+     "prompt": "350 K is equal to how many degrees Fahrenheit?",
+     "points": 1,
+     "topic": "a",
+     "answerSource": "key",
+     "explanation": "350 − 273.15 = 76.85°C; × 9/5 + 32 = 170.33°F.",
+     "value": 170.33,
+     "tol": 0.2,
+     "unit": "°F"
+    },
+    {
+     "id": "q9",
+     "num": "9",
+     "type": "numeric",
+     "prompt": "Convert 350°C to degrees Rankine.",
+     "points": 1,
+     "topic": "a",
+     "answerSource": "key",
+     "explanation": "350°C = 623.15 K; °R = K × 9/5 = 1121.67°R.",
+     "value": 1121.67,
+     "tol": 0.3,
+     "unit": "°R"
+    },
+    {
+     "id": "q10",
+     "num": "10",
+     "type": "numeric",
+     "prompt": "Convert 212°F to kelvin.",
+     "points": 1,
+     "topic": "a",
+     "answerSource": "key",
+     "explanation": "212°F is the boiling point of water, 100°C = 373.15 K. (Kelvin is written K, not °K.)",
+     "value": 373.15,
+     "tol": 0.2,
+     "unit": "K"
+    },
+    {
+     "id": "q11",
+     "num": "11",
+     "type": "mc",
+     "prompt": "If a steel rectangular plate with a circular hole cut in the center of it is heated from −20°C to 150°C, how does the diameter of the hole change?",
+     "points": 1,
+     "topic": "a",
+     "answerSource": "key",
+     "explanation": "Thermal expansion scales every length in the plate, including the hole, as if it were a photo enlargement, so the hole gets bigger.",
+     "figures": [
+      {
+       "page": 2,
+       "box": [
+        0.28,
+        0.525,
+        0.415,
+        0.645
+       ]
+      }
+     ],
+     "choices": [
+      "The diameter of the hole increases",
+      "The diameter of the hole decreases",
+      "The diameter does not change",
+      "None of the above",
+      "All of the above"
+     ],
+     "answer": 0
+    },
+    {
+     "id": "q12",
+     "num": "12",
+     "type": "mc",
+     "prompt": "If a 500 kilocalorie (Calorie) muffin is eaten, how high could a 70 kg man climb stairs with perfect efficiency only burning the energy from the muffin? (Use g = 9.81 m/s².)",
+     "points": 1,
+     "topic": "b",
+     "answerSource": "key",
+     "explanation": "500 kcal × 4184 J/kcal = 2.09 × 10⁶ J. h = E/(mg) = 2.09 × 10⁶ / (70 × 9.81) ≈ 3045 m.",
+     "choices": [
+      "1052 m",
+      "3045 m",
+      "4026 m",
+      "4532 m"
+     ],
+     "answer": 1
+    },
+    {
+     "id": "q13",
+     "num": "13",
+     "type": "numeric",
+     "prompt": "Calculate the specific heat capacity of titanium if a 43.56 g sample absorbs 0.476 kJ as its temperature changes from 20.13°C to 41.06°C. (Express answer in J/g·°C.)",
+     "points": 1,
+     "topic": "b",
+     "answerSource": "key",
+     "explanation": "c = Q/(mΔT) = 476 J / (43.56 g × 20.93°C) = 0.522 J/g·°C.",
+     "value": 0.522,
+     "tol": 0.005,
+     "unit": "J/g·°C"
+    },
+    {
+     "id": "q14",
+     "num": "14",
+     "type": "numeric",
+     "prompt": "What is the heat input into the cycle? (kJ/kg)",
+     "points": 1,
+     "topic": "g",
+     "answerSource": "key",
+     "explanation": "Heat enters in 1→2 (constant volume, Q = Δu) and 2→3 (isotherm, Q = W = P₂v₂ ln(v₃/v₂) = 500 × ln 5 = 804.7). The test's u values are swapped (u is about 249 kJ/kg at the cold point 1 and 1432 kJ/kg at the hot points 2 and 3), so Q₁₂ = 1432 − 249.2 = 1182.8 and Q_in ≈ 1988 kJ/kg, as the key gives.",
+     "context": "The cycle in the figure is performed on 1 kg of air, assumed to be an ideal gas. The line connecting points 2 and 3 is an isotherm (Pv = constant). The y axis is pressure, with point 2 at 5 bar and points 1 and 3 at 1 bar. The x axis is specific volume, with points 1 and 2 at 1 m³/kg and point 3 at 5 m³/kg. The specific internal energy of air at point 1 is 1432 kJ/kg. The specific internal energy of air at point 3 is 249.2 kJ/kg.",
+     "figures": [
+      {
+       "page": 3,
+       "box": [
+        0.11,
+        0.37,
+        0.49,
+        0.585
+       ]
+      }
+     ],
+     "value": 1988,
+     "tol": 20,
+     "unit": "kJ/kg"
+    },
+    {
+     "id": "q15",
+     "num": "15",
+     "type": "numeric",
+     "prompt": "What is the work output of the cycle? (kJ/kg)",
+     "points": 1,
+     "topic": "g",
+     "answerSource": "key",
+     "explanation": "W₁₂ = 0 (constant volume). W₂₃ = 500 kPa × 1 m³/kg × ln 5 = 804.7 kJ/kg. W₃₁ = 100 kPa × (1 − 5) = −400 kJ/kg. Net = 404.7 kJ/kg.",
+     "context": "The cycle in the figure is performed on 1 kg of air, assumed to be an ideal gas. The line connecting points 2 and 3 is an isotherm (Pv = constant). The y axis is pressure, with point 2 at 5 bar and points 1 and 3 at 1 bar. The x axis is specific volume, with points 1 and 2 at 1 m³/kg and point 3 at 5 m³/kg. The specific internal energy of air at point 1 is 1432 kJ/kg. The specific internal energy of air at point 3 is 249.2 kJ/kg.",
+     "figures": [
+      {
+       "page": 3,
+       "box": [
+        0.11,
+        0.37,
+        0.49,
+        0.585
+       ]
+      }
+     ],
+     "value": 404.7,
+     "tol": 4,
+     "unit": "kJ/kg"
+    },
+    {
+     "id": "q16",
+     "num": "16",
+     "type": "numeric",
+     "prompt": "What is the thermal efficiency of the cycle? (as a decimal)",
+     "points": 1,
+     "topic": "g",
+     "answerSource": "key",
+     "explanation": "η = W_net/Q_in = 404.7/1988 = 0.204 (20.4%).",
+     "context": "The cycle in the figure is performed on 1 kg of air, assumed to be an ideal gas. The line connecting points 2 and 3 is an isotherm (Pv = constant). The y axis is pressure, with point 2 at 5 bar and points 1 and 3 at 1 bar. The x axis is specific volume, with points 1 and 2 at 1 m³/kg and point 3 at 5 m³/kg. The specific internal energy of air at point 1 is 1432 kJ/kg. The specific internal energy of air at point 3 is 249.2 kJ/kg.",
+     "figures": [
+      {
+       "page": 3,
+       "box": [
+        0.11,
+        0.37,
+        0.49,
+        0.585
+       ]
+      }
+     ],
+     "value": 0.204,
+     "tol": 0.004
+    },
+    {
+     "id": "q17",
+     "num": "17",
+     "type": "numeric",
+     "prompt": "Final temperature of the gas (K).",
+     "points": 1,
+     "topic": "f",
+     "answerSource": "key",
+     "explanation": "The tank is rigid and insulated, so Q = 0 and W = 0, and ΔU = 0. For an ideal gas U depends only on T, so T stays 350 K (free expansion).",
+     "context": "A rigid, well-insulated tank consists of two compartments, each having the same volume, separated by a valve. Initially one of the compartments is evacuated and the other is filled with air at 350 K and 2 bar. The valve is then opened and the gas eventually comes to equilibrium filling the entire tank. Take the ambient temperature and pressure as 300 K and 1 bar, and use the ideal gas model for air.",
+     "value": 350,
+     "tol": 1,
+     "unit": "K"
+    },
+    {
+     "id": "q18",
+     "num": "18",
+     "type": "numeric",
+     "prompt": "Final pressure of the gas (bar).",
+     "points": 1,
+     "topic": "f",
+     "answerSource": "key",
+     "explanation": "Same moles and temperature in twice the volume: P = 2 bar × 1/2 = 1 bar.",
+     "context": "A rigid, well-insulated tank consists of two compartments, each having the same volume, separated by a valve. Initially one of the compartments is evacuated and the other is filled with air at 350 K and 2 bar. The valve is then opened and the gas eventually comes to equilibrium filling the entire tank. Take the ambient temperature and pressure as 300 K and 1 bar, and use the ideal gas model for air.",
+     "value": 1,
+     "tol": 0.02,
+     "unit": "bar"
+    },
+    {
+     "id": "q19",
+     "num": "19",
+     "type": "mc",
+     "prompt": "What is the change in temperature in Fahrenheit if 75 calories are applied to 10 grams of water? (Assume no boiling or freezing.)",
+     "points": 1,
+     "topic": "b",
+     "answerSource": "key",
+     "explanation": "ΔT = Q/(mc) = 75 cal / (10 g × 1 cal/g·°C) = 7.5°C. A Celsius degree is 1.8 Fahrenheit degrees, so ΔT = 13.5°F.",
+     "choices": [
+      "13.5°F",
+      "7.5°F",
+      "45.5°F",
+      "None of the above"
+     ],
+     "answer": 0
+    },
+    {
+     "id": "q20",
+     "num": "20",
+     "type": "mc",
+     "prompt": "Disorder in the universe increases because",
+     "points": 1,
+     "topic": "e",
+     "answerSource": "key",
+     "explanation": "The key's answer: real processes always dump some waste heat to the surroundings, raising their entropy. Entropy decreases are offset by increases in the connected surroundings, not 'unrelated' distant places.",
+     "choices": [
+      "Local entropy decreases are balanced by distant unrelated entropy increases that are greater",
+      "Work in a system always produces waste heat, which leaves a system",
+      "Work acting on a thermodynamic system directly increases the entropy of the system",
+      "All of the above"
+     ],
+     "answer": 1
+    },
+    {
+     "id": "q21",
+     "num": "21",
+     "type": "mc",
+     "prompt": "A fluid flowing through an ideal nozzle experiences a",
+     "points": 1,
+     "topic": "f",
+     "answerSource": "key",
+     "explanation": "A nozzle converts pressure (enthalpy) into kinetic energy: pressure drops and velocity rises.",
+     "choices": [
+      "Pressure increase and velocity increase",
+      "Pressure decrease and velocity increase",
+      "Pressure increase and velocity decrease",
+      "Pressure decrease and velocity decrease"
+     ],
+     "answer": 1
+    },
+    {
+     "id": "q22",
+     "num": "22",
+     "type": "mc",
+     "prompt": "A diffuser is the opposite of a",
+     "points": 1,
+     "topic": "f",
+     "answerSource": "key",
+     "explanation": "A diffuser slows a fluid down and raises its pressure, the reverse of a nozzle.",
+     "choices": [
+      "Turbine",
+      "Pump",
+      "Nozzle",
+      "Piston"
+     ],
+     "answer": 2
+    },
+    {
+     "id": "q23",
+     "num": "23",
+     "type": "mc",
+     "prompt": "How many joules are in 220 Calories?",
+     "points": 1,
+     "topic": "b",
+     "answerSource": "corrected",
+     "explanation": "220 Calories (capital C = kilocalories) × 4184 J/kcal = 9.2 × 10⁵ J, which isn't listed. The key's 9.2 × 10⁶ J is ten times too big. (Choice A, 920 J, would be 220 small calories.)",
+     "choices": [
+      "920",
+      "9.2 × 10⁹",
+      "9.2 × 10³",
+      "9.2 × 10⁶",
+      "None of the above"
+     ],
+     "answer": 4
+    },
+    {
+     "id": "q24",
+     "num": "24",
+     "type": "numeric",
+     "prompt": "What is the work from 1 to 2? (kJ)",
+     "points": 1,
+     "topic": "f",
+     "answerSource": "key",
+     "explanation": "Linear p-V path: W = average pressure × ΔV = (100 + 200)/2 kPa × (2 − 1) m³ = 150 kJ.",
+     "context": "A system with 2 kg of air undergoes the cycle shown, in order:\n(a) 1 to 2: linear variation of pressure with volume\n(b) 2 to 3: pV = constant process\n(c) 3 to 1: constant pressure process\nwhere p₁ = p₃ = 1 bar; p₂ = 2 bar; V₁ = 1 m³; V₂ = 2 m³.",
+     "figures": [
+      {
+       "page": 5,
+       "box": [
+        0.68,
+        0.505,
+        0.89,
+        0.66
+       ]
+      }
+     ],
+     "value": 150,
+     "tol": 2,
+     "unit": "kJ"
+    },
+    {
+     "id": "q25",
+     "num": "25",
+     "type": "numeric",
+     "prompt": "What is the work from 2 to 3? (kJ)",
+     "points": 1,
+     "topic": "f",
+     "answerSource": "key",
+     "explanation": "pV = constant: V₃ = p₂V₂/p₃ = 4 m³, so W = p₂V₂ ln(V₃/V₂) = 200 kPa × 2 m³ × ln 2 = 277.3 kJ.",
+     "context": "A system with 2 kg of air undergoes the cycle shown, in order:\n(a) 1 to 2: linear variation of pressure with volume\n(b) 2 to 3: pV = constant process\n(c) 3 to 1: constant pressure process\nwhere p₁ = p₃ = 1 bar; p₂ = 2 bar; V₁ = 1 m³; V₂ = 2 m³.",
+     "figures": [
+      {
+       "page": 5,
+       "box": [
+        0.68,
+        0.505,
+        0.89,
+        0.66
+       ]
+      }
+     ],
+     "value": 277.3,
+     "tol": 3,
+     "unit": "kJ"
+    },
+    {
+     "id": "q26",
+     "num": "26",
+     "type": "numeric",
+     "prompt": "What is the work from 3 to 1? (kJ) (Include the sign.)",
+     "points": 1,
+     "topic": "f",
+     "answerSource": "key",
+     "explanation": "Constant pressure compression: W = p(V₁ − V₃) = 100 kPa × (1 − 4) m³ = −300 kJ (work done on the gas).",
+     "context": "A system with 2 kg of air undergoes the cycle shown, in order:\n(a) 1 to 2: linear variation of pressure with volume\n(b) 2 to 3: pV = constant process\n(c) 3 to 1: constant pressure process\nwhere p₁ = p₃ = 1 bar; p₂ = 2 bar; V₁ = 1 m³; V₂ = 2 m³.",
+     "figures": [
+      {
+       "page": 5,
+       "box": [
+        0.68,
+        0.505,
+        0.89,
+        0.66
+       ]
+      }
+     ],
+     "value": -300,
+     "tol": 3,
+     "unit": "kJ"
+    },
+    {
+     "id": "q27",
+     "num": "27",
+     "type": "numeric",
+     "prompt": "What is the work per cycle in kJ?",
+     "points": 1,
+     "topic": "f",
+     "answerSource": "key",
+     "explanation": "W_net = 150 + 277.3 − 300 = 127.3 kJ.",
+     "context": "A system with 2 kg of air undergoes the cycle shown, in order:\n(a) 1 to 2: linear variation of pressure with volume\n(b) 2 to 3: pV = constant process\n(c) 3 to 1: constant pressure process\nwhere p₁ = p₃ = 1 bar; p₂ = 2 bar; V₁ = 1 m³; V₂ = 2 m³.",
+     "figures": [
+      {
+       "page": 5,
+       "box": [
+        0.68,
+        0.505,
+        0.89,
+        0.66
+       ]
+      }
+     ],
+     "value": 127.3,
+     "tol": 2,
+     "unit": "kJ"
+    }
+   ]
+  }
+ ]
+}

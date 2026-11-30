@@ -1,0 +1,549 @@
+{
+ "id": "utinv18",
+ "title": "UT Austin Invitational 2018",
+ "tournament": "UT Austin Invitational",
+ "year": 2018,
+ "division": "C",
+ "timeLimit": 50,
+ "officialKey": true,
+ "notes": "Combined Division B/C test (60 points, 2 points per question); answers are from the official key. Two answers were corrected: 13 (specific heat capacity is the per-mass quantity) and 18 (the final temperature can't be found without the final pressure). Device testing isn't included.",
+ "skipped": [],
+ "sections": [
+  {
+   "title": "Part I: Short Answer",
+   "context": "Givens: c(ice) = 2.09 J/g·K; c(water) = 4.184 J/g·K; c(steam) = 2.03 J/g·K; ΔHfus(H₂O) = 334 J/g; ΔHvap(H₂O) = 2260 J/g; 760 Torr = 1 atm; R = 8.314 J/mol·K = 0.08206 L·atm/mol·K = 62.36 L·torr/mol·K",
+   "questions": [
+    {
+     "id": "q1",
+     "num": "1",
+     "type": "numeric",
+     "prompt": "Convert 50°C to kelvin.",
+     "points": 2,
+     "topic": "a",
+     "answerSource": "key",
+     "explanation": "K = °C + 273.15 = 50 + 273.15 = 323.15 K.",
+     "value": 323.15,
+     "tol": 0.2,
+     "unit": "K"
+    },
+    {
+     "id": "q2",
+     "num": "2",
+     "type": "numeric",
+     "prompt": "Convert 100°F to degrees Celsius.",
+     "points": 2,
+     "topic": "a",
+     "answerSource": "key",
+     "explanation": "°C = (°F − 32) × 5/9 = 68 × 5/9 = 37.8°C.",
+     "value": 37.8,
+     "tol": 0.1,
+     "unit": "°C"
+    },
+    {
+     "id": "q3",
+     "num": "3",
+     "type": "numeric",
+     "prompt": "Convert 90°R (degrees Rankine) to kelvin.",
+     "points": 2,
+     "topic": "a",
+     "answerSource": "key",
+     "explanation": "Rankine is an absolute scale with Fahrenheit-sized degrees, so K = °R × 5/9 = 90 × 5/9 = 50 K.",
+     "value": 50,
+     "tol": 0.5,
+     "unit": "K"
+    },
+    {
+     "id": "q4",
+     "num": "4",
+     "type": "short",
+     "prompt": "What is a joule in SI base units?",
+     "points": 2,
+     "topic": "a",
+     "answerSource": "key",
+     "explanation": "1 J = 1 N·m, and 1 N = 1 kg·m/s², so 1 J = 1 kg·m²/s².",
+     "accept": [
+      "kg·m²/s²",
+      "kg m^2/s^2",
+      "kg*m^2/s^2",
+      "kg·m²·s⁻²",
+      "kg m2/s2",
+      "kg m^2 s^-2"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Part II: Multiple Choice",
+   "context": "Givens: c(ice) = 2.09 J/g·K; c(water) = 4.184 J/g·K; c(steam) = 2.03 J/g·K; ΔHfus(H₂O) = 334 J/g; ΔHvap(H₂O) = 2260 J/g; 760 Torr = 1 atm; R = 8.314 J/mol·K = 0.08206 L·atm/mol·K = 62.36 L·torr/mol·K",
+   "questions": [
+    {
+     "id": "q5",
+     "num": "5",
+     "type": "mc",
+     "prompt": "Given: ΔT = 100°C for a process. What would be an equivalent temperature change?",
+     "points": 2,
+     "topic": "a",
+     "answerSource": "key",
+     "explanation": "A kelvin and a Celsius degree are the same size, so a change of 100°C is a change of 100 K (it would be 180°F).",
+     "choices": [
+      "ΔT = 100°F",
+      "ΔT = 100 K",
+      "ΔT = 32°F",
+      "ΔT = 373 K"
+     ],
+     "answer": 1
+    },
+    {
+     "id": "q6",
+     "num": "6",
+     "type": "mc",
+     "prompt": "You walk outside on a hot summer day, and immediately you feel the heat from the sun's rays on your face. Which of the following is the type of heat transfer you just experienced?",
+     "points": 2,
+     "topic": "d",
+     "answerSource": "key",
+     "explanation": "Sunlight reaches you as electromagnetic waves through space, with no contact or moving fluid: radiation. (IR is a kind of radiation, not a type of heat transfer.)",
+     "choices": [
+      "Conduction",
+      "Convection",
+      "Radiation",
+      "IR"
+     ],
+     "answer": 2
+    },
+    {
+     "id": "q7",
+     "num": "7",
+     "type": "mc",
+     "prompt": "A bomb calorimeter tests samples under ______ conditions.",
+     "points": 2,
+     "topic": "b",
+     "answerSource": "key",
+     "explanation": "A bomb calorimeter is a sealed rigid steel vessel, so the volume is constant (isochoric) and it measures ΔU = q_v.",
+     "choices": [
+      "Isobaric",
+      "Adiabatic",
+      "Isolated",
+      "Isochoric"
+     ],
+     "answer": 3
+    },
+    {
+     "id": "q8",
+     "num": "8",
+     "type": "mc",
+     "prompt": "Which of the following best summarizes the First Law of Thermodynamics?",
+     "points": 2,
+     "topic": "e",
+     "answerSource": "key",
+     "explanation": "The first law is conservation of energy: the change in internal energy equals heat added plus work done on the system.",
+     "choices": [
+      "For any process, ΔS(universe) > 0",
+      "ΔE = q + w",
+      "For a spontaneous process, ΔG < 0",
+      "q = mcΔT"
+     ],
+     "answer": 1
+    },
+    {
+     "id": "q9",
+     "num": "9",
+     "type": "mc",
+     "prompt": "Which of the following scientists created the first open thermometer?",
+     "points": 2,
+     "topic": "h",
+     "answerSource": "key",
+     "explanation": "Galileo's thermoscope (around 1593) was an open air-and-water device with no scale, the forerunner of the thermometer.",
+     "choices": [
+      "Galileo Galilei",
+      "William Thompson",
+      "Joule",
+      "Nicolas Carnot"
+     ],
+     "answer": 0
+    },
+    {
+     "id": "q10",
+     "num": "10",
+     "type": "mc",
+     "prompt": "Consider the Carnot cycle. Which of the following is true for the first phase of the Carnot cycle?",
+     "points": 2,
+     "topic": "g",
+     "answerSource": "key",
+     "explanation": "The Carnot cycle starts with a reversible isothermal expansion at the hot-reservoir temperature, absorbing heat Q_H.",
+     "choices": [
+      "The process is isobaric.",
+      "The process is isothermal.",
+      "The process is adiabatic.",
+      "A & C"
+     ],
+     "answer": 1
+    },
+    {
+     "id": "q11",
+     "num": "11",
+     "type": "mc",
+     "prompt": "Consider the Carnot cycle. Which of the following is true for the second phase of the Carnot cycle?",
+     "points": 2,
+     "topic": "g",
+     "answerSource": "key",
+     "explanation": "The second step is a reversible adiabatic expansion, cooling the gas from T_H to T_C. Being reversible and adiabatic, it has no entropy change (so C is false).",
+     "choices": [
+      "The process is isothermal.",
+      "The process is adiabatic.",
+      "There is a decrease in entropy of the system",
+      "B & C"
+     ],
+     "answer": 1
+    },
+    {
+     "id": "q12",
+     "num": "12",
+     "type": "mc",
+     "prompt": "In a Carnot engine, the heat transferred to the heat sink, or \"refrigerator,\" is 400 kJ, and the work done by the engine is 300 kJ. What is the ratio of the temperature of the heat source to the temperature of the heat sink?",
+     "points": 2,
+     "topic": "g",
+     "answerSource": "key",
+     "explanation": "Q_H = W + Q_C = 300 + 400 = 700 kJ. For a Carnot engine T_H/T_C = Q_H/Q_C = 700/400 = 7/4.",
+     "choices": [
+      "4/3",
+      "3/7",
+      "7/3",
+      "7/4"
+     ],
+     "answer": 3
+    },
+    {
+     "id": "q13",
+     "num": "13",
+     "type": "mc",
+     "prompt": "What is the difference between the specific heat capacity and heat capacity?",
+     "points": 2,
+     "topic": "b",
+     "answerSource": "corrected",
+     "explanation": "Specific heat capacity is per unit mass (J/g·K), while heat capacity is for the whole object (J/K = mass × specific heat). The key marked C, which has it backwards.",
+     "choices": [
+      "The specific heat capacity is used for specific objects, while heat capacity is used only for pure elemental objects.",
+      "The specific heat capacity is adjusted for the mass of the object, but the heat capacity of an object is not.",
+      "The heat capacity of an object is adjusted for its mass, but the specific heat capacity is not.",
+      "The heat capacity is used only for pure elemental objects, while the specific heat capacity is used for specific objects."
+     ],
+     "answer": 1
+    },
+    {
+     "id": "q14",
+     "num": "14",
+     "type": "mc",
+     "prompt": "Which scientist introduced the concept of entropy?",
+     "points": 2,
+     "topic": "h",
+     "answerSource": "key",
+     "explanation": "Rudolf Clausius introduced and named entropy (1850s-1865).",
+     "choices": [
+      "Rudolf Clausius",
+      "Anders Celsius",
+      "Walther Nernst",
+      "William Thompson"
+     ],
+     "answer": 0
+    },
+    {
+     "id": "q15",
+     "num": "15",
+     "type": "mc",
+     "prompt": "A capped, standard test tube filled with a solution is an example of what type of system?",
+     "points": 2,
+     "topic": "e",
+     "answerSource": "key",
+     "explanation": "The cap stops matter from leaving, but heat still passes through the glass, so it is a closed system.",
+     "choices": [
+      "Open",
+      "Isolated",
+      "Closed",
+      "Depends on the material the test tube is made of"
+     ],
+     "answer": 2
+    },
+    {
+     "id": "q16",
+     "num": "16",
+     "type": "mc",
+     "prompt": "A chemist is using a bomb calorimeter with a heat capacity of 4900 J/°C to measure the heat released from the combustion of butane gas. The calorimeter is filled with 1 L of water. Before she combusted the sample, the initial temperature of the calorimeter was 25°C. After she combusted the sample, the temperature was 31°C. What was the total heat released by the sample?",
+     "points": 2,
+     "topic": "b",
+     "answerSource": "key",
+     "explanation": "Calorimeter: 4900 × 6 = 29.4 kJ. Water: 1000 g × 4.184 × 6 = 25.1 kJ. Total = 54.5 kJ.",
+     "choices": [
+      "29.4 kJ",
+      "25.1 kJ",
+      "54.5 kJ",
+      "33.6 kJ"
+     ],
+     "answer": 2
+    },
+    {
+     "id": "q17",
+     "num": "17",
+     "type": "mc",
+     "prompt": "Using the answer found in #16 and the energy produced per mole of butane combusted (1500 kJ/mol), how many moles of butane did the chemist have in her sample?",
+     "points": 2,
+     "topic": "b",
+     "answerSource": "key",
+     "explanation": "n = 54.5 kJ ÷ 1500 kJ/mol = 0.0363 mol.",
+     "choices": [
+      "0.0196 moles",
+      "0.0167 moles",
+      "0.0363 moles",
+      "0.0224 moles"
+     ],
+     "answer": 2
+    },
+    {
+     "id": "q18",
+     "num": "18",
+     "type": "mc",
+     "prompt": "A piston compresses an air-gas mixture at 70°C and 2 atm to one-tenth of its original volume. What is the temperature of the air-gas mixture after it is compressed? Do not assume constant pressure.",
+     "points": 2,
+     "topic": "f",
+     "answerSource": "corrected",
+     "explanation": "With PV = nRT, T₂ = T₁(P₂V₂)/(P₁V₁), and the final pressure isn't given (an adiabatic compression would heat the gas, an isothermal one wouldn't), so T₂ can't be found. The key marked 70°C, which only holds if you assume the compression is isothermal.",
+     "choices": [
+      "700°C",
+      "3430 K",
+      "70°C",
+      "Not enough information given"
+     ],
+     "answer": 3
+    },
+    {
+     "id": "q19",
+     "num": "19",
+     "type": "mc",
+     "prompt": "A sample of gas in an expandable container is heated such that its temperature doubles. What is the ratio of the volume of the gas after heating to the volume of the gas before heating?",
+     "points": 2,
+     "topic": "f",
+     "answerSource": "key",
+     "explanation": "An expandable container keeps the pressure constant, so by Charles's law V ∝ T: doubling the (absolute) temperature doubles the volume.",
+     "choices": [
+      "1",
+      "4/1",
+      "1/2",
+      "2/1"
+     ],
+     "answer": 3
+    },
+    {
+     "id": "q20",
+     "num": "20",
+     "type": "mc",
+     "prompt": "Using the same information as #19, what is the ratio of the pressure of the gas after heating to the pressure of the gas before heating?",
+     "points": 2,
+     "topic": "f",
+     "answerSource": "key",
+     "explanation": "The container expands to keep the gas at the same (outside) pressure, so the ratio is 1.",
+     "choices": [
+      "1",
+      "4/1",
+      "1/2",
+      "2/1"
+     ],
+     "answer": 0
+    },
+    {
+     "id": "q21",
+     "num": "21",
+     "type": "multi",
+     "prompt": "For a process that is spontaneous at a temperature T, which of the following must be true at T? (Select all that apply.)",
+     "points": 2,
+     "topic": "e",
+     "answerSource": "key",
+     "explanation": "Spontaneous means ΔG < 0 (at constant T and P), which is the same as ΔS(universe) > 0 by the second law. ΔH or ΔS(system) alone can have either sign.",
+     "choices": [
+      "ΔG(process) < 0",
+      "ΔS(universe) > 0",
+      "ΔH < 0",
+      "ΔS(system) > 0"
+     ],
+     "answers": [
+      0,
+      1
+     ]
+    },
+    {
+     "id": "q22",
+     "num": "22",
+     "type": "mc",
+     "prompt": "Consider a chunk of ice that has equilibrated with its surroundings. If T = 0°C and P = 1 atm, which of the following must be true?",
+     "points": 2,
+     "topic": "c",
+     "answerSource": "key",
+     "explanation": "0°C and 1 atm is the normal melting point, where ice and liquid water coexist in equilibrium (ΔG = 0). Melting is endothermic, so ΔH > 0.",
+     "choices": [
+      "ΔG(melting) < 0",
+      "The system now consists of both solid and liquid states.",
+      "ΔH(melting) < 0",
+      "ΔS(surroundings) > 0"
+     ],
+     "answer": 1
+    },
+    {
+     "id": "q23",
+     "num": "23",
+     "type": "mc",
+     "prompt": "The mass of a piece of ice is 50 g with an initial temperature of −10°C. You crank the temperature up to 110°C, and the ice quickly melts and then becomes entirely steam. How much energy did the environment transfer to the chunk of ice?",
+     "points": 2,
+     "topic": "c",
+     "answerSource": "key",
+     "explanation": "50(2.09)(10) + 50(334) + 50(4.184)(100) + 50(2260) + 50(2.03)(10) = 1045 + 16,700 + 20,920 + 113,000 + 1015 = 152,680 J.",
+     "choices": [
+      "152,680 J",
+      "25,104 J",
+      "12,540 J",
+      "12,180 J"
+     ],
+     "answer": 0
+    },
+    {
+     "id": "q24",
+     "num": "24",
+     "type": "mc",
+     "prompt": "Who created the first closed thermometer?",
+     "points": 2,
+     "topic": "h",
+     "answerSource": "key",
+     "explanation": "Of these choices, Daniel Fahrenheit made sealed alcohol (1709) and mercury (1714) thermometers. (The very first sealed liquid thermometers came from Ferdinand II de' Medici in the 1650s, but he isn't a choice.)",
+     "choices": [
+      "Lord Kelvin",
+      "Anders Celsius",
+      "Nicolas Carnot",
+      "Daniel Fahrenheit"
+     ],
+     "answer": 3
+    },
+    {
+     "id": "q25",
+     "num": "25",
+     "type": "mc",
+     "prompt": "Which scientist was instrumental in the discovery of the First Law of Thermodynamics?",
+     "points": 2,
+     "topic": "h",
+     "answerSource": "key",
+     "explanation": "James Prescott Joule's experiments showed that work and heat are interchangeable forms of energy, the basis of the first law.",
+     "choices": [
+      "Nicolas Carnot",
+      "James Prescott Joule",
+      "James Maxwell",
+      "William Thompson"
+     ],
+     "answer": 1
+    },
+    {
+     "id": "q26",
+     "num": "26",
+     "type": "mc",
+     "prompt": "How did the scientist in #25 contribute to the First Law? (i.e. What did he discover?)",
+     "points": 2,
+     "topic": "h",
+     "answerSource": "key",
+     "explanation": "Joule showed that an electric current produces heat in proportion to I²R (Joule heating) and measured the mechanical equivalent of heat, showing energy converts between forms.",
+     "choices": [
+      "He found that heat can be transferred from a warmer object to a cooler object.",
+      "He discovered convection currents.",
+      "He discovered the first isothermal process.",
+      "He found that electrical energy can be converted into thermal energy, and vice-versa."
+     ],
+     "answer": 3
+    },
+    {
+     "id": "q27",
+     "num": "27",
+     "type": "mc",
+     "prompt": "Consider this system: CH₄(g) + 2O₂(g) → CO₂(g) + 2H₂O(g), ΔH = −882 kJ/mol. Thermal energy is flowing _____ the system.",
+     "points": 2,
+     "topic": "e",
+     "answerSource": "key",
+     "explanation": "A negative ΔH means the reaction is exothermic: heat flows out of the system.",
+     "choices": [
+      "Into",
+      "Out of",
+      "Neither, the reaction is isothermal",
+      "Who cares?"
+     ],
+     "answer": 1
+    },
+    {
+     "id": "q28",
+     "num": "28",
+     "type": "mc",
+     "prompt": "Consider this system: CH₄(g) + 2O₂(g) → CO₂(g) + 2H₂O(g), ΔH = −882 kJ/mol. The value of ΔS(surroundings) is most likely _______.",
+     "points": 2,
+     "topic": "e",
+     "answerSource": "key",
+     "explanation": "ΔS(surroundings) = −ΔH/T. The heat released goes into the surroundings, so their entropy increases.",
+     "choices": [
+      "Negative",
+      "Zero",
+      "Positive",
+      "Not enough information to tell"
+     ],
+     "answer": 2
+    }
+   ]
+  },
+  {
+   "title": "Part II: Phase Diagrams",
+   "context": "For 29-30, consider the phase diagrams of H₂O and CO₂ below.",
+   "questions": [
+    {
+     "id": "q29",
+     "num": "29",
+     "type": "mc",
+     "prompt": "Using the phase diagram, at what temperature and pressure is CO₂ in all 3 states of matter?",
+     "points": 2,
+     "topic": "c",
+     "answerSource": "key",
+     "explanation": "All three phases coexist at the triple point, which for CO₂ is −56.6°C and 5.1 atm (shown on the diagram).",
+     "figures": [
+      {
+       "page": 8,
+       "imgs": [
+        "p8i1"
+       ]
+      }
+     ],
+     "choices": [
+      "−56.6°C, 1 atm",
+      "−56.6°C, 5.1 atm",
+      "30°C, 10 atm",
+      "None of these"
+     ],
+     "answer": 1
+    },
+    {
+     "id": "q30",
+     "num": "30",
+     "type": "mc",
+     "prompt": "Which of the following may explain why the slope of the border between liquid and solid H₂O is negatively sloped, while that of CO₂ is positively sloped?",
+     "points": 2,
+     "topic": "c",
+     "answerSource": "key",
+     "explanation": "Raising pressure favors the denser phase. Ice is less dense than water, so pressure melts it (negative slope); solid CO₂ is denser than liquid CO₂, so pressure favors the solid (positive slope).",
+     "figures": [
+      {
+       "page": 8,
+       "imgs": [
+        "p8i1"
+       ]
+      }
+     ],
+     "choices": [
+      "Solid H₂O is denser than solid CO₂",
+      "Solid H₂O is less dense than its liquid state, while solid CO₂ is denser than its liquid state.",
+      "CO₂ will freeze at higher pressures than H₂O.",
+      "CO₂ sublimes at STP, but H₂O does not."
+     ],
+     "answer": 1
+    }
+   ]
+  }
+ ]
+}

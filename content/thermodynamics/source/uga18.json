@@ -1,0 +1,338 @@
+{
+ "id": "uga18",
+ "title": "UGA Invitational 2018",
+ "tournament": "UGA Invitational",
+ "year": 2018,
+ "division": "C",
+ "timeLimit": 50,
+ "officialKey": true,
+ "notes": "Answers are from the official key. The test gives no point values, so each question is worth 1 point; 16 and 17 were the tie-breakers.",
+ "skipped": [],
+ "sections": [
+  {
+   "title": "Multiple Choice",
+   "questions": [
+    {
+     "id": "q1",
+     "num": "1",
+     "type": "mc",
+     "prompt": "What was the name of the scientist who discovered a refrigeration cycle and invented the first industrial-scale air separation and gas liquefaction processes?",
+     "points": 1,
+     "topic": "h",
+     "answerSource": "key",
+     "explanation": "Carl von Linde developed vapor-compression refrigeration in the 1870s and the Linde process for liquefying air and separating its gases (1895).",
+     "choices": [
+      "William Cullen",
+      "Carl von Linde",
+      "Rudolf Clausius",
+      "James Prescott Joule"
+     ],
+     "answer": 1
+    },
+    {
+     "id": "q2",
+     "num": "2",
+     "type": "mc",
+     "prompt": "Which law of thermodynamics defines temperature?",
+     "points": 1,
+     "topic": "e",
+     "answerSource": "key",
+     "explanation": "The zeroth law (two bodies each in thermal equilibrium with a third are in equilibrium with each other) is what makes temperature a well-defined quantity.",
+     "choices": [
+      "0th law of thermodynamics",
+      "1st law of thermodynamics",
+      "2nd law of thermodynamics",
+      "3rd law of thermodynamics"
+     ],
+     "answer": 0
+    },
+    {
+     "id": "q3",
+     "num": "3",
+     "type": "mc",
+     "prompt": "Josiah Willard Gibbs' papers in the 1870s introduced the idea of which of the following?",
+     "points": 1,
+     "topic": "h",
+     "answerSource": "key",
+     "explanation": "Gibbs combined the first and second laws in the fundamental relation dU = T dS − P dV. Boyle's law (C) is from the 1660s.",
+     "choices": [
+      "The combination of the 1st and 2nd laws of thermodynamics through an equation describing the change in internal energy of a closed system",
+      "An in-depth description of the 0th law and the concept of thermal equilibrium",
+      "The product of pressure and volume of an ideal gas is constant under a constant number of moles of gas and temperature",
+      "The compression factor, Z"
+     ],
+     "answer": 0
+    },
+    {
+     "id": "q4",
+     "num": "4",
+     "type": "mc",
+     "prompt": "Which scientist is responsible for the concept of the infamous \"perfect\" engine?",
+     "points": 1,
+     "topic": "h",
+     "answerSource": "key",
+     "explanation": "Sadi Carnot (1824) described the ideal reversible engine, whose efficiency 1 − T_C/T_H no real engine can beat.",
+     "choices": [
+      "John Ericsson",
+      "William Rankine",
+      "George Brayton",
+      "Nicolas Carnot"
+     ],
+     "answer": 3
+    },
+    {
+     "id": "q5",
+     "num": "5",
+     "type": "mc",
+     "prompt": "Convert 43.7°C to °R.",
+     "points": 1,
+     "topic": "a",
+     "answerSource": "key",
+     "explanation": "43.7°C = 316.85 K, and °R = K × 9/5 = 570.33°R.",
+     "choices": [
+      "316.85°R",
+      "570.33°R",
+      "−248.87°R",
+      "110.66°R"
+     ],
+     "answer": 1
+    },
+    {
+     "id": "q6",
+     "num": "6",
+     "type": "mc",
+     "prompt": "For the operational definition of temperature, which of the following is NOT a condition?",
+     "points": 1,
+     "topic": "a",
+     "answerSource": "key",
+     "explanation": "An operational temperature scale needs a thermometric property, fixed reference points and thermal equilibrium between thermometer and object; the interpolation between points doesn't have to be linear.",
+     "choices": [
+      "Substance with property that depends on temperature",
+      "Reference points to define the temperature scale",
+      "A linear interpolation scheme between reference points",
+      "Thermal equilibrium between at least two bodies/systems"
+     ],
+     "answer": 2
+    },
+    {
+     "id": "q7",
+     "num": "7",
+     "type": "mc",
+     "prompt": "The point at which two liquidus lines intersect on a phase diagram is known as which of the following?",
+     "points": 1,
+     "topic": "c",
+     "answerSource": "key",
+     "explanation": "On a binary phase diagram the two liquidus curves meet at the eutectic point, the lowest melting composition, where liquid turns directly into two solids.",
+     "choices": [
+      "Isothermal point",
+      "Peritectic point",
+      "Eutectic point",
+      "Solvus point"
+     ],
+     "answer": 2
+    },
+    {
+     "id": "q8",
+     "num": "8",
+     "type": "mc",
+     "prompt": "Which of the following is true for ideal gases?",
+     "points": 1,
+     "topic": "f",
+     "answerSource": "key",
+     "explanation": "An ideal gas has independent molecules with no intermolecular forces, so its internal energy is all kinetic.",
+     "choices": [
+      "Gas molecules move independently of each other",
+      "There are no interactions or forces exerted on or between the gas molecules",
+      "Energy is of the kinetic form only",
+      "All of the above"
+     ],
+     "answer": 3
+    },
+    {
+     "id": "q9",
+     "num": "9",
+     "type": "mc",
+     "prompt": "A sample of gas is confined to a 5.00 L container at 300.0 K and 100.0 kPa. What volume will the gas occupy when the pressure is reduced to 300.0 Torr and temperature is increased to 100.0°C?",
+     "points": 1,
+     "topic": "f",
+     "answerSource": "key",
+     "explanation": "100.0 kPa = 750.1 Torr. V₂ = V₁(P₁/P₂)(T₂/T₁) = 5.00 × (750.1/300.0) × (373.15/300.0) = 15.5 L.",
+     "choices": [
+      "17.2 L",
+      "22.5 L",
+      "10.1 L",
+      "15.5 L"
+     ],
+     "answer": 3
+    },
+    {
+     "id": "q10",
+     "num": "10",
+     "type": "mc",
+     "prompt": "What mass of oxygen gas (at 300.0 K & 100.0 kPa) is required to completely burn 1.00 gram of butane (C₄H₁₀)? (Hint: write out the equation for combustion of butane.)",
+     "points": 1,
+     "topic": "b",
+     "answerSource": "key",
+     "explanation": "2C₄H₁₀ + 13O₂ → 8CO₂ + 10H₂O. 1.00 g ÷ 58.12 g/mol = 0.01721 mol butane × 6.5 = 0.1118 mol O₂ × 32.00 g/mol = 3.58 g.",
+     "choices": [
+      "3.58 g",
+      "0.62 g",
+      "1.15 g",
+      "4.67 g"
+     ],
+     "answer": 0
+    },
+    {
+     "id": "q11",
+     "num": "11",
+     "type": "mc",
+     "prompt": "A copper cylinder has a mass of 76.8 g and a specific heat of 0.092 cal/g·°C. It is heated to 86.5°C and then put in 68.7 g of turpentine whose temperature is 19.5°C. The final temperature of the mixture is 31.9°C. What is the specific heat of the turpentine?",
+     "points": 1,
+     "topic": "b",
+     "answerSource": "key",
+     "explanation": "Heat lost by copper = 76.8(0.092)(86.5 − 31.9) = 385.8 cal = heat gained by turpentine = 68.7 × c × (31.9 − 19.5), so c = 385.8/851.9 = 0.45 cal/g·°C.",
+     "choices": [
+      "0.45 cal/g·°C",
+      "0.56 cal/g·°C",
+      "1.21 cal/g·°C",
+      "0.22 cal/g·°C"
+     ],
+     "answer": 0
+    },
+    {
+     "id": "q12",
+     "num": "12",
+     "type": "mc",
+     "prompt": "Which of the following is a possible use for a material with a low specific latent heat of vaporization?",
+     "points": 1,
+     "topic": "c",
+     "answerSource": "key",
+     "explanation": "A liquid with a low latent heat of vaporization evaporates very easily (like alcohol or ether on skin), so it is used for evaporative cooling.",
+     "choices": [
+      "Acting as a heat sink in a refrigerator",
+      "Cooling an object down through evaporation",
+      "Providing heat for central heating systems",
+      "Absorbing heat through fusion"
+     ],
+     "answer": 1
+    },
+    {
+     "id": "q13",
+     "num": "13",
+     "type": "mc",
+     "prompt": "An instant hot-pack or hand warmer, when activated, is an example of what kind of process?",
+     "points": 1,
+     "topic": "e",
+     "answerSource": "key",
+     "explanation": "The key's answer: the reaction inside the sealed pack happens too fast for much heat to leave at first, so it is treated as adiabatic and its own temperature rises (it is clearly not isothermal).",
+     "choices": [
+      "Isothermal",
+      "Isenthalpic",
+      "Adiabatic",
+      "Isobaric"
+     ],
+     "answer": 2
+    },
+    {
+     "id": "q14",
+     "num": "14",
+     "type": "mc",
+     "prompt": "A Carnot engine operates with an efficiency of 40%. How much must the temperature of the hot reservoir increase, so the efficiency increases to 50%? The temperature of the cold reservoir stays at 9°C.",
+     "points": 1,
+     "topic": "g",
+     "answerSource": "key",
+     "explanation": "T_C = 282.15 K. At 40%: T_H = T_C/0.6 = 470.3 K. At 50%: T_H = T_C/0.5 = 564.3 K. Increase = 94 K.",
+     "choices": [
+      "+282 K",
+      "+155 K",
+      "+82 K",
+      "+94 K"
+     ],
+     "answer": 3
+    },
+    {
+     "id": "q15",
+     "num": "15",
+     "type": "mc",
+     "prompt": "For the Joule-Thomson experiment, which of the following variables remains constant?",
+     "points": 1,
+     "topic": "f",
+     "answerSource": "key",
+     "explanation": "In the Joule-Thomson (throttling) process a gas expands through a porous plug with no heat exchange, and its enthalpy stays constant.",
+     "choices": [
+      "Internal energy",
+      "Enthalpy",
+      "Entropy",
+      "Work"
+     ],
+     "answer": 1
+    }
+   ]
+  },
+  {
+   "title": "Tie-breakers",
+   "questions": [
+    {
+     "id": "q16a",
+     "num": "16a",
+     "type": "free",
+     "prompt": "Write the simplified energy balance for the process.",
+     "points": 1,
+     "topic": "e",
+     "answerSource": "key",
+     "explanation": "The first law for a closed system reduces to ΔU = Q + W when kinetic and potential energy don't change.",
+     "context": "(Tie-breaker #1) In a closed system process, 60 Btu of heat are added to the system, and the internal energy of the system increases by 220 Btu.",
+     "rubric": [
+      {
+       "text": "Q + W = ΔU (first law for a closed system, with W = work done on the system)",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Q + W = ΔU. For a closed system with no change in kinetic or potential energy, heat added plus work done on the system equals the change in internal energy."
+    },
+    {
+     "id": "q16b",
+     "num": "16b",
+     "type": "numeric",
+     "prompt": "Calculate the work of the process (in Btu).",
+     "points": 1,
+     "topic": "e",
+     "answerSource": "key",
+     "explanation": "W = ΔU − Q = 220 − 60 = 160 Btu (work done on the system).",
+     "context": "(Tie-breaker #1) In a closed system process, 60 Btu of heat are added to the system, and the internal energy of the system increases by 220 Btu.",
+     "value": 160,
+     "tol": 1,
+     "unit": "Btu"
+    },
+    {
+     "id": "q17a",
+     "num": "17a",
+     "type": "numeric",
+     "prompt": "How much work (in J) is done on the gas?",
+     "points": 1,
+     "topic": "f",
+     "answerSource": "key",
+     "explanation": "V₁ = nRT/P₁ = 2(8.314)(298)/100,000 = 0.04955 m³; V₂ = V₁/5 = 0.00991 m³. W = P_ext(V₁ − V₂) = 500,000 × 0.03964 = 19,821 J.",
+     "context": "(Tie-breaker #2) Two moles of gas at 1 bar and 298 K are compressed at constant temperature by use of a constant pressure of 5 bar.",
+     "value": 19821,
+     "tol": 200,
+     "unit": "J"
+    },
+    {
+     "id": "q17b",
+     "num": "17b",
+     "type": "numeric",
+     "prompt": "If the compression is driven by a 100 kg mass, how far (in m) will the mass fall in the earth's gravitational field?",
+     "points": 1,
+     "topic": "f",
+     "answerSource": "key",
+     "explanation": "mgh = W, so h = 19,821/(100 × 9.8) = 20.2 m (20.22 m with g = 9.8 m/s², 20.20 m with 9.81).",
+     "context": "(Tie-breaker #2) Two moles of gas at 1 bar and 298 K are compressed at constant temperature by use of a constant pressure of 5 bar.",
+     "value": 20.22,
+     "tol": 0.15,
+     "unit": "m"
+    }
+   ]
+  }
+ ]
+}

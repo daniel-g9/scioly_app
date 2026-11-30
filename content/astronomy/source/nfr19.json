@@ -1,0 +1,1047 @@
+{
+ "id": "nfr19",
+ "title": "North Florida Regional 2019",
+ "tournament": "North Florida Regional",
+ "year": 2019,
+ "division": "C",
+ "timeLimit": 50,
+ "officialKey": true,
+ "notes": "Science Olympiad North Florida Regional at the University of Florida, January 19, 2019. Answers are from the official key; 44 was corrected (the key's 50,615 pc would need an impossibly bright RR Lyrae). On the test, 21, 24, 26, 28 and 39 asked for the letter of an image in the packet; here the image is shown and you name the object. Images I, J and K in the packet are not used by any question.",
+ "skipped": [],
+ "sections": [
+  {
+   "title": "Part 1: Stellar Evolution and Galaxies",
+   "questions": [
+    {
+     "id": "q1",
+     "num": "1",
+     "type": "free",
+     "prompt": "Name and describe the process which is responsible for changes undergoing in Cepheid variables.",
+     "points": 4,
+     "topic": "a",
+     "answerSource": "key",
+     "explanation": "Opacity that rises with compression acts like a valve storing and releasing heat, driving the pulsation.",
+     "rubric": [
+      {
+       "text": "Names the kappa mechanism (Eddington valve)",
+       "pts": 1
+      },
+      {
+       "text": "Doubly ionized helium is more opaque: when compressed it ionizes, traps radiation and heats",
+       "pts": 2
+      },
+      {
+       "text": "The star expands, cools (He recombines, becomes transparent), contracts, and brightness changes in a cycle",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "The kappa mechanism (Eddington valve). In a layer of the star, helium becomes doubly ionized when compressed; He²⁺ is more opaque, so it traps outgoing radiation, heats and pushes the layer outward. As the star expands it cools, helium recombines to the less opaque He⁺, radiation escapes, and the layer falls back and contracts, repeating the cycle and changing the star's brightness."
+    },
+    {
+     "id": "q2",
+     "num": "2",
+     "type": "short",
+     "prompt": "What is the typical spectral class associated with RR Lyrae variables?",
+     "points": 1,
+     "topic": "a",
+     "answerSource": "key",
+     "explanation": "RR Lyrae are horizontal-branch stars of spectral class A or F (about 6,000-7,500 K); the key accepts either or both.",
+     "accept": [
+      "A or F",
+      "A",
+      "F",
+      "A and F",
+      "A-F"
+     ]
+    },
+    {
+     "id": "q3",
+     "num": "3",
+     "type": "free",
+     "prompt": "What is the main difference between an RR Lyrae variable and a classical Cepheid?",
+     "points": 1,
+     "topic": "e",
+     "answerSource": "key",
+     "explanation": "The key credits the period difference.",
+     "rubric": [
+      {
+       "text": "Their pulsation period (RR Lyrae under a day; Cepheids days to months)",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Their period of pulsation: RR Lyrae pulsate in less than a day (about 0.2-1 day), classical Cepheids over days to months. (They also differ in luminosity, mass and age: RR Lyrae are old, low-mass Population II stars.)"
+    },
+    {
+     "id": "q4",
+     "num": "4",
+     "type": "free",
+     "prompt": "What characteristic of RR Lyrae variables makes them useful as standard candles for measuring galactic and extragalactic distances?",
+     "points": 2,
+     "topic": "e",
+     "answerSource": "key",
+     "explanation": "Knowing the true brightness and measuring the apparent brightness gives distance through the distance modulus.",
+     "rubric": [
+      {
+       "text": "A known relationship between period and luminosity / absolute magnitude (RR Lyrae all have nearly the same absolute magnitude, about +0.6)",
+       "pts": 2
+      }
+     ],
+     "modelAnswer": "Their period-luminosity relationship: their absolute magnitude is known from their pulsation (in fact RR Lyrae all have nearly the same absolute magnitude, about +0.5 to +0.75), so comparing it with the apparent magnitude gives distance."
+    },
+    {
+     "id": "q5",
+     "num": "5",
+     "type": "mc",
+     "prompt": "Refer to Image G. At which location would one find a T Tauri variable?",
+     "points": 1,
+     "topic": "a",
+     "answerSource": "key",
+     "explanation": "T Tauri stars are young pre-main-sequence stars of about solar mass, sitting just above and to the right of the main sequence around 4,000-5,000 K: location B.",
+     "context": "Image G (image packet) is an HR diagram with letters A-E marking locations.",
+     "figures": [
+      {
+       "src": 2,
+       "page": 3,
+       "imgs": [
+        "p3i1"
+       ]
+      }
+     ],
+     "choices": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+     ],
+     "answer": 1
+    },
+    {
+     "id": "q6",
+     "num": "6",
+     "type": "mc",
+     "prompt": "Refer to Image G. At which location would one find an RR Lyrae star?",
+     "points": 1,
+     "topic": "a",
+     "answerSource": "key",
+     "explanation": "RR Lyrae sit on the horizontal branch in the instability strip, at about 50-100 L⊙ and 6,000-7,500 K: location A.",
+     "context": "Image G (image packet) is an HR diagram with letters A-E marking locations.",
+     "figures": [
+      {
+       "src": 2,
+       "page": 3,
+       "imgs": [
+        "p3i1"
+       ]
+      }
+     ],
+     "choices": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+     ],
+     "answer": 0
+    },
+    {
+     "id": "q7",
+     "num": "7",
+     "type": "mc",
+     "prompt": "Refer to Image G. At which location would one find a Type I Cepheid?",
+     "points": 1,
+     "topic": "a",
+     "answerSource": "key",
+     "explanation": "Classical (Type I) Cepheids are luminous supergiants in the upper instability strip (about 10³-10⁴ L⊙): location C.",
+     "context": "Image G (image packet) is an HR diagram with letters A-E marking locations.",
+     "figures": [
+      {
+       "src": 2,
+       "page": 3,
+       "imgs": [
+        "p3i1"
+       ]
+      }
+     ],
+     "choices": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+     ],
+     "answer": 2
+    },
+    {
+     "id": "q8",
+     "num": "8",
+     "type": "mc",
+     "prompt": "Refer to Image G. At which location would one find a Type II Cepheid?",
+     "points": 1,
+     "topic": "a",
+     "answerSource": "key",
+     "explanation": "Type II Cepheids are in the instability strip but fainter than classical Cepheids and brighter than RR Lyrae: location E.",
+     "context": "Image G (image packet) is an HR diagram with letters A-E marking locations.",
+     "figures": [
+      {
+       "src": 2,
+       "page": 3,
+       "imgs": [
+        "p3i1"
+       ]
+      }
+     ],
+     "choices": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+     ],
+     "answer": 4
+    },
+    {
+     "id": "q9",
+     "num": "9",
+     "type": "mc",
+     "prompt": "Refer to Image G. At which location would one find a δ Scuti variable?",
+     "points": 1,
+     "topic": "a",
+     "answerSource": "key",
+     "explanation": "δ Scuti stars are A-F stars on or just above the main sequence where it crosses the instability strip: location D.",
+     "context": "Image G (image packet) is an HR diagram with letters A-E marking locations.",
+     "figures": [
+      {
+       "src": 2,
+       "page": 3,
+       "imgs": [
+        "p3i1"
+       ]
+      }
+     ],
+     "choices": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+     ],
+     "answer": 3
+    },
+    {
+     "id": "q10",
+     "num": "10",
+     "type": "short",
+     "prompt": "Stellar mass black holes have __________ densities than supermassive black holes.",
+     "points": 1,
+     "topic": "d",
+     "answerSource": "key",
+     "explanation": "Density within the event horizon goes as M/R³ with R ∝ M, so density ∝ 1/M²: smaller black holes are far denser.",
+     "accept": [
+      "higher",
+      "greater",
+      "larger",
+      "bigger"
+     ]
+    },
+    {
+     "id": "q11",
+     "num": "11",
+     "type": "mc",
+     "prompt": "Which classification(s) of galaxies has/have similar star populations in their halo and disk?",
+     "points": 2,
+     "topic": "b",
+     "answerSource": "key",
+     "explanation": "The key's answer is Sc and Sd: late-type spirals have small bulges and ongoing star formation throughout, so the contrast between their populations is small.",
+     "choices": [
+      "Sa and Sb",
+      "Sa and Sc",
+      "Sb and Sd",
+      "Sc and Sd"
+     ],
+     "answer": 3
+    },
+    {
+     "id": "q12",
+     "num": "12",
+     "type": "mc",
+     "prompt": "What is the name of the nomenclature most commonly used to classify galaxies?",
+     "points": 2,
+     "topic": "b",
+     "answerSource": "key",
+     "explanation": "The Hubble sequence (tuning fork) sorts galaxies into ellipticals, lenticulars, spirals and barred spirals. NGC and Messier are catalogs, not classifications.",
+     "choices": [
+      "New General Catalog",
+      "Hubble Sequence",
+      "Cosmological distance ladder",
+      "Messier classification"
+     ],
+     "answer": 1
+    },
+    {
+     "id": "q13",
+     "num": "13",
+     "type": "mc",
+     "prompt": "Which of the following best explains the range of star ages within galaxies?",
+     "points": 2,
+     "topic": "b",
+     "answerSource": "key",
+     "explanation": "In hierarchical clustering, galaxies are built up gradually by merging smaller pieces, each with its own star formation history, so stars of many ages end up together. Monolithic collapse would form most stars at once.",
+     "choices": [
+      "Hierarchical Clustering",
+      "Primordial Collapse",
+      "Secular Evolution",
+      "Monolithic Collapse"
+     ],
+     "answer": 0
+    },
+    {
+     "id": "q14",
+     "num": "14",
+     "type": "mc",
+     "prompt": "Which of the following can be described as a blackbody radiator?",
+     "points": 2,
+     "topic": "g",
+     "answerSource": "key",
+     "explanation": "A star's dense, opaque interior is in thermal equilibrium with its radiation, so it radiates as a near-perfect blackbody. Thin gas and atmospheres make line spectra.",
+     "choices": [
+      "A star core",
+      "Gas",
+      "A stellar atmosphere",
+      "A galaxy"
+     ],
+     "answer": 0
+    },
+    {
+     "id": "q15",
+     "num": "15",
+     "type": "short",
+     "prompt": "In large disk galaxies, light profiles follow an exponential __________ with radius.",
+     "points": 1,
+     "topic": "b",
+     "answerSource": "key",
+     "explanation": "Disk surface brightness falls off exponentially with radius: I(R) = I₀ e^(−R/h).",
+     "accept": [
+      "decline",
+      "decrease",
+      "decay",
+      "falloff",
+      "drop"
+     ]
+    },
+    {
+     "id": "q16",
+     "num": "16",
+     "type": "mc",
+     "prompt": "Starburst galaxies are best observed in __________.",
+     "points": 1,
+     "topic": "c",
+     "answerSource": "key",
+     "explanation": "Dust absorbs the young stars' UV light and re-emits it in the infrared, so starbursts shine brightest in IR.",
+     "choices": [
+      "Radio",
+      "Infrared",
+      "Visible light",
+      "Ultraviolet"
+     ],
+     "answer": 1
+    },
+    {
+     "id": "q17",
+     "num": "17",
+     "type": "numeric",
+     "prompt": "What is the absolute magnitude of a G2 star?",
+     "points": 1,
+     "topic": "g",
+     "answerSource": "key",
+     "explanation": "A G2 V star like the Sun has absolute visual magnitude about +4.8 (the key gives 5.0).",
+     "value": 4.8,
+     "tol": 0.3
+    },
+    {
+     "id": "q18",
+     "num": "18",
+     "type": "free",
+     "prompt": "What is the metallicity of globular clusters? Why is this so?",
+     "points": 2,
+     "topic": "a",
+     "answerSource": "key",
+     "explanation": "Metals build up over time as stars die and seed the interstellar gas.",
+     "rubric": [
+      {
+       "text": "Low metallicity",
+       "pts": 1
+      },
+      {
+       "text": "Because they are old, formed before the gas was enriched by earlier stars",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Low. Globular clusters are very old (Population II), formed before earlier generations of stars had enriched the gas with heavy elements."
+    },
+    {
+     "id": "q19",
+     "num": "19",
+     "type": "short",
+     "prompt": "In galactic clusters, what is thought to be responsible for maintaining the high temperature of the intracluster medium?",
+     "points": 3,
+     "topic": "c",
+     "answerSource": "key",
+     "explanation": "Jets and outbursts from the central galaxy's supermassive black hole (AGN feedback) reheat the cluster gas and keep it from cooling.",
+     "accept": [
+      "supermassive black holes",
+      "AGN feedback",
+      "active galactic nuclei",
+      "SMBH",
+      "AGN",
+      "supermassive black hole jets"
+     ]
+    },
+    {
+     "id": "q20",
+     "num": "20",
+     "type": "short",
+     "prompt": "What type of galaxies are found in the edges of regular galaxy clusters?",
+     "points": 2,
+     "topic": "c",
+     "answerSource": "key",
+     "explanation": "The morphology-density relation: the dense cores of regular clusters are dominated by ellipticals, while spirals are found in the outskirts.",
+     "accept": [
+      "spiral galaxies",
+      "spirals",
+      "spiral"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Part 2: DSOs",
+   "questions": [
+    {
+     "id": "q21",
+     "num": "21",
+     "type": "short",
+     "prompt": "Image B in the image packet shows the starburst galaxy discovered in 1774. Identify it.",
+     "points": 1,
+     "topic": "f",
+     "answerSource": "key",
+     "explanation": "Johann Bode discovered M81 and M82 in 1774. The edge-on galaxy with red hydrogen filaments streaming from its center is the starburst galaxy M82, the Cigar Galaxy. (On the test, students picked the image letter: B.)",
+     "figures": [
+      {
+       "src": 2,
+       "page": 2,
+       "imgs": [
+        "p2i2"
+       ]
+      }
+     ],
+     "accept": [
+      "M82",
+      "Cigar Galaxy",
+      "NGC 3034",
+      "Messier 82"
+     ]
+    },
+    {
+     "id": "q22",
+     "num": "22",
+     "type": "free",
+     "prompt": "Explain what is thought to be causing this intense star formation activity in M82.",
+     "points": 2,
+     "topic": "c",
+     "answerSource": "key",
+     "explanation": "Tidal encounters drive gas into a galaxy's center, where it forms stars rapidly.",
+     "figures": [
+      {
+       "src": 2,
+       "page": 2,
+       "imgs": [
+        "p2i2"
+       ]
+      }
+     ],
+     "rubric": [
+      {
+       "text": "Gravitational/tidal interaction with M81",
+       "pts": 2
+      }
+     ],
+     "modelAnswer": "Gravitational (tidal) interactions with its neighbor M81 disturbed M82's gas, driving it inward and compressing it, which triggered the starburst."
+    },
+    {
+     "id": "q23",
+     "num": "23",
+     "type": "short",
+     "prompt": "Name the satellite launched in 1983 to search for starburst galaxies.",
+     "points": 2,
+     "topic": "c",
+     "answerSource": "key",
+     "explanation": "IRAS, the Infrared Astronomical Satellite (1983), surveyed the sky in infrared and found many dusty starburst galaxies.",
+     "accept": [
+      "IRAS",
+      "Infrared Astronomical Satellite"
+     ]
+    },
+    {
+     "id": "q24",
+     "num": "24",
+     "type": "short",
+     "prompt": "What type of object is shown in Image D of the image packet?",
+     "points": 1,
+     "topic": "f",
+     "answerSource": "key",
+     "explanation": "The key marks image D as the globular cluster (the original question asked for the image letter). Globular clusters are dense, spherical swarms of hundreds of thousands of old stars orbiting in a galaxy's halo; the one on the DSO list is 47 Tucanae (NGC 104), home of the X-ray binary 47 Tuc X9.",
+     "figures": [
+      {
+       "src": 2,
+       "page": 2,
+       "imgs": [
+        "p2i4"
+       ]
+      }
+     ],
+     "accept": [
+      "globular cluster",
+      "globular star cluster",
+      "a globular cluster"
+     ]
+    },
+    {
+     "id": "q25",
+     "num": "25",
+     "type": "free",
+     "prompt": "A binary system composed of the closest white dwarf to a black hole was observed in a globular cluster. Name the binary system and cluster.",
+     "points": 2,
+     "topic": "d",
+     "answerSource": "key",
+     "explanation": "In X9 a white dwarf orbits a black hole every 28 minutes, the closest such orbit known.",
+     "rubric": [
+      {
+       "text": "Binary: X9 (47 Tuc X9)",
+       "pts": 1
+      },
+      {
+       "text": "Cluster: 47 Tucanae",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "The binary is 47 Tuc X9, in the globular cluster 47 Tucanae."
+    },
+    {
+     "id": "q26",
+     "num": "26",
+     "type": "short",
+     "prompt": "Image B also shows the galaxy where SN 2014J took place. Name that galaxy.",
+     "points": 1,
+     "topic": "f",
+     "answerSource": "key",
+     "explanation": "SN 2014J went off in M82, the Cigar Galaxy, image B. (On the test, students picked the image letter.)",
+     "figures": [
+      {
+       "src": 2,
+       "page": 2,
+       "imgs": [
+        "p2i2"
+       ]
+      }
+     ],
+     "accept": [
+      "M82",
+      "Cigar Galaxy",
+      "NGC 3034",
+      "Messier 82"
+     ]
+    },
+    {
+     "id": "q27",
+     "num": "27",
+     "type": "short",
+     "prompt": "What supernova type is SN 2014J?",
+     "points": 1,
+     "topic": "e",
+     "answerSource": "key",
+     "explanation": "SN 2014J was a Type Ia (white dwarf thermonuclear) supernova, the closest in decades.",
+     "accept": [
+      "Type Ia",
+      "Ia",
+      "1a"
+     ]
+    },
+    {
+     "id": "q28",
+     "num": "28",
+     "type": "short",
+     "prompt": "Identify the object at the center of Image A (shown in the inset).",
+     "points": 2,
+     "topic": "f",
+     "answerSource": "key",
+     "explanation": "Image A is the Chandra/Hubble composite of the Galactic Center; the inset shows Sagittarius A*. (On the test, students picked this image letter.)",
+     "figures": [
+      {
+       "src": 2,
+       "page": 2,
+       "imgs": [
+        "p2i1"
+       ]
+      }
+     ],
+     "accept": [
+      "Sagittarius A*",
+      "Sgr A*",
+      "Sag A*",
+      "Sagittarius A"
+     ]
+    },
+    {
+     "id": "q29",
+     "num": "29",
+     "type": "short",
+     "prompt": "What is Sagittarius A* believed to be?",
+     "points": 2,
+     "topic": "d",
+     "answerSource": "key",
+     "explanation": "Sgr A* is a supermassive black hole of about 4 million solar masses at the center of the Milky Way.",
+     "accept": [
+      "supermassive black hole",
+      "SMBH",
+      "black hole"
+     ]
+    },
+    {
+     "id": "q30",
+     "num": "30",
+     "type": "short",
+     "prompt": "The orbital path of a star near Sagittarius A* was used to determine its nature. Name the star.",
+     "points": 3,
+     "topic": "d",
+     "answerSource": "key",
+     "explanation": "S2 (also called S0-2) orbits Sgr A* every 16 years; its orbit shows that about 4 million solar masses sit in a tiny volume, which must be a black hole.",
+     "accept": [
+      "S2",
+      "S0-2",
+      "S2 (S0-2)"
+     ]
+    },
+    {
+     "id": "q31",
+     "num": "31",
+     "type": "free",
+     "prompt": "Image A combines two separate images taken by the Chandra and the Hubble telescopes in different wavelengths. What two wavelengths were utilized?",
+     "points": 4,
+     "topic": "f",
+     "answerSource": "key",
+     "explanation": "Chandra observes X-rays; Hubble's infrared camera sees through the dust toward the Galactic Center.",
+     "context": "Image A in the packet (Sagittarius A*).",
+     "figures": [
+      {
+       "src": 2,
+       "page": 2,
+       "imgs": [
+        "p2i1"
+       ]
+      }
+     ],
+     "rubric": [
+      {
+       "text": "X-ray (Chandra)",
+       "pts": 2
+      },
+      {
+       "text": "Infrared (Hubble)",
+       "pts": 2
+      }
+     ],
+     "modelAnswer": "X-ray from Chandra (blue) and infrared from Hubble (pink/red, tracing hot gas)."
+    },
+    {
+     "id": "q32",
+     "num": "32",
+     "type": "short",
+     "prompt": "What is the name of the galaxy cluster with the highest known rate of star formation?",
+     "points": 1,
+     "topic": "c",
+     "answerSource": "key",
+     "explanation": "The central galaxy of the Phoenix Cluster forms stars at roughly 500-800 solar masses per year, the highest known for a cluster.",
+     "accept": [
+      "Phoenix Cluster",
+      "SPT-CL J2344-4243",
+      "SPT-CLJ2344-4243",
+      "Phoenix"
+     ]
+    },
+    {
+     "id": "q33",
+     "num": "33",
+     "type": "short",
+     "prompt": "In the Phoenix Cluster, narrow filaments of what wavelength can be observed extending from the cluster's center?",
+     "points": 2,
+     "topic": "c",
+     "answerSource": "key",
+     "explanation": "The key says X-ray. (Hubble also shows cool optical filaments, but the follow-up question is about X-ray cavities.)",
+     "accept": [
+      "X-ray",
+      "X-rays"
+     ]
+    },
+    {
+     "id": "q34",
+     "num": "34",
+     "type": "free",
+     "prompt": "Surrounding these filaments in the Phoenix Cluster there are cavities where decreased emission of the previously named wavelength has been observed. Describe the formation of these cavities.",
+     "points": 5,
+     "topic": "c",
+     "answerSource": "key",
+     "explanation": "Cavities are a classic sign of AGN feedback: radio jets carving holes in cluster gas.",
+     "rubric": [
+      {
+       "text": "The hot gas is displaced/pushed aside",
+       "pts": 2
+      },
+      {
+       "text": "By jets of high-energy particles",
+       "pts": 1
+      },
+      {
+       "text": "Coming from a supermassive black hole",
+       "pts": 1
+      },
+      {
+       "text": "In the central galaxy",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Jets of high-energy particles from the supermassive black hole in the cluster's central galaxy inflate bubbles that push the hot X-ray gas aside, leaving cavities with less X-ray emission."
+    },
+    {
+     "id": "q35",
+     "num": "35",
+     "type": "multi",
+     "prompt": "Image H shows a composite image of galaxy SPT 0346-52. Which letter(s) represent this galaxy on the image? (Select all that apply.)",
+     "points": 3,
+     "topic": "c",
+     "answerSource": "key",
+     "explanation": "SPT 0346-52 is gravitationally lensed by a foreground galaxy (B), so it appears as several arcs and images around it: A, C and D. E is a separate object.",
+     "figures": [
+      {
+       "src": 2,
+       "page": 3,
+       "imgs": [
+        "p3i2"
+       ]
+      }
+     ],
+     "choices": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+     ],
+     "answers": [
+      0,
+      2,
+      3
+     ]
+    },
+    {
+     "id": "q36",
+     "num": "36",
+     "type": "short",
+     "prompt": "What is thought to be the cause of the large amount of infrared radiation emitted by SPT 0346-52?",
+     "points": 3,
+     "topic": "c",
+     "answerSource": "key",
+     "explanation": "An extreme starburst (thousands of solar masses per year) whose UV light is absorbed by dust and re-radiated in the infrared.",
+     "accept": [
+      "intense star formation",
+      "starburst",
+      "star formation"
+     ]
+    },
+    {
+     "id": "q37",
+     "num": "37",
+     "type": "free",
+     "prompt": "It was originally theorized that the infrared radiation emitted by SPT 0346-52 was due to accretion of matter by a supermassive black hole; this theory was disproved by the lack of which type(s) of radiation?",
+     "points": 4,
+     "topic": "c",
+     "answerSource": "key",
+     "explanation": "Accreting black holes emit strongly in X-rays; absence of X-rays rules out an AGN as the main power source.",
+     "rubric": [
+      {
+       "text": "X-ray",
+       "pts": 2
+      },
+      {
+       "text": "Radio",
+       "pts": 2
+      }
+     ],
+     "modelAnswer": "X-ray and radio emission: an accreting black hole would be bright in X-rays (and radio), but Chandra and ATCA saw neither, so the IR comes from star formation."
+    },
+    {
+     "id": "q38",
+     "num": "38",
+     "type": "mc",
+     "prompt": "Image C shows a portion of the Abell 400 galaxy cluster. Which letter is NGC 1128?",
+     "points": 2,
+     "topic": "f",
+     "answerSource": "key",
+     "explanation": "NGC 1128 is the brightest, central dumbbell galaxy of Abell 400 (it looks like a double nucleus): letter E.",
+     "figures": [
+      {
+       "src": 2,
+       "page": 2,
+       "imgs": [
+        "p2i3"
+       ]
+      }
+     ],
+     "choices": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+     ],
+     "answer": 4
+    },
+    {
+     "id": "q39",
+     "num": "39",
+     "type": "short",
+     "prompt": "Image E shows the radio source in NGC 1128. Identify it.",
+     "points": 2,
+     "topic": "f",
+     "answerSource": "key",
+     "explanation": "Image E is 3C 75 in Abell 400: pink radio jets twisting around each other over blue X-ray cluster gas. (On the test, students picked the image letter: E.)",
+     "figures": [
+      {
+       "src": 2,
+       "page": 2,
+       "box": [
+        0.505,
+        0.4,
+        0.835,
+        0.648
+       ]
+      }
+     ],
+     "accept": [
+      "3C 75",
+      "Abell 400",
+      "NGC 1128",
+      "Abell 400/NGC 1128/3C 75"
+     ]
+    },
+    {
+     "id": "q40",
+     "num": "40",
+     "type": "free",
+     "prompt": "Describe what is causing this radio source (3C 75).",
+     "points": 4,
+     "topic": "c",
+     "answerSource": "key",
+     "explanation": "The two jet pairs are bent and intertwined as the black holes orbit and move through the cluster's hot gas.",
+     "figures": [
+      {
+       "src": 2,
+       "page": 2,
+       "box": [
+        0.505,
+        0.4,
+        0.835,
+        0.648
+       ]
+      }
+     ],
+     "rubric": [
+      {
+       "text": "Two supermassive black holes",
+       "pts": 1
+      },
+      {
+       "text": "In a binary system (bound to each other)",
+       "pts": 1
+      },
+      {
+       "text": "Spiraling toward each other",
+       "pts": 1
+      },
+      {
+       "text": "Will eventually merge",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Two supermassive black holes, each launching radio jets, form a bound binary in NGC 1128. They are spiraling toward each other and will eventually merge; their motion through the cluster gas twists the jets."
+    }
+   ]
+  },
+  {
+   "title": "Part 3: Calculation and Interpretation",
+   "questions": [
+    {
+     "id": "q41",
+     "num": "41",
+     "type": "numeric",
+     "prompt": "How far away is an object with a parallax angle of 0.065 arcseconds? Round your answer to 4 significant digits.",
+     "points": 2,
+     "topic": "e",
+     "answerSource": "key",
+     "explanation": "d = 1/p = 1/0.065 = 15.38 pc.",
+     "value": 15.38,
+     "tol": 0.01,
+     "unit": "pc"
+    },
+    {
+     "id": "q42",
+     "num": "42",
+     "type": "numeric",
+     "prompt": "A star with a spectral type F6 (main sequence) has an apparent magnitude of 2.7. How far away is the object in parsecs? Give your answer in 2 significant digits.",
+     "points": 2,
+     "topic": "g",
+     "answerSource": "key",
+     "explanation": "Spectroscopic parallax: an F6 V star has M ≈ +3.5 to +4.0. With the key's M ≈ 4.0, d = 10^((2.7 − 4.0 + 5)/5) = 5.5 pc; with M ≈ 3.6, d ≈ 6.6 pc, so the answer depends on the assumed M.",
+     "value": 5.5,
+     "tol": 1.5,
+     "unit": "pc"
+    },
+    {
+     "id": "q43",
+     "num": "43",
+     "type": "numeric",
+     "prompt": "In 2014 the supernova SN 2014J was observed. It had an apparent magnitude of 10.5. Estimate the distance to the event.",
+     "points": 2,
+     "topic": "e",
+     "answerSource": "key",
+     "explanation": "SN 2014J was a Type Ia, so M ≈ −19.3. d = 10^((10.5 + 19.3 + 5)/5) = 10^6.96 ≈ 9.1 × 10⁶ pc (about 10⁷ pc; the key accepts both).",
+     "value": 9100000.0,
+     "tol": 1000000.0,
+     "unit": "pc"
+    },
+    {
+     "id": "q44",
+     "num": "44",
+     "type": "numeric",
+     "prompt": "An RR Lyrae variable with the light curve shown has a period of 0.54 days. How far is this object in parsecs?",
+     "points": 3,
+     "topic": "e",
+     "answerSource": "corrected",
+     "explanation": "RR Lyrae all have M ≈ +0.6 (about +0.5 to +0.8). The light curve's mean I magnitude is about 16.1, so d = 10^((16.1 − 0.6 + 5)/5) ≈ 12,600 pc. The key's 50,615 pc would need M ≈ −2.4, far too bright for an RR Lyrae, so it was corrected.",
+     "figures": [
+      {
+       "page": 4,
+       "imgs": [
+        "p4i1"
+       ]
+      }
+     ],
+     "value": 12500,
+     "tol": 2500,
+     "unit": "pc"
+    },
+    {
+     "id": "q45",
+     "num": "45",
+     "type": "free",
+     "prompt": "Refer to Image F. State the relationship between the objects which share a common line of best fit.",
+     "points": 2,
+     "topic": "e",
+     "answerSource": "key",
+     "explanation": "At a common distance, apparent magnitude tracks luminosity, so cluster members line up along one Tully-Fisher relation.",
+     "context": "Image F (image packet) is a Tully-Fisher (TF) graph: apparent magnitude vs. log W (rotational velocity) for spiral galaxies, with two parallel lines of best fit separated by ΔD.",
+     "figures": [
+      {
+       "src": 2,
+       "page": 2,
+       "imgs": [
+        "p2i6"
+       ]
+      }
+     ],
+     "rubric": [
+      {
+       "text": "They belong to the same galaxy cluster (so they are at about the same distance)",
+       "pts": 2
+      }
+     ],
+     "modelAnswer": "Galaxies on the same line belong to the same galaxy cluster, so they are all at about the same distance from us."
+    },
+    {
+     "id": "q46",
+     "num": "46",
+     "type": "free",
+     "prompt": "What is the difference, regarding distance, between objects towards the top right of the TF graph and those towards the bottom left?",
+     "points": 3,
+     "topic": "e",
+     "answerSource": "key",
+     "explanation": "Same luminosity but brighter apparent magnitude means a smaller distance.",
+     "context": "Image F (image packet) is a Tully-Fisher (TF) graph: apparent magnitude vs. log W (rotational velocity) for spiral galaxies, with two parallel lines of best fit separated by ΔD.",
+     "figures": [
+      {
+       "src": 2,
+       "page": 2,
+       "imgs": [
+        "p2i6"
+       ]
+      }
+     ],
+     "rubric": [
+      {
+       "text": "Objects towards the top (upper line) are closer",
+       "pts": 2
+      },
+      {
+       "text": "Because at the same rotation speed (same luminosity) they look brighter; the vertical offset ΔD reflects the difference in distance modulus",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Per the key, objects towards the top right are closer than those towards the bottom left. For the same rotation speed (and so the same luminosity), galaxies on the upper line appear brighter (smaller apparent magnitude), so their cluster is closer; the offset ΔD is the difference in distance modulus."
+    },
+    {
+     "id": "q47",
+     "num": "47",
+     "type": "free",
+     "prompt": "What is the relationship between the size of a spiral galaxy and its rotational velocity?",
+     "points": 2,
+     "topic": "e",
+     "answerSource": "key",
+     "explanation": "More mass means stronger gravity, which requires faster orbits.",
+     "rubric": [
+      {
+       "text": "Larger (more massive, more luminous) spiral galaxies rotate faster",
+       "pts": 2
+      }
+     ],
+     "modelAnswer": "Larger, more massive (more luminous) spiral galaxies have higher rotational velocities; this is the basis of the Tully-Fisher relation (L ∝ v⁴)."
+    },
+    {
+     "id": "q48",
+     "num": "48",
+     "type": "numeric",
+     "prompt": "The Hα absorption line (rest wavelength 6562.8 Å) of a galaxy was observed at 6662.8 Å. Calculate the recessional velocity of the galaxy in km/s. Round your answer to 1 decimal place.",
+     "points": 3,
+     "topic": "e",
+     "answerSource": "key",
+     "explanation": "v = (Δλ/λ₀)c = (100 / 6562.8) × 299,792 km/s = 4,568.1 km/s (the key gives 4568.05).",
+     "value": 4568.1,
+     "tol": 5,
+     "unit": "km/s"
+    },
+    {
+     "id": "q49",
+     "num": "49",
+     "type": "numeric",
+     "prompt": "Based on your answer to the previous question, how far away would the galaxy be in megaparsecs?",
+     "points": 3,
+     "topic": "e",
+     "answerSource": "key",
+     "explanation": "d = v/H₀ = 4,568 / 70 = 65.3 Mpc (or 61.7 Mpc with H₀ = 74); the key accepts 61.73-65.26 Mpc.",
+     "value": 63.5,
+     "tol": 1.8,
+     "unit": "Mpc"
+    }
+   ]
+  }
+ ]
+}

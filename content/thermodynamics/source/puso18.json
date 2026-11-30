@@ -1,0 +1,810 @@
+{
+ "id": "puso18",
+ "title": "Princeton (PUSO) Invitational 2018",
+ "tournament": "Princeton (PUSO) Invitational",
+ "year": 2018,
+ "division": "C",
+ "timeLimit": 25,
+ "officialKey": true,
+ "notes": "Answers and partial-credit rubrics are from the official key. No answers needed correcting (the key's working for 6 has a typo, 1/5 for 1.5, but its 220 K is right). Problem 35 is split into final temperature (3 pt) and final state (2 pt), as the key graded it. A few multiple-choice keys (25, 27, 28) are debatable; the explanations say why.",
+ "skipped": [],
+ "sections": [
+  {
+   "title": "Written Test",
+   "questions": [
+    {
+     "id": "q1",
+     "num": "1",
+     "type": "short",
+     "prompt": "The entropy S of an ideal gas is related to W, the number of microstates corresponding to the gas's macrostate, by S = k log W for some constant k. The formula is named after a German physicist. What is his name? (Hint: the constant k ≈ 1.38 × 10⁻²³ J/K is also named after him.)",
+     "points": 1,
+     "topic": "e",
+     "answerSource": "key",
+     "explanation": "S = k ln W is Boltzmann's entropy formula (it's engraved on his tombstone), and k is Boltzmann's constant. (He was Austrian, though the test calls him German.)",
+     "accept": [
+      "Boltzmann",
+      "Ludwig Boltzmann"
+     ]
+    },
+    {
+     "id": "q2",
+     "num": "2",
+     "type": "numeric",
+     "prompt": "Calculate the work performed by 0.50 moles of oxygen expanding isothermally at 25 °C from 1.0 to 0.25 atm of pressure.",
+     "points": 5,
+     "topic": "f",
+     "answerSource": "key",
+     "explanation": "W = nRT ln(Pi/Pf) = 0.50 × 8.314 × 298 × ln 4 = 1717 J ≈ 1700 J. Isothermally V ∝ 1/P, so the volume quadruples.",
+     "value": 1717,
+     "tol": 30,
+     "unit": "J"
+    },
+    {
+     "id": "q3",
+     "num": "3",
+     "type": "free",
+     "prompt": "Sketch the Carnot cycle of a heat engine on a pressure vs. volume graph (no numbers needed). Identify the type of process for each leg, and draw arrows on each leg to show direction.",
+     "points": 5,
+     "topic": "g",
+     "answerSource": "key",
+     "explanation": "Adiabats (PV^γ constant) are steeper than isotherms (PV constant); a clockwise loop means net work is done by the gas.",
+     "rubric": [
+      {
+       "text": "Correct shape: a closed figure of four curved sides, two shallow (isotherms) and two steeper (adiabats), all sloping down to the right",
+       "pts": 2
+      },
+      {
+       "text": "Each leg labeled correctly: isothermal expansion (top), adiabatic expansion, isothermal compression (bottom), adiabatic compression (0.5 pt each)",
+       "pts": 2
+      },
+      {
+       "text": "Arrows going clockwise (expansion along the upper path, compression along the lower path)",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "On a P–V graph: starting at the upper left, isothermal expansion at TH (shallow curve down to the right), then adiabatic expansion (steeper curve down to the right) to the cold isotherm, then isothermal compression at TC (shallow curve back to the left), then adiabatic compression (steep curve up to the left) back to the start. Arrows run clockwise for a heat engine."
+    },
+    {
+     "id": "q4",
+     "num": "4",
+     "type": "numeric",
+     "prompt": "Find the minimum amount of work needed to extract 1.4 J of heat from a body at 50. °C when the temperature of the environment is 125 °C.",
+     "points": 5,
+     "topic": "g",
+     "answerSource": "key",
+     "explanation": "The minimum is set by a Carnot refrigerator: W = Qc(TH − TC)/TC = 1.4 J × (398 − 323)/323 = 0.325 J.",
+     "value": 0.325,
+     "tol": 0.005,
+     "unit": "J"
+    },
+    {
+     "id": "q5",
+     "num": "5",
+     "type": "numeric",
+     "prompt": "What is the thermal efficiency of the associated Carnot cycle for Problem 4 (50. °C and 125 °C)?",
+     "points": 2,
+     "topic": "g",
+     "answerSource": "key",
+     "explanation": "η = 1 − TC/TH = (398 − 323)/398 = 0.188.",
+     "value": 0.188,
+     "tol": 0.002
+    },
+    {
+     "id": "q6",
+     "num": "6",
+     "type": "numeric",
+     "prompt": "An ideal monatomic gas expands adiabatically to a volume 1.5 times its initial volume. The initial temperature is 15 °C. Find the final temperature. (γ = 5/3 for an ideal monatomic gas.)",
+     "points": 5,
+     "topic": "f",
+     "answerSource": "key",
+     "explanation": "For an adiabatic process TV^(γ−1) is constant: Tf = Ti(Vi/Vf)^(γ−1) = 288 K × 1.5^(−2/3) = 288 × 0.763 = 220 K (−53 °C). (The key's working shows (1/5)^(−2/3), a typo for 1.5^(−2/3); its 0.76 and 220 K are right.)",
+     "value": 220,
+     "tol": 2,
+     "unit": "K"
+    },
+    {
+     "id": "q7",
+     "num": "7",
+     "type": "free",
+     "prompt": "Derive the heat capacity ratio γ for an ideal diatomic gas by counting degrees of freedom, using γ = 1 + 2/f for a molecule with f degrees of freedom. Explain your answer (a correct γ without explanation is worth half credit).",
+     "points": 2,
+     "topic": "f",
+     "answerSource": "key",
+     "explanation": "Each degree of freedom adds ½R to Cv: Cv = 5/2 R, Cp = 7/2 R, γ = 7/5.",
+     "rubric": [
+      {
+       "text": "γ = 7/5 = 1.4",
+       "pts": 1
+      },
+      {
+       "text": "f = 5",
+       "pts": 0.5
+      },
+      {
+       "text": "Explanation: 3 translational + 2 rotational degrees of freedom (rotation about the bond axis doesn't count; vibrations are frozen out)",
+       "pts": 0.5
+      }
+     ],
+     "modelAnswer": "A diatomic molecule has 3 translational and 2 rotational degrees of freedom (rotation about its own axis doesn't count, and vibration isn't active at ordinary temperatures), so f = 5 and γ = 1 + 2/5 = 7/5 = 1.4."
+    },
+    {
+     "id": "q8",
+     "num": "8",
+     "type": "short",
+     "prompt": "On a P–V diagram like the one in Problem 3, how does one graphically interpret the work done by the heat engine?",
+     "points": 1,
+     "topic": "g",
+     "answerSource": "key",
+     "explanation": "Net work per cycle is ∮P dV, the area enclosed by the loop.",
+     "accept": [
+      "area inside the enclosed region",
+      "area enclosed by the cycle",
+      "area inside the loop",
+      "enclosed area",
+      "the area enclosed"
+     ]
+    },
+    {
+     "id": "q9",
+     "num": "9",
+     "type": "short",
+     "prompt": "State the first law of thermodynamics (closed system) in terms of the change in internal energy ΔU, heat supplied to the system Q and work done by the system W.",
+     "points": 2,
+     "topic": "e",
+     "answerSource": "key",
+     "explanation": "Energy in as heat raises U, and energy out as work lowers it: ΔU = Q − W (with W the work done by the system).",
+     "accept": [
+      "ΔU = Q − W",
+      "ΔU = Q - W",
+      "dU = Q - W",
+      "U = Q - W",
+      "Q = ΔU + W"
+     ]
+    },
+    {
+     "id": "q10",
+     "num": "10",
+     "type": "short",
+     "prompt": "Fill in the blank: ________ is a well-known thought experiment that postulates how the second law of thermodynamics might be violated. The namesake agent controls a small door between two chambers of gas, A and B, opening and shutting it so that fast molecules pass from A to B while slow molecules remain in A. Chamber B heats up while chamber A cools down.",
+     "points": 1,
+     "topic": "h",
+     "answerSource": "key",
+     "explanation": "James Clerk Maxwell proposed the 'demon' in 1867.",
+     "accept": [
+      "Maxwell's demon",
+      "Maxwell demon",
+      "Maxwells demon"
+     ]
+    },
+    {
+     "id": "q11",
+     "num": "11",
+     "type": "short",
+     "prompt": "Which French physicist is credited with the first formulation of the second law of thermodynamics in 1824? (He showed that there are limits to transforming heat into work.)",
+     "points": 1,
+     "topic": "h",
+     "answerSource": "key",
+     "explanation": "Sadi Carnot's 1824 Reflections on the Motive Power of Fire showed that engine efficiency is limited by the reservoir temperatures.",
+     "accept": [
+      "Carnot",
+      "Sadi Carnot",
+      "Nicolas Léonard Sadi Carnot"
+     ]
+    },
+    {
+     "id": "q12",
+     "num": "12",
+     "type": "free",
+     "prompt": "There are many equivalent statements of the second law of thermodynamics. Give any statement of the second law.",
+     "points": 2,
+     "topic": "e",
+     "answerSource": "key",
+     "explanation": "All these statements are logically equivalent: violating one would let you violate the others.",
+     "rubric": [
+      {
+       "text": "Any correct statement, e.g. the total entropy of an isolated system never decreases; heat never flows from cold to hot on its own (Clausius); no cyclic engine can turn heat from a single reservoir entirely into work (Kelvin-Planck); no engine is more efficient than a Carnot engine",
+       "pts": 2
+      }
+     ],
+     "modelAnswer": "The total entropy of an isolated system can never decrease over time. (Other accepted forms: Clausius, Kelvin-Planck, Kelvin, or the Carnot efficiency limit.)"
+    },
+    {
+     "id": "q13",
+     "num": "13",
+     "type": "free",
+     "prompt": "Two statements of the second law are attributed to Lord Kelvin and Rudolf Clausius. State either one. If one of them was your answer to Problem 12, you must state the other. (Hint: one concerns a heat engine, the other heat transfer between two bodies.)",
+     "points": 1,
+     "topic": "e",
+     "answerSource": "key",
+     "explanation": "The Clausius statement is about refrigerators/heat flow; the Kelvin statement is about heat engines.",
+     "rubric": [
+      {
+       "text": "A correct Clausius or Kelvin(-Planck) statement, different from the one given in Problem 12",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Clausius: heat can never pass from a colder to a warmer body without some other change occurring at the same time. Kelvin(-Planck): it is impossible for a cyclic device to absorb heat from a single reservoir and turn it entirely into work."
+    },
+    {
+     "id": "q14",
+     "num": "14",
+     "type": "free",
+     "prompt": "Why might this thought experiment violate the second law of thermodynamics?",
+     "points": 1,
+     "topic": "e",
+     "answerSource": "key",
+     "explanation": "That contradicts both the entropy statement and the Clausius statement of the second law.",
+     "context": "Maxwell's demon (Problem 10): an agent sorts gas molecules with a small door so that fast molecules collect in chamber B and slow ones stay in chamber A, making B hotter and A colder.",
+     "rubric": [
+      {
+       "text": "Heat goes from the cold chamber to the hot one with no work, so the total entropy decreases",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "The gas's entropy decreases: the cold chamber gets colder and the hot one hotter, with heat effectively flowing from cold to hot without any work input."
+    },
+    {
+     "id": "q15",
+     "num": "15",
+     "type": "free",
+     "prompt": "Why might this thought experiment not actually violate the second law? Give a brief explanation (several answers are acceptable).",
+     "points": 1,
+     "topic": "e",
+     "answerSource": "key",
+     "explanation": "Szilard, Brillouin, Landauer and Bennett showed that information processing has an entropy cost.",
+     "context": "Maxwell's demon (Problem 10): an agent sorts gas molecules with a small door so that fast molecules collect in chamber B and slow ones stay in chamber A, making B hotter and A colder.",
+     "rubric": [
+      {
+       "text": "The demon itself generates entropy, e.g. by measuring molecules or erasing its memory (Landauer's principle), operating the door, etc., at least offsetting the gas's decrease",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "The demon is part of the system: measuring the molecules and storing or erasing that information (Landauer's principle), and operating the door, generate at least as much entropy as the sorting removes, so total entropy doesn't decrease."
+    },
+    {
+     "id": "q16",
+     "num": "16",
+     "type": "free",
+     "prompt": "Describe James Joule's paddle wheel experiment, which gave him an estimate for the mechanical equivalent of heat (4.1868 J/cal by his calculation).",
+     "points": 1,
+     "topic": "h",
+     "answerSource": "key",
+     "explanation": "This showed heat and work are interchangeable forms of energy, supporting the first law.",
+     "rubric": [
+      {
+       "text": "A falling weight turned a paddle wheel in an insulated container of water; Joule compared the work done (from the weight's fall) with the water's temperature rise",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "A weight falling under gravity turned a paddle wheel immersed in an insulated container of water. The friction of the paddles warmed the water. Comparing the mechanical work (weight × distance fallen) with the heat gained by the water (mass × c × ΔT) gave the work equivalent of a unit of heat."
+    },
+    {
+     "id": "q17",
+     "num": "17",
+     "type": "mc",
+     "prompt": "This temperature scale is defined with absolute zero at 0 and the triple point of water at approximately 492.",
+     "points": 1,
+     "topic": "a",
+     "answerSource": "key",
+     "explanation": "Rankine uses Fahrenheit-sized degrees from absolute zero: 273.16 K × 1.8 = 491.69 °R.",
+     "choices": [
+      "Celsius",
+      "Rømer",
+      "Rankine",
+      "Kelvin",
+      "None of the above"
+     ],
+     "answer": 2
+    },
+    {
+     "id": "q18",
+     "num": "18",
+     "type": "mc",
+     "prompt": "Which of the following is a cgs unit of energy?",
+     "points": 1,
+     "topic": "a",
+     "answerSource": "key",
+     "explanation": "The erg (1 g·cm²/s² = 10⁻⁷ J) is the cgs energy unit; the dyne is the cgs unit of force and the joule is SI.",
+     "choices": [
+      "Joule",
+      "Erg",
+      "British Thermal Unit, BTU",
+      "Dyne",
+      "None of the above"
+     ],
+     "answer": 1
+    },
+    {
+     "id": "q19",
+     "num": "19",
+     "type": "mc",
+     "prompt": "In the Fahrenheit scale, 0 degrees is defined as which of the following?",
+     "points": 1,
+     "topic": "a",
+     "answerSource": "key",
+     "explanation": "Fahrenheit set 0 °F at the temperature of a mixture of ice, water and ammonium chloride (a brine).",
+     "choices": [
+      "The point at which pure water freezes.",
+      "The point at which ethyl alcohol freezes.",
+      "Approximately the point at which brine water freezes.",
+      "Approximately the point at which it is too cold to go skiing.",
+      "None of the above."
+     ],
+     "answer": 2
+    },
+    {
+     "id": "q20",
+     "num": "20",
+     "type": "mc",
+     "prompt": "Which of the following is a true statement about temperature scales?",
+     "points": 1,
+     "topic": "a",
+     "answerSource": "key",
+     "explanation": "Each choice has a false part: absolute temperature matters (scales differ by more than a constant), the kelvin is defined through a physical constant (Boltzmann's), not sensors, and the thermodynamic temperature scale was founded on heat engines (Kelvin's Carnot-based definition).",
+     "choices": [
+      "From a theoretical standpoint, only differences in temperatures are important; temperature scales are equivalent up to an additive constant.",
+      "Originally \"degrees\" were defined as the height of an expanding column of mercury; now scales like the Kelvin scale are defined completely independently of any physical phenomenon.",
+      "Originally \"degrees\" were inaccurately defined by the expansion of physical materials; modern scales are defined via electronic sensors.",
+      "The modern interpretation of temperature is related to the average kinetic energy of a material's molecules; the modern interpretation has nothing to do with heat engines.",
+      "None of the above."
+     ],
+     "answer": 4
+    },
+    {
+     "id": "q21",
+     "num": "21",
+     "type": "mc",
+     "prompt": "Which of the following is true about the Kelvin and Celsius scales?\nI. 0 on the Kelvin scale represents the freezing point of water.\nII. The Kelvin scale is defined with 273.15 as the freezing point of water.\nIII. The Celsius scale is defined with 0.01 as the triple point of water.",
+     "points": 1,
+     "topic": "a",
+     "answerSource": "key",
+     "explanation": "0 K is absolute zero (I false). Before 2019 the kelvin was defined by the triple point at 273.16 K, not the freezing point (II false), and Celsius was defined as K − 273.15, which puts the triple point at exactly 0.01 °C (III true).",
+     "choices": [
+      "I only",
+      "II only",
+      "III only",
+      "II and III only",
+      "None of the choices are correct"
+     ],
+     "answer": 2
+    },
+    {
+     "id": "q22a",
+     "num": "22a",
+     "type": "numeric",
+     "prompt": "Convert 1600 joules to kilojoules.",
+     "points": 0.5,
+     "topic": "a",
+     "answerSource": "key",
+     "explanation": "1600 J ÷ 1000 = 1.6 kJ.",
+     "value": 1.6,
+     "tol": 0.01,
+     "unit": "kJ"
+    },
+    {
+     "id": "q22b",
+     "num": "22b",
+     "type": "numeric",
+     "prompt": "Convert 100 calories to joules.",
+     "points": 0.5,
+     "topic": "a",
+     "answerSource": "key",
+     "explanation": "100 cal × 4.184 J/cal = 418.4 J.",
+     "value": 418.4,
+     "tol": 1,
+     "unit": "J"
+    },
+    {
+     "id": "q22c",
+     "num": "22c",
+     "type": "numeric",
+     "prompt": "Convert 1600 joules to BTU.",
+     "points": 0.5,
+     "topic": "a",
+     "answerSource": "key",
+     "explanation": "1600 J ÷ 1055 J/BTU = 1.517 BTU.",
+     "value": 1.517,
+     "tol": 0.01,
+     "unit": "BTU"
+    },
+    {
+     "id": "q22d",
+     "num": "22d",
+     "type": "numeric",
+     "prompt": "Convert −187 °C to °F.",
+     "points": 0.5,
+     "topic": "a",
+     "answerSource": "key",
+     "explanation": "°F = −187 × 9/5 + 32 = −336.6 + 32 = −304.6 °F.",
+     "value": -304.6,
+     "tol": 0.3,
+     "unit": "°F"
+    },
+    {
+     "id": "q22e",
+     "num": "22e",
+     "type": "numeric",
+     "prompt": "Convert 376.5 °C to Rankine.",
+     "points": 0.5,
+     "topic": "a",
+     "answerSource": "key",
+     "explanation": "°R = (°C + 273.15) × 9/5 = 649.65 × 1.8 = 1169.37 °R.",
+     "value": 1169.37,
+     "tol": 0.5,
+     "unit": "°R"
+    },
+    {
+     "id": "q23",
+     "num": "23",
+     "type": "mc",
+     "prompt": "In the Debye model:",
+     "points": 1,
+     "topic": "b",
+     "answerSource": "key",
+     "explanation": "Debye's model reproduces the Dulong-Petit limit (3R) at high T and the observed T³ law at low T, which the Einstein model got wrong.",
+     "choices": [
+      "The heat capacity of many solids is accurately predicted to be constant at high temperatures, and proportional to T³ at low temperatures.",
+      "The heat capacity of many solids is accurately predicted to be constant at high temperatures, but it inaccurately predicts the heat capacity to be proportional to T³ at low temperatures due to quantum considerations.",
+      "The heat capacity of many solids is inaccurately predicted to be proportional to T³ at all temperatures.",
+      "The heat capacity of many solids is inaccurately predicted to be constant at all temperatures.",
+      "None of the above."
+     ],
+     "answer": 0
+    },
+    {
+     "id": "q24",
+     "num": "24",
+     "type": "mc",
+     "prompt": "Which of the following is true at low temperatures?",
+     "points": 1,
+     "topic": "f",
+     "answerSource": "key",
+     "explanation": "At low temperatures molecules move slowly, so intermolecular attractions matter and gases deviate from ideal behavior. Heat capacity of solids drops toward 0 (not 3R), and entropy approaches a well-defined minimum.",
+     "choices": [
+      "The heat capacity of many solids is constant and equal to 3R.",
+      "Entropy becomes poorly defined.",
+      "The ideal gas law breaks down because gas molecules become closer together.",
+      "The ideal gas law breaks down because interactions between gas molecules become significant.",
+      "None of the above."
+     ],
+     "answer": 3
+    },
+    {
+     "id": "q25",
+     "num": "25",
+     "type": "mc",
+     "prompt": "Which of the following statements is true?",
+     "points": 1,
+     "topic": "f",
+     "answerSource": "key",
+     "explanation": "The key's answer is 'none': the Maxwell-Boltzmann distribution only holds for a gas in thermal equilibrium, so no pressure/temperature condition makes it 'always' true (a gas that isn't in equilibrium doesn't follow it).",
+     "choices": [
+      "The distribution of speeds of gas molecules always follows a Boltzmann distribution.",
+      "The distribution of speeds of gas molecules always follows a Boltzmann distribution when the pressure is high enough and the temperature is low enough.",
+      "The distribution of speeds of gas molecules always follows a Boltzmann distribution when the pressure is low enough and the temperature is high enough.",
+      "The distribution of speeds of gas molecules can never follow a Boltzmann distribution.",
+      "None of the above."
+     ],
+     "answer": 4
+    },
+    {
+     "id": "q26",
+     "num": "26",
+     "type": "mc",
+     "prompt": "Alice, Lawrence and Derek are cold. To warm them up, Alice shines a really bright light on Lawrence and Derek until their palms are sweaty. How is heat transferred to Lawrence and Derek?",
+     "points": 1,
+     "topic": "d",
+     "answerSource": "key",
+     "explanation": "Light is electromagnetic radiation; it carries energy without needing a medium.",
+     "choices": [
+      "Conduction",
+      "Convection",
+      "Radiation",
+      "Both conduction and convection",
+      "None of the above"
+     ],
+     "answer": 2
+    },
+    {
+     "id": "q27",
+     "num": "27",
+     "type": "mc",
+     "prompt": "Alice shines her huge light on a frozen pond. After a while the ice melts and the pond water begins to heat up. How is heat transferred from the top layer of water to the rest of the pond?",
+     "points": 1,
+     "topic": "d",
+     "answerSource": "key",
+     "explanation": "The key's answer: water heated from the top becomes less dense (above 4 °C) and stays on top, so there's no convection current; heat moves down by conduction. (Between 0 and 4 °C warmed water actually sinks, so this is debatable.)",
+     "choices": [
+      "Conduction",
+      "Convection",
+      "Radiation",
+      "Both conduction and convection",
+      "None of the above"
+     ],
+     "answer": 0
+    },
+    {
+     "id": "q28",
+     "num": "28",
+     "type": "mc",
+     "prompt": "For an ideal gas, how many variables are needed to define its thermodynamic state?",
+     "points": 1,
+     "topic": "f",
+     "answerSource": "key",
+     "explanation": "The key's answer is 3 (e.g. P, V and n; then PV = nRT gives T). For a fixed amount of gas, two variables would suffice.",
+     "choices": [
+      "Infinite",
+      "1",
+      "2",
+      "3",
+      "None of the above"
+     ],
+     "answer": 3
+    },
+    {
+     "id": "q29",
+     "num": "29",
+     "type": "mc",
+     "prompt": "Which is true of entropy?",
+     "points": 1,
+     "topic": "e",
+     "answerSource": "key",
+     "explanation": "A system's entropy can decrease (if it loses heat); ΔS = Q/T only for reversible heat flow; the third law fixes absolute entropy (S = 0 for a perfect crystal at 0 K); and entropy is a state function.",
+     "choices": [
+      "During some process, the entropy of a system can never decrease.",
+      "Given the temperature and heat, the entropy change of a system during some process can be calculated.",
+      "Entropy can only be defined up to some additive constant.",
+      "Because the entropy change during a process depends on the heat, entropy is not a state function.",
+      "None of the above."
+     ],
+     "answer": 4
+    },
+    {
+     "id": "q30",
+     "num": "30",
+     "type": "mc",
+     "prompt": "Call the degrees of freedom of a system the number of state variables that can be freely chosen. A mixture of two non-reacting gases has how many degrees of freedom?",
+     "points": 1,
+     "topic": "c",
+     "answerSource": "key",
+     "explanation": "Gibbs phase rule: F = C − P + 2 = 2 − 1 + 2 = 3 (e.g. T, P and composition).",
+     "choices": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "None of the above"
+     ],
+     "answer": 2
+    },
+    {
+     "id": "q31",
+     "num": "31",
+     "type": "mc",
+     "prompt": "A system consists of a single substance present in 3 phases. How many degrees of freedom are there?",
+     "points": 1,
+     "topic": "c",
+     "answerSource": "key",
+     "explanation": "F = 1 − 3 + 2 = 0: the triple point is a fixed T and P, and 0 isn't among the choices.",
+     "choices": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "None of the above"
+     ],
+     "answer": 4
+    },
+    {
+     "id": "q32",
+     "num": "32",
+     "type": "mc",
+     "prompt": "Which of the following is true for a system at constant temperature and volume?",
+     "points": 1,
+     "topic": "e",
+     "answerSource": "key",
+     "explanation": "At constant T and V, the Helmholtz energy A is the relevant potential: −ΔA is the maximum work, and A is minimized (not maximized) at equilibrium. Gibbs energy is the potential for constant T and P.",
+     "choices": [
+      "During some process, the magnitude of the change in Gibbs free energy represents the minimum amount of work that can be done by the system.",
+      "During some process, the magnitude of the change in the Helmholtz free energy represents the maximum amount of work that can be done by the system.",
+      "The Gibbs free energy is minimized at equilibrium.",
+      "The Helmholtz free energy is maximized at equilibrium.",
+      "None of the above."
+     ],
+     "answer": 1
+    },
+    {
+     "id": "q33",
+     "num": "33",
+     "type": "free",
+     "prompt": "Sketch a P–V graph of a substance in the liquid and gas states. Include and label: (a) the critical point; (b) the critical isotherm passing through the liquid-gas region; (c) an isotherm purely in the gas phase; (d) the saturated vapor curve; (e) the phases in the different regions.",
+     "points": 5,
+     "topic": "c",
+     "answerSource": "key",
+     "explanation": "Under the dome, liquid and vapor coexist at constant pressure (the vapor pressure), so isotherms are flat there.",
+     "rubric": [
+      {
+       "text": "Critical point at the top of the dome-shaped coexistence curve",
+       "pts": 1
+      },
+      {
+       "text": "Critical isotherm passing through the critical point with an inflection (flat) there",
+       "pts": 1
+      },
+      {
+       "text": "An isotherm above the critical isotherm, entirely in the gas region (hyperbola-like)",
+       "pts": 1
+      },
+      {
+       "text": "Saturated vapor curve: the right side of the dome",
+       "pts": 1
+      },
+      {
+       "text": "Regions labeled: liquid (left, steep), liquid + vapor (under the dome), vapor/gas (right), and gas/supercritical above the critical isotherm",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Draw a dome (coexistence curve) on P–V axes. Its peak is the critical point; its left branch is the saturated liquid curve and its right branch the saturated vapor curve. Below-critical isotherms are steep on the left (liquid), flat across the dome (liquid + vapor coexisting) and fall off on the right (vapor). The critical isotherm just touches the top of the dome with a horizontal inflection at the critical point. Isotherms at higher temperature lie above it, smooth hyperbola-like curves entirely in the gas phase."
+    },
+    {
+     "id": "q34a",
+     "num": "34a",
+     "type": "numeric",
+     "prompt": "Water has a heat of vaporization of 40.65 kJ/mol. What is its vapor pressure at 65 °C? (Use the normal boiling point, 100 °C at 760 torr.)",
+     "points": 2,
+     "topic": "c",
+     "answerSource": "key",
+     "explanation": "Clausius-Clapeyron: ln(P/760) = −(40650/8.314)(1/338.15 − 1/373.15) = −1.356, so P = 760 × 0.258 = 195.8 torr (26.1 kPa).",
+     "value": 195.8,
+     "tol": 3,
+     "unit": "torr"
+    },
+    {
+     "id": "q34b",
+     "num": "34b",
+     "type": "numeric",
+     "prompt": "Hexane has a vapor pressure of 213 torr at 40 °C and 836 torr at 80 °C. What is its heat of vaporization in kJ/mol?",
+     "points": 1,
+     "topic": "c",
+     "answerSource": "key",
+     "explanation": "ΔHvap = R ln(P₂/P₁)/(1/T₁ − 1/T₂) = 8.314 × ln(836/213)/(1/313.15 − 1/353.15) = 8.314 × 1.367/3.617 × 10⁻⁴ = 31.4 kJ/mol.",
+     "value": 31.4,
+     "tol": 0.4,
+     "unit": "kJ/mol"
+    },
+    {
+     "id": "q35a",
+     "num": "35a",
+     "type": "numeric",
+     "prompt": "What is the final temperature after thermal equilibrium is reached?",
+     "points": 3,
+     "topic": "c",
+     "answerSource": "key",
+     "explanation": "Warming the ice to 0 °C takes 515 J and melting it 16,700 J (17,215 J total). Cooling the water to 0 °C would release 33,488 J, so 16,273 J is left over to warm all 250 g: ΔT = 16,273/(0.250 × 4186) = 15.55 °C.",
+     "context": "A 50 g ice cube at −5 °C is placed into 200 g of warm water at 40 °C. No heat is lost to the environment. Specific heat of water 4186 J/kg·°C, of ice 2060 J/kg·°C; heat of fusion 334,000 J/kg.",
+     "value": 15.55,
+     "tol": 0.2,
+     "unit": "°C"
+    },
+    {
+     "id": "q35b",
+     "num": "35b",
+     "type": "mc",
+     "prompt": "What is the final state of the system?",
+     "points": 2,
+     "topic": "c",
+     "answerSource": "key",
+     "explanation": "The warm water has more than enough heat to melt all the ice (33,488 J available vs. 17,215 J needed), so everything ends up liquid at 15.55 °C.",
+     "context": "A 50 g ice cube at −5 °C is placed into 200 g of warm water at 40 °C. No heat is lost to the environment. Specific heat of water 4186 J/kg·°C, of ice 2060 J/kg·°C; heat of fusion 334,000 J/kg.",
+     "choices": [
+      "All liquid",
+      "All solid",
+      "A mix of ice and liquid water at 0 °C",
+      "Partly vapor"
+     ],
+     "answer": 0
+    },
+    {
+     "id": "q36",
+     "num": "36",
+     "type": "free",
+     "prompt": "A ring of mass M, specific heat C and inner radius R is originally at 0 °C. A sphere of mass m and radius r, originally at 100 °C, is placed on top of the ring. The two reach thermal equilibrium with no heat lost to the surroundings, and the sphere just barely passes through the ring. What is the specific heat of the sphere? Use ΔL = LαΔT, with αr for the ring and αs for the sphere.",
+     "points": 8,
+     "topic": "b",
+     "answerSource": "key",
+     "explanation": "Two conditions (heat balance and equal radii at the final temperature) determine the two unknowns, Tf and Cs.",
+     "rubric": [
+      {
+       "text": "Calorimetry: m·Cs(100 − Tf) = M·C·Tf",
+       "pts": 1
+      },
+      {
+       "text": "Ring expands: Rf = R(1 + αr·Tf)",
+       "pts": 2
+      },
+      {
+       "text": "Sphere shrinks: rf = r(1 + αs(Tf − 100)), and Rf = rf",
+       "pts": 2
+      },
+      {
+       "text": "Cs = (MC/m)·(r − R − 100rαs)/(R − r + 100Rαr)",
+       "pts": 3
+      }
+     ],
+     "modelAnswer": "Final radii must match: R(1 + αrTf) = r(1 + αs(Tf − 100)), so Tf = (r − R − 100rαs)/(Rαr − rαs). Heat balance: mCs(100 − Tf) = MCTf, so Cs = MCTf/[m(100 − Tf)]. Substituting gives Cs = (MC/m)·(r − R − 100rαs)/(R − r + 100Rαr)."
+    },
+    {
+     "id": "q37a",
+     "num": "37a",
+     "type": "free",
+     "prompt": "How long will it take for thermal equilibrium to be reached?",
+     "points": 1,
+     "topic": "d",
+     "answerSource": "key",
+     "explanation": "Newton's law of cooling: the heating rate is proportional to the remaining temperature difference, which shrinks but never hits zero.",
+     "context": "In the anime Kill la Kill, a character falls into a vat of boiling oil. Model Mako as a 2-dimensional circle of radius r (heat transfer area 2πr², both faces), mass m, specific heat c, initially at 0 °C, dunked into oil held at 300 °C. Heat transfer per unit area is q = kΔT (k is the heat transfer coefficient), and Mako heats up uniformly.",
+     "rubric": [
+      {
+       "text": "Never (only approached exponentially / infinite time)",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Never: the temperature approaches 300 °C exponentially, T = 300(1 − e^(−t/τ)), so equilibrium is reached only as t → ∞."
+    },
+    {
+     "id": "q37b",
+     "num": "37b",
+     "type": "free",
+     "prompt": "How long will it take for Mako to reach 150 °C?",
+     "points": 4,
+     "topic": "d",
+     "answerSource": "key",
+     "explanation": "150 °C is halfway to 300 °C, so the time is one 'half-life' of the exponential: τ ln 2 with τ = mc/(2πr²k).",
+     "context": "In the anime Kill la Kill, a character falls into a vat of boiling oil. Model Mako as a 2-dimensional circle of radius r (heat transfer area 2πr², both faces), mass m, specific heat c, initially at 0 °C, dunked into oil held at 300 °C. Heat transfer per unit area is q = kΔT (k is the heat transfer coefficient), and Mako heats up uniformly.",
+     "rubric": [
+      {
+       "text": "Differential equation: mc dT/dt = 2πr²k(300 − T)",
+       "pts": 2
+      },
+      {
+       "text": "Solution: T(t) = 300(1 − exp(−2πr²kt/(mc)))",
+       "pts": 1
+      },
+      {
+       "text": "t = mc·ln 2/(2πr²k)",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "mc dT/dt = 2πr²k(300 − T) gives T(t) = 300[1 − exp(−2πr²kt/(mc))]. Setting T = 150 °C (half the difference): t = (mc/(2πr²k)) ln 2."
+    },
+    {
+     "id": "q38",
+     "num": "38",
+     "type": "free",
+     "prompt": "Refining the model, assume Mako expands as she heats up: ΔA = AαΔT, where A is her original area and α the thermal (area) expansion coefficient. How long will it take for Mako to reach 150 °C?",
+     "points": 8,
+     "topic": "d",
+     "answerSource": "key",
+     "explanation": "With α = 0 this reduces to Problem 37's (mc/2πr²k) ln 2; expansion adds area and speeds up the heating.",
+     "context": "In the anime Kill la Kill, a character falls into a vat of boiling oil. Model Mako as a 2-dimensional circle of radius r (heat transfer area 2πr², both faces), mass m, specific heat c, initially at 0 °C, dunked into oil held at 300 °C. Heat transfer per unit area is q = kΔT (k is the heat transfer coefficient), and Mako heats up uniformly.",
+     "rubric": [
+      {
+       "text": "Differential equation: dT/[(1 + αT)(300 − T)] = (2πr²k/(mc)) dt",
+       "pts": 4
+      },
+      {
+       "text": "Integrated form, e.g. ln[300(1 + αT)/(300 − T)] = (1 + 300α)(2πr²k/(mc))t",
+       "pts": 3
+      },
+      {
+       "text": "t = mc·ln(2 + 300α)/[2πr²k(1 + 300α)]",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "The area grows as A(1 + αT), so mc dT/dt = 2πr²k(1 + αT)(300 − T). Using partial fractions, ∫dT/[(1 + αT)(300 − T)] = ln[300(1 + αT)/(300 − T)]/(1 + 300α). Setting T = 150: t = mc·ln(2 + 300α)/[2πr²k(1 + 300α)]."
+    }
+   ],
+   "context": "For calculation problems, show your work and include units."
+  }
+ ]
+}

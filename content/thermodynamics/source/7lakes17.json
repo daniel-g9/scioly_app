@@ -1,0 +1,971 @@
+{
+ "id": "7lakes17",
+ "title": "Seven Lakes Invitational 2017",
+ "tournament": "Seven Lakes Invitational",
+ "year": 2017,
+ "division": "C",
+ "timeLimit": 50,
+ "officialKey": true,
+ "notes": "Answers are from the official key. Two key answers were corrected: 1(i)iii (heat follows work, so 1, 2, 3, 4) and 1(k) (0.089 K, not 89 K). Question 5a (draw a Carnot engine diagram) was voided by the tournament and is left out, so the test is worth 204 of its original 210 points. Drawing questions are self-graded with the rubric.",
+ "skipped": [
+  {
+   "num": "5a",
+   "reason": "voided by the tournament (all teams got the 6 points): draw a Carnot heat-engine diagram"
+  }
+ ],
+ "sections": [
+  {
+   "title": "1. It's Getting Hot in Here",
+   "questions": [
+    {
+     "id": "q1a",
+     "num": "1a",
+     "type": "mc",
+     "prompt": "Given the PV diagram, rank the temperatures of the isotherms.",
+     "points": 3,
+     "topic": "f",
+     "answerSource": "key",
+     "explanation": "Isotherms farther from the origin have larger PV = nRT, so T₁ (closest) < T₂ < T₃.",
+     "figures": [
+      {
+       "page": 2,
+       "imgs": [
+        "p2i1"
+       ]
+      }
+     ],
+     "choices": [
+      "T₁ < T₂ < T₃",
+      "T₃ < T₂ < T₁",
+      "T₁ = T₂ = T₃",
+      "T₂ < T₁ < T₃"
+     ],
+     "answer": 0
+    },
+    {
+     "id": "q1b",
+     "num": "1b",
+     "type": "multi",
+     "prompt": "The PV diagram shows four different possible reversible processes performed on a monatomic ideal gas, all starting at (V₀, P₀): A is horizontal to 2V₀, B and C curve down to the right (C steeper), and D drops straight down to ½P₀. For which process(es) does the temperature of the gas decrease? (Select all that apply.)",
+     "points": 3,
+     "topic": "f",
+     "answerSource": "key",
+     "explanation": "A is isobaric expansion (T rises), B is the isotherm (T constant), C is the steeper adiabat (expansion with no heat in, so T falls) and D is isochoric pressure drop (T falls with P).",
+     "figures": [
+      {
+       "page": 2,
+       "imgs": [
+        "p2i2"
+       ]
+      }
+     ],
+     "choices": [
+      "Process A",
+      "Process B",
+      "Process C",
+      "Process D"
+     ],
+     "answers": [
+      2,
+      3
+     ]
+    },
+    {
+     "id": "q1c",
+     "num": "1c",
+     "type": "mc",
+     "prompt": "One mole of an ideal gas has a temperature of 100 °C and fills a volume of 10000 L. What is the pressure of the gas?",
+     "points": 3,
+     "topic": "f",
+     "answerSource": "key",
+     "explanation": "P = nRT/V = (1)(8.314)(373.15)/(10.000 m³) = 310 Pa.",
+     "choices": [
+      "421 Pa",
+      "0.310 Pa",
+      "83.1 Pa",
+      "310 Pa"
+     ],
+     "answer": 3
+    },
+    {
+     "id": "q1d",
+     "num": "1d",
+     "type": "mc",
+     "prompt": "The volume of an ideal gas changes as the gas undergoes an isobaric process from 273 °C to 546 °C. What is the ratio of the final volume of the gas to the initial volume?",
+     "points": 3,
+     "topic": "f",
+     "answerSource": "key",
+     "explanation": "At constant P, V ∝ T in kelvin: 546 K → 819 K, so V₂/V₁ = 819/546 = 3:2 (not 2:1, which is the Celsius ratio).",
+     "choices": [
+      "2:1",
+      "3:2",
+      "2:3",
+      "1:2",
+      "Not enough information provided"
+     ],
+     "answer": 1
+    },
+    {
+     "id": "q1e",
+     "num": "1e",
+     "type": "mc",
+     "prompt": "Equimolar amounts of ice, liquid water, and water vapor are each at 273.15 K in three separate containers. Rank their internal energies.",
+     "points": 5,
+     "topic": "c",
+     "answerSource": "key",
+     "explanation": "At the same temperature, melting and then vaporizing each require adding energy (latent heat) to break intermolecular attractions, so U_ice < U_water < U_vapor.",
+     "choices": [
+      "U_ice < U_water < U_vapor",
+      "U_vapor < U_water < U_ice",
+      "U_ice = U_water = U_vapor",
+      "U_water < U_ice < U_vapor"
+     ],
+     "answer": 0
+    },
+    {
+     "id": "q1f",
+     "num": "1f",
+     "type": "mc",
+     "prompt": "An ideal gas is isobarically expanded to twice its initial volume. Given that the initial internal energy of the gas is U, what is the final internal energy of the gas?",
+     "points": 3,
+     "topic": "f",
+     "answerSource": "key",
+     "explanation": "At constant P, doubling V doubles T; an ideal gas's internal energy is proportional to T, so it becomes 2U.",
+     "choices": [
+      "¼U",
+      "½U",
+      "U",
+      "2U",
+      "4U",
+      "There is no way to determine U"
+     ],
+     "answer": 3
+    },
+    {
+     "id": "q1g",
+     "num": "1g",
+     "type": "mc",
+     "prompt": "A popular physics experiment involves filling a syringe with air (and a scrap of paper) and rapidly compressing it so that no heat is transferred between the air inside and the environment. What type of compression is this and why does this occur?",
+     "points": 3,
+     "topic": "f",
+     "answerSource": "key",
+     "explanation": "With Q = 0 (adiabatic), the work done on the gas all goes into internal energy, so the temperature rises enough to ignite the paper (fire piston). No heat flows in.",
+     "choices": [
+      "Isobaric; Oxygen is forced rapidly onto the paper which causes it to ignite",
+      "Isochoric; The increased pressure allows the molecules in the syringe to get close enough together to ignite the paper",
+      "Isothermal; The experiment is a trick and there is actually vaporized gasoline in the syringe",
+      "Adiabatic; Pressing the syringe does work on the gas, increasing its internal energy and its temperature so that the paper ignites",
+      "Adiabatic; Pressing the syringe causes heat to flow in, increasing the temperature of the gas so that the paper ignites"
+     ],
+     "answer": 3
+    },
+    {
+     "id": "q1h",
+     "num": "1h",
+     "type": "mc",
+     "prompt": "Convert 108 °F to K.",
+     "points": 3,
+     "topic": "a",
+     "answerSource": "key",
+     "explanation": "°C = (108 − 32)/1.8 = 42.2 °C; K = 42.2 + 273.15 = 315.4 K.",
+     "choices": [
+      "381 K",
+      "315 K",
+      "290 K",
+      "408 K",
+      "There is no relationship between °F and K"
+     ],
+     "answer": 1
+    },
+    {
+     "id": "q1i_i",
+     "num": "1i-i",
+     "type": "mc",
+     "prompt": "Rank the paths in order of increasing ΔU.",
+     "points": 3,
+     "topic": "e",
+     "answerSource": "key",
+     "explanation": "Internal energy is a state function; all paths share the same start and end states, so ΔU is identical.",
+     "context": "The PV graph shows four paths (1, 2, 3, 4) from the same initial state i to the same final state f; path 4 bulges highest, then 3, then the straight path 2, and path 1 dips lowest.",
+     "figures": [
+      {
+       "page": 3,
+       "imgs": [
+        "p3i1"
+       ]
+      }
+     ],
+     "choices": [
+      "4, 3, 2, 1",
+      "4, 2, 3, 1",
+      "1, 2, 3, 4",
+      "2, 3, 4, 1",
+      "ΔU for each path is the same."
+     ],
+     "answer": 4
+    },
+    {
+     "id": "q1i_ii",
+     "num": "1i-ii",
+     "type": "mc",
+     "prompt": "Rank the paths in order of increasing work done by the gas.",
+     "points": 3,
+     "topic": "f",
+     "answerSource": "key",
+     "explanation": "Work by the gas is the area under each path; path 1 is lowest and path 4 highest, so 1 < 2 < 3 < 4.",
+     "context": "The PV graph shows four paths (1, 2, 3, 4) from the same initial state i to the same final state f; path 4 bulges highest, then 3, then the straight path 2, and path 1 dips lowest.",
+     "figures": [
+      {
+       "page": 3,
+       "imgs": [
+        "p3i1"
+       ]
+      }
+     ],
+     "choices": [
+      "4, 3, 2, 1",
+      "4, 2, 3, 1",
+      "1, 2, 3, 4",
+      "3, 2, 4, 1",
+      "Work done is the same for each path."
+     ],
+     "answer": 2
+    },
+    {
+     "id": "q1i_iii",
+     "num": "1i-iii",
+     "type": "mc",
+     "prompt": "Rank the paths in order of increasing heat added to the gas.",
+     "points": 3,
+     "topic": "e",
+     "answerSource": "corrected",
+     "explanation": "Q = ΔU + W. ΔU is the same for every path, so Q follows the work: 1 < 2 < 3 < 4. The key's B (4, 2, 3, 1) contradicts its own answer to ii, so it was corrected to C.",
+     "context": "The PV graph shows four paths (1, 2, 3, 4) from the same initial state i to the same final state f; path 4 bulges highest, then 3, then the straight path 2, and path 1 dips lowest.",
+     "figures": [
+      {
+       "page": 3,
+       "imgs": [
+        "p3i1"
+       ]
+      }
+     ],
+     "choices": [
+      "4, 3, 2, 1",
+      "4, 2, 3, 1",
+      "1, 2, 3, 4",
+      "1, 4, 3, 2",
+      "Heat added is the same for each path"
+     ],
+     "answer": 2
+    },
+    {
+     "id": "q1j",
+     "num": "1j",
+     "type": "mc",
+     "prompt": "What is the R-value of a material?",
+     "points": 3,
+     "topic": "d",
+     "answerSource": "key",
+     "explanation": "R-value is the thermal resistance of an insulating layer (thickness/k); higher R insulates better.",
+     "choices": [
+      "A measure of electrical conductance",
+      "A measure of potential expansion",
+      "A measure of temperature",
+      "A measure of thermal resistance"
+     ],
+     "answer": 3
+    },
+    {
+     "id": "q1k",
+     "num": "1k",
+     "type": "numeric",
+     "prompt": "0.08906 kCal are added to 1000 grams of water. What is the change in temperature of the water?",
+     "points": 3,
+     "topic": "b",
+     "answerSource": "corrected",
+     "explanation": "0.08906 kcal = 89.06 cal; ΔT = Q/(mc) = 89.06 cal / (1000 g × 1 cal/(g·°C)) = 0.089 °C (= 0.089 K). The key's 89 K is off by a factor of 1000 (it treated 89.06 cal as if the water were 1 g).",
+     "value": 0.0891,
+     "tol": 0.001,
+     "unit": "K"
+    }
+   ],
+   "context": "All answers should be in SI units."
+  },
+  {
+   "title": "2. I'm Hot for Thermodynamics",
+   "questions": [
+    {
+     "id": "q2a",
+     "num": "2a",
+     "type": "mc",
+     "prompt": "Entropy is a state function.",
+     "points": 2,
+     "topic": "e",
+     "answerSource": "key",
+     "explanation": "Entropy depends only on the state of the system, not the path.",
+     "choices": [
+      "True",
+      "False"
+     ],
+     "answer": 0
+    },
+    {
+     "id": "q2b",
+     "num": "2b",
+     "type": "mc",
+     "prompt": "There are 4 laws of thermodynamics.",
+     "points": 2,
+     "topic": "e",
+     "answerSource": "key",
+     "explanation": "Zeroth, first, second and third laws: four in all.",
+     "choices": [
+      "True",
+      "False"
+     ],
+     "answer": 0
+    },
+    {
+     "id": "q2c",
+     "num": "2c",
+     "type": "mc",
+     "prompt": "You need the number of moles and 1 state variable to fully describe a one-component thermodynamic system.",
+     "points": 2,
+     "topic": "e",
+     "answerSource": "key",
+     "explanation": "A simple one-component system needs the amount plus two independent state variables (e.g., T and P).",
+     "choices": [
+      "True",
+      "False"
+     ],
+     "answer": 1
+    },
+    {
+     "id": "q2d",
+     "num": "2d",
+     "type": "mc",
+     "prompt": "The entropy of a system can never decrease.",
+     "points": 2,
+     "topic": "e",
+     "answerSource": "key",
+     "explanation": "Only the entropy of an isolated system (or the universe) can't decrease; an open or closed system can lose entropy to its surroundings.",
+     "choices": [
+      "True",
+      "False"
+     ],
+     "answer": 1
+    },
+    {
+     "id": "q2e",
+     "num": "2e",
+     "type": "mc",
+     "prompt": "Another name for an irreversible, adiabatic process is isentropic.",
+     "points": 2,
+     "topic": "e",
+     "answerSource": "key",
+     "explanation": "Isentropic means reversible and adiabatic; an irreversible adiabatic process generates entropy.",
+     "choices": [
+      "True",
+      "False"
+     ],
+     "answer": 1
+    },
+    {
+     "id": "q2f",
+     "num": "2f",
+     "type": "mc",
+     "prompt": "The efficiency of an irreversible engine is greater than the efficiency of a reversible engine.",
+     "points": 2,
+     "topic": "g",
+     "answerSource": "key",
+     "explanation": "Carnot's theorem: no engine operating between two reservoirs beats a reversible engine.",
+     "choices": [
+      "True",
+      "False"
+     ],
+     "answer": 1
+    },
+    {
+     "id": "q2g",
+     "num": "2g",
+     "type": "mc",
+     "prompt": "The work done by an irreversible process is greater than the work done by a reversible process.",
+     "points": 2,
+     "topic": "f",
+     "answerSource": "key",
+     "explanation": "A reversible expansion delivers the maximum work; irreversibility loses some of it.",
+     "choices": [
+      "True",
+      "False"
+     ],
+     "answer": 1
+    },
+    {
+     "id": "q2h",
+     "num": "2h",
+     "type": "mc",
+     "prompt": "The Joule-Thomson expansion is a reversible process.",
+     "points": 2,
+     "topic": "f",
+     "answerSource": "key",
+     "explanation": "Throttling through a valve or porous plug is isenthalpic but highly irreversible (entropy increases).",
+     "choices": [
+      "True",
+      "False"
+     ],
+     "answer": 1
+    },
+    {
+     "id": "q2i",
+     "num": "2i",
+     "type": "mc",
+     "prompt": "A real gas undergoing the Joule free expansion will not undergo a decrease in temperature.",
+     "points": 2,
+     "topic": "f",
+     "answerSource": "key",
+     "explanation": "For a real gas with attractive forces, free expansion does work against those attractions, so the temperature generally drops.",
+     "choices": [
+      "True",
+      "False"
+     ],
+     "answer": 1
+    },
+    {
+     "id": "q2j",
+     "num": "2j",
+     "type": "mc",
+     "prompt": "Sir Isaac Newton created a temperature scale.",
+     "points": 2,
+     "topic": "h",
+     "answerSource": "key",
+     "explanation": "Newton proposed a scale in 1701 with 0 at freezing water and 12 at body temperature (later about 33 at boiling water).",
+     "choices": [
+      "True",
+      "False"
+     ],
+     "answer": 0
+    },
+    {
+     "id": "q2k",
+     "num": "2k",
+     "type": "mc",
+     "prompt": "The calorie is defined as the amount of energy required to raise the temperature of 1 gram of water from 16.5 °C to 17.5 °C.",
+     "points": 2,
+     "topic": "b",
+     "answerSource": "key",
+     "explanation": "The (15 °C) calorie is defined from 14.5 °C to 15.5 °C, not 16.5 to 17.5 °C.",
+     "choices": [
+      "True",
+      "False"
+     ],
+     "answer": 1
+    },
+    {
+     "id": "q2l",
+     "num": "2l",
+     "type": "mc",
+     "prompt": "ΔH = Q for reversible, isobaric processes.",
+     "points": 2,
+     "topic": "e",
+     "answerSource": "key",
+     "explanation": "H = U + PV, so at constant pressure ΔH = ΔU + PΔV = Q.",
+     "choices": [
+      "True",
+      "False"
+     ],
+     "answer": 0
+    },
+    {
+     "id": "q2m",
+     "num": "2m",
+     "type": "mc",
+     "prompt": "What are the two reference points that Fahrenheit used to construct his temperature scale?",
+     "points": 5,
+     "topic": "h",
+     "answerSource": "key",
+     "explanation": "Fahrenheit set freezing water at 32° and human body (blood) temperature at 96° (with a brine mixture as 0°); the key gives this choice.",
+     "choices": [
+      "The freezing point of water and the triple point of water",
+      "The freezing point of water and the boiling point of water",
+      "Absolute Zero and the boiling point of water",
+      "Absolute Zero and room temperature",
+      "The freezing point of water and the temperature of human blood",
+      "He didn't have two reference points"
+     ],
+     "answer": 4
+    }
+   ],
+   "context": "Determine if the statements are true or false."
+  },
+  {
+   "title": "3. I've Got Gas",
+   "questions": [
+    {
+     "id": "q3a",
+     "num": "3a",
+     "type": "numeric",
+     "prompt": "The temperature of the ideal gas is 32 °F and the height of the piston at this equilibrium is 50 cm. What is the pressure of the gas?",
+     "points": 3,
+     "topic": "f",
+     "answerSource": "key",
+     "explanation": "T = 273.15 K, V = π(0.15 m)²(0.50 m) = 0.03534 m³; P = nRT/V = (0.001)(8.314)(273.15)/0.03534 = 64.26 Pa.",
+     "value": 64.26,
+     "tol": 0.5,
+     "unit": "Pa"
+    },
+    {
+     "id": "q3b",
+     "num": "3b",
+     "type": "mc",
+     "prompt": "M₁ = 150 g and M₂ = 500 g. Will the gas expand or contract once the stops are removed?",
+     "points": 3,
+     "topic": "f",
+     "answerSource": "key",
+     "explanation": "The masses press with (0.650 kg)(9.8 m/s²)/(π·0.15²) ≈ 90 Pa, which exceeds the gas pressure of 64.3 Pa (vacuum outside), so the gas is compressed.",
+     "choices": [
+      "Expand",
+      "Contract",
+      "Neither"
+     ],
+     "answer": 1
+    },
+    {
+     "id": "q3c",
+     "num": "3c",
+     "type": "free",
+     "prompt": "Is the expansion/contraction reversible or irreversible, and why?",
+     "points": 3,
+     "topic": "e",
+     "answerSource": "key",
+     "explanation": "A reversible process must pass through equilibrium states with only infinitesimal pressure differences.",
+     "rubric": [
+      {
+       "text": "Irreversible",
+       "pts": 1
+      },
+      {
+       "text": "Because the inside and outside pressures are not equal (not in equilibrium) during the process; the finite pressure difference makes it a sudden, non-quasistatic change",
+       "pts": 2
+      }
+     ],
+     "modelAnswer": "Irreversible: when the stops are removed, the external pressure (about 90 Pa) is suddenly and finitely larger than the gas pressure, so the system is not in equilibrium at each step of the compression."
+    },
+    {
+     "id": "q3d",
+     "num": "3d",
+     "type": "mc",
+     "prompt": "Choose the one which describes this process.",
+     "points": 2,
+     "topic": "f",
+     "answerSource": "key",
+     "explanation": "The piston is perfectly insulated, so Q = 0: adiabatic.",
+     "choices": [
+      "Isothermal",
+      "Isochoric",
+      "Isobaric",
+      "Isovolumetric",
+      "Adiabatic"
+     ],
+     "answer": 4
+    },
+    {
+     "id": "q3e",
+     "num": "3e",
+     "type": "numeric",
+     "prompt": "What is the final volume of the gas after the expansion/compression?",
+     "points": 12,
+     "topic": "f",
+     "answerSource": "key",
+     "explanation": "Adiabatic, so ΔU = W: (3/2)nR(T₂ − T₁) = −P₂(V₂ − V₁) with P₂ ≈ 90.1 Pa constant. Using nRT₂ = P₂V₂ gives V₂ = (P₂V₁ + 1.5P₁V₁)/(2.5P₂) = (3.185 + 3.407)/225.3 ≈ 0.0292-0.0293 m³.",
+     "value": 0.0293,
+     "tol": 0.0004,
+     "unit": "m³"
+    }
+   ],
+   "context": "A piston on Earth contains 0.001 moles of a monatomic ideal gas. Its lid has mass M₁ and a weight of mass M₂ sits on it. The piston is perfectly insulated, held in place by square stops at the top, and surrounded by a vacuum. The radius of the lid is 15 cm."
+  },
+  {
+   "title": "4. Cycle Problem",
+   "questions": [
+    {
+     "id": "q4a",
+     "num": "4a",
+     "type": "free",
+     "prompt": "Draw and label a P-V graph for this thermodynamic cycle. Starting from the top left, label the starting P and V values as P₁ and V₁, and label the temperatures of any isotherms.",
+     "points": 5,
+     "topic": "f",
+     "answerSource": "key",
+     "explanation": "An adiabat is steeper than an isotherm on a PV diagram, which is why the cycle closes with a vertical isochoric step.",
+     "context": "A monatomic ideal gas in a piston starts at 1 atm, 5 L and 400 K and undergoes reversible adiabatic expansion to 0.25 atm, 12 L and temperature T₂. Then it is isochorically heated to 0.35 atm and 400 K, and then isothermally compressed back to its initial state. All three processes are reversible.",
+     "rubric": [
+      {
+       "text": "P axis labeled",
+       "pts": 1
+      },
+      {
+       "text": "V axis labeled",
+       "pts": 1
+      },
+      {
+       "text": "Correct shape: adiabat from (V₁, P₁) down to (12 L, 0.25 atm), vertical isochoric rise to 0.35 atm, isotherm back to (V₁, P₁)",
+       "pts": 2
+      },
+      {
+       "text": "Isotherm labeled 400 K",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Axes P (vertical) and V (horizontal). Point 1 at top left (V₁ = 5 L, P₁ = 1 atm). A steep adiabatic curve goes down-right to point 2 (12 L, 0.25 atm, T₂). A vertical line goes up at 12 L to point 3 (0.35 atm). A gentler isothermal curve labeled T = 400 K returns from point 3 to point 1."
+    },
+    {
+     "id": "q4b",
+     "num": "4b",
+     "type": "numeric",
+     "prompt": "What is T₂?",
+     "points": 5,
+     "topic": "f",
+     "answerSource": "key",
+     "explanation": "For a reversible adiabat TV^(γ−1) is constant with γ = 5/3: T₂ = 400 K × (5/12)^(2/3) = 223.1 K. (The test's stated 0.25 atm is not quite consistent; using PV = nRT with it would give 240 K, but the key uses the adiabat relation.)",
+     "context": "A monatomic ideal gas in a piston starts at 1 atm, 5 L and 400 K and undergoes reversible adiabatic expansion to 0.25 atm, 12 L and temperature T₂. Then it is isochorically heated to 0.35 atm and 400 K, and then isothermally compressed back to its initial state. All three processes are reversible.",
+     "value": 223.1,
+     "tol": 1,
+     "unit": "K"
+    },
+    {
+     "id": "q4c",
+     "num": "4c",
+     "type": "numeric",
+     "prompt": "Calculate the magnitude of the net work done during the cycle. (Approximations using geometry got one-quarter credit; calculus is not necessary.)",
+     "points": 12,
+     "topic": "g",
+     "answerSource": "key",
+     "explanation": "n = P₁V₁/RT₁ = 506.6/(8.314·400) = 0.1523 mol. Adiabatic: W = (3/2)nR(400 − 223.1) = 336.0 J by the gas. Isochoric: 0. Isothermal compression: W = nRT ln(5/12) = 506.6 × (−0.8755) = −443.5 J. Net = −107.5 J, so 107.45 J of net work is done on the gas (the cycle runs counterclockwise).",
+     "context": "A monatomic ideal gas in a piston starts at 1 atm, 5 L and 400 K and undergoes reversible adiabatic expansion to 0.25 atm, 12 L and temperature T₂. Then it is isochorically heated to 0.35 atm and 400 K, and then isothermally compressed back to its initial state. All three processes are reversible.",
+     "value": 107.45,
+     "tol": 2,
+     "unit": "J"
+    }
+   ],
+   "context": "A monatomic ideal gas in a piston starts at 1 atm, 5 L and 400 K and undergoes reversible adiabatic expansion to 0.25 atm, 12 L and temperature T₂. Then it is isochorically heated to 0.35 atm and 400 K, and then isothermally compressed back to its initial state. All three processes are reversible."
+  },
+  {
+   "title": "5. Heat Engines",
+   "questions": [
+    {
+     "id": "q5b",
+     "num": "5b",
+     "type": "free",
+     "prompt": "Draw the P-V graph for the Carnot cycle, including labels for each process. Starting from the top left, label the starting P and V values as P₁ and V₁, and label the temperatures of the isotherms.",
+     "points": 6,
+     "topic": "g",
+     "answerSource": "key",
+     "explanation": "The Carnot cycle is two reversible isotherms joined by two reversible adiabats; clockwise means net work is done by the gas.",
+     "rubric": [
+      {
+       "text": "P axis labeled",
+       "pts": 1
+      },
+      {
+       "text": "V axis labeled",
+       "pts": 1
+      },
+      {
+       "text": "Correct shape: isothermal expansion, adiabatic expansion, isothermal compression, adiabatic compression (clockwise)",
+       "pts": 2
+      },
+      {
+       "text": "Both isotherms labeled with T_H and T_C",
+       "pts": 2
+      }
+     ],
+     "modelAnswer": "Point 1 (P₁, V₁) at top left. 1→2: isothermal expansion at T_H (gentle curve). 2→3: adiabatic expansion (steeper curve) down to T_C. 3→4: isothermal compression at T_C. 4→1: adiabatic compression back to point 1. The loop runs clockwise."
+    },
+    {
+     "id": "q5c",
+     "num": "5c",
+     "type": "free",
+     "prompt": "Draw the T-S graph for the Carnot cycle, including labels for each process. Start from the top-left of the graph and label accordingly (T₁, S₁...).",
+     "points": 6,
+     "topic": "g",
+     "answerSource": "key",
+     "explanation": "Isothermal steps are horizontal lines on a T-S diagram and reversible adiabatic (isentropic) steps are vertical, so the Carnot cycle is a rectangle whose area is the net work.",
+     "rubric": [
+      {
+       "text": "T axis labeled",
+       "pts": 1
+      },
+      {
+       "text": "S axis labeled",
+       "pts": 1
+      },
+      {
+       "text": "Correct shape: a rectangle: horizontal isotherm at T_H to the right (S₁ to S₂), vertical adiabat down to T_C, horizontal isotherm to the left, vertical adiabat up",
+       "pts": 4
+      }
+     ],
+     "modelAnswer": "A rectangle: from (S₁, T₁ = T_H) at top left, a horizontal line to the right (isothermal expansion, entropy increases), a vertical line down to T_C (adiabatic = isentropic expansion), a horizontal line to the left (isothermal compression), and a vertical line up to the start (adiabatic compression)."
+    },
+    {
+     "id": "q5d",
+     "num": "5d",
+     "type": "numeric",
+     "prompt": "The starting temperature of this Carnot cycle is 810 °R. What is this in Celsius?",
+     "points": 2,
+     "topic": "a",
+     "answerSource": "key",
+     "explanation": "810 °R × 5/9 = 450 K; 450 − 273.15 = 176.85 °C.",
+     "value": 176.85,
+     "tol": 0.1,
+     "unit": "°C"
+    },
+    {
+     "id": "q5e",
+     "num": "5e",
+     "type": "numeric",
+     "prompt": "P₁ = 1 atm, V₁ = 6 L, T₁ = 810 °R. What is the number of moles of ideal gas undergoing the Carnot cycle?",
+     "points": 2,
+     "topic": "f",
+     "answerSource": "key",
+     "explanation": "n = PV/RT = (101,325 Pa)(0.006 m³)/(8.314 × 450 K) = 0.1625 mol.",
+     "value": 0.1625,
+     "tol": 0.002,
+     "unit": "mol"
+    },
+    {
+     "id": "q5f",
+     "num": "5f",
+     "type": "numeric",
+     "prompt": "During the first process (isothermal expansion) the work done by the system was 135.66 J, and during the second process the temperature went from 810 °R to 25 °F. What is the volume of the gas at the end of the second process? (Treat the gas as monatomic.)",
+     "points": 10,
+     "topic": "g",
+     "answerSource": "key",
+     "explanation": "Isothermal: ln(V₂/V₁) = W/(nRT) = 135.66/607.95 = 0.2231, so V₂ = 1.25 × 6 = 7.5 L. Adiabatic from 450 K to 25 °F = 269.26 K: V₃ = V₂(T₂/T₃)^(1/(γ−1)) = 7.5 × (450/269.26)^1.5 = 16.20 L.",
+     "value": 16.2,
+     "tol": 0.1,
+     "unit": "L"
+    },
+    {
+     "id": "q5g",
+     "num": "5g",
+     "type": "numeric",
+     "prompt": "What is the efficiency of this particular Carnot engine (in %)?",
+     "points": 2,
+     "topic": "g",
+     "answerSource": "key",
+     "explanation": "η = 1 − T_C/T_H = 1 − 269.26/450 = 0.4016 (key: 40.1%).",
+     "value": 40.15,
+     "tol": 0.12,
+     "unit": "%"
+    },
+    {
+     "id": "q5h",
+     "num": "5h",
+     "type": "free",
+     "prompt": "In order to get 100% efficiency, what must the temperature of the cold reservoir be? What law states that this temperature is unattainable?",
+     "points": 2,
+     "topic": "e",
+     "answerSource": "key",
+     "explanation": "η = 1 − T_C/T_H equals 1 only if T_C = 0 K.",
+     "rubric": [
+      {
+       "text": "0 K (absolute zero)",
+       "pts": 1
+      },
+      {
+       "text": "The third law of thermodynamics",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "The cold reservoir would have to be at 0 K (absolute zero), which the third law of thermodynamics says cannot be reached."
+    },
+    {
+     "id": "q5i",
+     "num": "5i",
+     "type": "numeric",
+     "prompt": "What is the change in entropy at the end of the first process?",
+     "points": 2,
+     "topic": "e",
+     "answerSource": "key",
+     "explanation": "For the isothermal expansion ΔU = 0, so Q = W = 135.66 J; ΔS = Q/T = 135.66/450 = 0.3015 J/K.",
+     "value": 0.3015,
+     "tol": 0.002,
+     "unit": "J/K"
+    },
+    {
+     "id": "q5j",
+     "num": "5j",
+     "type": "numeric",
+     "prompt": "What is the change in entropy at the end of the third process? (Include the sign.)",
+     "points": 2,
+     "topic": "e",
+     "answerSource": "key",
+     "explanation": "The isothermal compression must return the entropy gained in step 1 (the adiabats are isentropic), so ΔS = −0.3015 J/K.",
+     "value": -0.3015,
+     "tol": 0.002,
+     "unit": "J/K"
+    },
+    {
+     "id": "q5k",
+     "num": "5k",
+     "type": "free",
+     "prompt": "Is the answer to the previous question a violation of the Second Law of Thermodynamics? If not, then why?",
+     "points": 4,
+     "topic": "e",
+     "answerSource": "key",
+     "explanation": "Entropy of a part of a system can go down if the surroundings gain at least as much.",
+     "rubric": [
+      {
+       "text": "No, it is not a violation",
+       "pts": 1
+      },
+      {
+       "text": "The second law only forbids entropy decreases for an isolated system (or the universe)",
+       "pts": 2
+      },
+      {
+       "text": "The gas is not isolated: it rejects heat to the cold reservoir, whose entropy rises by at least as much",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "No. The second law says the entropy of an isolated system (or the universe) cannot decrease. The gas in step 3 is not isolated; it gives heat to the cold reservoir, which gains entropy, so the total entropy does not decrease."
+    },
+    {
+     "id": "q5l",
+     "num": "5l",
+     "type": "numeric",
+     "prompt": "What is the change in entropy for the entire cycle?",
+     "points": 2,
+     "topic": "e",
+     "answerSource": "key",
+     "explanation": "Entropy is a state function; after a complete cycle the gas is back in its initial state, so ΔS = 0.",
+     "value": 0,
+     "tol": 0.0001,
+     "unit": "J/K"
+    },
+    {
+     "id": "q5m",
+     "num": "5m",
+     "type": "numeric",
+     "prompt": "Determine the (magnitude of the) work done by the Carnot engine.",
+     "points": 10,
+     "topic": "g",
+     "answerSource": "key",
+     "explanation": "W = ηQ_H = 0.4016 × 135.66 J = 54.48 J (equivalently Q_H − Q_C = 135.66 − 0.3015 × 269.26 = 54.48 J). The key writes −54.478 J, using the convention where work done by the system is negative.",
+     "value": 54.48,
+     "tol": 0.4,
+     "unit": "J"
+    }
+   ],
+   "context": "Much of the study of thermodynamics came from observing and studying heat engines around the time of the Industrial Revolution."
+  },
+  {
+   "title": "6. Heat Capacity",
+   "questions": [
+    {
+     "id": "q6a",
+     "num": "6a",
+     "type": "free",
+     "prompt": "List Cp and Cv for both monatomic and diatomic ideal gases.",
+     "points": 4,
+     "topic": "b",
+     "answerSource": "key",
+     "explanation": "Each quadratic degree of freedom adds R/2 to the molar Cv; monatomic gases have 3 translational, diatomics add 2 rotational.",
+     "rubric": [
+      {
+       "text": "Monatomic Cv = (3/2)R",
+       "pts": 1
+      },
+      {
+       "text": "Monatomic Cp = (5/2)R",
+       "pts": 1
+      },
+      {
+       "text": "Diatomic Cv = (5/2)R",
+       "pts": 1
+      },
+      {
+       "text": "Diatomic Cp = (7/2)R",
+       "pts": 1
+      }
+     ],
+     "modelAnswer": "Monatomic: Cv = 3/2 R, Cp = 5/2 R. Diatomic (near room temperature): Cv = 5/2 R, Cp = 7/2 R. (Cp = Cv + R for an ideal gas.)"
+    },
+    {
+     "id": "q6b",
+     "num": "6b",
+     "type": "free",
+     "prompt": "Explain the temperature dependence of the heat capacity of a substance.",
+     "points": 15,
+     "topic": "b",
+     "answerSource": "key",
+     "explanation": "The key asks for the three energy types, their temperature dependence, and how added degrees of freedom raise heat capacity.",
+     "rubric": [
+      {
+       "text": "Names the three kinds of molecular energy: translational, rotational, vibrational",
+       "pts": 5
+      },
+      {
+       "text": "Explains that these modes become active at different temperatures (translation always; rotation at low-moderate T; vibration only at high T), since energy is quantized",
+       "pts": 5
+      },
+      {
+       "text": "Explains that each newly active mode adds degrees of freedom, which raises the heat capacity (equipartition: R/2 per degree of freedom), so heat capacity rises with temperature in steps",
+       "pts": 5
+      }
+     ],
+     "modelAnswer": "A molecule stores energy in translation, rotation and vibration. Because these energies are quantized, a mode only absorbs energy once kT is comparable to its level spacing: translation is active at almost any temperature, rotation turns on at low to moderate temperatures, and vibration only at high temperatures. Each mode that becomes active adds degrees of freedom (R/2 per quadratic term by equipartition), so the heat capacity increases with temperature, in steps; for a diatomic gas, Cv goes from 3/2 R to 5/2 R to about 7/2 R."
+    }
+   ],
+   "context": "Heat capacity is one of the most important concepts of thermodynamics, since it's present in many ways in state functions and ideal gas relationships."
+  },
+  {
+   "title": "7. Conduction Between Chambers",
+   "questions": [
+    {
+     "id": "q7a",
+     "num": "7a",
+     "type": "numeric",
+     "prompt": "The average rate of heat transfer is 5 W. Find the thermal conductivity constant κ of the material in the tube.",
+     "points": 4,
+     "topic": "d",
+     "answerSource": "key",
+     "explanation": "T_mono = U/(1.5nR) = 230.7274/(1.5·0.5·8.3145) = 37 K; T_di = U/(2.5nR) = 3325.8/(2.5·0.4·8.3145) = 400 K. Plug length L = V/(πr²) = 2.3562×10⁻⁶/7.854×10⁻⁵ = 0.030 m. κ = qL/(AΔT) = 5 × 0.030/(7.854×10⁻⁵ × 363) = 5.26 W/(m·K).",
+     "context": "Two chambers hold different gases. The left has 0.5 mol of a monatomic gas with total internal energy 230.7274 J; the right has 0.4 mol of a diatomic gas with total internal energy 3325.8000 J. A hollow circular tube of radius 5 mm joins them, and exactly halfway along it sits a nonporous piece of material with a volume of 2.3562×10⁻⁶ m³ (filling the tube's cross-section).",
+     "value": 5.26,
+     "tol": 0.06,
+     "unit": "W/(m·K)"
+    },
+    {
+     "id": "q7a2",
+     "num": "7a2",
+     "type": "mc",
+     "prompt": "Using κ = 1 W/(m·K) as an arbitrary boundary between insulators and conductors, how would you classify the material in the tube?",
+     "points": 1,
+     "topic": "d",
+     "answerSource": "key",
+     "explanation": "κ ≈ 5.26 W/(m·K) is above 1 W/(m·K), so it counts as a conductor by this rule.",
+     "context": "Two chambers hold different gases. The left has 0.5 mol of a monatomic gas with total internal energy 230.7274 J; the right has 0.4 mol of a diatomic gas with total internal energy 3325.8000 J. A hollow circular tube of radius 5 mm joins them, and exactly halfway along it sits a nonporous piece of material with a volume of 2.3562×10⁻⁶ m³ (filling the tube's cross-section).",
+     "choices": [
+      "Insulator",
+      "Conductor"
+     ],
+     "answer": 1
+    },
+    {
+     "id": "q7b",
+     "num": "7b",
+     "type": "numeric",
+     "prompt": "How long will it take for the two gases to reach thermal equilibrium?",
+     "points": 15,
+     "topic": "d",
+     "answerSource": "key",
+     "explanation": "Heat lost by the diatomic gas = heat gained by the monatomic: 1.5(0.5)R(T_f − 37) = 2.5(0.4)R(400 − T_f), so T_f = 244.4 K. Q = 1.5(0.5)(8.3145)(244.4 − 37) = 1293.5 J; t = Q/(5 W) = 258.6 s ≈ 4.3 min.",
+     "context": "Two chambers hold different gases. The left has 0.5 mol of a monatomic gas with total internal energy 230.7274 J; the right has 0.4 mol of a diatomic gas with total internal energy 3325.8000 J. A hollow circular tube of radius 5 mm joins them, and exactly halfway along it sits a nonporous piece of material with a volume of 2.3562×10⁻⁶ m³ (filling the tube's cross-section).",
+     "value": 258.6,
+     "tol": 2,
+     "unit": "s"
+    }
+   ],
+   "context": "Two chambers hold different gases. The left has 0.5 mol of a monatomic gas with total internal energy 230.7274 J; the right has 0.4 mol of a diatomic gas with total internal energy 3325.8000 J. A hollow circular tube of radius 5 mm joins them, and exactly halfway along it sits a nonporous piece of material with a volume of 2.3562×10⁻⁶ m³ (filling the tube's cross-section)."
+  }
+ ]
+}

@@ -1,0 +1,562 @@
+{
+ "id": "utreg19",
+ "title": "UT Austin Regional 2019",
+ "tournament": "UT Austin Regional",
+ "year": 2019,
+ "division": "C",
+ "timeLimit": 50,
+ "officialKey": true,
+ "notes": "Combined Division B/C test; answers are from the official key. The test gives no point values, so every question is worth 1 point; question 10 is all-or-nothing. Device testing isn't included.",
+ "skipped": [],
+ "sections": [
+  {
+   "title": "Part I: Short Answer",
+   "context": "Givens: c(ice) = 2.09 J/g·K; c(water) = 4.184 J/g·K; c(steam) = 2.03 J/g·K; ΔHfus(H₂O) = 334 J/g; ΔHvap(H₂O) = 2260 J/g; 760 Torr = 1 atm; R = 8.314 J/mol·K = 0.08206 L·atm/mol·K = 62.36 L·torr/mol·K; density of water = 1 g/mL",
+   "questions": [
+    {
+     "id": "q1",
+     "num": "1",
+     "type": "numeric",
+     "prompt": "Convert 100°C to kelvin. (Rounding to the nearest integer is acceptable.)",
+     "points": 1,
+     "topic": "a",
+     "answerSource": "key",
+     "explanation": "K = °C + 273.15 = 373.15 K.",
+     "value": 373.15,
+     "tol": 0.5,
+     "unit": "K"
+    },
+    {
+     "id": "q2",
+     "num": "2",
+     "type": "numeric",
+     "prompt": "Convert 80°F to degrees Celsius. (Rounding to the nearest integer is acceptable.)",
+     "points": 1,
+     "topic": "a",
+     "answerSource": "key",
+     "explanation": "°C = (80 − 32) × 5/9 = 48 × 5/9 = 26.67°C.",
+     "value": 26.67,
+     "tol": 0.5,
+     "unit": "°C"
+    },
+    {
+     "id": "q3",
+     "num": "3",
+     "type": "numeric",
+     "prompt": "Convert 87°R (degrees Rankine) to kelvin. (Rounding to the nearest integer is acceptable.)",
+     "points": 1,
+     "topic": "a",
+     "answerSource": "key",
+     "explanation": "Both Rankine and kelvin start at absolute zero; a Rankine degree is 5/9 of a kelvin, so K = 87 × 5/9 = 48.33 K.",
+     "value": 48.33,
+     "tol": 0.5,
+     "unit": "K"
+    },
+    {
+     "id": "q4",
+     "num": "4",
+     "type": "short",
+     "prompt": "The N·m is the unit for torque. Given that a newton (N) is kg·m/s² in SI base units, what thermodynamic unit is the same as the N·m?",
+     "points": 1,
+     "topic": "a",
+     "answerSource": "key",
+     "explanation": "1 N·m = 1 kg·m²/s² = 1 joule, the SI unit of energy, heat and work.",
+     "accept": [
+      "joule",
+      "J",
+      "joules"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Part II: Multiple Choice",
+   "context": "Givens: c(ice) = 2.09 J/g·K; c(water) = 4.184 J/g·K; c(steam) = 2.03 J/g·K; ΔHfus(H₂O) = 334 J/g; ΔHvap(H₂O) = 2260 J/g; 760 Torr = 1 atm; R = 8.314 J/mol·K = 0.08206 L·atm/mol·K = 62.36 L·torr/mol·K; density of water = 1 g/mL",
+   "questions": [
+    {
+     "id": "q5",
+     "num": "5",
+     "type": "mc",
+     "prompt": "Given: ΔT = 77°C for a process. What would be an equivalent temperature change?",
+     "points": 1,
+     "topic": "a",
+     "answerSource": "key",
+     "explanation": "Kelvins and Celsius degrees are the same size, so a 77°C change is a 77 K change.",
+     "choices": [
+      "ΔT = 77°F",
+      "ΔT = 100 K",
+      "ΔT = 32°F",
+      "ΔT = 77 K"
+     ],
+     "answer": 3
+    },
+    {
+     "id": "q6",
+     "num": "6",
+     "type": "mc",
+     "prompt": "A fire in a fireplace pushes warm air up in a room, which cools and subsequently falls down. This description matches which type of heat transfer?",
+     "points": 1,
+     "topic": "d",
+     "answerSource": "key",
+     "explanation": "Warm, less dense air rising and cool air sinking is a convection current: heat carried by the bulk motion of a fluid.",
+     "choices": [
+      "Radiation",
+      "Convection",
+      "Conduction",
+      "Ionizing Radiation"
+     ],
+     "answer": 1
+    },
+    {
+     "id": "q7",
+     "num": "7",
+     "type": "mc",
+     "prompt": "You cook an egg in a steel pan in the fireplace in #6. The egg is being cooked by _____ from the pan.",
+     "points": 1,
+     "topic": "d",
+     "answerSource": "key",
+     "explanation": "The egg touches the hot pan, so heat moves by direct contact: conduction.",
+     "choices": [
+      "Radiation",
+      "Convection",
+      "Conduction",
+      "Ionizing Radiation"
+     ],
+     "answer": 2
+    },
+    {
+     "id": "q8",
+     "num": "8",
+     "type": "mc",
+     "prompt": "A coffee cup calorimeter tests samples under ______ conditions.",
+     "points": 1,
+     "topic": "b",
+     "answerSource": "key",
+     "explanation": "A coffee cup calorimeter is open to the atmosphere, so pressure is constant (isobaric) and it measures q_p = ΔH.",
+     "choices": [
+      "Isobaric",
+      "Adiabatic",
+      "Isolated",
+      "Isochoric"
+     ],
+     "answer": 0
+    },
+    {
+     "id": "q9",
+     "num": "9",
+     "type": "mc",
+     "prompt": "Which of the following best summarizes the First Law of Thermodynamics?",
+     "points": 1,
+     "topic": "e",
+     "answerSource": "key",
+     "explanation": "The first law is conservation of energy: ΔE equals heat added plus work done on the system.",
+     "choices": [
+      "For any process, ΔS(universe) > 0",
+      "ΔE = q + w",
+      "For a spontaneous process, ΔG < 0",
+      "q = mcΔT"
+     ],
+     "answer": 1
+    },
+    {
+     "id": "q10",
+     "num": "10",
+     "type": "multi",
+     "prompt": "These two scientists are credited with creating types of thermometers. (Mark two, all or nothing.)",
+     "points": 1,
+     "topic": "h",
+     "answerSource": "key",
+     "explanation": "Galileo built the thermoscope (about 1593) and Fahrenheit built the alcohol (1709) and mercury (1714) thermometers.",
+     "choices": [
+      "Galileo Galilei",
+      "William Thompson",
+      "Daniel Fahrenheit",
+      "Nicolas Carnot"
+     ],
+     "answers": [
+      0,
+      2
+     ]
+    },
+    {
+     "id": "q11",
+     "num": "11",
+     "type": "mc",
+     "prompt": "The following diagram most likely represents what process?",
+     "points": 1,
+     "topic": "g",
+     "answerSource": "key",
+     "explanation": "A rectangle on a T-S diagram (two isotherms joined by two adiabats, heat in at T_h and out at T_l) is the Carnot cycle.",
+     "figures": [
+      {
+       "page": 4,
+       "imgs": [
+        "p4i1"
+       ]
+      }
+     ],
+     "choices": [
+      "A compound's changing phases",
+      "A heat engine",
+      "The Carnot Cycle",
+      "Heating a balloon"
+     ],
+     "answer": 2
+    },
+    {
+     "id": "q12",
+     "num": "12",
+     "type": "mc",
+     "prompt": "100 mL of liquid water at 25°C are heated into steam at 125°C. How much heat must have been added to the sample?",
+     "points": 1,
+     "topic": "c",
+     "answerSource": "key",
+     "explanation": "100 mL = 100 g. Water 25→100°C: 100(4.184)(75) = 31.4 kJ; vaporize: 100(2260) = 226 kJ; steam 100→125°C: 100(2.03)(25) = 5.1 kJ. Total ≈ 262.5 kJ.",
+     "choices": [
+      "41.8 kJ",
+      "−41.8 kJ",
+      "262.5 kJ",
+      "Unable to determine without the mass of the sample"
+     ],
+     "answer": 2
+    },
+    {
+     "id": "q13",
+     "num": "13",
+     "type": "mc",
+     "prompt": "Metal A has a specific heat capacity of 2 J/g·K, while Metal B has a specific heat capacity of 3.2 J/g·K. Which of the following is true?",
+     "points": 1,
+     "topic": "b",
+     "answerSource": "key",
+     "explanation": "ΔT = Q/(mc): with equal masses and starting temperatures, the lower-c metal A warms more (B). For equal Q and ΔT, m_A·c_A = m_B·c_B, so the higher-c metal B needs less mass (C).",
+     "choices": [
+      "For the same amount of heat given to Metal A as B, Metal B will have the higher final temperature",
+      "For the same amount of heat given to Metal A as B, Metal A will have the higher final temperature",
+      "In order to have the same temperature change for the same amount of heat given to each metal, Metal B's mass must be lower",
+      "Metal B is a transition metal",
+      "Both B & C are true."
+     ],
+     "answer": 4
+    },
+    {
+     "id": "q14",
+     "num": "14",
+     "type": "mc",
+     "prompt": "Which scientist did NOT play at least a minor role in the development of the 2nd Law of Thermodynamics?",
+     "points": 1,
+     "topic": "h",
+     "answerSource": "key",
+     "explanation": "Carnot, Clausius and Kelvin (William Thomson) built the second law; Walther Nernst is known for the third law (heat theorem).",
+     "choices": [
+      "Rudolf Clausius",
+      "Carnot",
+      "Walther Nernst",
+      "William Thompson"
+     ],
+     "answer": 2
+    },
+    {
+     "id": "q15",
+     "num": "15",
+     "type": "mc",
+     "prompt": "What is the temperature that the chemist set the hot plate to in kelvin?",
+     "points": 1,
+     "topic": "a",
+     "answerSource": "key",
+     "explanation": "80 + 273 = 353 K.",
+     "context": "Scenario for 15-20: A standard, glass Erlenmeyer flask on a lab bench contains the following chemical system: 3A(aq) + B(aq) → 2C(aq) + 3D(g), ΔHrxn = −32 kJ/mol. The chemist doing the reaction places the beaker on a hot plate set to 80°C in order to maximize product yield. After a few minutes, he observes a color change.",
+     "choices": [
+      "635.67 K",
+      "158 K",
+      "353 K",
+      "176 K"
+     ],
+     "answer": 2
+    },
+    {
+     "id": "q16",
+     "num": "16",
+     "type": "mc",
+     "prompt": "In order to prevent a dangerous buildup of pressure in the flask, the chemist decides to leave it completely open on the hot plate. The system, as described, is:",
+     "points": 1,
+     "topic": "e",
+     "answerSource": "key",
+     "explanation": "An uncapped flask exchanges both matter (the gas D escapes) and energy with its surroundings: an open system.",
+     "context": "Scenario for 15-20: A standard, glass Erlenmeyer flask on a lab bench contains the following chemical system: 3A(aq) + B(aq) → 2C(aq) + 3D(g), ΔHrxn = −32 kJ/mol. The chemist doing the reaction places the beaker on a hot plate set to 80°C in order to maximize product yield. After a few minutes, he observes a color change.",
+     "choices": [
+      "Open",
+      "Isolated",
+      "Closed",
+      "Can I ask the chemist?"
+     ],
+     "answer": 0
+    },
+    {
+     "id": "q17",
+     "num": "17",
+     "type": "mc",
+     "prompt": "Based on the information provided, this reaction must be _________ at the given conditions.",
+     "points": 1,
+     "topic": "e",
+     "answerSource": "key",
+     "explanation": "ΔH < 0 means exothermic. The reaction makes gas from aqueous species, so ΔS > 0, and ΔG = ΔH − TΔS < 0: exergonic.",
+     "context": "Scenario for 15-20: A standard, glass Erlenmeyer flask on a lab bench contains the following chemical system: 3A(aq) + B(aq) → 2C(aq) + 3D(g), ΔHrxn = −32 kJ/mol. The chemist doing the reaction places the beaker on a hot plate set to 80°C in order to maximize product yield. After a few minutes, he observes a color change.",
+     "choices": [
+      "Endothermic",
+      "Exothermic",
+      "Endergonic",
+      "Exergonic",
+      "Both B & D are true."
+     ],
+     "answer": 4
+    },
+    {
+     "id": "q18",
+     "num": "18",
+     "type": "mc",
+     "prompt": "Based on the information given, we can assume which of the following about the chemist's use of the hot plate?",
+     "points": 1,
+     "topic": "e",
+     "answerSource": "key",
+     "explanation": "For an exothermic reaction, heating shifts the equilibrium back toward reactants (Le Chatelier), so heat lowers the yield; cooling would favor products.",
+     "context": "Scenario for 15-20: A standard, glass Erlenmeyer flask on a lab bench contains the following chemical system: 3A(aq) + B(aq) → 2C(aq) + 3D(g), ΔHrxn = −32 kJ/mol. The chemist doing the reaction places the beaker on a hot plate set to 80°C in order to maximize product yield. After a few minutes, he observes a color change.",
+     "choices": [
+      "The chemist is using the hot plate likely because the reaction must be non-spontaneous below 75°C.",
+      "The chemist is using the hot plate likely because he wants to maximize the activation energy of the reaction.",
+      "The chemist is using the hot plate to stabilize the product",
+      "This is actually an error in his procedure because the reaction is exothermic. In fact, he should technically be cooling the reaction to maximize product yield"
+     ],
+     "answer": 3
+    },
+    {
+     "id": "q19",
+     "num": "19",
+     "type": "mc",
+     "prompt": "Which of the following is true for the system described at 80°C?",
+     "points": 1,
+     "topic": "e",
+     "answerSource": "key",
+     "explanation": "Forming a gas raises the system's entropy, and the heat released (ΔH < 0) raises the surroundings' entropy (ΔS_surr = −ΔH/T > 0).",
+     "context": "Scenario for 15-20: A standard, glass Erlenmeyer flask on a lab bench contains the following chemical system: 3A(aq) + B(aq) → 2C(aq) + 3D(g), ΔHrxn = −32 kJ/mol. The chemist doing the reaction places the beaker on a hot plate set to 80°C in order to maximize product yield. After a few minutes, he observes a color change.",
+     "choices": [
+      "ΔGrxn > 0",
+      "ΔSrxn < 0",
+      "ΔS(universe) < 0",
+      "ΔS(sys) > 0, and ΔS(surroundings) > 0"
+     ],
+     "answer": 3
+    },
+    {
+     "id": "q20",
+     "num": "20",
+     "type": "mc",
+     "prompt": "At what relative temperature is this chemical reaction spontaneous?",
+     "points": 1,
+     "topic": "e",
+     "answerSource": "key",
+     "explanation": "With ΔH < 0 and ΔS > 0, ΔG = ΔH − TΔS is negative at every temperature.",
+     "context": "Scenario for 15-20: A standard, glass Erlenmeyer flask on a lab bench contains the following chemical system: 3A(aq) + B(aq) → 2C(aq) + 3D(g), ΔHrxn = −32 kJ/mol. The chemist doing the reaction places the beaker on a hot plate set to 80°C in order to maximize product yield. After a few minutes, he observes a color change.",
+     "choices": [
+      "Relatively low temperatures",
+      "Relatively high temperatures",
+      "Any temperature",
+      "It's never spontaneous, regardless of temperature"
+     ],
+     "answer": 2
+    },
+    {
+     "id": "q21",
+     "num": "21",
+     "type": "mc",
+     "prompt": "For an exothermic process, which of the following must be true?",
+     "points": 1,
+     "topic": "e",
+     "answerSource": "key",
+     "explanation": "Heat released into the surroundings increases their entropy: ΔS_surr = −ΔH/T > 0. The other statements depend on the process.",
+     "choices": [
+      "ΔG < 0",
+      "ΔS(surroundings) > 0",
+      "ΔS(system) > 0",
+      "Q = ΔH"
+     ],
+     "answer": 1
+    },
+    {
+     "id": "q22",
+     "num": "22",
+     "type": "mc",
+     "prompt": "You start a reaction using liquid reagents in a chemistry lab, and after a few seconds you feel that the beaker is now significantly colder than the static temperature of the lab. Which of the following is true of this reaction?",
+     "points": 1,
+     "topic": "e",
+     "answerSource": "key",
+     "explanation": "The beaker getting cold means the reaction is endothermic, drawing heat from the surroundings, so ΔS_surr = −ΔH/T < 0. Since it happens spontaneously, ΔS_universe > 0.",
+     "choices": [
+      "ΔH < 0",
+      "The system is freezing",
+      "ΔS(universe) < 0",
+      "ΔS(surroundings) < 0"
+     ],
+     "answer": 3
+    },
+    {
+     "id": "q23",
+     "num": "23",
+     "type": "mc",
+     "prompt": "All of the following are assumptions (or reasonable inferences from the assumptions) of the Kinetic Molecular Theory except that ____.",
+     "points": 1,
+     "topic": "f",
+     "answerSource": "key",
+     "explanation": "In kinetic molecular theory, pressure comes from particles colliding with the container walls, not with each other.",
+     "choices": [
+      "The gas particles themselves are insignificant compared to the distance between them",
+      "Pressure from the gas results from elastic collisions between gas particles",
+      "Intermolecular forces between gas particles are insignificant",
+      "Kinetic energy is conserved in collisions between gas particles"
+     ],
+     "answer": 1
+    },
+    {
+     "id": "q24",
+     "num": "24",
+     "type": "mc",
+     "prompt": "The Second Law of Thermodynamics states that ______.",
+     "points": 1,
+     "topic": "e",
+     "answerSource": "key",
+     "explanation": "This is the Clausius statement of the second law: heat does not flow spontaneously from cold to hot (without work being done).",
+     "choices": [
+      "Heat will never flow from a colder object to a warmer object",
+      "Temperature is a measure of the average kinetic energy of molecules",
+      "PV = nRT",
+      "An object's temperature can never reach 0 K"
+     ],
+     "answer": 0
+    },
+    {
+     "id": "q25",
+     "num": "25",
+     "type": "mc",
+     "prompt": "Which scientist was instrumental in the discovery of the First Law of Thermodynamics?",
+     "points": 1,
+     "topic": "h",
+     "answerSource": "key",
+     "explanation": "Joule's experiments on the mechanical equivalent of heat showed heat and work are interchangeable forms of energy.",
+     "choices": [
+      "Nicolas Carnot",
+      "James Prescott Joule",
+      "James Maxwell",
+      "William Thompson"
+     ],
+     "answer": 1
+    },
+    {
+     "id": "q26",
+     "num": "26",
+     "type": "mc",
+     "prompt": "Consider a gas sample in a rigid reaction vessel at two different conditions. P₁ = 700 torr and T₁ = 27°C. If the pressure is increased to 800 torr, which of the following is true of the final temperature T₂ relative to T₁?",
+     "points": 1,
+     "topic": "f",
+     "answerSource": "key",
+     "explanation": "Rigid vessel means constant volume, so P/T is constant (Gay-Lussac): T₂ = 300.15 K × 800/700 = 343.0 K = 69.9°C. The factor applies to kelvin, not °C.",
+     "choices": [
+      "It will decrease, by a factor of 7/8 to −10.5°C",
+      "It will decrease, by a factor of 7/8 to 23.6°C",
+      "It will increase, by a factor of 8/7 to 30.9°C",
+      "It will increase, by a factor of 8/7 to 69.9°C"
+     ],
+     "answer": 3
+    },
+    {
+     "id": "q27",
+     "num": "27",
+     "type": "mc",
+     "prompt": "Vaporization is characterized by:",
+     "points": 1,
+     "topic": "c",
+     "answerSource": "key",
+     "explanation": "Vaporizing requires energy to separate molecules, so ΔH > 0 (and entropy increases); it is a physical change.",
+     "choices": [
+      "A positive enthalpy change",
+      "A negative enthalpy change",
+      "A negative entropy change",
+      "A chemical change"
+     ],
+     "answer": 0
+    },
+    {
+     "id": "q28",
+     "num": "28",
+     "type": "mc",
+     "prompt": "The Third Law of Thermodynamics states that:",
+     "points": 1,
+     "topic": "e",
+     "answerSource": "key",
+     "explanation": "The third law: the entropy of a perfect crystal approaches its minimum (zero) as T approaches 0 K. A and D are the first law, B the second.",
+     "choices": [
+      "Energy cannot be created or destroyed, only transmitted or converted",
+      "Heat tends to \"flow\" from a warmer object to a cooler object",
+      "As the temperature of a crystal approaches 0 K, the entropy of the crystal is minimized",
+      "The internal energy change of a gaseous system is equal to the work done on it plus acquired heat"
+     ],
+     "answer": 2
+    }
+   ]
+  },
+  {
+   "title": "Part II: Carbon Phase Diagram",
+   "context": "For 29-30, consider the phase diagram of carbon below.",
+   "questions": [
+    {
+     "id": "q29",
+     "num": "29",
+     "type": "mc",
+     "prompt": "At atmospheric pressure, at approximately what temperature would a sample of carbon melt?",
+     "points": 1,
+     "topic": "c",
+     "answerSource": "key",
+     "explanation": "At about 0 kbar (1 atm is 0.001 kbar), the graphite-liquid boundary meets the temperature axis at about 4000 K.",
+     "figures": [
+      {
+       "page": 8,
+       "imgs": [
+        "p8i1"
+       ]
+      }
+     ],
+     "choices": [
+      "3500 K",
+      "4000 K",
+      "5000 K",
+      "5500 K"
+     ],
+     "answer": 1
+    },
+    {
+     "id": "q30",
+     "num": "30",
+     "type": "mc",
+     "prompt": "According to this phase diagram, which of the following is the most accurate explanation for why diamonds are extremely rare to find on the surface of the Earth?",
+     "points": 1,
+     "topic": "c",
+     "answerSource": "key",
+     "explanation": "Diamond is the stable phase only at very high pressures (above about 15-20 kbar even near 0 K); at surface pressure graphite is stable at every temperature.",
+     "figures": [
+      {
+       "page": 8,
+       "imgs": [
+        "p8i1"
+       ]
+      }
+     ],
+     "choices": [
+      "Earth is too cool for the formation of diamonds",
+      "Earth is too warm for the formation of diamonds",
+      "The atmospheric pressure of Earth is insufficient for the formation of diamonds",
+      "ΔG°f, diamond < 0"
+     ],
+     "answer": 2
+    }
+   ]
+  }
+ ]
+}
